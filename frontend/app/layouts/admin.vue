@@ -27,7 +27,7 @@ const forbidden = computed(() => Boolean(user.value) && !canUseAdmin.value)
  * The SEO specialist's screens (backend `admin/seo-access.ts` decides what the
  * API answers; this only keeps the menu and the pages honest about it).
  */
-const SEO_PATHS = ['/admin/plans', '/admin/products', '/admin/categories', '/admin/brands', '/admin/traffic', '/admin/search', '/admin/ai', '/admin/ai-detector', '/admin/docs']
+const SEO_PATHS = ['/admin/plans', '/admin/products', '/admin/categories', '/admin/brands', '/admin/traffic', '/admin/search', '/admin/ai', '/admin/ai-detector', '/admin/articles', '/admin/docs']
 const seoAllowed = (path: string) => SEO_PATHS.some(prefix => path === prefix || path.startsWith(`${prefix}/`))
 
 const allNav = computed(() => [
@@ -68,6 +68,7 @@ const allNav = computed(() => [
     badge: badges.value?.recentErrors,
   },
   { label: 'Парсинг', to: '/admin/parsing', icon: 'refresh' },
+  { label: 'Статьи', to: '/admin/articles', icon: 'book' },
   { label: 'ИИ-тексты', to: '/admin/ai', icon: 'spark' },
   { label: 'ИИ-детектор', to: '/admin/ai-detector', icon: 'search' },
   { label: 'Документация', to: '/admin/docs', icon: 'book' },

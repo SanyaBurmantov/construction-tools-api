@@ -95,6 +95,31 @@ export class CategoriesService {
     return out;
   }
 
+  /**
+   * The category of `slug` and its ancestors, nearest first; empty for an
+   * unknown slug. Read from the cached tree, so it costs no query — the
+   * category page asks for it on every render («Статьи по теме»).
+   */
+  async selfAndAncestorIds(slug: string): Promise<string[]> {
+    const { nodes } = await this.buildCountedTree();
+    let start: CategoryTreeNode | undefined;
+    for (const node of nodes.values()) {
+      if (node.slug === slug) {
+        start = node;
+        break;
+      }
+    }
+    const ids: string[] = [];
+    for (
+      let at = start;
+      at && !ids.includes(at.id);
+      at = at.parentId ? nodes.get(at.parentId) : undefined
+    ) {
+      ids.push(at.id);
+    }
+    return ids;
+  }
+
   /** Category landing page payload: breadcrumb ancestors + children with counts. */
   async getBySlug(slug: string): Promise<CategoryPage> {
     const direct = await this.prisma.category.findUnique({

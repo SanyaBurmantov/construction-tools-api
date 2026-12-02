@@ -12,6 +12,7 @@ const HUMANIZE_AT = 0.8;    // detector probability that asks for a rewrite pass
 // Word starts only: «карданный» is not «данный» (\b does not work for Cyrillic in JS).
 const STOCK = /(?<![\p{L}])(?:предназначен|обеспечива|позволя|идеально|отлично подход|незаменим|широк(?:ий|ого) (?:спектр|диапазон)|высокое качество|надежн|надёжн|долговечн|удобств|эффективн|оптимальн|благодаря|является|данн(?:ый|ая|ое|ого)(?![\p{L}])|вариант|линейк)/iu;
 
+const TEXT_FIELDS = ['descriptionShort', 'descriptionFull', 'seoTitle', 'seoDescription'];
 const cards = new Map(JSON.parse(fs.readFileSync(process.argv[2], 'utf8')).map((c) => [c.id, c]));
 const texts = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
 
@@ -22,14 +23,20 @@ const texts = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
     if (!c) { rows.push({ id: t.id, verdict: 'unknown-id' }); continue; }
     const specs = Object.entries(c.specs ?? {}).map(([k, v]) => `${k}: ${v}`);
     const source = [c.name, c.brand, c.category, c.sku, c.supplierShort, c.supplierDescription, ...specs].filter(Boolean).join('\n');
-    const rejected = validateAnswer({ entity: 'PRODUCT', oldName: c.name, brand: c.brand, thin: false, source },
-      { descriptionShort: t.descriptionShort, descriptionFull: t.descriptionFull });
+    // Whatever text fields the file carries (seoTitle/seoDescription optional).
+    const answer = Object.fromEntries(TEXT_FIELDS.filter((f) => typeof t[f] === 'string').map((f) => [f, t[f]]));
+    const rejected = validateAnswer({ entity: 'PRODUCT', oldName: c.name, brand: c.brand, thin: false, source }, answer);
     const ref = [c.supplierShort, c.supplierDescription].filter(Boolean).map((text) => ({ text, meta: {} }));
     const u = {};
     for (const f of ['descriptionShort', 'descriptionFull']) {
+      if (typeof t[f] !== 'string') continue;
       u[f] = uniqueness(t[f] ?? '', ref).percent;
-      if (u[f] !== null && u[f] < MIN_UNIQUE) rejected[f] = `уникальность ${u[f]}%`;
+      if (u[f] != null && u[f] < MIN_UNIQUE) rejected[f] = `уникальность ${u[f]}%`;
       const stock = (t[f] ?? '').match(STOCK);
+      if (stock) rejected[f] = (rejected[f] ? rejected[f] + '; ' : '') + `штамп «${stock[0]}»`;
+    }
+    for (const f of ['seoTitle', 'seoDescription']) {
+      const stock = typeof t[f] === 'string' && t[f].match(STOCK);
       if (stock) rejected[f] = (rejected[f] ? rejected[f] + '; ' : '') + `штамп «${stock[0]}»`;
     }
     rows.push({ id: t.id, name: c.name, rejected, uShort: u.descriptionShort, uFull: u.descriptionFull });

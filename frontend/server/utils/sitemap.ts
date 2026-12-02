@@ -33,6 +33,9 @@ const SNAPSHOT_TTL_MS = 60 * 60 * 1000
 /** The slug list is one big query; give it room, but never hang a crawler. */
 const FETCH_TIMEOUT_MS = 60_000
 
+/** The backend's `ARTICLE_SECTION_PATH` (and `utils/article-section.ts`). */
+const ARTICLE_PREFIX: Record<string, string> = { REFERENCE: '/spravochnik', GUIDE: '/stati' }
+
 const STATIC_PATHS = ['/', '/catalog', '/sales', '/brand', '/delivery', '/organizaciyam', '/contacts', '/about', '/garantiya', '/usloviya', '/privacy']
 
 export type SitemapSnapshot = {
@@ -41,6 +44,8 @@ export type SitemapSnapshot = {
   categories: string[]
   /** Published «категория + бренд» landings: `<category slug>/<brand slug>`. */
   landings: Array<{ path: string, lastmod?: string }>
+  /** Published articles: `/spravochnik/<slug>` or `/stati/<slug>`. */
+  articles: Array<{ path: string, lastmod?: string }>
   fetchedAt: number
 }
 
@@ -62,13 +67,18 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
   const apiBase = String(config.apiBaseServer).replace(/\/$/, '')
 
   // No `?depth=`: the full tree is what the sitemap needs.
-  const [products, categories, landings] = await Promise.all([
+  const [products, categories, landings, articles] = await Promise.all([
     $fetch<ProductEntry[]>(`${apiBase}/products/sitemap`, { timeout: FETCH_TIMEOUT_MS }),
     $fetch<CategoryTreeNode[]>(`${apiBase}/categories/tree`, { timeout: FETCH_TIMEOUT_MS }),
     // Additive: without the landings the sitemap is still complete for what
     // it always listed, so their failure is not an outage.
     $fetch<Array<{ categorySlug: string, brandSlug: string, updatedAt?: string }>>(
       `${apiBase}/storefront/landings`,
+      { timeout: FETCH_TIMEOUT_MS },
+    ).catch(() => []),
+    // Additive too, for the same reason.
+    $fetch<Array<{ slug: string, section: string, updatedAt?: string }>>(
+      `${apiBase}/articles/sitemap`,
       { timeout: FETCH_TIMEOUT_MS },
     ).catch(() => []),
   ])
@@ -88,6 +98,12 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
       .map(landing => ({
         path: `${landing.categorySlug}/${landing.brandSlug}`,
         lastmod: toLastmod(landing.updatedAt),
+      })),
+    articles: (Array.isArray(articles) ? articles : [])
+      .filter(article => /^[a-z0-9-]+$/.test(article.slug) && ARTICLE_PREFIX[article.section])
+      .map(article => ({
+        path: `${ARTICLE_PREFIX[article.section]}/${article.slug}`,
+        lastmod: toLastmod(article.updatedAt),
       })),
     fetchedAt: Date.now(),
   }
@@ -136,8 +152,18 @@ export function siteOrigin() {
   return String(useRuntimeConfig().public.siteUrl).replace(/\/$/, '')
 }
 
-export function staticUrls(origin: string): SitemapUrl[] {
-  return STATIC_PATHS.map(path => ({ loc: `${origin}${path}` }))
+/**
+ * The fixed pages, plus the article sections — a section's list only once it
+ * has an article (an empty one is `noindex`).
+ */
+export function staticUrls(origin: string, data?: SitemapSnapshot): SitemapUrl[] {
+  const articles = data?.articles ?? []
+  const sections = [...new Set(articles.map(article => article.path.slice(0, article.path.lastIndexOf('/'))))]
+  return [
+    ...STATIC_PATHS.map(path => ({ loc: `${origin}${path}` })),
+    ...sections.map(path => ({ loc: `${origin}${path}` })),
+    ...articles.map(article => ({ loc: `${origin}${article.path}`, lastmod: article.lastmod })),
+  ]
 }
 
 export function categoryUrls(origin: string, data: SitemapSnapshot): SitemapUrl[] {

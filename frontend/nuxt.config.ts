@@ -218,6 +218,12 @@ export default defineNuxtConfig({
     '/garantiya': { swr: 3600 },
     '/usloviya': { swr: 3600 },
     '/privacy': { swr: 3600 },
+    // Articles change by hand, seldom; their «В наличии» blocks follow stock
+    // loosely — 15 minutes, like a product page.
+    '/spravochnik': { swr: 900 },
+    '/spravochnik/**': { swr: 900 },
+    '/stati': { swr: 900 },
+    '/stati/**': { swr: 900 },
     '/cart': { ssr: false },
     '/checkout/**': { ssr: false },
     // Wishlist and comparison live in localStorage — nothing to render on the

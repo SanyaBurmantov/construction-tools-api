@@ -1695,3 +1695,39 @@ model MergeConflict {
   @@unique([signal, key])
   @@index([dismissedAt])
 }
+
+enum ArticleSection {
+  /// `/spravochnik/<slug>`: standards (DIN/ГОСТ/ISO), reference tables.
+  REFERENCE
+  /// `/stati/<slug>`: guides — choosing equipment, buying for a company.
+  GUIDE
+}
+
+/// A reference page or a guide (`articles/`). The body is the markup subset of
+/// `frontend/app/utils/article-markup.ts` (headings, lists, tables, notes,
+/// links, product blocks) — never HTML: the storefront renders it without
+/// `v-html`. Written by hand or imported from `content/articles/*.md`
+/// (`scripts/articles-import.mjs`); a draft is invisible until published.
+model Article {
+  id             String         @id @default(uuid())
+  /// URL segment, unique across both sections.
+  slug           String         @unique
+  section        ArticleSection
+  /// The page's H1.
+  title          String
+  seoTitle       String
+  seoDescription String
+  /// One or two sentences under the H1 and on the list cards.
+  lead           String
+  body           String
+  /// Categories the article is about: «Статьи по теме» on those category
+  /// pages (and their subcategories) and the links under the article.
+  categoryIds    String[]       @default([])
+  isPublished    Boolean        @default(false)
+  /// First publication; kept when an article is unpublished and back.
+  publishedAt    DateTime?
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
+
+  @@index([section, isPublished])
+}

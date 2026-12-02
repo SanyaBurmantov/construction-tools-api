@@ -55,6 +55,7 @@ $SK/cep.sh check $W/cards.json $W/texts.json > $W/report.json   # 4, read-only
 #   5: humanize pass → re-check → $W/final.json (best passing version per field)
 $SK/cep.sh apply $W/final.json   # 6, writes (owner's «да»)
 $SK/cep.sh mark  $W/final.json   # 7, «изменено ИИ»
+$SK/cep.sh dequeue $W/final.json 'Карточки 6 разделов%'   # 7b, only if AI tasks queued them
 $SK/cep.sh cleanup               # 8
 ```
 The longer per-step commands below are what the wrapper runs.
@@ -98,6 +99,17 @@ The longer per-step commands below are what the wrapper runs.
    - Length: short 1–2 sentences (~100–250 chars); full 1–3 paragraphs by the
      amount of data — a card with little data gets one short paragraph, not
      filler.
+   - Nothing about the data itself: no «поставщик не указал», «уточняйте при
+     заказе», «в данных нет», no listing where the supplier contradicts
+     himself (2026-11-30: the writer put 20 such lines into 100 cards — the
+     word «поставщик» must not reach the storefront). Contradicting facts are
+     left out; a spare part may say «Перед заказом сверьте модель …».
+     No unit the data lacks («до 15» stays without «см»).
+   - **SEO fields (optional)**: a file may also carry `seoTitle` (≤ 70 chars,
+     type + brand + model + main figure) and `seoDescription` (120–160,
+     ending «Доставка по Беларуси, оплата по безналу для организаций.») —
+     check / apply / mark handle whatever fields an item has. Write them when
+     the cards come from a queued AI task that had these fields.
 
 4. **Check** — the site's own code, in the API container (nothing is written):
    ```sh
@@ -142,6 +154,14 @@ The longer per-step commands below are what the wrapper runs.
    admin PATCH alone left only `lockedFields`, which AI tasks do not respect,
    so DeepSeek would have rewritten Claude's text. A rollback leaves the mark;
    remove it from `aiLockedFields` too if the supplier text should flow again.
+
+7b. **Take them off queued AI tasks** — when the cards were picked from an
+   `AiTask` still waiting (e.g. DeepSeek stopped on its balance), drop their
+   PENDING items and recount the tasks: `cep.sh dequeue final.json '<name
+   LIKE pattern>'` (`dequeue.sql`). `aiLockedFields` does **not** stop a
+   queued task — a refilled balance would overwrite Claude's text. Export
+   such cards with an `EXISTS (… "AiTaskItem" … status='PENDING' …)` filter
+   added to `export.sql` (2026-11-30 run: in stock, 13.11 tasks).
 
 8. **Clean up** `/tmp/cep-*` on the host and in the container
    (`docker exec -u root construction-tools-api rm -f /tmp/cep-*`), report:

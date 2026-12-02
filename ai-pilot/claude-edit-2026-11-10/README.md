@@ -26,3 +26,14 @@ GSC_MEMORY=<memory>/gsc-service-account.md NODE_USE_ENV_PROXY=1 \
 
 Yandex is not in the baseline yet (its Webmaster token was not available to
 the session).
+
+Re-measured 2026-12-02 (`google-2026-12-02.json`, no quota refusals):
+
+| | indexed | change since 10.11 |
+|---|---|---|
+| treated (200) | 157 (78.5%) | +92 |
+| control (186) | 142 (76.3%) | +97 |
+
+Both groups gained alike (a difference of 5 products is noise): the
+rewritten texts neither sped up nor slowed down indexing. The whole site's
+indexing rose in these three weeks.
