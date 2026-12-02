@@ -63,6 +63,7 @@ file** — also when you got there by search rather than by opening a file.
 | ISR, page cache, canonical/legacy URLs, outage screens, sitemaps | `frontend-rendering.md` |
 | Design system, shared utils and types | `frontend-ui.md` |
 | Admin shell, parsing screen, feature flags, audit, error log, plans | `admin.md` |
+| Справочник and articles (`/spravochnik`, `/stati`), their markup and import | `articles.md` |
 | Speed/SLOs, our traffic counter, Metrika | `analytics.md` |
 | AI text tasks (DeepSeek), templates, checks, IndexNow | `ai-tasks.md` |
 | AI assistant (eight background jobs) | `ai-assist.md` |

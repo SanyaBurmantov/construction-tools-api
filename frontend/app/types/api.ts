@@ -528,3 +528,32 @@ export type PlanItem = {
 }
 export type PlanMetric = { key: string, label: string, unit: string }
 export type PlansResponse = { items: PlanItem[], metrics: PlanMetric[] }
+
+/** `/spravochnik` (REFERENCE) and `/stati` (GUIDE) — backend `articles/`. */
+export type ArticleSection = 'REFERENCE' | 'GUIDE'
+
+/** An article in a list: `GET /articles`, never the body. */
+export type ArticleSummary = {
+  id: string
+  slug: string
+  section: ArticleSection
+  title: string
+  lead: string
+  publishedAt: string | null
+  updatedAt: string
+}
+
+/** `GET /articles/:slug`: categories are only the ones a link may point at now. */
+export type Article = ArticleSummary & {
+  seoTitle: string
+  seoDescription: string
+  body: string
+  categories: Array<{ slug: string, name: string, productCount: number }>
+}
+
+/** `GET /admin/articles/:id`. */
+export type AdminArticle = Omit<Article, 'categories'> & {
+  categoryIds: string[]
+  isPublished: boolean
+  createdAt: string
+}

@@ -1,0 +1,232 @@
+<script setup lang="ts">
+import type { Article, ArticleSection, BreadcrumbItem } from '~/types/api'
+import { articleContents, parseArticle, readingMinutes } from '~/utils/article-markup'
+import { ARTICLE_SECTIONS, articleUrl } from '~/utils/article-section'
+
+/**
+ * One article of `/spravochnik` or `/stati`. An article asked for under the
+ * other section's prefix is a 301 to its real address (one URL per page).
+ */
+const props = defineProps<{ section: ArticleSection }>()
+
+const route = useRoute()
+const { apiBase, absoluteUrl, siteUrl } = useSite()
+const slug = computed(() => String(route.params.slug || ''))
+
+const { data: article, error } = await useAsyncData(
+  () => `article-${slug.value}`,
+  () => $fetch<Article>(`${apiBase}/articles/${encodeURIComponent(slug.value)}`)
+)
+
+if (error.value) {
+  if (isApiUnavailable(error.value)) throw apiUnavailableError(error.value)
+  throw createError({ statusCode: 404, statusMessage: 'Статья не найдена', fatal: true })
+}
+if (article.value && article.value.section !== props.section) {
+  await navigateTo(articleUrl(article.value.section, article.value.slug), { redirectCode: 301 })
+}
+
+const sectionMeta = computed(() => ARTICLE_SECTIONS[props.section])
+const blocks = computed(() => parseArticle(article.value?.body ?? ''))
+const contents = computed(() => articleContents(blocks.value))
+const minutes = computed(() => readingMinutes(blocks.value))
+const path = computed(() => articleUrl(props.section, slug.value))
+const updated = computed(() => (article.value ? formatDate(article.value.updatedAt) : ''))
+
+const breadcrumbs = computed<BreadcrumbItem[]>(() => [
+  { label: 'Главная', to: '/' },
+  { label: sectionMeta.value.label, to: sectionMeta.value.path },
+  { label: article.value?.title ?? '' },
+])
+
+usePageSeo({
+  title: article.value?.seoTitle ?? sectionMeta.value.label,
+  description: article.value?.seoDescription ?? sectionMeta.value.description,
+  path: path.value,
+})
+useSeoMeta({ ogType: 'article' })
+
+/** `<` escaped: the text is the admin's, and a closing script tag in it must not end ours. */
+const articleLd = computed(() => {
+  if (!article.value) return ''
+  return JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: article.value.title,
+    description: article.value.seoDescription,
+    mainEntityOfPage: absoluteUrl(path.value),
+    datePublished: article.value.publishedAt ?? article.value.updatedAt,
+    dateModified: article.value.updatedAt,
+    inLanguage: 'ru',
+    author: { '@type': 'Organization', name: 'Gost.by', url: siteUrl },
+    publisher: { '@type': 'Organization', name: 'Gost.by', url: siteUrl },
+  }).replace(/</g, '\\u003c')
+})
+useHead(() => ({
+  script: articleLd.value ? [{ key: 'article-ld', type: 'application/ld+json', innerHTML: articleLd.value }] : [],
+}))
+</script>
+
+<template>
+  <article v-if="article" class="article-page">
+    <UiBreadcrumbs :items="breadcrumbs" />
+
+    <header class="article-head">
+      <h1>{{ article.title }}</h1>
+      <p class="lead">{{ article.lead }}</p>
+      <p class="meta">
+        <span>Обновлено {{ updated }}</span>
+        <span>· {{ minutes }} мин чтения</span>
+      </p>
+    </header>
+
+    <nav v-if="contents.length > 2" class="contents" aria-label="Содержание">
+      <p class="contents-title">Содержание</p>
+      <ol>
+        <li v-for="item in contents" :key="item.id">
+          <a :href="`#${item.id}`">{{ item.text }}</a>
+        </li>
+      </ol>
+    </nav>
+
+    <ArticleBody :blocks="blocks" />
+
+    <section v-if="article.categories.length" class="article-categories">
+      <h2>Разделы каталога</h2>
+      <ul>
+        <li v-for="category in article.categories" :key="category.slug">
+          <NuxtLink :to="`/catalog/${category.slug}`">{{ category.name }}</NuxtLink>
+          <span class="count">{{ category.productCount }}</span>
+        </li>
+      </ul>
+    </section>
+
+    <aside class="article-cta">
+      <p>
+        <strong>Нужна партия для организации?</strong>
+        Пришлём счёт на оплату и подберём аналоги, если нужного размера нет в наличии.
+      </p>
+      <div class="cta-actions">
+        <UiButton to="/organizaciyam">Для организаций</UiButton>
+        <UiButton variant="secondary" to="/contacts">Контакты</UiButton>
+      </div>
+    </aside>
+  </article>
+</template>
+
+<style scoped>
+.article-page {
+  width: min(var(--container-narrow), calc(100% - 32px));
+  margin: var(--space-3) auto var(--space-16);
+}
+
+.article-head {
+  margin: var(--space-4) 0 var(--space-5);
+}
+
+.article-head h1 {
+  margin: 0 0 var(--space-3);
+  color: var(--text-strong);
+  font-size: clamp(24px, 3.6vw, 34px);
+  line-height: var(--leading-tight);
+}
+
+.lead {
+  margin: 0 0 var(--space-2);
+  color: var(--text-default);
+  font-size: var(--text-lg);
+  line-height: 1.6;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin: 0;
+  color: var(--text-subtle);
+  font-size: var(--text-sm);
+}
+
+.contents {
+  margin: 0 0 var(--space-6);
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--surface-card);
+}
+
+.contents-title {
+  margin: 0 0 var(--space-2);
+  color: var(--text-strong);
+  font-weight: 600;
+}
+
+.contents ol {
+  margin: 0;
+  padding-left: var(--space-5);
+  line-height: 1.8;
+}
+
+.contents a,
+.article-categories a {
+  color: var(--text-link);
+}
+
+.article-categories {
+  margin-top: var(--space-10);
+}
+
+.article-categories h2 {
+  margin: 0 0 var(--space-3);
+  color: var(--text-strong);
+  font-size: var(--text-lg);
+}
+
+.article-categories ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.article-categories li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  background: var(--surface-card);
+}
+
+.count {
+  color: var(--text-subtle);
+  font-size: var(--text-xs);
+}
+
+.article-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-top: var(--space-10);
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  background: var(--surface-sunken);
+}
+
+.article-cta p {
+  flex: 1 1 320px;
+  margin: 0;
+  color: var(--text-default);
+  line-height: 1.6;
+}
+
+.cta-actions {
+  display: flex;
+  gap: var(--space-2);
+}
+</style>

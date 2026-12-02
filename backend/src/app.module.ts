@@ -13,6 +13,7 @@ import { PerfModule } from './perf/perf.module';
 import { SearchLogModule } from './search-log/search-log.module';
 import { TrafficModule } from './traffic/traffic.module';
 import { PlansModule } from './plans/plans.module';
+import { ArticlesModule } from './articles/articles.module';
 import { BrandsModule } from './brands/brands.module';
 import { SourcesModule } from './sources/sources.module';
 import { ParserModule } from './parser/parser.module';
@@ -74,6 +75,7 @@ import { runsBackgroundJobs } from './common/utils/process-role';
     SearchLogModule,
     TrafficModule,
     PlansModule,
+    ArticlesModule,
     BrandsModule,
     SourcesModule,
     SupplierConnectionModule,

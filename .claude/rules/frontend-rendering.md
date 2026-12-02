@@ -21,7 +21,7 @@ ISR route rules, the bounded page cache and its warm-up, canonical and legacy UR
 - **Frontend ISR**: `nuxt.config.ts` `routeRules` — home `swr: 60`, catalog
   `swr: 30`, product/brand `swr: 900`, `/sales` `swr: 300`, the info pages
   (`/delivery`, `/about`, `/contacts`, `/garantiya`, `/usloviya`, `/privacy`)
-  `swr: 3600`, admin `ssr: false`. Note that Nitro's cache key is a
+  `swr: 3600`, `/spravochnik` and `/stati` `swr: 900`, admin `ssr: false`. Note that Nitro's cache key is a
   hash of the **full URL including the query string**, so every filter
   combination on `/catalog` and every `?search=` on `/brand` is its own cache
   entry. Cached HTML is served cheaply; runtime

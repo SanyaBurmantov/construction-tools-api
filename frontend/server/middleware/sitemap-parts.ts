@@ -34,7 +34,7 @@ export default defineEventHandler(async (event) => {
 
   let urls
   if (match[1] === 'static') {
-    urls = staticUrls(origin)
+    urls = staticUrls(origin, data)
   } else if (match[1] === 'categories') {
     urls = categoryUrls(origin, data)
   } else {

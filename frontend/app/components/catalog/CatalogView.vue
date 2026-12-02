@@ -1068,6 +1068,10 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
         </a>
       </aside>
     </section>
+
+    <!-- Reference pages and guides about this category or one above it:
+         first page only, like the text above. -->
+    <CatalogArticles v-if="category && page === 1" :category-slug="category.slug" />
   </div>
 </template>
 
