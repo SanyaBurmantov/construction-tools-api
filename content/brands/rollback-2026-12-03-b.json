@@ -1,0 +1,2212 @@
+[
+  {
+    "slug": "king",
+    "id": "8a409765-4195-4201-aa08-2b79afe8c3be",
+    "description": null,
+    "seoTitle": "KING",
+    "seoDescription": "KING",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "forcekraft",
+    "id": "c8bdfb9e-800b-4333-bc84-13b77b42e286",
+    "description": null,
+    "seoTitle": "FORCEKRAFT",
+    "seoDescription": "FORCEKRAFT",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "thorvik",
+    "id": "44e8e236-63a5-463a-9bad-3cc5761a2da6",
+    "description": null,
+    "seoTitle": "Thorvik",
+    "seoDescription": "Thorvik",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "verstakoff",
+    "id": "76ce0be6-35b8-41ae-aeb7-54cf9903c48b",
+    "description": null,
+    "seoTitle": "Верстакофф",
+    "seoDescription": "Верстакофф",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "startul",
+    "id": "9d55dd11-de3b-4a3b-b7de-f6795dd4198d",
+    "description": null,
+    "seoTitle": "STARTUL",
+    "seoDescription": "STARTUL",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "licota",
+    "id": "f03ba2b9-47ac-4f4e-bef2-e167d091f3ac",
+    "description": null,
+    "seoTitle": "Licota",
+    "seoDescription": "Licota",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "mastak",
+    "id": "79c4c728-21bf-4833-b884-102d1f1220bf",
+    "description": null,
+    "seoTitle": "МАСТАК",
+    "seoDescription": "МАСТАК",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "av-engineering",
+    "id": "916d3fbc-5a58-442b-ad18-37e5e78c5e1b",
+    "description": null,
+    "seoTitle": "AV Engineering",
+    "seoDescription": "AV Engineering",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "jcb",
+    "id": "a711eae6-e6f6-41ce-84b4-9da3c66aff47",
+    "description": null,
+    "seoTitle": "JCB",
+    "seoDescription": "JCB",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "rossvik",
+    "id": "588fcfb7-2af7-49eb-8222-9e2e47920bff",
+    "description": null,
+    "seoTitle": "ROSSVIK",
+    "seoDescription": "ROSSVIK",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "perfecto-linea",
+    "id": "53b10898-4946-482f-b6be-57715252ec20",
+    "description": null,
+    "seoTitle": "PERFECTO LINEA",
+    "seoDescription": "PERFECTO LINEA",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "partner",
+    "id": "5832ebc1-b6ab-4d73-96d2-b8762da8260c",
+    "description": null,
+    "seoTitle": "Partner",
+    "seoDescription": "Partner",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "wortex",
+    "id": "ab775be7-aaa1-45bb-a10d-0814dc2f154d",
+    "description": null,
+    "seoTitle": "Wortex",
+    "seoDescription": "Wortex",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "wmc-tools",
+    "id": "1ec44b41-e89b-4f0e-b9c3-12f8ac272e85",
+    "description": null,
+    "seoTitle": "WMC TOOLS",
+    "seoDescription": "WMC TOOLS",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "mutlusan",
+    "id": "5b731233-1b77-44bb-b7c6-7afa28cc5928",
+    "description": null,
+    "seoTitle": "MUTLUSAN",
+    "seoDescription": "MUTLUSAN",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "bylectrica",
+    "id": "c59d0672-8276-4351-bf94-1df6d5212ffb",
+    "description": null,
+    "seoTitle": "BYLECTRICA",
+    "seoDescription": "BYLECTRICA",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "metall-zavod",
+    "id": "50f22924-bb10-4221-a244-5e70939e01bc",
+    "description": null,
+    "seoTitle": "Metall ZAVOD",
+    "seoDescription": "Metall ZAVOD",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "gepard",
+    "id": "b42f02bc-e11c-48e1-8ac9-58986e64150c",
+    "description": null,
+    "seoTitle": "GEPARD",
+    "seoDescription": "GEPARD",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "volkel",
+    "id": "86701f79-3db1-42e5-b16c-3e800e6a079c",
+    "description": null,
+    "seoTitle": "VOLKEL",
+    "seoDescription": "VOLKEL",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "ombra",
+    "id": "7f63b7c8-6b25-4081-bb0f-f92bc21ae0ea",
+    "description": null,
+    "seoTitle": "Ombra",
+    "seoDescription": "Ombra",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "mighty-seven",
+    "id": "e018a78d-560b-444d-bee4-943ac7f82db3",
+    "description": null,
+    "seoTitle": "MIGHTY SEVEN",
+    "seoDescription": "MIGHTY SEVEN",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "ae-t",
+    "id": "e44831a3-4baf-49aa-ade9-65b56d4975dd",
+    "description": null,
+    "seoTitle": "AE&T",
+    "seoDescription": "AE&T",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "bosch",
+    "id": "9e2226ba-6237-423a-b7c9-edff9d768bdb",
+    "description": null,
+    "seoTitle": "Bosch",
+    "seoDescription": "Bosch",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "garwin-industrial",
+    "id": "670734e8-455f-47e9-9a39-c20b1cbdaaf8",
+    "description": null,
+    "seoTitle": "GARWIN INDUSTRIAL",
+    "seoDescription": "GARWIN INDUSTRIAL",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "vertul",
+    "id": "881fe7e4-7a64-43c9-80d1-fca63e1fa144",
+    "description": null,
+    "seoTitle": "Vertul",
+    "seoDescription": "Vertul",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "kronvuz",
+    "id": "0072199e-f637-475f-8b6d-ee1333c0984f",
+    "description": null,
+    "seoTitle": "KronVuz",
+    "seoDescription": "KronVuz",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "jbc",
+    "id": "df7d79c8-a868-485d-b64d-4c981bca31b8",
+    "description": null,
+    "seoTitle": "JBC",
+    "seoDescription": "JBC",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "yupiter",
+    "id": "3495694d-544a-4cb5-9822-d7ca0460f794",
+    "description": null,
+    "seoTitle": "Юпитер",
+    "seoDescription": "Юпитер",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "mirka",
+    "id": "9bb3f14c-1cc2-4647-a427-a4ba2afe64ca",
+    "description": null,
+    "seoTitle": "MIRKA",
+    "seoDescription": "MIRKA",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "workpro",
+    "id": "7a5abb3f-1485-4377-a58f-6f5fe42accc6",
+    "description": null,
+    "seoTitle": "WORKPRO",
+    "seoDescription": "WORKPRO",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "eco",
+    "id": "c175502a-71f5-43c3-b14d-a09354e316b1",
+    "description": null,
+    "seoTitle": "ECO",
+    "seoDescription": "ECO",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "affix",
+    "id": "56d6f33f-1b9a-4240-9e3c-a31d73d70991",
+    "description": null,
+    "seoTitle": "AFFIX",
+    "seoDescription": "AFFIX",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "asimeto",
+    "id": "c6403620-536e-4c30-a4d3-b6fbe19f1605",
+    "description": null,
+    "seoTitle": "ASIMETO",
+    "seoDescription": "ASIMETO",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "volat",
+    "id": "b8b75b15-130f-4b9a-aef9-a45d98426761",
+    "description": null,
+    "seoTitle": "ВОЛАТ",
+    "seoDescription": "ВОЛАТ",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "car-tool",
+    "id": "6b3e39c2-9c90-43ba-9390-924442f74c76",
+    "description": null,
+    "seoTitle": "Car-tool",
+    "seoDescription": "Car-tool",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "rosturplast",
+    "id": "7eaabd3a-6be0-4ce6-8adf-a34cce8b9445",
+    "description": null,
+    "seoTitle": "РосТурПласт",
+    "seoDescription": "РосТурПласт",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "tolsen",
+    "id": "a19ea0aa-5865-4400-adad-0ce9ec8cef7b",
+    "description": null,
+    "seoTitle": "TOLSEN",
+    "seoDescription": "TOLSEN",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "forstime",
+    "id": "2a828a1e-c221-4cf3-a7c1-19a9c6e26ed7",
+    "description": null,
+    "seoTitle": "FORSTIME",
+    "seoDescription": "FORSTIME",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "fiskars",
+    "id": "41693bd8-678d-42b8-9e5a-85c745b87838",
+    "description": null,
+    "seoTitle": "FISKARS",
+    "seoDescription": "FISKARS",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "garwin-pro",
+    "id": "8bae8b43-ee74-47d4-b1e4-88e2d7cbadfa",
+    "description": null,
+    "seoTitle": "GARWIN PRO",
+    "seoDescription": "GARWIN PRO",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "fischer",
+    "id": "1cc3801f-9ac3-49be-b398-3f6c2ff6ee05",
+    "description": null,
+    "seoTitle": "Fischer",
+    "seoDescription": "Fischer",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "runtec",
+    "id": "0568f9c8-ad77-449b-86bb-b59fd225e68a",
+    "description": null,
+    "seoTitle": "RUNTEC",
+    "seoDescription": "RUNTEC",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "p-i-t",
+    "id": "737fbed5-c7f8-4861-8177-64591a84a0bd",
+    "description": null,
+    "seoTitle": "P.I.T.",
+    "seoDescription": "P.I.T.",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "la-and-te-beaute",
+    "id": "648ee89a-a29b-439e-a846-ceee8b3692a2",
+    "description": null,
+    "seoTitle": "La and Te beaute",
+    "seoDescription": "La and Te beaute",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "patron",
+    "id": "3c9ac275-f61f-481a-b97c-80fade25ca51",
+    "description": null,
+    "seoTitle": "PATRON",
+    "seoDescription": "PATRON",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "dikom",
+    "id": "2fb6dac0-2a29-4cc7-bd2f-c20e763991e6",
+    "description": null,
+    "seoTitle": "ДиКом",
+    "seoDescription": "ДиКом",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "jeta-pro",
+    "id": "5ef4ffa5-e50c-4051-9766-a3e23e2e5d17",
+    "description": null,
+    "seoTitle": "JETA PRO",
+    "seoDescription": "JETA PRO",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "scheppach",
+    "id": "7c30e0a2-52fc-49be-9bed-688651fe12f7",
+    "description": null,
+    "seoTitle": "Scheppach",
+    "seoDescription": "Scheppach",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "econoce",
+    "id": "d9ab8e72-cfba-4ded-b45e-b3864b4ec5a1",
+    "description": null,
+    "seoTitle": "ECONOCE",
+    "seoDescription": "ECONOCE",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "yataforce",
+    "id": "a72a59bd-c5a9-45e0-beb8-27d534182212",
+    "description": null,
+    "seoTitle": "YATAFORCE",
+    "seoDescription": "YATAFORCE",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "bull",
+    "id": "8372b9eb-f31a-43a4-b4a6-6f7d900175ec",
+    "description": null,
+    "seoTitle": "BULL",
+    "seoDescription": "BULL",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "spin",
+    "id": "70a7797a-4455-47fb-b0e6-4455367492a0",
+    "description": null,
+    "seoTitle": "Spin",
+    "seoDescription": "Spin",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "walcom",
+    "id": "d3434b14-2235-4e2c-9b3c-5b8348781798",
+    "description": null,
+    "seoTitle": "WALCOM",
+    "seoDescription": "WALCOM",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "gte",
+    "id": "15eaa54f-bfad-4179-848c-d6f74249f50f",
+    "description": null,
+    "seoTitle": "GTE",
+    "seoDescription": "GTE",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "baum-auto",
+    "id": "03a80ca3-21cc-4240-81e7-42ca9a12e34c",
+    "description": null,
+    "seoTitle": "Baum Auto",
+    "seoDescription": "Baum Auto",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "rupes",
+    "id": "58f62c66-c2de-4165-8e73-a122b3be16d8",
+    "description": null,
+    "seoTitle": "RUPES",
+    "seoDescription": "RUPES",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "pro-startul",
+    "id": "34ef5a15-287f-48bc-b44c-c19c9f2cd823",
+    "description": null,
+    "seoTitle": "PRO STARTUL",
+    "seoDescription": "PRO STARTUL",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "gav",
+    "id": "5010fba6-b85b-4888-9bfd-4e82590b1d36",
+    "description": null,
+    "seoTitle": "GAV",
+    "seoDescription": "GAV",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "petropump",
+    "id": "d56b6cec-caac-4dfc-9a43-a725a74b3464",
+    "description": null,
+    "seoTitle": "Petropump",
+    "seoDescription": "Petropump",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "solaris",
+    "id": "6cd98971-91a4-433b-9426-65d9fc86633c",
+    "description": null,
+    "seoTitle": "SOLARIS",
+    "seoDescription": "SOLARIS",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "isma",
+    "id": "e5285c17-e7ab-4ba2-af11-0847a8a32908",
+    "description": null,
+    "seoTitle": "ISMA",
+    "seoDescription": "ISMA",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "kingtul",
+    "id": "b6d09518-9243-4b07-8b02-078b3603c8ab",
+    "description": null,
+    "seoTitle": "KINGTUL",
+    "seoDescription": "KINGTUL",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "rockforce-light",
+    "id": "93e04eab-9b7c-45e1-bf40-f5fc1a18743b",
+    "description": null,
+    "seoTitle": "RockFORCE LIGHT",
+    "seoDescription": "RockFORCE LIGHT",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "sandwox",
+    "id": "19abdcb1-fba2-40ba-bc5c-7597768c3cc9",
+    "description": null,
+    "seoTitle": "SANDWOX",
+    "seoDescription": "SANDWOX",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "gresson",
+    "id": "bbb36fe4-5f54-4830-8316-34427adbc1ef",
+    "description": null,
+    "seoTitle": "Gresson",
+    "seoDescription": "Gresson",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "hyvst",
+    "id": "7b22d0d3-a40e-45b6-b746-d2e4950c93d6",
+    "description": null,
+    "seoTitle": "HYVST",
+    "seoDescription": "HYVST",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "ferrum",
+    "id": "323d3e2d-941f-458b-9e84-92271587ed8d",
+    "description": null,
+    "seoTitle": "FERRUM",
+    "seoDescription": "FERRUM",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "piusi",
+    "id": "746afd5b-cc1f-4cfe-9d36-1d6685f9e263",
+    "description": null,
+    "seoTitle": "PIUSI",
+    "seoDescription": "PIUSI",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "atis",
+    "id": "c10858da-8217-47b3-a6bc-56727c8f319d",
+    "description": null,
+    "seoTitle": "Atis",
+    "seoDescription": "Atis",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "remeza",
+    "id": "fa0816fd-a044-4800-b950-81c59f51801f",
+    "description": null,
+    "seoTitle": "Remeza",
+    "seoDescription": "Remeza",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "chicago-pneumatic",
+    "id": "ccf67a67-f45e-46ab-bea6-637b3965b076",
+    "description": null,
+    "seoTitle": "Chicago Pneumatic",
+    "seoDescription": "Chicago Pneumatic",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "russkii-master",
+    "id": "26825816-fa1e-42e3-b3ce-94e0d5128e26",
+    "description": null,
+    "seoTitle": "Русский Мастер",
+    "seoDescription": "Русский Мастер",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "rexant",
+    "id": "904a88cf-c37d-45cd-bb4f-8f7f41ec8976",
+    "description": null,
+    "seoTitle": "REXANT",
+    "seoDescription": "REXANT",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "icartool",
+    "id": "049dbf47-a254-4508-9507-aef098d2fdb0",
+    "description": null,
+    "seoTitle": "iCartool",
+    "seoDescription": "iCartool",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "mig",
+    "id": "0b5fb435-9bb7-455c-892b-bed06bce69fa",
+    "description": null,
+    "seoTitle": "Миг",
+    "seoDescription": "Миг",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "everforce",
+    "id": "9cd5461b-f0d6-4798-b8ac-8532a3982a38",
+    "description": null,
+    "seoTitle": "EVERFORCE",
+    "seoDescription": "EVERFORCE",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "iloforce",
+    "id": "2649b23b-d671-4bfc-bcc3-0145395e7a56",
+    "description": null,
+    "seoTitle": "ILOforce",
+    "seoDescription": "ILOforce",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "abro",
+    "id": "15fdae8d-dfd7-48f6-bb07-e80785abe531",
+    "description": null,
+    "seoTitle": "ABRO",
+    "seoDescription": "ABRO",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "stankoimport",
+    "id": "efb0f518-d7ec-4bae-90bb-be251d2fd626",
+    "description": null,
+    "seoTitle": "СТАНКОИМПОРТ",
+    "seoDescription": "СТАНКОИМПОРТ",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "a-five",
+    "id": "30650235-c271-4e90-86f9-55661d7f1f5f",
+    "description": null,
+    "seoTitle": "a-five",
+    "seoDescription": "a-five",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "sumake",
+    "id": "eb75d9ca-c5e8-4bd2-8b0f-085acc41db18",
+    "description": null,
+    "seoTitle": "Sumake",
+    "seoDescription": "Sumake",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "redius",
+    "id": "6dbb3724-db35-4df6-9f54-2171a641522a",
+    "description": null,
+    "seoTitle": "РЕДИУС",
+    "seoDescription": "РЕДИУС",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "samoa",
+    "id": "7be7e896-2af8-48c2-aebf-b966ccd19962",
+    "description": null,
+    "seoTitle": "SAMOA",
+    "seoDescription": "SAMOA",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "leiden-electric",
+    "id": "67eba573-1261-4bf6-998c-080b47673682",
+    "description": null,
+    "seoTitle": "LEIDEN ELECTRIC",
+    "seoDescription": "LEIDEN ELECTRIC",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "uzk",
+    "id": "94cf1d1d-6440-4126-a7c0-45ffe092ae5c",
+    "description": null,
+    "seoTitle": "УЗК",
+    "seoDescription": "УЗК",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "schtaer",
+    "id": "743ae8ae-bb06-4469-8edd-96254cf6842b",
+    "description": null,
+    "seoTitle": "SCHTAER",
+    "seoDescription": "SCHTAER",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "lugaabrasiv",
+    "id": "52f26074-9868-46b1-8956-38c3024fa752",
+    "description": null,
+    "seoTitle": "LUGAABRASIV",
+    "seoDescription": "LUGAABRASIV",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "cvetlit",
+    "id": "79e6fbb7-f942-416e-b398-0e0c0ba5fcf0",
+    "description": null,
+    "seoTitle": "Цветлит",
+    "seoDescription": "Цветлит",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "normann",
+    "id": "53d7b00b-9560-4ae4-900a-f0ff74fd6a53",
+    "description": null,
+    "seoTitle": "NORMANN",
+    "seoDescription": "NORMANN",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "ac-hydraulic",
+    "id": "5ec61bd0-db5a-489c-9b44-8496c10206dc",
+    "description": null,
+    "seoTitle": "AC Hydraulic",
+    "seoDescription": "AC Hydraulic",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "tdm",
+    "id": "9e3dcf20-b188-4e7a-b0e0-aeeef7653a3e",
+    "description": null,
+    "seoTitle": "TDM",
+    "seoDescription": "TDM",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "jeta-safety",
+    "id": "5c05f95d-f62e-49bf-8e89-70f8b9698706",
+    "description": null,
+    "seoTitle": "JETA SAFETY",
+    "seoDescription": "JETA SAFETY",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "teh",
+    "id": "a24e900c-e7a0-4938-9c6e-61737462597a",
+    "description": null,
+    "seoTitle": "TEH",
+    "seoDescription": "TEH",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "jazzway",
+    "id": "4c1338cc-5dd8-4e51-a8ed-9a089c3e1361",
+    "description": null,
+    "seoTitle": "JAZZWAY",
+    "seoDescription": "JAZZWAY",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "ld",
+    "id": "9b580777-4f9e-44d3-8de0-b786ad75caf2",
+    "description": null,
+    "seoTitle": "LD",
+    "seoDescription": "LD",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "devilbiss",
+    "id": "a179608a-7ed7-4795-ad0b-33b3dabf087b",
+    "description": null,
+    "seoTitle": "Devilbiss",
+    "seoDescription": "Devilbiss",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "pony-jorgensen",
+    "id": "ec92abe8-85f2-48dd-906b-815eb8f3fd53",
+    "description": null,
+    "seoTitle": "Pony Jorgensen",
+    "seoDescription": "Pony Jorgensen",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "dewalt",
+    "id": "847bca01-062d-40c1-a941-3f0b2d6f74e3",
+    "description": null,
+    "seoTitle": "DeWalt",
+    "seoDescription": "DeWalt",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "idea",
+    "id": "638fe967-2f62-4b19-b92c-be272280cec7",
+    "description": null,
+    "seoTitle": "IDEA",
+    "seoDescription": "IDEA",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "arizone",
+    "id": "a4024b99-a16e-455c-9bbf-18e9dd83dcaf",
+    "description": null,
+    "seoTitle": "ARIZONE",
+    "seoDescription": "ARIZONE",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "kingtul-profi",
+    "id": "aebbb448-a796-4e9b-b579-7c49bdd78afc",
+    "description": null,
+    "seoTitle": "KINGTUL profi",
+    "seoDescription": "KINGTUL profi",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "tip-top",
+    "id": "2afa3d44-b4e6-48c5-a4d7-f96bfc2796bf",
+    "description": null,
+    "seoTitle": "Tip-Top",
+    "seoDescription": "Tip-Top",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "garage",
+    "id": "87f9267d-d1be-4ba7-8317-68aafa5d223c",
+    "description": null,
+    "seoTitle": "GARAGE",
+    "seoDescription": "GARAGE",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "autel",
+    "id": "53d4eff4-a0ec-4f07-ad94-5611485b00f8",
+    "description": null,
+    "seoTitle": "Autel",
+    "seoDescription": "Autel",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "sigmatool",
+    "id": "22ee0303-33e3-4d1f-8091-49d3a8b954c7",
+    "description": null,
+    "seoTitle": "SIGMATOOL",
+    "seoDescription": "SIGMATOOL",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "megatools",
+    "id": "3fe55dc9-1d06-44f1-9020-0c35499eb2b1",
+    "description": null,
+    "seoTitle": "MEGATOOLS",
+    "seoDescription": "MEGATOOLS",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "force",
+    "id": "065c3bce-9ec1-4d45-98be-b09be0e380d7",
+    "description": null,
+    "seoTitle": "Force",
+    "seoDescription": "Force",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "cvik",
+    "id": "1df563dc-da90-4169-b809-7ede874674ee",
+    "description": null,
+    "seoTitle": "ЦВIК",
+    "seoDescription": "ЦВIК",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "abraforce",
+    "id": "b8b2bfa7-ba67-4cb3-96c3-76c3881d51ea",
+    "description": null,
+    "seoTitle": "ABRAforce",
+    "seoDescription": "ABRAforce",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "k2",
+    "id": "2394c048-5cbd-4ca9-a2c1-5a729df04854",
+    "description": null,
+    "seoTitle": "K2",
+    "seoDescription": "K2",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "dgm",
+    "id": "716b40fc-c0d2-48e9-b2b6-efa8447180c5",
+    "description": null,
+    "seoTitle": "DGM",
+    "seoDescription": "DGM",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "complex",
+    "id": "df7e0531-3f43-4e2f-8861-cf8bdbb6690f",
+    "description": null,
+    "seoTitle": "COMPLEX",
+    "seoDescription": "COMPLEX",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "alcaplast",
+    "id": "8669f526-be8b-48ac-9270-5834017d97d4",
+    "description": null,
+    "seoTitle": "Alcaplast",
+    "seoDescription": "Alcaplast",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "kingtool",
+    "id": "3dc7b35c-31fa-49e6-b476-a609e2c69800",
+    "description": null,
+    "seoTitle": "Kingtool",
+    "seoDescription": "Kingtool",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "somz",
+    "id": "4744f78e-c4d8-4211-a1a0-ad5739e37735",
+    "description": null,
+    "seoTitle": "СОМЗ",
+    "seoDescription": "СОМЗ",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "fill-inn",
+    "id": "cf62c167-eb41-472c-94fe-5158db00031b",
+    "description": null,
+    "seoTitle": "FILL INN",
+    "seoDescription": "FILL INN",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "quickline",
+    "id": "25782ce7-2c15-4805-9310-af9469664748",
+    "description": null,
+    "seoTitle": "QUICKLINE",
+    "seoDescription": "QUICKLINE",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "bannye-shtuchki",
+    "id": "4e9b6f0b-20b8-4b6f-836a-a344b4fffc50",
+    "description": null,
+    "seoTitle": "БАННЫЕ ШТУЧКИ",
+    "seoDescription": "БАННЫЕ ШТУЧКИ",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "forsline",
+    "id": "1f16ee3b-cc02-412f-82c3-54e915a28ffd",
+    "description": null,
+    "seoTitle": "ForsLine",
+    "seoDescription": "ForsLine",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "krino",
+    "id": "a4356b84-2951-4ac5-87fe-6ca68c9664a6",
+    "description": null,
+    "seoTitle": "Krino",
+    "seoDescription": "Krino",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "la-and-te-kit",
+    "id": "8707be32-22dc-4dfa-9b87-903b3af6603d",
+    "description": null,
+    "seoTitle": "La and Te Kit",
+    "seoDescription": "La and Te Kit",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "smart-open",
+    "id": "cc080a24-c425-4c1b-892b-f26486f69c33",
+    "description": null,
+    "seoTitle": "Smart Open",
+    "seoDescription": "Smart Open",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "markal",
+    "id": "0fa4cc5c-120f-46b9-80a7-6cc155bc3d64",
+    "description": null,
+    "seoTitle": "MARKAL",
+    "seoDescription": "MARKAL",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "oda-servis",
+    "id": "e1022a4d-0d56-4a51-b0a4-f4a1c41a8dad",
+    "description": null,
+    "seoTitle": "ОДА Сервис",
+    "seoDescription": "ОДА Сервис",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "a-p",
+    "id": "26df9ed5-52ae-46c9-9c47-2943685200ed",
+    "description": null,
+    "seoTitle": "A&P",
+    "seoDescription": "A&P",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "pomoshchnik",
+    "id": "35f0e89c-e6e0-464e-9e2e-d9d797351fb9",
+    "description": null,
+    "seoTitle": "Помощник",
+    "seoDescription": "Помощник",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "trommelberg",
+    "id": "384d018a-63e7-46a4-821c-09e5b40cacfe",
+    "description": null,
+    "seoTitle": "Trommelberg",
+    "seoDescription": "Trommelberg",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "drina",
+    "id": "66319855-eba7-4b0d-a53c-0c6d71a14bbe",
+    "description": null,
+    "seoTitle": "DRINA",
+    "seoDescription": "DRINA",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "storm",
+    "id": "21ee6174-d15f-454b-9a19-e82b40572e4a",
+    "description": null,
+    "seoTitle": "Storm",
+    "seoDescription": "Storm",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "forsland",
+    "id": "a9a3b662-61e1-4664-b6da-0fff239eb377",
+    "description": null,
+    "seoTitle": "Forsland",
+    "seoDescription": "Forsland",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "disen",
+    "id": "fa7c593a-3d96-4ff3-9108-9662591c5b3f",
+    "description": null,
+    "seoTitle": "DISEN",
+    "seoDescription": "DISEN",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "norgau",
+    "id": "42dbc513-4d50-49d6-8073-8aefb0d881a7",
+    "description": null,
+    "seoTitle": "NORGAU",
+    "seoDescription": "NORGAU",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "thinkcar",
+    "id": "136b9285-b801-471f-8699-c6b5d8191d35",
+    "description": null,
+    "seoTitle": "THINKCAR",
+    "seoDescription": "THINKCAR",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "city-up",
+    "id": "e5b49091-5ced-499a-8c58-23eb18e9a37e",
+    "description": null,
+    "seoTitle": "CITY UP",
+    "seoDescription": "CITY UP",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "norton",
+    "id": "f5ca213b-d731-467f-9c36-d284be04ec87",
+    "description": null,
+    "seoTitle": "NORTON",
+    "seoDescription": "NORTON",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "tehno-vektor",
+    "id": "129cc99c-8668-4778-89c1-79ef32382bd1",
+    "description": null,
+    "seoTitle": "Техно Вектор",
+    "seoDescription": "Техно Вектор",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "praktik",
+    "id": "e59ff1e3-ec1f-42e9-9343-eda0bb2a05ea",
+    "description": null,
+    "seoTitle": "Практик",
+    "seoDescription": "Практик",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "trio-diamond",
+    "id": "4c7cc59d-1515-47b4-83ba-244bd67b9598",
+    "description": null,
+    "seoTitle": "Trio-Diamond",
+    "seoDescription": "Trio-Diamond",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "wagner",
+    "id": "be7bd108-2132-4510-8314-1977a2e18376",
+    "description": null,
+    "seoTitle": "Wagner",
+    "seoDescription": "Wagner",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "avtoramka",
+    "id": "4c7c2542-2102-4ba1-8416-05d5e351737a",
+    "description": null,
+    "seoTitle": "Авторамка",
+    "seoDescription": "Авторамка",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "horex",
+    "id": "5336fbd6-50ff-42dc-831b-2e44ebbfd82d",
+    "description": null,
+    "seoTitle": "Horex",
+    "seoDescription": "Horex",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "bareon",
+    "id": "2dc2e3b3-a388-4d06-b5ae-ea9de08bb6c7",
+    "description": null,
+    "seoTitle": "BAREON",
+    "seoDescription": "BAREON",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "jsb",
+    "id": "207e75fc-d3eb-4701-89f8-038e9155b8fb",
+    "description": null,
+    "seoTitle": "JSB",
+    "seoDescription": "JSB",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "ravaglioli",
+    "id": "9ab84245-5f89-4c45-9820-a0394e7924c0",
+    "description": null,
+    "seoTitle": "Ravaglioli",
+    "seoDescription": "Ravaglioli",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "rotake",
+    "id": "62e0fe78-9187-41fe-bbe5-7b6ca0163e12",
+    "description": null,
+    "seoTitle": "Rotake",
+    "seoDescription": "Rotake",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "sola",
+    "id": "9f6834d5-8872-4cdc-a3f6-31405f023837",
+    "description": null,
+    "seoTitle": "SOLA",
+    "seoDescription": "SOLA",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "forsage-light",
+    "id": "f8000707-af11-4a99-99b7-3e44ec55968d",
+    "description": null,
+    "seoTitle": "Forsage LIGHT",
+    "seoDescription": "Forsage LIGHT",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "maxpiler",
+    "id": "a80a816a-47c3-46f2-8209-757f1b001258",
+    "description": null,
+    "seoTitle": "MaxPiler",
+    "seoDescription": "MaxPiler",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "menzerna",
+    "id": "71ce0d78-b43e-4cf5-87d5-91677523fdc0",
+    "description": null,
+    "seoTitle": "MENZERNA",
+    "seoDescription": "MENZERNA",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "arsenal",
+    "id": "10e44aaa-eff0-44b2-a146-28441b6691cd",
+    "description": null,
+    "seoTitle": "Арсенал",
+    "seoDescription": "Арсенал",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "inral",
+    "id": "a3e2f655-1f97-4952-9fc0-d8729b7d59d4",
+    "description": null,
+    "seoTitle": "INRAL",
+    "seoDescription": "INRAL",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "siver",
+    "id": "93418a4e-02bb-4b7f-a479-60bd32698755",
+    "description": null,
+    "seoTitle": "Siver",
+    "seoDescription": "Siver",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "kingtul-kraft",
+    "id": "b8c097c5-bfcd-4ddf-b6bf-9a0e6a3d341f",
+    "description": null,
+    "seoTitle": "KingTul kraft",
+    "seoDescription": "KingTul kraft",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "pomagier",
+    "id": "f056a378-af45-42ce-8454-1493b3eafe07",
+    "description": null,
+    "seoTitle": "POMAGIER",
+    "seoDescription": "POMAGIER",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "vekta",
+    "id": "30149cbc-853f-4fc6-8e14-4be50d2a7c64",
+    "description": null,
+    "seoTitle": "Векта",
+    "seoDescription": "Векта",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "nika",
+    "id": "ede229ea-9b9a-4f59-87d3-19bd7d025967",
+    "description": null,
+    "seoTitle": "NIKA",
+    "seoDescription": "NIKA",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "mez-arkus",
+    "id": "125d198e-f264-4d60-9fdf-d8ce6b5d8bc3",
+    "description": null,
+    "seoTitle": "МЭЗ/Аркус",
+    "seoDescription": "МЭЗ/Аркус",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "novaya-vysota",
+    "id": "bd183c88-baa6-47bb-8fa3-c0d0ee885fa0",
+    "description": null,
+    "seoTitle": "Новая Высота",
+    "seoDescription": "Новая Высота",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "vrmz",
+    "id": "32274f1d-3896-452e-b570-5f87a567ec1e",
+    "description": null,
+    "seoTitle": "ВРМЗ",
+    "seoDescription": "ВРМЗ",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "aurora",
+    "id": "7cee5e28-6f21-4cf0-9ff8-9335abc1b273",
+    "description": null,
+    "seoTitle": "AURORA",
+    "seoDescription": "AURORA",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "el15",
+    "id": "810d030f-736f-4cfe-a6d2-6bb5a77d6201",
+    "description": null,
+    "seoTitle": "EL15",
+    "seoDescription": "EL15",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "king-s",
+    "id": "0e1eabe7-4486-4f35-a959-27ab7e97d193",
+    "description": null,
+    "seoTitle": "KING S",
+    "seoDescription": "KING S",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "romashka",
+    "id": "396e6c8a-a0e6-4887-80f6-8158ebc4ac8f",
+    "description": null,
+    "seoTitle": "РОМАШКА",
+    "seoDescription": "РОМАШКА",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "asilak",
+    "id": "b095e70c-3816-4996-8190-16303424d639",
+    "description": null,
+    "seoTitle": "ASILAK",
+    "seoDescription": "ASILAK",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "forsandtune",
+    "id": "f989a07b-787f-4443-bf95-54c354e94ba4",
+    "description": null,
+    "seoTitle": "FORSandTUNE",
+    "seoDescription": "FORSandTUNE",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "rubin-7",
+    "id": "b99ab997-3606-4057-947c-494645104c20",
+    "description": null,
+    "seoTitle": "Рубин-7",
+    "seoDescription": "Рубин-7",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "tehrim",
+    "id": "bc75d1ac-9eb6-421a-866a-ec9bdc2f361b",
+    "description": null,
+    "seoTitle": "ТЕХРИМ",
+    "seoDescription": "ТЕХРИМ",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "boomer",
+    "id": "5ae2d74f-675a-4a78-bfd8-9a002cdc7b7b",
+    "description": null,
+    "seoTitle": "BOOMER",
+    "seoDescription": "BOOMER",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "instrumagro",
+    "id": "563b02ff-51d8-40e9-aed5-52229603eea9",
+    "description": null,
+    "seoTitle": "ИнструмАгро",
+    "seoDescription": "ИнструмАгро",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "inkoer",
+    "id": "132e1186-8b82-46f1-b935-ca077f90e27c",
+    "description": null,
+    "seoTitle": "ИнкоЭр",
+    "seoDescription": "ИнкоЭр",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "prost",
+    "id": "4736a418-8e0e-4fb4-af2a-344c5fe8d8f0",
+    "description": null,
+    "seoTitle": "ПРОСТ",
+    "seoDescription": "ПРОСТ",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "hofmann",
+    "id": "c6eee298-b8c8-4b26-b19d-f55234747c50",
+    "description": null,
+    "seoTitle": "Hofmann",
+    "seoDescription": "Hofmann",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "emiliana-serbatoi",
+    "id": "9f0e8562-2a09-4b4d-bcb8-5708a6e1114a",
+    "description": null,
+    "seoTitle": "Emiliana Serbatoi",
+    "seoDescription": "Emiliana Serbatoi",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "technicom",
+    "id": "4585ec5c-1481-4886-84c3-8f155fa25cac",
+    "description": null,
+    "seoTitle": "TECHNICOM",
+    "seoDescription": "TECHNICOM",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "agrosetka-yug",
+    "id": "305285f7-3cc9-457a-b67e-9869c7c5d3b8",
+    "description": null,
+    "seoTitle": "АГРОСЕТКА-ЮГ",
+    "seoDescription": "АГРОСЕТКА-ЮГ",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "belroskabel",
+    "id": "5f869138-aa04-4fc5-9bc5-b818a8891f8d",
+    "description": null,
+    "seoTitle": "БелРосКабель",
+    "seoDescription": "БелРосКабель",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "scangrip",
+    "id": "7df7e153-46c2-4528-81c3-04a00f0c2fb1",
+    "description": null,
+    "seoTitle": "SCANGRIP",
+    "seoDescription": "SCANGRIP",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "solide",
+    "id": "057a42d1-bbfd-4215-b5ba-6219a17da609",
+    "description": null,
+    "seoTitle": "SOLIDE",
+    "seoDescription": "SOLIDE",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "maston",
+    "id": "310e1610-5364-4ad0-a4b2-dc5f88d9a6b6",
+    "description": null,
+    "seoTitle": "MASTON",
+    "seoDescription": "MASTON",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "bio-world",
+    "id": "c644e388-e0fb-4d04-bbb1-5bac7e2e52b3",
+    "description": null,
+    "seoTitle": "Bio World",
+    "seoDescription": "Bio World",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "werther",
+    "id": "67446855-907c-4a8c-9b6d-c49f191f9b38",
+    "description": null,
+    "seoTitle": "Werther",
+    "seoDescription": "Werther",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "zeus",
+    "id": "2c270bdc-ef25-446d-a6ef-c13ac5f5768b",
+    "description": null,
+    "seoTitle": "ZEUS",
+    "seoDescription": "ZEUS",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "sibek",
+    "id": "68bf3768-8ad5-4692-9390-2f89e32b229f",
+    "description": null,
+    "seoTitle": "Сибек",
+    "seoDescription": "Сибек",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "anest-iwata",
+    "id": "8cb43381-67d3-42b0-965c-6ae8ec26a9ab",
+    "description": null,
+    "seoTitle": "Anest Iwata",
+    "seoDescription": "Anest Iwata",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "graco",
+    "id": "c6d719ee-0b76-4e25-a737-f3ec4e6868ba",
+    "description": null,
+    "seoTitle": "Graco",
+    "seoDescription": "Graco",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "energoflex",
+    "id": "5c9f4b23-08cb-4995-90eb-9488ee4a15c6",
+    "description": null,
+    "seoTitle": "ENERGOFLEX",
+    "seoDescription": "ENERGOFLEX",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "motornye-tehnologii",
+    "id": "e86f043c-c64c-41da-be0d-9cfac667c8a3",
+    "description": null,
+    "seoTitle": "Моторные технологии",
+    "seoDescription": "Моторные технологии",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "specx",
+    "id": "c2fe91f8-fcb2-491a-95ea-3796a16db936",
+    "description": null,
+    "seoTitle": "SpecX",
+    "seoDescription": "SpecX",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "samurai",
+    "id": "1330ec3b-feac-457e-a22f-1c2ab906d11d",
+    "description": null,
+    "seoTitle": "Samurai",
+    "seoDescription": "Samurai",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "hammer",
+    "id": "70b8e1d7-5ff9-4d1f-9bc9-2aac757b2b65",
+    "description": null,
+    "seoTitle": "Hammer",
+    "seoDescription": "Hammer",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "wester",
+    "id": "aa00015e-f399-4c47-b14a-ad9782e38fc5",
+    "description": null,
+    "seoTitle": "Wester",
+    "seoDescription": "Wester",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "nanoprotech",
+    "id": "72ffe013-336f-48a9-a16f-d3f1568bff2f",
+    "description": null,
+    "seoTitle": "NANOPROTECH",
+    "seoDescription": "NANOPROTECH",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "fiolent",
+    "id": "02d7491f-a74c-4718-a790-6ccce058e394",
+    "description": null,
+    "seoTitle": "ФИОЛЕНТ",
+    "seoDescription": "ФИОЛЕНТ",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "stab",
+    "id": "4e5bf376-2333-4c8a-a4f3-d011fe7963d0",
+    "description": null,
+    "seoTitle": "Stab",
+    "seoDescription": "Stab",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "dr-reifen",
+    "id": "1c06e002-3a03-4bb5-ac18-bb5b68ad92e8",
+    "description": null,
+    "seoTitle": "Dr. Reifen",
+    "seoDescription": "Dr. Reifen",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "launch",
+    "id": "cc1e83cf-8a00-4927-a54a-93001faebf7e",
+    "description": null,
+    "seoTitle": "Launch",
+    "seoDescription": "Launch",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "bivol",
+    "id": "04f7d72e-28c4-45d2-81b1-76f8288aec04",
+    "description": null,
+    "seoTitle": "Bivol",
+    "seoDescription": "Bivol",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "oil-right",
+    "id": "7b862932-e273-4d86-ab75-74028da6cbe1",
+    "description": null,
+    "seoTitle": "Oil Right",
+    "seoDescription": "Oil Right",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "ostrov-komforta",
+    "id": "e044e1a8-20a4-4c6f-9156-b5b4e25970f6",
+    "description": null,
+    "seoTitle": "ОСТРОВ КОМФОРТА",
+    "seoDescription": "ОСТРОВ КОМФОРТА",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "sitomo",
+    "id": "8798ca21-cc8a-4764-90d5-19b0825e60b4",
+    "description": null,
+    "seoTitle": "Ситомо",
+    "seoDescription": "Ситомо",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "helvi",
+    "id": "afd2d3a7-ad33-4263-9d9d-7e5536facab4",
+    "description": null,
+    "seoTitle": "HELVI",
+    "seoDescription": "HELVI",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "hdc-equipment",
+    "id": "60ae496a-484e-45d0-9afd-37f2ec5d7b19",
+    "description": null,
+    "seoTitle": "HDC Equipment",
+    "seoDescription": "HDC Equipment",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "forcekraft-light",
+    "id": "a99e7906-e5fa-4d67-a610-4718f03a2037",
+    "description": null,
+    "seoTitle": "Forcekraft LIGHT",
+    "seoDescription": "Forcekraft LIGHT",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "apac",
+    "id": "0f614a63-cb48-4bd5-9dba-29403e0ec2ff",
+    "description": null,
+    "seoTitle": "Apac",
+    "seoDescription": "Apac",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "sagola",
+    "id": "b3679f95-dff1-4d76-86ac-92ec2ab529ae",
+    "description": null,
+    "seoTitle": "Sagola",
+    "seoDescription": "Sagola",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "hanskonner",
+    "id": "4b4b406d-834e-4e7b-9d77-32e642a1b409",
+    "description": null,
+    "seoTitle": "Hanskonner",
+    "seoDescription": "Hanskonner",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "cutop",
+    "id": "bd2f0b7c-c558-4fc1-b6fa-d6da330aa0ad",
+    "description": null,
+    "seoTitle": "Cutop",
+    "seoDescription": "Cutop",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "mamedforce",
+    "id": "5e8d29b3-c5f2-4a7a-b6bf-0c6ea86a15cb",
+    "description": null,
+    "seoTitle": "MAMEDFORCE",
+    "seoDescription": "MAMEDFORCE",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "vorteks",
+    "id": "dd993aff-30ec-4b6b-8825-e3feb78f4ac0",
+    "description": null,
+    "seoTitle": "ВОРТЕКС",
+    "seoDescription": "ВОРТЕКС",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "ecoteck",
+    "id": "038ef2d3-cde2-4a51-9555-a07f27616009",
+    "description": null,
+    "seoTitle": "ecoteck",
+    "seoDescription": "ecoteck",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "armada",
+    "id": "f7bb1a97-7108-4a29-a720-e5175ab7cdfc",
+    "description": null,
+    "seoTitle": "Armada",
+    "seoDescription": "Armada",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "help",
+    "id": "7150a9e5-a5d5-4c9c-9c07-b1b4457d3331",
+    "description": null,
+    "seoTitle": "HELP",
+    "seoDescription": "HELP",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "prof-teplo",
+    "id": "b83378cb-9e82-4e33-9f95-c99fecebde9a",
+    "description": null,
+    "seoTitle": "Проф Тепло",
+    "seoDescription": "Проф Тепло",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "grunbaum",
+    "id": "26735e01-55d1-4e0e-9229-02b6a4ea7c2d",
+    "description": null,
+    "seoTitle": "GrunBaum",
+    "seoDescription": "GrunBaum",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "tulamash",
+    "id": "b5152f63-2826-4ad9-a576-533cc0601386",
+    "description": null,
+    "seoTitle": "Туламаш",
+    "seoDescription": "Туламаш",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "azri",
+    "id": "cdd199bd-4b1c-4f06-bc83-5a6e9a1ea79a",
+    "description": null,
+    "seoTitle": "АЗРИ",
+    "seoDescription": "АЗРИ",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "binks",
+    "id": "e289a871-72ea-4103-812d-ef2ebb082709",
+    "description": null,
+    "seoTitle": "Binks",
+    "seoDescription": "Binks",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "kranz",
+    "id": "26e0a500-794a-45cb-82c9-1153e36b4fd4",
+    "description": null,
+    "seoTitle": "KRANZ",
+    "seoDescription": "KRANZ",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "u-seal",
+    "id": "9a907ace-f35c-40ef-b60a-4ed94a622f69",
+    "description": null,
+    "seoTitle": "U-SEAL",
+    "seoDescription": "U-SEAL",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "moje-auto",
+    "id": "26b5ce74-6bb0-4b7d-9422-0afd70cb51b3",
+    "description": null,
+    "seoTitle": "MOJE AUTO",
+    "seoDescription": "MOJE AUTO",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  },
+  {
+    "slug": "ajm",
+    "id": "dff172aa-63bd-4ba9-bb66-6a6fd5a6ccf6",
+    "description": null,
+    "seoTitle": "AJM",
+    "seoDescription": "AJM",
+    "country": null,
+    "logo": null,
+    "newLogo": null
+  }
+]

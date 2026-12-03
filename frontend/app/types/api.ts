@@ -101,6 +101,18 @@ export interface Brand {
   _count?: { products: number }
 }
 
+/** `/brands/showcase` — a home page brand tile (backend brand-showcase.ts). */
+export interface BrandShowcaseTile {
+  id: string
+  name: string
+  slug: string
+  logo: string | null
+  /** Published products in the core catalogue. */
+  count: number
+  /** The brand's biggest sections, biggest first. */
+  sections: Array<{ name: string, slug: string }>
+}
+
 /** `/admin/brands` — the editable row, SEO fields and all. */
 export interface AdminBrand extends Brand {
   slug: string

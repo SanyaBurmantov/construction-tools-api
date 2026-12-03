@@ -15,6 +15,10 @@ export const NON_CORE_ROOT_NAMES = [
   'Дача, отдых и развлечения',
   'Велотехника',
   'Автохимия и автокосметика',
+  // th-tool.by's car accessories: salon covers, tuning, body clips, car
+  // care (~6.6k). Its brands (KING, «Forsage клипса») led the home page's
+  // brand row until it was ranked by the core catalogue (2026-12-03).
+  'Аксессуары',
   'Неразобранные товары поставщиков',
 ];
 

@@ -21,7 +21,13 @@ const { data, status, error } = await useAsyncData<BrandCategoriesResponse>(
 if (error.value) {
   // «Не ответило» is not «нет такого бренда» — see the product page.
   if (isApiUnavailable(error.value)) throw apiUnavailableError(error.value)
-  throw createError({ statusCode: 404, statusMessage: 'Бренд не найден', fatal: true })
+  // A brand merged into another: its old address moves to the survivor.
+  const redirectTo = (error.value as { data?: { redirectTo?: unknown } }).data?.redirectTo
+  if (typeof redirectTo === 'string' && redirectTo) {
+    await navigateTo(`/brand/${redirectTo}`, { redirectCode: 301, replace: true })
+  } else {
+    throw createError({ statusCode: 404, statusMessage: 'Бренд не найден', fatal: true })
+  }
 }
 
 const brand = computed(() => data.value?.brand || null)
