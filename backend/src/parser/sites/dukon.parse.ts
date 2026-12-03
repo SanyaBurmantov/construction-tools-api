@@ -540,7 +540,47 @@ export function readJsonLdString(
   key: string,
 ): string | undefined {
   const value = record?.[key];
-  return typeof value === 'string' && value.trim() ? clean(value) : undefined;
+  return typeof value === 'string' && value.trim()
+    ? clean(decodeHtmlEntities(value))
+    : undefined;
+}
+
+const NAMED_ENTITIES: Record<string, string> = {
+  amp: '&',
+  quot: '"',
+  apos: "'",
+  lt: '<',
+  gt: '>',
+  nbsp: ' ',
+  laquo: '«',
+  raquo: '»',
+  ndash: '–',
+  mdash: '—',
+};
+
+/**
+ * Bitrix writes the JSON-LD strings HTML-escaped («Набор "СПЕЦИАЛИСТ 343"»
+ * arrives as `&quot;СПЕЦИАЛИСТ 343&quot;`), and the storefront showed the
+ * entity literally in the product's H1 (9 dukon products, 2026-12-03). A text
+ * node from cheerio is decoded already; JSON-LD is a script, so it is not.
+ * Unknown named entities are left as they are.
+ */
+export function decodeHtmlEntities(value: string): string {
+  return value.replace(
+    /&(#x[0-9a-f]+|#\d+|[a-z]+);/gi,
+    (whole, code: string) => {
+      if (code[0] === '#') {
+        const point =
+          code[1] === 'x' || code[1] === 'X'
+            ? Number.parseInt(code.slice(2), 16)
+            : Number.parseInt(code.slice(1), 10);
+        return Number.isFinite(point) && point > 0 && point <= 0x10ffff
+          ? String.fromCodePoint(point)
+          : whole;
+      }
+      return NAMED_ENTITIES[code.toLowerCase()] ?? whole;
+    },
+  );
 }
 
 export function isProductImageUrl(url: string) {

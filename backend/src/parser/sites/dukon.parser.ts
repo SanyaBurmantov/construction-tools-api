@@ -30,6 +30,7 @@ import {
   findSpecValue,
   parseImages,
   parseJsonLdProduct,
+  decodeHtmlEntities,
   parseDescription,
   parseDescriptionShort,
   parseSeoTitle,
@@ -391,7 +392,9 @@ export class DukonParserService extends SupplierQueueParser {
     const $ = cheerio.load(html);
     const jsonLd = parseJsonLdProduct($);
     const name = clean(
-      $('h1').first().text() || jsonLd?.name || parseMeta($, 'og:title'),
+      decodeHtmlEntities(
+        $('h1').first().text() || jsonLd?.name || parseMeta($, 'og:title'),
+      ),
     );
     if (!name) throw new Error('Product name was not parsed');
     if (!isProductPage($)) {
@@ -537,7 +540,9 @@ export class DukonParserService extends SupplierQueueParser {
     const $ = cheerio.load(html);
     const jsonLd = parseJsonLdProduct($);
     const name = clean(
-      $('h1').first().text() || jsonLd?.name || parseMeta($, 'og:title'),
+      decodeHtmlEntities(
+        $('h1').first().text() || jsonLd?.name || parseMeta($, 'og:title'),
+      ),
     );
     if (!name) throw new Error('Product name was not parsed');
     if (!isProductPage($)) {
