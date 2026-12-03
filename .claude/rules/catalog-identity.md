@@ -178,3 +178,10 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   answers it with `unavailable: true` and no price; the page shows «Нет в
   наличии», a request to the manager and the similar items. Still out of
   listings, search and the sitemap; admin-hidden/archived/draft still 404.
+  **Except a section the shop stopped selling** (footwear, 2026-12-03,
+  `categories/removed-sections.ts`): an off-sale card whose category chain
+  is a removed section answers `locationTo` and the page 301s to «Средства
+  индивидуальной защиты и спецодежда» (`/catalog` when that is hidden or
+  empty); the section's own category pages do the same
+  (`CATEGORY_REMOVED`). Recognised by the chain's names — the parsers'
+  pattern — not by slugs, so a re-slugged footwear branch is covered.

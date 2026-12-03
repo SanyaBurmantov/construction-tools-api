@@ -3,6 +3,11 @@ import {
   PRODUCT_PAGE_WHERE,
   productPageState,
 } from './product-page-visibility';
+import {
+  isRemovedSection,
+  removedSectionLocation,
+  removedSectionTarget,
+} from '../categories/removed-sections';
 import { nonCoreCategoryIds } from './core-catalog';
 import {
   articlePatterns,
@@ -318,6 +323,27 @@ export class ProductService {
         .sort((a, b) => b.getTime() - a.getTime())[0] ?? null;
     const pageState = found ? productPageState(found, lastSeen) : 'gone';
     const product = pageState === 'gone' ? null : found;
+
+    // Off sale in a section the shop stopped selling (footwear,
+    // categories/removed-sections.ts): a 301 to the section's replacement
+    // instead of «нет в наличии» for half a year.
+    if (found && pageState !== 'on-sale' && found.category) {
+      const ancestors = await this.categoryAncestors(found.categoryId);
+      if (
+        isRemovedSection([
+          ...ancestors.map((ancestor) => ancestor.name),
+          found.category.name,
+        ])
+      ) {
+        throw new NotFoundException({
+          message: 'Product removed',
+          code: 'PRODUCT_SECTION_REMOVED',
+          locationTo: removedSectionLocation(
+            await removedSectionTarget(this.prisma),
+          ),
+        });
+      }
+    }
 
     if (!product) {
       // The slug may belong to a product that was merged into another; tell the

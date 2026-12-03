@@ -11,7 +11,8 @@ test('old sections and their products go to our closest category', () => {
     '/catalog/rukavicy-kragi',
   )
   assert.equal(legacyRedirect('/siz/zaschita-ruk/rabochie-perchatki/'), '/catalog/sredstva-individualnoi-zashchity-i-specodezhda-perchatki')
-  assert.equal(legacyRedirect('/spetsobuv/zimnyaya-obuv/sapogi-dutie-muzhskie-001303'), '/catalog/sapogi-i-polusapogi-rabochie')
+  assert.equal(legacyRedirect('/spetsobuv/zimnyaya-obuv/sapogi-dutie-muzhskie-001303'), '/catalog/sredstva-individualnoi-zashchity-i-specodezhda')
+  assert.equal(legacyRedirect('/spetsobuv'), '/catalog/sredstva-individualnoi-zashchity-i-specodezhda')
   assert.equal(legacyRedirect('/spetsodezhda/letnya/rabochie-kostumy/kostjum-legion-045369'), '/catalog/kostyumy-rabochie')
   assert.equal(legacyRedirect('/spetsodezhda/medicinskaya-odezhda/'), '/catalog/specodezhda')
   assert.equal(legacyRedirect('/SPETSODEZHDA/'), '/catalog/specodezhda')

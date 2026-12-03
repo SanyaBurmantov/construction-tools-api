@@ -201,6 +201,8 @@ const queryParams = computed(() => cleanParams({
  */
 const categoryUnavailable = ref(false)
 let categoryFailure: unknown
+/** Where a removed section's address moved (backend removed-sections.ts). */
+let categoryMovedTo = ''
 
 // The four requests are independent — products are filtered by the slug in
 // the URL, not by the category answer — so they start together and the render
@@ -243,6 +245,11 @@ const [
           if (isApiUnavailable(error)) {
             categoryUnavailable.value = true
             categoryFailure = error
+            return null
+          }
+          const locationTo = (error as { data?: { locationTo?: unknown } }).data?.locationTo
+          if (typeof locationTo === 'string' && locationTo.startsWith('/catalog')) {
+            categoryMovedTo = locationTo
             return null
           }
           throw error
@@ -303,7 +310,10 @@ watch(catalogDataKey, () => {
 
 if (categoryUnavailable.value) throw apiUnavailableError(categoryFailure)
 
-if (props.categorySlug && !category.value) {
+// A section the shop stopped selling (footwear): 301 to its replacement.
+if (categoryMovedTo) {
+  await navigateTo(categoryMovedTo, { redirectCode: 301, replace: true })
+} else if (props.categorySlug && !category.value) {
   throw createError({ statusCode: 404, statusMessage: 'Категория не найдена', fatal: true })
 }
 

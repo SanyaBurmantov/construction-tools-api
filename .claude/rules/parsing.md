@@ -236,6 +236,17 @@ cards answered «Страница не найдена» (migration
 `20261105120000_import_every_category` brought them back). A filter is still
 a runtime setting per source in `/admin/parsing`; regexes are unit-tested in
 `th-tools-category-filter.spec.ts` — a typo there silently empties the catalogue.
+**Except footwear** (owner, 2026-12-03: «убрать полностью обувь с сайта»,
+work boots included): every source's default exclude is
+`FOOTWEAR_EXCLUDE_REGEX` — a breadcrumb *segment* «Обувь»/«Спецобувь», so
+shoe horns, shoe racks and brushes stay. New footwear is skipped at parse,
+what was imported is hidden by the nightly normalizer (no parse needed —
+th-tool.by does not reach prod), and the old addresses 301 to СИЗ
+(`categories/removed-sections.ts`, see `catalog-identity.md`). A filter
+saved in `/admin/parsing` **replaces** the default, footwear included —
+keep the pattern in it. A **blank env value counts as unset**
+(`envString`): `docker-compose.prod.yml` passes `${…_REGEX:-}`, and the
+empty string used to override the code default on prod.
 
 **dukon.by specifics.** Its sitemap is stale (286 URLs; brand Nordberg showed
 29 products against ~3k), so discovery is the catalog crawl: `/brands/` (141

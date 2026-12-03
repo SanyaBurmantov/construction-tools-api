@@ -1,7 +1,9 @@
 import { BadRequestException, Injectable, Logger } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service';
 import {
+  B2BIT_DEFAULT_EXCLUDE_REGEX,
   B2BIT_DEFAULT_INCLUDE_REGEX,
+  DUKON_DEFAULT_EXCLUDE_REGEX,
   TH_TOOLS_DEFAULT_EXCLUDE_REGEX,
   TOOLS_BY_DEFAULT_EXCLUDE_REGEX,
 } from './parser-defaults';
@@ -13,8 +15,11 @@ const DEFAULT_CATEGORY_FILTERS: Record<
 > = {
   'th-tools': { include: '', exclude: TH_TOOLS_DEFAULT_EXCLUDE_REGEX },
   'tools-by': { include: '', exclude: TOOLS_BY_DEFAULT_EXCLUDE_REGEX },
-  dukon: { include: '', exclude: '' },
-  b2bit: { include: B2BIT_DEFAULT_INCLUDE_REGEX, exclude: '' },
+  dukon: { include: '', exclude: DUKON_DEFAULT_EXCLUDE_REGEX },
+  b2bit: {
+    include: B2BIT_DEFAULT_INCLUDE_REGEX,
+    exclude: B2BIT_DEFAULT_EXCLUDE_REGEX,
+  },
 };
 
 /**
@@ -454,9 +459,16 @@ export class ParserSettingsService {
   }
 
   /** Empty env var is a real value ("no filter"); unset falls through. */
+  /**
+   * A blank variable counts as unset. `docker-compose.prod.yml` passes
+   * `*_CATEGORY_*_REGEX: ${…:-}` to the containers, so the empty string
+   * arrived on prod and, through `??`, replaced the code default — the
+   * footwear filter (2026-12-03) would never have reached production.
+   */
   private envString(name: string | undefined) {
     if (!name) return undefined;
-    return process.env[name];
+    const value = process.env[name];
+    return value?.trim() ? value : undefined;
   }
 
   private async readBoolean(key: string, fallback: boolean) {

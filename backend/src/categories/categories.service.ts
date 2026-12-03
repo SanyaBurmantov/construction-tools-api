@@ -2,6 +2,11 @@ import { CATEGORY_NO_IMAGE } from './category-image';
 import { Injectable, Logger, NotFoundException } from '@nestjs/common';
 
 import { PrismaService } from '../prisma/prisma.service';
+import {
+  isRemovedSection,
+  removedSectionLocation,
+  removedSectionTarget,
+} from './removed-sections';
 import { CategoryPage, CategoryTreeNode } from './types/category-tree.type';
 import { FALLBACK_CATEGORY_SLUG } from '../common/constants/catalog';
 import { Prisma } from '@prisma/client';
@@ -154,6 +159,23 @@ export class CategoriesService {
         slug: parent.slug,
       });
       parentId = parent.parentId;
+    }
+
+    // A section the shop stopped selling (footwear, removed-sections.ts):
+    // its address moves for good instead of showing an empty page.
+    if (
+      isRemovedSection([
+        ...ancestors.map((ancestor) => ancestor.name),
+        category.name,
+      ])
+    ) {
+      throw new NotFoundException({
+        message: 'Category removed',
+        code: 'CATEGORY_REMOVED',
+        locationTo: removedSectionLocation(
+          await removedSectionTarget(this.prisma),
+        ),
+      });
     }
 
     const children = this.pruneUnlistable(node?.children ?? []).map(

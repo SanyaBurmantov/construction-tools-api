@@ -46,9 +46,14 @@ if (error.value) {
 
   // A product merged into another answers 404 with the survivor's slug, so the
   // old URL keeps its links and search ranking instead of dying.
-  const detail = (error.value as { data?: { redirectTo?: string, searchTo?: string } }).data
+  const detail = (error.value as { data?: { redirectTo?: string, searchTo?: string, locationTo?: string } }).data
   const redirectTo = detail?.redirectTo
-  if (redirectTo) {
+  if (detail?.locationTo?.startsWith('/catalog')) {
+    // A section the shop stopped selling (footwear, backend
+    // categories/removed-sections.ts): its cards move to the section that
+    // replaces it, or to the catalogue.
+    await navigateTo(detail.locationTo, { redirectCode: 301, replace: true })
+  } else if (redirectTo) {
     await navigateTo(`/product/${redirectTo}`, { redirectCode: 301, replace: true })
   } else if (detail?.searchTo) {
     // An address naming a pack we do not carry, of an item we do in other
