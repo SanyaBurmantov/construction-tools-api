@@ -1,13 +1,23 @@
 ---
 name: random-card-normalize
-description: Normalize 100 random product cards on gost.by with Claude itself — rewrite descriptionShort, descriptionFull, seoTitle and seoDescription from the card's facts so the card reads easily and looks tidy (short paragraphs, a list of the key figures), with a searchable SEO title/description; check with the site's validators, write through the admin PATCH with a rollback, and flag every field as changed by AI («изменено ИИ»). Use when asked to "/random-card-normalize", «нормализуй 100 рандомных карточек», «причеши карточки», «сделай карточки красивыми и под SEO».
+description: Normalize 100 random product cards on gost.by with Claude itself — by default only in the categories we advertise (content/ads/advertised-categories.txt), in stock, worded on the ad keywords (content/ads/semantics-*.md) — rewrite descriptionShort, descriptionFull, seoTitle and seoDescription from the card's facts so the card reads easily and looks tidy (short paragraphs, a list of the key figures), with a searchable SEO title/description; check with the site's validators, write through the admin PATCH with a rollback, and flag every field as changed by AI («изменено ИИ»). Use when asked to "/random-card-normalize", «нормализуй 100 рандомных карточек», «причеши карточки», «сделай карточки красивыми и под SEO».
 ---
 
 # /random-card-normalize — 100 random cards: SEO, readability, looks
 
-Arguments (all optional): `N` (default **100**), a root category slug (first
-segment of `Category.pathKey`, empty = the whole catalogue), a seed (default:
-today's date — a rerun picks other cards).
+**Where: the categories we advertise** (owner, 2026-12-03 — the ad clicks
+land there, so those cards go first). The list is
+`content/ads/advertised-categories.txt` (`Category.pathKey` prefixes, one a
+line), the queries they are advertised on — `content/ads/semantics-*.md`
+(the newest). The owner sends a new semantics file when the ads change:
+save it next to the old one and update the list.
+
+Arguments (all optional): `N` (default **100**); scope — pathKey prefixes,
+comma-separated (default: the whole advertised list; one branch, e.g.
+`krepezh/nerzhaveyushchii-krepezh`, to work through it; `all` = the whole
+catalogue); a seed (default: today's date — a rerun picks other cards).
+Cards **in stock** only (`stockStatus = in_stock`): an ad visitor who lands
+on «нет в наличии» is lost anyway.
 
 This is the run of `/claude-edit-products` with a fixed goal: all **four**
 text fields, a layout for reading, and the AI flag. It uses that skill's
@@ -23,8 +33,10 @@ scratchpad.
 ## Run
 
 ```sh
-$SK/cep.sh export ${N:-100} "$ROOT" $(date +%F) $W/cards.json     # 1 read-only; also the rollback
-#   2  brief: $W/RULES.md = PRODUCT_BASE_RULES + the kind guides (backend/src/ai/ai-templates.ts) + «Card layout» below
+ROOT=${SCOPE:-$(paste -sd, content/ads/advertised-categories.txt)}       # SCOPE=all → ROOT=''
+$SK/cep.sh export ${N:-100} "$ROOT" $(date +%F) $W/cards.json in_stock   # 1 read-only; also the rollback
+#   2  brief: $W/RULES.md = PRODUCT_BASE_RULES + the kind guides (backend/src/ai/ai-templates.ts)
+#      + «Card layout» and «Ad keywords» below + each card's keyword group (by its categoryPath / type)
 #   3  one writer subagent → $W/out-1.json … out-5.json, [{id, descriptionShort, descriptionFull, seoTitle, seoDescription}]
 $SK/cep.sh check $W/cards.json $W/texts.json > $W/report.json      # 4 read-only (texts = parts joined)
 #   5  one fix pass on fail/humanize, re-check, keep the best passing version per field → $W/final.json
@@ -81,6 +93,36 @@ content words in a row from the supplier text), the first phrase names **this**
 card's size, no stock phrases, no invented use, nothing about the data itself
 («поставщик не указал», «уточняйте») — the word «поставщик» never reaches the
 storefront.
+
+## Ad keywords (how the semantics is used)
+
+Each card carries `categoryPath`; give the writer, per card, the semantics
+group that matches its category or product type (отрезной круг 125 → the
+«диски отрезные 125» group, болт DIN 933 A2 → «Болт шестигранный DIN 933
+A2», пневмогайковёрт → «Пневмогайковерты»), plus the brand's lines when the
+brand has its own («оснастка makita», «расходники bosch»).
+
+- **Name the thing the way the queries do**, in the first phrase of
+  descriptionShort, at the start of seoTitle and in seoDescription: «Круг
+  отрезной по металлу 125 мм», «Бур SDS-plus по бетону», «Болт DIN 933 A2
+  М6х16, нержавеющая сталь». Use the buyer's synonym once in the description
+  when it is the same thing — «болгарка» for УШМ, «шарошка» for борфреза,
+  «рапид» for быстросъём, «нержавейка», «расходники/оснастка» — and only
+  when it is true of this card.
+- Query details become text **only when the card's data says so**:
+  «по металлу», «на липучке», «ударная», «магнитная», «A2/A4», «SDS-max»,
+  a diameter, a pack size. Latin codes (HVLP, SDS-plus, PH2, AISI 316,
+  DIN 933) only as they appear in the card's data — the validator refuses a
+  code that is not there.
+- **Never from the queries**: «купить», «цена», «рб», «интернет-магазин»,
+  «прайс», «официальный», «первый импортёр», «поставщик», «оптом» — they are
+  for ads, not facts about the product; and no country of manufacture
+  (the validator refuses one not in the data). The B2B angle is already in
+  seoDescription's ending (оплата по безналу для организаций); a pack size
+  for a company («упаковка 100 шт») says the rest.
+- No keyword stuffing: the query phrase once in seoTitle, once in
+  seoDescription, once or twice in the description — the text is for a
+  purchaser reading it, the search engine sees it the same way.
 
 ## Report
 

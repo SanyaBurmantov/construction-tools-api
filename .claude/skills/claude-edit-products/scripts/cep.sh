@@ -2,7 +2,8 @@
 # One entry point for every prod step of /claude-edit-products, so a single
 # permission rule covers them. Password: PROD_SSH_PASS (user settings env, never
 # the repo) or an SSH key.
-#   cep.sh export N ROOT SEED OUT.json   read-only: N random products (ROOT '' = all)
+#   cep.sh export N ROOT SEED OUT.json [STOCK]  read-only: N random products
+#        (ROOT = pathKey prefixes, comma-separated, '' = all; STOCK e.g. in_stock)
 #   cep.sh check CARDS.json TEXTS.json   read-only: site checks + detector → stdout JSON
 #   cep.sh apply TEXTS.json              writes the descriptions (admin PATCH)
 #   cep.sh mark TEXTS.json               marks them AI-written (aiLockedFields)
@@ -15,7 +16,7 @@ up() { cat "$1" | "$P" "cat > /tmp/$2 && docker cp -q /tmp/$2 construction-tools
 case "$1" in
   export)
     cat "$DIR/export.sql" | "$P" "cat > /tmp/cep.sql && docker cp -q /tmp/cep.sql construction-tools-db:/tmp/cep.sql && \
-      docker exec construction-tools-db sh -c 'psql -U \$POSTGRES_USER -d \$POSTGRES_DB -v n=${2:-100} -v root=$3 -v seed=${4:-$(date +%F)} -f /tmp/cep.sql'" \
+      docker exec construction-tools-db sh -c 'psql -U \$POSTGRES_USER -d \$POSTGRES_DB -v n=${2:-100} -v root=$3 -v seed=${4:-$(date +%F)} -v stock=$6 -f /tmp/cep.sql'" \
       | sed '/^Output format/d;/^Tuples only/d' > "$5"
     echo "exported to $5" ;;
   check)
@@ -35,5 +36,5 @@ case "$1" in
       docker exec construction-tools-db sh -c 'psql -U \$POSTGRES_USER -d \$POSTGRES_DB -v ON_ERROR_STOP=1 -v ids=$ids -v task=\"$task\" -f /tmp/cep-dq.sql'" ;;
   cleanup)
     "$P" 'rm -f /tmp/cep*; docker exec -u root construction-tools-api sh -c "rm -f /tmp/cep*"; docker exec -u root construction-tools-db sh -c "rm -f /tmp/cep*"; echo cleaned' ;;
-  *) sed -n '2,11p' "$0"; exit 1 ;;
+  *) sed -n '2,12p' "$0"; exit 1 ;;
 esac
