@@ -381,3 +381,30 @@ describe('dukon.parse helpers', () => {
     });
   });
 });
+
+describe('dukon JSON-LD entities', () => {
+  it('decodes the HTML entities Bitrix leaves in JSON-LD strings', () => {
+    const $ = cheerio.load(
+      `<script type="application/ld+json">${JSON.stringify({
+        '@type': 'Product',
+        name: 'Набор инструментов 343 предмета, &quot;СПЕЦИАЛИСТ 343&quot;, МАСТАК',
+        brand: { name: 'R&amp;D &#171;Тест&#187;' },
+      })}</script>`,
+    );
+    const product = parser.parseJsonLdProduct($);
+    expect(product.name).toBe(
+      'Набор инструментов 343 предмета, "СПЕЦИАЛИСТ 343", МАСТАК',
+    );
+    expect(product.brand).toBe('R&D «Тест»');
+  });
+
+  it('leaves text without entities and unknown entities alone', () => {
+    expect(parser.decodeHtmlEntities('Соединитель 1/4" х 3/8"')).toBe(
+      'Соединитель 1/4" х 3/8"',
+    );
+    expect(parser.decodeHtmlEntities('A &foo; B &#0; C')).toBe(
+      'A &foo; B &#0; C',
+    );
+    expect(parser.decodeHtmlEntities('6&quot; &#x2014; ok')).toBe('6" — ok');
+  });
+});
