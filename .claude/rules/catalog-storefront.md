@@ -127,9 +127,9 @@ Category tree and browsing API, facets, curated blocks, the home page, category 
   each with its three biggest sections one level below the root; a logo
   plate of one height, the name as a wordmark when there is no logo.
   th-tool.by's car-accessories root «Аксессуары» is non-core since then.
-  A merged brand's old `/brand/<slug>` 301s to the survivor (`BrandAlias`). «Популярное:» under the search
-  is `GET /search/popular` (terms ≥2 visitors in 30 days) once there are
-  three, else the first tiles.
+  A merged brand's old `/brand/<slug>` 301s to the survivor (`BrandAlias`).
+  «Популярное:» under the search is `GET /search/popular` (terms ≥2
+  visitors in 30 days) once there are three, else the first tiles.
 
 **The catalogue size is never typed in** (12.11): the pages said «95 000+»
 and «более 50 тысяч» at once. Home hero, /organizaciyam (text + meta),
