@@ -44,3 +44,84 @@ describe('BrandsService.findAll', () => {
     await expect(service.findAll(1)).resolves.toEqual([{ id: 'b1' }]);
   });
 });
+
+describe('BrandsService.getCategories — merged brands', () => {
+  function service(alias: unknown) {
+    return new BrandsService({
+      brand: { findFirst: jest.fn().mockResolvedValue(null) },
+      brandAlias: { findUnique: jest.fn().mockResolvedValue(alias) },
+    } as unknown as PrismaService);
+  }
+
+  async function answer(alias: unknown) {
+    try {
+      await service(alias).getCategories('forsage-klipsa');
+      return null;
+    } catch (error) {
+      return (error as { getResponse(): unknown }).getResponse();
+    }
+  }
+
+  it('sends the old slug of a merged brand to the survivor', async () => {
+    await expect(answer({ brand: { slug: 'forsage' } })).resolves.toMatchObject(
+      { code: 'BRAND_MERGED', redirectTo: 'forsage' },
+    );
+  });
+
+  it('stays a plain 404 for an unknown slug', async () => {
+    await expect(answer(null)).resolves.not.toHaveProperty('redirectTo');
+  });
+});
+
+describe('BrandsService.showcase', () => {
+  it('shares one build within the TTL and joins the brand rows', async () => {
+    const groupBy = jest
+      .fn()
+      .mockResolvedValue([
+        { brandId: 'b1', categoryId: 'keys', _count: { _all: 5 } },
+      ]);
+    const service = new BrandsService({
+      category: {
+        findMany: jest.fn().mockResolvedValue([
+          {
+            id: 'hand',
+            parentId: null,
+            name: 'Ручной инструмент',
+            slug: 'hand',
+            isVisible: true,
+          },
+          {
+            id: 'keys',
+            parentId: 'hand',
+            name: 'Ключи',
+            slug: 'keys',
+            isVisible: true,
+          },
+        ]),
+      },
+      product: { groupBy },
+      brand: {
+        findMany: jest
+          .fn()
+          .mockResolvedValue([
+            { id: 'b1', name: 'Forsage', slug: 'forsage', logo: ' ' },
+          ]),
+      },
+    } as unknown as PrismaService);
+
+    const tiles = await service.showcase(0);
+    await service.showcase(1);
+
+    expect(tiles).toEqual([
+      {
+        id: 'b1',
+        name: 'Forsage',
+        slug: 'forsage',
+        logo: null,
+        count: 5,
+        sections: [{ name: 'Ключи', slug: 'keys' }],
+      },
+    ]);
+    expect(groupBy).toHaveBeenCalledTimes(1);
+  });
+});

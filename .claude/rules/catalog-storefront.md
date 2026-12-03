@@ -120,7 +120,14 @@ Category tree and browsing API, facets, curated blocks, the home page, category 
   cart lines ×3, search clicks ×2, our visitors ×1 — Metrika cannot do it
   (people-only hides URL rows, with robots it is crawler noise) — then a
   daily-rotating fill from the biggest core departments, ≤2 per department.
-  Brands are the 16 biggest by product count; «Популярное:» under the search
+  **Brands** (owner, 2026-12-03): 12 tiles from `GET /brands/showcase`
+  (`brands/brand-showcase.ts`, cached 30 min) — ranked by products in the
+  **core** catalogue (by the raw count KING's car accessories and
+  th-tool.by's «Forsage клипса» led the row, Makita and Bosch were out),
+  each with its three biggest sections one level below the root; a logo
+  plate of one height, the name as a wordmark when there is no logo.
+  th-tool.by's car-accessories root «Аксессуары» is non-core since then.
+  A merged brand's old `/brand/<slug>` 301s to the survivor (`BrandAlias`). «Популярное:» under the search
   is `GET /search/popular` (terms ≥2 visitors in 30 days) once there are
   three, else the first tiles.
 

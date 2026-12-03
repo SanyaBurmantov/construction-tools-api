@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Banner, Brand, ProductsResponse, PromoCodeOffer } from '~/types/api'
+import type { Banner, BrandShowcaseTile, ProductsResponse, PromoCodeOffer } from '~/types/api'
 import { company } from '~/data/company'
 import { toCardProduct } from '~/composables/useProductActions'
 
@@ -71,9 +71,6 @@ function varied(list: ProductsResponse['data'], size = HOME_RAIL_SIZE, perCatego
   return row
 }
 
-/** How many brand tiles the home page shows: two full rows of eight. */
-const HOME_BRAND_COUNT = 16
-
 // Independent requests: started together, the render waits for the slowest
 // one instead of their sum.
 const [
@@ -110,24 +107,15 @@ const [
   ),
   useCategoryTree(),
   /**
-   * `GET /brands` answers with every brand and every column (~400 rows,
-   * descriptions and SEO fields included — ~93 KB in the page payload). The
-   * grid shows fourteen logos, so only those fourteen, and only what a tile
-   * renders, reach the payload.
+   * The brand row (owner, 2026-12-03): ranked by the core catalogue, each
+   * tile with its biggest sections — the backend picks and caches them
+   * (`GET /brands/showcase`, brand-showcase.ts), so the payload carries
+   * twelve small tiles, not the whole brand list.
    */
-  useAsyncData<Brand[]>(
+  useAsyncData<BrandShowcaseTile[]>(
     'home-brands',
-    () => $fetch<Brand[]>(`${apiBase}/brands`).catch(() => []),
-    {
-      default: () => [],
-      // The biggest brands, not the first letters of the alphabet (3TON, 3M,
-      // 5 Energy, A&P… was what the row showed).
-      transform: list =>
-        [...list]
-          .sort((a, b) => (b._count?.products ?? 0) - (a._count?.products ?? 0) || a.name.localeCompare(b.name, 'ru'))
-          .slice(0, HOME_BRAND_COUNT)
-          .map(({ id, name, slug, logo, _count }) => ({ id, name, slug, logo, count: _count?.products ?? 0 })),
-    }
+    () => $fetch<BrandShowcaseTile[]>(`${apiBase}/brands/showcase`).catch(() => []),
+    { default: () => [] }
   ),
   // What people search for — «Популярное:» under the search (empty until the
   // search journal has enough; the category picks stand in).
@@ -441,9 +429,19 @@ useHead({
           :to="`/brand/${brand.slug}`"
           class="brand-card"
         >
-          <img v-if="brand.logo" :src="brand.logo" :alt="brand.name" loading="lazy">
-          <span v-else class="brand-name">{{ brand.name }}</span>
-          <span v-if="brand.count" class="brand-count">{{ pluralize(brand.count, 'product') }}</span>
+          <span class="brand-mark">
+            <img v-if="brand.logo" :src="brand.logo" :alt="brand.name" loading="lazy" decoding="async">
+            <span v-else class="brand-wordmark">{{ brand.name }}</span>
+          </span>
+          <span class="brand-body">
+            <span class="brand-title">
+              <span class="brand-name">{{ brand.name }}</span>
+              <span class="brand-count">{{ pluralize(brand.count, 'product') }}</span>
+            </span>
+            <span v-if="brand.sections.length" class="brand-sections">
+              {{ brand.sections.map(section => section.name).join(' · ') }}
+            </span>
+          </span>
         </NuxtLink>
       </div>
     </section>
@@ -684,56 +682,147 @@ useHead({
 /* ---- Brands ---- */
 .brand-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: var(--space-3);
 }
 
+/* Logo plate on top, the same height for every brand — a logo or, without
+   one, the name set as a wordmark — then name, count and what it makes. */
 .brand-card {
   display: flex;
-  min-height: 72px;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: var(--space-3);
+  overflow: hidden;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   background: var(--surface-card);
   color: var(--text-default);
-  font-size: var(--text-sm);
-  font-weight: 700;
-  gap: 2px;
-  text-align: center;
   transition:
     border-color var(--duration-fast) var(--ease-out),
     box-shadow var(--duration-base) var(--ease-out),
     transform var(--duration-base) var(--ease-out);
 }
 
+.brand-card:hover {
+  border-color: var(--brand);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
 .brand-card:active {
-  transform: scale(0.97);
+  transform: scale(0.98);
+}
+
+.brand-mark {
+  display: flex;
+  height: 76px;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--surface-card);
+}
+
+/* Logos come in every proportion: a box, not a height, keeps a wide
+   wordmark (King Tony) and a square badge (JTC) the same visual weight. */
+.brand-mark img {
+  max-width: min(100%, 132px);
+  max-height: 40px;
+  object-fit: contain;
+}
+
+.brand-wordmark {
+  overflow: hidden;
+  max-width: 100%;
+  color: var(--text-default);
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  text-align: center;
+  text-transform: uppercase;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.brand-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: var(--space-3);
+  gap: var(--space-1);
+}
+
+.brand-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
 }
 
 .brand-name {
-  overflow-wrap: anywhere;
+  overflow: hidden;
+  min-width: 0;
+  color: var(--text-strong);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.brand-card:hover .brand-name {
+  color: var(--brand);
 }
 
 .brand-count {
+  flex-shrink: 0;
   color: var(--text-muted);
-  font-size: 11px;
+  font-size: var(--text-xs);
   font-variant-numeric: tabular-nums;
   font-weight: 500;
 }
 
-.brand-card:hover {
-  border-color: var(--brand);
-  box-shadow: var(--shadow-sm);
-  color: var(--brand);
+.brand-sections {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  line-height: 1.4;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
 }
 
-.brand-card img {
-  max-width: 100%;
-  max-height: 40px;
-  object-fit: contain;
+@media (max-width: 1100px) {
+  .brand-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .brand-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2);
+  }
+
+  .brand-mark {
+    height: 64px;
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .brand-mark img {
+    max-height: 32px;
+  }
+
+  .brand-wordmark {
+    font-size: var(--text-md);
+  }
+
+  /* Two tiles a row leave no room beside the name: the count goes under it. */
+  .brand-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
 }
 
 /* ---- Responsive ---- */
