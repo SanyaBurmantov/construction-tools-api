@@ -1,4 +1,8 @@
 import {
+  B2BIT_DEFAULT_INCLUDE_REGEX,
+  FOOTWEAR_EXCLUDE_REGEX,
+} from './parser-defaults';
+import {
   PARSER_SOURCES,
   ParserSettingsService,
 } from './parser-settings.service';
@@ -148,19 +152,38 @@ describe('ParserSettingsService — runtime knobs', () => {
     });
   });
 
-  it('imports every category by default (nothing stored or in env)', async () => {
+  it('imports every category but footwear by default (nothing stored or in env)', async () => {
     delete process.env.TH_TOOLS_CATEGORY_EXCLUDE_REGEX;
     delete process.env.TOOLS_BY_CATEGORY_EXCLUDE_REGEX;
     const { service } = createService();
 
-    await expect(service.getCategoryFilters('th-tools')).resolves.toEqual({
-      include: '',
-      exclude: '',
+    for (const code of ['th-tools', 'tools-by', 'dukon']) {
+      await expect(service.getCategoryFilters(code)).resolves.toEqual({
+        include: '',
+        exclude: FOOTWEAR_EXCLUDE_REGEX,
+      });
+    }
+    await expect(service.getCategoryFilters('b2bit')).resolves.toEqual({
+      include: B2BIT_DEFAULT_INCLUDE_REGEX,
+      exclude: FOOTWEAR_EXCLUDE_REGEX,
     });
-    await expect(service.getCategoryFilters('tools-by')).resolves.toEqual({
-      include: '',
-      exclude: '',
-    });
+  });
+
+  // docker-compose.prod.yml passes `${TOOLS_BY_CATEGORY_EXCLUDE_REGEX:-}`:
+  // the empty string reached prod and replaced the code default.
+  it('treats a blank env filter as unset', async () => {
+    process.env.TOOLS_BY_CATEGORY_EXCLUDE_REGEX = '';
+    process.env.TH_TOOLS_CATEGORY_EXCLUDE_REGEX = '  ';
+    const { service } = createService();
+
+    expect((await service.getCategoryFilters('tools-by')).exclude).toBe(
+      FOOTWEAR_EXCLUDE_REGEX,
+    );
+    expect((await service.getCategoryFilters('th-tools')).exclude).toBe(
+      FOOTWEAR_EXCLUDE_REGEX,
+    );
+    delete process.env.TOOLS_BY_CATEGORY_EXCLUDE_REGEX;
+    delete process.env.TH_TOOLS_CATEGORY_EXCLUDE_REGEX;
   });
 
   it('still applies an exclude set in env', async () => {

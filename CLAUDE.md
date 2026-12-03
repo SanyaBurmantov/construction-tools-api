@@ -100,7 +100,8 @@ The rules most expensive to break. Each is explained in its topic file.
 - Only barcode and brand+sku auto-merge products; a merge must move reviews
   and price history (they cascade on delete).
 - We import every supplier category (owner, 2026-11-05) — don't bring category
-  filters back. `7745.by` was never a supplier — don't bring it back either.
+  filters back — except footwear (owner, 2026-12-03, `parsing.md`).
+  `7745.by` was never a supplier — don't bring it back either.
 
 **Security and privacy**
 - Supplier URLs, supplier names per product and our costs never reach the

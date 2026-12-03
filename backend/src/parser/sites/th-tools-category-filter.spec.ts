@@ -20,8 +20,19 @@ describe('isAllowedThToolsCategory (default rules)', () => {
     ['Велотехника'],
     ['Дача, отдых и развлечения', 'Садовый инструмент', 'Топоры'],
     [],
+    ['Аксессуары', 'Спецодежда, защита', 'Перчатки'],
+    ['Товары для дома', 'Рожки для обуви'],
   ])('keeps %s', (...breadcrumbs) => {
     expect(withDefaults(breadcrumbs)).toBe(true);
+  });
+
+  // Owner, 2026-12-03: footwear goes, work boots included.
+  it.each([
+    ['Аксессуары', 'Спецодежда, защита', 'Обувь'],
+    ['Аксессуары', 'Спецодежда, защита', 'Обувь', 'Ботинки'],
+    ['Спецобувь'],
+  ])('drops footwear %s', (...breadcrumbs) => {
+    expect(withDefaults(breadcrumbs)).toBe(false);
   });
 });
 

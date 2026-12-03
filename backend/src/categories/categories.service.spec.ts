@@ -283,6 +283,75 @@ describe('CategoriesService category redirects', () => {
   });
 });
 
+describe('CategoriesService removed sections', () => {
+  // Owner, 2026-12-03: footwear is gone, its addresses 301 to СИЗ.
+  const shoes = [
+    category('s1', 'Средства индивидуальной защиты и спецодежда', null, [
+      'siz',
+    ]),
+    category('s2', 'Обувь', 's1', ['siz', 'siz-obuv']),
+    category('s3', 'Галоши из ЭВА', 's2', ['siz', 'siz-obuv', 'galoshi']),
+    category('s4', 'Перчатки', 's1', ['siz', 'perchatki']),
+  ];
+
+  function service(target: unknown, onSale: unknown) {
+    const prisma = {
+      category: {
+        findUnique: jest.fn((args: { where: { slug?: string } }) =>
+          Promise.resolve(
+            args.where.slug
+              ? (shoes.find((row) => row.slug === args.where.slug) ?? null)
+              : target,
+          ),
+        ),
+        findMany: jest.fn().mockResolvedValue(shoes),
+      },
+      product: {
+        groupBy: jest
+          .fn()
+          .mockResolvedValue([{ categoryId: 's4', _count: { _all: 2 } }]),
+        findFirst: jest.fn().mockResolvedValue(onSale),
+      },
+      ...artworkMocks(),
+    } as unknown as PrismaService;
+    return new CategoriesService(prisma);
+  }
+
+  async function locationOf(slug: string, target: unknown, onSale: unknown) {
+    try {
+      await service(target, onSale).getBySlug(slug);
+      return 'page';
+    } catch (error) {
+      return (
+        (error as NotFoundException).getResponse() as {
+          locationTo?: string;
+        }
+      ).locationTo;
+    }
+  }
+
+  const siz = { slug: 'siz', isVisible: true };
+
+  it.each(['siz-obuv', 'galoshi'])('moves %s to СИЗ', async (slug) => {
+    await expect(locationOf(slug, siz, { id: 'p' })).resolves.toBe(
+      '/catalog/siz',
+    );
+  });
+
+  it('moves to the catalogue when СИЗ is hidden or empty', async () => {
+    await expect(
+      locationOf('galoshi', { ...siz, isVisible: false }, { id: 'p' }),
+    ).resolves.toBe('/catalog');
+    await expect(locationOf('galoshi', siz, null)).resolves.toBe('/catalog');
+  });
+
+  it('leaves the rest of СИЗ alone', async () => {
+    await expect(locationOf('perchatki', siz, { id: 'p' })).resolves.toBe(
+      'page',
+    );
+  });
+});
+
 describe('CategoriesService category artwork', () => {
   it('fills a category without a picture from its typical product', async () => {
     const tree = await buildService().getTree();

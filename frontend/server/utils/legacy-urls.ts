@@ -28,13 +28,10 @@ const PREFIX_RULES: Array<[string, string]> = [
   ['/siz/zaschita-glaz-lica', '/catalog/sredstva-zashchity-golovy-zreniya-sluha'],
   ['/siz/zaschita-sluha', '/catalog/naushniki-berushi'],
   ['/siz', '/catalog/sredstva-individualnoi-zashchity-i-specodezhda'],
-  // Спецобувь
-  ['/spetsobuv/zimnyaya-obuv', '/catalog/sapogi-i-polusapogi-rabochie'],
-  ['/spetsobuv/demisezon-obuv', '/catalog/botinki-i-polubotinki-rabochie'],
-  ['/spetsobuv/letnyaya-obuv', '/catalog/botinki-i-polubotinki-rabochie'],
-  ['/spetsobuv/rezinovaya-pvkh-obuv', '/catalog/sapogi-galoshi-iz-pvh-chulok-mehovoi'],
-  ['/spetsobuv/ohota-turizm-ohrana', '/catalog/obuv-iz-eva'],
-  ['/spetsobuv', '/catalog/sredstva-individualnoi-zashchity-i-specodezhda-obuv'],
+  // Спецобувь: we stopped selling footwear (owner, 2026-12-03), so the whole
+  // old section goes to СИЗ — not to our footwear categories, whose own
+  // addresses now 301 there too (one hop instead of two).
+  ['/spetsobuv', '/catalog/sredstva-individualnoi-zashchity-i-specodezhda'],
   // Спецодежда
   ['/spetsodezhda/letnya/rabochie-kostumy', '/catalog/kostyumy-rabochie'],
   ['/spetsodezhda/letnya/letnie-kurtki', '/catalog/kurtki-rabochie'],
