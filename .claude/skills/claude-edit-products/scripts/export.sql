@@ -8,6 +8,7 @@ SELECT json_agg(x) FROM (
   SELECT p.id, p.slug, p.name, b.name AS brand, c.name AS category,
          split_part(c."pathKey", '/', 1) AS root, p.sku,
          p."descriptionShort" AS "supplierShort", left(p."descriptionFull", 3000) AS "supplierDescription",
+         p."seoTitle" AS "oldSeoTitle", p."seoDescription" AS "oldSeoDescription",
          (SELECT json_object_agg(s.name, ps.value) FROM "ProductSpecification" ps
             JOIN "Specification" s ON s.id = ps."specificationId"
            WHERE ps."productId" = p.id
@@ -26,6 +27,8 @@ SELECT json_agg(x) FROM (
     AND split_part(c."pathKey", '/', 1) <> 'unmapped-supplier-products'
     AND NOT ('descriptionFull' = ANY(p."aiLockedFields") OR 'descriptionFull' = ANY(p."lockedFields"))
     AND NOT ('descriptionShort' = ANY(p."aiLockedFields") OR 'descriptionShort' = ANY(p."lockedFields"))
+    -- An admin's (or the SEO specialist's) own SEO is never overwritten.
+    AND NOT ('seoTitle' = ANY(p."lockedFields") OR 'seoDescription' = ANY(p."lockedFields"))
   ORDER BY md5(p.id || :'seed')
   LIMIT :n
 ) x;
