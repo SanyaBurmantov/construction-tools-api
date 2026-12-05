@@ -2,6 +2,7 @@ import {
   isLabelOnlyName,
   normalizeProductName,
   pickProductName,
+  repairHomoglyphs,
 } from './product-name';
 
 describe('isLabelOnlyName', () => {
@@ -96,6 +97,35 @@ describe('pickProductName', () => {
   it('takes the first candidate when it names the product', () => {
     expect(pickProductName(['Головка 24мм', 'Головка 24мм купить'])).toBe(
       'Головка 24мм',
+    );
+  });
+});
+
+describe('repairHomoglyphs', () => {
+  it('turns a Latin look-alike inside a Cyrillic word back', () => {
+    // Both seen on prod, 2026-12-05, on cards people had clicked.
+    expect(repairHomoglyphs('Cоединитель труб с кольцом, хром STARFIX')).toBe(
+      'Соединитель труб с кольцом, хром STARFIX',
+    );
+    expect(repairHomoglyphs('Бoек к пневмостеплеру F-03F0033')).toBe(
+      'Боек к пневмостеплеру F-03F0033',
+    );
+  });
+
+  it('leaves a Latin word, a code and a size alone', () => {
+    for (const name of [
+      'Бур SDS-plus 12х200 мм MAKITA',
+      'Шуруп-шпилька М8х80 мм STARFIX',
+      'Гайковерт NBTW-80L аккумуляторный NORGAU 057003180',
+      'Бита PH2 25 мм',
+    ]) {
+      expect(repairHomoglyphs(name)).toBe(name);
+    }
+  });
+
+  it('is applied by normalizeProductName to an ordinary name', () => {
+    expect(normalizeProductName('Cоединитель труб STARFIX')).toBe(
+      'Соединитель труб STARFIX',
     );
   });
 });

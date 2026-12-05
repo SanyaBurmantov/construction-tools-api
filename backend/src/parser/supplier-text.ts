@@ -164,7 +164,7 @@ export function stripVarDump(text: string): string {
  * them. 2 — `collapseRepeatedText` (2026-11-12); 3 — `normalizeProductName`
  * (2026-12-04).
  */
-export const SUPPLIER_TEXT_RULE_VERSION = 3;
+export const SUPPLIER_TEXT_RULE_VERSION = 4;
 
 /**
  * Smallest repeated block that is collapsed, in non-space characters. A
