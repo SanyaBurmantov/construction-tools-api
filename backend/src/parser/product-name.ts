@@ -14,6 +14,13 @@
  *    the product («golovka_tortsevaya_1_2_24mm_12_ti_grannaya_l_38mm_jtc»),
  *    so nothing but our parse is to blame for showing it like that.
  *
+ * 3. **Latin look-alikes inside Cyrillic words** — `Cоединитель труб с
+ *    кольцом` with a Latin `C`, `Бoек к пневмостеплеру` with a Latin `o`
+ *    (two of the twenty cards people had clicked on, 2026-12-05). The name
+ *    reads right to a human and matches nothing in search: Postgres
+ *    tokenises `Cоединитель` as its own word, so «соединитель» never finds
+ *    the card.
+ *
  * The fix is in two parts. `pickProductName` lets a parser skip a candidate
  * that is only a label (the h1) and take the next one (JSON-LD, og:title) —
  * that is the cause. `normalizeProductName` repairs what is left: it moves a
@@ -21,6 +28,22 @@
  * one from what the card does know, its category and brand. Both are pure and
  * leave an ordinary name byte-for-byte alone.
  */
+
+import { fixHomoglyphs } from '../ai/ai-validate';
+
+/**
+ * Supplier homoglyphs repaired word by word — and only in words **without a
+ * digit**: a size or an article mixes scripts on purpose («М8x80», «1/2"»),
+ * and its spelling is what ties a card to the other sizes of its line
+ * (`SUPPLIER_PARSER_DEVELOPMENT_GUIDE.md`). The table lives once, in
+ * `ai/ai-validate.ts`, where the AI pipeline already folds homoglyphs to
+ * compare an answer with the card's data.
+ */
+export function repairHomoglyphs(text: string): string {
+  return text.replace(/\S+/g, (word) =>
+    /\d/.test(word) ? word : fixHomoglyphs(word),
+  );
+}
 
 export type ProductNameContext = {
   /** The category the product is in — «Торцевые головки». */
@@ -97,7 +120,7 @@ export function normalizeProductName(
   raw: string | null | undefined,
   context: ProductNameContext = {},
 ): string {
-  const name = collapse(raw ?? '');
+  const name = repairHomoglyphs(collapse(raw ?? ''));
   if (!name || !name.startsWith('(')) return name;
 
   if (!isLabelOnlyName(name)) {
