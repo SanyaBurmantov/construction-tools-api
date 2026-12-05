@@ -39,12 +39,14 @@ login() {
 
 fresh_login() {
   python3 -I -c 'import json,os;print(json.dumps({"login":os.environ["GOST_ADMIN_LOGIN"],"password":os.environ["GOST_ADMIN_PASS"]}))' > "$D/l.json"
-  code=$(curl -sS -c "$JAR" -o "$D/l.out" -w '%{http_code}' -X POST "$BASE/api/auth/login" \
+  # Into a scratch jar: a failed attempt must not clobber a working session
+  # (that is how a 429 on one call killed the rest of a batch, 2026-12-05).
+  code=$(curl -sS -c "$D/jar" -o "$D/l.out" -w '%{http_code}' -X POST "$BASE/api/auth/login" \
     -H 'Content-Type: application/json' -H 'X-Requested-With: XMLHttpRequest' \
     --data-binary @"$D/l.json")
   rm -f "$D/l.json"
   [ "$code" = 200 ] || { echo "login: HTTP $code" >&2; head -c 300 "$D/l.out" >&2; exit 1; }
-  chmod 600 "$JAR"
+  install -m 600 "$D/jar" "$JAR"
 }
 # GET as the admin session; $1 = path under /api
 aget() { curl -sS -b "$JAR" -H 'X-Requested-With: XMLHttpRequest' "$BASE/api/$1"; }
