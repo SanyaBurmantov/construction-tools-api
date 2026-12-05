@@ -7,6 +7,7 @@
 import * as cheerio from 'cheerio';
 import { XMLParser } from 'fast-xml-parser';
 import { sanitizeSupplierText, truncateAtWord } from '../supplier-text';
+import { pickProductName } from '../product-name';
 
 export type DukonStockStatus =
   | 'in_stock'
@@ -626,6 +627,26 @@ export function parseDescriptionShort(
   const metaDescription = sanitizeSupplierText(parseMeta($, 'description'));
   if (metaDescription) return metaDescription;
   return descriptionFull ? truncateAtWord(descriptionFull, 240) : undefined;
+}
+
+/**
+ * The product's name. Three candidates, because the first is not always the
+ * name: a trade-offer page prints the offer's label in its `h1`
+ * («(1/2", 24 мм, L=38 мм)») — sometimes *instead* of the name, sometimes
+ * glued to it, since `h1` holds both and `.text()` joins them without a
+ * space. `pickProductName` takes the first candidate that names the product,
+ * so the JSON-LD or the og:title answers for such a page; the label that is
+ * only part of the name is moved behind it later, by `cleanProductTexts`.
+ */
+export function parseProductName(
+  $: cheerio.CheerioAPI,
+  jsonLd?: { name?: string },
+) {
+  return pickProductName([
+    clean(decodeHtmlEntities($('h1').first().text())),
+    clean(decodeHtmlEntities(jsonLd?.name ?? '')),
+    clean(decodeHtmlEntities(parseMeta($, 'og:title') ?? '')),
+  ]);
 }
 
 export function parseSeoTitle($: cheerio.CheerioAPI) {

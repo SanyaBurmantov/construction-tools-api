@@ -11,6 +11,27 @@ describe('dukon.parse helpers', () => {
   );
   const $ = cheerio.load(html);
 
+  // The page the parser reads every day: the h1 is the name and nothing else.
+  it('reads the name from the h1 of an ordinary product page', () => {
+    expect(parser.parseProductName($)).toBe(
+      'Набор инструментов тестовый DUKON-123',
+    );
+  });
+
+  // A trade-offer page prints the offer's label in the same h1 — sometimes
+  // instead of the name. Then the JSON-LD is the name, not the h1.
+  it('skips an h1 that holds only the offer’s label', () => {
+    const offer = cheerio.load(
+      `<html><body><h1>(1/2", 24 мм, L=38 мм)</h1>
+       <script type="application/ld+json">
+         {"@type":"Product","name":"Головка торцевая 24мм L=38мм JTC"}
+       </script></body></html>`,
+    );
+    expect(
+      parser.parseProductName(offer, parser.parseJsonLdProduct(offer)),
+    ).toBe('Головка торцевая 24мм L=38мм JTC');
+  });
+
   it('parses product identity, price and description from Dukon fixture', () => {
     const specs = parser.parseSpecs($);
 

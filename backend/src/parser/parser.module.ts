@@ -16,6 +16,7 @@ import { ParserSettingsService } from './parser-settings.service';
 import { ProductIdentityService } from './product-identity.service';
 import { CategoryQueueService } from './categories/category-queue.service';
 import { CategoryTreeService } from './categories/category-tree.service';
+import { ProductCategoryFitService } from './categories/product-category-fit.service';
 import { QueueRecoveryService } from './queue-recovery.service';
 import { ParserJobsService } from './parser-jobs.service';
 import { ParserJobRequestService } from './parser-job-request.service';
@@ -51,6 +52,7 @@ import { OffersModule } from '../offers/offers.module';
     BrandCleanupService,
     CategoryQueueService,
     CategoryTreeService,
+    ProductCategoryFitService,
     AdminGuard,
   ],
   imports: [SitemapsModule, OffersModule, NotificationsModule],
@@ -73,6 +75,7 @@ import { OffersModule } from '../offers/offers.module';
     ParserJobRequestService,
     CategoryQueueService,
     CategoryTreeService,
+    ProductCategoryFitService,
   ],
 })
 export class ParserModule {}

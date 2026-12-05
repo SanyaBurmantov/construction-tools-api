@@ -7,6 +7,8 @@ import { generateSlug } from '../common/utils/generate-slug';
 import { shouldBeFilterable } from './spec-filterable';
 import { canonicalSpec, normalizeSpecValue } from './spec-canonical';
 import { cleanProductTexts } from './supplier-text';
+import { isLabelOnlyName, type ProductNameContext } from './product-name';
+import { ProductCategoryFitService } from './categories/product-category-fit.service';
 import { normalizeBrandName } from './brand-name';
 import { supplierIdentityChanged } from './name-drift';
 import { FALLBACK_CATEGORY_SLUG } from '../common/constants/catalog';
@@ -85,7 +87,10 @@ export type ProductWriteData = {
 export class ProductIdentityService {
   private readonly logger = new Logger(ProductIdentityService.name);
 
-  constructor(private readonly prisma: PrismaService) {}
+  constructor(
+    private readonly prisma: PrismaService,
+    private readonly categoryFit: ProductCategoryFitService,
+  ) {}
 
   /**
    * Returns the product this supplier URL already belongs to, if any. This is
@@ -115,7 +120,13 @@ export class ProductIdentityService {
     params = {
       ...params,
       data: await this.withStoredImages(
-        this.withoutForbiddenFields(this.withCleanTexts(params.data)),
+        this.withoutForbiddenFields(
+          // The category is judged against the **cleaned** name: a card whose
+          // title was the supplier's offer label has a real name by now.
+          await this.withFittingCategory(
+            await this.withCleanTexts(params.data),
+          ),
+        ),
       ),
     };
     const existingId = await this.findByOffer(params.sourceId, params.url);
@@ -318,21 +329,107 @@ export class ProductIdentityService {
     } as ProductWriteData;
   }
 
-  private withCleanTexts(data: ProductWriteData): ProductWriteData {
+  private async withCleanTexts(
+    data: ProductWriteData,
+  ): Promise<ProductWriteData> {
+    const context = await this.nameContextFor(data);
     const clean = <T extends object>(input: T): T => {
       const fields = input as Record<string, unknown>;
       const text = (key: string) =>
         typeof fields[key] === 'string' ? fields[key] : undefined;
-      const patch = cleanProductTexts({
-        name: text('name'),
-        descriptionShort: text('descriptionShort'),
-        descriptionFull: text('descriptionFull'),
-        seoTitle: text('seoTitle'),
-        seoDescription: text('seoDescription'),
-      });
+      const patch = cleanProductTexts(
+        {
+          name: text('name'),
+          descriptionShort: text('descriptionShort'),
+          descriptionFull: text('descriptionFull'),
+          seoTitle: text('seoTitle'),
+          seoDescription: text('seoDescription'),
+        },
+        context,
+      );
       return Object.keys(patch).length ? { ...input, ...patch } : input;
     };
     return { update: clean(data.update), create: clean(data.create) };
+  }
+
+  /**
+   * Puts the product where its own title says it belongs when the supplier's
+   * breadcrumb contradicts it (`products/category-fit.ts`). Applied on every
+   * parse, so a re-parse keeps the product in place instead of dragging it
+   * back to the supplier's category — no field lock involved, so an admin's
+   * own move still wins through `lockedFields`.
+   */
+  private async withFittingCategory(
+    data: ProductWriteData,
+  ): Promise<ProductWriteData> {
+    const fields = {
+      ...(data.create as Record<string, unknown>),
+      ...(data.update as Record<string, unknown>),
+    };
+    const name = typeof fields.name === 'string' ? fields.name : null;
+    const categoryId =
+      typeof fields.categoryId === 'string' ? fields.categoryId : null;
+    const better = await this.categoryFit.betterCategoryFor(name, categoryId);
+    if (!better) return data;
+
+    this.logger.log(
+      `Product "${name}" moved to "${better.name}" (${better.pathKey}): the supplier's category does not match its name`,
+    );
+    const withCategory = <T extends object>(input: T): T =>
+      (input as Record<string, unknown>).categoryId
+        ? { ...input, categoryId: better.id }
+        : input;
+    return {
+      update: withCategory(data.update),
+      create: withCategory(data.create),
+    };
+  }
+
+  /**
+   * What a name that is only a trade-offer label — `(1/2", 24 мм, L=38 мм)`,
+   * dukon.by — can be rebuilt from. Two indexed lookups, and only for such a
+   * name: an ordinary name needs no context, so the common parse pays
+   * nothing. The parsers' fallback category («Неразобранные товары
+   * поставщиков») names no item, so a name is left as it is rather than built
+   * out of it.
+   */
+  private async nameContextFor(
+    data: ProductWriteData,
+  ): Promise<ProductNameContext> {
+    const fields = {
+      ...(data.create as Record<string, unknown>),
+      ...(data.update as Record<string, unknown>),
+    };
+    const names = [data.create, data.update].map((part) => {
+      const name = (part as Record<string, unknown>).name;
+      return typeof name === 'string' ? name : '';
+    });
+    if (!names.some((name) => name && isLabelOnlyName(name))) return {};
+
+    const categoryId =
+      typeof fields.categoryId === 'string' ? fields.categoryId : null;
+    const brandId = typeof fields.brandId === 'string' ? fields.brandId : null;
+    const [category, brand] = await Promise.all([
+      categoryId
+        ? this.prisma.category.findUnique({
+            where: { id: categoryId },
+            select: { name: true, slug: true },
+          })
+        : null,
+      brandId
+        ? this.prisma.brand.findUnique({
+            where: { id: brandId },
+            select: { name: true },
+          })
+        : null,
+    ]);
+    return {
+      categoryName:
+        category && category.slug !== FALLBACK_CATEGORY_SLUG
+          ? category.name
+          : null,
+      brandName: brand?.name ?? null,
+    };
   }
 
   /**

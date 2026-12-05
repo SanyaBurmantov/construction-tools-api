@@ -15,6 +15,7 @@ import { AiTemplateTextsService } from './ai-template-texts.service';
 import { PrismaClient } from '@prisma/client';
 import { FALLBACK_CATEGORY_SLUG } from '../common/constants/catalog';
 import { ProductIdentityService } from '../parser/product-identity.service';
+import { ProductCategoryFitService } from '../parser/categories/product-category-fit.service';
 import { PrismaService } from '../prisma/prisma.service';
 import { IndexNowService } from '../seo/indexnow.service';
 import { AiService } from './ai.service';
@@ -266,7 +267,10 @@ describeDb('AI pipeline on a real database', () => {
       new IndexNowService(prisma),
       new AiTemplateTextsService(prisma),
     );
-    identity = new ProductIdentityService(prisma);
+    identity = new ProductIdentityService(
+      prisma,
+      new ProductCategoryFitService(prisma),
+    );
   });
 
   afterAll(async () => {

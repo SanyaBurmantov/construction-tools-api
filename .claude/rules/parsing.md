@@ -161,7 +161,11 @@ the size-stripped URL, largest kept.
 ## Connection to suppliers: bans and the proxy
 
 **Suppliers ban our server's IP** (th-tool.by from 2026-11-01, dukon.by from
-2026-11-09: ping answers, TCP 80/443 is dropped). Nothing said so: every batch
+2026-11-09: ping answers, TCP 80/443 is dropped) — **th-tool.by is parsed
+through its Belarusian proxy ever since and is up to date** (owner,
+2026-12-05; `newestSync` minutes old on prod), so "banned" never means "not
+imported": check the route in `/admin/parsing` before concluding a source is
+gone. Nothing said so: every batch
 "finished" `saved: 0, failed: 150` after 90 minutes of retries and was
 recorded as SUCCESS. So **every supplier request goes through
 `SupplierConnectionService.fetch()`** (`parser/connection/`, `@Global()`):
@@ -240,8 +244,8 @@ a runtime setting per source in `/admin/parsing`; regexes are unit-tested in
 work boots included): every source's default exclude is
 `FOOTWEAR_EXCLUDE_REGEX` — a breadcrumb *segment* «Обувь»/«Спецобувь», so
 shoe horns, shoe racks and brushes stay. New footwear is skipped at parse,
-what was imported is hidden by the nightly normalizer (no parse needed —
-th-tool.by does not reach prod), and the old addresses 301 to СИЗ
+what was imported is hidden by the nightly normalizer (no parse needed — a
+full queue cycle is 5–7 days), and the old addresses 301 to СИЗ
 (`categories/removed-sections.ts`, see `catalog-identity.md`). A filter
 saved in `/admin/parsing` **replaces** the default, footwear included —
 keep the pattern in it. A **blank env value counts as unset**
@@ -336,6 +340,22 @@ text (+ `contentUpdatedAt`). **Bump the version when a rule changes what
 `cleanProductTexts` returns** — that is the only way stored cards (whose
 supplier may ban us and never re-parse them) get the new rule.
 `PRODUCT_TEXT_CLEANUP_ON_BOOT=false` skips the boot run.
+
+**A supplier's trade-offer label is not the product's name** (v3,
+2026-12-04). dukon.by prints the offer's label in the product `h1`, and
+`cheerio`'s `.text()` joins it to the name without a space: 44 of 600
+«Головки торцовые» cards read `(к-т 10шт.)Головка 10мм (6гр.), 3/8''`, and
+some read **only** the label — `(1/2", 24 мм, L=38 мм)`, the item missing
+from the card, the title and the listing. `parser/product-name.ts` (pure)
+holds three rules: `pickProductName` lets a parser skip a candidate that is
+only a label and take the next (JSON-LD, og:title) — that is the cause, fixed
+in `dukon.parse.ts` `parseProductName`; `normalizeProductName` moves a leading
+label behind the name; and a label-only name is rebuilt from the card's own
+category and brand («Торцевые головки 1/2", 24 мм, L=38 мм JTC»), never from
+the fallback category. It is applied for every parser inside
+`cleanProductTexts` (so `seoTitle` built from the broken name follows it) and
+by `ProductTextCleanupService`, which now also writes `name` — unless an admin
+or an AI task locked it (`keepName`).
 
 **A text repeated back to back is one text** (`collapseRepeatedText`, v2,
 2026-11-12). dukon.by renders the description once per trade offer (1 л /

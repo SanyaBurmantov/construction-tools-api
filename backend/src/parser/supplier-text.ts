@@ -20,6 +20,8 @@
  * once per `SUPPLIER_TEXT_RULE_VERSION`).
  */
 
+import { normalizeProductName, type ProductNameContext } from './product-name';
+
 /** A Belarusian phone: +375 (29) 668-00-11, 375 29 6680011, 8 (029) 668-00-11. */
 const PHONE_SOURCE =
   '(?<![\\d+])(?:\\+\\s?375|375(?=[\\s(-]))[\\s\\-()]*\\d{2}[\\s\\-()]*\\d{3}[\\s-]?\\d{2}[\\s-]?\\d{2}(?!\\d)' +
@@ -159,9 +161,10 @@ export function stripVarDump(text: string): string {
  * `ProductTextCleanupService` then re-reads every product once under the new
  * rules (its cursor key carries this number), so cards saved before the rule
  * are fixed without a re-parse — the suppliers that ban us may never re-parse
- * them. 2 — `collapseRepeatedText` (2026-11-12).
+ * them. 2 — `collapseRepeatedText` (2026-11-12); 3 — `normalizeProductName`
+ * (2026-12-04).
  */
-export const SUPPLIER_TEXT_RULE_VERSION = 2;
+export const SUPPLIER_TEXT_RULE_VERSION = 3;
 
 /**
  * Smallest repeated block that is collapsed, in non-space characters. A
@@ -298,8 +301,18 @@ export type ProductTextFields = {
 const SHORT_MAX = 240;
 
 /**
- * Cleans the four text fields of a product and returns **only the ones that
- * changed**, so it can be spread into an update without touching the rest.
+ * What `cleanProductTexts` returns. A text field may be cleared (`null`); the
+ * name is only ever replaced by another name — a product without one is not a
+ * card we can show.
+ */
+export type ProductTextPatch = Partial<
+  Record<Exclude<keyof ProductTextFields, 'name'>, string | null>
+> & { name?: string };
+
+/**
+ * Cleans a product's name and its four text fields and returns **only the
+ * ones that changed**, so it can be spread into an update without touching
+ * the rest.
  *
  * When a field was nothing but boilerplate it falls back the way the parsers
  * build it: short ← start of the full description, SEO description ← short ←
@@ -307,11 +320,16 @@ const SHORT_MAX = 240;
  */
 export function cleanProductTexts(
   fields: ProductTextFields,
-): Partial<Record<Exclude<keyof ProductTextFields, 'name'>, string | null>> {
-  const patch: Partial<
-    Record<Exclude<keyof ProductTextFields, 'name'>, string | null>
-  > = {};
-  const name = typeof fields.name === 'string' ? fields.name.trim() : '';
+  /** What a label-only name can be rebuilt from — see `product-name.ts`. */
+  context: ProductNameContext = {},
+): ProductTextPatch {
+  const patch: ProductTextPatch = {};
+  const given = typeof fields.name === 'string' ? fields.name.trim() : '';
+  // A supplier's trade-offer label is not the name of the product; the rule
+  // leaves every ordinary name as it is.
+  const name =
+    given && !context.keepName ? normalizeProductName(given, context) : given;
+  if (given && name && name !== fields.name) patch.name = name;
 
   const full =
     typeof fields.descriptionFull === 'string'
@@ -360,6 +378,10 @@ export function cleanProductTexts(
     // «Головку торцевую ударную X купить в Минске» is in the accusative for the
     // dropped verb — the product name reads better than what is left.
     if (title !== fields.seoTitle) patch.seoTitle = name || title || null;
+    // The title the parsers build from the name follows the repaired name:
+    // a card titled `(1/2", 24 мм, L=38 мм)` kept that in its <title> and in
+    // the JSON-LD even after the name was fixed.
+    else if (patch.name && fields.seoTitle === given) patch.seoTitle = name;
   }
 
   return patch;
