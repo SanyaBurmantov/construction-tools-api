@@ -12,6 +12,15 @@ description: Take the pages that already bring traffic on gost.by — entry page
 new card has to earn — an index entry and a position. Improving it moves that
 position; the 50 000th card only hopes for one.
 
+**This is about categories as much as products** (owner, 2026-12-05). The
+entry pages mostly *are* categories: on 05.12 the top three were
+«Оснастка к электроинструменту» (71 visits), «Нержавеющий крепеж» (66) and
+«Пневматическое и гидравлическое оборудование» (24), while the best product
+page had 9 — a category page ranks for the whole query family and sends the
+visitor on to the cards. So every run covers both, with its own checklist
+each (below), and a category is often the better place to spend an hour:
+one text, one title, and the whole department behind it.
+
 Arguments (all optional): `N` (default **30**), `DAYS` (default 30), scope
 `products` | `categories` | `all` (default all). Steps 1–3 are read-only;
 step 4 writes to prod and needs the owner's «да» for that run.
@@ -64,6 +73,8 @@ everywhere — a re-parse may still rewrite all of it.
 
 ## 2. What «идеальный вид» means
 
+## 2a. Products
+
 **The name is the title.** With no `seoTitle` the product page renders
 `<name> | Gost.by` and the meta description is built from name + brand +
 price — so on a ranking card the name *is* the snippet. Fix: the kind first,
@@ -71,7 +82,9 @@ then brand, model/article, this card's main figure; no quotes, no lowercase
 abbreviations («шмс»), no supplier's trade-offer label (`parser/product-name.ts`
 has the rule for label-only names), nothing invented — every number and Latin
 code must already be on the card. Then still write a `seoTitle`: the name
-carries the kind, the title carries the way it is searched. **Never the
+carries the kind, the title carries the way it is searched — and a `seoTitle`
+**equal to the name is stored but counts as nothing** (the storefront drops
+it, like a category's), so it has to say something the name does not. **Never the
 slug** — it is the indexed URL, and a rename only spends the position on a
 301.
 
@@ -104,11 +117,44 @@ means on this storefront), the brand filled in, the category right
 (`products/category-fit.ts`), the variant line so sizes switch instead of
 competing, and «Похожие» having something to show.
 
-**Categories** that bring entries (the three biggest do) need their own pass:
-the description we wrote, `seoDescription` 120–160 (one equal to the name
-counts as empty), the subcategory names a buyer would recognise, and nothing
-with a count of 0 on the page. The page title is templated («… купить в
-Беларуси — цены | Gost.by»), so leave `seoTitle` alone unless it is wrong.
+## 2b. Categories — the same work, other fields
+
+A category page is written through `PATCH /admin/categories/:id`
+(`name`, `description`, `seoTitle`, `seoDescription`; the same PATCH locks
+what it changes). What «идеально» means there:
+
+- **`description`** — the one text the page has, rendered as **plain text**
+  split into paragraphs: the first paragraph is the intro under the heading
+  (clamped at ~180 characters, so put the answer there), the whole of it goes
+  under the grid on page 1 only. No HTML, no links — a mention of a subtype
+  or a brand is what does the work. Name what is inside the department (the
+  kinds, the sizes, the standards, the brands), who buys it and what to check
+  when choosing; 500–900 characters in 2–4 paragraphs is what the 600 texts
+  of 04.12 settled on.
+- **`seoDescription`** — 120–160 characters, ending «Доставка по Беларуси,
+  оплата по безналу для организаций.» A value **equal to the name counts as
+  empty** (the parsers seed it with the name) and the page template is used
+  instead.
+- **`seoTitle`** — the template already says «<Название> купить в Беларуси —
+  цены | Gost.by», which beats a bare name; write one only when it says more
+  (a standard, a size range, the main brands) — `utils/category-seo.ts`
+  decides what counts as written, for the title and the description alike.
+- **`name`** — the searched wording wins over the supplier's
+  («Головки торцовые» → «Торцевые головки»); a rename does not move the URL,
+  but check `taxonomy-merges.ts` first: if the department exists twice, the
+  answer is a merge, not two good texts competing.
+- **The page itself**: nothing with a count of 0 may be listed (two layers
+  already enforce it — if you see one, that is a bug, not a text task); the
+  subcategory names should be ones a buyer recognises; the tile artwork is
+  the department's typical product, so a photoless leader makes the tile look
+  broken.
+- **Facets** (`PATCH /admin/specifications/:id/filterable`) belong to the
+  category, not the card: the deciding spec of *this* department turned on
+  gives a filtered listing for every size and standard.
+- **«Двигать» a category**: the header strip and the home tiles
+  (`PUT /admin/storefront` `headerCategories`, `Category.isFeatured`), which
+  is the strongest internal link on the site, and the order is the product
+  count — so a merge that puts the whole range on one page raises it twice.
 
 ## 3. «Двигать» — the levers we actually have
 
@@ -127,8 +173,8 @@ with a count of 0 on the page. The page title is templated («… купить �
 ## 4. Write (owner's «да» for this run)
 
 ```sh
-$SK/gost.sh patch admin/products/<id>  $W/patch-<id>.json   # name/texts/SEO
-$SK/gost.sh patch admin/categories/<id> $W/patch-cat.json
+$SK/gost.sh patch admin/products/<id>   $W/patch-<id>.json   # name/texts/SEO
+$SK/gost.sh patch admin/categories/<id> $W/patch-cat.json    # name/description/SEO
 ```
 Send **only the fields that change**: an admin PATCH locks every
 parser-owned field it changes (`lockedFields`) — that is what keeps the work
