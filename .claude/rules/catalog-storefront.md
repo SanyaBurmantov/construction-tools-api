@@ -128,6 +128,9 @@ Category tree and browsing API, facets, curated blocks, the home page, category 
   plate of one height, the name as a wordmark when there is no logo.
   th-tool.by's car-accessories root «Аксессуары» is non-core since then.
   A merged brand's old `/brand/<slug>` 301s to the survivor (`BrandAlias`).
+  `/brand` («Все бренды в каталоге») is **two tiles a row on a phone**
+  (owner, 2026-12-04): its `auto-fill, minmax(190px, 1fr)` grid fitted one
+  column in a 360 px viewport, so 141 brands read as one plate per screen.
   «Популярное:» under the search is `GET /search/popular` (terms ≥2
   visitors in 30 days) once there are three, else the first tiles.
 

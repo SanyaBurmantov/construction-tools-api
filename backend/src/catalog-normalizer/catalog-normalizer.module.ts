@@ -5,6 +5,7 @@ import { CatalogNormalizerController } from './catalog-normalizer.controller';
 import { CatalogNormalizerCron } from './catalog-normalizer.cron';
 import { CatalogNormalizerService } from './catalog-normalizer.service';
 import { CategoryNormalizerService } from './category-normalizer.service';
+import { ProductCategoryRepairService } from './product-category-repair.service';
 import { SpecNormalizerService } from './spec-normalizer.service';
 
 /**
@@ -25,6 +26,7 @@ import { SpecNormalizerService } from './spec-normalizer.service';
     CatalogNormalizerService,
     SpecNormalizerService,
     CategoryNormalizerService,
+    ProductCategoryRepairService,
     CatalogNormalizerCron,
   ],
   exports: [CatalogNormalizerService],

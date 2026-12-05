@@ -11,7 +11,9 @@ import {
   cleanProductTexts,
   type ProductTextFields,
 } from './supplier-text';
+import { isLabelOnlyName, type ProductNameContext } from './product-name';
 import { runsBackgroundJobs } from '../common/utils/process-role';
+import { FALLBACK_CATEGORY_SLUG } from '../common/constants/catalog';
 
 /** Ids per round trip; the texts themselves are read one product at a time. */
 const CHUNK = 500;
@@ -156,6 +158,8 @@ export class ProductTextCleanupService
         seoDescription: true,
         lockedFields: true,
         aiLockedFields: true,
+        categoryId: true,
+        brandId: true,
       },
     });
     if (!row) return false;
@@ -166,7 +170,10 @@ export class ProductTextCleanupService
     const fields: ProductTextFields = { name: row.name };
     for (const key of TEXT_FIELDS) if (!locked.has(key)) fields[key] = row[key];
 
-    const patch = cleanProductTexts(fields);
+    const patch = cleanProductTexts(fields, {
+      keepName: locked.has('name'),
+      ...(locked.has('name') ? {} : await this.nameContext(row)),
+    });
     if (!Object.keys(patch).length) return false;
     await this.prisma.product.update({
       where: { id },
@@ -174,6 +181,40 @@ export class ProductTextCleanupService
       data: { ...patch, contentUpdatedAt: new Date() },
     });
     return true;
+  }
+
+  /**
+   * The category and brand a name that is only a trade-offer label is rebuilt
+   * from (`product-name.ts`). Asked only for such a name — two indexed
+   * lookups on a handful of rows, not on every product of the pass.
+   */
+  private async nameContext(row: {
+    name: string;
+    categoryId: string | null;
+    brandId: string | null;
+  }): Promise<ProductNameContext> {
+    if (!isLabelOnlyName(row.name)) return {};
+    const [category, brand] = await Promise.all([
+      row.categoryId
+        ? this.prisma.category.findUnique({
+            where: { id: row.categoryId },
+            select: { name: true, slug: true },
+          })
+        : null,
+      row.brandId
+        ? this.prisma.brand.findUnique({
+            where: { id: row.brandId },
+            select: { name: true },
+          })
+        : null,
+    ]);
+    return {
+      categoryName:
+        category && category.slug !== FALLBACK_CATEGORY_SLUG
+          ? category.name
+          : null,
+      brandName: brand?.name ?? null,
+    };
   }
 
   private async saveCursor(value: string) {

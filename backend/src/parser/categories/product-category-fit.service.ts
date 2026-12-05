@@ -1,0 +1,125 @@
+import { Injectable } from '@nestjs/common';
+import { PrismaService } from '../../prisma/prisma.service';
+import { FALLBACK_CATEGORY_SLUG } from '../../common/constants/catalog';
+import {
+  categoryFitFor,
+  type CategoryFit,
+  type FitCandidate,
+} from '../../products/category-fit';
+
+/** How long a parent's children are reused for; a parse asks per product. */
+const CACHE_TTL_MS = 5 * 60_000;
+
+type CategoryRow = {
+  id: string;
+  name: string;
+  slug: string;
+  parentId: string | null;
+};
+
+/**
+ * Where a product belongs when the supplier's breadcrumb says otherwise
+ * (`products/category-fit.ts` holds the rule and the evidence).
+ *
+ * This is the **cause** side of the fix: it runs inside
+ * `ProductIdentityService.save()`, so every parse of a misfiled offer puts
+ * the product in the same place and a re-parse cannot drag it back — a
+ * nightly repair alone would be undone by the next crawl, and locking the
+ * field would freeze an admin's own correction out of the supplier's updates.
+ *
+ * Candidates are the **siblings** of the category the supplier named: that is
+ * where their misfiling happens (a lawnmower under «Подметальные машины» of
+ * the same garden section), and a product can never be thrown into another
+ * department by a word that happens to match. Lookups are cached per parent
+ * for five minutes — a batch of 150 products of one supplier walks a handful
+ * of categories.
+ */
+@Injectable()
+export class ProductCategoryFitService {
+  private readonly categories = new Map<
+    string,
+    { at: number; row: CategoryRow | null }
+  >();
+  private readonly children = new Map<
+    string,
+    { at: number; rows: FitCandidate[] }
+  >();
+
+  constructor(private readonly prisma: PrismaService) {}
+
+  /**
+   * The category this product should be in instead of `categoryId`, or null
+   * to keep what the supplier said — which is also the answer whenever the
+   * rule cannot tell.
+   */
+  async betterCategoryFor(
+    productName: string | null | undefined,
+    categoryId: string | null | undefined,
+  ): Promise<FitCandidate | null> {
+    return (await this.verdictFor(productName, categoryId)).moveTo ?? null;
+  }
+
+  /**
+   * The full verdict: whether the supplier's category matches the title, and
+   * where the product would go. A misfit with nowhere to go is reported and
+   * left alone — the repair pass counts those.
+   */
+  async verdictFor(
+    productName: string | null | undefined,
+    categoryId: string | null | undefined,
+  ): Promise<CategoryFit> {
+    if (!productName || !categoryId) return { fits: true };
+    const category = await this.category(categoryId);
+    // A root names a department, not a kind of item, and the parsers'
+    // fallback names nothing at all.
+    if (!category?.parentId) return { fits: true };
+    if (category.slug === FALLBACK_CATEGORY_SLUG) return { fits: true };
+
+    const fit = categoryFitFor(
+      productName,
+      category.name,
+      await this.siblings(category.parentId, categoryId),
+    );
+    return fit.moveTo?.id === categoryId ? { fits: true } : fit;
+  }
+
+  /** Forget the cached tree — for a test, or after a merge moved branches. */
+  reset() {
+    this.categories.clear();
+    this.children.clear();
+  }
+
+  private async category(id: string): Promise<CategoryRow | null> {
+    const cached = this.categories.get(id);
+    if (cached && Date.now() - cached.at < CACHE_TTL_MS) return cached.row;
+    const row = await this.prisma.category.findUnique({
+      where: { id },
+      select: { id: true, name: true, slug: true, parentId: true },
+    });
+    this.categories.set(id, { at: Date.now(), row });
+    return row;
+  }
+
+  private async siblings(
+    parentId: string,
+    exceptId: string,
+  ): Promise<FitCandidate[]> {
+    const cached = this.children.get(parentId);
+    const rows =
+      cached && Date.now() - cached.at < CACHE_TTL_MS
+        ? cached.rows
+        : await this.loadChildren(parentId);
+    return rows.filter((row) => row.id !== exceptId);
+  }
+
+  private async loadChildren(parentId: string): Promise<FitCandidate[]> {
+    // No `_count` here on purpose: a children query is a list query, and the
+    // rule only uses the size to break a tie between two equal names.
+    const rows = await this.prisma.category.findMany({
+      where: { parentId, isVisible: true },
+      select: { id: true, name: true, pathKey: true },
+    });
+    this.children.set(parentId, { at: Date.now(), rows });
+    return rows;
+  }
+}

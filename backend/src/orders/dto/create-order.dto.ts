@@ -118,7 +118,9 @@ export class CreateOrderDto {
 
   @ApiProperty({
     required: false,
-    description: 'Юридический адрес плательщика',
+    description:
+      'Юридический адрес плательщика. Форма его больше не спрашивает ' +
+      '(owner, 2026-12-05) — если не передан, берём адрес из реестра МНС по УНП.',
   })
   @IsOptional()
   @Transform(emptyToUndefined)
@@ -126,20 +128,38 @@ export class CreateOrderDto {
   @Length(5, 300)
   payerAddress?: string;
 
-  @ApiProperty({ required: false, description: 'Расчётный счёт плательщика' })
+  /**
+   * Банковские реквизиты плательщика **не используются** (owner, 2026-12-05:
+   * «не нужны в принципе»): счёт выставляется на УНП, а свои реквизиты
+   * плательщик указывает в собственном платёжном поручении. Поля приняты и
+   * проигнорированы, чтобы старая открытая вкладка магазина не получила 400.
+   */
+  @ApiProperty({
+    required: false,
+    deprecated: true,
+    description: 'Не используется',
+  })
   @IsOptional()
   @Transform(emptyToUndefined)
   @IsBankAccount()
   payerAccount?: string;
 
-  @ApiProperty({ required: false, description: 'Банк плательщика' })
+  @ApiProperty({
+    required: false,
+    deprecated: true,
+    description: 'Не используется',
+  })
   @IsOptional()
   @Transform(emptyToUndefined)
   @IsString()
   @Length(2, 200)
   payerBankName?: string;
 
-  @ApiProperty({ required: false, description: 'БИК банка плательщика' })
+  @ApiProperty({
+    required: false,
+    deprecated: true,
+    description: 'Не используется',
+  })
   @IsOptional()
   @Transform(emptyToUndefined)
   @IsBic()

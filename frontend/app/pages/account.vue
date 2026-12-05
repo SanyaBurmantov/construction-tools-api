@@ -295,10 +295,6 @@ const profile = reactive({
 const requisites = reactive<CompanyRequisitesModel>({
   companyName: '',
   taxId: '',
-  legalAddress: '',
-  bankAccount: '',
-  bankName: '',
-  bankBic: '',
 })
 
 function fillProfileForm() {
@@ -309,10 +305,6 @@ function fillProfileForm() {
   profile.phone = user.value.phone ?? ''
   requisites.companyName = user.value.companyName ?? ''
   requisites.taxId = user.value.taxId ?? ''
-  requisites.legalAddress = user.value.legalAddress ?? ''
-  requisites.bankAccount = user.value.bankAccount ?? ''
-  requisites.bankName = user.value.bankName ?? ''
-  requisites.bankBic = user.value.bankBic ?? ''
 }
 
 const isCompany = computed(() => profile.customerType === 'COMPANY')
@@ -325,7 +317,9 @@ async function saveProfile() {
     profileError.value = 'Для юридического лица укажите название организации'
     return
   }
-  const problem = isCompany.value ? requisitesProblem(requisites) : ''
+  const problem = isCompany.value
+    ? requisitesProblem({ taxId: requisites.taxId })
+    : ''
   if (problem) {
     profileError.value = problem
     return
@@ -342,10 +336,6 @@ async function saveProfile() {
         ? {
             companyName: requisites.companyName.trim(),
             taxId: requisites.taxId.trim(),
-            legalAddress: requisites.legalAddress.trim(),
-            bankAccount: requisites.bankAccount.trim(),
-            bankName: requisites.bankName.trim(),
-            bankBic: requisites.bankBic.trim(),
           }
         : {}),
     })
@@ -523,12 +513,6 @@ useSeoMeta({ title: 'Личный кабинет | Gost.by', robots: 'noindex,no
               <div v-if="user?.customerType === 'COMPANY'">
                 <dt>УНП</dt>
                 <dd>{{ user?.taxId || '—' }}</dd>
-              </div>
-              <div v-if="user?.customerType === 'COMPANY'">
-                <dt>Реквизиты для счёта</dt>
-                <dd>
-                  {{ user?.bankAccount && user?.legalAddress ? 'заполнены' : 'не заполнены — в «Настройках»' }}
-                </dd>
               </div>
               <div>
                 <dt>{{ user?.customerType === 'COMPANY' ? 'Контактное лицо' : 'Имя' }}</dt>
@@ -866,9 +850,10 @@ useSeoMeta({ title: 'Личный кабинет | Gost.by', robots: 'noindex,no
             </UiField>
 
             <template v-if="isCompany">
-              <h3 class="form-subtitle">Реквизиты для счёта</h3>
+              <h3 class="form-subtitle">Организация для счёта</h3>
               <p class="form-note">
-                Подставляются в каждый заказ с оплатой по счёту — заполните один раз.
+                Подставляется в каждый заказ с оплатой по счёту — заполните
+                один раз. Банковские реквизиты не нужны: счёт выставляем по УНП.
               </p>
               <AccountCompanyRequisites v-model="requisites" id-prefix="acc" />
             </template>

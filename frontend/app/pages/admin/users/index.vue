@@ -59,10 +59,6 @@ const blankForm = () => ({
   phone: '',
   companyName: '',
   taxId: '',
-  legalAddress: '',
-  bankAccount: '',
-  bankName: '',
-  bankBic: '',
 })
 
 const form = reactive(blankForm())
@@ -87,10 +83,6 @@ function openEdit(row: AdminUser) {
     phone: row.phone ?? '',
     companyName: row.companyName ?? '',
     taxId: row.taxId ?? '',
-    legalAddress: row.legalAddress ?? '',
-    bankAccount: row.bankAccount ?? '',
-    bankName: row.bankName ?? '',
-    bankBic: row.bankBic ?? '',
   })
   formError.value = ''
   editorOpen.value = true
@@ -115,7 +107,9 @@ async function save() {
     formError.value = 'Для юридического лица укажите название организации'
     return
   }
-  const requisitesError = isCompany.value ? requisitesProblem(form) : ''
+  const requisitesError = isCompany.value
+    ? requisitesProblem({ taxId: form.taxId })
+    : ''
   if (requisitesError) {
     formError.value = requisitesError
     return
@@ -131,10 +125,6 @@ async function save() {
     phone: form.phone.trim(),
     companyName: form.companyName.trim(),
     taxId: form.taxId.trim(),
-    legalAddress: form.legalAddress.trim(),
-    bankAccount: form.bankAccount.trim(),
-    bankName: form.bankName.trim(),
-    bankBic: form.bankBic.trim(),
   }
 
   saving.value = true

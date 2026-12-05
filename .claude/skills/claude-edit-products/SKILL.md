@@ -5,10 +5,12 @@ description: Rewrite product descriptions on gost.by with Claude itself (not Dee
 
 # /claude-edit-products — Claude rewrites product descriptions
 
-Arguments (all optional): `N` (default **100**), a root category slug
-(`krepezh`, `elektroinstrument`… — first segment of `Category.pathKey`; empty
-= the whole catalogue), a seed (default: today's date, so a rerun picks other
-products).
+Arguments (all optional): `N` (default **100**), a scope — `Category.pathKey`
+prefixes, comma-separated (`krepezh`, `krepezh/nerzhaveyushchii-krepezh,
+osnastka-k-elektroinstrumentu`; empty = the whole catalogue), a seed (default:
+today's date, so a rerun picks other products), a stock filter
+(`cep.sh export … OUT.json in_stock`). The advertised categories have their
+own skill, `/random-card-normalize`.
 
 **One writer, not a swarm.** One subagent writes all N cards in parts of 20
 (at most two subagents for N > 100). On 2026-11-09 ten parallel subagents on

@@ -13,6 +13,7 @@
 import { PrismaClient } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { ProductIdentityService } from './product-identity.service';
+import { ProductCategoryFitService } from './categories/product-category-fit.service';
 
 const url = process.env.SPEC_FOLD_TEST_DATABASE_URL ?? '';
 const safe = /\/[^/?]+_test(\?|$)/.test(url);
@@ -22,7 +23,10 @@ describeDb('specifications of a product that changed category', () => {
   const prisma = new PrismaClient({
     datasources: { db: { url } },
   }) as unknown as PrismaService;
-  const identity = new ProductIdentityService(prisma);
+  const identity = new ProductIdentityService(
+    prisma,
+    new ProductCategoryFitService(prisma),
+  );
   let oldCat = '';
   let newCat = '';
 

@@ -11,6 +11,10 @@ import {
   isPlaceholderCategory,
   normalizeCategoryName,
 } from '../parser/categories/taxonomy';
+import {
+  TAXONOMY_MERGES,
+  taxonomyMergeProblems,
+} from '../parser/categories/taxonomy-merges';
 
 export type CategoryNormalizeReport = {
   /** Products hidden because their source's own filters exclude them now. */
@@ -26,6 +30,11 @@ export type CategoryNormalizeReport = {
   placeholdersRemoved: number;
   /** Supplier roots merged into a canonical root. */
   rootsMerged: number;
+  /**
+   * Parallel sections folded into one page (`taxonomy-merges.ts`): «Головки
+   * торцовые» into «Торцевые головки», the four «Съёмники» into one…
+   */
+  parallelSectionsMerged: number;
   /** Categories deleted for holding neither products nor children. */
   emptyCategoriesRemoved: number;
   /** Nothing was written — the run only reported what it would do. */
@@ -68,12 +77,15 @@ export class CategoryNormalizerService {
 
   async normalize(dryRun = false): Promise<CategoryNormalizeReport> {
     // Order matters. Filtering reads the tree as the suppliers built it, so it
-    // runs before any merge renames a branch; pruning runs last, once the
-    // merges have emptied whatever they are going to empty.
+    // runs before any merge renames a branch; the curated section merges run
+    // after the root merges (a rule's `pathKey` is the one a root merge has
+    // already re-keyed); pruning runs last, once the merges have emptied
+    // whatever they are going to empty.
     const { hidden: filteredOut, restored: filteredBack } =
       await this.applySourceCategoryFilters(dryRun);
     const placeholders = await this.absorbPlaceholderCategories(dryRun);
     const rootsMerged = await this.unifyRoots(dryRun);
+    const parallelSectionsMerged = await this.mergeParallelSections(dryRun);
     const emptyCategoriesRemoved = await this.pruneEmptyCategories(dryRun);
     const unmappedRoots = await this.findUnmappedRoots();
 
@@ -82,6 +94,7 @@ export class CategoryNormalizerService {
       filteredBack,
       ...placeholders,
       rootsMerged,
+      parallelSectionsMerged,
       emptyCategoriesRemoved,
       dryRun,
       unmappedRoots,
@@ -312,6 +325,70 @@ export class CategoryNormalizerService {
       } catch (error) {
         this.logger.warn(
           `Could not merge root "${root.name}" into "${target.name}": ${
+            error instanceof Error ? error.message : String(error)
+          }`,
+        );
+      }
+    }
+
+    return merged;
+  }
+
+  /**
+   * Folds the hand-written list of parallel sections
+   * (`parser/categories/taxonomy-merges.ts`) into one page each.
+   *
+   * Idempotent in the only way that matters: once a merge has happened the
+   * source `pathKey` is gone (it lives on as a `CategoryPathAlias` pointing
+   * at the survivor), so the rule finds nothing and does nothing. A rule
+   * whose source the suppliers never created is silent too; a rule whose
+   * **target** is missing is a mistake in the list and says so in the log.
+   */
+  private async mergeParallelSections(dryRun: boolean): Promise<number> {
+    const problems = taxonomyMergeProblems();
+    if (problems.length) {
+      // A broken list must not move products around; the spec catches this
+      // before a deploy, this is the belt for a hand-edited DB.
+      this.logger.error(
+        `Parallel-section merges are not applied — the list is broken: ${problems.join('; ')}`,
+      );
+      return 0;
+    }
+
+    const keys = TAXONOMY_MERGES.flatMap((merge) => [merge.from, merge.into]);
+    const rows = await this.prisma.category.findMany({
+      where: { pathKey: { in: keys } },
+      select: { id: true, name: true, pathKey: true },
+    });
+    const byPathKey = new Map(rows.map((row) => [row.pathKey, row]));
+
+    let merged = 0;
+    for (const rule of TAXONOMY_MERGES) {
+      const source = byPathKey.get(rule.from);
+      if (!source) continue;
+      const target = byPathKey.get(rule.into);
+      if (!target) {
+        this.logger.warn(
+          `Parallel-section merge skipped: "${rule.into}" does not exist (for "${rule.from}")`,
+        );
+        continue;
+      }
+      if (source.id === target.id) continue;
+
+      if (dryRun) {
+        merged++;
+        continue;
+      }
+
+      try {
+        await this.merges.merge(source.id, target.id);
+        this.logger.log(
+          `Merged "${source.name}" (${rule.from}) into "${target.name}" (${rule.into}): ${rule.why}`,
+        );
+        merged++;
+      } catch (error) {
+        this.logger.warn(
+          `Could not merge "${rule.from}" into "${rule.into}": ${
             error instanceof Error ? error.message : String(error)
           }`,
         );

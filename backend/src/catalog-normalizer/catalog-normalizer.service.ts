@@ -9,6 +9,10 @@ import {
   CategoryNormalizerService,
   CategoryNormalizeReport,
 } from './category-normalizer.service';
+import {
+  ProductCategoryRepairService,
+  ProductCategoryRepairReport,
+} from './product-category-repair.service';
 
 /** Monitoring key, so a normalizer run shows up in /health/parser. */
 export const CATALOG_NORMALIZE_KEY = 'catalog-normalize';
@@ -24,6 +28,12 @@ export type CatalogNormalizeReport = {
    * current category holds the same characteristic, moved where it did not.
    */
   movedProductSpecs: { dropped: number; moved: number };
+  /**
+   * Products the suppliers filed under a category their own name contradicts
+   * — moved to the neighbour that names them, or reported where there is
+   * none (`products/category-fit.ts`).
+   */
+  misfiledProducts: ProductCategoryRepairReport;
   durationMs: number;
 };
 
@@ -51,6 +61,7 @@ export class CatalogNormalizerService {
     private readonly categories: CategoryNormalizerService,
     private readonly status: ParserRuntimeStatusService,
     private readonly identity: ProductIdentityService,
+    private readonly misfiled: ProductCategoryRepairService,
   ) {}
 
   get isRunning() {
@@ -129,6 +140,10 @@ export class CatalogNormalizerService {
       // but a run that merges categories will fold a few more specifications
       // than its preview promised — never fewer.
       const categories = await this.categories.normalize(dryRun);
+      // Products before specifications, and after the categories they may
+      // move into exist: a moved product leaves its characteristics in the
+      // category it came from, and the fold below is what carries them over.
+      const misfiledProducts = await this.misfiled.repair(dryRun);
       // Before the spec pass, so the rows that move land in the categories
       // it then folds and normalizes. A parse does the same per product;
       // this catches products moved without a re-parse (admin, offline
@@ -143,6 +158,7 @@ export class CatalogNormalizerService {
         dryRun,
         specs,
         categories,
+        misfiledProducts,
         movedProductSpecs,
         durationMs: Date.now() - startedAt,
       };

@@ -258,5 +258,23 @@ usePageSeo({ title: 'Бренды', description, path: '/brand' })
   .toolbar-search {
     width: 100%;
   }
+
+  /*
+   * Two tiles a row on a phone (owner, 2026-12-04). `auto-fill` with a 190px
+   * minimum fits one column in a 360px viewport, so «Все бренды» read as a
+   * single column of big plates — 141 brands, one screen each.
+   */
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+  }
+
+  .tile-media {
+    padding: var(--space-3);
+  }
+
+  .tile-body {
+    padding: var(--space-2) var(--space-3);
+  }
 }
 </style>

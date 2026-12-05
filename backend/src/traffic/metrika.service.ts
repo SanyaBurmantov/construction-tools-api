@@ -329,6 +329,11 @@ export class MetrikaService {
             }),
           {} as MetrikaDataResponse,
         ),
+        // 500 rows, not 100, for the same reason as «не найдено»: Metrika
+        // counts a *full URL*, so `/catalog` arrives as one row per filter
+        // combination and `?page=2` as its own. `pathRows` adds them up by
+        // path, and a row left outside the limit is lost from that sum —
+        // `/catalog` read 15 visits against our own counter's 282 (05.12).
         attempt(
           'страницы входа',
           () =>
@@ -339,7 +344,7 @@ export class MetrikaService {
               metrics: 'ym:s:visits',
               dimensions: 'ym:s:startURL',
               sort: '-ym:s:visits',
-              limit: 100,
+              limit: 500,
             }),
           {} as MetrikaDataResponse,
         ),
@@ -353,7 +358,7 @@ export class MetrikaService {
               metrics: 'ym:pv:pageviews',
               dimensions: 'ym:pv:URL',
               sort: '-ym:pv:pageviews',
-              limit: 100,
+              limit: 500,
             }),
           {} as MetrikaDataResponse,
         ),

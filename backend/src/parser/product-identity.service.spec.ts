@@ -1,5 +1,21 @@
 import { Prisma } from '@prisma/client';
 import { ProductIdentityService } from './product-identity.service';
+import { ProductCategoryFitService } from './categories/product-category-fit.service';
+
+/**
+ * The service under test. The category-fit rule has its own spec
+ * (`products/category-fit.spec.ts`) and its own tree to judge by; here it
+ * answers «keep the supplier's category», which is what every expectation
+ * below assumes unless it passes its own stub.
+ */
+const identityService = (
+  prisma: PrismaService,
+  categoryFit: Partial<ProductCategoryFitService> = {},
+) =>
+  new ProductIdentityService(prisma, {
+    betterCategoryFor: () => Promise.resolve(null),
+    ...categoryFit,
+  } as ProductCategoryFitService);
 import { PrismaService } from '../prisma/prisma.service';
 
 const uniqueViolation = (target: string[]) =>
@@ -21,6 +37,8 @@ function createService(
       string,
       Array<{ sourceId: string; url: string; name: string }>
     >;
+    /** Where the category-fit rule says a product belongs, if anywhere. */
+    betterCategory?: { id: string; name: string; pathKey: string } | null;
     /** The product's current values, for the owner rule. */
     current?: Record<string, Record<string, unknown>>;
   } = {},
@@ -104,7 +122,9 @@ function createService(
   } as unknown as PrismaService;
 
   return {
-    service: new ProductIdentityService(prisma),
+    service: identityService(prisma, {
+      betterCategoryFor: () => Promise.resolve(options.betterCategory ?? null),
+    }),
     prisma,
     created,
     createdData,
@@ -255,6 +275,58 @@ describe('ProductIdentityService.save', () => {
     });
 
     expect(created).toEqual([{ slug: 'product' }]);
+  });
+});
+
+describe('ProductIdentityService: the supplier filed the product wrong', () => {
+  const misfiled = {
+    update: {
+      name: 'Газонокосилка аккумуляторная WORTEX CLM 3640-1 Li',
+      categoryId: 'podmetalnye-mashiny',
+    },
+    create: {
+      name: 'Газонокосилка аккумуляторная WORTEX CLM 3640-1 Li',
+      slug: 'gazonokosilka',
+      categoryId: 'podmetalnye-mashiny',
+      priceCurrency: 'BYN',
+    },
+  };
+
+  // The move has to happen in the parse itself: a nightly repair alone would
+  // be undone by the next crawl of the same breadcrumb.
+  it('writes the category its own name asks for, on every parse', async () => {
+    const { service, updated } = createService({
+      offers: { 's1|https://x/1': 'product-7' },
+      betterCategory: {
+        id: 'gazonokosilki',
+        name: 'Газонокосилки',
+        pathKey: 'sadovaya-tehnika/gazonokosilki',
+      },
+    });
+
+    await service.save({
+      sourceId: 's1',
+      url: 'https://x/1',
+      baseSlug: 'gazonokosilka',
+      data: misfiled,
+    });
+
+    expect(updated.map((row) => row.data?.categoryId)).toEqual([
+      'gazonokosilki',
+    ]);
+  });
+
+  it('keeps the supplier’s category when the rule has nothing to say', async () => {
+    const { service, createdData } = createService({ betterCategory: null });
+
+    await service.save({
+      sourceId: 's1',
+      url: 'https://x/2',
+      baseSlug: 'gazonokosilka',
+      data: misfiled,
+    });
+
+    expect(createdData[0].categoryId).toBe('podmetalnye-mashiny');
   });
 });
 
@@ -545,9 +617,9 @@ describe('ProductIdentityService.upsertBrand', () => {
       },
     } as unknown as PrismaService;
 
-    await expect(
-      new ProductIdentityService(prisma).upsertBrand('Makita'),
-    ).resolves.toBe('brand-1');
+    await expect(identityService(prisma).upsertBrand('Makita')).resolves.toBe(
+      'brand-1',
+    );
   });
 
   it('ignores a name that slugifies to nothing', async () => {
@@ -570,7 +642,7 @@ describe('ProductIdentityService brand aliases', () => {
     } as unknown as PrismaService;
 
     await expect(
-      new ProductIdentityService(prisma).upsertBrand('Makita Corp'),
+      identityService(prisma).upsertBrand('Makita Corp'),
     ).resolves.toBe('makita');
     expect(upsert).not.toHaveBeenCalled();
   });

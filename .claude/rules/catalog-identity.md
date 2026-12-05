@@ -109,6 +109,55 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   (`FALLBACK_CATEGORY_SLUG`) is created `isVisible: false`, so it is in no
   storefront listing; its URL and its products' URLs still work.
 
+- **A product goes where its own name says, not where the supplier filed it**
+  (2026-12-04, `products/category-fit.ts` + `parser/categories/product-category-fit.service.ts`).
+  We import every supplier category, so a wrong breadcrumb is not filtered —
+  it is visible in the shop: tools.by returned «Садовая техника … /
+  Подметальные машины» for a WORTEX lawnmower and «… / Опрыскиватели
+  аккумуляторные» for a MAKITA cordless hedge trimmer, and 100 «уцененный»
+  cards sat in 36 categories, 18 of them unrelated. The rule compares the
+  **kinds** a category name claims («Секаторы, кусторезы, ножницы, ножи» names
+  four, «Оснастка к электроинструменту» none we can judge by) with the
+  product's own head noun (`offers/item-kind.ts`), and is deliberately
+  one-sided: it moves a product only into a **sibling** of the supplier's
+  category whose name holds the title's own head noun (a synonym is enough to
+  leave a product alone, never to move it), and a title that repeats a
+  distinctive word of its category («Пассатижи переставные» in «Клещи
+  переставные», «Мойка высокого давления» in «Аппараты высокого давления»)
+  corroborates the breadcrumb — a power-source word («аккумуляторный»,
+  «электрический») does not. A misfit with nowhere better to go stays and is
+  only counted. Measured on 2 146 real cards of 80 categories before it
+  shipped: 11 moves, no wrong one; the first draft moved 103 and several were
+  wrong (that is what the two guards are for). It runs **inside
+  `ProductIdentityService.save()`** — that is the fix for the cause, so a
+  re-parse of the same breadcrumb keeps the product in place without locking
+  the field (an admin's own move still wins through `lockedFields`) — and
+  again over the stored catalogue in `ProductCategoryRepairService`, a step of
+  the nightly normalizer (once per `CATEGORY_FIT_RULE_VERSION`, resumable
+  cursor, ≤300 moves a night, `lockedFields: categoryId` skipped) — every
+  source does re-parse (th-tool.by through its Belarusian proxy, owner
+  2026-12-05), but a full cycle is the 5–7 day queue, and a delisted offer is
+  never parsed again. It runs before `foldMovedSpecifications`, so a moved
+  product's characteristics follow it the same night.
+
+- **Parallel sections are merged from a written list**
+  (`parser/categories/taxonomy-merges.ts`, 2026-12-04). `taxonomy.ts` unifies
+  roots by synonym and `CategoryDuplicatesCron` folds same-named siblings;
+  neither sees two suppliers describing one department in different words in
+  different places — «Торцевые головки» (4 324) beside «Головки торцовые»
+  (3 307 in 20 subcategories), «Съёмники» in four places, bottle and trolley
+  jacks twice, multimeters twice, «Отвёртки» three times. Two pages competed
+  for one query with half the range each. The list is 21 judgement calls with
+  the prod counts and the reason for each survivor (the searched name, the
+  cleaner URL, the better home in the tree, then size); `taxonomyMergeProblems()`
+  refuses a list that merges a branch into its own subtree, repeats a source or
+  chains two rules, and the spec runs it. `CategoryNormalizerService.mergeParallelSections()`
+  applies them nightly through `CategoryMergeService.merge()`, after the root
+  merges and before the pruning. It is idempotent for the only reason that
+  matters: the merge leaves the old `pathKey` as a `CategoryPathAlias`, so the
+  next parse of the supplier's own breadcrumb lands in the survivor instead of
+  rebuilding the branch.
+
 - **One product, many supplier offers** (`offers/`). `Product` is the canonical
   card; `SourceProduct` rows hanging off it are competing supplier offers.
   Matching (`product-matching.ts`, pure and unit-tested) ranks signals
