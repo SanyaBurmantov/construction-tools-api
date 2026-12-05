@@ -942,9 +942,6 @@ describe('OrdersService.createOrder — payer', () => {
       companyName: 'ООО «Ромашка»',
       taxId: '391807521',
       legalAddress: null,
-      bankAccount: null,
-      bankName: null,
-      bankBic: null,
     });
 
     await service.createOrder(
@@ -962,7 +959,7 @@ describe('OrdersService.createOrder — payer', () => {
     expect(data.payerTaxId).toBe('391807521');
   });
 
-  it('takes an organisation’s invoice order from 50 BYN and delivers free from 300', async () => {
+  it('takes an organisation’s invoice order from 50 BYN and delivers free from 600', async () => {
     delete process.env.ORDER_MIN_INDIVIDUAL;
     delete process.env.ORDER_MIN_COMPANY;
     const invoice = {
@@ -990,15 +987,66 @@ describe('OrdersService.createOrder — payer', () => {
       deliveryCost: 20,
     });
 
-    const free = buildService([drill]);
-    await free.service.createOrder({
+    // Three drills are 300 BYN: the old threshold, no longer one.
+    const under = buildService([drill]);
+    await under.service.createOrder({
       ...invoice,
       items: [{ productId: 'p1', quantity: 3 }],
     });
+    expect(under.createMock.mock.calls[0][0].data).toMatchObject({
+      deliveryCost: 20,
+      total: 320,
+    });
+
+    const free = buildService([drill]);
+    await free.service.createOrder({
+      ...invoice,
+      items: [{ productId: 'p1', quantity: 6 }],
+    });
     expect(free.createMock.mock.calls[0][0].data).toMatchObject({
       deliveryCost: 0,
-      total: 300,
+      total: 600,
     });
+  });
+
+  // Nobody types the payer's legal address any more (owner, 2026-12-05); the
+  // УНП check that every invoice order runs already knows it.
+  it('takes the payer’s address from the tax registry', async () => {
+    const registry = {
+      assertBillable: jest.fn(() =>
+        Promise.resolve({
+          status: 'found' as const,
+          payer: {
+            unp: '391807521',
+            shortName: 'ООО «Ромашка»',
+            fullName: 'ООО «Ромашка»',
+            address: 'г. Витебск, ул. Ленина, 1',
+            active: true,
+            state: null,
+          },
+        }),
+      ),
+    } as unknown as PayerRegistryService;
+    const { service, createMock } = buildService(
+      [drill],
+      undefined,
+      undefined,
+      1,
+      registry,
+    );
+
+    await service.createOrder({
+      ...baseCustomer,
+      paymentMethod: 'INVOICE',
+      payerName: 'ООО «Ромашка»',
+      payerTaxId: '391807521',
+      deliveryMethod: 'PICKUP',
+      items: [{ productId: 'p1', quantity: 1 }],
+    });
+
+    const data = createMock.mock.calls[0][0].data as Record<string, unknown>;
+    expect(data.payerAddress).toBe('г. Витебск, ул. Ленина, 1');
+    expect(data.payerAccount).toBeNull();
   });
 
   it('refuses a guest invoice without an organisation', async () => {

@@ -46,16 +46,24 @@ export function isValidBic(value: string): boolean {
   return /^[A-Z]{4}BY[A-Z0-9]{2}([A-Z0-9]{3})?$/.test(compact(value))
 }
 
+/**
+ * Everything this module can check. Only the **seller's** own requisites
+ * (`/admin/settings`) still carry a bank account and a БИК: a buyer is never
+ * asked for them (owner, 2026-12-05 — «они не нужны в принципе»; an invoice
+ * is made out to a УНП, and the payer's bank fills its own part in).
+ */
 export type RequisitesForm = {
   taxId: string
-  legalAddress: string
   bankAccount: string
   bankName: string
   bankBic: string
 }
 
-/** The organisation block of a form: its name plus the requisites. */
-export type CompanyRequisitesModel = RequisitesForm & { companyName: string }
+/** The organisation block of a buyer's form: who the invoice is made out to. */
+export type CompanyRequisitesModel = {
+  companyName: string
+  taxId: string
+}
 
 /**
  * The first problem with what was typed, or '' when it is fine. Blank fields

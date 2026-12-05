@@ -2,9 +2,15 @@
 import type { CompanyRequisitesModel } from '~/utils/requisites'
 
 /**
- * The organisation's invoice requisites — one set of fields for the account
- * settings, checkout and the admin user page. Each field reports its own
- * problem as soon as there is enough of it to judge.
+ * Who the invoice is made out to — one set of fields for the account
+ * settings, checkout, the invoice panel and the admin user page.
+ *
+ * Two fields, and that is deliberate (owner, 2026-12-05): the legal address,
+ * the account number, the bank and its БИК were asked here and «не нужны в
+ * принципе» — the УНП identifies the payer, the tax registry gives us the
+ * address, and the payer's bank details belong to the payer's own payment
+ * order, not to our invoice. Our *own* requisites (`/admin/settings`) still
+ * carry all of it: a счёт without the seller's account number cannot be paid.
  */
 const model = defineModel<CompanyRequisitesModel>({ required: true })
 
@@ -21,40 +27,29 @@ const props = withDefaults(
 const id = (name: string) => `${props.idPrefix}-${name}`
 
 /**
- * The tax registry fills the name and address from the УНП
- * (`useUnpLookup`). Only blank fields — or what the registry itself filled a
- * moment ago — are overwritten, so a name typed by hand is kept.
+ * The tax registry fills the organisation's name from the УНП
+ * (`useUnpLookup`). Only a blank field — or what the registry itself filled a
+ * moment ago — is overwritten, so a name typed by hand is kept. The address
+ * comes from the same answer, but nobody is asked for it: the order takes it
+ * from the registry on the server (`orders/order-payer.ts`).
  */
 const unp = computed(() => model.value.taxId)
 const { state: unpState, problem: unpProblem, hint: unpHint } = useUnpLookup(unp)
-const filledFromRegistry = { companyName: '', legalAddress: '' }
+let filledFromRegistry = ''
 watch(unpState, (current) => {
   if (current.status !== 'found' || !current.payer.active) return
-  const fill = (key: 'companyName' | 'legalAddress', value: string | null) => {
-    if (!value) return
-    const now = model.value[key].trim()
-    if (!now || now === filledFromRegistry[key]) {
-      model.value[key] = value
-      filledFromRegistry[key] = value
-    }
+  const name = current.payer.shortName
+  if (!name) return
+  const now = model.value.companyName.trim()
+  if (!now || now === filledFromRegistry) {
+    model.value.companyName = name
+    filledFromRegistry = name
   }
-  fill('companyName', current.payer.shortName)
-  fill('legalAddress', current.payer.address)
 })
 
 const taxIdError = computed(() =>
   model.value.taxId.trim().length >= 9 && !isValidUnp(model.value.taxId)
     ? 'Контрольная цифра УНП не сходится — проверьте номер'
-    : ''
-)
-const accountError = computed(() =>
-  model.value.bankAccount.trim().length >= 28 && !isValidAccount(model.value.bankAccount)
-    ? 'Проверьте номер счёта: формат BY00XXXX0000…, 28 символов'
-    : ''
-)
-const bicError = computed(() =>
-  model.value.bankBic.trim().length >= 8 && !isValidBic(model.value.bankBic)
-    ? 'БИК белорусского банка — например AKBBBY2X'
     : ''
 )
 </script>
@@ -67,31 +62,13 @@ const bicError = computed(() =>
         :required="requireTaxId"
         :for="id('tax')"
         :error="taxIdError || unpProblem"
-        :hint="unpHint || 'Название и адрес подставим из реестра МНС'"
+        :hint="unpHint || 'Название подставим из реестра МНС'"
       >
         <UiInput :id="id('tax')" v-model="model.taxId" placeholder="123456789" inputmode="numeric" />
       </UiField>
 
       <UiField label="Название организации или ИП" required :for="id('company')">
         <UiInput :id="id('company')" v-model="model.companyName" placeholder="ООО «Ромашка»" autocomplete="organization" />
-      </UiField>
-    </div>
-
-    <UiField label="Юридический адрес" :for="id('address')">
-      <UiInput :id="id('address')" v-model="model.legalAddress" placeholder="г. Витебск, ул. …, д. …" />
-    </UiField>
-
-    <UiField label="Расчётный счёт" :for="id('account')" :error="accountError">
-      <UiInput :id="id('account')" v-model="model.bankAccount" placeholder="BY00 XXXX 0000 0000 0000 0000 0000" />
-    </UiField>
-
-    <div class="grid">
-      <UiField label="Банк" :for="id('bank')">
-        <UiInput :id="id('bank')" v-model="model.bankName" placeholder="ОАО «…»" />
-      </UiField>
-
-      <UiField label="БИК" :for="id('bic')" :error="bicError">
-        <UiInput :id="id('bic')" v-model="model.bankBic" placeholder="AKBBBY2X" />
       </UiField>
     </div>
   </div>

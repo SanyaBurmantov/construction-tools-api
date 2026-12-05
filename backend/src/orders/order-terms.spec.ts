@@ -7,7 +7,7 @@ describe('order terms', () => {
     expect(terms).toEqual({
       minIndividual: 200,
       minCompany: 50,
-      freeDeliveryCompanyFrom: 300,
+      freeDeliveryCompanyFrom: 600,
       courier: 20,
       post: 10,
     });
@@ -23,9 +23,11 @@ describe('order terms', () => {
     expect(orderMinimum(terms, true)).toBe(50);
   });
 
-  it('delivers free to an organisation from 300', () => {
-    expect(deliveryCostFor(terms, 'COURIER', true, 300)).toBe(0);
-    expect(deliveryCostFor(terms, 'POST', true, 299.99)).toBe(10);
+  it('delivers free to an organisation from 600', () => {
+    expect(deliveryCostFor(terms, 'COURIER', true, 600)).toBe(0);
+    expect(deliveryCostFor(terms, 'POST', true, 599.99)).toBe(10);
+    // The old threshold is not a threshold any more.
+    expect(deliveryCostFor(terms, 'COURIER', true, 300)).toBe(20);
     expect(deliveryCostFor(terms, 'COURIER', false, 5000)).toBe(20);
     expect(deliveryCostFor(terms, 'PICKUP', false, 0)).toBe(0);
   });

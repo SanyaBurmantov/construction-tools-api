@@ -45,8 +45,8 @@ Checkout and terms of sale, organisations-only mode, cart re-pricing and server 
   `POST /orders` takes `INVOICE` only (CASH/CARD → 400). Every УНП is checked
   against the tax ministry's public payer registry
   (`requisites/`, `grp.nalog.gov.by/api/grp-public/data`, covers ИП too;
-  `GET /requisites/unp/:unp` fills the name and address in the forms via
-  `useUnpLookup`): unknown or liquidated → 400, registry down → let through.
+  `GET /requisites/unp/:unp` fills the organisation's name in the forms via
+  `useUnpLookup`, and the address server-side — see «Company buyers»): unknown or liquidated → 400, registry down → let through.
   The «В корзину» buttons stay for everyone, with `StorefrontRetailNote`
   under them (retail = the shop or the phone). `/usloviya` and `/garantiya`
   are written for business buyers (ГК, not the consumer law) and wait for the
@@ -55,7 +55,8 @@ Checkout and terms of sale, organisations-only mode, cart re-pricing and server 
   tested): an individual orders from 200 BYN, an organisation — an order with
   a payer, i.e. by invoice or from a company account — from 50 BYN; courier
   20 BYN, post 10 BYN, pickup free, and courier/post are free for an
-  organisation from 300 BYN of goods (after the promo discount). `POST /orders`
+  organisation from 600 BYN of goods (owner, 2026-12-05; 300 until then),
+  after the promo discount. `POST /orders`
   answers 400 `ORDER_MINIMUM` below the minimum. All env-tunable
   (`ORDER_MIN_INDIVIDUAL`, `ORDER_MIN_COMPANY`, `FREE_DELIVERY_COMPANY_FROM`,
   `DELIVERY_COST_COURIER`, `DELIVERY_COST_POST`), mirrored to the storefront as
@@ -176,20 +177,37 @@ Checkout and terms of sale, organisations-only mode, cart re-pricing and server 
   the *snapshot* and the cart's own `POST /cart/validate` re-prices them, so an
   old price can never come back silently.
 
-- **Company buyers (юрлица).** A COMPANY account keeps its invoice
-  requisites in `User` (`taxId` = УНП, `legalAddress`, `bankAccount` = BY
-  IBAN, `bankName`, `bankBic`), validated by `common/utils/requisites.ts`
-  (УНП mod-11 check digit, IBAN mod-97, BIC shape; the storefront has a copy in
-  `utils/requisites.ts`) and stored normalized. **The payer is snapshotted into
-  the order** (`Order.payer*`, `orders/order-payer.ts`): what checkout typed
-  wins field by field, a company account fills the rest — reading it through
-  `Order.user` lost it as soon as the profile changed or the account was
-  deleted. `INVOICE` without an organisation and its УНП is a 400. Telegram,
+- **Company buyers (юрлица).** **A buyer is asked for two things: the УНП and
+  the name** (owner, 2026-12-05: «из всех форм заказа надо убрать юридический
+  адрес, расчётный счёт, БИК, банк — они не нужны в принципе»). So
+  `components/account/companyRequisites.vue` — the one form component behind
+  checkout, the «Счёт без регистрации» panel, the account settings and the
+  admin customer page — holds those two fields only, and
+  `CompanyRequisitesModel` with them. The payer's **legal address** still
+  reaches the order and the invoice, from the tax registry rather than from a
+  person: `assertBillable` already looks the УНП up on every `POST /orders`,
+  and `withRegistryAddress` takes the address out of that same cached answer.
+  The payer's **bank account, bank and БИК are not collected at all** —
+  `resolvePayer` writes null, whatever an old open tab sends (the DTO fields
+  are kept, deprecated and ignored, so such a tab gets no 400), and the
+  `Order.payer*`/`User.bank*` columns stay for the orders that already carry
+  them. The invoice PDF, Telegram and the admin order page print those rows
+  only when they are filled, so nothing had to change there. **Our own
+  seller requisites keep all of it** (`b2b/seller.service.ts`,
+  `/admin/settings`): a счёт without the seller's account cannot be paid, and
+  that is what `isValidAccount`/`isValidBic` in `utils/requisites.ts` are
+  still for.
+  A COMPANY account keeps `taxId` = УНП and `legalAddress`, validated by
+  `common/utils/requisites.ts` (УНП mod-11 check digit; the storefront has a
+  copy in `utils/requisites.ts`) and stored normalized. **The payer is
+  snapshotted into the order** (`Order.payer*`, `orders/order-payer.ts`): what
+  checkout typed wins field by field, a company account fills the rest —
+  reading it through `Order.user` lost it as soon as the profile changed or
+  the account was deleted. `INVOICE` without an organisation and its УНП is a 400. Telegram,
   the shop letter and the customer's confirmation letter lead with the payer;
   admin order search matches the organisation and УНП. Checkout defaults a
   company to `INVOICE`, prefills the «Плательщик» block from the profile and
-  saves typed requisites back into blank profile fields. One form component
-  for all of it: `components/account/companyRequisites.vue`. Cart limits are
+  saves typed requisites back into blank profile fields. Cart limits are
   sized for purchase requests — 9999 per line, 300 lines
   (`cart/cart-limits.ts`, mirrored in `stores/cart.ts`). Search matches a
   barcode (8–14 digits) as a whole code, including the `A (B)` pairs suppliers

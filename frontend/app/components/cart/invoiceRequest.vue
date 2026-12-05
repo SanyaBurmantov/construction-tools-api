@@ -22,14 +22,7 @@ const toast = useAppToast()
 const { user, authFetch, errorMessage } = useAuth()
 const cartValidation = useCartValidation()
 
-const payer = reactive<CompanyRequisitesModel>({
-  companyName: '',
-  taxId: '',
-  legalAddress: '',
-  bankAccount: '',
-  bankName: '',
-  bankBic: '',
-})
+const payer = reactive<CompanyRequisitesModel>({ companyName: '', taxId: '' })
 const form = reactive({
   contactName: '',
   phone: '',
@@ -76,10 +69,6 @@ watch(open, (isOpen) => {
   if (account.customerType !== 'COMPANY') return
   if (!payer.companyName) payer.companyName = account.companyName || ''
   if (!payer.taxId) payer.taxId = account.taxId || ''
-  if (!payer.legalAddress) payer.legalAddress = account.legalAddress || ''
-  if (!payer.bankAccount) payer.bankAccount = account.bankAccount || ''
-  if (!payer.bankName) payer.bankName = account.bankName || ''
-  if (!payer.bankBic) payer.bankBic = account.bankBic || ''
 })
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
@@ -87,7 +76,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 function validate(): string {
   if (payer.companyName.trim().length < 2) return 'Укажите название организации'
   if (!payer.taxId.trim()) return 'Укажите УНП организации'
-  const problem = requisitesProblem(payer)
+  const problem = requisitesProblem({ taxId: payer.taxId })
   if (problem) return problem
   if (form.contactName.trim().length < 2) return 'Укажите контактное лицо'
   if (form.phone.trim().length < 5) return 'Укажите телефон'
@@ -118,10 +107,6 @@ async function submit() {
         paymentMethod: 'INVOICE',
         payerName: payer.companyName.trim(),
         payerTaxId: payer.taxId.trim(),
-        payerAddress: payer.legalAddress.trim() || undefined,
-        payerAccount: payer.bankAccount.trim() || undefined,
-        payerBankName: payer.bankName.trim() || undefined,
-        payerBankBic: payer.bankBic.trim() || undefined,
         promoCode: promo.appliedCode.value || undefined,
         expectedItemsTotal: cart.totalPrice,
         attribution: getAttribution(),
@@ -158,8 +143,9 @@ async function submit() {
   <UiModal v-model:open="open" title="Счёт на организацию" size="lg">
     <form class="invoice-form" novalidate @submit.prevent="submit">
       <p class="lead">
-        Без регистрации: заполните реквизиты — счёт придёт на e-mail, а менеджер
-        подтвердит наличие. Цены в счёте зафиксированы до указанной в нём даты.
+        Без регистрации: УНП и название организации — счёт придёт на e-mail, а
+        менеджер подтвердит наличие. Цены в счёте зафиксированы до указанной в
+        нём даты.
       </p>
 
       <UiAlert v-if="error" tone="danger">{{ error }}</UiAlert>

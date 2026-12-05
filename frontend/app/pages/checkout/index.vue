@@ -60,14 +60,7 @@ const form = reactive({
 })
 
 /** Who the invoice is made out to — every order has one. */
-const payer = reactive<CompanyRequisitesModel>({
-  companyName: '',
-  taxId: '',
-  legalAddress: '',
-  bankAccount: '',
-  bankName: '',
-  bankBic: '',
-})
+const payer = reactive<CompanyRequisitesModel>({ companyName: '', taxId: '' })
 
 const submitting = ref(false)
 const submitError = ref('')
@@ -98,10 +91,6 @@ function prefillFromAccount() {
   if (account.customerType === 'COMPANY') {
     if (!payer.companyName.trim()) payer.companyName = account.companyName || ''
     if (!payer.taxId.trim()) payer.taxId = account.taxId || ''
-    if (!payer.legalAddress.trim()) payer.legalAddress = account.legalAddress || ''
-    if (!payer.bankAccount.trim()) payer.bankAccount = account.bankAccount || ''
-    if (!payer.bankName.trim()) payer.bankName = account.bankName || ''
-    if (!payer.bankBic.trim()) payer.bankBic = account.bankBic || ''
   }
 }
 
@@ -121,10 +110,6 @@ function rememberRequisites() {
   }
   fill('companyName', account.companyName)
   fill('taxId', account.taxId)
-  fill('legalAddress', account.legalAddress)
-  fill('bankAccount', account.bankAccount)
-  fill('bankName', account.bankName)
-  fill('bankBic', account.bankBic)
   if (Object.keys(patch).length) updateProfile(patch).catch(() => undefined)
 }
 
@@ -169,7 +154,7 @@ const errors = computed<Record<string, string>>(() => {
   } else if (!payer.taxId.trim()) {
     result.payer = 'Укажите УНП организации или ИП'
   } else {
-    const problem = requisitesProblem(payer)
+    const problem = requisitesProblem({ taxId: payer.taxId })
     if (problem) result.payer = problem
   }
   return result
@@ -216,10 +201,6 @@ async function submit() {
         paymentMethod: form.paymentMethod,
         payerName: payer.companyName.trim(),
         payerTaxId: payer.taxId.trim(),
-        payerAddress: payer.legalAddress.trim() || undefined,
-        payerAccount: payer.bankAccount.trim() || undefined,
-        payerBankName: payer.bankName.trim() || undefined,
-        payerBankBic: payer.bankBic.trim() || undefined,
         promoCode: promo.appliedCode.value || undefined,
         attribution: getAttribution(),
         // Same key on a retry → the order already created, not a second one.
@@ -393,8 +374,8 @@ useHead({
 
           <UiCard title="Плательщик">
             <p class="payer-note">
-              На эту организацию выставим счёт. Реквизиты банка можно не заполнять —
-              тогда менеджер уточнит их при подтверждении заказа.
+              На эту организацию выставим счёт. Достаточно УНП — название
+              подставим из реестра МНС, остальное заполним сами.
             </p>
             <UiAlert v-if="visibleError('payer')" tone="danger" class="payer-error">
               {{ visibleError('payer') }}

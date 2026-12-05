@@ -293,7 +293,7 @@ export default defineNuxtConfig({
       // only say them on the storefront.
       minOrderIndividual: Number(process.env.ORDER_MIN_INDIVIDUAL ?? 200),
       minOrderCompany: Number(process.env.ORDER_MIN_COMPANY ?? 50),
-      freeDeliveryCompanyFrom: Number(process.env.FREE_DELIVERY_COMPANY_FROM ?? 300),
+      freeDeliveryCompanyFrom: Number(process.env.FREE_DELIVERY_COMPANY_FROM ?? 600),
     },
   }
 })

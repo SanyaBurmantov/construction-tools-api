@@ -19,7 +19,7 @@ import {
   AdminUpdateOrderStatusDto,
 } from './dto/admin-order-query.dto';
 import { PromoService } from '../promo/promo.service';
-import { resolvePayer } from './order-payer';
+import { resolvePayer, withRegistryAddress } from './order-payer';
 import { PayerRegistryService } from '../requisites/payer-registry.service';
 import { deliveryCostFor, orderMinimum, orderTerms } from './order-terms';
 import { attributionColumns } from '../attribution/traffic-source';
@@ -50,9 +50,6 @@ const PAYER_ACCOUNT_SELECT = {
   companyName: true,
   taxId: true,
   legalAddress: true,
-  bankAccount: true,
-  bankName: true,
-  bankBic: true,
 } satisfies Prisma.UserSelect;
 
 @Injectable()
@@ -171,8 +168,16 @@ export class OrdersService {
         'Сайт работает только с организациями и ИП — оплата по счёту. Розничные покупки — в магазине или по телефону',
       );
     }
-    const payer = resolvePayer(dto, account);
-    await this.payerRegistry?.assertBillable(payer.payerTaxId);
+    const typedPayer = resolvePayer(dto, account);
+    // The same lookup that refuses a УНП the registry does not know also
+    // gives us the payer's legal address, which the form no longer asks for.
+    const lookup = await this.payerRegistry?.assertBillable(
+      typedPayer.payerTaxId,
+    );
+    const payer = withRegistryAddress(
+      typedPayer,
+      lookup?.status === 'found' ? lookup.payer.address : null,
+    );
 
     // Prices are re-parsed from suppliers daily, so a cart restored from
     // localStorage can be stale. When the client tells us what the customer
