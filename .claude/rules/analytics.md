@@ -100,7 +100,20 @@ Request timing and SLOs, pg_stat_statements, facets cache, our page-view counter
   and 260 of 301 visits to a 404 were robots (headless Chrome, Singapore /
   China, walking old product URLs). Address lists (landings, pages, 404s)
   are read *with* robots and labelled so — under the people filter Metrika
-  hides every URL row below its privacy threshold.
+  hides every URL row below its privacy threshold. They ask for **500 rows**,
+  not 100: Metrika counts a full URL, so `/catalog` comes back as one row per
+  filter combination and per `?page=`, `pathRows` adds them up by path, and a
+  row outside the limit is lost from that sum (05.12: `/catalog` read 15
+  landing visits against our own counter's 282). Each list is then cut to the
+  top **15 paths** for the screen (`pathRows`' default).
+  **Metrika is the smaller of the two counters, by design**: it loads only
+  after «Принять все», ours counts everyone. Measured 05.12 over 30 days —
+  the home page 334 visits in Metrika against 774 in ours,
+  `/catalog/osnastka-k-elektroinstrumentu` 71 against 188. So read our
+  counter for «which pages bring people»; Metrika is the one that knows
+  *where they came from* (that day: 286 visits from Google, 254 direct, 155
+  from Google Ads, 151 from `l.threads.com`) and the only one with the
+  history before 05.11.
 
 - **Metrika goals and e-commerce** (`utils/metrika.ts`, 05.11 — ads learn
   from orders, not clicks). **Metrika loads only after consent** (06.11,

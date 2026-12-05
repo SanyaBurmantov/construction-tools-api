@@ -654,11 +654,19 @@ const canonicalPage = computed(() =>
 )
 const pageSuffix = computed(() => (page.value > 1 ? ` — страница ${page.value}` : ''))
 const landing = computed(() => props.landing ?? null)
-const pageTitle = computed(() => landing.value
-  ? `${landing.value.seoTitle}${pageSuffix.value} | Gost.by`
-  : (category.value
-  ? `${category.value.name} купить в Беларуси — цены`
-  : 'Каталог инструмента и крепежа') + `${pageSuffix.value} | Gost.by`)
+/**
+ * A written `seoTitle` wins — an SEO specialist (or an AI task) fills it per
+ * category. Until then it is the parser's copy of the name, which is what the
+ * template already says better («… купить в Беларуси — цены»); the rule is
+ * shared with the description, `utils/category-seo.ts`.
+ */
+const pageTitle = computed(() => {
+  if (landing.value) return `${landing.value.seoTitle}${pageSuffix.value} | Gost.by`
+  const current = category.value
+  const head = (current && writtenCategorySeo(current.seoTitle, current.name, SEO_TITLE_MIN))
+    ?? (current ? `${current.name} купить в Беларуси — цены` : 'Каталог инструмента и крепежа')
+  return `${head}${pageSuffix.value} | Gost.by`
+})
 /**
  * A written description wins — the AI tasks fill `seoDescription` per
  * category. Until then the parser's copy is just the category name
@@ -669,10 +677,9 @@ const pageDescription = computed(() => {
   if (landing.value) return landing.value.seoDescription + (page.value > 1 ? ` Страница ${page.value}.` : '')
   const current = category.value
   if (!current) return 'Каталог инструментов, крепежа и расходников с фильтрами по категориям, брендам и цене.'
-  const written = current.seoDescription?.trim()
+  const written = writtenCategorySeo(current.seoDescription, current.name, SEO_DESCRIPTION_MIN)
   const pageNote = page.value > 1 ? ` Страница ${page.value}.` : ''
-  if (written && written.toLowerCase() !== current.name.trim().toLowerCase() && written.length >= 40)
-    return written + pageNote
+  if (written) return written + pageNote
   const from = priceRange.value?.min ? `, цены от ${formatPrice(priceRange.value.min, 'BYN')}` : ''
   return `${current.name} — ${pluralize(current.productCount, 'product')} в каталоге Gost.by${from}. `
     + `Оплата по счёту для организаций, доставка по Беларуси, самовывоз в Витебске.${pageNote}`
