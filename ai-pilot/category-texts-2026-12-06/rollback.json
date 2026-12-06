@@ -1,0 +1,302 @@
+[
+ {
+  "id": "7bea3a99-8079-4715-970d-edded5f57788",
+  "slug": "zapchasti-krepezh-klipsy-pistony",
+  "description": "",
+  "seoDescription": "Клипсы, пистоны"
+ },
+ {
+  "id": "0a0e66b6-d83e-4895-b78a-3757737e316a",
+  "slug": "ruchki-kpp-rulya",
+  "description": "",
+  "seoDescription": "Ручки КПП, руля"
+ },
+ {
+  "id": "583ba665-939d-458a-8fbd-f6cee5c64bcb",
+  "slug": "chehly-rulya-kozhzam",
+  "description": "",
+  "seoDescription": "Чехлы руля кожзам"
+ },
+ {
+  "id": "27ff5e8e-7439-4b40-b2bd-6b4c356b2662",
+  "slug": "tovary-dlya-vannoi-komnaty",
+  "description": "",
+  "seoDescription": "Товары для ванной комнаты"
+ },
+ {
+  "id": "8095312d-5ab4-4e52-981c-924eb1292155",
+  "slug": "kruzhki-i-chashki",
+  "description": "",
+  "seoDescription": "Кружки и чашки"
+ },
+ {
+  "id": "31590e41-66d9-43e0-a9d2-b7a2be854c74",
+  "slug": "nakladki-nakleiki-moldingi",
+  "description": "",
+  "seoDescription": "Накладки, наклейки, молдинги"
+ },
+ {
+  "id": "6d20c2b7-09f0-4515-b6d0-78b6bc4e981b",
+  "slug": "vetroviki-vstavnye-team-racing",
+  "description": "",
+  "seoDescription": "Ветровики вставные TEAM RACING"
+ },
+ {
+  "id": "8b5e7c5c-d564-4ce1-9be3-235d85de1857",
+  "slug": "tovary-dlya-bani",
+  "description": "",
+  "seoDescription": "Товары для бани"
+ },
+ {
+  "id": "8b61d40c-413d-4661-acf5-0d8a1dfa232a",
+  "slug": "chehly-rulya-kozhanye",
+  "description": "",
+  "seoDescription": "Чехлы руля кожаные"
+ },
+ {
+  "id": "df4de4c3-1cf6-41ed-aa7a-2f7ce3dd05bb",
+  "slug": "zapchasti",
+  "description": "",
+  "seoDescription": "Запчасти"
+ },
+ {
+  "id": "fe6f34a9-c16f-4489-931b-0b4833a61cdf",
+  "slug": "kovriki-na-panel",
+  "description": "",
+  "seoDescription": "Коврики на панель"
+ },
+ {
+  "id": "0ffb57df-9fb4-48cf-9e8e-39521d1e9580",
+  "slug": "shvabry",
+  "description": "",
+  "seoDescription": "Швабры"
+ },
+ {
+  "id": "e22d98e7-4738-4205-aff1-a9b78af07ac0",
+  "slug": "uborochnyi-inventar",
+  "description": "",
+  "seoDescription": "Уборочный инвентарь"
+ },
+ {
+  "id": "c07596e2-08d8-4269-9170-0e3c552798c0",
+  "slug": "vodosnabzhenie",
+  "description": "",
+  "seoDescription": "Водоснабжение"
+ },
+ {
+  "id": "176f83a2-4b84-461b-90a3-ea5667e18adf",
+  "slug": "turizm",
+  "description": "",
+  "seoDescription": "Туризм"
+ },
+ {
+  "id": "7dbf900d-9b11-4ee3-af49-69ce2617bac8",
+  "slug": "zapchasti-krepezh-samorezy",
+  "description": "",
+  "seoDescription": "Саморезы"
+ },
+ {
+  "id": "c6941cc5-fb81-4388-b56a-da62bd43b941",
+  "slug": "nakleiki-dlya-kolpakov-kolpachki",
+  "description": "",
+  "seoDescription": "Наклейки для колпаков, колпачки"
+ },
+ {
+  "id": "22387f2b-2688-42e6-b0ce-8aa6563c91a0",
+  "slug": "ramki-nomera",
+  "description": "",
+  "seoDescription": "Рамки номера"
+ },
+ {
+  "id": "81f1cb63-6092-4373-bf0e-ea4480c60590",
+  "slug": "salfetki-dlya-avto",
+  "description": "",
+  "seoDescription": "Салфетки для авто"
+ },
+ {
+  "id": "d6660e5c-2bed-4663-be3a-f66a5ecf9e91",
+  "slug": "vnutrisalonnye-zerkala",
+  "description": "",
+  "seoDescription": "Зеркала"
+ },
+ {
+  "id": "396e420f-2af6-4fb4-a62b-bdfa42367941",
+  "slug": "nasadki-na-glushitel",
+  "description": "",
+  "seoDescription": "Насадки на глушитель"
+ },
+ {
+  "id": "beb71a9e-4516-4d4c-a706-f89f4a3996e1",
+  "slug": "salfetki-gubki",
+  "description": "",
+  "seoDescription": "Салфетки, губки"
+ },
+ {
+  "id": "62dbbb1f-b549-486c-be92-c3d8c1360431",
+  "slug": "sredstva-dlya-borby-s-vreditelyami",
+  "description": "",
+  "seoDescription": "Средства для борьбы с вредителями"
+ },
+ {
+  "id": "6ce9a233-35d2-4d85-8cf4-5d111e387b39",
+  "slug": "pakety-meshki-dlya-musora",
+  "description": "",
+  "seoDescription": "Пакеты, мешки для мусора"
+ },
+ {
+  "id": "9b98ce3e-04ad-4614-9b8e-69a29b54f4bb",
+  "slug": "vazony-i-gorshki-dlya-cvetov",
+  "description": "",
+  "seoDescription": "Вазоны и горшки для цветов"
+ },
+ {
+  "id": "a9552a7b-ec21-4b3c-92c3-015933f51124",
+  "slug": "elektrotovary-kompressora-nasosy",
+  "description": "",
+  "seoDescription": "Компрессора, насосы"
+ },
+ {
+  "id": "5ce355c4-c283-42b9-9f3b-7df45b6c71b3",
+  "slug": "zapchasti-krepezh-homut-chervyachnyi",
+  "description": "",
+  "seoDescription": "Хомут червячный"
+ },
+ {
+  "id": "d0478296-ad36-4457-a8f3-d2273de60f73",
+  "slug": "vetroviki-kleyushchiesya-rain-race",
+  "description": "",
+  "seoDescription": "Ветровики клеющиеся RAIN RACE"
+ },
+ {
+  "id": "a796af73-1cd5-43d4-a289-f3f99ec37688",
+  "slug": "zamki-vreznye",
+  "description": "",
+  "seoDescription": "Замки врезные"
+ },
+ {
+  "id": "d78846af-0a0c-4499-9382-b42d4b93ad20",
+  "slug": "stoly-stulya-kresla-kempingovye",
+  "description": "",
+  "seoDescription": "Столы, стулья, кресла кемпинговые"
+ },
+ {
+  "id": "d28869da-adb0-427b-bfbd-62f303cdd14a",
+  "slug": "mebel-kempingovaya",
+  "description": "",
+  "seoDescription": "Мебель кемпинговая"
+ },
+ {
+  "id": "dd10cede-ff5e-49cb-85ed-7b86b7ed04fa",
+  "slug": "fiskars",
+  "description": "",
+  "seoDescription": "Fiskars"
+ },
+ {
+  "id": "44efd063-78f5-4e3c-9288-5fcb56d7a8bc",
+  "slug": "blyuda-lotki",
+  "description": "",
+  "seoDescription": "Блюда, лотки"
+ },
+ {
+  "id": "bdfad587-f38e-4f3f-b6d6-053a309e0358",
+  "slug": "chehly-nakidki",
+  "description": "",
+  "seoDescription": "Чехлы, накидки"
+ },
+ {
+  "id": "7ee0f647-040c-44c9-a35e-011885d9a898",
+  "slug": "kraska",
+  "description": "",
+  "seoDescription": "Краска"
+ },
+ {
+  "id": "b0d830f6-39f2-4bf2-98a2-1c3579f15cc5",
+  "slug": "smazki-dlya-avtomobilei",
+  "description": "",
+  "seoDescription": "Смазки для автомобилей"
+ },
+ {
+  "id": "95f793d9-d883-4407-86e2-f248638841a4",
+  "slug": "truby-dlya-otopleniya-i-teplogo-pola",
+  "description": "",
+  "seoDescription": "Трубы для отопления и теплого пола"
+ },
+ {
+  "id": "a84118d7-bcac-4e48-97b6-642dcc46d6dc",
+  "slug": "sadovyi-instrument-raznoe",
+  "description": "",
+  "seoDescription": "Разное"
+ },
+ {
+  "id": "3b93e3b9-86aa-4841-ac6c-5a57ea8676f1",
+  "slug": "shchetki-sgony-vody-dlya-moiki",
+  "description": "",
+  "seoDescription": "Щётки,сгоны воды для мойки"
+ },
+ {
+  "id": "561ca54b-4125-4a45-b61a-0b1f16a18636",
+  "slug": "avtoshampuni",
+  "description": "",
+  "seoDescription": "Автошампуни"
+ },
+ {
+  "id": "4c38f638-e654-49d6-89a6-9ad827a0e67b",
+  "slug": "mylo",
+  "description": "",
+  "seoDescription": "Мыло"
+ },
+ {
+  "id": "e402fd20-a159-48e5-8a8b-90377ef63cd2",
+  "slug": "zimnie-shchetki-skrebki",
+  "description": "",
+  "seoDescription": "Зимние щётки, скребки"
+ },
+ {
+  "id": "2edd716a-3464-40fb-b76d-f95731ba13d2",
+  "slug": "sushilki-dlya-belya",
+  "description": "",
+  "seoDescription": "Сушилки для белья"
+ },
+ {
+  "id": "d0526228-139c-43b8-8179-fa8e14d12b68",
+  "slug": "dinamometricheskie-adaptery",
+  "description": "",
+  "seoDescription": "Динамометрические адаптеры"
+ },
+ {
+  "id": "634ea2e0-89d3-41ce-ba07-318c72271ded",
+  "slug": "derzhateli",
+  "description": "",
+  "seoDescription": "Держатели"
+ },
+ {
+  "id": "9ce7fb1e-4374-4329-9d39-b2e16ee77e4e",
+  "slug": "shezlong-detskii",
+  "description": "",
+  "seoDescription": "Шезлонг детский"
+ },
+ {
+  "id": "04259794-ceed-4cff-b964-91cd7be0d8ae",
+  "slug": "nabory-dlya-vannoi",
+  "description": "",
+  "seoDescription": "Наборы для ванной"
+ },
+ {
+  "id": "84802b3a-133a-4dc5-9f78-75237c87d47f",
+  "slug": "gladilnye-doski-i-chehly",
+  "description": "",
+  "seoDescription": "Гладильные доски и чехлы"
+ },
+ {
+  "id": "264f7623-cff3-40e8-ac38-bc624beccada",
+  "slug": "narva",
+  "description": "",
+  "seoDescription": "Narva"
+ },
+ {
+  "id": "a45de594-1bfa-4352-a2b6-555674ee21ea",
+  "slug": "drugie",
+  "description": "",
+  "seoDescription": "Другие"
+ }
+]
