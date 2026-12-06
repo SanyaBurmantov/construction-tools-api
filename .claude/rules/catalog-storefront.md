@@ -168,4 +168,8 @@ seeds that echo any more**: `CategoryTreeService` created every category with
 2026-12-05), which the storefront ignored but the admin showed as written, so
 the «пустое поле» filter never offered those categories for a text. New rows
 are created empty and the nightly normalizer clears the stored echoes
-(`seoEchoesCleared`, compared case- and «ё»-insensitively).
+(`seoEchoesCleared`, compared case- and «ё»-insensitively). **A product's SEO
+echo is cleared the same way** (2026-12-06), by `repeatsCard` in
+`supplier-text.ts` — see `parsing.md`: the page already ignored it
+(`OWN_SEO_FIELDS` passes on only a text we wrote), the admin and the AI tasks'
+«пустое поле» filter did not.

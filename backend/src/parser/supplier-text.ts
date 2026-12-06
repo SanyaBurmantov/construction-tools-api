@@ -42,6 +42,23 @@ const SUPPLIER_CITY =
 const BUY =
   /(?<!\p{L})(?:купить|заказать|приобрести|покупайте|закажите)(?!\p{L})/iu;
 
+/**
+ * A link in the product text. GEPARD's vacuum-cleaner bags carry «Сайт для
+ * подбора нужного мешка: https://podborka.online/…» — the supplier's own
+ * helper site on our card (2 of 100 random cards, 2026-12-06). Nothing we
+ * write has a link, and the storefront renders text as plain text, so the
+ * address is noise at best and an invitation to leave at worst.
+ */
+const LINK_SOURCE = '(?:https?://|(?<!\\p{L})www\\.)\\S+';
+const LINK = new RegExp(LINK_SOURCE, 'giu');
+/** The same pattern for a test: a global regex would carry `lastIndex`. */
+const HAS_LINK = new RegExp(LINK_SOURCE, 'iu');
+
+/** Letters and digits left in a sentence once its links are gone. */
+function contentLength(sentence: string): number {
+  return (sentence.replace(LINK, '').match(/[\p{L}\d]/gu) ?? []).length;
+}
+
 const MARKETING_SENTENCE: RegExp[] = [
   /(?<!\p{L})(?:По)?звоните(?!\p{L})/iu,
   /(?<!\p{L})лучшие\s+цены(?!\p{L})/iu,
@@ -51,7 +68,7 @@ const MARKETING_SENTENCE: RegExp[] = [
 
 /** Cheap gate: nothing here means the text is returned byte-for-byte. */
 const ANY_MARKER =
-  /[☎➢📞]|\+\s?375|(?<!\d)375[\s(-]\d|(?<!\d)8\s*\(0\d{2}\)|звоните|лучшие\s+цены|с\s+гарантией\s+и\s+доставкой|в\s+(?:г\.\s*)?(?:минске|мниске|беларуси)/iu;
+  /[☎➢📞]|\+\s?375|(?<!\d)375[\s(-]\d|(?<!\d)8\s*\(0\d{2}\)|звоните|лучшие\s+цены|с\s+гарантией\s+и\s+доставкой|в\s+(?:г\.\s*)?(?:минске|мниске|беларуси)|https?:\/\/|(?<!\p{L})www\./iu;
 
 /**
  * Splits before a capitalised word that follows sentence punctuation, and
@@ -68,9 +85,15 @@ const HAS_CONTENT = /[\p{L}\d]/u;
  * tab, the brand and category chips, the «Описание» tab), tools.by and dukon
  * start with «Описание:» / «Описание » / «ОписаниеРама…». Only a heading is
  * removed: «Описание товара …» (lower-case word after it) is a sentence.
+ *
+ * The chip row comes without the «Файлы» tab too — «GEPARD Оснастка к
+ * электроинструменту Описание: …», «BYLECTRICA Электроустановочные изделия
+ * Описание: …» (2026-12-06) — so any short prefix **without sentence
+ * punctuation** in front of the heading goes with it; a real sentence
+ * mentioning «Описание:» further on keeps its own full stop and stays.
  */
 const TAB_HEADERS =
-  /^\s*(?:Файлы(?=\s)[^\n]{0,160}?\s*)?Описание(?:\s*:\s*|\s+(?=[\p{Lu}\d«"])|(?=[\p{Lu}]))/u;
+  /^\s*(?:[^.!?:;\n]{0,120}?\s)?Описание(?:\s*:\s*|\s+(?=[\p{Lu}\d«"])|(?=[\p{Lu}]))/u;
 
 /** Only tab labels, no text at all: «Файлы STARTUL Ручной инструмент». */
 const LABELS_ONLY = /^\s*Файлы\s[^.!?\n]{0,120}$/u;
@@ -162,9 +185,12 @@ export function stripVarDump(text: string): string {
  * rules (its cursor key carries this number), so cards saved before the rule
  * are fixed without a re-parse — the suppliers that ban us may never re-parse
  * them. 2 — `collapseRepeatedText` (2026-11-12); 3 — `normalizeProductName`
- * (2026-12-04).
+ * (2026-12-04); 4 — `repairHomoglyphs` (2026-12-05); 5 — a SEO field that only
+ * repeats the card is cleared, two glued sentences get their space back, a
+ * chip row in front of «Описание:» goes with it, a link in the text goes, and
+ * a description that is only the name is cleared (2026-12-06).
  */
-export const SUPPLIER_TEXT_RULE_VERSION = 4;
+export const SUPPLIER_TEXT_RULE_VERSION = 5;
 
 /**
  * Smallest repeated block that is collapsed, in non-space characters. A
@@ -229,8 +255,18 @@ export function collapseRepeatedText(text: string): string {
   return collapseRepeatedParagraphs(collapseWholeRepeat(text));
 }
 
+const LINK_SENTENCE_MAX_CONTENT = 40;
+
 function isMarketing(sentence: string) {
   if (MARKETING_SENTENCE.some((re) => re.test(sentence))) return true;
+  // A sentence that is mostly a link says nothing without it («Сайт для
+  // подбора нужного мешка: https://…»); a long one keeps its facts and only
+  // loses the address below.
+  if (
+    HAS_LINK.test(sentence) &&
+    contentLength(sentence) < LINK_SENTENCE_MAX_CONTENT
+  )
+    return true;
   return BUY.test(sentence) && SUPPLIER_CITY.test(sentence);
 }
 
@@ -241,7 +277,7 @@ function isMarketing(sentence: string) {
 export function sanitizeSupplierText(text: string | null | undefined): string {
   if (!text) return '';
   text = stripVarDump(text);
-  text = collapseRepeatedText(stripTabHeaders(text));
+  text = spaceAfterGluedSentence(collapseRepeatedText(stripTabHeaders(text)));
   if (!ANY_MARKER.test(text)) return text;
 
   const parts = text.split(BOUNDARY);
@@ -254,6 +290,7 @@ export function sanitizeSupplierText(text: string | null | undefined): string {
 
     piece = piece
       .replace(PHONE, '')
+      .replace(LINK, '')
       .replace(CTA_GLYPHS, '')
       .replace(/[ \t]{2,}/g, ' ')
       .replace(/\s+([,.;:!?])/g, '$1')
@@ -265,6 +302,22 @@ export function sanitizeSupplierText(text: string | null | undefined): string {
 
   // Copies that differed only by the boilerplate are equal now.
   return collapseRepeatedText(kept.join('').trim());
+}
+
+/**
+ * Two sentences the supplier glued together get their space back:
+ * «…именуют пистонами.Их задача…», «Производитель:RUPES». Seven of 100 random
+ * published cards read like that on 2026-12-06, and the storefront shows the
+ * text as it is stored.
+ *
+ * Conservative on purpose — two lowercase letters before the mark and a
+ * capital letter right after it — so «т.д.», «рис.1», «4.0 TFSI», an initial
+ * and a domain are left alone.
+ */
+const GLUED_SENTENCE = /(\p{Ll}{2})([.;:,])(\p{Lu})/gu;
+
+export function spaceAfterGluedSentence(text: string): string {
+  return text.replace(GLUED_SENTENCE, '$1$2 $3');
 }
 
 const TITLE_TAIL =
@@ -315,8 +368,9 @@ export type ProductTextPatch = Partial<
  * the rest.
  *
  * When a field was nothing but boilerplate it falls back the way the parsers
- * build it: short ← start of the full description, SEO description ← short ←
- * name, SEO title ← name. A field that was absent stays absent.
+ * build it: short ← start of the full description. A SEO field has nowhere to
+ * fall back to — a title or a description repeating the card is cleared (see
+ * `repeatsCard` at the end). A field that was absent stays absent.
  */
 export function cleanProductTexts(
   fields: ProductTextFields,
@@ -364,25 +418,101 @@ export function cleanProductTexts(
       cutFromFull(fields.descriptionShort)
         ? (short ?? '')
         : sanitizeSupplierText(fields.seoDescription);
-    if (seo !== fields.seoDescription)
-      patch.seoDescription =
-        seo ||
-        short ||
-        (full ? truncateAtWord(full, SHORT_MAX) : '') ||
-        name ||
-        null;
+    // No fallback to the card's own texts: that chain is what filled the
+    // column with a copy of the description on 78 of 100 random cards.
+    if (seo !== fields.seoDescription) patch.seoDescription = seo || null;
   }
 
   if (typeof fields.seoTitle === 'string') {
     const title = sanitizeSupplierTitle(fields.seoTitle);
     // «Головку торцевую ударную X купить в Минске» is in the accusative for the
     // dropped verb — the product name reads better than what is left.
-    if (title !== fields.seoTitle) patch.seoTitle = name || title || null;
-    // The title the parsers build from the name follows the repaired name:
-    // a card titled `(1/2", 24 мм, L=38 мм)` kept that in its <title> and in
-    // the JSON-LD even after the name was fixed.
-    else if (patch.name && fields.seoTitle === given) patch.seoTitle = name;
+    if (title !== fields.seoTitle) patch.seoTitle = title || null;
+    // A title that was the name before it was repaired — a card titled
+    // `(1/2", 24 мм, L=38 мм)` kept that in the admin — says nothing about
+    // the product either.
+    else if (patch.name && fields.seoTitle === given) patch.seoTitle = null;
   }
 
+  // **A SEO field that only repeats the card counts as empty — so it is
+  // stored empty.** The storefront never renders such a value (a stored SEO
+  // text reaches a public payload only when we wrote it, `OWN_SEO_FIELDS` in
+  // `products.service.ts`), but the admin showed the field as filled and
+  // every AI task's «пустое поле» filter — `missing: 'seoTitle'`, which is
+  // `null | ''` — skipped the card, so the cards that need a title were the
+  // ones no task could select. Measured on 100 random published cards in
+  // stock (2026-12-06): 84 stored their own name as the `seoTitle`, 78 a copy
+  // of the supplier description as the `seoDescription`.
+  const settledText = (key: 'seoTitle' | 'seoDescription') =>
+    key in patch ? patch[key] : fields[key];
+  const finalName = patch.name ?? given;
+  const finalShort =
+    'descriptionShort' in patch
+      ? patch.descriptionShort
+      : fields.descriptionShort;
+  const finalFull =
+    'descriptionFull' in patch ? patch.descriptionFull : fields.descriptionFull;
+
+  // A description that is the name again — «Ремкомплект для трещотки 2760 (32
+  // зубца), до 2020г. KING TONY 2760DK» as the whole «Описание», or «Купить »
+  // plus the name as the short text — is not a description. It also counted as
+  // one: `ListingRankService` gives a card with a description a point, so such
+  // cards stood in front of the ones with real text in the default order.
+  for (const key of ['descriptionShort', 'descriptionFull'] as const) {
+    const value = key in patch ? patch[key] : fields[key];
+    if (saysOnlyTheName(value, finalName)) patch[key] = null;
+  }
+
+  const seoTitleNow = settledText('seoTitle');
+  if (repeatsCard(seoTitleNow, [finalName])) patch.seoTitle = null;
+  const seoDescriptionNow = settledText('seoDescription');
+  if (repeatsCard(seoDescriptionNow, [finalName, finalShort, finalFull]))
+    patch.seoDescription = null;
+
   return patch;
+}
+
+/**
+ * Whether a description says nothing but the product's name — the name
+ * itself, or the start of it: the supplier's page titles the card «Купить
+ * Ремкомплект для трещотки 2760 (32 зубца), до 2020г.» while the name carries
+ * the brand and the article after that. A real description may *begin* with
+ * the name, which is the other way round and left alone.
+ */
+const NAME_ONLY_MIN = 8;
+
+function saysOnlyTheName(
+  value: string | null | undefined,
+  name: string,
+): boolean {
+  if (typeof value !== 'string' || !name) return false;
+  const text = foldText(value)
+    .replace(/^(?:купить|заказать|приобрести)\s+/u, '')
+    .replace(/[.!]$/u, '');
+  if (text.length < NAME_ONLY_MIN) return false;
+  return foldText(name).replace(/[.!]$/u, '').startsWith(text);
+}
+
+/** Case-, «ё»- and whitespace-insensitive comparison of two stored texts. */
+function foldText(value: string): string {
+  return value.replace(/\s+/gu, ' ').trim().toLowerCase().replace(/ё/gu, 'е');
+}
+
+/**
+ * Whether a SEO text says nothing the card does not: it equals the name, the
+ * short or the full description — or is one of them cut short, which is how
+ * the parsers built it («…» tail included).
+ */
+function repeatsCard(
+  value: string | null | undefined,
+  cardTexts: (string | null | undefined)[],
+): boolean {
+  if (typeof value !== 'string') return false;
+  const seo = foldText(value).replace(/…$/u, '').trim();
+  if (!seo) return false;
+  return cardTexts.some((text) => {
+    if (typeof text !== 'string') return false;
+    const own = foldText(text);
+    return own.length > 0 && own.startsWith(seo);
+  });
 }

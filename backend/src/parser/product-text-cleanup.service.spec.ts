@@ -152,7 +152,11 @@ describe('ProductTextCleanupService', () => {
 
     expect(updates.map((update) => update.id)).toEqual(['c']);
     expect(updates[0].data).not.toHaveProperty('descriptionFull');
-    expect(updates[0].data.seoDescription).toBe('Товар c');
+    // The locked description stays; the supplier's SEO blurb has nothing to
+    // fall back to and is cleared, so the «пустое поле» filter sees the card.
+    expect(updates[0].data.seoDescription).toBeNull();
+    // Nothing a crawler sees changed, so the sitemap's lastmod stays put.
+    expect(updates[0].data).not.toHaveProperty('contentUpdatedAt');
   });
 
   it('runs once per rule version and resumes from its cursor', async () => {
