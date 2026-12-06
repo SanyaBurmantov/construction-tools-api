@@ -156,6 +156,10 @@ The longer per-step commands below are what the wrapper runs.
    admin PATCH alone left only `lockedFields`, which AI tasks do not respect,
    so DeepSeek would have rewritten Claude's text. A rollback leaves the mark;
    remove it from `aiLockedFields` too if the supplier text should flow again.
+   **Without SSH** (a banned IP) the same mark goes over HTTPS:
+   `POST /admin/products/ai-fields {"ids":[…],"fields":["descriptionShort","descriptionFull"]}`
+   — ids grouped by the fields they got, because the caller names what it
+   wrote (`.claude/rules/ai-tasks.md`).
 
 7b. **Take them off queued AI tasks** — when the cards were picked from an
    `AiTask` still waiting (e.g. DeepSeek stopped on its balance), drop their

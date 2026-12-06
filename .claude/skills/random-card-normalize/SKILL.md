@@ -54,7 +54,9 @@ left out of `final.json` for that card (the old text stays) — say so in the re
 `Product.aiLockedFields` = «изменено ИИ» in the admin: «Карточек с
 ИИ-текстами» in `/admin/plans` counts the card, the assistant's autopilot and
 the «ИИ не писал поле» filter skip it, the re-parse keeps its hands off. The
-apply alone leaves only `lockedFields`, which AI tasks ignore. **Step 8**
+apply alone leaves only `lockedFields`, which AI tasks ignore. Without SSH the
+flag goes over HTTPS instead: `POST /admin/products/ai-fields
+{"ids":[…],"fields":[…]}` (ADMIN; name only the fields you wrote). **Step 8**
 matters as much: a queued DeepSeek task ignores `aiLockedFields` and would
 overwrite the text once the balance is refilled.
 

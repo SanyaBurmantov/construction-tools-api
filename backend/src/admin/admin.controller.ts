@@ -21,6 +21,7 @@ import { AdminCreateBrandDto } from './dto/admin-create-brand.dto';
 import { AdminCreateCategoryDto } from './dto/admin-create-category.dto';
 import { AdminCreateProductDto } from './dto/admin-create-product.dto';
 import { AdminUpdateProductDto } from './dto/admin-update-product.dto';
+import { AdminAiFieldsDto } from './dto/admin-ai-fields.dto';
 import { AdminProductQueryDto } from './dto/admin-product-query.dto';
 import { AdminProductSourcesDto } from './dto/admin-product-sources.dto';
 import { AdminUpdateBrandDto } from './dto/admin-update-brand.dto';
@@ -176,6 +177,15 @@ export class AdminController {
     if (!isSeoRequest(req)) return this.adminService.updateProduct(id, dto);
     await this.adminService.assertSeoEdit('product', id, dto);
     return productForSeo(await this.adminService.updateProduct(id, dto));
+  }
+
+  /**
+   * «Изменено ИИ» for text an agent wrote through this API (ADMIN only, not
+   * the SEO role: the mark takes a field out of every AI task).
+   */
+  @Post('products/ai-fields')
+  markAiFields(@Body() dto: AdminAiFieldsDto) {
+    return this.adminService.markAiFields(dto);
   }
 
   @Delete('products/:id')

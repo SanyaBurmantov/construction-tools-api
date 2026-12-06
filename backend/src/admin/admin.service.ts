@@ -5,7 +5,7 @@ import {
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
-import { OrderStatus, Prisma } from '@prisma/client';
+import { AiEntity, OrderStatus, Prisma } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { rekeyCategory } from '../categories/category-path-alias';
 import { PricingService } from '../pricing/pricing.service';
@@ -22,6 +22,8 @@ import { AdminCreateBrandDto } from './dto/admin-create-brand.dto';
 import { AdminCreateCategoryDto } from './dto/admin-create-category.dto';
 import { AdminCreateProductDto } from './dto/admin-create-product.dto';
 import { AdminUpdateProductDto } from './dto/admin-update-product.dto';
+import { AdminAiFieldsDto } from './dto/admin-ai-fields.dto';
+import { AI_FIELDS, isKnownField } from '../ai/ai-fields';
 import { AdminProductQueryDto } from './dto/admin-product-query.dto';
 import { ThToolsParserService } from '../parser/sites/th-tools-source.parser';
 import { DukonParserService } from '../parser/sites/dukon.parser';
@@ -638,6 +640,90 @@ export class AdminService {
    * hides it everywhere and no automation brings it back; the URL 404s like
    * any unpublished product, and an admin can restore it by status.
    */
+  /**
+   * Marks text fields as **written by an AI** (`Product.aiLockedFields`) —
+   * what the admin shows as «изменено ИИ».
+   *
+   * Until now only the AI runner wrote that array, so text an agent had
+   * written over the admin API (the `/traffic-polish` and
+   * `/claude-edit-products` runs) could be marked only with a script inside
+   * the container over SSH; from a box whose IP is blocked there was no way
+   * at all. The mark is not cosmetic: the plans' «Карточек с ИИ-текстами»
+   * counts it, the assistant's autopilot and the «ИИ не писал поле» filter
+   * skip such a field (so DeepSeek does not rewrite an agent's text), and a
+   * re-parse keeps its hands off it as off any AI field.
+   *
+   * The caller names the fields it wrote: marking the supplier's own text as
+   * ours would quietly take it out of every AI task. A field that is empty on
+   * the product is skipped — nothing was written there. Only the text fields
+   * an AI task may write are allowed (`ai/ai-fields.ts`), never identity;
+   * `slug` is left out on purpose — it means "the URL is ours" and is set by
+   * the rename that moved it, not by hand. The text itself is not touched, so
+   * `contentUpdatedAt` stays as it was and nothing is re-sent to IndexNow.
+   */
+  async markAiFields(dto: AdminAiFieldsDto) {
+    const unknown = dto.fields.filter(
+      (field) => !isKnownField(AiEntity.PRODUCT, field),
+    );
+    if (unknown.length) {
+      throw new BadRequestException(
+        `ИИ не пишет поля: ${unknown.join(', ')}. Можно: ${AI_FIELDS[
+          AiEntity.PRODUCT
+        ]
+          .map((field) => field.key)
+          .join(', ')}`,
+      );
+    }
+
+    const products = await this.prisma.product.findMany({
+      where: { id: { in: dto.ids } },
+      select: {
+        id: true,
+        aiLockedFields: true,
+        name: true,
+        descriptionShort: true,
+        descriptionFull: true,
+        seoTitle: true,
+        seoDescription: true,
+      },
+    });
+    const missing = dto.ids.filter(
+      (id) => !products.some((product) => product.id === id),
+    );
+    if (missing.length) {
+      throw new NotFoundException(`Товары не найдены: ${missing.join(', ')}`);
+    }
+
+    const result: Array<{ id: string; fields: string[] }> = [];
+    for (const product of products) {
+      const row = product as unknown as Record<string, unknown>;
+      // Nothing was written into an empty field, so there is nothing to mark.
+      const fields = dto.remove
+        ? dto.fields
+        : dto.fields.filter((field) => {
+            const value = row[field];
+            return typeof value === 'string' && value.trim() !== '';
+          });
+      const before = product.aiLockedFields;
+      const after = dto.remove
+        ? before.filter((field) => !fields.includes(field))
+        : [...new Set([...before, ...fields])];
+      if (after.length !== before.length) {
+        await this.prisma.product.update({
+          where: { id: product.id },
+          data: { aiLockedFields: after },
+        });
+      }
+      result.push({ id: product.id, fields: after });
+    }
+    return {
+      ok: true,
+      marked: result.length,
+      removed: Boolean(dto.remove),
+      products: result,
+    };
+  }
+
   async deleteProduct(id: string) {
     await this.ensureProductExists(id);
     await this.prisma.product.update({

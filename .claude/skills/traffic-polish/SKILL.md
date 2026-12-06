@@ -275,11 +275,23 @@ Send **only the fields that change**: an admin PATCH locks every
 parser-owned field it changes (`lockedFields`) — that is what keeps the work
 from being re-parsed away — and a field sent unchanged is not locked. One
 card first, look at `https://gost.by/product/<slug>`, then the rest.
-**Two gaps of the HTTPS path, say them in the report**: there is no endpoint
-that sets `aiLockedFields`, so the «изменено ИИ» flag needs
-`cep.sh mark` over SSH (or the admin AI screens) — and a **queued AI task**
-ignores `lockedFields`, so check `/admin/ai` has none pending for these ids,
-or dequeue them (`cep.sh dequeue`) when SSH is back.
+**Then mark the text as written by an AI** — «изменено ИИ», one call for the
+whole run, over the same HTTPS path (since 06.12.2026):
+
+```sh
+echo '{"ids":["<id>","<id>"],"fields":["seoTitle","seoDescription"]}' > $W/mark.json
+$SK/gost.sh post admin/products/ai-fields $W/mark.json
+```
+
+Name only the fields you wrote — marking the supplier's own text as ours would
+take it out of every AI task — and group the ids by the fields they got. An
+empty field is skipped, the text itself is not touched (`remove: true` unmarks).
+Without the mark the card counts as «без ИИ»: the plans' «Карточек с
+ИИ-текстами» misses it and the assistant's autopilot treats it as free for
+DeepSeek to rewrite. **One gap of the HTTPS path is left, say it in the
+report**: a **queued AI task** ignores `lockedFields`, so check `/admin/ai`
+has none pending for these ids, or dequeue them (`cep.sh dequeue`) when SSH
+is back.
 
 ## 5. Record and re-measure
 
