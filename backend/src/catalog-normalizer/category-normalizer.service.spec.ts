@@ -21,6 +21,9 @@ type Category = {
   /** A supplier category maps here, which makes it configuration, not debris. */
   mapped?: boolean;
   pricingRule?: boolean;
+  /** What a parser seeded until 2026-12-05: the name as its own SEO title. */
+  seoTitle?: string;
+  seoDescription?: string;
 };
 
 type Product = {
@@ -116,6 +119,18 @@ class FakePrisma {
         (c) => !args.where.id.in.includes(c.id),
       );
       return Promise.resolve({ count: before - this.categories.length });
+    },
+
+    updateMany: (args: {
+      where: { id: { in: string[] } };
+      data: Partial<Category>;
+    }) => {
+      this.writes += 1;
+      const rows = this.categories.filter((c) =>
+        args.where.id.in.includes(c.id),
+      );
+      for (const row of rows) Object.assign(row, args.data);
+      return Promise.resolve({ count: rows.length });
     },
 
     count: () => Promise.resolve(this.categories.length),
@@ -528,6 +543,67 @@ describe('CategoryNormalizerService', () => {
         'HIDDEN',
       ]);
       expect((await service.normalize()).filteredBack).toBe(0);
+    });
+  });
+
+  describe('SEO that only echoes the name', () => {
+    it('clears it and leaves a written one alone', async () => {
+      const { service, prisma } = build(
+        [
+          {
+            id: 'c1',
+            name: 'Компрессоры',
+            slug: 'kompressory',
+            parentId: null,
+            // The echo, with the spacing and «ё» a parser may have left.
+            seoTitle: ' компрессоры ',
+            seoDescription: 'Компрессоры',
+          },
+          {
+            id: 'c2',
+            name: 'Торцевые головки',
+            slug: 'torcevye-golovki',
+            parentId: null,
+            seoTitle: 'Торцевые головки: короткие, глубокие, ударные',
+            seoDescription: 'Головки 1/4", 1/2" и 3/4" под трещотку.',
+          },
+        ],
+        [
+          { id: 'p1', categoryId: 'c1', status: 'PUBLISHED', sources: ['th'] },
+          { id: 'p2', categoryId: 'c2', status: 'PUBLISHED', sources: ['th'] },
+        ],
+      );
+
+      const report = await service.normalize();
+
+      expect(report.seoEchoesCleared).toBe(1);
+      expect(prisma.categories[0].seoTitle).toBe('');
+      expect(prisma.categories[0].seoDescription).toBe('');
+      expect(prisma.categories[1].seoTitle).toContain('короткие');
+
+      // Idempotent: the second night has nothing left to clear.
+      expect((await service.normalize()).seoEchoesCleared).toBe(0);
+    });
+
+    it('writes nothing in a dry run', async () => {
+      const { service, prisma } = build(
+        [
+          {
+            id: 'c1',
+            name: 'Компрессоры',
+            slug: 'kompressory',
+            parentId: null,
+            seoTitle: 'Компрессоры',
+            seoDescription: 'Компрессоры',
+          },
+        ],
+        [{ id: 'p1', categoryId: 'c1', status: 'PUBLISHED', sources: ['th'] }],
+      );
+
+      const report = await service.normalize(true);
+
+      expect(report.seoEchoesCleared).toBe(1);
+      expect(prisma.categories[0].seoTitle).toBe('Компрессоры');
     });
   });
 

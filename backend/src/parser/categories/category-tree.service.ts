@@ -181,8 +181,14 @@ export class CategoryTreeService {
             parentId,
             level: pathSlugs.length - 1,
             path: pathSlugs,
-            seoTitle: name,
-            seoDescription: name,
+            // Not the name: a title echoing it carries nothing the name does
+            // not, the storefront ignores such a value and uses its template
+            // — and in the admin the field read as written, which is what
+            // kept «пустое поле» from offering those categories for a text
+            // (2 715 of 3 312 rows on prod, 2026-12-05). The columns are
+            // NOT NULL, so empty is «».
+            seoTitle: '',
+            seoDescription: '',
           },
           select: { id: true, slug: true },
         });

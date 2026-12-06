@@ -147,9 +147,17 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   different places — «Торцевые головки» (4 324) beside «Головки торцовые»
   (3 307 in 20 subcategories), «Съёмники» in four places, bottle and trolley
   jacks twice, multimeters twice, «Отвёртки» three times. Two pages competed
-  for one query with half the range each. The list is 21 judgement calls with
-  the prod counts and the reason for each survivor (the searched name, the
-  cleaner URL, the better home in the tree, then size); `taxonomyMergeProblems()`
+  for one query with half the range each. The list is **38** judgement calls
+  with the prod counts and the reason for each survivor (the searched name, the
+  cleaner URL, the better home in the tree, then size) — 21 from 2026-12-04 and
+  17 more on 2026-12-05, found by grouping the whole tree by name (69 pairs of
+  ≥40 products): fittings 710+291, tool trolleys in three departments, calipers
+  in four places, compressors in three, hammers, ratchets, breaker bars,
+  ladders, extractors, blow guns, rotary hammers. **A name alone never decides
+  a merge**: «Гайковерты» (1 075), «Трещотки» (184) and «Дрели» (133) under
+  «Запчасти для пневмоинструмента» are spare parts for those tools, not the
+  tools, and «1/2"» under «Биты» is not the «1/2"» under «Головки» — those
+  stayed apart. `taxonomyMergeProblems()` `taxonomyMergeProblems()`
   refuses a list that merges a branch into its own subtree, repeats a source or
   chains two rules, and the spec runs it. `CategoryNormalizerService.mergeParallelSections()`
   applies them nightly through `CategoryMergeService.merge()`, after the root
