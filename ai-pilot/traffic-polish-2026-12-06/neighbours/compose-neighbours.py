@@ -94,29 +94,47 @@ for c in cards:
         key = spec(c, 'Размер под ключ')
         std = spec(c, 'Стандарт')
         thread = spec(c, 'Резьба')
-        pack = re.search(r'\((\d+\s*шт|\d+[.,]?\d*\s*кг)\)', name)
+        # Упаковка — то, чем эти карточки и различаются: зип-лок, вес, картон.
+        # Без неё у «8х80 DIN 571» получались три одинаковых SEO-заголовка.
+        pack = None
+        zip_pack = re.search(r'\((\d+)\s*шт в зип-локе\)', name)
+        weight = re.search(r'\((\d+[.,]?\d*)\s*кг\)', name)
+        carton = re.search(r'\((\d+)\s*шт в карт[^)]*\)', name)
+        plain = re.search(r'\((\d+)\s*шт\)', name)
+        approx = spec(c, 'Примерное количество в упаковке')
+        if zip_pack:
+            pack = f'{zip_pack.group(1)} шт в зип-локе'
+        elif carton:
+            pack = f'{carton.group(1)} шт в картонной упаковке'
+        elif weight:
+            pack = f'упаковка {weight.group(1)} кг'
+        elif plain:
+            pack = f'{plain.group(1)} шт'
         universal = 'универсальный' in name.lower()
         yellow = 'желтый цинк' in name.lower() or 'жёлтый цинк' in name.lower()
         if universal:
             fields['seoTitle'] = (
                 f'Шуруп универсальный {dia}х{length} мм STARFIX'
-                + (f', упаковка {pack.group(1)}' if pack else '')
+                + (f', {pack}' if pack else '')
             )
             lead = (
                 f'Универсальный шуруп {dia}х{length} мм STARFIX'
                 + (', жёлтый цинк' if yellow else '')
-                + (f', упаковка {pack.group(1)}' if pack else '')
+                + (f', {pack}' if pack else '')
                 + ': дерево, ДСП, пластик.'
             )
         else:
             fields['seoTitle'] = (
-                f'Шуруп-глухарь {dia}х{length} мм {std}, цинк, под ключ {key}'
+                f'Шуруп-глухарь {dia}х{length} мм {std}, цинк'
+                + (f', {pack}' if pack else f', под ключ {key}')
             )
-            lead = f'Шуруп-глухарь {dia}х{length} мм {std}, цинк, под ключ {key}'
-            if thread:
-                lead += f', резьба {thread.lower()}'
+            lead = f'Шуруп-глухарь {dia}х{length} мм {std} STARFIX, цинк, под ключ {key}'
             if pack:
-                lead += f', упаковка {pack.group(1)}'
+                lead += f': {pack}'
+                if weight and approx:
+                    lead += f', примерно {approx}'
+            elif thread:
+                lead += f', резьба {thread.lower()}'
             lead += '.'
         fields['seoDescription'] = seo(lead)
 
@@ -156,6 +174,7 @@ for c in cards:
             colour = 'жёлтый' if 'ЖЕЛТЫЙ' in name else ('красный' if 'КРАСНЫЙ' in name else '')
             fields['seoTitle'] = (
                 f'Замок навесной кодовый ВС 455 НС, трос {dia}х{length} мм'
+                + (f', {colour}' if colour else '')
             )
             fields['seoDescription'] = seo(
                 f'Кодовый замок ВС 455 НС, нержавеющий трос {dia}х{length} мм, '
