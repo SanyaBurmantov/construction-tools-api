@@ -156,6 +156,34 @@ what it changes). What «идеально» means there:
   is the strongest internal link on the site, and the order is the product
   count — so a merge that puts the whole range on one page raises it twice.
 
+## 2c. The first screen of a category that brings traffic
+
+After the entry pages themselves, the next layer is **the cards a visitor sees
+on them**: the default order is `listingRank`, so the first screen is the
+section's best cards — and on 06.12 29 of the first 30 in «Торцевые головки»
+and 22 of 30 in «Оснастка к электроинструменту» still had no short description
+or no SEO pair. `GET /products?categorySlug=<slug>&limit=30` is the list.
+
+Such a section is usually one **family**: the cards differ only in their
+numbers (буры SDS-plus `10×100×160`, `10×150×210`…; головки `1/4"` 4–14 мм).
+Writing those by hand gives 50 nearly identical texts for a day's work —
+compose them instead from each card's own data, as
+`ai-pilot/traffic-polish-2026-12-06/compose-families.py` does, and keep the
+house style of the siblings that already have a text.
+
+- **Every number of the written text must be in the card's data** (name,
+  specs, article, its supplier text) — the same rule `ai/ai-validate.ts`
+  applies to a model's answer. Check it with a script over the whole batch,
+  not by eye: on 06.12 it caught «артикул F-4061» where the card said `F-4063`,
+  and a «четыре режущие кромки» that only the series name «QUADRO X» implied.
+- **A «набор» is not the item.** A single-item template turns «Набор 6 гр.,
+  коротких ударных головок 10-32 мм, 19 пр.» into «Головка торцевая 32 мм».
+  Sets get their own shape: the count in the right case («19 предметов»), the
+  size range lifted verbatim from the name, the drive — and no claim about one
+  size.
+- A card of the family whose text was already written (an earlier run) keeps
+  it: fill only the empty fields and the SEO pair.
+
 ## 3. «Двигать» — the levers we actually have
 
 - **`listingRank`** is not settable: it follows photo + description, so the
