@@ -42,6 +42,23 @@ const SUPPLIER_CITY =
 const BUY =
   /(?<!\p{L})(?:купить|заказать|приобрести|покупайте|закажите)(?!\p{L})/iu;
 
+/**
+ * A link in the product text. GEPARD's vacuum-cleaner bags carry «Сайт для
+ * подбора нужного мешка: https://podborka.online/…» — the supplier's own
+ * helper site on our card (2 of 100 random cards, 2026-12-06). Nothing we
+ * write has a link, and the storefront renders text as plain text, so the
+ * address is noise at best and an invitation to leave at worst.
+ */
+const LINK_SOURCE = '(?:https?://|(?<!\\p{L})www\\.)\\S+';
+const LINK = new RegExp(LINK_SOURCE, 'giu');
+/** The same pattern for a test: a global regex would carry `lastIndex`. */
+const HAS_LINK = new RegExp(LINK_SOURCE, 'iu');
+
+/** Letters and digits left in a sentence once its links are gone. */
+function contentLength(sentence: string): number {
+  return (sentence.replace(LINK, '').match(/[\p{L}\d]/gu) ?? []).length;
+}
+
 const MARKETING_SENTENCE: RegExp[] = [
   /(?<!\p{L})(?:По)?звоните(?!\p{L})/iu,
   /(?<!\p{L})лучшие\s+цены(?!\p{L})/iu,
@@ -51,7 +68,7 @@ const MARKETING_SENTENCE: RegExp[] = [
 
 /** Cheap gate: nothing here means the text is returned byte-for-byte. */
 const ANY_MARKER =
-  /[☎➢📞]|\+\s?375|(?<!\d)375[\s(-]\d|(?<!\d)8\s*\(0\d{2}\)|звоните|лучшие\s+цены|с\s+гарантией\s+и\s+доставкой|в\s+(?:г\.\s*)?(?:минске|мниске|беларуси)/iu;
+  /[☎➢📞]|\+\s?375|(?<!\d)375[\s(-]\d|(?<!\d)8\s*\(0\d{2}\)|звоните|лучшие\s+цены|с\s+гарантией\s+и\s+доставкой|в\s+(?:г\.\s*)?(?:минске|мниске|беларуси)|https?:\/\/|(?<!\p{L})www\./iu;
 
 /**
  * Splits before a capitalised word that follows sentence punctuation, and
@@ -68,9 +85,15 @@ const HAS_CONTENT = /[\p{L}\d]/u;
  * tab, the brand and category chips, the «Описание» tab), tools.by and dukon
  * start with «Описание:» / «Описание » / «ОписаниеРама…». Only a heading is
  * removed: «Описание товара …» (lower-case word after it) is a sentence.
+ *
+ * The chip row comes without the «Файлы» tab too — «GEPARD Оснастка к
+ * электроинструменту Описание: …», «BYLECTRICA Электроустановочные изделия
+ * Описание: …» (2026-12-06) — so any short prefix **without sentence
+ * punctuation** in front of the heading goes with it; a real sentence
+ * mentioning «Описание:» further on keeps its own full stop and stays.
  */
 const TAB_HEADERS =
-  /^\s*(?:Файлы(?=\s)[^\n]{0,160}?\s*)?Описание(?:\s*:\s*|\s+(?=[\p{Lu}\d«"])|(?=[\p{Lu}]))/u;
+  /^\s*(?:[^.!?:;\n]{0,120}?\s)?Описание(?:\s*:\s*|\s+(?=[\p{Lu}\d«"])|(?=[\p{Lu}]))/u;
 
 /** Only tab labels, no text at all: «Файлы STARTUL Ручной инструмент». */
 const LABELS_ONLY = /^\s*Файлы\s[^.!?\n]{0,120}$/u;
@@ -163,8 +186,9 @@ export function stripVarDump(text: string): string {
  * are fixed without a re-parse — the suppliers that ban us may never re-parse
  * them. 2 — `collapseRepeatedText` (2026-11-12); 3 — `normalizeProductName`
  * (2026-12-04); 4 — `repairHomoglyphs` (2026-12-05); 5 — a SEO field that only
- * repeats the card is cleared, and two glued sentences get their space back
- * (2026-12-06).
+ * repeats the card is cleared, two glued sentences get their space back, a
+ * chip row in front of «Описание:» goes with it, a link in the text goes, and
+ * a description that is only the name is cleared (2026-12-06).
  */
 export const SUPPLIER_TEXT_RULE_VERSION = 5;
 
@@ -231,8 +255,18 @@ export function collapseRepeatedText(text: string): string {
   return collapseRepeatedParagraphs(collapseWholeRepeat(text));
 }
 
+const LINK_SENTENCE_MAX_CONTENT = 40;
+
 function isMarketing(sentence: string) {
   if (MARKETING_SENTENCE.some((re) => re.test(sentence))) return true;
+  // A sentence that is mostly a link says nothing without it («Сайт для
+  // подбора нужного мешка: https://…»); a long one keeps its facts and only
+  // loses the address below.
+  if (
+    HAS_LINK.test(sentence) &&
+    contentLength(sentence) < LINK_SENTENCE_MAX_CONTENT
+  )
+    return true;
   return BUY.test(sentence) && SUPPLIER_CITY.test(sentence);
 }
 
@@ -256,6 +290,7 @@ export function sanitizeSupplierText(text: string | null | undefined): string {
 
     piece = piece
       .replace(PHONE, '')
+      .replace(LINK, '')
       .replace(CTA_GLYPHS, '')
       .replace(/[ \t]{2,}/g, ' ')
       .replace(/\s+([,.;:!?])/g, '$1')
@@ -418,6 +453,16 @@ export function cleanProductTexts(
   const finalFull =
     'descriptionFull' in patch ? patch.descriptionFull : fields.descriptionFull;
 
+  // A description that is the name again — «Ремкомплект для трещотки 2760 (32
+  // зубца), до 2020г. KING TONY 2760DK» as the whole «Описание», or «Купить »
+  // plus the name as the short text — is not a description. It also counted as
+  // one: `ListingRankService` gives a card with a description a point, so such
+  // cards stood in front of the ones with real text in the default order.
+  for (const key of ['descriptionShort', 'descriptionFull'] as const) {
+    const value = key in patch ? patch[key] : fields[key];
+    if (saysOnlyTheName(value, finalName)) patch[key] = null;
+  }
+
   const seoTitleNow = settledText('seoTitle');
   if (repeatsCard(seoTitleNow, [finalName])) patch.seoTitle = null;
   const seoDescriptionNow = settledText('seoDescription');
@@ -425,6 +470,27 @@ export function cleanProductTexts(
     patch.seoDescription = null;
 
   return patch;
+}
+
+/**
+ * Whether a description says nothing but the product's name — the name
+ * itself, or the start of it: the supplier's page titles the card «Купить
+ * Ремкомплект для трещотки 2760 (32 зубца), до 2020г.» while the name carries
+ * the brand and the article after that. A real description may *begin* with
+ * the name, which is the other way round and left alone.
+ */
+const NAME_ONLY_MIN = 8;
+
+function saysOnlyTheName(
+  value: string | null | undefined,
+  name: string,
+): boolean {
+  if (typeof value !== 'string' || !name) return false;
+  const text = foldText(value)
+    .replace(/^(?:купить|заказать|приобрести)\s+/u, '')
+    .replace(/[.!]$/u, '');
+  if (text.length < NAME_ONLY_MIN) return false;
+  return foldText(name).replace(/[.!]$/u, '').startsWith(text);
 }
 
 /** Case-, «ё»- and whitespace-insensitive comparison of two stored texts. */

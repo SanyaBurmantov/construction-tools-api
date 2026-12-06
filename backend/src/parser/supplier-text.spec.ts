@@ -437,3 +437,65 @@ describe('spaceAfterGluedSentence', () => {
     ).toBe('Съёмник шестерни вала. Подходит для V-образных.');
   });
 });
+
+describe('the chip row, a link and a description that is only the name', () => {
+  it('drops the brand and category chips in front of «Описание:»', () => {
+    expect(
+      sanitizeSupplierText(
+        'GEPARD Оснастка к электроинструменту Описание: Мешок сменный для пылесоса, 2 шт.',
+      ),
+    ).toBe('Мешок сменный для пылесоса, 2 шт.');
+    expect(
+      sanitizeSupplierText(
+        'BYLECTRICA Электроустановочные изделия Описание: Степень защиты IP20.',
+      ),
+    ).toBe('Степень защиты IP20.');
+  });
+
+  it('keeps a sentence that mentions «Описание:» of its own', () => {
+    const text = 'Мешок для пылесоса BULL. Описание: смотрите на упаковке.';
+    expect(sanitizeSupplierText(text)).toBe(text);
+  });
+
+  it('drops a sentence that is mostly a link, and the link out of a long one', () => {
+    expect(
+      sanitizeSupplierText(
+        'Мешок сменный, 2 шт. Сайт для подбора нужного мешка: https://podborka.online/006gprdkmpel/',
+      ),
+    ).toBe('Мешок сменный, 2 шт.');
+    expect(
+      sanitizeSupplierText(
+        'GEPARD Оснастка к электроинструменту Описание: Сайт для подбора нужного мешка: https://podborka.online/006gprdkmpel/',
+      ),
+    ).toBe('');
+    // A sentence with facts keeps them and loses only the address.
+    expect(
+      sanitizeSupplierText(
+        'Мешок сменный для пылесоса WORTEX VC 3016, 2 шт. в упаковке, www.gepard.by',
+      ),
+      // The dangling comma goes with it.
+    ).toBe('Мешок сменный для пылесоса WORTEX VC 3016, 2 шт. в упаковке');
+  });
+
+  it('clears a description that is the name, «Купить» included', () => {
+    const name =
+      'Ремкомплект для трещотки 2760 (32 зубца), до 2020г. KING TONY 2760DK';
+    expect(
+      cleanProductTexts({
+        name,
+        descriptionShort: `Купить Ремкомплект для трещотки 2760 (32 зубца), до 2020г.`,
+        descriptionFull: name,
+      }),
+    ).toEqual({ descriptionShort: null, descriptionFull: null });
+  });
+
+  it('keeps a description that says more than the name', () => {
+    expect(
+      cleanProductTexts({
+        name: 'Ремкомплект для трещотки 2760 KING TONY 2760DK',
+        descriptionFull:
+          'Ремкомплект для трещотки 2760 KING TONY 2760DK: пружины, фиксатор и 32-зубая собачка.',
+      }),
+    ).toEqual({});
+  });
+});

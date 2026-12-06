@@ -355,6 +355,28 @@ the full description — or is one of them cut short, which is how the parsers
 built it — and the fallback chains that produced the echo are gone. The
 parsers may keep passing the name: the funnel clears it.
 
+**The chip row in front of «Описание:» goes with the heading** (v5,
+2026-12-06). `stripTabHeaders` only knew the tools.by shape that starts with
+the «Файлы» tab; the same row comes without it — «MAKITA Электроинструмент
+Описание: …», «STARFIX Крепеж Описание: …», «GEPARD Оснастка к
+электроинструменту Описание: …» — and **36 of 200 random cards opened their
+description with it**. Any short prefix without sentence punctuation in front
+of the heading is now part of it; a real sentence mentioning «Описание:»
+further on keeps its full stop and stays.
+
+**No links in product text** (v5): GEPARD's vacuum bags carried «Сайт для
+подбора нужного мешка: https://podborka.online/…» — the supplier's own helper
+site on our card. A sentence that is mostly a link goes; a sentence with facts
+keeps them and loses the address.
+
+**A description that is only the name is not a description** (v5):
+«Ремкомплект для трещотки 2760 (32 зубца), до 2020г. KING TONY 2760DK» as the
+whole «Описание», or «Купить » plus the start of the name as the short text
+(11 of 200 cards). It also *counted* as one — `ListingRankService` gives a card
+with a description a point, so those cards stood in the default order in front
+of cards with real text. A description that **begins** with the name and goes
+on is the normal shape and is left alone.
+
 **Two sentences the supplier glued together get their space back**
 (`spaceAfterGluedSentence`, v5): «…именуют пистонами.Их задача…»,
 «Производитель:RUPES» — 7 of those 100 cards. Two lowercase letters before the
