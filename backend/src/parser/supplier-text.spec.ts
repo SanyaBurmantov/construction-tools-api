@@ -5,6 +5,7 @@ import {
   MIN_REPEAT_BLOCK,
   sanitizeSupplierText,
   sanitizeSupplierTitle,
+  spaceAfterGluedSentence,
   truncateAtWord,
 } from './supplier-text';
 
@@ -169,19 +170,21 @@ describe('cleanProductTexts', () => {
       }),
     ).toEqual({
       descriptionShort: truncateAtWord(DUKON_FULL, 240),
-      seoDescription: truncateAtWord(DUKON_FULL, 240),
-      seoTitle: 'Ключ рожковый 23x26 мм KING TONY 19002326',
+      // The SEO fields held the name and a copy of the description — both say
+      // nothing the card does not, so both are cleared.
+      seoDescription: null,
+      seoTitle: null,
     });
   });
 
-  it('falls back to the name when there is no other text', () => {
+  it('clears the SEO fields instead of filling them from the card', () => {
     expect(
       cleanProductTexts({
         name: 'Сверло',
         descriptionShort: DUKON_META_DOTTED,
         seoDescription: DUKON_META_DOTTED,
       }),
-    ).toEqual({ descriptionShort: null, seoDescription: 'Сверло' });
+    ).toEqual({ descriptionShort: null, seoDescription: null });
   });
 
   it('is a no-op for clean text and absent fields', () => {
@@ -326,7 +329,7 @@ describe('collapseRepeatedText', () => {
         descriptionShort: short,
         seoDescription: short,
       }),
-    ).toEqual({ descriptionFull: BENCH });
+    ).toEqual({ descriptionFull: BENCH, seoDescription: null });
     // A short text of a block under 240 characters held the start of the
     // second copy.
     const block = BENCH.slice(0, 200);
@@ -341,7 +344,7 @@ describe('collapseRepeatedText', () => {
     ).toEqual({
       descriptionFull: block,
       descriptionShort: block,
-      seoDescription: block,
+      seoDescription: null,
     });
   });
 
@@ -353,6 +356,84 @@ describe('collapseRepeatedText', () => {
         descriptionShort: 'Скамья для раздевалок.',
         seoDescription: 'Скамья для раздевалок.',
       }),
-    ).toEqual({ descriptionFull: BENCH });
+    ).toEqual({ descriptionFull: BENCH, seoDescription: null });
+  });
+});
+
+describe('a SEO field that only repeats the card', () => {
+  it('clears a title equal to the name and a description copying the card', () => {
+    // What 84 of 100 random published cards stored on 2026-12-06.
+    expect(
+      cleanProductTexts({
+        name: 'Бур SDS-plus 10x200x260 мм ВОЛАТ',
+        seoTitle: 'Бур SDS-plus 10x200x260 мм ВОЛАТ',
+      }),
+    ).toEqual({ seoTitle: null });
+    expect(
+      cleanProductTexts({
+        name: 'Скамья СМ-1000',
+        descriptionShort: 'Скамья для раздевалок, длина 1000 мм.',
+        seoDescription: 'скамья для раздевалок, длина 1000 мм.',
+      }),
+    ).toEqual({ seoDescription: null });
+  });
+
+  it('clears a description cut short from the card’s own text', () => {
+    const full = `${'Длинное описание скамьи для раздевалок. '.repeat(10)}Конец.`;
+    expect(
+      cleanProductTexts({
+        name: 'Скамья',
+        descriptionFull: full,
+        seoDescription: truncateAtWord(full, 240),
+      }),
+    ).toEqual({ seoDescription: null });
+  });
+
+  it('keeps a SEO text of our own', () => {
+    expect(
+      cleanProductTexts({
+        name: 'Бур SDS-plus 10x200x260 мм ВОЛАТ',
+        descriptionShort:
+          'Бур по бетону с хвостовиком SDS-plus, диаметр 10 мм.',
+        seoTitle: 'Бур SDS-plus 10×200×260 мм ВОЛАТ S4',
+        seoDescription:
+          'Бур SDS-plus 10×200×260 мм ВОЛАТ: рабочая длина 200 мм. Доставка по Беларуси, оплата по безналу для организаций.',
+      }),
+    ).toEqual({});
+  });
+
+  it('leaves an absent field absent', () => {
+    expect(cleanProductTexts({ name: 'Бур' })).toEqual({});
+  });
+});
+
+describe('spaceAfterGluedSentence', () => {
+  it('splits two sentences the supplier glued together', () => {
+    expect(
+      spaceAfterGluedSentence(
+        'Клипсы можно именовать пистонами.Их задача крепить обшивку.',
+      ),
+    ).toBe('Клипсы можно именовать пистонами. Их задача крепить обшивку.');
+    expect(spaceAfterGluedSentence('Производитель:RUPES')).toBe(
+      'Производитель: RUPES',
+    );
+  });
+
+  it('leaves abbreviations, numbers, initials and domains alone', () => {
+    for (const text of [
+      'Двигатель 4.0 TFSI',
+      'Артикул:92.44',
+      'Смотри рис.1',
+      'Иванов И.И.',
+      'Сайт tools.by/catalog',
+      'Размер М17х1.5 мм',
+    ])
+      expect(spaceAfterGluedSentence(text)).toBe(text);
+  });
+
+  it('runs inside sanitizeSupplierText, for text without any marketing', () => {
+    expect(
+      sanitizeSupplierText('Съёмник шестерни вала.Подходит для V-образных.'),
+    ).toBe('Съёмник шестерни вала. Подходит для V-образных.');
   });
 });

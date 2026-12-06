@@ -162,9 +162,11 @@ export function stripVarDump(text: string): string {
  * rules (its cursor key carries this number), so cards saved before the rule
  * are fixed without a re-parse — the suppliers that ban us may never re-parse
  * them. 2 — `collapseRepeatedText` (2026-11-12); 3 — `normalizeProductName`
- * (2026-12-04).
+ * (2026-12-04); 4 — `repairHomoglyphs` (2026-12-05); 5 — a SEO field that only
+ * repeats the card is cleared, and two glued sentences get their space back
+ * (2026-12-06).
  */
-export const SUPPLIER_TEXT_RULE_VERSION = 4;
+export const SUPPLIER_TEXT_RULE_VERSION = 5;
 
 /**
  * Smallest repeated block that is collapsed, in non-space characters. A
@@ -241,7 +243,7 @@ function isMarketing(sentence: string) {
 export function sanitizeSupplierText(text: string | null | undefined): string {
   if (!text) return '';
   text = stripVarDump(text);
-  text = collapseRepeatedText(stripTabHeaders(text));
+  text = spaceAfterGluedSentence(collapseRepeatedText(stripTabHeaders(text)));
   if (!ANY_MARKER.test(text)) return text;
 
   const parts = text.split(BOUNDARY);
@@ -265,6 +267,22 @@ export function sanitizeSupplierText(text: string | null | undefined): string {
 
   // Copies that differed only by the boilerplate are equal now.
   return collapseRepeatedText(kept.join('').trim());
+}
+
+/**
+ * Two sentences the supplier glued together get their space back:
+ * «…именуют пистонами.Их задача…», «Производитель:RUPES». Seven of 100 random
+ * published cards read like that on 2026-12-06, and the storefront shows the
+ * text as it is stored.
+ *
+ * Conservative on purpose — two lowercase letters before the mark and a
+ * capital letter right after it — so «т.д.», «рис.1», «4.0 TFSI», an initial
+ * and a domain are left alone.
+ */
+const GLUED_SENTENCE = /(\p{Ll}{2})([.;:,])(\p{Lu})/gu;
+
+export function spaceAfterGluedSentence(text: string): string {
+  return text.replace(GLUED_SENTENCE, '$1$2 $3');
 }
 
 const TITLE_TAIL =
@@ -315,8 +333,9 @@ export type ProductTextPatch = Partial<
  * the rest.
  *
  * When a field was nothing but boilerplate it falls back the way the parsers
- * build it: short ← start of the full description, SEO description ← short ←
- * name, SEO title ← name. A field that was absent stays absent.
+ * build it: short ← start of the full description. A SEO field has nowhere to
+ * fall back to — a title or a description repeating the card is cleared (see
+ * `repeatsCard` at the end). A field that was absent stays absent.
  */
 export function cleanProductTexts(
   fields: ProductTextFields,
@@ -364,25 +383,70 @@ export function cleanProductTexts(
       cutFromFull(fields.descriptionShort)
         ? (short ?? '')
         : sanitizeSupplierText(fields.seoDescription);
-    if (seo !== fields.seoDescription)
-      patch.seoDescription =
-        seo ||
-        short ||
-        (full ? truncateAtWord(full, SHORT_MAX) : '') ||
-        name ||
-        null;
+    // No fallback to the card's own texts: that chain is what filled the
+    // column with a copy of the description on 78 of 100 random cards.
+    if (seo !== fields.seoDescription) patch.seoDescription = seo || null;
   }
 
   if (typeof fields.seoTitle === 'string') {
     const title = sanitizeSupplierTitle(fields.seoTitle);
     // «Головку торцевую ударную X купить в Минске» is in the accusative for the
     // dropped verb — the product name reads better than what is left.
-    if (title !== fields.seoTitle) patch.seoTitle = name || title || null;
-    // The title the parsers build from the name follows the repaired name:
-    // a card titled `(1/2", 24 мм, L=38 мм)` kept that in its <title> and in
-    // the JSON-LD even after the name was fixed.
-    else if (patch.name && fields.seoTitle === given) patch.seoTitle = name;
+    if (title !== fields.seoTitle) patch.seoTitle = title || null;
+    // A title that was the name before it was repaired — a card titled
+    // `(1/2", 24 мм, L=38 мм)` kept that in the admin — says nothing about
+    // the product either.
+    else if (patch.name && fields.seoTitle === given) patch.seoTitle = null;
   }
 
+  // **A SEO field that only repeats the card counts as empty — so it is
+  // stored empty.** The storefront never renders such a value (a stored SEO
+  // text reaches a public payload only when we wrote it, `OWN_SEO_FIELDS` in
+  // `products.service.ts`), but the admin showed the field as filled and
+  // every AI task's «пустое поле» filter — `missing: 'seoTitle'`, which is
+  // `null | ''` — skipped the card, so the cards that need a title were the
+  // ones no task could select. Measured on 100 random published cards in
+  // stock (2026-12-06): 84 stored their own name as the `seoTitle`, 78 a copy
+  // of the supplier description as the `seoDescription`.
+  const settledText = (key: 'seoTitle' | 'seoDescription') =>
+    key in patch ? patch[key] : fields[key];
+  const finalName = patch.name ?? given;
+  const finalShort =
+    'descriptionShort' in patch
+      ? patch.descriptionShort
+      : fields.descriptionShort;
+  const finalFull =
+    'descriptionFull' in patch ? patch.descriptionFull : fields.descriptionFull;
+
+  const seoTitleNow = settledText('seoTitle');
+  if (repeatsCard(seoTitleNow, [finalName])) patch.seoTitle = null;
+  const seoDescriptionNow = settledText('seoDescription');
+  if (repeatsCard(seoDescriptionNow, [finalName, finalShort, finalFull]))
+    patch.seoDescription = null;
+
   return patch;
+}
+
+/** Case-, «ё»- and whitespace-insensitive comparison of two stored texts. */
+function foldText(value: string): string {
+  return value.replace(/\s+/gu, ' ').trim().toLowerCase().replace(/ё/gu, 'е');
+}
+
+/**
+ * Whether a SEO text says nothing the card does not: it equals the name, the
+ * short or the full description — or is one of them cut short, which is how
+ * the parsers built it («…» tail included).
+ */
+function repeatsCard(
+  value: string | null | undefined,
+  cardTexts: (string | null | undefined)[],
+): boolean {
+  if (typeof value !== 'string') return false;
+  const seo = foldText(value).replace(/…$/u, '').trim();
+  if (!seo) return false;
+  return cardTexts.some((text) => {
+    if (typeof text !== 'string') return false;
+    const own = foldText(text);
+    return own.length > 0 && own.startsWith(seo);
+  });
 }

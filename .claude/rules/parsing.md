@@ -341,6 +341,26 @@ text (+ `contentUpdatedAt`). **Bump the version when a rule changes what
 supplier may ban us and never re-parse them) get the new rule.
 `PRODUCT_TEXT_CLEANUP_ON_BOOT=false` skips the boot run.
 
+**A SEO field that only repeats the card is stored empty** (v5, 2026-12-06).
+Every parser wrote `seoTitle: parsed.name`, and the SEO description fell back
+to the short text, the full text or the name — on 100 random published cards in
+stock that was **84 titles equal to the name and 78 descriptions copying the
+supplier description**. The storefront never showed them (a stored SEO text
+reaches a public payload only when we wrote it — `OWN_SEO_FIELDS` in
+`products.service.ts`), but the admin showed the field as filled and every AI
+task's «пустое поле» filter (`missing: 'seoTitle'` = `null | ''`,
+`ai.service.ts`) skipped exactly the cards that need a title. `repeatsCard` in
+`supplier-text.ts` now clears a SEO field that equals the name, the short or
+the full description — or is one of them cut short, which is how the parsers
+built it — and the fallback chains that produced the echo are gone. The
+parsers may keep passing the name: the funnel clears it.
+
+**Two sentences the supplier glued together get their space back**
+(`spaceAfterGluedSentence`, v5): «…именуют пистонами.Их задача…»,
+«Производитель:RUPES» — 7 of those 100 cards. Two lowercase letters before the
+mark and a capital after it, so «т.д.», «рис.1», «4.0 TFSI», initials and
+domains are left alone.
+
 **A supplier's trade-offer label is not the product's name** (v3,
 2026-12-04). dukon.by prints the offer's label in the product `h1`, and
 `cheerio`'s `.text()` joins it to the name without a space: 44 of 600

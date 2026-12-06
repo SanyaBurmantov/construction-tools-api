@@ -175,10 +175,17 @@ export class ProductTextCleanupService
       ...(locked.has('name') ? {} : await this.nameContext(row)),
     });
     if (!Object.keys(patch).length) return false;
+    // The page text changed: the sitemap's lastmod moves with it — but only
+    // then. Clearing a SEO echo (v5) changes nothing a visitor or a crawler
+    // sees, because such a value never reached the page, and it happens on
+    // nearly every card: dating the whole catalogue today would tell Google
+    // that 127k pages changed on the same night.
+    const rendered = Object.keys(patch).some(
+      (key) => key !== 'seoTitle' && key !== 'seoDescription',
+    );
     await this.prisma.product.update({
       where: { id },
-      // The page text changed: the sitemap's lastmod moves with it.
-      data: { ...patch, contentUpdatedAt: new Date() },
+      data: { ...patch, ...(rendered ? { contentUpdatedAt: new Date() } : {}) },
     });
     return true;
   }
