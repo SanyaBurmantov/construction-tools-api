@@ -11,6 +11,9 @@
 #   gost.sh signals [DAYS]      read-only: both counters + search journal + popular → JSON
 #   gost.sh cards N [DAYS]      read-only: the N pages that bring traffic, each with
 #                               the state of its card (what is missing) → JSON
+#   gost.sh neighbours SLUG...  read-only: every product the given cards link to
+#                               (похожие, размерные сетки, «Подходит для»…), each
+#                               with what its own card is still missing → JSON
 #   gost.sh get PATH            read-only: GET /api/PATH  (e.g. admin/products/<id>)
 #   gost.sh post PATH [FILE]     WRITES: POST /api/PATH (FILE as the body, or empty)
 #   gost.sh patch PATH FILE     WRITES: PATCH /api/PATH with FILE as the JSON body
@@ -175,6 +178,100 @@ for i, row in enumerate(plan):
     out.append(r)
 print(json.dumps(out, ensure_ascii=False, indent=1))
 PY
+    ;;
+  neighbours)
+    # The blocks of a polished page are links to other cards, and the visitor
+    # follows them (owner, 2026-12-06). This lists what the given winners point
+    # at and what each of those cards is still missing, so a run can take the
+    # whole family instead of one card of it.
+    [ -n "$2" ] || { echo "usage: gost.sh neighbours SLUG [SLUG...]" >&2; exit 1; }
+    login; shift
+    : > "$D/rec.jsonl"
+    for slug in "$@"; do
+      curl -sS "$BASE/api/products/$slug/recommendations" > "$D/r.json" || true
+      python3 -I - "$D/r.json" "$slug" >> "$D/rec.jsonl" <<'PYREC'
+import json, sys
+try:
+    d = json.load(open(sys.argv[1]))
+except Exception:
+    d = {}
+# `accessories` and `fits` are paginated; the other blocks are plain lists.
+for block in ('variants', 'similar', 'fits', 'accessories', 'compatibleTools',
+              'consumables', 'packs'):
+    value = d.get(block)
+    rows = value.get('data') if isinstance(value, dict) else value
+    for row in rows or []:
+        slug = row.get('slug')
+        if slug and slug != sys.argv[2]:
+            print(json.dumps({'slug': slug, 'via': block, 'from': sys.argv[2]},
+                             ensure_ascii=False))
+PYREC
+    done
+    # One card per neighbour, however many winners pointed at it.
+    python3 -I -c 'import json,sys
+seen = []
+for line in open(sys.argv[1]):
+    s = json.loads(line)["slug"]
+    if s not in seen: seen.append(s)
+print("\n".join(seen))' "$D/rec.jsonl" > "$D/slugs.txt"
+    i=0
+    while read -r slug; do
+      [ -n "$slug" ] || continue
+      curl -sS "$BASE/api/products/$slug" > "$D/n-$i.json" || true
+      id=$(python3 -I -c 'import json,sys
+try: print(json.load(open(sys.argv[1])).get("id") or "")
+except Exception: print("")' "$D/n-$i.json")
+      [ -n "$id" ] && aget "admin/products/$id" > "$D/na-$i.json" || true
+      i=$((i + 1))
+    done < "$D/slugs.txt"
+    python3 -I - "$D" <<'PYSUM'
+import json, pathlib, sys
+d = pathlib.Path(sys.argv[1])
+# Specs that tell a buyer nothing — the same filter as `cards`.
+PAPER = {'штрихкод', 'производитель', 'импортер/продавец', 'поставщик', 'код',
+         'бренд', 'вес', 'единица измерения', 'артикул', 'гарантия'}
+links = [json.loads(l) for l in (d / 'rec.jsonl').read_text().splitlines() if l]
+order = [s for s in (d / 'slugs.txt').read_text().splitlines() if s]
+def load(name):
+    try: return json.loads((d / name).read_text() or '{}')
+    except Exception: return {}
+out = []
+for i, slug in enumerate(order):
+    card, adm = load(f'n-{i}.json'), load(f'na-{i}.json')
+    mine = [r for r in links if r['slug'] == slug]
+    via = sorted({r['via'] for r in mine})
+    frm = sorted({r['from'] for r in mine})
+    if not card.get('id'):
+        out.append({'slug': slug, 'via': via, 'from': frm,
+                    'missing': ['карточка не прочитана']})
+        continue
+    specs = card.get('productSpecs') or []
+    short, full = card.get('descriptionShort') or '', card.get('descriptionFull') or ''
+    title, desc = card.get('seoTitle') or '', card.get('seoDescription') or ''
+    name = (card.get('name') or '').strip()
+    missing = []
+    if not short.strip(): missing.append('descriptionShort')
+    if not full.strip(): missing.append('descriptionFull')
+    # A seoTitle equal to the name is stored but counts as nothing.
+    if not title.strip() or title.strip() == name: missing.append('seoTitle')
+    if not desc.strip(): missing.append('seoDescription')
+    if not (card.get('images') or []): missing.append('фото')
+    out.append({
+        'slug': slug, 'id': card.get('id'), 'name': card.get('name'),
+        'via': via, 'from': frm,
+        'stock': card.get('stockStatus'), 'price': card.get('priceValue'),
+        'images': len(card.get('images') or []),
+        'buyerSpecs': len([s for s in specs
+                           if (s.get('name') or '').strip().lower() not in PAPER]),
+        'shortLen': len(short), 'fullLen': len(full),
+        'listingRank': card.get('listingRank'),
+        'locked': adm.get('lockedFields'), 'aiLocked': adm.get('aiLockedFields'),
+        'missing': missing,
+    })
+# Most to gain first: the cards missing the most, in stock before out of it.
+out.sort(key=lambda r: (-len(r.get('missing') or []), r.get('stock') != 'in_stock'))
+print(json.dumps(out, ensure_ascii=False, indent=1))
+PYSUM
     ;;
   get)  [ -n "$2" ] || { echo "usage: gost.sh get PATH" >&2; exit 1; }; login; aget "$2" ;;
   post)

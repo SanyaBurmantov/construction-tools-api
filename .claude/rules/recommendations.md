@@ -65,3 +65,17 @@ paths:
   The family is read from the supplier's name when AI rewrote ours
   (`ProductFamily.keyName`); `Product.variantLine/variantLabel` are an
   optional override (nobody has to fill them — the site is automatic).
+
+- **Polishing a card means polishing what it links to** (owner, 2026-12-06:
+  «надо еще переделывать все товары, с которыми он связан тоже — похожие
+  товары, подходят для и другие размерные сетки»). Every block above is a
+  link the visitor follows, and the size switcher prints its siblings' names
+  **on the card itself**, so one written card in a family looks like a bug
+  rather than progress. Two consequences for any text or name pass:
+  **rename a whole family or none of it** — the family key is the name with
+  sizes masked and the per-size article removed, so one renamed sibling drops
+  out of the switcher — and expect the rows to catch up **after** the write,
+  not during it (a text change re-ranks `ProductSimilar`; compatibility
+  re-reads products whose `contentUpdatedAt` moved, 200 / 30 s). The list of
+  one card's neighbours, with what each is still missing, is
+  `gost.sh neighbours <slug>` in the `traffic-polish` skill.

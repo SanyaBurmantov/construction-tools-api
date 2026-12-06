@@ -1,6 +1,6 @@
 ---
 name: traffic-polish
-description: Take the pages that already bring traffic on gost.by — entry pages and the products people click, search for and buy — and make them the best pages on the site: the name (it is also the <title>), the four text fields, the characteristics a buyer chooses by, the photos, then push them with the levers we have (listingRank, «Выбирают покупатели», the header strip, internal links, IndexNow) and record a before/after for re-measuring. Use when asked to "/traffic-polish", «посмотри страницы входа», «товары входа приведи к идеальному виду», «улучши то, по чему кликают», «подними то, что уже приносит трафик», «причеши и укрась популярные карточки».
+description: Take the pages that already bring traffic on gost.by — entry pages and the products people click, search for and buy — and make them the best pages on the site: the name (it is also the <title>), the four text fields, the characteristics a buyer chooses by, the photos, then the same for every card the winner links to — «Похожие», the size line, «Подходит для» — and push them with the levers we have (listingRank, «Выбирают покупатели», the header strip, internal links, IndexNow), recording a before/after for re-measuring. Use when asked to "/traffic-polish", «посмотри страницы входа», «товары входа приведи к идеальному виду», «улучши то, по чему кликают», «подними то, что уже приносит трафик», «причеши и укрась популярные карточки», «переделай и похожие товары тоже».
 ---
 
 # /traffic-polish — polish what already ranks
@@ -71,6 +71,72 @@ and «Шуруп-шпилька» had the supplier text **copied into both** des
 fields (1 490 and 698 characters twice over); and `lockedFields` was `[]`
 everywhere — a re-parse may still rewrite all of it.
 
+## 1b. The winner's neighbours — they are part of the page (read-only)
+
+**A polished card is also a set of links, and the visitor follows them**
+(owner, 2026-12-06): «надо еще переделывать все товары, с которыми он связан
+тоже — похожие товары, подходят для и другие размерные сетки». The blocks of
+a product page are other cards: the **size line in the buy box**
+(`variants`), «**Похожие**» under it (up to 12), «**Подходит для**» /
+«**Аксессуары**» (`fits` / `accessories`), «Расходники», packs, and
+«Не забудьте к заказу» in the cart. A winner polished alone sends its
+visitor straight into raw supplier cards — the second click is where the
+traffic is lost, and a half-written size line is visible **on the winner
+itself**, since the switcher prints its siblings' names.
+
+```sh
+$SK/gost.sh neighbours <slug> [<slug>…] > $W/neighbours.json
+```
+
+One call per winner lists every card it points at, by block, with what each
+is still missing (`descriptionShort`, `descriptionFull`, `seoTitle` — a title
+equal to the name counts as missing —, `seoDescription`, фото), its stock,
+`buyerSpecs`, `listingRank` and locks, most-to-gain first. On 06.12 one
+«Головка 11мм, 1/2"» pointed at **16** cards: 15 «похожих» and one size
+sibling, every one of them without a short description and without a SEO
+pair.
+
+**Order of work inside one winner's neighbourhood:**
+
+1. **`variants` — the size line first.** It is printed on the winner's own
+   page, and the whole family is one text template away
+   (`ai-pilot/traffic-polish-2026-12-06/compose-families.py`): same shape,
+   this card's own numbers. **Keep the names of a family identical in shape**
+   — the family is brand + the name with sizes masked, with the per-size
+   article taken out (`relations/variants.ts`, `withoutArticle`), so renaming
+   one sibling out of that pattern drops it out of the switcher. Rename all
+   of a family or none of it.
+2. **`similar`** — the row under the card; the same kind of item, so the same
+   text template usually fits.
+3. **`fits` / `accessories` / `compatibleTools`** — these cross brands and
+   suppliers, so they pull in a *different* query family (a disc for the
+   grinder that ranks, a bag for the vacuum). Write them to be found by
+   their own query, not the winner's.
+4. **`consumables`, `packs`** — last, and only if the row is short of work.
+
+**How the blocks notice.** They are precomputed in the worker, not per
+request: `ProductSimilar` is redone when the product's **text** changes (or
+after 3 days, or on a `SIMILAR_RULE_VERSION` bump), and compatibility rows
+carry md5 signatures of their inputs, with each tick re-reading the products
+whose `contentUpdatedAt` moved plus their linked accessories (200 products /
+30 s, a full pass ≈ 3.6 h). So a write **feeds back into the rows** — but
+within minutes to hours, not instantly: check the page again later, not on
+the next request (`recommendations.md`).
+
+**Two things not to break.** A «Подходит для» link is built from the
+*supplier's* claim, read from the owning `SourceProduct` — our rewrite cannot
+erase it, and must not contradict it either: never write «подходит для …» for
+a tool the card's own data does not name. And an **empty «Похожие» is not
+always a bug**: relevance beats a full row (owner, 2026-11-04), so report it
+instead of inventing neighbours — a kind with no siblings in the catalogue
+is a sourcing finding, not a text one.
+
+**Budget.** Neighbours multiply fast (12 similar × 30 winners), and this
+skill is the top of the traffic list, not the catalogue: take the
+neighbourhood of the winners that actually rank — in stock, most fields
+missing first — and cap it per winner (the first run used 12). What does not
+fit goes into the report with its count, not into a silent backlog.
+
 ## 2. What «идеальный вид» means
 
 ## 2a. Products
@@ -115,7 +181,8 @@ realistic route is another supplier's offer for the same product
 the description's shape (short paragraphs, one list — this is what «красиво»
 means on this storefront), the brand filled in, the category right
 (`products/category-fit.ts`), the variant line so sizes switch instead of
-competing, and «Похожие» having something to show.
+competing, and «Похожие» having something to show — both of which mean
+working the neighbours of step 1b, not this card alone.
 
 ## 2b. Categories — the same work, other fields
 
@@ -231,7 +298,10 @@ stretch of the month. Note the re-measure date in `ToDo.md`.
 - Don't stuff keywords: once in the title, once in the description, once or
   twice in the text (`/random-card-normalize` «Ad keywords»).
 - Don't widen the run into the whole catalogue — that is
-  `/claude-edit-products`; this skill is the top of the traffic list.
+  `/claude-edit-products`; this skill is the top of the traffic list, plus
+  what those pages link to.
+- Don't leave a size family half written, and don't rename one card of a
+  family: both show up on the winner's own page as a broken switcher.
 - Don't write anything a card's own data does not say, and never «поставщик»,
   «уточняйте», a made-up country or stock.
 
@@ -242,3 +312,9 @@ written, what was left for a parse or an admin (no photo, paperwork-only
 specs, a supplier rename). Then: how many cards got all four fields, the
 uniqueness/detector medians if the checks ran, the blocks and facets changed,
 three URLs to look at, and the re-measure date.
+
+**And the neighbourhood** (step 1b): how many linked cards each winner had
+and how many were done, split by block (размерная сетка / похожие / подходит
+для), which families are now complete and which are still half-written, the
+winners whose «Похожие» row is empty for a reason, and how many neighbours
+were left over — the number is the next run's queue.
