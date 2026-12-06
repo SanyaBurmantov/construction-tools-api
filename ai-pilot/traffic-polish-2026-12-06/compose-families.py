@@ -22,8 +22,12 @@ DRIVE = {'1/4': '1/4"', '3/8': '3/8"', '1/2': '1/2"', '3/4': '3/4"', '1': '1"'}
 
 def drive_of(card):
     for text in (card['name'], (card.get('category') or {}).get('name') or ''):
-        m = re.search(r'(1/4|3/8|1/2|3/4)\s*(?:\'\'|"|”|дюйм)?', text)
+        # «1"» — тоже привод (наборы ударных головок 8081D); дробь, перед
+        # которой цифра или дефис, приводом не считается.
+        m = re.search(r'(?<![\d-])(1/4|3/8|1/2|3/4)\s*(?:\'\'|"|”|дюйм)?', text)
         if m: return DRIVE[m.group(1)]
+        m = re.search(r'(?<![\d/-])(1)\s*(?:\'\'|"|”|дюйм)', text)
+        if m: return DRIVE['1']
     return None
 
 def size_mm(name):
@@ -65,6 +69,10 @@ def bur(card):
     # «Бур SDS-plus … Bosch SDS-plus 1» читалось как заикание: когда серия
     # сама начинается с SDS-plus, хвостовик в заголовке не повторяем.
     short_series = re.sub(r'(?i)^(expert\s+)?sds[\s-]*plus[\s-]*', '', series or '').strip()
+    # «SDS-plus 1» без хвостовика оставляет «1» — «Бур Bosch 1» читается как
+    # бессмыслица, поэтому серию из одной цифры в название не берём.
+    if short_series and not re.search(r'[A-Za-zА-Яа-я]', short_series):
+        short_series = ''
     label = f'{brand} {short_series}'.strip() if short_series else brand
     seo_title = f'Бур SDS-plus {d}×{work}×{total} мм {label}'.strip()
     if len(seo_title) > 70:
@@ -73,7 +81,7 @@ def bur(card):
     short = (f'Бур {label} с хвостовиком SDS-plus по бетону: диаметр {d} мм, '
              f'рабочая длина {work} мм, общая — {total} мм.')
     if edges_text:
-        short += f' Режущая часть — {edges_text}.'
+        short += f' {edges_text[0].upper()}{edges_text[1:]}.'
     else:
         short += ' Подходит к любому перфоратору с патроном SDS-plus.'
     lines = [f'— Диаметр: {d} мм', f'— Рабочая длина: {work} мм',
@@ -107,6 +115,8 @@ def bur(card):
 
 PROFILE = (
     ('универс', 'универсальным профилем', 'Профиль захватывает крепёж с шестью и двенадцатью гранями, внешние звёздочки и гайки со сбитыми гранями'),
+    ('12-гран', 'профилем на 12 граней', 'Двенадцать граней позволяют надеть головку под любым углом через каждые 30°'),
+    ('12 гран', 'профилем на 12 граней', 'Двенадцать граней позволяют надеть головку под любым углом через каждые 30°'),
     ('12гр', 'профилем на 12 граней', 'Двенадцать граней позволяют надеть головку под любым углом через каждые 30°'),
     ('12 гр', 'профилем на 12 граней', 'Двенадцать граней позволяют надеть головку под любым углом через каждые 30°'),
     ('6гр', 'профилем на 6 граней', 'Шесть граней давят на плоскости гайки, а не на углы'),
@@ -139,7 +149,9 @@ def sizes_fragment(name):
     return None
 
 def all_drives(name):
-    found = [DRIVE[m] for m in re.findall(r'(1/4|3/8|1/2|3/4)\s*(?:\'\'|"|”)', name)]
+    # «1-1/2"» в имени — дюймовый размер головки, а не привод: дробь, перед
+    # которой стоит цифра или дефис, приводом не считается (6081DS).
+    found = [DRIVE[m] for m in re.findall(r'(?<![\d-])(1/4|3/8|1/2|3/4|1)\s*(?:\'\'|"|”)', name)]
     out = []
     for d in found:
         if d not in out: out.append(d)
@@ -165,7 +177,10 @@ def golovka_set(card):
                                        ('корот', 'коротких', 'короткие'),
                                        ('колёсн', 'колёсных', 'колёсные'),
                                        ('колесн', 'колёсных', 'колёсные'),
-                                       ('свечн', 'свечных', 'свечные')) if mark in low]
+                                       ('свечн', 'свечных', 'свечные'),
+                                       ('дюйм', 'дюймовых', 'дюймовые'),
+                                       ('глубок', 'глубоких', 'глубокие'),
+                                       ('комбинированн', 'комбинированных', 'комбинированные')) if mark in low]
     quals = [g for g, _ in pairs]
     quals_nom = [n for _, n in pairs]
     head = 'Набор ' + (' '.join(quals) + ' ' if quals else '') + 'головок'
@@ -198,9 +213,64 @@ def golovka_set(card):
         out['descriptionShort'] = bits
     return out
 
+CODE = re.compile(r'(?:^|[\s,])(E\d{1,2}|T\d{1,2}H?|PH\d|PZ\d|H\d{1,2})\s*$')
+
+def golovka_code(card):
+    """Головка, у которой вместо размера в мм — код профиля: E8, T40, PH3.
+    GARWIN PRO называет их так, и в поиске их тоже ищут кодом."""
+    name = card['name']
+    m = CODE.search(name.strip())
+    if not m: return None
+    code = m.group(1).upper()
+    drive = drive_of(card)
+    if not drive: return None
+    brand = (card.get('brand') or {}).get('name') or ''
+    sku = card.get('sku') or ''
+    low = name.lower()
+    if code.startswith('E'):
+        what, kind_word = f'Головка торцевая {code}', 'внешняя звёздочка'
+        why = ('Профиль E охватывает звёздочку целиком, по всем лучам, '
+               'поэтому грани не сминаются даже на закисшем крепеже')
+    elif code.startswith('T'):
+        what, kind_word = f'Головка-бита torx {code}', 'вставка torx'
+        why = ('Вставка torx сидит в головке, поэтому к крепежу подходят '
+               'трещоткой или воротком, а не отдельной битой с держателем')
+    elif code.startswith(('PH', 'PZ')):
+        what = f'Головка-бита {code}'
+        kind_word = 'крестовая вставка'
+        why = ('Вставка сидит в головке, поэтому крепёж крутят трещоткой '
+               'или воротком, а не отдельной битой')
+    else:
+        what, kind_word = f'Головка-бита {code}', 'шестигранная вставка'
+        why = 'Вставка сидит в головке, поэтому её берут трещоткой или воротком'
+    hole = ' с отверстием' if 'отверстием' in low else ''
+    # у torx-головок «вставка torx» в заголовке повторяет сам код — место
+    # лучше отдать бренду, его ищут вместе с кодом.
+    title = (f'{what}{hole}, привод {drive}' if code.startswith('T')
+             else f'{what}{hole}, {kind_word}, привод {drive}')
+    if brand and len(title) + len(brand) + 2 <= 70: title += f', {brand}'
+    if len(title) > 70: title = f'{what}{hole}, привод {drive}, {brand}'.strip()[:70]
+    short = f'{what}{hole} с приводом {drive}. {why}.'
+    lines = [f'— Профиль: {code}', f'— Привод: квадрат {drive}']
+    if hole: lines.append('— Исполнение: с отверстием под штифт')
+    if sku: lines.append(f'— Артикул: {sku}')
+    full = (f'{what}{hole} ставится в трещотку, вороток или удлинитель через '
+            f'квадрат {drive}.\n\n' + '\n'.join(lines) + f'\n\n{why}.')
+    desc = f'{what}{hole}, привод {drive}'
+    if brand: desc += f', {brand}'
+    if sku and len(f'{desc}, артикул {sku}. {SEO_TAIL}') <= 160: desc += f', артикул {sku}'
+    if len(f'{desc}. {SEO_TAIL}') < 120:
+        extra = f' — {kind_word}'
+        if len(f'{desc}{extra}. {SEO_TAIL}') <= 160: desc += extra
+    desc += f'. {SEO_TAIL}'
+    return dict(descriptionShort=short, descriptionFull=full, seoTitle=title, seoDescription=desc)
+
+
 def golovka(card):
     name = card['name']
     if SET_WORD.search(name): return golovka_set(card)
+    coded = golovka_code(card)
+    if coded: return coded
     size = size_mm(name)
     drive = drive_of(card)
     if not size or not drive: return None
@@ -214,15 +284,27 @@ def golovka(card):
     if 'глубок' in low: extra.append('глубокая')
     if 'тонкостен' in low: extra.append('тонкостенная')
     if 'кардан' in low: extra.append('с карданом')
+    if 'спиральн' in low: extra.append('спиральная')
+    if 'поврежд' in low: extra.append('для повреждённого крепежа')
     profile = profile_why = None
     for mark, label, why in PROFILE:
         if mark in low: profile, profile_why = label, why; break
 
     what = f'{kind} {size} мм'
     quals = ', '.join(extra)
+    profile_short = None
+    if profile:
+        profile_short = ('12-гранная' if '12' in profile
+                         else '6-гранная' if '6' in profile
+                         else 'универсальный профиль')
+    bits = list(extra) + ([profile_short] if profile_short else [])
     seo_title = f'{what} {drive} {brand}'.strip()
-    if quals and len(seo_title) + len(quals) + 2 <= 70:
-        seo_title = f'{what}, {quals}, {drive} {brand}'.strip()
+    # берём столько уточнений, сколько влезает в 70 знаков, начиная с полного
+    for count in range(len(bits), 0, -1):
+        candidate = f"{what}, {', '.join(bits[:count])}, {drive} {brand}".strip()
+        if len(candidate) <= 70:
+            seo_title = candidate
+            break
 
     lead = what if not quals else f'{what}, {quals},'
     short = f'{lead} с приводом {drive}'.replace(',, ', ', ')
@@ -258,25 +340,23 @@ def needs_work(card):
     return True
 
 out = {}
-for f, maker in (('cat-osnastka-k-elektroinstrumentu.json', bur),
-                 ('cat-torcevye-golovki.json', golovka),
-                 ('cat-nabory-instrumentov-i-specinstrument.json', golovka)):
-    for card in json.load(open(f))['data']:
-        if card['id'] in out or not needs_work(card): continue
+INPUTS = [(f, bur if 'osn' in f.name else golovka)
+          for f in sorted(pathlib.Path('.').glob('cat-osn-p*.json'))
+          + sorted(pathlib.Path('.').glob('cat-gol-p*.json'))]
+done = set(json.load(open('gen3.json'))) | set(json.load(open('gen4.json'))) | set(json.load(open('gen5.json')))
+for f, maker in INPUTS:
+    for card in (json.load(open(f)).get('data') or []):
+        if card['id'] in out or card['id'] in done or not needs_work(card): continue
         fields = maker(card)
         if not fields: continue
         short = card.get('descriptionShort') or ''
         full = card.get('descriptionFull') or ''
-        # оставляем уже написанное хорошее поле
-        keep = {}
-        if short and short != card['name'] and short != full: keep['descriptionShort'] = None
+        if short and short != card['name'] and short != full: fields.pop('descriptionShort', None)
         if full and len(full) > 200 and 'Описание:' not in full and short != full:
-            keep['descriptionFull'] = None
-        for k in keep: fields.pop(k, None)
+            fields.pop('descriptionFull', None)
         if card.get('seoTitle'): fields.pop('seoTitle', None)
         if card.get('seoDescription'): fields.pop('seoDescription', None)
-        out[card['id']] = dict(slug=card['slug'], name=card['name'], fields=fields,
-                               had=dict(short=short, full=full,
-                                        seoTitle=card.get('seoTitle'), seoDescription=card.get('seoDescription')))
-pathlib.Path('gen3.json').write_text(json.dumps(out, ensure_ascii=False, indent=1))
-print('карточек подготовлено:', len(out))
+        if not fields: continue
+        out[card['id']] = dict(slug=card['slug'], name=card['name'], fields=fields)
+pathlib.Path('gen6.json').write_text(json.dumps(out, ensure_ascii=False, indent=1))
+print('карточек подготовлено:', len(out), '| полей:', sum(len(r['fields']) for r in out.values()))
