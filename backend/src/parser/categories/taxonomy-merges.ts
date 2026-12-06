@@ -166,6 +166,135 @@ export const TAXONOMY_MERGES: TaxonomyMerge[] = [
     into: 'elektrotehnicheskaya-produkciya/instrumenty-elektrika/multimetry-i-tokoizmeritelnye-kleshchi',
     why: 'те же мультиметры, 3 товара',
   },
+  /* --- Checked on prod 2026-12-05, the counts are of that day. The parallel
+     sections below were found by name over the whole tree (69 pairs ≥40
+     products); these are the ones where both sides are the same thing. What
+     is **not** here matters as much: «Гайковерты» (1 075), «Трещотки» (184)
+     and «Дрели» (133) under «Запчасти для пневмоинструмента» are spare parts
+     for those tools, not the tools, and «1/2"» under «Биты» is not the
+     «1/2"» under «Головки» — a name alone never decides a merge. --- */
+
+  // Fittings: two parallel «оснастка» branches of one department, 710 and 291.
+  // The survivor keeps the short `fitingi`.
+  {
+    from: 'pnevmaticheskii-instrument/pnevmatika-osnastka/osnastka-fitingi',
+    into: 'pnevmaticheskii-instrument/pnevmoosnastka/fitingi',
+    why: 'Фитинги 291 в «Оснастке» и 710 в «Пневмооснастке» — один раздел; выживает больший с коротким URL',
+  },
+
+  // Tool trolleys in three departments: 541, 61 and 25 of the same thing.
+  {
+    from: 'oborudovanie/oborudovanie-mebel-hranenie-instrumenta/mebel-hranenie-instrumenta-telezhki-instrumentalnye',
+    into: 'metallicheskaya-mebel/metallicheskaya-mebel-telezhki-instrumentalnye',
+    why: 'Тележки инструментальные 61 против 541 в «Металлической мебели» — то же самое',
+  },
+  {
+    from: 'hranenie-instrumenta-yashchiki-sumki-poyasa-telezhki/hranenie-instrumenta-yashchiki-sumki-poyasa-telezhki-telezhki-instrumentalnye',
+    into: 'metallicheskaya-mebel/metallicheskaya-mebel-telezhki-instrumentalnye',
+    why: 'Тележки инструментальные 25 — третья копия того же раздела',
+  },
+
+  // Micrometers: 327 in «специнструмент» against 33 in «Измерительном».
+  {
+    from: 'ruchnoi-instrument/ruchnoi-instrument-izmeritelnyi/izmeritelnyi-mikrometry',
+    into: 'nabory-instrumentov-i-specinstrument/mikrometry',
+    why: 'Микрометры 33 против 327; выживает короткий `mikrometry`',
+  },
+
+  // Calipers in four places: 206, 28, 9 and 2. The biggest keeps the page.
+  {
+    from: 'ruchnoi-instrument/ruchnoi-instrument-izmeritelnyi/izmeritelnyi-shtangencirkuli',
+    into: 'nabory-instrumentov-i-specinstrument/instrument-dlya-lineino-uglovyh-izmerenii/instrument-dlya-lineino-uglovyh-izmerenii-shtangencirkuli',
+    why: 'Штангенциркули 28 против 206 в «Инструменте для линейно-угловых измерений»',
+  },
+  {
+    from: 'izmeritelnyi-instrument/izmeritelnyi-instrument-shtangencirkuli',
+    into: 'nabory-instrumentov-i-specinstrument/instrument-dlya-lineino-uglovyh-izmerenii/instrument-dlya-lineino-uglovyh-izmerenii-shtangencirkuli',
+    why: 'Штангенциркули 9 — третья копия',
+  },
+  {
+    from: 'izmeritelnye-pribory-i-instrumenty/shtangencirkuli',
+    into: 'nabory-instrumentov-i-specinstrument/instrument-dlya-lineino-uglovyh-izmerenii/instrument-dlya-lineino-uglovyh-izmerenii-shtangencirkuli',
+    why: 'Штангенциркули 2 — четвёртая копия',
+  },
+
+  // Tool sets: 449 flat against 20 with ten size subsections, which move
+  // under the survivor.
+  {
+    from: 'ruchnoi-instrument/ruchnoi-instrument-nabory-instrumentov',
+    into: 'nabory-instrumentov-i-specinstrument/nabory-instrumentov',
+    why: 'Наборы инструментов 20 (+10 подкатегорий по размерам) против 449; подкатегории переезжают под выжившую',
+  },
+
+  // Hammers: 168 and 131.
+  {
+    from: 'nabory-instrumentov-i-specinstrument/slesarnye-udarnye-instrumenty/slesarnye-udarnye-instrumenty-molotki',
+    into: 'ruchnoi-instrument/ruchnoi-instrument-universalnyi/universalnyi-molotki',
+    why: 'Молотки 131 против 168 — один раздел, выживает больший',
+  },
+
+  // Breaker bars and ratchets: the clean `vorotki` / `treshchotki` pages of
+  // «специнструмент» against the same kinds inside a combined section.
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-vorotki-treshchotki/vorotki',
+    into: 'nabory-instrumentov-i-specinstrument/vorotki',
+    why: 'Воротки 67 против 216 с коротким URL',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-vorotki-treshchotki/treshchotki',
+    into: 'nabory-instrumentov-i-specinstrument/treshchotki',
+    why: 'Трещотки 70 против 308; пневмотрещотки и запчасти к ним — другой товар и не сливаются',
+  },
+
+  // Ladders: 186 of them sit in «Ручной инструмент», which is not where a
+  // ladder belongs — the smaller page is in the right department.
+  {
+    from: 'ruchnoi-instrument/ruchnoi-instrument-stroitelnyi/stroitelnyi-lestnicy',
+    into: 'stroitelnoe-oborudovanie/lestnicy-stremyanki-lesa-podmosti-musoroprovod-stroitelnyi/lestnicy-stremyanki-lesa-podmosti-musoroprovod-stroitelnyi-lestnicy',
+    why: 'Лестницы 186 в «Ручном инструменте» против 153 в «Строительном оборудовании» — лестница не ручной инструмент, дом важнее размера',
+  },
+
+  // Extractors: 174 against 36. Here the bigger page stays — it is the one
+  // search engines already know.
+  {
+    from: 'nabory-instrumentov-i-specinstrument/ekstraktory',
+    into: 'ruchnoi-instrument/ruchnoi-instrument-metalloobrabotka/metalloobrabotka-ekstraktory',
+    why: 'Экстракторы 36 против 174; выживает больший, несмотря на более короткий URL у меньшего',
+  },
+
+  // Blow guns: 113 on the department root against 56 one level deeper.
+  {
+    from: 'pnevmaticheskii-instrument/pnevmatika-instrument/instrument-produvochnye-pistolety',
+    into: 'pnevmaticheskii-instrument/produvochnye-pistolety',
+    why: 'Продувочные пистолеты 56 против 113 с коротким URL',
+  },
+
+  // Rotary hammers: 108 on the department root against 54 in «Обработке бетона».
+  {
+    from: 'elektroinstrument/obrabotka-betona/obrabotka-betona-perforatory',
+    into: 'elektroinstrument/perforatory',
+    why: 'Перфораторы 54 против 108 с коротким URL',
+  },
+
+  // Cleaning discs: 215 against 8.
+  {
+    from: 'ruchnoi-instrument/ruchnoi-instrument-stroitelnyi/stroitelnyi-krugi-zachistnye',
+    into: 'ruchnoi-instrument/ruchnoi-instrument-metalloobrabotka/metalloobrabotka-krugi-zachistnye',
+    why: 'Круги зачистные 8 против 215 в «Металлообработке»',
+  },
+
+  // Compressors in three places: the root with 14 kinds under it is the
+  // department; the other two are its copies (6 products, and 5 empty kinds).
+  {
+    from: 'pnevmoinstrument/kompressory',
+    into: 'kompressory',
+    why: 'Компрессоры 6 против корневого раздела с 14 подкатегориями',
+  },
+  {
+    from: 'pnevmaticheskoe-i-gidravlicheskoe-oborudovanie/pnevmaticheskoe-i-gidravlicheskoe-oborudovanie-kompressory',
+    into: 'kompressory',
+    why: 'Компрессоры с 5 подкатегориями — третья копия раздела, подкатегории переезжают под корневую',
+  },
 ];
 
 /**

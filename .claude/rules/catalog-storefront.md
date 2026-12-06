@@ -162,4 +162,10 @@ re-dated (`utils/product-jsonld.ts`; a past date makes Google drop the
 offer, 12.11: tens of thousands of cards of unparsed suppliers), shipping and
 return policy; `description` is cut to ~1000 characters at a sentence.
 Product pages are `og:type=product` with `product:price:*`. A category's `seoDescription` equal to its name counts as
-empty and the template is used until an AI task writes one.
+empty and the template is used until an AI task writes one — and **nothing
+seeds that echo any more**: `CategoryTreeService` created every category with
+`seoTitle`/`seoDescription` = its own name (2 715 of 3 312 rows on prod,
+2026-12-05), which the storefront ignored but the admin showed as written, so
+the «пустое поле» filter never offered those categories for a text. New rows
+are created empty and the nightly normalizer clears the stored echoes
+(`seoEchoesCleared`, compared case- and «ё»-insensitively).

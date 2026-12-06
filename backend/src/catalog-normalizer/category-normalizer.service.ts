@@ -37,6 +37,11 @@ export type CategoryNormalizeReport = {
   parallelSectionsMerged: number;
   /** Categories deleted for holding neither products nor children. */
   emptyCategoriesRemoved: number;
+  /**
+   * Categories whose `seoTitle` / `seoDescription` was only an echo of their
+   * own name and is now empty, so the admin shows the field as unwritten.
+   */
+  seoEchoesCleared: number;
   /** Nothing was written — the run only reported what it would do. */
   dryRun: boolean;
   /**
@@ -45,6 +50,20 @@ export type CategoryNormalizeReport = {
    */
   unmappedRoots: Array<{ name: string; slug: string; products: number }>;
 };
+
+/** Two names that differ only in case, «ё» or spaces are one name. */
+const same = (left: string, right: string) =>
+  left.trim().toLowerCase().replace(/ё/g, 'е') ===
+  right.trim().toLowerCase().replace(/ё/g, 'е');
+
+/** Ids in batches, so one `updateMany` never carries 3 000 of them. */
+function chunks<T>(items: T[], size: number): T[][] {
+  const out: T[][] = [];
+  for (let at = 0; at < items.length; at += size) {
+    out.push(items.slice(at, at + size));
+  }
+  return out;
+}
 
 type CategoryNode = {
   id: string;
@@ -87,6 +106,7 @@ export class CategoryNormalizerService {
     const rootsMerged = await this.unifyRoots(dryRun);
     const parallelSectionsMerged = await this.mergeParallelSections(dryRun);
     const emptyCategoriesRemoved = await this.pruneEmptyCategories(dryRun);
+    const seoEchoesCleared = await this.clearNameEchoSeo(dryRun);
     const unmappedRoots = await this.findUnmappedRoots();
 
     const report: CategoryNormalizeReport = {
@@ -96,6 +116,7 @@ export class CategoryNormalizerService {
       rootsMerged,
       parallelSectionsMerged,
       emptyCategoriesRemoved,
+      seoEchoesCleared,
       dryRun,
       unmappedRoots,
     };
@@ -107,6 +128,53 @@ export class CategoryNormalizerService {
       })}`,
     );
     return report;
+  }
+
+  /**
+   * Clears a category's `seoTitle` / `seoDescription` when it is only an echo
+   * of its own name.
+   *
+   * `CategoryTreeService` seeded both fields with the name until 2026-12-05,
+   * so 2 715 of 3 312 categories carried «Компрессоры» as the title of
+   * «Компрессоры». Nothing was visibly wrong — the storefront treats a title
+   * equal to the name as unwritten and renders its own template, exactly as
+   * `/brand/:slug` does — but the admin showed the field as filled, which is
+   * what kept the «пустое поле» filter from offering those categories for a
+   * text and a human from seeing what is still unwritten. Clearing is
+   * lossless and idempotent: the second night finds nothing.
+   *
+   * Compared on the normalised value (case, «ё», spaces), so «компрессоры »
+   * counts as an echo too.
+   */
+  private async clearNameEchoSeo(dryRun: boolean): Promise<number> {
+    const rows = await this.prisma.category.findMany({
+      select: { id: true, name: true, seoTitle: true, seoDescription: true },
+    });
+    const echo = (value: string, name: string) =>
+      Boolean(value) && same(value, name);
+
+    const titles: string[] = [];
+    const descriptions: string[] = [];
+    for (const row of rows) {
+      if (echo(row.seoTitle, row.name)) titles.push(row.id);
+      if (echo(row.seoDescription, row.name)) descriptions.push(row.id);
+    }
+    const cleared = new Set([...titles, ...descriptions]).size;
+    if (dryRun || !cleared) return cleared;
+
+    for (const chunk of chunks(titles, 500)) {
+      await this.prisma.category.updateMany({
+        where: { id: { in: chunk } },
+        data: { seoTitle: '' },
+      });
+    }
+    for (const chunk of chunks(descriptions, 500)) {
+      await this.prisma.category.updateMany({
+        where: { id: { in: chunk } },
+        data: { seoDescription: '' },
+      });
+    }
+    return cleared;
   }
 
   /**
