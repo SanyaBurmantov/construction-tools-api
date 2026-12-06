@@ -317,6 +317,22 @@ export const TAXONOMY_MERGES: TaxonomyMerge[] = [
     into: 'krepezh/homuty/homut-styazhka',
     why: 'в «Хомут ленточный» лежали нейлоновые стяжки (35) — то же, что 92 хомута-стяжки в «Крепеж / Хомуты», и название там правильное',
   },
+
+  // Worm clamps were in three places: 79 in the car-accessories tree, 22 as
+  // «Хомуты ленточные» under «Материалы расходные», and 46 in «Крепеж /
+  // Хомуты», where the siblings are the other clamp kinds. The third is the
+  // home. «Хомут червячный DIN 3017» under «Нержавеющий крепеж» (49) stays
+  // apart on purpose: a standard and a material are a department of their own.
+  {
+    from: 'aksessuary/aksessuary-zapchasti-krepezh/zapchasti-krepezh-homut-chervyachnyi',
+    into: 'krepezh/homuty/homuty-homut-chervyachnyi',
+    why: 'червячные хомуты: 79 в автоаксессуарах против 46 в «Крепеж / Хомуты», где рядом хомут-стяжка, силовой и бабочка',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/materialy-rashodnye/homuty-lentochnye',
+    into: 'krepezh/homuty/homuty-homut-chervyachnyi',
+    why: 'те же червячные хомуты, 22 нержавеющих JTC, лежали в «Материалы расходные»',
+  },
 ];
 
 /**

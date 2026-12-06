@@ -176,6 +176,18 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   nightly pass skips it) and exist as the record of the call. **A merged
   survivor's text must be rewritten**, not left as it was: it now covers both
   ranges, and the merged category's own text is deleted with it.
+  **Two more the same evening**: worm clamps were in three places — 79 in the
+  car-accessories tree, 22 as «Хомуты ленточные» under «Материалы расходные»
+  and 46 in «Крепеж / Хомуты» (147 together now) — while «Хомут червячный
+  DIN 3017» under «Нержавеющий крепеж» stays apart, because a standard plus a
+  material is a department of its own. What a merge cannot fix is a section
+  the target has no twin for: «Скотч» (16) was **re-parented** from
+  «Аксессуары / Запчасти, крепёж» into «Хозтовары / Изолента, скотч, ленты»
+  (its parent's own name says «скотч») and re-slugged `skotch` — merging a
+  child into its parent is refused by `taxonomyMergeProblems()`, and rightly.
+  Two bicycle locks that had come in with the padlocks moved by hand
+  (`PATCH /admin/products/:id` `categoryId`, which locks the field) into the
+  «Замки велосипедные» next door, and both texts were rewritten to match.
 
 - **A category named after a supplier's article number is not a category**
   (2026-12-06). «Аксессуары / Брелоки» had 14 children, 12 of them named
