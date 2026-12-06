@@ -293,6 +293,17 @@ report**: a **queued AI task** ignores `lockedFields`, so check `/admin/ai`
 has none pending for these ids, or dequeue them (`cep.sh dequeue`) when SSH
 is back.
 
+**Before writing, look for two cards that got the same text.** Group the
+written `seoTitle` / `seoDescription` / descriptions by value: an exact
+duplicate means the template dropped what distinguishes the cards, and two of
+our own pages then compete for one query — the opposite of the point. In the
+06.12 run three «Шуруп-глухарь 8х80 DIN 571» differed only by pack (zip-lock,
+5 kg, 50 in carton) and two «ВС 455 НС 11х530» only by colour, and both got
+identical titles. The line's own distinguishing fact — pack, colour, length,
+grit — belongs in the title, not only in the body. Worth measuring at the same
+time: shingles of the new text against the card's old one (the site's own
+threshold for an AI task is 50% new).
+
 ## 5. Record and re-measure
 
 Keep `$W/cards.json` (the before, with the signal figures) and the patch
