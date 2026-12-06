@@ -165,6 +165,45 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   matters: the merge leaves the old `pathKey` as a `CategoryPathAlias`, so the
   next parse of the supplier's own breadcrumb lands in the survivor instead of
   rebuilding the branch.
+  **Three more on 2026-12-06**, found while writing the category texts — the
+  same department in the car-accessories tree and in the household one:
+  padlocks («Дача / Разное / Замки» 43 → «Хозтовары / Замки, защёлки / Замки
+  навесные» 46), insulating tape (36 → the core «Изолента, скотч, ленты» 31)
+  and «Хомут ленточный» (35 nylon cable ties → «Крепеж / Хомуты /
+  Хомут-стяжка» 92, which is what they are called). Applied by hand the same
+  day with `POST /admin/categories/:id/merge` and then written into the list:
+  the rules are silent from then on (the source `pathKey` is an alias and the
+  nightly pass skips it) and exist as the record of the call. **A merged
+  survivor's text must be rewritten**, not left as it was: it now covers both
+  ranges, and the merged category's own text is deleted with it.
+  **Two more the same evening**: worm clamps were in three places — 79 in the
+  car-accessories tree, 22 as «Хомуты ленточные» under «Материалы расходные»
+  and 46 in «Крепеж / Хомуты» (147 together now) — while «Хомут червячный
+  DIN 3017» under «Нержавеющий крепеж» stays apart, because a standard plus a
+  material is a department of its own. What a merge cannot fix is a section
+  the target has no twin for: «Скотч» (16) was **re-parented** from
+  «Аксессуары / Запчасти, крепёж» into «Хозтовары / Изолента, скотч, ленты»
+  (its parent's own name says «скотч») and re-slugged `skotch` — merging a
+  child into its parent is refused by `taxonomyMergeProblems()`, and rightly.
+  Two bicycle locks that had come in with the padlocks moved by hand
+  (`PATCH /admin/products/:id` `categoryId`, which locks the field) into the
+  «Замки велосипедные» next door, and both texts were rewritten to match.
+
+- **A category named after a supplier's article number is not a category**
+  (2026-12-06). «Аксессуары / Брелоки» had 14 children, 12 of them named
+  `F0282`, `№838`, `L209`, `№081` … — KING's internal article groups, 90
+  products split into heaps of 29, 22, 10, 10, 7, 4, 2, 2, 1, 1, 1, 1, each
+  its own page with nothing on it to read. All twelve were merged into the
+  thirteenth, «Другие» (50), which was then renamed «Брелоки для ключей»
+  (`breloki-dlya-klyuchei`, 140 products); «Чехол для ключей» stayed apart.
+  Same day and for the same reason, «Дача, отдых / Шезлонг детский» (53) was
+  renamed «Шезлонги» — there was nothing for children in it. **A rename is
+  safe and permanent**: `upsertLevel()` never writes `name` on an existing row
+  (it repairs only `parentId`/`level`/`path`), and the admin PATCH keeps the
+  old `pathKey` as an alias plus a `CategoryRedirect`, so the supplier's own
+  breadcrumb still lands in the renamed row and the old URL 301s. There is no
+  rule that folds such a section automatically — a new one needs a target
+  chosen by hand.
 
 - **One product, many supplier offers** (`offers/`). `Product` is the canonical
   card; `SourceProduct` rows hanging off it are competing supplier offers.

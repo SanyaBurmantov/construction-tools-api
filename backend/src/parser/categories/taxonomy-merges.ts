@@ -295,6 +295,44 @@ export const TAXONOMY_MERGES: TaxonomyMerge[] = [
     into: 'kompressory',
     why: 'Компрессоры с 5 подкатегориями — третья копия раздела, подкатегории переезжают под корневую',
   },
+
+  // Found on 2026-12-06 while writing the category texts — three departments
+  // that existed twice, once in the car-accessories tree and once in the
+  // household one. Applied by hand the same day through
+  // `POST /admin/categories/:id/merge` (products moved, 301s and aliases
+  // written), so these rules are now silent: the source `pathKey` is an alias
+  // and the pass skips it. They stay as the written judgement call.
+  {
+    from: 'dacha-otdyh-i-razvlecheniya/raznoe/zamki',
+    into: 'hoztovary/zamki-zashchelki/zamki-navesnye',
+    why: 'навесные замки: 43 товара в «Дача / Разное» против 46 в разделе замков, где рядом врезные и велосипедные',
+  },
+  {
+    from: 'aksessuary/aksessuary-zapchasti-krepezh/zapchasti-krepezh-izolenta',
+    into: 'hoztovary/izolenta-skotch-lenty/izolenta',
+    why: 'изолента: 36 товаров в автоаксессуарах против 31 в «Изолента, скотч, ленты» — там её и ищут, и раздел core',
+  },
+  {
+    from: 'aksessuary/aksessuary-zapchasti-krepezh/zapchasti-krepezh-homut-lentochnyi',
+    into: 'krepezh/homuty/homut-styazhka',
+    why: 'в «Хомут ленточный» лежали нейлоновые стяжки (35) — то же, что 92 хомута-стяжки в «Крепеж / Хомуты», и название там правильное',
+  },
+
+  // Worm clamps were in three places: 79 in the car-accessories tree, 22 as
+  // «Хомуты ленточные» under «Материалы расходные», and 46 in «Крепеж /
+  // Хомуты», where the siblings are the other clamp kinds. The third is the
+  // home. «Хомут червячный DIN 3017» under «Нержавеющий крепеж» (49) stays
+  // apart on purpose: a standard and a material are a department of their own.
+  {
+    from: 'aksessuary/aksessuary-zapchasti-krepezh/zapchasti-krepezh-homut-chervyachnyi',
+    into: 'krepezh/homuty/homuty-homut-chervyachnyi',
+    why: 'червячные хомуты: 79 в автоаксессуарах против 46 в «Крепеж / Хомуты», где рядом хомут-стяжка, силовой и бабочка',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/materialy-rashodnye/homuty-lentochnye',
+    into: 'krepezh/homuty/homuty-homut-chervyachnyi',
+    why: 'те же червячные хомуты, 22 нержавеющих JTC, лежали в «Материалы расходные»',
+  },
 ];
 
 /**

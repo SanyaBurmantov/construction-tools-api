@@ -1,0 +1,92 @@
+[
+ {
+  "from": "aksessuary/aksessuary-zapchasti-krepezh/zapchasti-krepezh-homut-lentochnyi",
+  "fromId": "6215a73e-fe4d-4359-a748-fec54bfcf545",
+  "into": "krepezh/homuty/homut-styazhka",
+  "intoId": "38c7653a-244c-4bc2-bfb3-c8625f6aeb68"
+ },
+ {
+  "from": "dacha-otdyh-i-razvlecheniya/raznoe/zamki",
+  "fromId": "e8529acc-2537-435f-84ed-efc9b79b38c3",
+  "into": "hoztovary/zamki-zashchelki/zamki-navesnye",
+  "intoId": "7cc23735-b355-4ece-9ffb-50ab639a32b5"
+ },
+ {
+  "from": "aksessuary/aksessuary-zapchasti-krepezh/zapchasti-krepezh-izolenta",
+  "fromId": "7858d4e3-1fae-43f4-9da5-b1d623ff46c0",
+  "into": "hoztovary/izolenta-skotch-lenty/izolenta",
+  "intoId": "0ca64a2c-dc45-4edf-8667-bcee4e290cf4"
+ },
+ {
+  "from": "aksessuary/breloki/f0282",
+  "fromId": "232bfbff-83f9-485d-8b44-dbde2f89daf6",
+  "into": "aksessuary/breloki/drugie",
+  "intoId": "a45de594-1bfa-4352-a2b6-555674ee21ea"
+ },
+ {
+  "from": "aksessuary/breloki/838",
+  "fromId": "5be1af8f-d163-47c4-8744-300b0b72a0b6",
+  "into": "aksessuary/breloki/drugie",
+  "intoId": "a45de594-1bfa-4352-a2b6-555674ee21ea"
+ },
+ {
+  "from": "aksessuary/breloki/f0286",
+  "fromId": "573da22d-b7ab-445a-b36b-84bdc2767590",
+  "into": "aksessuary/breloki/drugie",
+  "intoId": "a45de594-1bfa-4352-a2b6-555674ee21ea"
+ },
+ {
+  "from": "aksessuary/breloki/l209",
+  "fromId": "98ea0fef-39fc-4194-83c3-54ae26b16f08",
+  "into": "aksessuary/breloki/drugie",
+  "intoId": "a45de594-1bfa-4352-a2b6-555674ee21ea"
+ },
+ {
+  "from": "aksessuary/breloki/081",
+  "fromId": "b95d5458-ecf3-4830-9a89-d2931db189dc",
+  "into": "aksessuary/breloki/drugie",
+  "intoId": "a45de594-1bfa-4352-a2b6-555674ee21ea"
+ },
+ {
+  "from": "aksessuary/breloki/280",
+  "fromId": "2d798d3d-161a-4fa2-b17a-dad904d7cb45",
+  "into": "aksessuary/breloki/drugie",
+  "intoId": "a45de594-1bfa-4352-a2b6-555674ee21ea"
+ },
+ {
+  "from": "aksessuary/breloki/058",
+  "fromId": "7d461b8a-c5e9-4574-ac28-a15f0325e453",
+  "into": "aksessuary/breloki/drugie",
+  "intoId": "a45de594-1bfa-4352-a2b6-555674ee21ea"
+ },
+ {
+  "from": "aksessuary/breloki/069",
+  "fromId": "27e55700-58de-4eae-9da6-814a3dd96dde",
+  "into": "aksessuary/breloki/drugie",
+  "intoId": "a45de594-1bfa-4352-a2b6-555674ee21ea"
+ },
+ {
+  "from": "aksessuary/breloki/f0283",
+  "fromId": "09a4bd0b-5747-4a9a-a7fb-f67439d74d02",
+  "into": "aksessuary/breloki/drugie",
+  "intoId": "a45de594-1bfa-4352-a2b6-555674ee21ea"
+ },
+ {
+  "from": "aksessuary/breloki/f0284",
+  "fromId": "6190013f-5bfe-47af-9969-85944f5dd98a",
+  "into": "aksessuary/breloki/drugie",
+  "intoId": "a45de594-1bfa-4352-a2b6-555674ee21ea"
+ },
+ {
+  "from": "aksessuary/breloki/f0285",
+  "fromId": "fa688afb-1378-46ba-9ff7-39976f893534",
+  "into": "aksessuary/breloki/drugie",
+  "intoId": "a45de594-1bfa-4352-a2b6-555674ee21ea"
+ },
+ {
+  "from": "aksessuary/breloki/263",
+  "fromId": "4033eec9-9d20-4124-8eb0-c5ab713ee097",
+  "into": "aksessuary/breloki/drugie",
+  "intoId": "a45de594-1bfa-4352-a2b6-555674ee21ea"
+ }
+]

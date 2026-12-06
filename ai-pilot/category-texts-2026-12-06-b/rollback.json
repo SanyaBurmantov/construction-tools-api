@@ -1,0 +1,302 @@
+[
+ {
+  "id": "556b4bc6-f094-4f85-993c-90da6ae1b25c",
+  "slug": "upakovka",
+  "description": "",
+  "seoDescription": "Упаковка"
+ },
+ {
+  "id": "d6b93b33-0362-446b-b7ec-02e66e9502d6",
+  "slug": "voronki-kanistry",
+  "description": "",
+  "seoDescription": "Воронки, канистры"
+ },
+ {
+  "id": "7fd991bc-ed21-487e-8d8a-93aa8c26b203",
+  "slug": "shlangi-nabory-polivochnye",
+  "description": "",
+  "seoDescription": "Шланги, наборы поливочные"
+ },
+ {
+  "id": "bd4a40e3-c807-4817-bb74-b4ad5d6eb47a",
+  "slug": "shchetki-dlya-avto",
+  "description": "",
+  "seoDescription": "Щётки для авто"
+ },
+ {
+  "id": "2ab26c37-4eee-4482-95f9-85eaf617b23a",
+  "slug": "raspyliteli-opryskivateli",
+  "description": "",
+  "seoDescription": "Распылители, опрыскиватели"
+ },
+ {
+  "id": "7cc23735-b355-4ece-9ffb-50ab639a32b5",
+  "slug": "zamki-navesnye",
+  "description": "",
+  "seoDescription": "Замки навесные"
+ },
+ {
+  "id": "30ad1ba0-0e42-43d1-b212-0ae33e4c06a6",
+  "slug": "tovary-dlya-uborki-shchetki",
+  "description": "",
+  "seoDescription": "Щетки"
+ },
+ {
+  "id": "3c1812ed-007b-4448-bd29-7203f8d89d02",
+  "slug": "formy-s-antiprigarnym-pokrytiem",
+  "description": "",
+  "seoDescription": "Формы с антипригарным покрытием"
+ },
+ {
+  "id": "e090f367-eed2-4964-9218-5ddf5749e05f",
+  "slug": "baki-korziny-i-konteinery-dlya-musora",
+  "description": "",
+  "seoDescription": "Баки, корзины и контейнеры для мусора"
+ },
+ {
+  "id": "b7f8e15f-b987-4d15-ad4c-779c2d614790",
+  "slug": "vedra-tazy",
+  "description": "",
+  "seoDescription": "Ведра, тазы"
+ },
+ {
+  "id": "e8529acc-2537-435f-84ed-efc9b79b38c3",
+  "slug": "zamki",
+  "description": "",
+  "seoDescription": "Замки"
+ },
+ {
+  "id": "7519e52f-d51b-4f86-b00c-269816148959",
+  "slug": "teplicy-parniki-sadovye-opory",
+  "description": "",
+  "seoDescription": "Теплицы, парники, садовые опоры"
+ },
+ {
+  "id": "8ae80ad5-4981-4a9a-a278-1d7507acc82d",
+  "slug": "topory",
+  "description": "",
+  "seoDescription": "Топоры"
+ },
+ {
+  "id": "e432a36a-9148-43d5-9eb6-2014db3afce9",
+  "slug": "baki-korziny-yashchiki-emkosti-dlya-hraneniya",
+  "description": "",
+  "seoDescription": "Баки, корзины, ящики, емкости для хранения"
+ },
+ {
+  "id": "88146cb7-da1a-42be-aab0-0490bdd6a63a",
+  "slug": "dekorativnoe-osveshchenie-naruzhnee",
+  "description": "",
+  "seoDescription": "Наружнее"
+ },
+ {
+  "id": "0923644b-3b3a-495b-ad1d-f7820aaa6d19",
+  "slug": "tovary-dlya-tualeta",
+  "description": "",
+  "seoDescription": "Товары для туалета"
+ },
+ {
+  "id": "a0412e89-d224-4a0d-95a6-8c9f571f81dd",
+  "slug": "banki",
+  "description": "",
+  "seoDescription": "Банки"
+ },
+ {
+  "id": "2f73f09f-16e8-4f12-a285-b433adfccaf6",
+  "slug": "pily",
+  "description": "",
+  "seoDescription": "Пилы"
+ },
+ {
+  "id": "7342ee58-b036-423c-8335-5fd439deb913",
+  "slug": "termosy-termokruzhki",
+  "description": "",
+  "seoDescription": "Термосы, термокружки"
+ },
+ {
+  "id": "585a3604-aa0c-433c-9621-fcfc3ddffbd5",
+  "slug": "frezery",
+  "description": "",
+  "seoDescription": "Фрезеры"
+ },
+ {
+  "id": "8d8e05a8-c097-4242-9e63-a31523caecfe",
+  "slug": "po-kuzovu",
+  "description": "",
+  "seoDescription": "По кузову"
+ },
+ {
+  "id": "21ffca46-70b0-4304-9a2c-89c263c75953",
+  "slug": "svetodiody",
+  "description": "",
+  "seoDescription": "Светодиоды"
+ },
+ {
+  "id": "0a21367c-ce50-4d4d-b04a-9dcb206ccd5f",
+  "slug": "sumki-ryukzaki",
+  "description": "",
+  "seoDescription": "Сумки, рюкзаки"
+ },
+ {
+  "id": "8633df7e-4ccf-4ddd-a015-258e7a4e910e",
+  "slug": "sredstva-dlya-ochistki-salona-avtomobilya",
+  "description": "",
+  "seoDescription": "Средства для очистки салона автомобиля"
+ },
+ {
+  "id": "5862903f-0df0-45fd-94fe-9b172c8d2fbd",
+  "slug": "suhie",
+  "description": "",
+  "seoDescription": "Сухие"
+ },
+ {
+  "id": "d82eb7d4-4ea7-4f93-9ed5-ec71fc56a3ef",
+  "slug": "salatniki-keramicheskie",
+  "description": "",
+  "seoDescription": "Салатники керамические"
+ },
+ {
+  "id": "7858d4e3-1fae-43f4-9da5-b1d623ff46c0",
+  "slug": "zapchasti-krepezh-izolenta",
+  "description": "",
+  "seoDescription": "Изолента"
+ },
+ {
+  "id": "deaba4bb-c636-4c44-b27f-c7f2e9583042",
+  "slug": "karkasnye",
+  "description": "",
+  "seoDescription": "Каркасные"
+ },
+ {
+  "id": "afa35bcc-d8cb-4634-8098-b746b1c2bbdd",
+  "slug": "formy-iz-silikona",
+  "description": "",
+  "seoDescription": "Формы из силикона"
+ },
+ {
+  "id": "a92904a5-00de-4c47-b06c-7612bc954fa7",
+  "slug": "verevka-kanat-shpagat",
+  "description": "",
+  "seoDescription": "Веревка, канат, шпагат"
+ },
+ {
+  "id": "8a4fe017-d3e5-457c-ab34-98de7e05a2cb",
+  "slug": "specodezhda-zashchita-kostyumy-kombinezony-bryuki",
+  "description": "",
+  "seoDescription": "Костюмы, комбинезоны, брюки"
+ },
+ {
+  "id": "612bceb5-7a92-4caa-b71d-8f3e0f0e9ec6",
+  "slug": "kovriki-pridvernye",
+  "description": "",
+  "seoDescription": "Коврики придверные"
+ },
+ {
+  "id": "bca6c549-d2ff-4f7d-89c8-2e2a63970241",
+  "slug": "lopatki-kuhonnye",
+  "description": "",
+  "seoDescription": "Лопатки кухонные"
+ },
+ {
+  "id": "6215a73e-fe4d-4359-a748-fec54bfcf545",
+  "slug": "zapchasti-krepezh-homut-lentochnyi",
+  "description": "",
+  "seoDescription": "Хомут ленточный"
+ },
+ {
+  "id": "7b7e5f57-f7f5-492f-9618-0a8aed7d6fd0",
+  "slug": "shtory",
+  "description": "",
+  "seoDescription": "Шторы"
+ },
+ {
+  "id": "39a268de-f635-41fa-894e-c0467cfd9ef1",
+  "slug": "kleenka",
+  "description": "",
+  "seoDescription": "Клеенка"
+ },
+ {
+  "id": "b0a6b01b-c2e8-4ed0-beab-9225da436351",
+  "slug": "dekoraciya",
+  "description": "",
+  "seoDescription": "Декорация"
+ },
+ {
+  "id": "01adaaa4-9b69-490a-ac99-086889e06277",
+  "slug": "bryzgoviki",
+  "description": "",
+  "seoDescription": "Брызговики"
+ },
+ {
+  "id": "9e230244-ebea-4908-a3f3-b0d79925e527",
+  "slug": "ochistiteli-kuzova",
+  "description": "",
+  "seoDescription": "Очистители кузова"
+ },
+ {
+  "id": "ae89bb28-3981-4deb-8e7d-b8e77e6a0445",
+  "slug": "zapchasti-krepezh-predohraniteli",
+  "description": "",
+  "seoDescription": "Предохранители"
+ },
+ {
+  "id": "46ecba57-c590-4e49-a701-1f65872a00d8",
+  "slug": "smazki",
+  "description": "",
+  "seoDescription": "Смазки"
+ },
+ {
+  "id": "47d97339-fddf-4a45-9b7e-248a9312e1fd",
+  "slug": "stakany",
+  "description": "",
+  "seoDescription": "Стаканы"
+ },
+ {
+  "id": "78a2a71c-3107-41fb-80a4-beabe9563997",
+  "slug": "chainiki-iz-nerzhaveyushchei-stali",
+  "description": "",
+  "seoDescription": "Чайники из нержавеющей стали"
+ },
+ {
+  "id": "d128a614-173c-43af-ad82-04963ddcd449",
+  "slug": "gelevye",
+  "description": "",
+  "seoDescription": "Гелевые"
+ },
+ {
+  "id": "0de39ed3-a811-4890-94a1-dec4b7669b79",
+  "slug": "sekatory-suchkorezy",
+  "description": "",
+  "seoDescription": "Секаторы, сучкорезы"
+ },
+ {
+  "id": "a99dd119-f845-4db1-b869-9438dfe28bc8",
+  "slug": "skovorody-kovannye",
+  "description": "",
+  "seoDescription": "Сковороды кованные"
+ },
+ {
+  "id": "0ca64a2c-dc45-4edf-8667-bcee4e290cf4",
+  "slug": "izolenta-skotch-lenty-izolenta",
+  "description": "",
+  "seoDescription": "Изолента"
+ },
+ {
+  "id": "48e5b837-4d49-4603-9294-dfca020168ad",
+  "slug": "elektrotovary-signaly",
+  "description": "",
+  "seoDescription": "Сигналы"
+ },
+ {
+  "id": "cda57b34-f607-4bd2-ac79-000a23e3f14c",
+  "slug": "sredstva-po-uhodu-za-shinami-i-diskami-avtomobilya",
+  "description": "",
+  "seoDescription": "Средства по уходу за шинами и дисками автомобиля"
+ },
+ {
+  "id": "232bfbff-83f9-485d-8b44-dbde2f89daf6",
+  "slug": "f0282",
+  "description": "",
+  "seoDescription": "F0282"
+ }
+]
