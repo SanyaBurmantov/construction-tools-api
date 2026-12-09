@@ -439,6 +439,8 @@ export class CategoryNormalizerService {
         continue;
       }
       if (source.id === target.id) continue;
+      // A move is done once the section sits under its new parent.
+      if (rule.asChild && source.parentId === target.id) continue;
 
       if (dryRun) {
         merged++;
@@ -446,14 +448,21 @@ export class CategoryNormalizerService {
       }
 
       try {
-        await this.merges.merge(source.id, target.id);
-        this.logger.log(
-          `Merged "${source.name}" (${rule.from}) into "${target.name}" (${rule.into}): ${rule.why}`,
-        );
+        if (rule.asChild) {
+          await this.merges.moveUnder(source.id, target.id);
+          this.logger.log(
+            `Moved "${source.name}" (${rule.from}) under "${target.name}" (${rule.into}): ${rule.why}`,
+          );
+        } else {
+          await this.merges.merge(source.id, target.id);
+          this.logger.log(
+            `Merged "${source.name}" (${rule.from}) into "${target.name}" (${rule.into}): ${rule.why}`,
+          );
+        }
         merged++;
       } catch (error) {
         this.logger.warn(
-          `Could not merge "${rule.from}" into "${rule.into}": ${
+          `Could not ${rule.asChild ? 'move' : 'merge'} "${rule.from}" into "${rule.into}": ${
             error instanceof Error ? error.message : String(error)
           }`,
         );

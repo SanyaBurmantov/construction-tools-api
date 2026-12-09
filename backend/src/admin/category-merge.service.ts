@@ -100,6 +100,53 @@ export class CategoryMergeService {
   }
 
   /**
+   * Re-parent category `id`, with its whole subtree, under `parentId`. Unlike
+   * a merge, the category stays — its URL, products, subsections and text —
+   * and only its place in the tree changes: `path`/`level`/`pathKey` are
+   * rebuilt for the subtree and every old `pathKey` is kept as an alias, so
+   * the supplier's own breadcrumb still lands in it.
+   *
+   * If the new parent already has a child of the same name, the two would be
+   * same-named siblings — which the tree treats as one category — so the
+   * category is merged into that child instead.
+   */
+  async moveUnder(id: string, parentId: string) {
+    if (id === parentId) {
+      throw new BadRequestException('Cannot move a category under itself');
+    }
+
+    const index = await this.loadIndex();
+    const source = index.byId.get(id);
+    const parent = index.byId.get(parentId);
+    if (!source) throw new NotFoundException('Category not found');
+    if (!parent) throw new NotFoundException('Target category not found');
+
+    if (this.subtreeIds(id, index).has(parentId)) {
+      throw new BadRequestException(
+        'Cannot move a category under its own subcategory',
+      );
+    }
+    if (source.parentId === parentId) {
+      return { ok: true, moved: false, merged: false };
+    }
+
+    const twin = (index.childrenByParent.get(parentId) ?? []).find(
+      (candidate) =>
+        candidate.id !== id && sameCategoryName(candidate.name, source.name),
+    );
+    if (twin) {
+      await this.merge(id, twin.id);
+      return { ok: true, moved: false, merged: true };
+    }
+
+    await this.prisma.$transaction(
+      (tx) => this.reparentSubtree(tx, source, parent, index.childrenByParent),
+      MERGE_TX_OPTIONS,
+    );
+    return { ok: true, moved: true, merged: false };
+  }
+
+  /**
    * Same-named sibling groups left in the tree, for the admin to review and
    * fold (`/admin/categories`, «Дубли»). Read-only.
    */

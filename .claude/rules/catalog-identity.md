@@ -246,9 +246,29 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   are on purpose: «Пневматическое и гидравлическое оборудование» (advertised —
   its URL is in the ads), the roots without sections («Стенды сход-развал»,
   «Программное обеспечение для СТО» — a merge would put their products on a
-  root with no section), and the overlap of «Ручной инструмент» with
-  «Наборы инструментов и специнструмент» one level down (a section-by-section
-  job of its own).
+  root with no section).
+  **The same day, «Ручной инструмент» × «Наборы инструментов и
+  специнструмент»** (owner: «делай!»): two suppliers had filed the same
+  mechanic's tools under both — «Ключи» 4 027 and 3 443, bits twice,
+  ratchets and breaker bars three times, pliers four times, torque wrenches,
+  vises, thread-cutting, measuring. The generic hand tools now live in
+  «Ручной инструмент» (≈35.6 k); «Наборы и специнструмент» keeps what its name
+  says — sets and the car specialist tools (≈12.7 k); calipers, micrometers
+  and gauges went to «Измерительный инструмент». The survivor of a pair is
+  the clean address (`/klyuchi`, `/treshchotki`, `/torcevye-golovki`); kinds
+  fold by what they are, not by name (a «Клещи зажимные» is the other
+  supplier's «Зажим с фиксатором»; «Ключи комбинированные TOPTUL» is a brand,
+  not a kind). **A section under the wrong root is moved, not merged**
+  (`asChild: true` in `taxonomy-merges.ts` → `CategoryMergeService.moveUnder`):
+  it keeps its URL, subsections and text, its old keys become aliases, and a
+  same-named child of the new parent gets it merged in instead (no twin
+  siblings). Twins are folded in first, children before their parent, moves
+  last; a merge target that is moved afterwards is not a «chain» for
+  `taxonomyMergeProblems()`. The whole list was run on a copy of the prod
+  tree for two nights, with keys as name chains and as slug chains: 194
+  actions the first night, none the second, no key clash. Two rules warn
+  «merge skipped … does not exist» every night after they ran (their source
+  now resolves, through its alias, to the survivor) — expected, harmless.
   **A key in a written list is resolved, not just looked up**
   (`categories/resolve-category-key.ts`): a parser-created category keeps the
   chain of its *names*, one a merge re-parented gets the chain of its

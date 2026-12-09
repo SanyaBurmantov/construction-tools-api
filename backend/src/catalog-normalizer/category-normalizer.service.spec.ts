@@ -282,6 +282,12 @@ function fakeMerges(prisma: FakePrisma) {
       prisma.categories = prisma.categories.filter((c) => c.id !== fromId);
       return Promise.resolve({ movedProducts: 0 });
     }),
+    moveUnder: jest.fn((id: string, parentId: string) => {
+      prisma.writes += 1;
+      const row = prisma.categories.find((c) => c.id === id);
+      if (row) row.parentId = parentId;
+      return Promise.resolve({ ok: true, moved: true, merged: false });
+    }),
   };
 }
 

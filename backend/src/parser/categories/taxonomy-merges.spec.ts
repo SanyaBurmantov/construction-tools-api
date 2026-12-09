@@ -32,6 +32,15 @@ describe('TAXONOMY_MERGES', () => {
       ).toContain('b: и источник, и цель другого правила');
     });
 
+    it('lets a merge target be moved afterwards — that is not a chain', () => {
+      expect(
+        taxonomyMergeProblems([
+          { from: 'a/twin', into: 'b/keys', why: 'x' },
+          { from: 'b/keys', into: 'a', why: 'x', asChild: true },
+        ]),
+      ).toEqual([]);
+    });
+
     it('catches a merge into its own subtree', () => {
       expect(
         taxonomyMergeProblems([{ from: 'a', into: 'a/b', why: 'x' }]),
