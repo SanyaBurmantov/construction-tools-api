@@ -1,0 +1,45 @@
+// node --experimental-strip-types --test server/utils/*.test.ts (npm test)
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { productUrls, renderSitemapIndex, renderUrlset, type SitemapSnapshot } from './sitemap.ts'
+
+const PHOTO = 'https://storage-1339.s3hoster.by/gost-by-media/v/7d/7d31936cca4ce9b13180ec2a4a72bd73d4f03576/640.webp'
+
+const snapshot: SitemapSnapshot = {
+  products: [
+    { slug: 'a-tovar', lastmod: '2026-11-28T10:00:00.000Z', image: PHOTO },
+    { slug: 'b-tovar', lastmod: '2026-11-01T00:00:00.000Z' },
+  ],
+  categories: [],
+  landings: [],
+  articles: [],
+  fetchedAt: 0,
+}
+
+test('a product with a photo lists it as <image:image>, one without does not', () => {
+  const xml = renderUrlset(productUrls('https://gost.by', snapshot, 1))
+  assert.match(xml, /<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9" xmlns:image="http:\/\/www\.google\.com\/schemas\/sitemap-image\/1\.1">/)
+  assert.ok(xml.includes(`<loc>https://gost.by/product/a-tovar</loc>
+    <lastmod>2026-11-28T10:00:00.000Z</lastmod>
+    <image:image>
+      <image:loc>${PHOTO}</image:loc>
+    </image:image>`))
+  const second = xml.slice(xml.indexOf('b-tovar'))
+  assert.ok(!second.slice(0, second.indexOf('</url>')).includes('image:'))
+})
+
+test('a file with no photo at all keeps the plain namespace', () => {
+  const xml = renderUrlset([{ loc: 'https://gost.by/catalog/krepezh' }])
+  assert.match(xml, /<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9">/)
+  assert.ok(!xml.includes('image:'))
+})
+
+test('the sitemap index never carries an image', () => {
+  const xml = renderSitemapIndex([{ loc: 'https://gost.by/sitemap-products-1.xml', image: PHOTO }])
+  assert.ok(!xml.includes('image:'))
+})
+
+test('an image URL is escaped like any other', () => {
+  const xml = renderUrlset([{ loc: 'https://gost.by/product/x', image: 'https://cdn.example/a.webp?x=1&y=2' }])
+  assert.ok(xml.includes('<image:loc>https://cdn.example/a.webp?x=1&amp;y=2</image:loc>'))
+})

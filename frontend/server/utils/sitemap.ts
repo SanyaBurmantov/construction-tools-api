@@ -22,10 +22,18 @@
  */
 import { createError } from 'h3'
 
-/** `lastmod`: when the page text changed (older APIs sent `updatedAt`). */
-type ProductEntry = { slug: string, lastmod?: string | null, updatedAt?: string | null }
+/**
+ * `lastmod`: when the page text or its main photo changed (older APIs sent
+ * `updatedAt`); `image`: the main photo, our own copy only.
+ */
+type ProductEntry = { slug: string, lastmod?: string | null, updatedAt?: string | null, image?: string | null }
 type CategoryTreeNode = { slug: string, children?: CategoryTreeNode[] }
-export type SitemapUrl = { loc: string, lastmod?: string }
+/**
+ * `image`: the page's main photo, as `<image:image>` (2026-12-09). On 27.11 every
+ * photo got a new URL and Google's product snippets lost their pictures; the
+ * sitemap is how it learns the new ones without re-walking 100k pages.
+ */
+export type SitemapUrl = { loc: string, lastmod?: string, image?: string }
 
 /** Comfortably under the 50 000 limit, and ~1.5 MB of XML per file. */
 export const PRODUCTS_PER_SITEMAP = 10_000
@@ -40,7 +48,7 @@ const STATIC_PATHS = ['/', '/catalog', '/sales', '/brand', '/delivery', '/organi
 
 export type SitemapSnapshot = {
   /** Sorted by slug, so a product stays in the same chunk between snapshots. */
-  products: Array<{ slug: string, lastmod?: string }>
+  products: Array<{ slug: string, lastmod?: string, image?: string }>
   categories: string[]
   /** Published «категория + бренд» landings: `<category slug>/<brand slug>`. */
   landings: Array<{ path: string, lastmod?: string }>
@@ -54,6 +62,10 @@ let inflight: Promise<SitemapSnapshot> | undefined
 
 function flattenCategories(nodes: CategoryTreeNode[]): string[] {
   return nodes.flatMap(node => [node.slug, ...flattenCategories(node.children || [])])
+}
+
+function isHttpsUrl(value?: string | null): value is string {
+  return typeof value === 'string' && /^https:\/\/[^\s<>"]+$/.test(value)
 }
 
 function toLastmod(value?: string | null) {
@@ -90,7 +102,11 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
   return {
     products: products
       .filter(product => product.slug)
-      .map(product => ({ slug: product.slug, lastmod: toLastmod(product.lastmod ?? product.updatedAt) }))
+      .map(product => ({
+        slug: product.slug,
+        lastmod: toLastmod(product.lastmod ?? product.updatedAt),
+        image: isHttpsUrl(product.image) ? product.image : undefined,
+      }))
       .sort((a, b) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0)),
     categories: [...new Set(flattenCategories(categories).filter(Boolean))],
     landings: (Array.isArray(landings) ? landings : [])
@@ -178,7 +194,7 @@ export function productUrls(origin: string, data: SitemapSnapshot, page: number)
   const start = (page - 1) * PRODUCTS_PER_SITEMAP
   return data.products
     .slice(start, start + PRODUCTS_PER_SITEMAP)
-    .map(product => ({ loc: `${origin}/product/${product.slug}`, lastmod: product.lastmod }))
+    .map(product => ({ loc: `${origin}/product/${product.slug}`, lastmod: product.lastmod, image: product.image }))
 }
 
 /** The newest `lastmod` of a chunk — what the index reports for that file. */
@@ -201,12 +217,15 @@ export function escapeXml(value: string) {
 
 function entry(tag: 'url' | 'sitemap', url: SitemapUrl) {
   const lastmod = url.lastmod ? `\n    <lastmod>${url.lastmod}</lastmod>` : ''
-  return `  <${tag}>\n    <loc>${escapeXml(url.loc)}</loc>${lastmod}\n  </${tag}>`
+  const image = tag === 'url' && url.image
+    ? `\n    <image:image>\n      <image:loc>${escapeXml(url.image)}</image:loc>\n    </image:image>`
+    : ''
+  return `  <${tag}>\n    <loc>${escapeXml(url.loc)}</loc>${lastmod}${image}\n  </${tag}>`
 }
 
 export function renderUrlset(urls: SitemapUrl[]) {
   return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${urls.some(url => url.image) ? ' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"' : ''}>
 ${urls.map(url => entry('url', url)).join('\n')}
 </urlset>
 `

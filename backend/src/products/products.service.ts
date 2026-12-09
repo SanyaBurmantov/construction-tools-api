@@ -32,7 +32,18 @@ import {
 export const SEARCH_SYNONYMS_SETTING = 'search.synonyms';
 const SYNONYMS_TTL_MS = 60_000;
 import { isIdentitySpec, publicSpecs } from '../parser/spec-filterable';
-import { withoutPlaceholderImages } from '../common/utils/product-images';
+import {
+  PLACEHOLDER_IMAGE_MARKERS,
+  withoutPlaceholderImages,
+} from '../common/utils/product-images';
+import { MEDIA_SLIM_CURSOR_KEY } from '../media/media-slim.service';
+import {
+  type FirstImageRow,
+  type SitemapEntry,
+  sitemapImage,
+  sitemapLastmod,
+  slimDoneAt,
+} from './sitemap-entry';
 
 /**
  * How many matches the indexed search collects, in relevance order.
@@ -667,22 +678,56 @@ export class ProductService {
     return labels;
   }
 
-  /** Slim list of published products for sitemap generation. */
   /**
-   * `lastmod` is when the page text changed (`contentUpdatedAt`), not
+   * Slim list of published products for sitemap generation: the slug, when
+   * the page last changed and its main photo (`sitemap-entry.ts`).
+   * `lastmod` is the text (`contentUpdatedAt`) or the photo, never
    * `updatedAt`: every product is re-parsed daily, and a sitemap where all
    * 74k URLs changed "today" is one search engines stop believing.
+   * The first photo comes from one query over all published products — an
+   * hourly build, one short URL per product, no text column.
    */
-  async getSitemapEntries() {
-    const rows = await this.prisma.product.findMany({
-      where: { status: 'PUBLISHED' },
-      select: { slug: true, contentUpdatedAt: true },
-      orderBy: { contentUpdatedAt: 'desc' },
+  async getSitemapEntries(): Promise<SitemapEntry[]> {
+    const [rows, firstImages, cursor] = await Promise.all([
+      this.prisma.product.findMany({
+        where: { status: 'PUBLISHED' },
+        select: { id: true, slug: true, contentUpdatedAt: true },
+        orderBy: { contentUpdatedAt: 'desc' },
+      }),
+      this.prisma.$queryRaw<FirstImageRow[]>`
+        SELECT DISTINCT ON (pi."productId")
+               pi."productId", pi.url, m."storedAt"
+        FROM "ProductImage" pi
+        JOIN "Product" p ON p.id = pi."productId" AND p.status = 'PUBLISHED'
+        LEFT JOIN "ImageMirror" m
+               ON m."sourceUrl" = pi."sourceUrl" AND m.status = 'STORED'
+        WHERE ${Prisma.join(
+          PLACEHOLDER_IMAGE_MARKERS.map(
+            (marker) =>
+              Prisma.sql`position(${marker}::text in lower(pi.url)) = 0`,
+          ),
+          ' AND ',
+        )}
+        ORDER BY pi."productId", pi."order"`,
+      this.prisma.siteSetting.findUnique({
+        where: { key: MEDIA_SLIM_CURSOR_KEY },
+      }),
+    ]);
+    const slimmed = slimDoneAt(cursor?.value);
+    const photos = new Map(firstImages.map((row) => [row.productId, row]));
+    return rows.map((row) => {
+      const photo = photos.get(row.id);
+      const image = sitemapImage(photo?.url);
+      return {
+        slug: row.slug,
+        lastmod: sitemapLastmod(
+          row.contentUpdatedAt,
+          image ? (photo?.storedAt ?? null) : null,
+          slimmed,
+        ),
+        ...(image ? { image } : {}),
+      };
     });
-    return rows.map((row) => ({
-      slug: row.slug,
-      lastmod: row.contentUpdatedAt,
-    }));
   }
 
   private sitemapJson?: { expires: number; body: Promise<string> };

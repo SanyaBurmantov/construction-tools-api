@@ -138,7 +138,9 @@ ISR route rules, the bounded page cache and its warm-up, canonical and legacy UR
   segment, and children must sit at the root to list `/product/…`). All are
   cut from one in-process snapshot (`server/utils/sitemap.ts`, 1 h): a failed
   refresh keeps the previous snapshot, and with none they answer 503 instead
-  of a sitemap listing only the static URLs. Nitro never caches a 4xx/5xx, so the
+  of a sitemap listing only the static URLs. Product URLs carry their main
+  photo as `<image:image>` (Google image-sitemap namespace, only in a file that
+  has one) and a `lastmod` that moves with the photo too — see `media.md`. Nitro never caches a 4xx/5xx, so the
   outage page cannot outlive the outage. On the client the catalogue keeps its
   inline alert instead — the page is already rendered and a blip must not throw
   the visitor out of it.
