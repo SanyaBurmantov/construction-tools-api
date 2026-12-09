@@ -325,7 +325,9 @@ const ROUTES: Array<[RegExp, (n: string) => string | null]> = [
     (n) => (/фрез/.test(n) ? null : `${ACCESSORIES}/patrony-sverlilnye`),
   ],
   [
-    /^(набор\S* )?удлинител\S* для головок/,
+    // «Удлинитель ударный Milwaukee Shockwave» came with the extension cords
+    // too (2026-12-09) and stayed among them.
+    /^(набор\S* )?удлинител\S* (для головок|ударн)/,
     () => `${ACCESSORIES}/osnastka-dlya-gaikovertov`,
   ],
   [

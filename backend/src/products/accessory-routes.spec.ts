@@ -159,6 +159,11 @@ describe('accessoryRouteFor', () => {
         `${ACCESSORIES}/osnastka-dlya-gaikovertov`,
       ],
       [
+        'Удлинитель ударный Milwaukee Shockwave 1/2" 150мм (4932480352)',
+        'udliniteli',
+        `${ACCESSORIES}/osnastka-dlya-gaikovertov`,
+      ],
+      [
         'Тепловизор BULL TIC 1290 в коробке, 120x90, 25 Гц',
         'akkumulyatornaya-tehnika/drugaya-akkumulyatornaya-tehnika',
         'izmeritelnyi-instrument/detektory-provodki-pirometry-teplovizory',
