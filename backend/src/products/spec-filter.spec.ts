@@ -17,6 +17,26 @@ describe('parseSpecFilter', () => {
     ]);
   });
 
+  it('keeps escaped punctuation inside individual values', () => {
+    expect(
+      parseSpecFilter(
+        `!obrabatyvaemyj-material:Керамика%2C Стекло.,Сталь;${POWER}:50%25%3B режим: 1`,
+      ),
+    ).toEqual([
+      {
+        specKey: 'obrabatyvaemyj-material',
+        values: ['Керамика, Стекло.', 'Сталь'],
+      },
+      { specKey: POWER, values: ['50%; режим: 1'] },
+    ]);
+  });
+
+  it('preserves literal percent sequences in older links', () => {
+    expect(parseSpecFilter('material:100%,A%2C')).toEqual([
+      { specKey: 'material', values: ['100%', 'A%2C'] },
+    ]);
+  });
+
   it('parses several specifications', () => {
     expect(parseSpecFilter(`${POWER}:750;${VOLTAGE}:220`)).toEqual([
       { specKey: POWER, values: ['750'] },
@@ -83,6 +103,19 @@ describe('stringifySpecFilter', () => {
   it('round-trips a parsed filter', () => {
     const raw = `${POWER}:750,900;${VOLTAGE}:220`;
     expect(stringifySpecFilter(parseSpecFilter(raw))).toBe(raw);
+  });
+
+  it('round-trips escaped values through a URL', () => {
+    const selections = [
+      { specKey: 'material', values: ['Керамика, Стекло.', 'A%2C;Сталь'] },
+      { specKey: POWER, values: ['750'] },
+    ];
+    const query = new URLSearchParams({
+      specs: stringifySpecFilter(selections),
+    });
+    const received = new URLSearchParams(query.toString()).get('specs');
+
+    expect(parseSpecFilter(received)).toEqual(selections);
   });
 
   it('skips selections that lost all their values', () => {

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { reachGoal } from '~/utils/metrika'
+import { parseSpecFilters, serializeSpecFilters } from '~/utils/spec-filter'
 import type { BreadcrumbItem, CatalogProductsResponse, CategoryPage, FacetItem, SpecFacet, CatalogLanding } from '~/types/api'
 import { toCardProduct } from '~/composables/useProductActions'
 
@@ -117,31 +118,9 @@ const sort = computed(() => {
   return SORT_OPTIONS.some(option => option.value === raw) ? raw : 'default'
 })
 
-/**
- * Specification filters live in one query parameter as
- * `<specId>:<value>,<value>;<specId>:<value>` — one key keeps the URL readable
- * however many specifications the category has.
- */
 const specsRaw = computed(() => queryValue(route.query.specs) || '')
-const selectedSpecs = computed<Record<string, string[]>>(() => {
-  const result: Record<string, string[]> = {}
-  for (const chunk of specsRaw.value.split(';')) {
-    const separator = chunk.indexOf(':')
-    if (separator <= 0) continue
-    const id = chunk.slice(0, separator).trim()
-    const values = chunk.slice(separator + 1).split(',').map(v => v.trim()).filter(Boolean)
-    if (id && values.length) result[id] = values
-  }
-  return result
-})
+const selectedSpecs = computed(() => parseSpecFilters(specsRaw.value))
 const specFacets = computed<SpecFacet[]>(() => products.value?.facets?.specs || [])
-
-function serializeSpecs(map: Record<string, string[]>) {
-  return Object.entries(map)
-    .filter(([, values]) => values.length)
-    .map(([id, values]) => `${id}:${values.join(',')}`)
-    .join(';')
-}
 
 function toggleSpecValue(specId: string, value: string) {
   const next = { ...selectedSpecs.value }
@@ -149,14 +128,14 @@ function toggleSpecValue(specId: string, value: string) {
   next[specId] = current.includes(value)
     ? current.filter(v => v !== value)
     : [...current, value]
-  pushQuery({ specs: serializeSpecs(next) || undefined })
+  pushQuery({ specs: serializeSpecFilters(next) || undefined })
 }
 
 function clearSpec(specId: string) {
   const next = Object.fromEntries(
     Object.entries(selectedSpecs.value).filter(([id]) => id !== specId)
   )
-  pushQuery({ specs: serializeSpecs(next) || undefined })
+  pushQuery({ specs: serializeSpecFilters(next) || undefined })
 }
 const page = computed(() => Math.max(1, Number(queryValue(route.query.page)) || 1))
 const legacyCategoryId = computed(() => queryValue(route.query.categoryId))

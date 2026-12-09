@@ -381,7 +381,8 @@ describe('ProductService.findAllFiltered', () => {
     const { service, productFindMany } = buildService();
 
     await service.findAllFiltered({
-      specs: 'moshchnost~vt:750,900;napryazhenie~v:220',
+      specs:
+        '!moshchnost~vt:750,900;obrabatyvaemyj-material:Керамика%2C Стекло.',
     });
 
     const args = productFindMany.mock.calls[0][0] as never as {
@@ -395,8 +396,8 @@ describe('ProductService.findAllFiltered', () => {
       valueNorm: { in: ['750', '900'] },
     });
     expect(args.where.AND![1].productSpecs.some).toEqual({
-      specification: { canonicalKey: 'napryazhenie~v' },
-      valueNorm: { in: ['220'] },
+      specification: { canonicalKey: 'obrabatyvaemyj-material' },
+      valueNorm: { in: ['Керамика, Стекло.'] },
     });
   });
 
