@@ -1,0 +1,133 @@
+import {
+  ACCESSORY_ROUTE_SOURCES,
+  ACCESSORY_ROUTE_TARGETS,
+  accessoryRouteFor,
+} from './accessory-routes';
+import { TAXONOMY_MERGES } from '../parser/categories/taxonomy-merges';
+
+const O = 'osnastka-k-elektroinstrumentu';
+const HEAP =
+  'elektroinstrument/sverla-bury-zenkery-rashodniki-dlya-instrumenta';
+const ACCESSORIES = `${O}/prinadlezhnosti-dlya-elektroinstrumenta`;
+const route = (name: string) => accessoryRouteFor(name, ACCESSORIES);
+
+// Real names off the storefront, 2026-12-09.
+describe('accessoryRouteFor', () => {
+  it.each([
+    [
+      'Бур Milwaukee SDS+ MX4 14x210 (4932352037)',
+      `${O}/sverlenie/sverla-po-betonu-dlya-perforatorov-sds-plus`,
+    ],
+    [
+      'Сверло по металлу Milwaukee HSS-Co 3.3мм 2шт (4932471140)',
+      `${O}/sverlenie/sverla-po-metallu`,
+    ],
+    ['Сверло Milwaukee 12x460мм (4932363690)', `${O}/sverlenie`],
+    [
+      'Коронка Milwaukee Hole Dozer 43мм (49560097)',
+      `${O}/koronki/koronki-bimetallicheskie`,
+    ],
+    [
+      'Коронка Milwaukee Hole Dozer Carbide 38мм (49560713)',
+      `${O}/koronki/koronki-tverdosplavnye`,
+    ],
+    [
+      'Набор коронок Milwaukee Hole Dozer 10 шт (49224201)',
+      `${O}/koronki/koronki-bimetallicheskie`,
+    ],
+    [
+      'Алмазная коронка Bosch Diamond for Hard Ceramics 22 мм 2.608.580.303',
+      `${O}/koronki/koronki-almaznye-dlya-tverdoi-keramiki`,
+    ],
+    [
+      'Отрезной диск Bivol T41-230x2.0x22.2 (BVL4123020)',
+      `${O}/osnastka-dlya-uglovyh-shlifmashin/krugi-otreznye-i-obdirochnye-f-230-mm`,
+    ],
+    [
+      'Круг лепестковый торцевой Bivol 125x22.2мм P80 (BVL27125P80)',
+      `${O}/osnastka-dlya-uglovyh-shlifmashin/krugi-lepestkovye-f125mm`,
+    ],
+    [
+      'Алмазный диск Bosch 115 Expert for Concrete 2.608.602.555',
+      `${O}/almaznaya-rezka-shlifovanie-i-sverlenie/almaznye-krugi`,
+    ],
+    [
+      'Пильное полотно для лобзика Milwaukee T127D 75мм 5шт (4932274315)',
+      `${O}/pily-i-pilki/pilki-lobzikovye`,
+    ],
+    [
+      'Набор сабельных полотен Milwaukee 49222229 12шт',
+      `${O}/pily-i-pilki/osnastka-dlya-sabelnyh-pil`,
+    ],
+    [
+      'Полотно для мультитула Milwaukee 48906001 35x42мм',
+      `${O}/osnastka-dlya-mnogofunkcionalnogo-instrumenta`,
+    ],
+    [
+      'Бита P.I.T. ASDR01-25PZ3',
+      `${O}/osnastka-dlya-drelei-shurupovertov/bity-nasadki-krestoobraznye`,
+    ],
+    [
+      'Головка ударная Milwaukee Shockwave 1" 41мм (4932480416)',
+      `${ACCESSORIES}/osnastka-dlya-gaikovertov`,
+    ],
+    [
+      'Головка Milwaukee 1/4" 10мм (4932478330)',
+      `${O}/osnastka-dlya-drelei-shurupovertov/golovki`,
+    ],
+    [
+      'Долото Milwaukee SDS Max 600x25мм (4932343739)',
+      `${O}/razrushenie-kamnya-i-betona/zubila-dlya-perforatorov-i-otboinyh-molotkov`,
+    ],
+    [
+      'Патрон бесключевой Milwaukee 1/2"х20 1-10мм (48661520)',
+      `${ACCESSORIES}/patrony-sverlilnye`,
+    ],
+    [
+      'Щетка Makita D 75 мм 0,3 мм X-lock проволочная чашечная (D-73433)',
+      `${O}/osnastka-dlya-uglovyh-shlifmashin/shchetki-provolochnye`,
+    ],
+    [
+      'Щетка проволочная Makita 25 мм HEX 1/4" (P-66927)',
+      `${O}/osnastka-dlya-drelei-shurupovertov/shchetki-shliftarelki-dlya-drelei`,
+    ],
+  ])('%s', (name, expected) => {
+    expect(route(name)).toBe(expected);
+    expect(ACCESSORY_ROUTE_TARGETS).toContain(expected);
+  });
+
+  it.each([
+    // No section names these: they stay in «Принадлежности».
+    'Плашка для резьбонарезного инструмента Milwaukee FPTD 1/2" BSPT HS (4932480233)',
+    'Тросик Milwaukee 6 мм х 10.5м (48532671)',
+    // A 355 mm disc is for a cut-off saw, not a grinder.
+    'Отрезной диск Cutop T41-355х3.2х25.4 (C01032)',
+    // Anchored on the start: these only mention a drill or a bit.
+    'Выталкиватель сверла коронки Milwaukee SDS Max Vario (4932604214)',
+    'Щетка Fischer для прочистки отверстий диаметром 10мм (78178)',
+    'Резиновый чехол Milwaukee 49162754 для M18 CIW',
+  ])('leaves %s alone', (name) => {
+    expect(route(name)).toBeNull();
+  });
+
+  it('sorts only the heap and the section it is merged into', () => {
+    const name = 'Бур Milwaukee SDS+ MX4 14x210 (4932352037)';
+    expect(accessoryRouteFor(name, HEAP)).not.toBeNull();
+    expect(accessoryRouteFor(name, `${O}/sverlenie`)).toBeNull();
+    expect(accessoryRouteFor(name, null)).toBeNull();
+  });
+
+  it('names only sections it declares, all inside «Оснастка»', () => {
+    for (const target of ACCESSORY_ROUTE_TARGETS) {
+      expect(target.startsWith(`${O}/`)).toBe(true);
+    }
+  });
+
+  it('sorts what the merge list sends into «Принадлежности»', () => {
+    const merged = TAXONOMY_MERGES.filter((m) => m.into === ACCESSORIES);
+    expect(merged.map((m) => m.from)).toContain(HEAP);
+    expect(ACCESSORY_ROUTE_SOURCES).toEqual(
+      expect.arrayContaining([HEAP, ACCESSORIES]),
+    );
+  });
+});

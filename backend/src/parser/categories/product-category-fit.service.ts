@@ -1,4 +1,4 @@
-import { Injectable } from '@nestjs/common';
+import { Injectable, Logger } from '@nestjs/common';
 import { PrismaService } from '../../prisma/prisma.service';
 import { FALLBACK_CATEGORY_SLUG } from '../../common/constants/catalog';
 import {
@@ -6,6 +6,7 @@ import {
   type CategoryFit,
   type FitCandidate,
 } from '../../products/category-fit';
+import { accessoryRouteFor } from '../../products/accessory-routes';
 
 /** How long a parent's children are reused for; a parse asks per product. */
 const CACHE_TTL_MS = 5 * 60_000;
@@ -14,6 +15,7 @@ type CategoryRow = {
   id: string;
   name: string;
   slug: string;
+  pathKey: string;
   parentId: string | null;
 };
 
@@ -36,6 +38,7 @@ type CategoryRow = {
  */
 @Injectable()
 export class ProductCategoryFitService {
+  private readonly logger = new Logger(ProductCategoryFitService.name);
   private readonly categories = new Map<
     string,
     { at: number; row: CategoryRow | null }
@@ -44,6 +47,11 @@ export class ProductCategoryFitService {
     string,
     { at: number; rows: FitCandidate[] }
   >();
+  private readonly byPathKey = new Map<
+    string,
+    { at: number; row: FitCandidate | null }
+  >();
+  private readonly missingWarned = new Set<string>();
 
   constructor(private readonly prisma: PrismaService) {}
 
@@ -70,6 +78,17 @@ export class ProductCategoryFitService {
   ): Promise<CategoryFit> {
     if (!productName || !categoryId) return { fits: true };
     const category = await this.category(categoryId);
+
+    // A supplier's flat heap of power-tool accessories is sorted by a written
+    // list (`products/accessory-routes.ts`) before the general rule.
+    const routed = accessoryRouteFor(productName, category?.pathKey);
+    if (routed) {
+      const target = await this.categoryByPathKey(routed);
+      if (target && target.id !== categoryId) {
+        return { fits: false, moveTo: target };
+      }
+    }
+
     // A root names a department, not a kind of item, and the parsers'
     // fallback names nothing at all.
     if (!category?.parentId) return { fits: true };
@@ -87,6 +106,7 @@ export class ProductCategoryFitService {
   reset() {
     this.categories.clear();
     this.children.clear();
+    this.byPathKey.clear();
   }
 
   private async category(id: string): Promise<CategoryRow | null> {
@@ -94,9 +114,34 @@ export class ProductCategoryFitService {
     if (cached && Date.now() - cached.at < CACHE_TTL_MS) return cached.row;
     const row = await this.prisma.category.findUnique({
       where: { id },
-      select: { id: true, name: true, slug: true, parentId: true },
+      select: {
+        id: true,
+        name: true,
+        slug: true,
+        pathKey: true,
+        parentId: true,
+      },
     });
     this.categories.set(id, { at: Date.now(), row });
+    return row;
+  }
+
+  private async categoryByPathKey(
+    pathKey: string,
+  ): Promise<FitCandidate | null> {
+    const cached = this.byPathKey.get(pathKey);
+    if (cached && Date.now() - cached.at < CACHE_TTL_MS) return cached.row;
+    const row = await this.prisma.category.findUnique({
+      where: { pathKey },
+      select: { id: true, name: true, pathKey: true },
+    });
+    this.byPathKey.set(pathKey, { at: Date.now(), row });
+    // A route naming a section that is not there moves nothing — say so once,
+    // or a renamed section would silently switch a route off.
+    if (!row && !this.missingWarned.has(pathKey)) {
+      this.missingWarned.add(pathKey);
+      this.logger.warn(`Accessory route target "${pathKey}" does not exist`);
+    }
     return row;
   }
 

@@ -189,6 +189,26 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   (`PATCH /admin/products/:id` `categoryId`, which locks the field) into the
   «Замки велосипедные» next door, and both texts were rewritten to match.
 
+- **Power-tool accessories live in «Оснастка», sorted by a written list**
+  (2026-12-09, owner: «сверла, буры, зенкеры — это разве не оснастка?»).
+  One supplier filed ~2 000 accessories under «Электроинструмент» beside the
+  machines: «Шлифовальная оснастка» (117), «Аксессуары и запчасти для
+  электроинструмента» (254) and a flat heap «Сверла, буры, зенкеры,
+  расходники» (1 662, 1 107 Milwaukee) — the advertised «Оснастка» page
+  lacked all of it. The first two are merges in `taxonomy-merges.ts`; the
+  heap has no twin, so it is merged into «Оснастка / Принадлежности» and
+  `products/accessory-routes.ts` sends each product on by what its name
+  **starts** with (drills by shank and material, hole saws by kind, discs by
+  diameter, bits, sockets, blades, chisels…): 1 582 of 1 927 real names
+  routed, the rest (thread dies, drain cables, covers, 300–400 mm cut-off
+  discs for chop saws) stay. It runs first in
+  `ProductCategoryFitService.verdictFor` — at parse and in the nightly repair
+  (`CATEGORY_FIT_RULE_VERSION` 2) — and only for products **directly** in
+  the heap or in «Принадлежности». A route's target missing on prod is
+  logged once (`Accessory route target … does not exist`) and moves nothing.
+  The pathKeys were derived from the names (SSH was refused that day), not
+  read off prod: check the normalizer log after the first night.
+
 - **A category named after a supplier's article number is not a category**
   (2026-12-06). «Аксессуары / Брелоки» had 14 children, 12 of them named
   `F0282`, `№838`, `L209`, `№081` … — KING's internal article groups, 90

@@ -333,6 +333,32 @@ export const TAXONOMY_MERGES: TaxonomyMerge[] = [
     into: 'krepezh/homuty/homuty-homut-chervyachnyi',
     why: 'те же червячные хомуты, 22 нержавеющих JTC, лежали в «Материалы расходные»',
   },
+
+  // Power-tool accessories filed under «Электроинструмент» by one supplier,
+  // beside the machines, while «Оснастка к электроинструменту» — the branch
+  // we advertise — has a section for each (owner, 2026-12-09: «это разве не
+  // оснастка?»). A buyer from the ad saw the оснастка page without ~1 350
+  // Milwaukee items, and two pages competed for «шлифлисты», «патрон».
+  {
+    from: 'elektroinstrument/shlifovalnaya-osnastka',
+    into: 'osnastka-k-elektroinstrumentu/shlifovanie-i-polirovanie',
+    why: 'шлифлисты, шлифленты, шлифовальные диски — 117 товаров (59 Milwaukee) лежали среди машин; в «Шлифовании и полировании» 434 и подразделы по видам',
+  },
+  {
+    from: 'elektroinstrument/aksessuary-i-zapchasti-dlya-elektroinstrumenta',
+    into: 'osnastka-k-elektroinstrumentu/prinadlezhnosti-dlya-elektroinstrumenta',
+    why: 'патроны, кожухи, опорные тарелки, удлинители, пылеотводы, станины — 254 принадлежности (184 Milwaukee), а не запчасти; «Запчасти» (102) остаются в «Электроинструменте»',
+  },
+  // The flat heap of every kind at once — drills, SDS bits, hole saws, discs,
+  // bits, blades, chisels. No single section of «Оснастка» is its twin, so it
+  // lands in «Принадлежности» and `products/accessory-routes.ts` takes each
+  // product on to its own section (1 582 of 1 927 on the names of 2026-12-09;
+  // thread dies, drain cables and the like stay in «Принадлежности»).
+  {
+    from: 'elektroinstrument/sverla-bury-zenkery-rashodniki-dlya-instrumenta',
+    into: 'osnastka-k-elektroinstrumentu/prinadlezhnosti-dlya-elektroinstrumenta',
+    why: '1662 товара оснастки (1107 Milwaukee) одной кучей среди машин; дальше их раскладывает accessory-routes.ts по разделам «Оснастки»',
+  },
 ];
 
 /**
