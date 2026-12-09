@@ -227,6 +227,38 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   batteries and chargers, «Запчасти», site vacuums, grinder and drill stands,
   the lines' own radios.
 
+- **The roots, reviewed one by one** (2026-12-09, owner: «посмотри все
+  категории родительские и сделай всё по уму»). 65 roots for 126 k products,
+  a third of them a duplicate or a stray section. Duplicate roots fold by name
+  in `taxonomy.ts` (`Крепёж, метизы` → `Крепеж`, three welding roots into
+  one, two measuring roots, paint booths into «Окрасочное оборудование»,
+  heating and ventilation into «Климатическое», «Электрика» into
+  «Электротехническая продукция», «Диагностические линии», «Разметочные
+  машины», «Двери» → «Хозтовары», «Дача, отдых» → «Товары для дома»…).
+  Sections that belong to another root move by `taxonomy-merges.ts`: one
+  supplier's catch-all «Оборудование» (2 838) is dissolved section by section
+  into the departments we have as roots (fluids, hydraulics, tyre service,
+  lifts, body repair, welding, washing, chargers, furniture), and the empty
+  root is merged last so its address 301s instead of being pruned into a
+  404; generators into «Строительное оборудование / Электростанции»; storage
+  into «Хранение инструмента»; garden hand tools into «Садовая техника»;
+  driver bits from the specialist-tool root into «Оснастка». Left as they
+  are on purpose: «Пневматическое и гидравлическое оборудование» (advertised —
+  its URL is in the ads), the roots without sections («Стенды сход-развал»,
+  «Программное обеспечение для СТО» — a merge would put their products on a
+  root with no section), and the overlap of «Ручной инструмент» with
+  «Наборы инструментов и специнструмент» one level down (a section-by-section
+  job of its own).
+  **A key in a written list is resolved, not just looked up**
+  (`categories/resolve-category-key.ts`): a parser-created category keeps the
+  chain of its *names*, one a merge re-parented gets the chain of its
+  *slugs* (with the parent's prefix in the slug), and an exact lookup missed
+  12 of 86 keys — silently. Exact `pathKey` → `CategoryPathAlias` → a walk
+  down the tree by key segment (pathKey tail, slug, slug minus the parent
+  prefix, slugified name); two candidates for a segment resolve to nothing.
+  `mergeParallelSections` resolves each rule after the previous ones ran, and
+  the accessory routes resolve their targets the same way.
+
 - **A category named after a supplier's article number is not a category**
   (2026-12-06). «Аксессуары / Брелоки» had 14 children, 12 of them named
   `F0282`, `№838`, `L209`, `№081` … — KING's internal article groups, 90

@@ -404,6 +404,139 @@ export const TAXONOMY_MERGES: TaxonomyMerge[] = [
     into: 'osnastka-k-elektroinstrumentu/shlifovanie-i-polirovanie/shliflenty-dlya-lentochnyh-shlifmashin',
     why: '3 шлифленты к станку WORTEX GM 1228 под шлифовальными станками',
   },
+
+  // Root review (owner, 2026-12-09: «посмотри все категории родительские»).
+  // Whole duplicate roots are folded by name in `taxonomy.ts`; these are the
+  // sections that belong to another root than their own. A key may name a
+  // section by the path the storefront shows even after `taxonomy.ts` moved
+  // its root — `resolveCategoryKey` follows the alias.
+  //
+  // «Оборудование» (2 838) is one supplier's catch-all: each of its sections
+  // is a department we already have as a root, where buyers look for it.
+  {
+    from: 'oborudovanie/dlya-zameny-teh-zhidkostei-smazka',
+    into: 'oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei',
+    why: '566 товаров для замены жидкостей и смазки — у них есть свой корень (1 392)',
+  },
+  {
+    from: 'oborudovanie/dlya-zameny-tehzhidkostei-smazka',
+    into: 'oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei',
+    why: 'то же, второе написание, 38 товаров',
+  },
+  {
+    from: 'oborudovanie/gidravlicheskoe',
+    into: 'gidravlicheskoe-oborudovanie',
+    why: '458 единиц гидравлики — к корню «Гидравлическое оборудование» (1 173)',
+  },
+  {
+    from: 'oborudovanie/shinomontazhnoe',
+    into: 'shinomontazhnoe-oborudovanie',
+    why: '453 — к корню «Шиномонтажное оборудование» (510)',
+  },
+  {
+    from: 'oborudovanie/mebel-hranenie-instrumenta',
+    into: 'metallicheskaya-mebel',
+    why: '411 верстаков, ящиков и шкафов — к «Металлической мебели» (5 212)',
+  },
+  {
+    from: 'oborudovanie/podemnoe',
+    into: 'podemnoe-oborudovanie',
+    why: '394 — к корню «Подъемное оборудование» (1 621)',
+  },
+  {
+    from: 'oborudovanie/podemniki',
+    into: 'podemnoe-oborudovanie',
+    why: '43 подъёмника — туда же',
+  },
+  {
+    from: 'oborudovanie/kuzovnoe',
+    into: 'oborudovanie-dlya-kuzovnogo-remonta',
+    why: '187 — к корню «Оборудование для кузовного ремонта» (294)',
+  },
+  {
+    from: 'oborudovanie/peskostruinoe',
+    into: 'dopolnitelnoe-oborudovanie/peskostruinoe-oborudovanie',
+    why: '118 пескоструйных аппаратов к 41 в «Пескоструйном оборудовании»',
+  },
+  {
+    from: 'oborudovanie/svarochnoe',
+    into: 'svarochnoe-oborudovanie-i-materialy',
+    why: '87 — к «Сварочному оборудованию и материалам»',
+  },
+  {
+    from: 'oborudovanie/moechnoe-uborochnoe',
+    into: 'moechnoe-i-uborochnoe-oborudovanie',
+    why: '37 — к «Моечному и уборочному оборудованию» (414)',
+  },
+  {
+    from: 'oborudovanie/pusko-zaryadnoe',
+    into: 'puskovye-i-zaryadnye-ustroistva',
+    why: '23 — к «Пусковым и зарядным устройствам» (177)',
+  },
+  {
+    from: 'oborudovanie/stanki/sverlilnye',
+    into: 'elektroinstrument/sverlilnye-stanki',
+    why: '17 сверлильных станков к 17 в «Электроинструмент / Сверлильные станки»',
+  },
+  {
+    from: 'oborudovanie/stanki',
+    into: 'elektroinstrument/derevoobrabotka',
+    why: 'рейсмусовые и раскроечные станки — деревообработка',
+  },
+  // What is left of «Оборудование» is nothing; the merge keeps its address
+  // alive as a 301 instead of the pruning deleting it into a 404.
+  {
+    from: 'oborudovanie',
+    into: 'dopolnitelnoe-oborudovanie',
+    why: 'пустой после переездов корень; адрес ведёт в «Дополнительное оборудование»',
+  },
+
+  // Generators: two tiny roots beside «Строительное оборудование /
+  // Электростанции».
+  {
+    from: 'generatory',
+    into: 'stroitelnoe-oborudovanie/elektrostancii',
+    why: '12 бензиновых генераторов отдельным корнем',
+  },
+  {
+    from: 'benzoinstrument-i-oborudovanie',
+    into: 'stroitelnoe-oborudovanie/elektrostancii',
+    why: '6 генераторов отдельным корнем',
+  },
+
+  // Tool storage: the cases, bags and boxes of «Строительное оборудование,
+  // станки, спецодежда» (merged into «Строительное оборудование» by name)
+  // go to the storage root.
+  {
+    from: 'stroitelnoe-oborudovanie-stanki-specodezhda/aksessuary-dlya-hraneniya-instrumenta',
+    into: 'hranenie-instrumenta-yashchiki-sumki-poyasa-telezhki',
+    why: '79 органайзеров и вставок для хранения инструмента',
+  },
+  {
+    from: 'stroitelnoe-oborudovanie-stanki-specodezhda/yashchiki-sumki-shkafy-dlya-instrumenta',
+    into: 'hranenie-instrumenta-yashchiki-sumki-poyasa-telezhki',
+    why: '62 ящика, сумки и шкафа для инструмента',
+  },
+
+  // The garden hand tools of «Дача, отдых и развлечения» (merged into
+  // «Товары для дома» by name) belong to the garden department.
+  {
+    from: 'dacha-otdyh-i-razvlecheniya/sadovyi-instrument',
+    into: 'sadovaya-tehnika-osnastka-i-prinadlezhnosti',
+    why: '297 садовых инструментов — в «Садовую технику» (1 935), а не в товары для дома',
+  },
+  {
+    from: 'dacha-otdyh-i-razvlecheniya/snegouborshchiki',
+    into: 'sadovaya-tehnika-osnastka-i-prinadlezhnosti/snegouborochnaya-tehnika',
+    why: '2 снегоуборщика к 7 в «Снегоуборочной технике»',
+  },
+
+  // Driver bits under the specialist-tool root.
+  {
+    from: 'nabory-instrumentov-i-specinstrument/osnastka-dlya-elektroinstrumenta',
+    into: 'osnastka-k-elektroinstrumentu/osnastka-dlya-drelei-shurupovertov',
+    why: '209 бит и головок для шуруповерта (RUNTEC, Milwaukee) — в «Оснастку», которую рекламируем',
+  },
 ];
 
 /**

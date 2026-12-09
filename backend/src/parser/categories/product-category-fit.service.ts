@@ -7,6 +7,7 @@ import {
   type FitCandidate,
 } from '../../products/category-fit';
 import { accessoryRouteFor } from '../../products/accessory-routes';
+import { resolveCategoryKey } from '../../categories/resolve-category-key';
 
 /** How long a parent's children are reused for; a parse asks per product. */
 const CACHE_TTL_MS = 5 * 60_000;
@@ -131,10 +132,10 @@ export class ProductCategoryFitService {
   ): Promise<FitCandidate | null> {
     const cached = this.byPathKey.get(pathKey);
     if (cached && Date.now() - cached.at < CACHE_TTL_MS) return cached.row;
-    const row = await this.prisma.category.findUnique({
-      where: { pathKey },
-      select: { id: true, name: true, pathKey: true },
-    });
+    const found = await resolveCategoryKey(this.prisma, pathKey);
+    const row: FitCandidate | null = found
+      ? { id: found.id, name: found.name, pathKey: found.pathKey }
+      : null;
     this.byPathKey.set(pathKey, { at: Date.now(), row });
     // A route naming a section that is not there moves nothing — say so once,
     // or a renamed section would silently switch a route off.
