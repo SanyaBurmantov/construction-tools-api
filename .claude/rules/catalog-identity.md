@@ -207,7 +207,25 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   the heap or in «Принадлежности». A route's target missing on prod is
   logged once (`Accessory route target … does not exist`) and moves nothing.
   The pathKeys were derived from the names (SSH was refused that day), not
-  read off prod: check the normalizer log after the first night.
+  read off prod: check the normalizer log after the first night. A
+  `pathKey` is the chain of `generateSlug(name)` at creation — the URL slug
+  may carry a parent prefix (`elektroinstrument-perforatory`), the key does
+  not; only a category renamed since keeps an older key.
+  **The same day, the rest of «Электроинструмент»** (all 5 467 products
+  checked): whole sections merged — drill chucks (50) into «Патроны
+  сверлильные», work lights (199) into «Электротехника / Фонари», extension
+  cords (60) into «Удлинители для строительных и садовых работ», folding
+  workbenches (28 + 8 from a third place) into «Оборудование / Верстаки»,
+  MAKPAC / Xcase cases (22) into «Хранение инструмента / Ящики пластмассовые»
+  — and single items routed by name **anywhere under `elektroinstrument/`**
+  (245): the garden machines of the cordless lines (trimmers, mowers, blowers,
+  chainsaws, hedge trimmers, a snow thrower… → «Садовая техника»), router
+  bits, bench-grinder wheels, chainsaw chains and bars, socket extensions, a
+  thermal camera. A machine's name starts with the machine («Сверлильный
+  станок», «Фрезер», «Миксер строительный»), which is why every route is
+  anchored and «сверл» must be «сверло/сверла/сверл». Left on purpose:
+  batteries and chargers, «Запчасти», site vacuums, grinder and drill stands,
+  the lines' own radios.
 
 - **A category named after a supplier's article number is not a category**
   (2026-12-06). «Аксессуары / Брелоки» had 14 children, 12 of them named

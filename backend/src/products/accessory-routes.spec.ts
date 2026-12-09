@@ -117,10 +117,72 @@ describe('accessoryRouteFor', () => {
     expect(accessoryRouteFor(name, null)).toBeNull();
   });
 
-  it('names only sections it declares, all inside «Оснастка»', () => {
-    for (const target of ACCESSORY_ROUTE_TARGETS) {
-      expect(target.startsWith(`${O}/`)).toBe(true);
-    }
+  it('declares each section once', () => {
+    expect(new Set(ACCESSORY_ROUTE_TARGETS).size).toBe(
+      ACCESSORY_ROUTE_TARGETS.length,
+    );
+  });
+
+  describe('anywhere in «Электроинструмент»', () => {
+    const inSection = (name: string, section: string) =>
+      accessoryRouteFor(name, `elektroinstrument/${section}`);
+
+    it.each([
+      [
+        'Триммер аккум. WORTEX TB 3018 ALL1 XLT SOLO 18В, шир.скаш.300 мм',
+        'akkumulyatornaya-tehnika/akkumulyatornyi-instrument-na-1-bataree-wortex-xlt-all-in-one',
+        'sadovaya-tehnika-osnastka-i-prinadlezhnosti/motokosy-i-trimmery/trimmery',
+      ],
+      [
+        'Аккум. воздуходувка MAKITA CXT UB100DZ в кор.',
+        'akkumulyatornaya-tehnika/drugaya-akkumulyatornaya-tehnika',
+        'sadovaya-tehnika-osnastka-i-prinadlezhnosti/vozduhoduvki-akkumulyatornye-i-elektricheskie',
+      ],
+      [
+        'Аккум. пила цепная WORTEX CEC 3018-1 в кор. XLT SOLO БЕСЩЁТ., 18 В, 30 см',
+        'akkumulyatornaya-tehnika/akkumulyatornyi-instrument-na-1-bataree-wortex-xlt-all-in-one',
+        'sadovaya-tehnika-osnastka-i-prinadlezhnosti/benzopily-i-pily-cepnye-elektricheskie/pily-cepnye-elektricheskie',
+      ],
+      [
+        'Фреза Bosch Expert S8/D10/L31.8 2.608.629.393',
+        'frezery',
+        `${O}/frezerovanie`,
+      ],
+      [
+        'Круг абразивный для настольного точила 150x20x25.4мм (№60)',
+        'tochila',
+        `${O}/shlifovanie-i-polirovanie/krugi-zatochnye`,
+      ],
+      [
+        'Удлинитель для головок Milwaukee 1/4" 102мм (4932480920)',
+        'udliniteli',
+        `${ACCESSORIES}/osnastka-dlya-gaikovertov`,
+      ],
+      [
+        'Тепловизор BULL TIC 1290 в коробке, 120x90, 25 Гц',
+        'akkumulyatornaya-tehnika/drugaya-akkumulyatornaya-tehnika',
+        'izmeritelnyi-instrument/detektory-provodki-pirometry-teplovizory',
+      ],
+    ])('%s', (name, section, expected) => {
+      expect(inSection(name, section)).toBe(expected);
+      expect(ACCESSORY_ROUTE_TARGETS).toContain(expected);
+    });
+
+    it.each([
+      ['Станок сверлильный WORTEX DP 2516', 'sverlilnye-stanki'],
+      ['Сверлильный станок BULL SB 1601', 'sverlilnye-stanki'],
+      ['Фрезер WORTEX ER 1212 в кор.', 'frezery'],
+      [
+        'Миксер строительный BULL BM 1408 800 Вт',
+        'miksery-dlya-stroitelnyh-smesei',
+      ],
+      ['Удлинитель сетевой 20м (220В)', 'udliniteli'],
+      ['Аккум. термовоздуходувка Makita LXT 18В в кейсе', 'termovozduhoduvki'],
+      ['Аккум. ножницы высечные WORTEX CNB 1825 XLT SOLO', 'nozhnicy'],
+      ['Щетки угольные Makita CB-419', 'zapchasti'],
+    ])('leaves the machine «%s» alone', (name, section) => {
+      expect(inSection(name, section)).toBeNull();
+    });
   });
 
   it('sorts what the merge list sends into «Принадлежности»', () => {

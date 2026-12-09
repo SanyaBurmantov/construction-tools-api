@@ -359,6 +359,51 @@ export const TAXONOMY_MERGES: TaxonomyMerge[] = [
     into: 'osnastka-k-elektroinstrumentu/prinadlezhnosti-dlya-elektroinstrumenta',
     why: '1662 товара оснастки (1107 Milwaukee) одной кучей среди машин; дальше их раскладывает accessory-routes.ts по разделам «Оснастки»',
   },
+
+  // The rest of what did not belong in «Электроинструмент» (checked on all
+  // 5 467 products of the branch, 2026-12-09). Single misfiled items — garden
+  // machines of the cordless lines, router bits, bench-grinder wheels — are
+  // routed by name (`products/accessory-routes.ts`); whole sections are here.
+  {
+    from: 'elektroinstrument/dreli-udarnye/patrony',
+    into: 'osnastka-k-elektroinstrumentu/prinadlezhnosti-dlya-elektroinstrumenta/patrony-sverlilnye',
+    why: '50 цанговых и ключевых патронов Forsage/RockFORCE лежали под «Дрели ударные»; в «Оснастке» есть «Патроны сверлильные»',
+  },
+  {
+    from: 'elektroinstrument/fonari-perenoski-akkumulyatornye-svetodiodnye',
+    into: 'elektrotehnicheskaya-produkciya/svetotehnika/fonari',
+    why: '199 фонарей SCANGRIP, Nordberg, King Tony — налобные, карманные, переноски; не электроинструмент, их ищут в «Фонарях» (42)',
+  },
+  {
+    from: 'elektroinstrument/udliniteli',
+    into: 'elektrotehnicheskaya-produkciya/udliniteli-i-setevye-filtry/udliniteli-dlya-stroitelnyh-i-sadovyh-rabot',
+    why: '~45 сетевых удлинителей и катушек; ~15 удлинителей для головок Milwaukee accessory-routes.ts отправляет в оснастку для гайковертов',
+  },
+  {
+    from: 'elektroinstrument/udliniteli-elektricheskie',
+    into: 'elektrotehnicheskaya-produkciya/udliniteli-i-setevye-filtry/udliniteli-dlya-stroitelnyh-i-sadovyh-rabot',
+    why: 'те же удлинители на катушке, 2 товара Nordberg',
+  },
+  {
+    from: 'elektroinstrument/obshchestroitelnyi-instrument/verstaki',
+    into: 'oborudovanie/mebel-hranenie-instrumenta/verstaki',
+    why: '28 складных верстаков и козел WORTEX/BULL; верстаки (45) живут в «Оборудование / Мебель, хранение инструмента»',
+  },
+  {
+    from: 'stroitelnoe-oborudovanie-stanki-specodezhda/verstaki-stoiki-kozly',
+    into: 'oborudovanie/mebel-hranenie-instrumenta/verstaki',
+    why: 'третий раздел верстаков и козел, 8 товаров',
+  },
+  {
+    from: 'elektroinstrument/chemodany-boksy',
+    into: 'hranenie-instrumenta-yashchiki-sumki-poyasa-telezhki/yashchiki-instrumentalnye-plastmassovye',
+    why: '22 кейса MAKITA MAKPAC и платформы BULL Xcase — хранение инструмента (владелец, 2026-12-09)',
+  },
+  {
+    from: 'elektroinstrument/shlifovanie-i-polirovka/shlifovalnye-stanki/osnastka-dlya-shlifovaniya',
+    into: 'osnastka-k-elektroinstrumentu/shlifovanie-i-polirovanie/shliflenty-dlya-lentochnyh-shlifmashin',
+    why: '3 шлифленты к станку WORTEX GM 1228 под шлифовальными станками',
+  },
 ];
 
 /**

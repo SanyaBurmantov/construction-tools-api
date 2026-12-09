@@ -38,16 +38,39 @@ const SANDING = `${O}/shlifovanie-i-polirovanie`;
 const SAWS = `${O}/pily-i-pilki`;
 const BREAKING = `${O}/razrushenie-kamnya-i-betona`;
 const ACCESSORIES = `${O}/prinadlezhnosti-dlya-elektroinstrumenta`;
+const GARDEN = 'sadovaya-tehnika-osnastka-i-prinadlezhnosti';
+const CHAIN_SAWS = `${GARDEN}/benzopily-i-pily-cepnye-elektricheskie`;
+
+/**
+ * «Электроинструмент» is a department of machines. Anything directly in one of
+ * its sections that the name says is an accessory, a garden machine, a
+ * grease nipple or a thermal camera is misfiled by its supplier (checked on
+ * all 5 467 products of the branch, 2026-12-09: lawnmowers and trimmers of
+ * the WORTEX «XLT ALL IN ONE» line, router bits in «Фрезеры», bench-grinder
+ * wheels in «Точила», chainsaw chains in «Пилы, фрезеры»…). A machine's name
+ * starts with the machine («Фрезер», «Миксер строительный», «Пила
+ * дисковая»), so the anchored routes below do not touch one.
+ */
+const POWER_TOOLS = 'elektroinstrument/';
+
+/**
+ * Where the extension cords from «Электроинструмент / Удлинители» are merged
+ * (`taxonomy-merges.ts`) — with ~15 Milwaukee socket extensions among them,
+ * which the routes send on to the impact-wrench accessories.
+ */
+const CORDS =
+  'elektrotehnicheskaya-produkciya/udliniteli-i-setevye-filtry/udliniteli-dlya-stroitelnyh-i-sadovyh-rabot';
 
 /**
  * Categories whose products this rule sorts: the merged heap's own key (so it
- * works even before the merge has run) and the section it is merged into.
- * Only products **directly** in these — a product already in a subsection
- * was put there by its supplier or an admin.
+ * works even before the merge has run), the section it is merged into, the
+ * cords section the power-tool «Удлинители» join — and, by prefix, every
+ * section of «Электроинструмент» (`POWER_TOOLS`).
  */
 export const ACCESSORY_ROUTE_SOURCES = [
   'elektroinstrument/sverla-bury-zenkery-rashodniki-dlya-instrumenta',
   ACCESSORIES,
+  CORDS,
 ];
 
 /** Every section a route can name — the spec checks each is in the list. */
@@ -98,6 +121,22 @@ export const ACCESSORY_ROUTE_TARGETS = [
   `${ACCESSORIES}/osnastka-dlya-graverov`,
   `${ACCESSORIES}/nozhi-puansony-matricy`,
   `${ACCESSORIES}/meshalki-dlya-mikserov-stroitelnyh-i-drelei`,
+  `${SANDING}/krugi-zatochnye`,
+  `${GARDEN}/gazonokosilki`,
+  `${GARDEN}/motokosy-i-trimmery/trimmery`,
+  `${GARDEN}/vozduhoduvki-akkumulyatornye-i-elektricheskie`,
+  `${GARDEN}/opryskivateli-akkumulyatornye`,
+  `${GARDEN}/kultivatory-i-motobloki/kultivatory-benzinovye-elektricheskie-akkumulyatornye`,
+  `${GARDEN}/motonozhnicy-elektronozhnicy-kustorezy-vysotorezy`,
+  `${GARDEN}/akkum-nozhnicy-sadovye-sekatory-nozhovki`,
+  `${GARDEN}/snegouborochnaya-tehnika`,
+  `${GARDEN}/aeratory-gazona`,
+  `${GARDEN}/seyalki`,
+  `${CHAIN_SAWS}/pily-cepnye-elektricheskie`,
+  `${CHAIN_SAWS}/cepi-dlya-cepnyh-pil`,
+  `${CHAIN_SAWS}/shiny-dlya-cepnyh-pil`,
+  'oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei/press-maslenki',
+  'izmeritelnyi-instrument/detektory-provodki-pirometry-teplovizory',
 ];
 
 const normalize = (text: string) =>
@@ -179,7 +218,7 @@ function bit(n: string): string {
  */
 const ROUTES: Array<[RegExp, (n: string) => string | null]> = [
   // Drilling. «Набор сверл» follows the drills; «Сверло-фреза» is a drill.
-  [/^(набор\S* )?(алмазн\S* )?(сверл|бур(ы|ов)?( |$))/, drill],
+  [/^(набор\S* )?(алмазн\S* )?(сверл(о|а)?([ -]|$)|бур(ы|ов)?( |$))/, drill],
   // Hole saws and the self-feed bits that cut the same holes in wood.
   [/^(набор\S* )?(алмазн\S* )?корон(к|ок)/, holeSaw],
   // The arbor a bi-metal hole saw is screwed onto.
@@ -241,7 +280,7 @@ const ROUTES: Array<[RegExp, (n: string) => string | null]> = [
     () => `${SAWS}/pilnye-diski-dlya-cirkulyarnyh-pil`,
   ],
   [
-    /^(набор\S* )?(пильн\S* |сабельн\S* )?(полот|пилк)/,
+    /^(набор\S* )?(ленточн\S* )?(пильн\S* |сабельн\S* )?(полот|пилк)/,
     (n) => {
       if (/мультитул|реноватор|многофункц/.test(n)) {
         return `${O}/osnastka-dlya-mnogofunkcionalnogo-instrumenta`;
@@ -286,6 +325,10 @@ const ROUTES: Array<[RegExp, (n: string) => string | null]> = [
     (n) => (/фрез/.test(n) ? null : `${ACCESSORIES}/patrony-sverlilnye`),
   ],
   [
+    /^(набор\S* )?удлинител\S* для головок/,
+    () => `${ACCESSORIES}/osnastka-dlya-gaikovertov`,
+  ],
+  [
     /^(адаптер|переходник|удлинител)/,
     (n) => (/sds/.test(n) ? `${ACCESSORIES}/osnastka-k-perforatoram` : null),
   ],
@@ -299,7 +342,62 @@ const ROUTES: Array<[RegExp, (n: string) => string | null]> = [
     /^(миксер для смесей|миксер тип|мешалк)/,
     () => `${ACCESSORIES}/meshalki-dlya-mikserov-stroitelnyh-i-drelei`,
   ],
+  // Router bits; «Фрезер» is the machine and does not match.
+  [/^(набор\S* фрез( |$)|фрез[аы]( |$))/, () => `${O}/frezerovanie`],
+  [
+    /^круг\S* (абразивн|заточн|шлифовальн)\S* .*точил/,
+    () => `${SANDING}/krugi-zatochnye`,
+  ],
+  [/^цеп(ь|и) .*пил/, () => `${CHAIN_SAWS}/cepi-dlya-cepnyh-pil`],
+  [/^шин(а|ы) .*пил/, () => `${CHAIN_SAWS}/shiny-dlya-cepnyh-pil`],
+  [
+    /^(набор\S* )?пресс-масл/,
+    () =>
+      'oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei/press-maslenki',
+  ],
+  [
+    /^тепловизор/,
+    () => 'izmeritelnyi-instrument/detektory-provodki-pirometry-teplovizory',
+  ],
 ];
+
+/**
+ * Garden machines of the cordless lines, by kind. Read after the power-source
+ * prefix the suppliers put first («Аккум. воздуходувка», «б/у Триммер»).
+ */
+const GARDEN_ROUTES: Array<[RegExp, string]> = [
+  [/^газонокосилк/, `${GARDEN}/gazonokosilki`],
+  [/^триммер/, `${GARDEN}/motokosy-i-trimmery/trimmery`],
+  [/^воздуходувк/, `${GARDEN}/vozduhoduvki-akkumulyatornye-i-elektricheskie`],
+  [/^опрыскивател/, `${GARDEN}/opryskivateli-akkumulyatornye`],
+  [
+    /^культиватор/,
+    `${GARDEN}/kultivatory-i-motobloki/kultivatory-benzinovye-elektricheskie-akkumulyatornye`,
+  ],
+  [
+    /^(кусторез|высоторез)/,
+    `${GARDEN}/motonozhnicy-elektronozhnicy-kustorezy-vysotorezy`,
+  ],
+  [
+    /^(секатор|ножницы садов)/,
+    `${GARDEN}/akkum-nozhnicy-sadovye-sekatory-nozhovki`,
+  ],
+  [/^снегоуборщик/, `${GARDEN}/snegouborochnaya-tehnika`],
+  [/^(аэратор|скарификатор)/, `${GARDEN}/aeratory-gazona`],
+  [/^(разбрасывател|сеялк)/, `${GARDEN}/seyalki`],
+  [/^пила цепн/, `${CHAIN_SAWS}/pily-cepnye-elektricheskie`],
+];
+
+const POWER_SOURCE_PREFIX =
+  /^(б\/у )?((аккум\.?|аккумуляторн\S*|электрическ\S*) )?/;
+
+function gardenRoute(n: string): string | null {
+  const kind = n.replace(POWER_SOURCE_PREFIX, '');
+  for (const [starts, target] of GARDEN_ROUTES) {
+    if (starts.test(kind)) return target;
+  }
+  return null;
+}
 
 /**
  * The `pathKey` of the section a product from `categoryPathKey` belongs in, or
@@ -310,10 +408,15 @@ export function accessoryRouteFor(
   categoryPathKey: string | null | undefined,
 ): string | null {
   if (!productName || !categoryPathKey) return null;
-  if (!ACCESSORY_ROUTE_SOURCES.includes(categoryPathKey)) return null;
+  if (
+    !ACCESSORY_ROUTE_SOURCES.includes(categoryPathKey) &&
+    !categoryPathKey.startsWith(POWER_TOOLS)
+  ) {
+    return null;
+  }
   const n = normalize(productName);
   for (const [starts, route] of ROUTES) {
     if (starts.test(n)) return route(n);
   }
-  return null;
+  return categoryPathKey.startsWith(POWER_TOOLS) ? gardenRoute(n) : null;
 }
