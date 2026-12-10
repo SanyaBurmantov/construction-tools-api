@@ -154,16 +154,15 @@ it, like a category's), so it has to say something the name does not. **Never th
 slug** — it is the indexed URL, and a rename only spends the position on a
 301.
 
-**The four text fields** — `/random-card-normalize`'s «Card layout» and
-`/claude-edit-products`' writing rules are the brief, don't restate them:
+**The four text fields** — `/claude-edit-products`' `WRITING.md` is the brief,
+don't restate it: the description is a seller's advice (what for, how to
+choose, what it works with, mistakes and tips), never the spec table retold;
 `descriptionShort` 1–2 sentences (the storefront cuts it at ~260 characters,
 so a 1 490-character "short" is a bug, and the same text in both fields is
-the same bug twice), `descriptionFull` a paragraph plus a list of 3–6 figures
-when there are three worth listing, `seoTitle` ≤ 70, `seoDescription`
+the same bug twice), `seoTitle` ≤ 70 with the article, `seoDescription`
 120–160 ending «Доставка по Беларуси, оплата по безналу для организаций.».
-Check every field with that skill's `cep.sh check` when SSH is up; without it,
-check by hand against the same rules (validator refusals: HTML/Markdown, a
-code not in the data, «поставщик», uniqueness < 50%).
+Check every field with that skill's `scripts/https/check.ts` (or `cep.sh
+check` when SSH is up) and write with its `scripts/https/apply.js`.
 
 **Характеристики.** Specs are the parsers' (`ProductSpecification`), there is
 no admin route to type one in — so: put the deciding figures into

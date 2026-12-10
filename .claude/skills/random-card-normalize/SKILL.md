@@ -1,139 +1,78 @@
 ---
 name: random-card-normalize
-description: Normalize 100 random product cards on gost.by with Claude itself — by default only in the categories we advertise (content/ads/advertised-categories.txt), in stock, worded on the ad keywords (content/ads/semantics-*.md) — rewrite descriptionShort, descriptionFull, seoTitle and seoDescription from the card's facts so the card reads easily and looks tidy (short paragraphs, a list of the key figures), with a searchable SEO title/description; check with the site's validators, write through the admin PATCH with a rollback, and flag every field as changed by AI («изменено ИИ»). Use when asked to "/random-card-normalize", «нормализуй 100 рандомных карточек», «причеши карточки», «сделай карточки красивыми и под SEO».
+description: Normalize product cards on gost.by with Claude itself, picked by where they earn — the advertised categories (content/ads/advertised-categories.txt, worded on the ad keywords in content/ads/semantics-*.md), the pages Google already shows but nobody clicks (Search Console), or random in-stock cards of the core catalogue — rewrite descriptionShort, descriptionFull, seoTitle and seoDescription as an expert seller's advice with a searchable title and snippet, check with the site's validators, write through the admin PATCH with a rollback, and flag every field «изменено ИИ». Use when asked to "/random-card-normalize", «нормализуй N карточек», «причеши карточки», «сделай карточки красивыми и под SEO».
 ---
 
-# /random-card-normalize — 100 random cards: SEO, readability, looks
+# /random-card-normalize — N cards: useful, searchable, tidy
 
-**Where: the categories we advertise** (owner, 2026-12-03 — the ad clicks
-land there, so those cards go first). The list is
-`content/ads/advertised-categories.txt` (`Category.pathKey` prefixes, one a
-line), the queries they are advertised on — `content/ads/semantics-*.md`
-(the newest). The owner sends a new semantics file when the ads change:
-save it next to the old one and update the list.
+This is `/claude-edit-products` with a fixed goal: all **four** text fields and the AI flag.
+**Read `.claude/skills/claude-edit-products/SKILL.md` and its `WRITING.md` first** — how Claude
+writes a card (a seller's advice, not the spec table retold), the checks, the HTTPS/SSH scripts, the
+rollback. `H=.claude/skills/claude-edit-products/scripts/https`, `W` = the session scratchpad.
 
-Arguments (all optional): `N` (default **100**); scope — pathKey prefixes,
-comma-separated (default: the whole advertised list; one branch, e.g.
-`krepezh/nerzhaveyushchii-krepezh`, to work through it; `all` = the whole
-catalogue); a seed (default: today's date — a rerun picks other cards).
-Cards **in stock** only (`stockStatus = in_stock`): an ad visitor who lands
-on «нет в наличии» is lost anyway.
+Arguments (all optional): `N` (default **100**); the selection (below; default: advertised while
+any are left, then `gsc`); a seed (default: today's date). Cards **in stock** only — a visitor who
+lands on «нет в наличии» is lost anyway.
 
-This is the run of `/claude-edit-products` with a fixed goal: all **four**
-text fields, a layout for reading, and the AI flag. It uses that skill's
-scripts — **read `.claude/skills/claude-edit-products/SKILL.md` first** (the
-checks, the detector, the rollback and the lessons are there, not repeated
-here). `SK=.claude/skills/claude-edit-products/scripts`, `W` = the session
-scratchpad.
+- **One writer**, parts of 20, resumed for the next parts — never a swarm.
+- **Writing to prod needs the owner's «да» for this run**; the steps before it are read-only.
+- Only the four text fields: never the name, slug, price, status, category or brand.
 
-- **One writer**, parts of 20 — never a swarm (memory `feedback-scope-and-agents`).
-- **Writing to prod needs the owner's «да» for this run**; steps 1–4 are read-only.
-- Only text fields: never the name, slug, price, status, category or brand.
+## Which cards (what each selection is worth)
+
+1. **Advertised categories** (`export.js sections`, the slugs of
+   `content/ads/advertised-categories.txt`'s branches) — the ad clicks land there. **On 2026-12-10
+   their free in-stock cards ran out** (≈ 400 written 09–10.12; «Нержавеющий крепеж» was done
+   earlier); new ones appear only as suppliers add products — check with a small export first.
+2. **Shown in Google, not clicked** (`gsc`) — the cheapest SEO there is: the page already has an
+   index entry and a position, and the title and snippet decide the click. `gsc-pages.mjs 28
+   $W/gsc.json` (Search Console, product pages and page × query rows; `GSC_MEMORY` = the
+   gsc-service-account memory file), then `export.js gsc N $W/gsc.json $W/cards.json` — average
+   position ≤ 20, ≥ 2 impressions and no click, most impressions first. On 10.12: 2 373 such pages
+   of 9 112 shown; 855 looked at for 500 free in-stock ones. Every card keeps its `google` figures —
+   the baseline for the re-measure.
+3. **Core catalogue, random** (`export.js core N SEED OUT [exclude-slugs]`, ≤ 3 per category) — the
+   long tail; worth least. Not the non-core roots (cosmetics, household, garden…).
+
+Not worth it: random cards across 95 k in-stock products (at 500 a day — half a year, and most
+pages are never opened), out-of-stock cards.
 
 ## Run
 
 ```sh
-ROOT=${SCOPE:-$(paste -sd, content/ads/advertised-categories.txt)}       # SCOPE=all → ROOT=''
-$SK/cep.sh export ${N:-100} "$ROOT" $(date +%F) $W/cards.json in_stock   # 1 read-only; also the rollback
-#   2  brief: $W/RULES.md = PRODUCT_BASE_RULES + the kind guides (backend/src/ai/ai-templates.ts)
-#      + «Card layout» and «Ad keywords» below + each card's keyword group (by its categoryPath / type)
-#   3  one writer subagent → $W/out-1.json … out-5.json, [{id, descriptionShort, descriptionFull, seoTitle, seoDescription}]
-$SK/cep.sh check $W/cards.json $W/texts.json > $W/report.json      # 4 read-only (texts = parts joined)
-#   5  one fix pass on fail/humanize, re-check, keep the best passing version per field → $W/final.json
-$SK/cep.sh apply   $W/final.json                                   # 6 writes («да»)
-$SK/cep.sh mark    $W/final.json                                   # 7 the AI flag — always, right after apply
-$SK/cep.sh dequeue $W/final.json '%'                               # 8 off every queued AI task
-$SK/cep.sh cleanup                                                 # 9
+node $H/export.js gsc 500 $W/gsc.json $W/cards.json                 # 1 read-only; also the rollback
+#   2  brief: $W/RULES.md = claude-edit-products/WRITING.md + the selection's goal (below)
+#   3  one writer → $W/parts/out-NN.json; cut parts as the export grows
+(cd backend && TS_NODE_COMPILER_OPTIONS='{"module":"commonjs","moduleResolution":"node"}' \
+  npx ts-node --transpile-only ../$H/check.ts $W/cards.json $W/texts.json --brief)   # 4
+node $H/apply.js $W/cards.json $W/texts.json                         # 5 writes + «изменено ИИ», batches of ~100
 ```
 
-Export skips cards whose descriptions an admin or the AI already wrote, and
-cards whose SEO an admin set. A field that still fails after the fix pass is
-left out of `final.json` for that card (the old text stays) — say so in the report.
+Check `GET admin/ai/tasks` before the write: a queued DeepSeek task ignores `aiLockedFields`
+(all 25 were cancelled on 2026-12-10).
 
-**Step 7 is the flag.** `mark` puts every written field into
-`Product.aiLockedFields` = «изменено ИИ» in the admin: «Карточек с
-ИИ-текстами» in `/admin/plans` counts the card, the assistant's autopilot and
-the «ИИ не писал поле» filter skip it, the re-parse keeps its hands off. The
-apply alone leaves only `lockedFields`, which AI tasks ignore. Without SSH the
-flag goes over HTTPS instead: `POST /admin/products/ai-fields
-{"ids":[…],"fields":[…]}` (ADMIN; name only the fields you wrote). **Step 8**
-matters as much: a queued DeepSeek task ignores `aiLockedFields` and would
-overwrite the text once the balance is refilled.
+## The goal per selection (goes into the brief)
 
-## Card layout (what «readable and tidy» means)
+**Advertised** — name the item the way the ad queries do (`content/ads/semantics-*.md`, grep the
+card's kind and brand): in the first phrase of descriptionShort, at the start of seoTitle, in
+seoDescription — «Круг отрезной по металлу 125 мм», «Бур SDS-plus по бетону», «Болт DIN 933 A2
+М6х16». The buyer's synonym once when true of this card («болгарка» for УШМ, «шарошка» for
+борфреза, «нержавейка»). Query details («по металлу», «на липучке», «A2/A4», a diameter) only when
+the card's data says so. Never from the queries: «купить», «цена», «рб», «оптом», «прайс»,
+«официальный», «импортёр», «поставщик».
 
-The storefront shows `descriptionShort` under the price (cut after ~260
-characters behind «Подробнее») and `descriptionFull` in the «Описание» tab as
-plain text with `white-space: pre-line` — a line break is a line break, a blank
-line is a paragraph gap. No HTML, no Markdown (`#`, `**`, backticks and `<>`
-are refused by the validator); list lines start with «— ».
+**Google, not clicked** — the title and the snippet are the job. seoTitle: kind + brand +
+article/model exactly as in the data + main figure — people search by article («licota 30133»,
+«fiskars premium 1058937», «ka7011»); a query that matches the data — its wording once; a query
+that names something the data does not (another car make, a phone number, «а это?») is ignored.
+seoDescription: what it is, two figures, what makes the click (kit, size, what it fits).
 
-- **descriptionShort** — 1–2 sentences, 100–250 characters: what it is, for
-  what, and this card's main figure (size, pack, power). It is what a buyer
-  reads first — no lists.
-- **descriptionFull** — by the amount of data:
-  1. an opening paragraph, 1–2 sentences: what it is and this card's size/pack;
-  2. when the card has **three or more** figures that matter to a buyer — a
-     list of 3–6 lines, one figure each, «— Рабочее давление: 8 бар»; not the
-     whole spec table (the «Характеристики» tab has it) — only what someone
-     choosing between two cards looks at;
-  3. one or two short paragraphs: the kit contents, what it fits, material and
-     coating — only what the data says;
-  paragraphs ≤ 3 sentences / ~350 characters, separated by a blank line
-  (`\n\n`); list lines by a single `\n`. A thin card (few facts) gets one honest
-  paragraph and no list — never filler.
-- **seoTitle** — ≤ 70 characters: type + brand + model/series + the main
-  figure, as a buyer types it in search («Перфоратор Makita HR2470 780 Вт SDS-plus»).
-  No «купить», no «| Gost.by» (the site adds its own suffix).
-- **seoDescription** — 120–160 characters: what it is and two concrete
-  figures, ending «Доставка по Беларуси, оплата по безналу для организаций.»
-  (the validator wants «безнал»).
-
-All the writing rules of `/claude-edit-products` step 3 hold: facts only from
-the card (every number and Latin code must be in its data), own words (no 4+
-content words in a row from the supplier text), the first phrase names **this**
-card's size, no stock phrases, no invented use, nothing about the data itself
-(«поставщик не указал», «уточняйте») — the word «поставщик» never reaches the
-storefront.
-
-## Ad keywords (how the semantics is used)
-
-Each card carries `categoryPath`; give the writer, per card, the semantics
-group that matches its category or product type (отрезной круг 125 → the
-«диски отрезные 125» group, болт DIN 933 A2 → «Болт шестигранный DIN 933
-A2», пневмогайковёрт → «Пневмогайковерты»), plus the brand's lines when the
-brand has its own («оснастка makita», «расходники bosch»).
-
-- **Name the thing the way the queries do**, in the first phrase of
-  descriptionShort, at the start of seoTitle and in seoDescription: «Круг
-  отрезной по металлу 125 мм», «Бур SDS-plus по бетону», «Болт DIN 933 A2
-  М6х16, нержавеющая сталь». Use the buyer's synonym once in the description
-  when it is the same thing — «болгарка» for УШМ, «шарошка» for борфреза,
-  «рапид» for быстросъём, «нержавейка», «расходники/оснастка» — and only
-  when it is true of this card.
-- Query details become text **only when the card's data says so**:
-  «по металлу», «на липучке», «ударная», «магнитная», «A2/A4», «SDS-max»,
-  a diameter, a pack size. Latin codes (HVLP, SDS-plus, PH2, AISI 316,
-  DIN 933) only as they appear in the card's data — the validator refuses a
-  code that is not there.
-- **Never from the queries**: «купить», «цена», «рб», «интернет-магазин»,
-  «прайс», «официальный», «первый импортёр», «поставщик», «оптом» — they are
-  for ads, not facts about the product; and no country of manufacture
-  (the validator refuses one not in the data). The B2B angle is already in
-  seoDescription's ending (оплата по безналу для организаций); a pack size
-  for a company («упаковка 100 шт») says the rest.
-- No keyword stuffing: the query phrase once in seoTitle, once in
-  seoDescription, once or twice in the description — the text is for a
-  purchaser reading it, the search engine sees it the same way.
+**Core** — the item named as buyers search for it: kind + brand + model + main figure.
 
 ## Report
 
-Written / not written per field (why), uniqueness and detector medians, how
-many cards got a list, three slugs to look at. **Rollback** = the same
-`apply` on `[{id, descriptionShort: supplierShort, descriptionFull:
-supplierDescription, seoTitle: oldSeoTitle ?? "", seoDescription:
-oldSeoDescription ?? ""}]` built from `$W/cards.json` (an empty SEO field
-falls back to the name on the storefront); then drop the four fields from
-`aiLockedFields`/`lockedFields` if the supplier text should flow again.
-Keep `cards.json` + `final.json` in `ai-pilot/random-card-normalize-<date>/`
-and commit them.
+Written / skipped per field (why), uniqueness median and minimum, the WARN lines kept and why, the
+claims corrected against the data, three slugs to look at. Keep `cards.json`, `final.json`,
+`report.json`, `rollback.json`, the brief and a README in `ai-pilot/random-card-normalize-<date>/`,
+commit them, and for the `gsc` selection put the re-measure date (≈ 4 weeks) in `ToDo.md`.
+**Rollback** = `node $H/apply.js cards.json rollback.json --rollback`.
