@@ -6,6 +6,7 @@
  * created, an existing article gets the file's fields. No dependencies.
  *
  *   ADMIN_TOKEN=… node scripts/articles-import.mjs [dir] [--api URL] [--only slug,slug] [--publish] [--dry-run]
+ *   Set GOST_ARTICLES_BEARER_TOKEN instead for an authenticated admin session.
  *
  * --api      the backend base URL (default http://localhost:8000 — inside the
  *            API container, as the category-text scripts run on prod)
@@ -32,6 +33,7 @@ const only = option('--only', '')
 const publish = flag('--publish')
 const dryRun = flag('--dry-run')
 const token = process.env.ADMIN_TOKEN
+const bearer = process.env.GOST_ARTICLES_BEARER_TOKEN
 
 const REQUIRED = ['slug', 'section', 'title', 'seoTitle', 'seoDescription', 'lead']
 
@@ -59,7 +61,10 @@ export function parseFile(text) {
 async function call(method, url, body) {
   const res = await fetch(`${api}${url}`, {
     method,
-    headers: { 'content-type': 'application/json', 'x-admin-token': token ?? '' },
+    headers: {
+      'content-type': 'application/json',
+      ...(bearer ? { authorization: `Bearer ${bearer}` } : { 'x-admin-token': token }),
+    },
     body: body ? JSON.stringify(body) : undefined,
   })
   const text = await res.text()
@@ -71,7 +76,7 @@ async function main() {
   if (flag('--only') && (!only?.trim() || only.startsWith('--'))) {
     throw new Error('--only needs one or more comma-separated slugs')
   }
-  if (!token && !dryRun) throw new Error('ADMIN_TOKEN is not set')
+  if (!token && !bearer && !dryRun) throw new Error('Set ADMIN_TOKEN or GOST_ARTICLES_BEARER_TOKEN')
   const files = fs.readdirSync(dir).filter((f) => f.endsWith('.md')).sort()
   const articles = files.map((file) => {
     try {

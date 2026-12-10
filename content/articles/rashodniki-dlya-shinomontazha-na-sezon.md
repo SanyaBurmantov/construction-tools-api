@@ -29,7 +29,9 @@ categories: rashodnye-materialy-dlya-shinomontazha, balansirovochnye-gruziki, ve
 
 ## Как собрать заявку в Excel
 
-[Скачайте прайс-лист расходников в Excel](https://gost.by/api/price-list.xlsx?categorySlug=rashodnye-materialy-dlya-shinomontazha). Найдите позиции по артикулу и перенесите в заявку фасовку из карточки товара. К строкам с названием и артикулом добавьте столбцы «Плановый расход», «Резерв», «Пригодный остаток», «Подтверждённое поступление», «Штук в упаковке» и «Упаковок к заказу».
+[Скачайте шаблон заявки с формулами](https://raw.githubusercontent.com/SanyaBurmantov/construction-tools-api/1cf038bf4716acd5c18fdc124842e9e90851dd66/content/worksheets/rashodniki-dlya-shinomontazha.xlsx). В нём есть три примера и пустые строки для ваших позиций. Артикулы можно взять из [актуального прайс-листа расходников](https://gost.by/api/price-list.xlsx?categorySlug=rashodnye-materialy-dlya-shinomontazha), а фасовку уточнить в карточке товара.
+
+Если ведёте расчёт в своём файле, добавьте к названию и артикулу столбцы из примера ниже.
 
 | Артикул | Позиция | Расход | Резерв | Остаток | Поступление | Штук в упаковке | Заказать упаковок |
 |---|---|---|---|---|---|---|---|
