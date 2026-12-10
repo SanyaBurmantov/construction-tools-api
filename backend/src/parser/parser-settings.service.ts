@@ -55,6 +55,13 @@ export const PARSER_SOURCES = [
      * sweep — long enough that a new department reaches the shop next week.
      */
     defaultCategoryBatchLimit: 20,
+    /**
+     * Hours between price-and-stock sweeps over the listings
+     * (`th-tools-price-sweep.service.ts`); 0 = off. Only a source with a
+     * sweep has the setting.
+     */
+    envPriceSweepHours: 'TH_TOOLS_PRICE_SWEEP_HOURS',
+    defaultPriceSweepHours: 4,
     /** Sources without a category crawler only show the products queue. */
     hasCategoryQueue: true,
     defaultEnabled: true,
@@ -138,6 +145,7 @@ const sourceExcludeKey = (code: string) => `parser.${code}.categoryExclude`;
 const sourceMaxPagesKey = (code: string) => `parser.${code}.maxPages`;
 const sourceCategoryBatchKey = (code: string) =>
   `cron.${code}.categoryBatchLimit`;
+const sourcePriceSweepKey = (code: string) => `cron.${code}.priceSweepHours`;
 
 const MIN_REQUEST_DELAY_MS = 200;
 const MAX_REQUEST_DELAY_MS = 60_000;
@@ -154,6 +162,9 @@ const MAX_BATCH_LIMIT = 2000;
  */
 const DEFAULT_CATEGORY_BATCH_LIMIT = 5;
 const MAX_CATEGORY_BATCH_LIMIT = 200;
+
+/** A sweep at most once an hour, at least once a day — or off (0). */
+const MAX_PRICE_SWEEP_HOURS = 24;
 
 /**
  * Settings are read on every cron tick and on every admin request, so they are
@@ -287,6 +298,32 @@ export class ParserSettingsService {
     return Math.min(Math.max(Math.round(value), 1), MAX_CATEGORY_BATCH_LIMIT);
   }
 
+  /** Whether this source has a price sweep (and so the setting). */
+  hasPriceSweep(code: string) {
+    const source = getParserSource(code);
+    return !!source && 'defaultPriceSweepHours' in source;
+  }
+
+  /**
+   * Hours between price sweeps; `0` = off. Zero is a real value here, so a
+   * stored "0" wins over the env var and the default.
+   */
+  async getPriceSweepHours(code: string) {
+    const source = getParserSource(code);
+    if (!source || !('defaultPriceSweepHours' in source)) return 0;
+    const stored = await this.read(sourcePriceSweepKey(code));
+    const fromDb = stored === undefined || stored === '' ? NaN : Number(stored);
+    const fromEnv = Number(process.env[source.envPriceSweepHours] ?? '');
+    const value = Number.isFinite(fromDb)
+      ? fromDb
+      : process.env[source.envPriceSweepHours]?.trim() &&
+          Number.isFinite(fromEnv)
+        ? fromEnv
+        : source.defaultPriceSweepHours;
+
+    return Math.min(Math.max(Math.round(value), 0), MAX_PRICE_SWEEP_HOURS);
+  }
+
   async getCategoryFilters(code: string) {
     const source = getParserSource(code);
     const defaults = DEFAULT_CATEGORY_FILTERS[code] ?? {
@@ -335,6 +372,9 @@ export class ParserSettingsService {
                   source.code,
                 ),
               }
+            : {}),
+          ...('defaultPriceSweepHours' in source
+            ? { priceSweepHours: await this.getPriceSweepHours(source.code) }
             : {}),
           categoryFilters: await this.getCategoryFilters(source.code),
           envFlag: source.envFlag,
@@ -388,6 +428,18 @@ export class ParserSettingsService {
       String(
         Math.min(Math.max(Math.round(limit), 1), MAX_CATEGORY_BATCH_LIMIT),
       ),
+    );
+    return this.getOverview();
+  }
+
+  async setPriceSweepHours(code: string, hours: number) {
+    this.ensureKnownSource(code);
+    if (!this.hasPriceSweep(code)) {
+      throw new BadRequestException(`${code}: прохода цен по спискам нет`);
+    }
+    await this.write(
+      sourcePriceSweepKey(code),
+      String(Math.min(Math.max(Math.round(hours), 0), MAX_PRICE_SWEEP_HOURS)),
     );
     return this.getOverview();
   }

@@ -136,6 +136,9 @@ export class ParserAdminController {
     if (dto.categoryBatchLimit !== undefined) {
       await this.settings.setCategoryBatchLimit(code, dto.categoryBatchLimit);
     }
+    if (dto.priceSweepHours !== undefined) {
+      await this.settings.setPriceSweepHours(code, dto.priceSweepHours);
+    }
     if (dto.proxyMode !== undefined) {
       await this.connection.setProxyMode(code, dto.proxyMode);
     }

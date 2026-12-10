@@ -125,6 +125,8 @@ export type ParserSourceOverview = {
   maxPages: number
   /** Only sent for a source with a category queue. */
   categoryBatchLimit?: number
+  /** Hours between price-and-stock sweeps (0 = off); only a source with a sweep. */
+  priceSweepHours?: number
   categoryFilters: { include: string, exclude: string }
   envFlag: string
   envFlagValue: string | null
@@ -203,6 +205,7 @@ export type SourceDraft = {
   requestDelayMs: number
   maxPages: number
   categoryBatchLimit: number
+  priceSweepHours: number
   categoryIncludeRegex: string
   categoryExcludeRegex: string
 }

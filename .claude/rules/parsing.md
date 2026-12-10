@@ -43,6 +43,7 @@ code default*, and the admin writes the rows via `PATCH /admin/parser/cron` and
 | request delay | `parser.<code>.requestDelayMs` | `<SOURCE>_REQUEST_DELAY_MS` |
 | crawl page cap | `parser.<code>.maxPages` | `<SOURCE>_DISCOVERY_MAX_PAGES` |
 | categories per run | `cron.<code>.categoryBatchLimit` | `<SOURCE>_CATEGORY_BATCH_LIMIT` |
+| price sweep every N h (0 = off; th-tools only) | `cron.<code>.priceSweepHours` | `TH_TOOLS_PRICE_SWEEP_HOURS` (default 4) |
 | category filters | `parser.<code>.category{Include,Exclude}` | `<SOURCE>_CATEGORY_*_REGEX` |
 | proxies | table `ParserProxy` (name + url) | `PARSER_PROXY_URL` (listed last, read-only) |
 | proxy of a source | `parser.<code>.proxyId` (`''` = none) | — (default: none, direct) |
@@ -73,6 +74,39 @@ not CSS classes, because the shop's theme markup churns. Switching a category
 off in the admin also sets `SourceCategory.isEnabled = false` for that branch,
 and the product parser skips (not fails) anything whose breadcrumb chain hits a
 disabled row — so an admin toggle stops the import, not just the crawl.
+
+**Prices and stock come from the listings, not only from product pages**
+(th-tool.by, 2026-12-10; owner: «нужны цены и наличие первостепенно»). The
+full parse is one product page per request — 150 per half hour behind the
+3 s delay — so a lap of ~40k products is 5–7 days and a card's price was up
+to a week old. A th-tool.by section listing carries 200 cards with price
+and availability (cookie `products_per_page=200`; 1000 is ignored and falls
+back to 30), so `ThToolsPriceSweepService` (`sites/th-tools-price-sweep*.ts`
++ pure `th-tools-listing.parse.ts`) reads the whole catalogue in ~200
+requests (~20 min; ~240 MB through the paid proxy against ~15 GB for 40k
+product pages) and runs every `cron.th-tools.priceSweepHours` hours (cron
+at :15, UTC hours divisible by N; job `th-tools-prices`, button «Обновить
+цены и наличие»). Same politeness: one request at a time, the source delay,
+lock and route. Listing card prices were checked equal to the product
+pages' `itemprop` values. Rules (`sweepAction`, tested):
+- It writes only an offer's `price`, `stock` (+ the snapshot's
+  `source.inStock`, which `pickBestOffer` reads) and `lastSync`, then
+  `recomputeFromOffers` — PricingService stays the only price writer.
+- **Only live offers**: product `PUBLISHED` and a price on our offer. A
+  product the nightly normalizer hid (footwear, a filter) keeps a priced
+  offer, and re-pricing it would let `publishIfReady` republish it — the
+  listing has no breadcrumbs to apply filters with.
+- What it cannot judge goes to the full parse by moving the queue row to
+  the front (`visitedAt = epoch`, after never-seen URLs): a live in-stock
+  offer **missing from every listing** of a complete pass (the shop leaves
+  unsellable items out of listings), and a priced card whose offer has no
+  price on our side. Unknown listing URLs are queued as new.
+- A pass with a failed page is incomplete: nothing is requeued as missing.
+  A pass that sees under half the live offers (`MIN_SEEN_SHARE`) is
+  reported failed — the markup or the page size changed.
+- Sections come from the home page menu (`/category/<one>/`), minus
+  `promotion` (a collection of items that live in their own sections).
+Texts, photos, specs and new products stay with the full parse.
 
 Canonical, complete example to copy from: **`backend/src/parser/sites/th-tools-source.parser.ts`**
 (service) + `th-tools.parser.ts` (pure parse fn) + `th-tools.cron.ts` (cron), with

@@ -10,6 +10,7 @@ import { ThToolsParserService } from './sites/th-tools-source.parser';
 import { ToolsByParserService } from './sites/tools-by-source.parser';
 import { B2bitParserService } from './sites/b2bit-source.parser';
 import { DukonParserService } from './sites/dukon.parser';
+import { ThToolsPriceSweepService } from './sites/th-tools-price-sweep.service';
 
 /** What an admin request may pass to a job. */
 export type JobParams = {
@@ -74,6 +75,7 @@ export class ParserJobsService {
     private readonly toolsBy: ToolsByParserService,
     private readonly dukon: DukonParserService,
     private readonly b2bit: B2bitParserService,
+    private readonly thToolsPrices: ThToolsPriceSweepService,
   ) {}
 
   /** Jobs a source has, in the order they make sense to an operator. */
@@ -126,6 +128,13 @@ export class ParserJobsService {
                     await this.settings.getBatchLimit(code),
                     2,
                   ),
+          },
+          {
+            name: 'prices',
+            label: 'Обновить цены и наличие',
+            description:
+              'Проходит списки разделов th-tool.by по 200 товаров на странице (~200 запросов, ~20 минут на весь каталог) и обновляет цену и наличие у товаров в продаже. Товары, пропавшие из списков, ставит первыми в очередь на полное чтение. По расписанию — раз в N часов (настройка источника).',
+            run: () => this.thToolsPrices.run(),
           },
           {
             name: 'revalidate',

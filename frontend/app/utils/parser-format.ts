@@ -58,6 +58,7 @@ export function draftFromSource(source: ParserSourceOverview): SourceDraft {
     requestDelayMs: source.requestDelayMs,
     maxPages: source.maxPages,
     categoryBatchLimit: source.categoryBatchLimit ?? 0,
+    priceSweepHours: source.priceSweepHours ?? 0,
     categoryIncludeRegex: source.categoryFilters.include,
     categoryExcludeRegex: source.categoryFilters.exclude,
   }

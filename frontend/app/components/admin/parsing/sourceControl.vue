@@ -266,6 +266,20 @@ function toggleExpanded(code: string) {
             max="200"
           />
         </UiField>
+
+        <UiField
+          v-if="expandedSourceRow.priceSweepHours !== undefined"
+          label="Цены и наличие — раз в N часов"
+          hint="Проход по спискам разделов: ~200 запросов на весь каталог, ~20 минут. Обновляет цену и наличие у товаров в продаже, не трогая тексты и фото. 0 — выключено."
+        >
+          <UiInput
+            v-model.number="draftFor(expandedSourceRow).priceSweepHours"
+            type="number"
+            size="sm"
+            min="0"
+            max="24"
+          />
+        </UiField>
       </div>
 
       <UiField
