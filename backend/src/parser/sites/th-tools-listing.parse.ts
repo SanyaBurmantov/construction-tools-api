@@ -96,7 +96,7 @@ export function parseThToolsListing(
 /**
  * «407,46 р.», «1 234 р.» → number. A range or a «from» price («от 10 р.») is
  * not the item's price, and neither is zero: `undefined`, the offer keeps the
- * price it has (`offerPrice`).
+ * price it has. Cards out of stock show no price at all.
  */
 export function listingPrice(text: string | undefined): number | undefined {
   if (!text) return undefined;

@@ -55,7 +55,7 @@ export type PriceSweepResult = {
   recheckRequeued: number;
   /** Listing URLs that were not in the queue yet. */
   newQueued: number;
-  changes: Array<{ url: string; from: number | null; to: number | null }>;
+  changes: Array<{ url: string; from: number | null; to: number }>;
   seconds: number;
 };
 
@@ -76,9 +76,9 @@ export type PriceSweepResult = {
  * of `Product.priceValue`. Texts, photos, specs and new products stay with
  * the full parse; what the sweep cannot judge it hands over to it by moving
  * the queue row to the front:
- * - a live offer **missing from every listing** of a complete pass — the
- *   shop leaves items it cannot sell out of its listings, so that is how
- *   «sold out» or «removed» shows here;
+ * - a live offer **missing from every listing** of a complete pass —
+ *   listings carry items out of stock too (without a price), so a missing
+ *   one is most likely removed or moved;
  * - a priced card whose offer has no price on our side (`sweepAction`).
  */
 @Injectable()

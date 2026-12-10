@@ -1,4 +1,3 @@
-import { offerPrice } from '../offer-price';
 import { ThToolsListingItem } from './th-tools-listing.parse';
 
 /**
@@ -13,9 +12,13 @@ import { ThToolsListingItem } from './th-tools-listing.parse';
  * - An offer without a price on a product on sale, which the listing now
  *   quotes, is **re-checked**: its queue row goes first and the full parse
  *   (filters, page markers) decides.
- * - Otherwise the card's price and stock are the offer's, by the same rule
- *   the full parse uses (`offerPrice`): no number on the card keeps the
- *   stored price, unless the card says out of stock.
+ * - Otherwise the card's price and stock are the offer's — except that a
+ *   card without a number **never withdraws a price**. A listing shows no
+ *   price for an item out of stock while its product page still quotes one
+ *   (th-tool.by, 2026-12-10: 14 716 of 39 650 cards; 12 of 12 such pages
+ *   checked had a price), so the missing number is the listing's habit,
+ *   not the supplier withdrawing the item. The full parse (`offerPrice`)
+ *   is what nulls a price.
  */
 export type SweepOffer = {
   price: number | null;
@@ -28,7 +31,7 @@ export type SweepAction =
   | { kind: 'ignore' }
   | { kind: 'recheck' }
   | { kind: 'confirm' }
-  | { kind: 'update'; price?: number | null; stock: boolean };
+  | { kind: 'update'; price?: number; stock: boolean };
 
 export function sweepAction(
   offer: SweepOffer,
@@ -42,10 +45,12 @@ export function sweepAction(
   }
 
   const stock = item.inStock ?? offer.stock;
-  const price = offerPrice(item.price, item.inStock === false);
+  const price =
+    item.price != null && Number.isFinite(item.price) && item.price > 0
+      ? item.price
+      : undefined;
   const priceChanged =
-    price !== undefined &&
-    (price === null || Math.abs(price - offer.price) >= 0.005);
+    price !== undefined && Math.abs(price - offer.price) >= 0.005;
 
   if (!priceChanged && stock === offer.stock) return { kind: 'confirm' };
   return {

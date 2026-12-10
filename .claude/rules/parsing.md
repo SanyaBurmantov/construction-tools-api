@@ -83,12 +83,17 @@ to a week old. A th-tool.by section listing carries 200 cards with price
 and availability (cookie `products_per_page=200`; 1000 is ignored and falls
 back to 30), so `ThToolsPriceSweepService` (`sites/th-tools-price-sweep*.ts`
 + pure `th-tools-listing.parse.ts`) reads the whole catalogue in ~200
-requests (~20 min; ~240 MB through the paid proxy against ~15 GB for 40k
+requests (204 pages, 16 min, 260 MB in a full test pass on 2026-12-10; through the paid proxy against ~15 GB for 40k
 product pages) and runs every `cron.th-tools.priceSweepHours` hours (cron
 at :15, UTC hours divisible by N; job `th-tools-prices`, button «Обновить
 цены и наличие»). Same politeness: one request at a time, the source delay,
 lock and route. Listing card prices were checked equal to the product
 pages' `itemprop` values. Rules (`sweepAction`, tested):
+- **A card without a price never withdraws one.** Listings show items out
+  of stock without a price (14 716 of 39 650 cards on 2026-12-10) while
+  their product pages still quote one (12 of 12 checked); the first
+  release nulled those prices through `offerPrice` and was fixed before its
+  first scheduled run. Only the full parse nulls a price.
 - It writes only an offer's `price`, `stock` (+ the snapshot's
   `source.inStock`, which `pickBestOffer` reads) and `lastSync`, then
   `recomputeFromOffers` — PricingService stays the only price writer.
@@ -98,8 +103,8 @@ pages' `itemprop` values. Rules (`sweepAction`, tested):
   listing has no breadcrumbs to apply filters with.
 - What it cannot judge goes to the full parse by moving the queue row to
   the front (`visitedAt = epoch`, after never-seen URLs): a live in-stock
-  offer **missing from every listing** of a complete pass (the shop leaves
-  unsellable items out of listings), and a priced card whose offer has no
+  offer **missing from every listing** of a complete pass (listings carry
+  out-of-stock items too, so a missing one is likely removed), and a priced card whose offer has no
   price on our side. Unknown listing URLs are queued as new.
 - A pass with a failed page is incomplete: nothing is requeued as missing.
   A pass that sees under half the live offers (`MIN_SEEN_SHARE`) is

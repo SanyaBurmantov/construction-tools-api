@@ -144,10 +144,9 @@ describe('sweepAction', () => {
     });
   });
 
-  it('out of stock without a price withdraws it', () => {
+  it('out of stock without a price keeps the price (listings hide it)', () => {
     expect(sweepAction(live, { ...card, inStock: false })).toEqual({
       kind: 'update',
-      price: null,
       stock: false,
     });
   });
