@@ -1,5 +1,6 @@
 import * as cheerio from 'cheerio';
 import { isThToolsProductUrl } from '../sitemaps/sitemaps.service';
+import { ListingItem } from '../price-sweep';
 import { TH_TOOLS_BASE_URL } from './th-tools-category.crawler';
 
 /**
@@ -32,14 +33,8 @@ export const TH_TOOLS_LISTING_COOKIE = `products_per_page=${TH_TOOLS_LISTING_PAG
  */
 const NOT_A_SECTION = new Set(['promotion']);
 
-export type ThToolsListingItem = {
-  /** Canonical product URL: origin + path, as the queue and the offer key it. */
-  url: string;
-  /** `undefined` when the card shows no plain number («от …», empty). */
-  price?: number;
-  /** `undefined` when the card has no availability badge. */
-  inStock?: boolean;
-};
+/** Price: `undefined` for «от …» or none; stock: `undefined` without a badge. */
+export type ThToolsListingItem = ListingItem;
 
 export type ThToolsListingPage = {
   items: ThToolsListingItem[];

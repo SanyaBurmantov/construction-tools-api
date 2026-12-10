@@ -1,4 +1,15 @@
-import { ThToolsListingItem } from './th-tools-listing.parse';
+/**
+ * One product card of a supplier listing, as the price sweeps read it
+ * (`sites/th-tools-listing.parse.ts`, `sites/tools-by-listing.parse.ts`).
+ */
+export type ListingItem = {
+  /** Canonical product URL: the key of the queue row and the offer. */
+  url: string;
+  /** `undefined` when the card shows no usable price. */
+  price?: number;
+  /** `undefined` when the card says nothing about stock. */
+  inStock?: boolean;
+};
 
 /**
  * What the price sweep does with one listing card, given the offer we hold
@@ -16,7 +27,7 @@ import { ThToolsListingItem } from './th-tools-listing.parse';
  *   card without a number **never withdraws a price**. A listing shows no
  *   price for an item out of stock while its product page still quotes one
  *   (th-tool.by, 2026-12-10: 14 716 of 39 650 cards; 12 of 12 such pages
- *   checked had a price), so the missing number is the listing's habit,
+ *   checked had a price; tools.by does show those prices), so the missing number is the listing's habit,
  *   not the supplier withdrawing the item. The full parse (`offerPrice`)
  *   is what nulls a price.
  */
@@ -33,10 +44,7 @@ export type SweepAction =
   | { kind: 'confirm' }
   | { kind: 'update'; price?: number; stock: boolean };
 
-export function sweepAction(
-  offer: SweepOffer,
-  item: ThToolsListingItem,
-): SweepAction {
+export function sweepAction(offer: SweepOffer, item: ListingItem): SweepAction {
   if (offer.productStatus !== 'PUBLISHED') return { kind: 'ignore' };
   if (offer.price == null) {
     return item.price != null && item.inStock !== false

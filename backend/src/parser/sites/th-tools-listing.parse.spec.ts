@@ -7,11 +7,7 @@ import {
   thToolsListingPageUrl,
   thToolsTopSectionUrls,
 } from './th-tools-listing.parse';
-import {
-  isPriceSweepHour,
-  seenShare,
-  sweepAction,
-} from './th-tools-price-sweep';
+import { isPriceSweepHour, seenShare, sweepAction } from '../price-sweep';
 
 const PAGE_URL = 'https://th-tool.by/category/ruchnoy-instrument/';
 const fixture = readFileSync(

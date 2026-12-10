@@ -44,6 +44,7 @@ function createService(
     {} as never,
     {} as never,
     {} as never,
+    {} as never,
   );
 
   return { service, started, finished };
@@ -216,6 +217,7 @@ describe('ParserJobsService', () => {
     expect(service.jobsFor('tools-by').map((job) => job.name)).toEqual([
       'refresh',
       'process',
+      'prices',
       'revalidate',
     ]);
   });
@@ -299,6 +301,7 @@ describe('ParserJobsService', () => {
         {} as never,
         {} as never,
         {} as never,
+        {} as never,
       );
 
       await service.runRequested('tools-by', 'process', { limit: 25 });
@@ -333,6 +336,7 @@ describe('ParserJobsService', () => {
         {} as never,
         {} as never,
         {} as never,
+        {} as never,
       );
 
       const refresh = service
@@ -356,6 +360,7 @@ describe('ParserJobsService', () => {
         { getCategoryBatchLimit: () => Promise.resolve(20) } as never,
         {} as never,
         { processBatch } as never,
+        {} as never,
         {} as never,
         {} as never,
         {} as never,

@@ -43,7 +43,7 @@ code default*, and the admin writes the rows via `PATCH /admin/parser/cron` and
 | request delay | `parser.<code>.requestDelayMs` | `<SOURCE>_REQUEST_DELAY_MS` |
 | crawl page cap | `parser.<code>.maxPages` | `<SOURCE>_DISCOVERY_MAX_PAGES` |
 | categories per run | `cron.<code>.categoryBatchLimit` | `<SOURCE>_CATEGORY_BATCH_LIMIT` |
-| price sweep every N h (0 = off; th-tools only) | `cron.<code>.priceSweepHours` | `TH_TOOLS_PRICE_SWEEP_HOURS` (default 4) |
+| price sweep every N h (0 = off; th-tools, tools-by) | `cron.<code>.priceSweepHours` | `<SOURCE>_PRICE_SWEEP_HOURS` (default 4) |
 | category filters | `parser.<code>.category{Include,Exclude}` | `<SOURCE>_CATEGORY_*_REGEX` |
 | proxies | table `ParserProxy` (name + url) | `PARSER_PROXY_URL` (listed last, read-only) |
 | proxy of a source | `parser.<code>.proxyId` (`''` = none) | — (default: none, direct) |
@@ -112,6 +112,22 @@ pages' `itemprop` values. Rules (`sweepAction`, tested):
 - Sections come from the home page menu (`/category/<one>/`), minus
   `promotion` (a collection of items that live in their own sections).
 Texts, photos, specs and new products stay with the full parse.
+The database half is shared — `parser/price-sweep-writer.service.ts`
+(`PriceSweepWriter`: apply a page, requeue, the seen-share check) over the
+pure `parser/price-sweep.ts` (`sweepAction`, `isPriceSweepHour`); a
+supplier sweep only fetches its listings and parses its cards.
+**tools.by** (`sites/tools-by-price-sweep.service.ts` + pure
+`tools-by-listing.parse.ts`, cron :25): the 20 top sections come from the
+`catalog.filters` snapshot (the menu is lazy-loaded), 25 rows a request —
+the first page, then Livewire `loadMore` (`ToolsByParserService.walkListing`).
+A row has its own `.js-markup-price` and a cell per warehouse (Брикета,
+Дроздово): an icon (`remainder-b0` none, `remainder-b1…b3` days left,
+`reserve-*` «В резерве») or, for a small stock, **the count itself**
+(«4») — the first version read only icons and called 9 of 15 such items
+out of stock. In stock = any warehouse has it; checked against the product
+pages' JSON-LD, 37 of 37. tools.by does show prices for items out of stock.
+A section whose `loadMore` fails cannot resume (the snapshot is gone): the
+pass is then incomplete.
 
 Canonical, complete example to copy from: **`backend/src/parser/sites/th-tools-source.parser.ts`**
 (service) + `th-tools.parser.ts` (pure parse fn) + `th-tools.cron.ts` (cron), with

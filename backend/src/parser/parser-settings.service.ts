@@ -80,6 +80,9 @@ export const PARSER_SOURCES = [
     defaultRequestDelayMs: 2000,
     defaultMaxPages: 2000,
     defaultBatchLimit: 300,
+    /** Hours between price-and-stock sweeps over the listings; 0 = off. */
+    envPriceSweepHours: 'TOOLS_BY_PRICE_SWEEP_HOURS',
+    defaultPriceSweepHours: 4,
     hasCategoryQueue: false,
     defaultEnabled: true,
   },

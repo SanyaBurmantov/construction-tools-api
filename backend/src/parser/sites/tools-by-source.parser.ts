@@ -297,6 +297,56 @@ export class ToolsByParserService extends SupplierQueueParser {
     };
   }
 
+  /** One catalogue page's HTML (the price sweep reads the sections off it). */
+  async fetchCatalogHtml(url: string) {
+    return (await this.fetchCatalogPage(url)).html;
+  }
+
+  /**
+   * Every page of one catalogue listing, in order: the first page, then
+   * Livewire `loadMore` (25 rows each) until the listing has no «Показать
+   * ещё» — each handed to `visit` as HTML. For the price sweep; the discovery
+   * crawl keeps its own resumable round-robin. Returns the pages read.
+   */
+  async walkListing(
+    url: string,
+    delayMs: number,
+    visit: (html: string) => Promise<void>,
+    maxPages = 2000,
+  ) {
+    const first = await this.fetchCatalogPage(url);
+    await visit(first.html);
+    let snapshot = this.catalogSnapshot(cheerio.load(first.html));
+    let loaded = snapshot
+      ? this.readSnapshot(snapshot)?.data.loaded
+      : undefined;
+    let pages = 1;
+
+    while (
+      snapshot &&
+      this.readSnapshot(snapshot)?.data.show_more_button &&
+      pages < maxPages
+    ) {
+      await this.sleep(delayMs);
+      const next = await this.loadMore(url, snapshot, first.session);
+      pages++;
+      await visit(next.html);
+      const nextLoaded = this.readSnapshot(next.snapshot)?.data.loaded;
+      if (
+        loaded !== undefined &&
+        nextLoaded !== undefined &&
+        nextLoaded <= loaded
+      ) {
+        throw new Error(
+          `Tools.by loadMore did not advance the catalog: ${url}`,
+        );
+      }
+      loaded = nextLoaded;
+      snapshot = next.snapshot;
+    }
+    return pages;
+  }
+
   private saveCatalogCrawl(
     visitedPages: Set<string>,
     pageQueue: CatalogPage[],

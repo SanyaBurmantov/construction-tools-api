@@ -2,7 +2,7 @@ import { Injectable } from '@nestjs/common';
 import { Cron } from '@nestjs/schedule';
 import { ParserSettingsService } from '../parser-settings.service';
 import { ParserJobsService } from '../parser-jobs.service';
-import { isPriceSweepHour } from './th-tools-price-sweep';
+import { isPriceSweepHour } from '../price-sweep';
 
 const SOURCE_CODE = 'th-tools';
 
