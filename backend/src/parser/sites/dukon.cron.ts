@@ -20,7 +20,14 @@ export class DukonCron {
     this.jobs.runFromCron(SOURCE_CODE, 'process');
   }
 
-  @Cron('0 0 6 * * *')
+  /**
+   * Weekly (Sunday 06:00 UTC), daily until 2026-12-11. The price sweep reads
+   * every top section's listing three times a day and queues the URLs it
+   * does not know, so new products arrive without the crawl; the crawl
+   * (2.5–7.5 h of the source's lock a day) is left for the brand pages and
+   * the category tree. Owner: new items need not appear to the second.
+   */
+  @Cron('0 0 6 * * 0')
   async refreshSitemap() {
     if (!(await this.settings.isSourceCronEnabled(SOURCE_CODE))) return;
     // The :50 process batch can still be running at :00. Skipping the daily

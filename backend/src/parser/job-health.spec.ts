@@ -1,6 +1,7 @@
 import {
   JobClock,
   PRICE_SWEEP_MAX_AGE_HOURS,
+  WEEKLY_CRAWL_MAX_AGE_HOURS,
   isJobStale,
   jobMaxAgeHours,
   jobSourceCode,
@@ -31,7 +32,8 @@ describe('jobMaxAgeHours', () => {
       PRICE_SWEEP_MAX_AGE_HOURS,
     );
     expect(jobMaxAgeHours('dukon-process', 2)).toBe(2);
-    expect(jobMaxAgeHours('dukon-refresh', 2)).toBe(26);
+    expect(jobMaxAgeHours('tools-by-refresh', 2)).toBe(26);
+    expect(jobMaxAgeHours('dukon-refresh', 2)).toBe(WEEKLY_CRAWL_MAX_AGE_HOURS);
     expect(jobMaxAgeHours('th-tools-revalidate', 2)).toBeNull();
   });
 });

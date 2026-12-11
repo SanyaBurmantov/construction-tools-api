@@ -13,6 +13,9 @@
  */
 export const PRICE_SWEEP_MAX_AGE_HOURS = 20;
 
+/** A weekly crawl's window: a week plus a crawl that runs long. */
+export const WEEKLY_CRAWL_MAX_AGE_HOURS = 7 * 24 + 36;
+
 const JOB_SUFFIX =
   /-(process|refresh|revalidate|categories-refresh|categories|prices|normalize)$/;
 
@@ -31,6 +34,9 @@ export function jobMaxAgeHours(key: string, batchHours: number) {
     return null;
   }
   if (key.endsWith('-revalidate')) return 32 * 24;
+  // dukon's crawl is weekly since the price sweep queues new URLs
+  // (`sites/dukon.cron.ts`); a day and a half of slack after the week.
+  if (key === 'dukon-refresh') return WEEKLY_CRAWL_MAX_AGE_HOURS;
   if (key.endsWith('-refresh')) return 26;
   // The catalogue normalizer runs nightly, so the batch-parser window would
   // report it STALE for 22 hours out of every 24.
