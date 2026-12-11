@@ -330,6 +330,18 @@ return `null`: the offer is withdrawn and the card goes priceless and out
 of stock like any unquoted item. Checked on 25 placeholder + 40 priced live
 pages (fixtures `dukon-price-*.html`). Never filter on «price = 1» — a real
 item sells at 0.90–1.00.
+**dukon's JSON-LD says InStock on every card, sold out or not** (2026-12-11).
+`parseStockStatus` trusted it first and read the page only without one, so
+every dukon offer was «в наличии» — 154 of 154 in a 240-product sample, a
+sold-out MIRKA OS343CV on sale at 1 056 BYN. The buy block is the truth: a
+sold-out card shows `p.not_avaible_text2` «Нет в наличии» and «Узнать о
+поступлении» (`.buy .open-popup`) — `isShownOutOfStock`, checked before the
+JSON-LD's InStock (its OutOfStock is still believed). Only a shown marker
+counts: the Bitrix template keeps a hidden «нет на складе»
+(`.bx_notavailable`, `display: none`) on every card. Fixture
+`dukon-out-of-stock.html`. th-tool.by (`itemprop="availability"`) and
+tools.by (JSON-LD) were checked against their live pages the same day — 8/8
+and 20/20, both InStock and OutOfStock: their markup is honest.
 
 **b2bit.by specifics** (added 2026-11-17; `b2bit.parse.ts` pure +
 `b2bit-source.parser.ts` service + `b2bit.cron.ts`). The B2B portal of «АйТи

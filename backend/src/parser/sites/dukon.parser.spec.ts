@@ -90,6 +90,40 @@ describe('dukon.parse helpers', () => {
     expect(parser.parseStockStatus($, jsonLd.availability)).toBe('in_stock');
   });
 
+  it('reads a sold-out card from its buy block, not the InStock JSON-LD', () => {
+    const soldOut = cheerio.load(
+      readFileSync(
+        join(__dirname, 'fixtures', 'dukon-out-of-stock.html'),
+        'utf8',
+      ),
+    );
+    const jsonLd = parser.parseJsonLdProduct(soldOut);
+
+    expect(jsonLd.availability).toBe('https://schema.org/InStock');
+    expect(parser.isShownOutOfStock(soldOut)).toBe(true);
+    expect(parser.parseStockStatus(soldOut, jsonLd.availability)).toBe(
+      'out_of_stock',
+    );
+    expect(parser.parseShownPrice(soldOut, jsonLd.price)).toBe(1056);
+  });
+
+  it('ignores the hidden «нет на складе» every dukon card carries', () => {
+    const inStock = cheerio.load(`
+      <div class="soloprice card-soloprice">
+        <div class="buy clearfix"><a class="buy-btn">В корзину</a></div>
+      </div>
+      <div class="item_info_section" style="display: none;">
+        <p class="not_avaible_text2">Нет в наличии</p>
+        <span class="bx_notavailable" style="display: none;">нет на складе</span>
+      </div>
+    `);
+
+    expect(parser.isShownOutOfStock(inStock)).toBe(false);
+    expect(parser.parseStockStatus(inStock, 'https://schema.org/InStock')).toBe(
+      'in_stock',
+    );
+  });
+
   it('parses json-ld and gallery images as absolute Dukon URLs', () => {
     expect(parser.parseImages($, 'Товар')).toEqual([
       {
