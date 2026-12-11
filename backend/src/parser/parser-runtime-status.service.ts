@@ -3,6 +3,7 @@ import { Prisma } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { runsBackgroundJobs } from '../common/utils/process-role';
 import { readWorkerHeartbeat } from './worker-heartbeat';
+import { isJobStale, jobMaxAgeHours } from './job-health';
 
 // How many historical ParserRun rows to keep per key. Older rows are pruned
 // after each run so the table stays bounded (mirrors ParserLogService).
@@ -16,7 +17,10 @@ const STUCK_RUN_HOURS = 6;
 const STUCK_CRAWL_HOURS = 12;
 
 export function stuckAfterHours(key: string) {
-  return key.endsWith('-refresh') ? STUCK_CRAWL_HOURS : STUCK_RUN_HOURS;
+  // A price sweep walks a whole catalogue too: dukon's is thousands of pages.
+  return key.endsWith('-refresh') || key.endsWith('-prices')
+    ? STUCK_CRAWL_HOURS
+    : STUCK_RUN_HOURS;
 }
 
 /**
@@ -351,27 +355,8 @@ export class ParserRuntimeStatusService implements OnApplicationBootstrap {
     ]);
     const now = Date.now();
     const jobs = statuses.map((status) => {
-      const lastSuccessMs = status.lastSuccessAt?.getTime();
-      // Operator actions without a cron schedule never age: TH-tools
-      // revalidation, and the «Пополнить очередь категорий» button — its key
-      // ends in `-refresh`, so one press used to read STALE (and the whole
-      // health `ok: false`) for ever after 26 h.
-      const jobMaxAgeHours =
-        status.key === 'th-tools-revalidate' ||
-        status.key.endsWith('-categories-refresh')
-          ? null
-          : status.key.endsWith('-revalidate')
-            ? 32 * 24
-            : status.key.endsWith('-refresh')
-              ? 26
-              : // The catalogue normalizer runs nightly, so the batch-parser
-                // window would report it STALE for 22 hours out of every 24.
-                status.key.endsWith('-normalize')
-                ? 26
-                : maxAgeHours;
-      const isStale =
-        jobMaxAgeHours !== null &&
-        (!lastSuccessMs || now - lastSuccessMs > jobMaxAgeHours * 3_600_000);
+      const jobMaxAge = jobMaxAgeHours(status.key, maxAgeHours);
+      const isStale = isJobStale(status, statuses, maxAgeHours, now);
       const hasError = Boolean(status.lastError);
       const batch = this.lastBatch(status.lastResult);
       const rate =
@@ -387,7 +372,7 @@ export class ParserRuntimeStatusService implements OnApplicationBootstrap {
 
       return {
         ...status,
-        maxAgeHours: jobMaxAgeHours,
+        maxAgeHours: jobMaxAge,
         failureRate: batch ? Number(rate.toFixed(3)) : null,
         lastBatch: batch,
         // A run that has been "running" for hours is hung (a stalled request,

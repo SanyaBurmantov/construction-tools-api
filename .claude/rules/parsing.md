@@ -191,7 +191,12 @@ the size-stripped URL, largest kept.
   per-run counters (`BatchResult`), which is what lets `getHealth()` call a job
   `ERROR` when most of a run failed — a run that fails on every URL still
   *finishes*, so staleness alone reported the classic silent parser death as
-  healthy. `ParserWatchdogCron` (:07/:37, off the parsing slots) is also what keeps the
+  healthy. **STALE is a pure rule** (`parser/job-health.ts`, 2026-12-11): a
+  price sweep has its own 20 h window — under the 2 h batch one every 4-hourly
+  sweep read STALE two hours after it ran and Telegram got an alert each
+  cycle — and a batch is not stale while its source's crawl or sweep holds
+  the lock (its clock restarts when that job finishes): the source was busy,
+  not the batch broken. `ParserWatchdogCron` (:07/:37, off the parsing slots) is also what keeps the
   catalogue fresh: `QueueRecoveryService` requeues every `DONE` row older than
   `PARSER_REFRESH_AFTER_HOURS` (24) for **all** sources, keeping `visitedAt`,
   so never-seen URLs go first and then the stalest snapshots. That is what

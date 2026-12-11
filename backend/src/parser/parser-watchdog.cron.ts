@@ -9,6 +9,7 @@ import {
 } from './parser-settings.service';
 import { QueueRecoveryService } from './queue-recovery.service';
 import { TelegramService } from '../notifications/telegram.service';
+import { jobSourceCode } from './job-health';
 
 @Injectable()
 export class ParserWatchdogCron {
@@ -74,10 +75,7 @@ export class ParserWatchdogCron {
     }
 
     for (const job of health.jobs) {
-      const code = job.key.replace(
-        /-(process|refresh|revalidate|categories)$/,
-        '',
-      );
+      const code = jobSourceCode(job.key);
       if (
         getParserSource(code) &&
         !(await this.settings.isSourceCronEnabled(code))
