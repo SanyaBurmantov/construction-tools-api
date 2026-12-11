@@ -503,5 +503,13 @@
       "hasList": false,
       "verdict": "pass"
     }
-  ]
+  ],
+  "publication": {
+    "publishedAt": "2026-12-11T15:17:54+00:00",
+    "site": "https://gost.by",
+    "verifiedPublicCards": 50,
+    "verifiedAdminCards": 50,
+    "verifiedAiMarks": 50,
+    "updatedTextFields": 200
+  }
 }
