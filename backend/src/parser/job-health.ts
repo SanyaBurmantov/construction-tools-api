@@ -95,3 +95,20 @@ export function isJobStale(
 
   return since === undefined || now - since > maxAge * 3_600_000;
 }
+
+/**
+ * Whether a weekly job's daily slot should run it: never succeeded, a week
+ * (less an hour of slack for the slot's own drift) since the last success,
+ * or the last run failed — a crawl a deploy or an OOM cut short resumes the
+ * next day instead of the next week, and nobody has to press «Обойти».
+ */
+export function isWeeklyRunDue(
+  status: { lastSuccessAt: Date | null; lastErrorAt: Date | null } | null,
+  now: number,
+) {
+  const success = status?.lastSuccessAt?.getTime();
+  if (success === undefined) return true;
+  const error = status?.lastErrorAt?.getTime();
+  if (error !== undefined && error > success) return true;
+  return now - success >= 7 * 24 * 3_600_000 - 3_600_000;
+}

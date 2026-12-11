@@ -4,7 +4,7 @@ import { DukonCron } from './dukon.cron';
 import { ThToolsCron } from './th-tools.cron';
 
 describe.each([
-  { Cron: DukonCron, code: 'dukon', refresh: '0 0 6 * * 0', waits: true },
+  { Cron: DukonCron, code: 'dukon', refresh: '0 0 6 * * *', waits: true },
   { Cron: ThToolsCron, code: 'th-tools', refresh: '0 40 6 * * *', waits: true },
 ])('$code scheduled imports', ({ Cron, code, refresh, waits }) => {
   it('uses the same guarded job runner as manual imports', async () => {
@@ -12,6 +12,7 @@ describe.each([
     const cron = new Cron(
       { isSourceCronEnabled: () => Promise.resolve(true) } as never,
       { runFromCron } as never,
+      { get: () => Promise.resolve(null) } as never,
     );
     await cron.processPendingQueue();
     await cron.refreshSitemap();
@@ -32,8 +33,28 @@ describe.each([
     const cron = new Cron(
       { isSourceCronEnabled: () => Promise.resolve(false) } as never,
       { runFromCron } as never,
+      { get: () => Promise.resolve(null) } as never,
     );
     await cron.processPendingQueue();
+    expect(runFromCron).not.toHaveBeenCalled();
+  });
+});
+
+describe('dukon weekly crawl', () => {
+  it('skips the daily slot until the crawl is due', async () => {
+    const runFromCron = jest.fn();
+    const cron = new DukonCron(
+      { isSourceCronEnabled: () => Promise.resolve(true) } as never,
+      { runFromCron } as never,
+      {
+        get: () =>
+          Promise.resolve({
+            lastSuccessAt: new Date(Date.now() - 2 * 24 * 3_600_000),
+            lastErrorAt: null,
+          }),
+      } as never,
+    );
+    await cron.refreshSitemap();
     expect(runFromCron).not.toHaveBeenCalled();
   });
 });

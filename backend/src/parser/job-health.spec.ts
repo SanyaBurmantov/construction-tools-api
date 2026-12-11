@@ -3,6 +3,7 @@ import {
   PRICE_SWEEP_MAX_AGE_HOURS,
   WEEKLY_CRAWL_MAX_AGE_HOURS,
   isJobStale,
+  isWeeklyRunDue,
   jobMaxAgeHours,
   jobSourceCode,
 } from './job-health';
@@ -92,5 +93,34 @@ describe('isJobStale', () => {
     });
     const other = job('tools-by-refresh', { isRunning: true });
     expect(isJobStale(batch, [batch, other], 2, NOW)).toBe(true);
+  });
+});
+
+describe('isWeeklyRunDue', () => {
+  const day = 24 * 3_600_000;
+  const status = (successDaysAgo: number, errorDaysAgo?: number) => ({
+    lastSuccessAt: new Date(NOW - successDaysAgo * day),
+    lastErrorAt:
+      errorDaysAgo === undefined ? null : new Date(NOW - errorDaysAgo * day),
+  });
+
+  it('runs a crawl that never ran or never succeeded', () => {
+    expect(isWeeklyRunDue(null, NOW)).toBe(true);
+    expect(
+      isWeeklyRunDue({ lastSuccessAt: null, lastErrorAt: null }, NOW),
+    ).toBe(true);
+  });
+
+  it('waits a week after a success, the daily slot drifting a little', () => {
+    expect(isWeeklyRunDue(status(2), NOW)).toBe(false);
+    expect(isWeeklyRunDue(status(6.99), NOW)).toBe(true);
+    expect(isWeeklyRunDue(status(6.5), NOW)).toBe(false);
+  });
+
+  it('resumes the next day after a run that failed or was cut short', () => {
+    // prod, 11.12: the crawl started 06:02, the deploy restarted the worker
+    // at 07:13 — last success three days before.
+    expect(isWeeklyRunDue(status(3, 0.05), NOW)).toBe(true);
+    expect(isWeeklyRunDue(status(1, 2), NOW)).toBe(false);
   });
 });

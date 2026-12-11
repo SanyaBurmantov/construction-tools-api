@@ -332,6 +332,11 @@ export class ParserRuntimeStatusService implements OnApplicationBootstrap {
     });
   }
 
+  /** One job's status row (`null` before its first run). */
+  get(key: string) {
+    return this.prisma.parserRuntimeStatus.findUnique({ where: { key } });
+  }
+
   getAll() {
     return this.prisma.parserRuntimeStatus.findMany({
       orderBy: { label: 'asc' },

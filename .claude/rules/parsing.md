@@ -140,9 +140,13 @@ stock = the buy form `form.add2basketform`; neither = unknown. Fixture
 sandbox). It holds the source lock like a batch: it takes the full parse's
 slots, it adds no parallel requests. Its first prod run is the real check —
 `liveSeen/liveOffers`, `stockChanged` — before trusting the 8 h default. Since it queues unknown listing URLs, dukon's
-catalogue crawl went **weekly** the same day (Sunday 06:00 UTC, was daily —
-2.5–7.5 h of the source's lock a day; owner: new items need not appear to
-the second); `dukon-refresh` ages STALE after 7 d + 36 h (`job-health.ts`).
+catalogue crawl went **weekly** the same day (was daily — 2.5–7.5 h of the
+source's lock a day; owner: new items need not appear to the second). The
+06:00 UTC slot still fires daily and runs the crawl only when
+`isWeeklyRunDue` (`job-health.ts`): a week since the last success, or the
+last run failed — the release that switched it cut the running crawl short,
+and a fixed Sunday would have left it broken (and ERROR) for six days.
+`dukon-refresh` ages STALE after 7 d + 36 h.
 
 Canonical, complete example to copy from: **`backend/src/parser/sites/th-tools-source.parser.ts`**
 (service) + `th-tools.parser.ts` (pure parse fn) + `th-tools.cron.ts` (cron), with
