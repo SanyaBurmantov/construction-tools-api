@@ -1,0 +1,507 @@
+{
+  "total": 50,
+  "pass": 50,
+  "fail": 0,
+  "rows": [
+    {
+      "id": "62e7190f-2b23-46ee-9585-547af66914f5",
+      "slug": "orbitalnaya-ploskoshlifovalnaya-mashinka-mirka-os343cv-75h100mm",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 89.2,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "7f2426ac-03d8-4308-b5a8-6e9570762d9d",
+      "slug": "shlifovalnaya-pnevmaticheskaya-mashinka-mirka-os343db-75h100mm",
+      "rejected": {},
+      "warn": {},
+      "uShort": 77.8,
+      "uFull": 90.2,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "460bb31c-a279-46bc-9739-b046254e6309",
+      "slug": "pnevmaticheskaya-shlifovalnaya-mashinka-mirka-os383db",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "69c66e94-dc79-4073-8881-258b42997d0a",
+      "slug": "shlifovalnaya-elektricheskaya-mashinka-mirka-ceros650cv-150mm-orbita-5-0-bez-bloka-pitaniya",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "628d7ef0-eb4f-46a0-a289-c19b7901c8f0",
+      "slug": "mashinka-shlifovalnaya-mirka-deros680cv",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "e0dabec4-b4d9-453c-9ef4-b2a6ef543e54",
+      "slug": "shlifovalnaya-mashinka-elektricheskaya-mirka-ceros-325cv-77-mm-orbita-2-5",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "0e77cc8c-f5e2-4310-a3ab-507ea0a7d4c8",
+      "slug": "shlifovalnaya-mashinka-pnevmaticheskaya-mirka-ros2-850cv-200-mm-orbita-5-0",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "45266643-a38a-4fa6-88c4-852e6db25a65",
+      "slug": "elektricheskaya-shlifovalnaya-mashinka-mirka-ceros-150nv-22v-32mm-orbita-5-0",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "82287b98-46f8-42f6-9b7d-f455ceee25fa",
+      "slug": "elektricheskaya-shlifovalnaya-mashinka-mirka-ceros-550cv-125-mm-orbita-5-0-mm",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "e4a5757e-c9e5-44b1-b337-5dfe3233c040",
+      "slug": "shlifovalnaya-elektricheskaya-mashinka-mirka-deros650cv-bez-bloka-pitaniya-150mm-orbita-5",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "d6a00213-4925-4499-9768-1a136fcb152f",
+      "slug": "orbitalnaya-shlifovalnaya-mashinka-maxxt-r7303-150-125-5-mm",
+      "rejected": {},
+      "warn": {},
+      "uShort": 77.8,
+      "uFull": 90.2,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "fdb3fd03-a9cb-47d3-b51b-0f77855dded8",
+      "slug": "pnevmoorbitalnaya-shlifovalnaya-mashinka-sumake-st-7724",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "958c2451-e50b-4b15-8e0e-df0c4619bff5",
+      "slug": "pnevmaticheskaya-shlifovalnaya-mashinka-mirka-ros325db",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "006d1af3-64ef-46af-8adc-9471d576ede0",
+      "slug": "lopata-snegovaya-avtomobilnaya-x-series-fiskars-1057393",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "ed4ee863-b8fb-4da9-83a6-2c9731fbf6c6",
+      "slug": "sistema-pyleudaleniya-milwaukee-de16-4932430835",
+      "rejected": {},
+      "warn": {},
+      "uShort": null,
+      "uFull": null,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "3c59906e-2023-41a4-b1dd-d2e6b52eb2dd",
+      "slug": "sistema-pyleudaleniya-milwaukee-m18-cdex-0-4933447450",
+      "rejected": {},
+      "warn": {},
+      "uShort": null,
+      "uFull": null,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "3b50ae3c-562b-439d-ba3f-ad1461535b25",
+      "slug": "centralizovannaya-sistema-pyleudaleniya-rupes-he403",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "09ccef82-68f1-453f-941c-3f16b47a63ad",
+      "slug": "sistema-pyleudaleniya-milwaukee-m18-fcddel-0-4933478507",
+      "rejected": {},
+      "warn": {},
+      "uShort": null,
+      "uFull": null,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "dd3d79e9-12ac-4b61-aaf4-8784c1ee7516",
+      "slug": "sistema-pyleudaleniya-milwaukee-m18-fddel32-0-4933492142",
+      "rejected": {},
+      "warn": {},
+      "uShort": null,
+      "uFull": null,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "15c039e9-8241-4668-bd03-73a83db81922",
+      "slug": "centralizovannaya-sistema-pyleudaleniya-rupes-he703",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "e0e29107-649d-45a2-84fb-c79f2fd81452",
+      "slug": "sistema-pyleudaleniya-milwaukee-m18-28-cpdex-0-4933446810",
+      "rejected": {},
+      "warn": {},
+      "uShort": null,
+      "uFull": null,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "0be59388-d11b-472b-95b8-7ccf2cbd8baf",
+      "slug": "sistema-pyleudaleniya-milwaukee-m12-ude-0x-4933471460",
+      "rejected": {},
+      "warn": {},
+      "uShort": null,
+      "uFull": null,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "612c5bad-7cdb-4af5-9a1f-9182f437b1e5",
+      "slug": "rupes-mk-6000-sistema-matic-mnogofunkcionalnaya-vytyazhnaya-sistema-pyleudaleniya",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "3f602207-193f-4664-8b18-1e816dcbcf04",
+      "slug": "pnevmaticheskaya-shlifovalnaya-mashinka-mirka-os383cv",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "4a9be929-d0ae-4d7e-910c-607bf6436cc8",
+      "slug": "pnevmaticheskaya-shlifovalnaya-mashinka-mirka-os-353-cv-s-pyleotvodom",
+      "rejected": {},
+      "warn": {},
+      "uShort": 71.4,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "0bc4697e-b051-4b9d-80b1-6849cb5b9ab6",
+      "slug": "pnevmaticheskaya-shlifovalnaya-mashinka-s-avtonomnym-pyleotvodom-mirka-os-353-db",
+      "rejected": {},
+      "warn": {},
+      "uShort": 57.9,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "9eb247b7-e8dd-43fa-be74-abfa996f0d2f",
+      "slug": "pnevmaticheskaya-shlifovalnaya-mashinka-mirka-ros150nv",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "300e84e8-24d5-4867-985f-93d6a0707f74",
+      "slug": "pnevmaticheskaya-shlifovalnaya-mashinka-mirka-ros525cv",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "fa823629-8f47-4ef6-aab1-8238d7937b17",
+      "slug": "pnevmaticheskaya-shlifovalnaya-mashinka-mirka-ros625db",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "51c96fc5-a637-4ae5-88e5-64cd5fbaba09",
+      "slug": "pnevmaticheskaya-shlifovalnaya-mashinka-mirka-ros650cv",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "8f0bd9bc-01c9-47d9-8b71-b26dcf155691",
+      "slug": "dinamometricheskii-klyuch-dragon-1-2-40-200-nm-dlya-levoi-i-pravoi-rezby-futlyar-podstavka-king-tony-p34462-1dp90",
+      "rejected": {},
+      "warn": {},
+      "uShort": null,
+      "uFull": null,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "8a212ad7-5d15-4def-80d3-d907837c0aec",
+      "slug": "dinamometricheskii-klyuch-jonnesway-t04150-1-2-dr-40-210-nm",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "d6c987bf-52e0-4f97-be58-bc956a7c6208",
+      "slug": "dinamometricheskii-klyuch-serii-light-1-2-42-210-nm-dlya-levoi-i-pravoi-rezby-futlyar-king-tony-34464-1fg",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "5cff6623-30b7-462a-b310-4070d8185a52",
+      "slug": "dinamometricheskii-klyuch-king-tony-34462-1dg-serii-exact-1-2-40-200-nm-dlya-levoi-i-pravoi-rezby-futlyar",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "99abbb0d-a170-4fcd-932e-b8db9c9c3ab4",
+      "slug": "dinamometricheskii-klyuch-serii-exact-1-2-40-320-nm-dlya-levoi-i-pravoi-rezby-futlyar-kingtony-34426-2a",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "ade20c8c-fd48-45e9-a0ae-a7b055b7de53",
+      "slug": "dinamometricheskii-klyuch-licota-aql-n4210v-1-2-40-210-nm",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "4ec719e0-1865-4663-9766-c941f7443486",
+      "slug": "licota-aqp-n40210-dinamometricheskii-klyuch-dvuhstoronnii-1-2-40-210-nm",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "61fc2bd5-77c4-443e-b272-30694dfef045",
+      "slug": "nabor-instrumentov-action-v-telezhke-king-tony-9g38-327mrv-327-predmetov",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "3f9f3cfb-b308-4839-a55c-d74384771069",
+      "slug": "nabor-instrumentov-action-v-sinei-telezhke-king-tony-9sq31-327mrv-327-predmetov",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 90.9,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "22515f44-717a-42f1-8b39-da6003dfe268",
+      "slug": "nabor-instrumentov-action-v-chernoi-telezhke-327-predmetov-king-tony-9g35-327mrv",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "84e8d95f-075a-47df-8dd5-d69e4c1cd3b3",
+      "slug": "nabor-instrumentov-board-v-chernoi-telezhke-king-tony-9g38-325mrv40-325-predmetov",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "669575a3-b82a-479d-ac3f-74b921c69ae4",
+      "slug": "nabor-instrumentov-high-voltage-v-chernoi-telezhke-king-tony-9g38-117mrve40-117-predmetov",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "b47b4975-ca15-4b62-823e-d2b5441cd63a",
+      "slug": "nabor-instrumentov-claim-v-chernoi-telezhke-king-tony-9g38-286mrv40-286-predmetov",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "ed371e81-227f-4a58-a548-6aa72766de2d",
+      "slug": "nabor-instrumentov-effort-v-chernoi-telezhke-king-tony-9g38-235mrv40-235-predmetov",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "20500797-ae65-46de-a770-dec704c2736a",
+      "slug": "nabor-instrumentov-focus-v-chernoi-telezhke-king-tony-9g38-188mrv40-188-predmetov",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "766e3785-d683-4003-85e0-d1508a9512a2",
+      "slug": "nabor-instrumentov-drive-v-chernoi-telezhke-king-tony-9g38-251mrv40-251-predmet",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "6f13b6d3-fc6e-45fd-a462-2f6fbdbf55a2",
+      "slug": "nabor-instrumentov-glory-v-chernoi-telezhke-king-tony-9g38-152mrv40-152-predmeta",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "e702d7fe-ccb5-4b7d-b5bc-cb7b5ceb44fd",
+      "slug": "nabor-instrumentov-board-v-telezhke-king-tony-9g38-325mrv-325-predmetov",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 90.9,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "f5df9b8b-6c83-4431-a982-40abb7d9912d",
+      "slug": "nabor-instrumentov-high-voltage-v-telezhke-king-tony-9g38-117mrve-117-predmetov",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    },
+    {
+      "id": "95585645-7f6d-4b4e-881b-7796b1c6fcaa",
+      "slug": "54513-polotno-dlya-mfi-hammer-flex-220-023-mf-ac-023-shlifplastina-treugolnaya-77mm-keramika",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass"
+    }
+  ]
+}
