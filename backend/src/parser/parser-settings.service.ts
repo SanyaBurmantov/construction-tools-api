@@ -107,6 +107,14 @@ export const PARSER_SOURCES = [
      * politeness delay is ~17 min per batch and fits two slots an hour.
      */
     defaultBatchLimit: 300,
+    /**
+     * Hours between price-and-stock sweeps over the listings
+     * (`dukon-price-sweep.service.ts`); 0 = off. 8, not th-tool's 4: a pass
+     * is thousands of 24-card pages behind the 3 s delay, and it holds the
+     * source's lock, so the full parse waits while it runs.
+     */
+    envPriceSweepHours: 'DUKON_PRICE_SWEEP_HOURS',
+    defaultPriceSweepHours: 8,
     hasCategoryQueue: false,
     defaultEnabled: true,
   },

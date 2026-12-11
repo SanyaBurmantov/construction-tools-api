@@ -12,6 +12,7 @@ import { B2bitParserService } from './sites/b2bit-source.parser';
 import { DukonParserService } from './sites/dukon.parser';
 import { ThToolsPriceSweepService } from './sites/th-tools-price-sweep.service';
 import { ToolsByPriceSweepService } from './sites/tools-by-price-sweep.service';
+import { DukonPriceSweepService } from './sites/dukon-price-sweep.service';
 
 /** What an admin request may pass to a job. */
 export type JobParams = {
@@ -78,6 +79,7 @@ export class ParserJobsService {
     private readonly b2bit: B2bitParserService,
     private readonly thToolsPrices: ThToolsPriceSweepService,
     private readonly toolsByPrices: ToolsByPriceSweepService,
+    private readonly dukonPrices: DukonPriceSweepService,
   ) {}
 
   /** Jobs a source has, in the order they make sense to an operator. */
@@ -198,6 +200,13 @@ export class ParserJobsService {
                 params?.limit ?? (await this.settings.getBatchLimit(code)),
                 1,
               ),
+          },
+          {
+            name: 'prices',
+            label: 'Обновить цены и наличие',
+            description:
+              'Проходит списки верхних разделов каталога dukon.by (по 24 товара на страницу) и обновляет цену и наличие у товаров в продаже. Товары, пропавшие из списков, ставит первыми в очередь на полное чтение, новые — в очередь. По расписанию — раз в N часов (настройка источника).',
+            run: () => this.dukonPrices.run(),
           },
           {
             name: 'revalidate',

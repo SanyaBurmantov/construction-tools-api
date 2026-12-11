@@ -43,7 +43,7 @@ code default*, and the admin writes the rows via `PATCH /admin/parser/cron` and
 | request delay | `parser.<code>.requestDelayMs` | `<SOURCE>_REQUEST_DELAY_MS` |
 | crawl page cap | `parser.<code>.maxPages` | `<SOURCE>_DISCOVERY_MAX_PAGES` |
 | categories per run | `cron.<code>.categoryBatchLimit` | `<SOURCE>_CATEGORY_BATCH_LIMIT` |
-| price sweep every N h (0 = off; th-tools, tools-by) | `cron.<code>.priceSweepHours` | `<SOURCE>_PRICE_SWEEP_HOURS` (default 4) |
+| price sweep every N h (0 = off; th-tools, tools-by, dukon) | `cron.<code>.priceSweepHours` | `<SOURCE>_PRICE_SWEEP_HOURS` (default 4; dukon 8) |
 | category filters | `parser.<code>.category{Include,Exclude}` | `<SOURCE>_CATEGORY_*_REGEX` |
 | proxies | table `ParserProxy` (name + url) | `PARSER_PROXY_URL` (listed last, read-only) |
 | proxy of a source | `parser.<code>.proxyId` (`''` = none) | — (default: none, direct) |
@@ -128,6 +128,18 @@ out of stock. In stock = any warehouse has it; checked against the product
 pages' JSON-LD, 37 of 37. tools.by does show prices for items out of stock.
 A section whose `loadMore` fails cannot resume (the snapshot is gone): the
 pass is then incomplete.
+**dukon.by** (2026-12-11, `sites/dukon-price-sweep.service.ts` + pure
+`dukon-listing.parse.ts`, cron :35, every 8 h): the top sections are the
+`/catalog/<one>/` links of `/catalog/` (a section's listing holds its whole
+subtree), 24 cards a page, `PAGEN_1` pages from `parseCatalogPaginationUrls`.
+A card (`li.prod-list__item[data-detail]`): price `.prod-cost-cur`; sold out
+= class `not_avaible` or a shown `.prod-exist .count_title` «Нет в
+наличии» (the card's `p.not_avaible_text` is `display: none` even then); in
+stock = the buy form `form.add2basketform`; neither = unknown. Fixture
+`dukon-listing.html` (cards pasted by the owner — dukon does not answer the
+sandbox). It holds the source lock like a batch: it takes the full parse's
+slots, it adds no parallel requests. Its first prod run is the real check —
+`liveSeen/liveOffers`, `stockChanged` — before trusting the 8 h default.
 
 Canonical, complete example to copy from: **`backend/src/parser/sites/th-tools-source.parser.ts`**
 (service) + `th-tools.parser.ts` (pure parse fn) + `th-tools.cron.ts` (cron), with
