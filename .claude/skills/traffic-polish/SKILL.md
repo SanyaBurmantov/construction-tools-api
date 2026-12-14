@@ -1,6 +1,6 @@
 ---
 name: traffic-polish
-description: Take the pages that already bring traffic on gost.by — entry pages and the products people click, search for and buy — and make them the best pages on the site: the name (it is also the <title>), the four text fields, the characteristics a buyer chooses by, the photos, then the same for every card the winner links to — «Похожие», the size line, «Подходит для» — and push them with the levers we have (listingRank, «Выбирают покупатели», the header strip, internal links, IndexNow), recording a before/after for re-measuring. Use when asked to "/traffic-polish", «посмотри страницы входа», «товары входа приведи к идеальному виду», «улучши то, по чему кликают», «подними то, что уже приносит трафик», «причеши и укрась популярные карточки», «переделай и похожие товары тоже».
+description: Improve gost.by product and category pages using entry traffic, search clicks and related products. Use for /traffic-polish, «товары из Метрики», «причеши популярные карточки» and «улучши страницы входа». Record the baseline and check results after approved publication.
 ---
 
 # /traffic-polish — polish what already ranks
@@ -8,9 +8,8 @@ description: Take the pages that already bring traffic on gost.by — entry page
 **Why this before another 1 000 new cards** (owner, 2026-12-05): «если они
 привлекли и по ним перешли, значит они в индексе и в выдаче поисковиков, и их
 можно ещё выше поднять», «товары, по которым кликают, какими интересуются,
-нужно двигать и улучшать + украшать». A page with a click already has what a
-new card has to earn — an index entry and a position. Improving it moves that
-position; the 50 000th card only hopes for one.
+нужно двигать и улучшать + украшать». A search click gives us a baseline.
+Track whether the changes improve visibility and bring relevant enquiries.
 
 **This is about categories as much as products** (owner, 2026-12-05). The
 entry pages mostly *are* categories: on 05.12 the top three were
@@ -141,35 +140,18 @@ fit goes into the report with its count, not into a silent backlog.
 
 ## 2a. Products
 
-**The name is the title.** With no `seoTitle` the product page renders
-`<name> | Gost.by` and the meta description is built from name + brand +
-price — so on a ranking card the name *is* the snippet. Fix: the kind first,
-then brand, model/article, this card's main figure; no quotes, no lowercase
-abbreviations («шмс»), no supplier's trade-offer label (`parser/product-name.ts`
-has the rule for label-only names), nothing invented — every number and Latin
-code must already be on the card. Then still write a `seoTitle`: the name
-carries the kind, the title carries the way it is searched — and a `seoTitle`
-**equal to the name is stored but counts as nothing** (the storefront drops
-it, like a category's), so it has to say something the name does not. **Never the
-slug** — it is the indexed URL, and a rename only spends the position on a
-301.
+For product copy, read [WRITING.md](../claude-edit-products/WRITING.md) and follow the
+[product workflow](../claude-edit-products/SKILL.md). Review all four fields together.
+An unlocked supplier description that repeats the name, the short text or the spec table
+needs editorial work even when the missing-field report looks clean.
 
-**The four text fields** — `/claude-edit-products`' `WRITING.md` is the brief,
-don't restate it: the description is a seller's advice (what for, how to
-choose, what it works with, mistakes and tips), never the spec table retold;
-`descriptionShort` 1–2 sentences (the storefront cuts it at ~260 characters,
-so a 1 490-character "short" is a bug, and the same text in both fields is
-the same bug twice), `seoTitle` ≤ 70 with the article, `seoDescription`
-120–160 ending «Доставка по Беларуси, оплата по безналу для организаций.».
-Check every field with that skill's `scripts/https/check.ts` (or `cep.sh
-check` when SSH is up) and write with its `scripts/https/apply.js`.
+The storefront uses our `seoTitle` or falls back to the display name and adds ` | Gost.by`.
+It uses our `seoDescription` or builds one from current product data. Keep the name and URL
+unchanged for text-only work. Use the local four-field checker before any write.
 
 **Характеристики.** Specs are the parsers' (`ProductSpecification`), there is
-no admin route to type one in — so: put the deciding figures into
-`descriptionFull`'s list, where they are visible and indexable; make the
-deciding spec a **facet** (`PATCH /admin/specifications/:id/filterable`) so
-the card lands in filtered listings; and report a card whose table is
-paperwork only — that is a parse gap, not a text gap (`parsing.md`).
+no admin route to type one in. Explain the consequence of a deciding spec in the copy.
+Report missing specs and potential facets separately. Change filters only within scope.
 
 **Украшать.** A real photo is half the card and worth +2 of `listingRank`
 (photo 2 + description 1, hourly `ListingRankService`), but product photos
@@ -177,8 +159,7 @@ come from suppliers — `POST /admin/media/upload` is for banners and category
 tiles, not product images. A photoless winner is reported, not faked; the
 realistic route is another supplier's offer for the same product
 (auto-merge brings its images, `catalog-identity.md`). What we *can* tidy:
-the description's shape (short paragraphs, one list — this is what «красиво»
-means on this storefront), the brand filled in, the category right
+the description’s readability, the brand filled in, the category right
 (`products/category-fit.ts`), the variant line so sizes switch instead of
 competing, and «Похожие» having something to show — both of which mean
 working the neighbours of step 1b, not this card alone.
@@ -230,12 +211,8 @@ section's best cards — and on 06.12 29 of the first 30 in «Торцевые �
 and 22 of 30 in «Оснастка к электроинструменту» still had no short description
 or no SEO pair. `GET /products?categorySlug=<slug>&limit=30` is the list.
 
-Such a section is usually one **family**: the cards differ only in their
-numbers (буры SDS-plus `10×100×160`, `10×150×210`…; головки `1/4"` 4–14 мм).
-Writing those by hand gives 50 nearly identical texts for a day's work —
-compose them instead from each card's own data, as
-`ai-pilot/traffic-polish-2026-12-06/compose-families.py` does, and keep the
-house style of the siblings that already have a text.
+For a family of close sizes, reuse verified facts and naming conventions. Compare the
+resulting descriptions side by side using WRITING.md before publishing.
 
 - **Every number of the written text must be in the card's data** (name,
   specs, article, its supplier text) — the same rule `ai/ai-validate.ts`
@@ -247,8 +224,8 @@ house style of the siblings that already have a text.
   Sets get their own shape: the count in the right case («19 предметов»), the
   size range lifted verbatim from the name, the drive — and no claim about one
   size.
-- A card of the family whose text was already written (an earlier run) keeps
-  it: fill only the empty fields and the SEO pair.
+- Preserve good prior edits and field locks. Report weak locked fields separately.
+  Count partial edits separately from cards completed across all four fields.
 
 ## 3. «Двигать» — the levers we actually have
 
@@ -313,12 +290,17 @@ after-measurement is worth something. Re-measure in 2–3 weeks with
 URL) and `gost.sh signals` (entry visits per page), comparing the same
 stretch of the month. Note the re-measure date in `ToDo.md`.
 
+Separate direct product traffic from category traffic, recommendations and Search Console
+impressions. If the short Metrika lists do not cover the requested count, report the gap and
+agree on the fallback before publishing. Measure search visibility and clicks for the same
+URLs over equal periods. Where available, compare enquiries by SKU from phone and email with
+sales. A contact click signals intent only. Cart and checkout figures miss offline purchases.
+
 ## Don't
 
 - Don't touch the slug, the price, the status or the category of a page that
   brings traffic without a separate reason — the position is the asset.
-- Don't stuff keywords: once in the title, once in the description, once or
-  twice in the text (`/random-card-normalize` «Ad keywords»).
+- Use the buyer's terms naturally. Avoid repetition quotas.
 - Don't widen the run into the whole catalogue — that is
   `/claude-edit-products`; this skill is the top of the traffic list, plus
   what those pages link to.

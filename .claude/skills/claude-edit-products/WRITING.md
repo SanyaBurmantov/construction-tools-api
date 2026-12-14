@@ -1,34 +1,73 @@
-# How Claude writes a product card (the writer's brief)
+# Product copy for gost.by
 
-Copy this file into the run's `$W/RULES.md`, add the run's own goal (ad keywords, Google queries…)
-and give it to the writer. **Do not copy `PRODUCT_BASE_RULES` / the `TEMPLATE_DEFS` guides from
-`backend/src/ai/ai-templates.ts` into the brief**: they are DeepSeek's regulation, written for a model
-that cannot be trusted with knowledge. The owner, 2026-12-10, after 1 000 cards written under them:
-«продублировал характеристики и базы написал, это ж не описания а так… чисто для галочки»,
-«эти брифы и регламенты для дипсика, но не для тебя», «правила которые применяются к другим ИИ к
-тебе не относятся».
+Use this brief for the four product fields. Add the selection goal and any page-specific search
+queries to the writer's copy. Keep DeepSeek's separate templates out of this brief.
 
-## The description is a seller's advice
+## Start with the buying decision
 
-The reader is a company's purchaser, a car-service mechanic, a site foreman, sometimes a private
-buyer. The «Характеристики» table sits right under the description — **never retell it**, and never
-turn the name into a list («— Диаметр: 47,6 мм / — Высота: 4 мм» for «Фреза 47.6х4х8»). Say what
-the table cannot:
+A buyer may check availability and call or email a manager straight away. Read the name, SKU,
+specs, original text and the closest alternative together. Identify the job, the deciding
+difference and a costly mistake the buyer could avoid. Use the strongest of these in the first
+screen. The storefront already shows price, stock and a copyable SKU.
 
-- **what the thing is and what job it does**, the way a seller at the counter would put it;
-- **how to choose / how this one differs** from the neighbouring sizes and similar kinds (3 teeth vs
-  2, impact bit vs plain, SDS-plus vs SDS-max, P60 vs P120, bottle jack vs trolley jack) and who
-  this one is for;
-- **what it mounts on, what it works with, what to buy with it**: the arbor, chuck, adapter,
-  bearing, a compressor of enough output, the repair kit;
-- **typical mistakes and practical tips**: how not to burn, strip or mix it up; for a spare part, what
-  it does in the machine, how to tell the old one is worn, what to check before ordering.
+- For a tool, distinguish the exact kit from a bare tool. A missing battery in a partial list
+  does not prove it is sold separately. A voltage match alone cannot establish compatibility.
+- For consumables, explain which dimension fits the tool and which affects the work. For a set,
+  identify what is shared or supplied in multiples. For a replacement part, say what marking or
+  mounting dimension to check before ordering.
+- Use the actual query for this URL when it matches the item. A query is evidence of vocabulary
+  only. A category visit says nothing about which individual model the visitor wanted.
 
-Examples that worked (run 2026-12-10): a glow-plug puller — why a snapped plug means drilling and
-often pulling the head, warm the engine, penetrating oil, back off half a turn when it binds; a
-generator — its 7 000 W is three-phase only, the 230 V sockets give 2 300 W together; a caliper
-rewind socket — it does not work on an electronic parking brake (that one is retracted from the
-diagnostic tool).
+## Four fields, four jobs
+
+Write natural Russian. Keep model suffixes, units and pack sizes exact. Use plain text.
+
+- **seoTitle** (15–70 characters). Lead with the kind, brand and exact model or article the buyer
+  searches for. Put the distinguishing size, fit or kit early enough to survive truncation.
+  Keep it consistent with the H1. Avoid copying it, repeating codes, «купить» and «| Gost.by»
+  (added by the storefront).
+- **seoDescription** (120–160). Make the opening stand alone. Identify this item and add a useful
+  detail missing from the title, such as which accessory fits or what the box contains. Use
+  figures only when they help the choice. Keep «Доставка по Беларуси, оплата по безналу для
+  организаций.» when it fits. If that crowds out a deciding fact, use «Оплата по безналу для
+  организаций.» Leave stock, price and contact details to the storefront.
+- **descriptionShort** (80–260, usually 120–250). In one or two sentences, connect the job to a
+  consequence of this model's design. Lead with the part that matters on a phone. Skip generic
+  openings like «пригодится для работы в мастерской».
+- **descriptionFull**. Use 2–4 short paragraphs separated by a blank line, up to three sentences
+  each. Expand the decision with a concrete example, a comparison or a check the buyer can make
+  before calling. A «— » list helps when it clarifies a kit. Avoid repeating the intro, turning
+  the spec table into sentences or padding with an unrelated tutorial.
+
+These lengths are shop conventions. Search engines may choose a passage from the page for a
+specific query. Make each paragraph understandable on its own. See
+[Google on snippets](https://developers.google.com/search/docs/appearance/snippet?hl=ru) and
+[Yandex on titles](https://yandex.ru/support/webmaster/ru/search-results/title).
+
+## Example · WORTEX 1329852
+
+**seoTitle** — Набор WORTEX XLT 1329852, перфоратор и болгарка с одной АКБ
+
+**seoDescription** — В комплект WORTEX 1329852 входят перфоратор CRH 1824-2, болгарка CAG 1812-1 E, общая батарея 18 В на 4 А·ч и зарядка. Оплата по безналу для организаций.
+
+**descriptionShort** — Болгаркой из набора WORTEX можно нарезать профиль, а перфоратором — подготовить отверстия под крепёж в бетоне. На два инструмента в кейсе один аккумулятор.
+
+**descriptionFull**
+
+Если вы ставите направляющие в одиночку, сначала нарежьте профиль по разметке. Затем переставьте батарею с болгарки на перфоратор. Для бригады, где один монтажник режет профиль, пока второй бурит стену, понадобится ещё один совместимый аккумулятор XLT.
+
+Для резки металлического профиля подберите круг по металлу диаметром до 125 мм. Бур выбирайте по размеру отверстия под крепёж. В бетоне этот перфоратор рассчитан на отверстия до 26 мм.
+
+## Editorial review
+
+- Read the title and meta description together, then the short and full text. Each next field
+  should answer a further question. Remove filler, sales clichés and forced query repetitions.
+- Compare close models side by side. If swapping the codes leaves both descriptions equally
+  convincing, look for a real difference. When only colour or pack size differs, identify it
+  plainly and keep shared facts consistent. Never invent different uses for identical items.
+- Verify every claim in context. A matching number in the source might be the package weight,
+  the cutting depth at another angle, or a feature of a different model. Flag conflicts for
+  catalogue review. Skip an item if its identity or a decisive compatibility claim is unresolved.
 
 ## Truth
 
@@ -50,25 +89,7 @@ diagnostic tool).
 - Уценка: name the defect plainly, in the title too — it is what makes two cards of one article
   different.
 
-## Form
-
-- `descriptionShort` (≈120–250 chars, the storefront cuts at ~260): what it is and why this one is
-  worth it — one or two sentences someone wants to finish. Not a row of figures.
-- `descriptionFull`: 2–4 short paragraphs separated by a blank line (`\n\n`), ≤ 3 sentences each,
-  plain text with `white-space: pre-line`. A «— » list only when it helps the choice and the table
-  does not show it (what is in a kit). A simple item gets 2 paragraphs; a thin spare part — what it
-  does, signs of wear, what to check.
-- Live and concrete, no office prose and no ad clichés (предназначен, обеспечивает, позволяет,
-  высокое качество, идеально подходит, благодаря, является, данный…); vary the openings between
-  cards and between sentences.
-- `seoTitle` (≤ 70): kind of item + brand + article/model exactly as in the data + the main figure,
-  in the buyer's words — people search by article («licota 30133», «fiskars premium 1058937»).
-  Not a copy of the name (that is already the H1), no «купить», no «| Gost.by». Unique across
-  everything written.
-- `seoDescription` (120–160): what it is + two concrete figures + what makes someone click (the kit,
-  the size, what it fits), ending exactly «Доставка по Беларуси, оплата по безналу для организаций.»
-
-## Checks (`scripts/https/check.ts`, or `cep.sh check` on the box)
+## Checks with `scripts/https/check.ts`
 
 Hard: markup, «поставщик»/«уточняйте», talk about the data, ad clichés, lengths, duplicates,
 uniqueness < 50% against the supplier text (never 4+ content words in a row from it), and the site
