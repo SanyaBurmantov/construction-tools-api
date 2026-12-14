@@ -1,0 +1,46 @@
+{
+  "total": 3,
+  "pass": 3,
+  "fail": 0,
+  "rows": [
+    {
+      "id": "8d61f8f9-c882-4531-aa1a-3d44efee4f28",
+      "slug": "nabor-instrumentov-1200pr-1-4-6gr-5-13mm-sharnirno-gubcevyi-otvertki-bity-rashodnik-ruletka-uroven-nozhovka",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass",
+      "writtenAt": "2026-12-14T13:15:39.210Z",
+      "verifiedAt": "2026-12-14T13:15:40.828Z",
+      "htmlChecked": true
+    },
+    {
+      "id": "54092356-cffc-4cfa-bbc7-20b2d2ab377a",
+      "slug": "golovka-36mm-6gr-1-2",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 100,
+      "hasList": false,
+      "verdict": "pass",
+      "writtenAt": "2026-12-14T13:15:46.196Z",
+      "verifiedAt": "2026-12-14T13:15:48.989Z",
+      "htmlChecked": true
+    },
+    {
+      "id": "ea6c9cab-9ccc-4140-be10-4ebefeebbec1",
+      "slug": "otvertka-precizionnaya-phillips-1-75-mm-king-tony-14311103",
+      "rejected": {},
+      "warn": {},
+      "uShort": 100,
+      "uFull": 92.6,
+      "hasList": false,
+      "verdict": "pass",
+      "writtenAt": "2026-12-14T13:15:46.973Z",
+      "verifiedAt": "2026-12-14T13:15:49.674Z",
+      "htmlChecked": true
+    }
+  ]
+}
