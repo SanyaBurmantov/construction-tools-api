@@ -32,6 +32,13 @@ export type CategoryPage = {
    */
   isVisible: boolean;
   productCount: number;
+  /**
+   * Another listable category carries the same name («Дрели» ×5, «Разное»
+   * ×7 in Dec 2026). The storefront then adds the parent to the page title,
+   * or Google sees several pages titled «Дрели купить в Беларуси» and picks
+   * one at random (SEO audit, 14.12).
+   */
+  nameShared: boolean;
   ancestors: Array<{ id: string; name: string; slug: string }>;
   children: Array<{
     id: string;

@@ -1,7 +1,7 @@
 // node --experimental-strip-types --test server/utils/*.test.ts (npm test)
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { writtenCategorySeo, SEO_TITLE_MIN, SEO_DESCRIPTION_MIN } from '../../app/utils/category-seo.ts'
+import { categoryTitleName, writtenCategorySeo, SEO_TITLE_MIN, SEO_DESCRIPTION_MIN } from '../../app/utils/category-seo.ts'
 
 test('the parsers\' placeholder is not a written text', () => {
   // upsertLevel seeds both fields with the name.
@@ -29,4 +29,11 @@ test('the description keeps its own minimum', () => {
   assert.equal(writtenCategorySeo(short, 'Буры', SEO_DESCRIPTION_MIN), null)
   const written = 'Буры SDS-plus по бетону и камню: длины и диаметры под перфораторы.'
   assert.equal(writtenCategorySeo(written, 'Буры', SEO_DESCRIPTION_MIN), written)
+})
+
+test('a shared name gets its parent, a unique one stays', () => {
+  assert.equal(categoryTitleName('Дрели', 'Электроинструмент', true), 'Дрели (Электроинструмент)')
+  assert.equal(categoryTitleName('Подъёмники для СТО б/у', 'Б/У оборудование для автосервиса', false), 'Подъёмники для СТО б/у')
+  // A root has no parent to tell it apart by.
+  assert.equal(categoryTitleName('Металлообработка', undefined, true), 'Металлообработка')
 })

@@ -1,7 +1,7 @@
 // node --experimental-strip-types --test server/utils/*.test.ts (npm test)
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { jsonLdDescription, priceValidUntil } from '../../app/utils/product-jsonld.ts'
+import { jsonLdDescription, offerItemCondition, priceValidUntil } from '../../app/utils/product-jsonld.ts'
 
 const NOW = Date.parse('2026-11-12T12:00:00Z')
 
@@ -43,4 +43,22 @@ test('without a sentence end it is cut at a word, with «…»', () => {
   const out = jsonLdDescription(text, 100)
   assert.ok(out.length <= 100)
   assert.ok(out.endsWith('слово…'), out)
+})
+
+const USED = 'https://schema.org/UsedCondition'
+const NEW = 'https://schema.org/NewCondition'
+
+test('used goods are marked by their name or their section', () => {
+  assert.equal(offerItemCondition(['Б/у четырехстоечный подъемник ATIS A440A (PEAK 409A)']), USED)
+  assert.equal(offerItemCondition(['б/у Триммер Wortex TE 4015 S уцененный (5671900417)']), USED)
+  assert.equal(offerItemCondition(['Подъемник ATIS', 'Подъёмники для СТО б/у']), USED)
+  assert.equal(offerItemCondition(['Стенд', 'Б/У оборудование для автосервиса']), USED)
+  assert.equal(offerItemCondition(['Стенд', 'Шиномонтажное оборудование Б / У']), USED)
+})
+
+test('everything else is new', () => {
+  assert.equal(offerItemCondition(['Ключ рожковый 10x12', 'Ключи рожковые', null, undefined]), NEW)
+  // «б/у» only as a whole word.
+  assert.equal(offerItemCondition(['Набор аб/уз']), NEW)
+  assert.equal(offerItemCondition([]), NEW)
 })

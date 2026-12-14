@@ -394,6 +394,8 @@ export interface CategoryPage {
   /** false for an admin-hidden branch: its URL works, but it is not indexed */
   isVisible?: boolean
   productCount: number
+  /** Another category on the storefront has the same name: the title adds the parent. */
+  nameShared?: boolean
   ancestors: Array<{ id: string, name: string, slug: string }>
   children: Array<{
     id: string

@@ -3,7 +3,7 @@ import type { CatalogProduct } from '~/composables/useProductActions'
 import type { BreadcrumbItem, ProductDetail, ProductRecommendations } from '~/types/api'
 import { company } from '~/data/company'
 import { copyText } from '~/utils/clipboard'
-import { jsonLdDescription, priceValidUntil } from '~/utils/product-jsonld'
+import { jsonLdDescription, offerItemCondition, priceValidUntil } from '~/utils/product-jsonld'
 
 /** «Арт. … ⧉» beside the brand: one click puts the article on the clipboard. */
 const skuToast = useAppToast()
@@ -301,7 +301,11 @@ useHead(() => {
         p.stockStatus === 'out_of_stock'
           ? 'https://schema.org/BackOrder'
           : 'https://schema.org/InStock',
-      itemCondition: 'https://schema.org/NewCondition',
+      itemCondition: offerItemCondition([
+        p.name,
+        p.category?.name,
+        ...(p.categoryAncestors ?? []).map((ancestor) => ancestor.name),
+      ]),
       url: canonicalUrl.value,
       seller: { '@type': 'Organization', name: 'Gost.by' },
       ...(validUntil ? { priceValidUntil: validUntil } : {}),
