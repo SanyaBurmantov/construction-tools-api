@@ -6,7 +6,11 @@ import {
   type CategoryFit,
   type FitCandidate,
 } from '../../products/category-fit';
-import { accessoryRouteFor } from '../../products/accessory-routes';
+import {
+  accessoryRouteFor,
+  METAL_DRILL_SOURCES,
+  metalDrillRouteFor,
+} from '../../products/accessory-routes';
 import {
   MACHINE_ROUTE_SOURCES,
   machineRouteFor,
@@ -94,11 +98,17 @@ export class ProductCategoryFitService {
       }
     }
 
-    // Plain drills that came into «Шуруповерты» with a merged supplier
-    // section go to the drill sections (`products/machine-routes.ts`).
-    const drill = machineRouteFor(productName);
-    if (drill && (await this.isMachineRouteSource(categoryId))) {
-      const target = await this.categoryByPathKey(drill);
+    // Sections gathered from several suppliers, sorted by a written list
+    // where they came mixed: plain drills leave «Шуруповерты»
+    // (`products/machine-routes.ts`), what is not a metal drill leaves the
+    // metal-drill sections (`metalDrillRouteFor`).
+    const routes: Array<[string | null, string[]]> = [
+      [machineRouteFor(productName), MACHINE_ROUTE_SOURCES],
+      [metalDrillRouteFor(productName), METAL_DRILL_SOURCES],
+    ];
+    for (const [route, sources] of routes) {
+      if (!route || !(await this.isOneOf(categoryId, sources))) continue;
+      const target = await this.categoryByPathKey(route);
       if (target && target.id !== categoryId) {
         return { fits: false, moveTo: target };
       }
@@ -118,11 +128,11 @@ export class ProductCategoryFitService {
   }
 
   /**
-   * Whether the category is one the machine routes sort — compared by id, so
-   * a source reached through an alias or an older key still counts.
+   * Whether the category is one of the written keys — compared by id, so a
+   * source reached through an alias or an older key still counts.
    */
-  private async isMachineRouteSource(categoryId: string): Promise<boolean> {
-    for (const key of MACHINE_ROUTE_SOURCES) {
+  private async isOneOf(categoryId: string, keys: string[]): Promise<boolean> {
+    for (const key of keys) {
       if ((await this.categoryByPathKey(key))?.id === categoryId) return true;
     }
     return false;

@@ -2,6 +2,9 @@ import {
   ACCESSORY_ROUTE_SOURCES,
   ACCESSORY_ROUTE_TARGETS,
   accessoryRouteFor,
+  METAL_DRILL_SOURCES,
+  METAL_DRILL_TARGETS,
+  metalDrillRouteFor,
 } from './accessory-routes';
 import { TAXONOMY_MERGES } from '../parser/categories/taxonomy-merges';
 
@@ -196,5 +199,75 @@ describe('accessoryRouteFor', () => {
     expect(ACCESSORY_ROUTE_SOURCES).toEqual(
       expect.arrayContaining([HEAP, ACCESSORIES]),
     );
+  });
+});
+
+// Real names of the three metal-drill sections, 2026-12-14.
+describe('metalDrillRouteFor', () => {
+  const DRILLING = `${O}/sverlenie`;
+  it.each([
+    [
+      'Сверло ступенчатоеhss4241( 5-65мм)в блистере',
+      `${DRILLING}/sverla-po-metallu/sverla-stupenchatye`,
+    ],
+    [
+      'Набор ступенчатых сверл GARWIN INDUSTRIAL 102550-4-12*4-30 (4-12, 4-20, 4-30 мм, HSS, TiN)',
+      `${DRILLING}/sverla-po-metallu/sverla-stupenchatye`,
+    ],
+    [
+      'Сверло по металлу ступенчатое 9,0-36,0мм, 110мм, 62 HRC KRANZ',
+      `${DRILLING}/sverla-po-metallu/sverla-stupenchatye`,
+    ],
+    [
+      'Бур по бетону SDS-Plus Runtec 2 Cutter 10x140x210, RT-RD2X10210',
+      `${DRILLING}/sverla-po-betonu-dlya-perforatorov-sds-plus`,
+    ],
+    [
+      'Сверло по бетону Runtec RT-DC8, HRC45 8 x 120 мм HEX 1/4"',
+      `${DRILLING}/sverla-po-betonu-kamnyu-cilindricheskii-hvostovik`,
+    ],
+    [
+      'Набор сверл по бетону Milwaukee 4932493881, Premium 4 / 5 / 6 / 8 / 10 / 12 мм',
+      `${DRILLING}/sverla-po-betonu-kamnyu-cilindricheskii-hvostovik`,
+    ],
+    [
+      'Сверло Форстнера чашечное RUNTEC TCT 35x70 мм, Z2+2, S10 мм, RH, RT-DTF3570',
+      `${DRILLING}/sverla-po-derevu`,
+    ],
+    [
+      'Развертка ручная цилиндрическая GARWIN INDUSTRIAL 130520-9*H7 (9 мм, 9ХС, H7)',
+      'ruchnoi-instrument/metalloobrabotka/razvertki',
+    ],
+    [
+      'Набор экстракторов и сверл KING TONY 11310SQ, 10 предметов',
+      'ruchnoi-instrument/metalloobrabotka/ekstraktory',
+    ],
+  ])('%s → %s', (name, expected) => {
+    expect(metalDrillRouteFor(name)).toBe(expected);
+    expect([...ACCESSORY_ROUTE_TARGETS, ...METAL_DRILL_TARGETS]).toContain(
+      expected,
+    );
+  });
+
+  it.each([
+    'TDB103K5 Сверло спиральное по металлу HSS Co в ПВХ упаковке, d10.3 мм',
+    'Сверло спиральное по металлу HSS, d2.5 мм',
+    'Сверло корончатое по металлу GARWIN 102805-12-35',
+    'Сверло для точечной сварки 6 мм, длина 66 мм NORDBERG DS0666',
+    'Набор сверл 1,0-13,0 х 0,5 мм 25 пр. HSS-G Spiralbohrer (Metall) GARWIN INDUSTRIAL GM-BS25',
+    'GARWIN INDUSTRIAL 79441 Пластина к перовому сверлу 80 мм по металлу 2000-1256',
+    'Сверло для извлечения сломанных болтов 6 мм',
+  ])('keeps the metal drill «%s»', (name) => {
+    expect(metalDrillRouteFor(name)).toBeNull();
+  });
+
+  it('sorts the sections the merge list gathers into «Сверла по металлу»', () => {
+    const into = `${O}/sverlenie/sverla-po-metallu`;
+    const gathered = TAXONOMY_MERGES.filter((m) => m.into === into).map(
+      (m) => m.from,
+    );
+    for (const source of METAL_DRILL_SOURCES.slice(1)) {
+      expect([into, ...gathered]).toContain(source);
+    }
   });
 });
