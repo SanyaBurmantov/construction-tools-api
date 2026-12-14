@@ -34,10 +34,14 @@ Write natural Russian. Keep model suffixes, units and pack sizes exact. Use plai
 - **descriptionShort** (80–260, usually 120–250). In one or two sentences, connect the job to a
   consequence of this model's design. Lead with the part that matters on a phone. Skip generic
   openings like «пригодится для работы в мастерской».
-- **descriptionFull**. Use 2–4 short paragraphs separated by a blank line, up to three sentences
-  each. Expand the decision with a concrete example, a comparison or a check the buyer can make
-  before calling. A «— » list helps when it clarifies a kit. Avoid repeating the intro, turning
-  the spec table into sentences or padding with an unrelated tutorial.
+- **descriptionFull**. Aim for 800–1,100 characters in 3–4 readable paragraphs with blank lines
+  between them. Even a single socket can merit detail on drive size, depth and clearance.
+  Keep the useful advice and add product information. Connect construction, materials, actual
+  kit contents, important dimensions or operating modes to a purchase decision. Explain which
+  part fits where, how to tell close versions apart or what limits the intended use.
+  A short «— » list can clarify a large kit. Avoid repeating the intro or reciting the table.
+  If the evidence runs out, keep the copy shorter and flag what needs verification. Never fill
+  space with assumptions, generic praise or an unrelated tutorial.
 
 These lengths are shop conventions. Search engines may choose a passage from the page for a
 specific query. Make each paragraph understandable on its own. See
@@ -54,12 +58,18 @@ specific query. Make each paragraph understandable on its own. See
 
 **descriptionFull**
 
-Если вы ставите направляющие в одиночку, сначала нарежьте профиль по разметке. Затем переставьте батарею с болгарки на перфоратор. Для бригады, где один монтажник режет профиль, пока второй бурит стену, понадобится ещё один совместимый аккумулятор XLT.
+В кейсе WORTEX XLT 1329852 собраны перфоратор CRH 1824-2 с энергией удара 2,6 Дж и болгарка CAG 1812-1 E. Такой комплект пригодится монтажнику на объекте, где ещё нет розеток, а уже нужно закрепить металлические направляющие на бетонной стене.
 
-Для резки металлического профиля подберите круг по металлу диаметром до 125 мм. Бур выбирайте по размеру отверстия под крепёж. В бетоне этот перфоратор рассчитан на отверстия до 26 мм.
+Оба инструмента работают от одного комплектного аккумулятора CBL 1840-1 на 18 В ёмкостью 4 А·ч. В набор входит зарядное устройство FC 1515-2. При работе в одиночку достаточно переставить батарею с болгарки на перфоратор после раскроя профиля. Для одновременной работы двух монтажников понадобится ещё один совместимый аккумулятор XLT.
+
+Для болгарки подходят круги диаметром до 125 мм с посадочным отверстием 22,2 мм. Чтобы после раскроя убрать заусенцы с торцов, к отрезным кругам подберите отдельный зачистной круг. У машины три ступени регулировки оборотов.
+
+У перфоратора есть режимы сверления, сверления с ударом и долбления. В бетоне он рассчитан на отверстия до 26 мм. Если направляющая неплотно прилегает к стене из-за наплыва раствора, его можно снять плоским зубилом в режиме долбления.
 
 ## Editorial review
 
+- Report full-description lengths for small trials. For short drafts, ask which verified
+  product fact would help the buyer next before adding more advice.
 - Read the title and meta description together, then the short and full text. Each next field
   should answer a further question. Remove filler, sales clichés and forced query repetitions.
 - Compare close models side by side. If swapping the codes leaves both descriptions equally
