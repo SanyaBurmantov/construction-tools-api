@@ -1,342 +1,237 @@
 ---
 name: traffic-polish
-description: Take the pages that already bring traffic on gost.by — entry pages and the products people click, search for and buy — and make them the best pages on the site: the name (it is also the <title>), the four text fields, the characteristics a buyer chooses by, the photos, then the same for every card the winner links to — «Похожие», the size line, «Подходит для» — and push them with the levers we have (listingRank, «Выбирают покупатели», the header strip, internal links, IndexNow), recording a before/after for re-measuring. Use when asked to "/traffic-polish", «посмотри страницы входа», «товары входа приведи к идеальному виду», «улучши то, по чему кликают», «подними то, что уже приносит трафик», «причеши и укрась популярные карточки», «переделай и похожие товары тоже».
+description: Rewrite the texts of the gost.by pages that already bring traffic — the products and categories people enter on (Яндекс.Метрика, our counter), search for and click, then the cards those pages link to («Похожие», the size line, «Подходит для») — so that each is useful to the buyer who reads it and clear to a search engine. Writes descriptionShort, descriptionFull, seoTitle and seoDescription from the card's own data (name, brand, specs, old text, photo, category path), filled in from the manufacturer where the supplier gave too little, records a before/after and re-measures. Use for /traffic-polish, «товары из Метрики», «посмотри страницы входа», «причеши популярные карточки», «подними то, что уже приносит трафик», «переделай и похожие товары тоже».
 ---
 
-# /traffic-polish — polish what already ranks
+# /traffic-polish — rewrite what already ranks
 
-**Why this before another 1 000 new cards** (owner, 2026-12-05): «если они
-привлекли и по ним перешли, значит они в индексе и в выдаче поисковиков, и их
-можно ещё выше поднять», «товары, по которым кликают, какими интересуются,
-нужно двигать и улучшать + украшать». A page with a click already has what a
-new card has to earn — an index entry and a position. Improving it moves that
-position; the 50 000th card only hopes for one.
+**The point** (owner, 2026-12-05 and 2026-12-14): a page with a click is already
+in the index and in the results — «их можно ещё выше поднять». Its text is
+rewritten, by Claude or another AI, from what we know about the item — the
+photo, the brand, the specs, the old description, where it sits in the
+catalogue, what it is used for — so that it is **the most useful page for the
+person who reads it, and a clear one for the search engine**. Nothing more
+elaborate than that: pick the cards, give the writer each card's data, check,
+publish, measure.
 
-**This is about categories as much as products** (owner, 2026-12-05). The
-entry pages mostly *are* categories: on 05.12 the top three were
-«Оснастка к электроинструменту» (71 visits), «Нержавеющий крепеж» (66) and
-«Пневматическое и гидравлическое оборудование» (24), while the best product
-page had 9 — a category page ranks for the whole query family and sends the
-visitor on to the cards. So every run covers both, with its own checklist
-each (below), and a category is often the better place to spend an hour:
-one text, one title, and the whole department behind it.
+Arguments (all optional): `N` — cards to write (default **30**), `DAYS` —
+the signal window (default 30). Steps 1–4 are read-only; step 5 writes to
+prod and needs the owner's «да» for this run (memory `deploy-rules`).
 
-Arguments (all optional): `N` (default **30**), `DAYS` (default 30), scope
-`products` | `categories` | `all` (default all). Steps 1–3 are read-only;
-step 4 writes to prod and needs the owner's «да» for that run.
+Scripts: `SK=.claude/skills/traffic-polish/scripts` (`gost.sh`, the admin API
+over HTTPS with `GOST_ADMIN_LOGIN` / `GOST_ADMIN_PASS` from the user's
+settings env — never the repo, never a command line) and
+`H=.claude/skills/claude-edit-products/scripts/https` (export, check, apply —
+the same tools every product rewrite uses). `W` = the session scratchpad.
 
-## 1. Who gets the work (read-only)
-
-```sh
-SK=.claude/skills/traffic-polish/scripts   # W = the session scratchpad
-$SK/gost.sh signals            # both counters, the search journal, «Популярное»
-$SK/gost.sh cards ${N:-30} > $W/cards.json   # ranked pages + the state of each card
-```
-
-`gost.sh` goes over **HTTPS to the admin API** with an account's session, not
-SSH: the box bans our address often enough that `/claude-edit-products`'
-`prod.sh` cannot be relied on, and every signal here is an admin endpoint.
-Credentials from the user's own settings env — `GOST_ADMIN_LOGIN` /
-`GOST_ADMIN_PASS`, never the repo, never a command line. One permission rule
-covers the run: `Bash(.claude/skills/traffic-polish/scripts/gost.sh *)`.
-
-Four signals, and what each is worth (see `analytics.md`):
-
-- **Страницы входа, Яндекс.Метрика** (`admin/traffic/metrika`) — the page
-  that ranked. Read **with robots** (the people filter hides URL rows) and
-  **consent-gated**, so its numbers are 2–3× under ours.
-- **Страницы входа, наш счётчик** (`admin/traffic/report`) — everyone, 30
-  days; the fuller list, no referrer.
-- **Журнал поиска** (`admin/search/report?days=N`) — what they type and which
-  card they pick; `zero` is the page we do not have. 05.12: 230 searches, 65%
-  with a click, «тележк инстру», «замок врезной», «шпатель», «wd 40», and
-  bare articles («4932471309», «rt-iw2900») — people search by code.
-- **«Популярное»** (`storefront/popular-products`) — the shop's own interest
-  weights: orders ×5, cart ×3, search clicks ×2, visitors ×1.
-
-`cards` merges them (entry visits ×2, views ×1, +1 for a popular product),
-drops the service pages (`/cart`, `/login`, `/checkout`, info pages…) and
-reads every survivor's card: name, `descriptionShort`/`Full` lengths,
-`seoTitle`/`seoDescription`, specs (total and **buyerSpecs** — minus
-штрихкод/бренд/вес/код/производитель…), photos, `listingRank`,
-`lockedFields`/`aiLockedFields`, price, stock. ~9 s for 12 pages.
-
-**What the first run found (05.12), i.e. what to expect**: the top three
-entry pages are categories and all have our text; **every** top product had
-`seoTitle` and `seoDescription` empty, so its `<title>` is the bare name;
-«Манометр … 9пр.» (5th by views, 67) had an **empty** `descriptionShort` and
-3 specs of which **0** mean anything to a buyer; «"третья рука" для шмс
-4639,5ID NORDBERG 46H» (7th) is the whole naming problem in one line; WD-40
-and «Шуруп-шпилька» had the supplier text **copied into both** description
-fields (1 490 and 698 characters twice over); and `lockedFields` was `[]`
-everywhere — a re-parse may still rewrite all of it.
-
-## 1b. The winner's neighbours — they are part of the page (read-only)
-
-**A polished card is also a set of links, and the visitor follows them**
-(owner, 2026-12-06): «надо еще переделывать все товары, с которыми он связан
-тоже — похожие товары, подходят для и другие размерные сетки». The blocks of
-a product page are other cards: the **size line in the buy box**
-(`variants`), «**Похожие**» under it (up to 12), «**Подходит для**» /
-«**Аксессуары**» (`fits` / `accessories`), «Расходники», packs, and
-«Не забудьте к заказу» in the cart. A winner polished alone sends its
-visitor straight into raw supplier cards — the second click is where the
-traffic is lost, and a half-written size line is visible **on the winner
-itself**, since the switcher prints its siblings' names.
+## 1. Pick the cards (read-only)
 
 ```sh
-$SK/gost.sh neighbours <slug> [<slug>…] > $W/neighbours.json
+$SK/gost.sh signals ${DAYS:-30}  > $W/signals.json     # Метрика + our counter + search journal + «Популярное»
+$SK/gost.sh cards 30 ${DAYS:-30} > $W/ranked.json      # entry pages ranked, products and categories
+$SK/gost.sh neighbours <winner-slug>… > $W/neighbours.json
+GSC_MEMORY=<gsc-service-account memory file> node $H/gsc-pages.mjs 28 $W/gsc.json   # Google queries per URL
 ```
 
-One call per winner lists every card it points at, by block, with what each
-is still missing (`descriptionShort`, `descriptionFull`, `seoTitle` — a title
-equal to the name counts as missing —, `seoDescription`, фото), its stock,
-`buyerSpecs`, `listingRank` and locks, most-to-gain first. On 06.12 one
-«Головка 11мм, 1/2"» pointed at **16** cards: 15 «похожих» and one size
-sibling, every one of them without a short description and without a SEO
-pair.
+The signals, and what each is worth (`analytics.md`): **Метрика** entry
+pages — the page that ranked, read with robots and consent-gated, so 2–3×
+under ours; **our counter** — everyone, no referrer; the **search journal** —
+what people type (often a bare article: «4932471309») and which card they
+pick; **«Популярное»** — orders ×5, cart ×3, search clicks ×2, visits ×1.
+`cards` merges them and drops the service pages.
 
-**Order of work inside one winner's neighbourhood:**
+Fill the run's `N` cards in this order, and write each one's reason:
 
-1. **`variants` — the size line first.** It is printed on the winner's own
-   page, and the whole family is one text template away
-   (`ai-pilot/traffic-polish-2026-12-06/compose-families.py`): same shape,
-   this card's own numbers. **Keep the names of a family identical in shape**
-   — the family is brand + the name with sizes masked, with the per-size
-   article taken out (`relations/variants.ts`, `withoutArticle`), so renaming
-   one sibling out of that pattern drops it out of the switcher. Rename all
-   of a family or none of it.
-2. **`similar`** — the row under the card; the same kind of item, so the same
-   text template usually fits.
-3. **`fits` / `accessories` / `compatibleTools`** — these cross brands and
-   suppliers, so they pull in a *different* query family (a disc for the
-   grinder that ranks, a bag for the vacuum). Write them to be found by
-   their own query, not the winner's.
-4. **`consumables`, `packs`** — last, and only if the row is short of work.
+1. **Winners** — the products of `ranked.json`.
+2. **Their neighbours** — the cards a winner's page links to: the size line
+   in the buy box first (it prints the siblings' names on the winner itself),
+   then «Похожие», then «Подходит для» / «Аксессуары»; at most 12 per winner,
+   in stock and most fields missing first.
+3. **The first screen of the entry categories** — `GET
+   /products?categorySlug=<slug>&limit=30` is in the default order
+   (`listingRank`), i.e. what a visitor from that category sees first; Google
+   impressions (`gsc.json`) break the ties.
 
-**How the blocks notice.** They are precomputed in the worker, not per
-request: `ProductSimilar` is redone when the product's **text** changes (or
-after 3 days, or on a `SIMILAR_RULE_VERSION` bump), and compatibility rows
-carry md5 signatures of their inputs, with each tick re-reading the products
-whose `contentUpdatedAt` moved plus their linked accessories (200 products /
-30 s, a full pass ≈ 3.6 h). So a write **feeds back into the rows** — but
-within minutes to hours, not instantly: check the page again later, not on
-the next request (`recommendations.md`).
-
-**Two things not to break.** A «Подходит для» link is built from the
-*supplier's* claim, read from the owning `SourceProduct` — our rewrite cannot
-erase it, and must not contradict it either: never write «подходит для …» for
-a tool the card's own data does not name. And an **empty «Похожие» is not
-always a bug**: relevance beats a full row (owner, 2026-11-04), so report it
-instead of inventing neighbours — a kind with no siblings in the catalogue
-is a sourcing finding, not a text one.
-
-**Budget.** Neighbours multiply fast (12 similar × 30 winners), and this
-skill is the top of the traffic list, not the catalogue: take the
-neighbourhood of the winners that actually rank — in stock, most fields
-missing first — and cap it per winner (the first run used 12). What does not
-fit goes into the report with its count, not into a silent backlog.
-
-## 2. What «идеальный вид» means
-
-## 2a. Products
-
-**The name is the title.** With no `seoTitle` the product page renders
-`<name> | Gost.by` and the meta description is built from name + brand +
-price — so on a ranking card the name *is* the snippet. Fix: the kind first,
-then brand, model/article, this card's main figure; no quotes, no lowercase
-abbreviations («шмс»), no supplier's trade-offer label (`parser/product-name.ts`
-has the rule for label-only names), nothing invented — every number and Latin
-code must already be on the card. Then still write a `seoTitle`: the name
-carries the kind, the title carries the way it is searched — and a `seoTitle`
-**equal to the name is stored but counts as nothing** (the storefront drops
-it, like a category's), so it has to say something the name does not. **Never the
-slug** — it is the indexed URL, and a rename only spends the position on a
-301.
-
-**The four text fields** — `/claude-edit-products`' `WRITING.md` is the brief,
-don't restate it: the description is a seller's advice (what for, how to
-choose, what it works with, mistakes and tips), never the spec table retold;
-`descriptionShort` 1–2 sentences (the storefront cuts it at ~260 characters,
-so a 1 490-character "short" is a bug, and the same text in both fields is
-the same bug twice), `seoTitle` ≤ 70 with the article, `seoDescription`
-120–160 ending «Доставка по Беларуси, оплата по безналу для организаций.».
-Check every field with that skill's `scripts/https/check.ts` (or `cep.sh
-check` when SSH is up) and write with its `scripts/https/apply.js`.
-
-**Характеристики.** Specs are the parsers' (`ProductSpecification`), there is
-no admin route to type one in — so: put the deciding figures into
-`descriptionFull`'s list, where they are visible and indexable; make the
-deciding spec a **facet** (`PATCH /admin/specifications/:id/filterable`) so
-the card lands in filtered listings; and report a card whose table is
-paperwork only — that is a parse gap, not a text gap (`parsing.md`).
-
-**Украшать.** A real photo is half the card and worth +2 of `listingRank`
-(photo 2 + description 1, hourly `ListingRankService`), but product photos
-come from suppliers — `POST /admin/media/upload` is for banners and category
-tiles, not product images. A photoless winner is reported, not faked; the
-realistic route is another supplier's offer for the same product
-(auto-merge brings its images, `catalog-identity.md`). What we *can* tidy:
-the description's shape (short paragraphs, one list — this is what «красиво»
-means on this storefront), the brand filled in, the category right
-(`products/category-fit.ts`), the variant line so sizes switch instead of
-competing, and «Похожие» having something to show — both of which mean
-working the neighbours of step 1b, not this card alone.
-
-## 2b. Categories — the same work, other fields
-
-A category page is written through `PATCH /admin/categories/:id`
-(`name`, `description`, `seoTitle`, `seoDescription`; the same PATCH locks
-what it changes). What «идеально» means there:
-
-- **`description`** — the one text the page has, rendered as **plain text**
-  split into paragraphs: the first paragraph is the intro under the heading
-  (clamped at ~180 characters, so put the answer there), the whole of it goes
-  under the grid on page 1 only. No HTML, no links — a mention of a subtype
-  or a brand is what does the work. Name what is inside the department (the
-  kinds, the sizes, the standards, the brands), who buys it and what to check
-  when choosing; 500–900 characters in 2–4 paragraphs is what the 600 texts
-  of 04.12 settled on.
-- **`seoDescription`** — 120–160 characters, ending «Доставка по Беларуси,
-  оплата по безналу для организаций.» A value **equal to the name counts as
-  empty** (the parsers seed it with the name) and the page template is used
-  instead.
-- **`seoTitle`** — the template already says «<Название> купить в Беларуси —
-  цены | Gost.by», which beats a bare name; write one only when it says more
-  (a standard, a size range, the main brands) — `utils/category-seo.ts`
-  decides what counts as written, for the title and the description alike.
-- **`name`** — the searched wording wins over the supplier's
-  («Головки торцовые» → «Торцевые головки»); a rename does not move the URL,
-  but check `taxonomy-merges.ts` first: if the department exists twice, the
-  answer is a merge, not two good texts competing.
-- **The page itself**: nothing with a count of 0 may be listed (two layers
-  already enforce it — if you see one, that is a bug, not a text task); the
-  subcategory names should be ones a buyer recognises; the tile artwork is
-  the department's typical product, so a photoless leader makes the tile look
-  broken.
-- **Facets** (`PATCH /admin/specifications/:id/filterable`) belong to the
-  category, not the card: the deciding spec of *this* department turned on
-  gives a filtered listing for every size and standard.
-- **«Двигать» a category**: the header strip and the home tiles
-  (`PUT /admin/storefront` `headerCategories`, `Category.isFeatured`), which
-  is the strongest internal link on the site, and the order is the product
-  count — so a merge that puts the whole range on one page raises it twice.
-
-## 2c. The first screen of a category that brings traffic
-
-After the entry pages themselves, the next layer is **the cards a visitor sees
-on them**: the default order is `listingRank`, so the first screen is the
-section's best cards — and on 06.12 29 of the first 30 in «Торцевые головки»
-and 22 of 30 in «Оснастка к электроинструменту» still had no short description
-or no SEO pair. `GET /products?categorySlug=<slug>&limit=30` is the list.
-
-Such a section is usually one **family**: the cards differ only in their
-numbers (буры SDS-plus `10×100×160`, `10×150×210`…; головки `1/4"` 4–14 мм).
-Writing those by hand gives 50 nearly identical texts for a day's work —
-compose them instead from each card's own data, as
-`ai-pilot/traffic-polish-2026-12-06/compose-families.py` does, and keep the
-house style of the siblings that already have a text.
-
-- **Every number of the written text must be in the card's data** (name,
-  specs, article, its supplier text) — the same rule `ai/ai-validate.ts`
-  applies to a model's answer. Check it with a script over the whole batch,
-  not by eye: on 06.12 it caught «артикул F-4061» where the card said `F-4063`,
-  and a «четыре режущие кромки» that only the series name «QUADRO X» implied.
-- **A «набор» is not the item.** A single-item template turns «Набор 6 гр.,
-  коротких ударных головок 10-32 мм, 19 пр.» into «Головка торцевая 32 мм».
-  Sets get their own shape: the count in the right case («19 предметов»), the
-  size range lifted verbatim from the name, the drive — and no claim about one
-  size.
-- A card of the family whose text was already written (an earlier run) keeps
-  it: fill only the empty fields and the SEO pair.
-
-## 3. «Двигать» — the levers we actually have
-
-- **`listingRank`** is not settable: it follows photo + description, so the
-  text pass is the push. An explicit sort ignores it.
-- **Hand-picked blocks** (`PUT /admin/storefront`,
-  `{headerCategories:[{categoryId,…}], popularProducts:[id]}`): the header
-  strip on every page and «Выбирают покупатели» on the home page — the
-  strongest internal links we control. Put the winners there; empty = automatic.
-- **Internal links**: name the winner product in its category's description,
-  and the category in a `/spravochnik` article (`articles.md`).
-- **IndexNow + sitemap `lastmod`** fire by themselves on an admin text write
-  (`contentUpdatedAt`) — nothing to press.
-- **Facets** (above) put the card on filtered listings, which are pages too.
-
-## 4. Write (owner's «да» for this run)
+Metrika's list is short — 15 rows on 14.12, seven of them products already
+written. **If 1–2 do not fill `N`, say so and how 3 filled it** before
+publishing; don't silently swap the signal.
 
 ```sh
-$SK/gost.sh patch admin/products/<id>   $W/patch-<id>.json   # name/texts/SEO
-$SK/gost.sh patch admin/categories/<id> $W/patch-cat.json    # name/description/SEO
+# $W/list.txt — one card per line: «slug<TAB>why», in the order above
+#   kompressometr-…	Метрика: 9 входов
+#   golovka-11-…	соседи golovka-12-…: размерная сетка
+node $H/export.js list $W/list.txt $W/gsc.json $W/cards.json    # or «-» for no GSC file
 ```
-Send **only the fields that change**: an admin PATCH locks every
-parser-owned field it changes (`lockedFields`) — that is what keeps the work
-from being re-parsed away — and a field sent unchanged is not locked. One
-card first, look at `https://gost.by/product/<slug>`, then the rest.
-**Then mark the text as written by an AI** — «изменено ИИ», one call for the
-whole run, over the same HTTPS path (since 06.12.2026):
+
+`cards.json` is the writer's input and the **rollback**. Each card has
+`name`, `brand`, `sku`, `categoryTrail` («Оснастка › Буры › SDS-plus»),
+`specs` (paperwork removed), the live texts (`supplierShort`,
+`supplierDescription`, `oldSeoTitle`, `oldSeoDescription`), up to three
+`photos`, `locked` / `aiFields`, `stock`, `why` and, if Google shows it,
+`google.queries`. Unlike the other export modes `list` keeps cards that were
+already written: this skill reviews them too.
+
+**Category pages** from `ranked.json` are their own work (section 3).
+
+## 2. Write (read-only until step 5)
+
+**The brief is [WRITING.md](../claude-edit-products/WRITING.md)** — what a
+useful card is, where the facts come from, the four fields and their limits.
+The run adds only this:
+
+- **From what.** The card's own data above. The photo: download one into `$W`
+  and look when the name and specs leave the form unclear (shank, drive, what
+  lies in the case) — it shows the form, not the contents of the set. The
+  category path says what the buyer is choosing between.
+- **Where the supplier gave too little, the manufacturer fills it in**
+  (owner, 2026-12-14): a card without the specs this kind is chosen by
+  (drive, working length, power, material, standard), an unclear set, an
+  unclear compatibility — find the exact article in the manufacturer's
+  catalogue, manual or spec sheet (WRITING.md §1–2) and use what it confirms.
+  Record each such fact in `$W/manufacturer.json` — `[{id, url, checkedAt,
+  specs: {name: value}, kit?, note?}]`. The text carries these facts now; the
+  spec **table** cannot — there is no admin route for specs and a re-parse
+  rewrites them (`parser/product-identity.service.ts`) — so the file is what a
+  later import into the table starts from. A card where nothing official was
+  found is written from its own data, and the report says so.
+- **For which query.** `google.queries` of this URL first, then the search
+  journal's queries that led to it, then the way the kind is searched (name,
+  article, size, task). The first paragraph answers the main query.
+- **Rewrite or keep, field by field.** A weak field is rewritten even when
+  filled: supplier text repeating the name or the spec table, the same text in
+  both descriptions, a title equal to the name. A good field is **kept**:
+  copy its exported value unchanged — the checker skips it and `apply.js` does
+  not send it. A field an admin wrote (`locked` and not in `aiFields`) is kept
+  unless it is plainly wrong; say why in the report if not.
+- **Size families.** Siblings differ by their numbers, so each gets a text from
+  its own data — what this size is for, how it differs from the next — not
+  one text with the article swapped (WRITING.md §5). Write the family in the
+  same run; a sibling that cannot be written honestly is skipped and listed —
+  a gap is better than an invented text.
+- **A «набор» is not the item.** Count in the right case («19 предметов»), the
+  size range verbatim from the name, the drive, no claim about one size.
+- **«Подходит для»** is built from the supplier's claim and our text cannot
+  erase it: never write «подходит для …» a tool the card's own data does not
+  name.
+- **The name** is not part of the write. A broken one (quotes, «шмс», a
+  supplier's offer label instead of the item) goes into the report; renaming
+  it is a separate `gost.sh patch` on the owner's word — never the slug, and a
+  size family is renamed whole or not at all (`products/relations/variants.ts`
+  groups by brand + the name with sizes and article masked).
+
+Output: `$W/texts.json` — `[{id, descriptionShort, descriptionFull, seoTitle,
+seoDescription}]`, all four fields per card. Up to ~30 cards Claude writes
+itself; more — one writer subagent in parts of 20 (`/claude-edit-products`:
+one writer, not a swarm); another AI (`delegate.mjs`) only on the owner's
+word, with `WRITING.md` and `cards.json` as its whole brief.
+
+## 3. Category pages
+
+Written through `PATCH /admin/categories/:id` (`name`, `description`,
+`seoTitle`, `seoDescription`; the PATCH locks what it changes):
+
+- **`description`** — plain text in paragraphs: the first is the intro under
+  the heading (clamped at ~180 characters, so the answer goes there), the
+  whole goes under the grid on page 1. No HTML, no links. Name what is inside
+  (kinds, sizes, standards, brands), who buys it, what to check when choosing;
+  500–900 characters in 2–4 paragraphs.
+- **`seoDescription`** — 120–160 characters ending «Доставка по Беларуси,
+  оплата по безналу для организаций.» A value equal to the name counts as
+  empty (`utils/category-seo.ts`).
+- **`seoTitle`** — the template «<Название> купить в Беларуси — цены | Gost.by»
+  already beats a bare name; write one only when it says more (a standard, a
+  size range, the main brands).
+- **`name`** — the searched wording wins («Головки торцовые» → «Торцевые
+  головки»); the URL does not move. Check `parser/categories/taxonomy-merges.ts`
+  first: a department that exists twice wants a merge, not two texts.
+- Nothing with a count of 0 may be listed — if you see one, it is a bug, not a
+  text task.
+
+## 4. Check (read-only)
 
 ```sh
-echo '{"ids":["<id>","<id>"],"fields":["seoTitle","seoDescription"]}' > $W/mark.json
-$SK/gost.sh post admin/products/ai-fields $W/mark.json
+(cd backend && TS_NODE_COMPILER_OPTIONS='{"module":"commonjs","moduleResolution":"node"}' \
+  npx ts-node --transpile-only ../$H/check.ts $W/cards.json $W/texts.json --brief)
 ```
 
-Name only the fields you wrote — marking the supplier's own text as ours would
-take it out of every AI task — and group the ids by the fields they got. An
-empty field is skipped, the text itself is not touched (`remove: true` unmarks).
-Without the mark the card counts as «без ИИ»: the plans' «Карточек с
-ИИ-текстами» misses it and the assistant's autopilot treats it as free for
-DeepSeek to rewrite. **One gap of the HTTPS path is left, say it in the
-report**: a **queued AI task** ignores `lockedFields`, so check `/admin/ai`
-has none pending for these ids, or dequeue them (`cep.sh dequeue`) when SSH
-is back.
+Manufacturer facts are numbers the card's data lacks, so the checker would
+flag them: check against `$W/check-cards.json` — a copy of `cards.json` with
+the `manufacturer.json` specs merged into `specs` — and keep `cards.json`
+untouched for `apply.js` and the rollback.
 
-**Before writing, look for two cards that got the same text.** Group the
-written `seoTitle` / `seoDescription` / descriptions by value: an exact
-duplicate means the template dropped what distinguishes the cards, and two of
-our own pages then compete for one query — the opposite of the point. In the
-06.12 run three «Шуруп-глухарь 8х80 DIN 571» differed only by pack (zip-lock,
-5 kg, 50 in carton) and two «ВС 455 НС 11х530» only by colour, and both got
-identical titles. The line's own distinguishing fact — pack, colour, length,
-grit — belongs in the title, not only in the body. Worth measuring at the same
-time: shingles of the new text against the card's old one (the site's own
-threshold for an AI task is 50% new).
+Every fail fixed, every warning read: a number or code of **this** card that
+its data lacks is removed; correct general knowledge stays (on 06.12 it caught
+«F-4061» where the card said `F-4063`). Then by eye: two siblings side by
+side — would a buyer tell them apart in the search results? — and identical
+titles inside the batch (three «Шуруп-глухарь 8х80 DIN 571» differing only by
+pack all got one title on 06.12: the pack belongs in the title).
 
-## 5. Record and re-measure
+## 5. Publish (owner's «да» for this run)
 
-Keep `$W/cards.json` (the before, with the signal figures) and the patch
-bodies in `ai-pilot/traffic-polish-<date>/` and commit them: this is the one
-experiment on the site where the page already had a position, so the
-after-measurement is worth something. Re-measure in 2–3 weeks with
-`/seo-measure` (Search Console: clicks, impressions, average position per
-URL) and `gost.sh signals` (entry visits per page), comparing the same
-stretch of the month. Note the re-measure date in `ToDo.md`.
+1. **AI queue.** Check every page of `GET admin/ai/tasks` (`$SK/gost.sh get
+   'admin/ai/tasks?entity=PRODUCT&page=1'`): a queued task ignores `lockedFields` and would
+   overwrite the new text. Resolve it for these ids first.
+2. **One card**: `node $H/apply.js $W/cards.json $W/texts.json --only=1`, open
+   `https://gost.by/product/<slug>` (title, meta description, both texts).
+3. **The rest**: `node $H/apply.js $W/cards.json $W/texts.json`. It sends only
+   the changed fields (the PATCH locks them against the re-parse), skips a card
+   written since the export, and flags the written fields «изменено ИИ».
+4. **Categories**: `$SK/gost.sh patch admin/categories/<id> $W/cat-<id>.json`
+   with only the fields that change.
+5. Compare a few with `https://gost.by/api/products/<slug>`; allow for the page
+   cache. IndexNow and the sitemap's `lastmod` fire by themselves.
+
+**Rollback**: `node $H/apply.js $W/cards.json $W/rollback.json --rollback`
+(the format is in `/claude-edit-products` step 7).
+
+## 6. Push — the levers we have
+
+- **`listingRank`** is not settable: photo 2 + description 1 (hourly), so the
+  text pass is the push. A photoless winner is reported, not faked — product
+  photos come from suppliers; the route is another supplier's offer for the
+  same product (`catalog-identity.md`).
+- **Hand-picked blocks** (`PUT /admin/storefront`, `headerCategories`,
+  `popularProducts`): the header strip and «Выбирают покупатели» — the
+  strongest internal links we control. Put the winners there.
+- **Internal links**: the winner named in its category's description, the
+  category in a `/spravochnik` article (`articles.md`).
+- **Facets** (`PATCH /admin/specifications/:id/filterable`): the deciding spec
+  of the department puts its cards on filtered listings. Only within the run's
+  categories.
+- The recommendation blocks are precomputed in the worker and re-read a
+  product when its text changes: look at «Похожие» again in hours, not on the
+  next request (`recommendations.md`). An empty «Похожие» is reported, not
+  filled — relevance beats a full row.
+
+## 7. Record and re-measure
+
+Into `ai-pilot/traffic-polish-<date>/`, committed: `signals.json`,
+`ranked.json`, `neighbours.json`, `list.txt`, `cards.json` (the before),
+`final.json` (what was written), `rollback.json`, `manufacturer.json`, the
+category patches and a
+`README.md` with the report. A re-measure date 2–3 weeks out in `ToDo.md`.
+
+Re-measure with `/seo-measure` (Search Console: impressions, clicks, CTR,
+position for the same URLs over equal periods) and `gost.sh signals` (entry
+visits per page). Keep product pages, category pages and neighbours apart;
+with a few impressions per URL compare the group, not single pages. A contact
+click is intent only; cart and checkout miss the offline buyers.
 
 ## Don't
 
-- Don't touch the slug, the price, the status or the category of a page that
-  brings traffic without a separate reason — the position is the asset.
-- Don't stuff keywords: once in the title, once in the description, once or
-  twice in the text (`/random-card-normalize` «Ad keywords»).
-- Don't widen the run into the whole catalogue — that is
-  `/claude-edit-products`; this skill is the top of the traffic list, plus
-  what those pages link to.
-- Don't leave a size family half written, and don't rename one card of a
-  family: both show up on the winner's own page as a broken switcher.
-- Don't write anything a card's own data does not say, and never «поставщик»,
-  «уточняйте», a made-up country or stock.
+- Don't touch the slug, price, status or category of a page that brings
+  traffic — the position is the asset.
+- Don't widen the run into the catalogue — that is `/claude-edit-products`.
+- Don't write what the card's data or the manufacturer's document does not
+  say, and never «поставщик», «уточняйте», a made-up country, stock or kit.
+- Don't count keyword repeats — write the way the buyer searches, naturally.
 
 ## Report
 
-Per page: the signal (entries / views / popular), what was wrong, what was
-written, what was left for a parse or an admin (no photo, paperwork-only
-specs, a supplier rename). Then: how many cards got all four fields, the
-uniqueness/detector medians if the checks ran, the blocks and facets changed,
+Per card: why it was picked, what was weak, which fields were written and
+which kept, what the manufacturer added (with the link) or that nothing
+official was found, what was left (no photo, a broken name, an unclear set).
+Then: cards with all four fields written vs partly, how many were filled in
+from the manufacturer, the neighbourhoods done and left (by block — the
+leftover is the next run's queue), the categories written, the levers used,
 three URLs to look at, and the re-measure date.
-
-**And the neighbourhood** (step 1b): how many linked cards each winner had
-and how many were done, split by block (размерная сетка / похожие / подходит
-для), which families are now complete and which are still half-written, the
-winners whose «Похожие» row is empty for a reason, and how many neighbours
-were left over — the number is the next run's queue.

@@ -24,8 +24,8 @@ lands on «нет в наличии» is lost anyway.
    `content/ads/advertised-categories.txt`'s branches) — the ad clicks land there. **On 2026-12-10
    their free in-stock cards ran out** (≈ 400 written 09–10.12; «Нержавеющий крепеж» was done
    earlier); new ones appear only as suppliers add products — check with a small export first.
-2. **Shown in Google, not clicked** (`gsc`) — the cheapest SEO there is: the page already has an
-   index entry and a position, and the title and snippet decide the click. `gsc-pages.mjs 28
+2. **Shown in Google, not clicked** (`gsc`) — review the query and the landing page together.
+   A few impressions without clicks are weak evidence. `gsc-pages.mjs 28
    $W/gsc.json` (Search Console, product pages and page × query rows; `GSC_MEMORY` = the
    gsc-service-account memory file), then `export.js gsc N $W/gsc.json $W/cards.json` — average
    position ≤ 20, ≥ 2 impressions and no click, most impressions first. On 10.12: 2 373 such pages
@@ -48,26 +48,15 @@ node $H/export.js gsc 500 $W/gsc.json $W/cards.json                 # 1 read-onl
 node $H/apply.js $W/cards.json $W/texts.json                         # 5 writes + «изменено ИИ», batches of ~100
 ```
 
-Check `GET admin/ai/tasks` before the write: a queued DeepSeek task ignores `aiLockedFields`
-(all 25 were cancelled on 2026-12-10).
+Follow the product workflow for validation, queue checks and verification before and after the write.
 
 ## The goal per selection (goes into the brief)
 
-**Advertised** — name the item the way the ad queries do (`content/ads/semantics-*.md`, grep the
-card's kind and brand): in the first phrase of descriptionShort, at the start of seoTitle, in
-seoDescription — «Круг отрезной по металлу 125 мм», «Бур SDS-plus по бетону», «Болт DIN 933 A2
-М6х16». The buyer's synonym once when true of this card («болгарка» for УШМ, «шарошка» for
-борфреза, «нержавейка»). Query details («по металлу», «на липучке», «A2/A4», a diameter) only when
-the card's data says so. Never from the queries: «купить», «цена», «рб», «оптом», «прайс»,
-«официальный», «импортёр», «поставщик».
-
-**Google, not clicked** — the title and the snippet are the job. seoTitle: kind + brand +
-article/model exactly as in the data + main figure — people search by article («licota 30133»,
-«fiskars premium 1058937», «ka7011»); a query that matches the data — its wording once; a query
-that names something the data does not (another car make, a phone number, «а это?») is ignored.
-seoDescription: what it is, two figures, what makes the click (kit, size, what it fits).
-
-**Core** — the item named as buyers search for it: kind + brand + model + main figure.
+Use [WRITING.md](../claude-edit-products/WRITING.md) for all four fields. For advertised
+categories, look up the product type and brand in `content/ads/semantics-*.md`. For Google,
+use this URL’s queries. Choose natural wording that matches the actual item. Ignore unrelated
+models, phone numbers and unsupported claims. Use synonyms such as «болгарка» for УШМ when
+they make the choice clearer. For the core catalogue use the product’s own terminology.
 
 ## Report
 

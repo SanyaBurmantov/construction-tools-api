@@ -2,7 +2,9 @@
 //   node apply.js CARDS.json TEXTS.json [--only=N] [--rollback]
 // A card whose live description is no longer the exported supplier text (written since the export)
 // is skipped, not overwritten. --rollback: TEXTS = rollback.json, no guard, the AI flag is removed.
-// Only the fields that differ are sent: the PATCH locks exactly those (lockedFields).
+// Only the fields that differ are sent: the PATCH locks exactly those (lockedFields). A field equal to
+// its exported value is «kept» (check.ts) and not sent — the export cuts a description at 3 000 characters,
+// so sending it back would cut the live one.
 const fs = require('fs');
 const { api, sleep } = require('./lib');
 const [CARDS, TEXTS] = process.argv.slice(2);
@@ -22,8 +24,13 @@ const norm = (s) => (s ?? '').trim();
           norm(live.descriptionFull).slice(0, 2900) !== norm(c.supplierDescription).slice(0, 2900))) {
         console.log('skip (changed since export)', c.slug); skipped++; continue;
       }
+      const exported = { descriptionShort: c.supplierShort, descriptionFull: c.supplierDescription, seoTitle: c.oldSeoTitle, seoDescription: c.oldSeoDescription };
       const body = {};
-      for (const f of FIELDS) if (typeof t[f] === 'string' && t[f] !== live[f]) body[f] = t[f];
+      for (const f of FIELDS) {
+        if (typeof t[f] !== 'string' || t[f] === live[f]) continue;
+        if (!rollback && norm(t[f]) === norm(exported[f])) continue;
+        body[f] = t[f];
+      }
       if (!Object.keys(body).length) continue;
       await api('PATCH', `admin/products/${t.id}`, body);
       (done[Object.keys(body).sort().join(',')] ||= []).push(t.id);

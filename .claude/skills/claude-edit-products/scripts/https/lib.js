@@ -55,7 +55,11 @@ function cardOf(a, pub, extra = {}) {
     root: chain[0], categoryPath: a.category?.pathKey ?? chain.join('/'), sku: a.sku,
     supplierShort: a.descriptionShort, supplierDescription: (a.descriptionFull || '').slice(0, 3000) || null,
     oldSeoTitle: a.seoTitle, oldSeoDescription: a.seoDescription,
-    specs: Object.keys(specs).length ? specs : null, ...extra,
+    specs: Object.keys(specs).length ? specs : null,
+    // The writer's other two sources: what the item looks like and where the buyer finds it.
+    categoryTrail: (pub.categoryAncestors || []).map((c) => c.name).concat(pub.category?.name || []).join(' › '),
+    photos: (pub.images || []).slice(0, 3).map((i) => i.url),
+    locked: a.lockedFields || [], aiFields: a.aiLockedFields || [], stock: pub.stockStatus, ...extra,
   };
 }
 /** Free for a rewrite: published, in stock (unless any), descriptions not written by us or an admin, SEO not set by an admin. */
