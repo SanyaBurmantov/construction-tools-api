@@ -295,6 +295,21 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   `mergeParallelSections` resolves each rule after the previous ones ran, and
   the accessory routes resolve their targets the same way.
 
+- **One screwdriver department** (2026-12-14, owner: «делай»). ~400
+  screwdrivers sat in eight sections; the page Google showed for
+  «шуруповерт» (`elektroinstrument-shurupoverty`) held 24, at position 48–62.
+  `taxonomy-merges.ts` merges the twin under «Общестроительный инструмент /
+  Дрели» and two mixed supplier sections («Электрические
+  дрели-шуруповерты», «Шуруповерты, электроотвертки») into it, and moves the
+  kinds under it (`asChild`: corded drill-drivers, cordless, impact, collated,
+  «Винтоверты») with their URLs. The mixed sections brought 10 plain drills,
+  which `products/machine-routes.ts` sends on to «Дрели» / «Дрели ударные» by
+  name (`ProductCategoryFitService`, rule v3) — a cordless «Дрель … 60 Нм» is
+  a drill-driver and stays. Not merged: pneumatic screwdrivers, spare parts,
+  bits, the BULL/WORTEX one-battery lines (their 38 drill-drivers wait for a
+  check). Analysis: `seo/obedinenie-razdelov-2026-12-14.md` (drills and
+  compressors there too; compressors are already one section — no merge).
+
 - **A category named after a supplier's article number is not a category**
   (2026-12-06). «Аксессуары / Брелоки» had 14 children, 12 of them named
   `F0282`, `№838`, `L209`, `№081` … — KING's internal article groups, 90

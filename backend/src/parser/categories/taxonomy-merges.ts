@@ -1319,6 +1319,66 @@ export const TAXONOMY_MERGES: TaxonomyMerge[] = [
     why: '27 перфораторов к 127',
   },
 
+  // Screwdrivers, 2026-12-14 (owner: «делай»). ~400 screwdrivers sat in
+  // eight sections; the page Google showed for «шуруповерт» held 24 of them,
+  // at position 48–62 (Search Console 14.11–11.12). «Электроинструмент /
+  // Шуруповерты» becomes the one department: the exact name and a clean URL.
+  // The twins and the two mixed sections are merged in (their plain drills
+  // are sent on by `products/machine-routes.ts`), the kinds move under it as
+  // subsections and keep their URLs. Pneumatic screwdrivers, spare parts,
+  // bits and the cordless platform lines are left where they are.
+  {
+    from: 'elektroinstrument/obshchestroitelnyi-instrument/dreli/shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '10 шуруповёртов MAKITA — тот же раздел под «Дрелями»',
+  },
+  {
+    from: 'elektroinstrument/elektricheskie-dreli-shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '100 товаров: 85 дрелей-шуруповёртов и шуруповёртов, 10 дрелей уходят в «Дрели» по названию',
+  },
+  {
+    from: 'elektroinstrument/shurupoverty-elektrootvertki',
+    into: 'elektroinstrument/shurupoverty',
+    why: '60 товаров: 58 дрелей-шуруповёртов и шуруповёртов, 2 электроотвёртки',
+  },
+  {
+    from: 'elektroinstrument/obshchestroitelnyi-instrument/dreli/dreli-shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '12 сетевых дрелей-шуруповёртов — подразделом «Шуруповертов»',
+    asChild: true,
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornaya-tehnika/akkumulyatornye-dreli-shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '95 аккумуляторных дрелей-шуруповёртов — подразделом',
+    asChild: true,
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornaya-tehnika/akkumulyatornye-shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '39 аккумуляторных шуруповёртов — подразделом',
+    asChild: true,
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornaya-tehnika/akkumulyatornye-udarnye-dreli-shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '33 ударные дрели-шуруповёрта — подразделом',
+    asChild: true,
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornaya-tehnika/akkumulyatornye-lentochnye-shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: 'ленточный шуруповёрт — подразделом (адрес с показами)',
+    asChild: true,
+  },
+  {
+    from: 'elektroinstrument/vintoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '59 винтовёртов — подразделом, под запрос «импакт»',
+    asChild: true,
+  },
+
   // Left over from folding «Измерительные приборы и инструменты» into
   // «Измерительный инструмент» the same night: the same kinds named twice.
   {

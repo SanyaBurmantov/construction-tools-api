@@ -29,8 +29,9 @@ import { headNoun, namesDifferentKinds } from '../offers/item-kind';
  * number in its cursor, so it walks every product once under the new rule.
  *
  * v2 (2026-12-09): the accessory routes (`accessory-routes.ts`) run first.
+ * v3 (2026-12-14): plain drills leave «Шуруповерты» (`machine-routes.ts`).
  */
-export const CATEGORY_FIT_RULE_VERSION = 2;
+export const CATEGORY_FIT_RULE_VERSION = 3;
 
 /**
  * Category names that say where a thing is used, not what it is: a title
