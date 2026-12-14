@@ -29,9 +29,10 @@ step is read-only. Within a run the owner does not want a card-by-card review (2
 - **Useful**: it answers what the table under it cannot — what for, how to choose, with what, how
   not to get it wrong. A description that is the name split into lines is a fail even when every
   check passes (owner, 2026-12-10).
-- **Verified** — follow [WRITING.md](WRITING.md) for each SKU. Search the web for the
-  manufacturer's exact variant, compare its documented contents with the shop's offer
-  and record the evidence or gaps. Never infer a full kit from a partial list.
+- **Verified** — every fact of the model comes from its card (name, brand, specs, old text, photo,
+  category path) or, where [WRITING.md](WRITING.md) §1 asks for it (set contents, compatibility,
+  exact variant, thin or contradictory data), from the manufacturer's document for the exact
+  article, with the evidence or the gap recorded. Never infer a full kit from a partial list.
 - **Unique**: shingles of 4 content words by stems against the supplier text — under 50% is refused;
   Claude's texts reach a median of 100%. Supplier texts sit on dozens of shops (21vek, shop.by,
   toolspro.by… 93–100% copies).
@@ -44,8 +45,9 @@ step is read-only. Within a run the owner does not want a card-by-card review (2
   key or `PROD_SSH_PASS` from the user's settings env). The box bans our address often.
 - **HTTPS** (`scripts/https/`, admin API with `GOST_ADMIN_LOGIN` / `GOST_ADMIN_PASS` from the user's
   settings env; token cached in `$TMPDIR`) — what every run of 09–10.12.2026 used:
-  - `export.js sections|core|gsc …` — the card shape of `export.sql`, skipping cards we or an admin
-    already wrote (see the file header);
+  - `export.js sections|core|gsc|list …` — the card shape of `export.sql` plus `categoryTrail`,
+    `photos` and the locks; the first three skip cards we or an admin already wrote, `list` (a given
+    list of slugs, `/traffic-polish`) keeps them (see the file header);
   - `check.ts` — the site's `validateAnswer` and `uniqueness` run locally from `backend/src`
     (no detector);
   - `apply.js CARDS TEXTS [--only=N] [--rollback]` — PATCH of the changed fields (locks them) and
@@ -65,10 +67,11 @@ node $H/apply.js $W/cards.json $W/texts.json           # 6, writes + «изме�
 ```
 
 1. **Export.** Each card carries `supplierShort`/`supplierDescription` (what is on the site now —
-   the source of facts, never a draft), `specs` (paperwork fields removed), the old SEO pair. The
-   file is the **rollback**.
-2. **Research and brief** — include `WRITING.md`, the selection goal and the verification
-   record and search intent for each SKU. If official facts extend the export, use a separate
+   the source of facts, never a draft), `specs` (paperwork fields removed), the old SEO pair; over
+   HTTPS also `categoryTrail` (the path by names) and up to three `photos` — download and look at one
+   when the name and specs leave the form unclear. The file is the **rollback**.
+2. **Research and brief** — include `WRITING.md`, the selection goal, the search intent and,
+   where one was checked, the manufacturer evidence for each SKU. If official facts extend the export, use a separate
    `check-cards.json` for validation. Keep `cards.json` for publication and rollback.
 3. **Write** — one subagent, parts of 20, each part to a full pass of the check before the next.
    Start as the export grows. Review a pair of similar cards against their sources using

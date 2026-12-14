@@ -7,6 +7,8 @@
 // its own knowledge of the kind of item (owner, 2026-12-10), so each warning is read — a figure of
 // THIS card that the data lacks is removed, correct general knowledge stays. --strict makes them
 // hard again (the DeepSeek regime).
+// A field equal to the card's exported value is «kept», not written: it is not checked, and apply.js
+// does not send it — a run that reviews already written cards keeps their good fields so.
 import * as fs from 'fs';
 import { validateAnswer } from '../../../../../backend/src/ai/ai-validate';
 import { uniqueness } from '../../../../../backend/src/ai-detector/uniqueness';
@@ -27,6 +29,10 @@ for (const t of texts) {
   const specs = Object.entries(c.specs ?? {}).map(([k, v]) => `${k}: ${v}`);
   const source = [c.name, c.brand, c.category, c.sku, c.supplierShort, c.supplierDescription, ...specs].filter(Boolean).join('\n');
   const answer: Record<string, string> = Object.fromEntries(FIELDS.filter((f) => typeof t[f] === 'string').map((f) => [f, t[f]]));
+  const exported: Record<string, string | null> = { descriptionShort: c.supplierShort, descriptionFull: c.supplierDescription,
+    seoTitle: c.oldSeoTitle, seoDescription: c.oldSeoDescription };
+  const kept = FIELDS.filter((f) => answer[f]?.trim() && answer[f].trim() === (exported[f] ?? '').trim());
+  for (const f of kept) delete answer[f];
   const rejected: Record<string, string> = validateAnswer({ entity: 'PRODUCT', oldName: c.name, brand: c.brand, thin: false, source } as any, answer) as any;
   const warn: Record<string, string> = {};
   if (!strict) for (const f of ['descriptionShort', 'descriptionFull']) {
@@ -38,6 +44,7 @@ for (const t of texts) {
   }
   const add = (f: string, why: string) => { rejected[f] = rejected[f] ? `${rejected[f]}; ${why}` : why; };
   for (const f of FIELDS) {
+    if (kept.includes(f)) continue;
     const v = answer[f]; if (!v?.trim()) { add(f, 'нет поля'); continue; }
     const m = v.match(STOCK); if (m) add(f, `штамп «${m[0]}»`);
     if (/[#*`<>]/.test(v)) add(f, 'разметка');
@@ -63,13 +70,14 @@ for (const t of texts) {
   if (st && st.length > 70) add('seoTitle', `длина ${st.length}`);
   if (sd && (sd.length < 120 || sd.length > 160)) add('seoDescription', `длина ${sd.length}`);
   if (sd && !PAYMENT.test(sd)) add('seoDescription', 'нет условий безналичной оплаты для организаций');
-  rows.push({ id: t.id, slug: c.slug, rejected, warn, uShort: u.descriptionShort ?? null, uFull: u.descriptionFull ?? null,
+  rows.push({ id: t.id, slug: c.slug, rejected, warn, kept, uShort: u.descriptionShort ?? null, uFull: u.descriptionFull ?? null,
     hasList: /\n— /.test(answer.descriptionFull ?? ''), verdict: Object.keys(rejected).length ? 'fail' : 'pass' });
 }
 const bad = rows.filter((r) => r.verdict !== 'pass');
 if (brief) {
   for (const r of bad) console.log(r.slug ?? r.id, JSON.stringify(r.rejected));
   for (const r of rows) if (r.warn && Object.keys(r.warn).length) console.log('WARN', r.slug, JSON.stringify(r.warn));
-  console.log(`${rows.length - bad.length}/${rows.length} pass`);
+  const keptN = rows.filter((r) => r.kept?.length).length;
+  console.log(`${rows.length - bad.length}/${rows.length} pass${keptN ? `, ${keptN} with kept fields` : ''}`);
 } else console.log(JSON.stringify({ total: rows.length, pass: rows.length - bad.length, fail: bad.length, rows }));
 if (bad.length) process.exitCode = 1;
