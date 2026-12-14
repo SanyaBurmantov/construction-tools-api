@@ -199,6 +199,7 @@ export class ProductIdentityService {
           descriptionFull: true,
           seoTitle: true,
           seoDescription: true,
+          categoryId: true,
           category: { select: { slug: true } },
           _count: { select: { images: true } },
         },
@@ -214,6 +215,22 @@ export class ProductIdentityService {
 
     const locked = new Set([...row.aiLockedFields, ...row.lockedFields]);
     for (const key of locked) delete fields[key];
+
+    // The supplier still files it nowhere, but the nightly placement
+    // (`FallbackPlacementService`) or an admin has since put it somewhere
+    // real: the hidden fallback never overrides that.
+    if (
+      typeof fields.categoryId === 'string' &&
+      fields.categoryId !== row.categoryId &&
+      row.category &&
+      row.category.slug !== FALLBACK_CATEGORY_SLUG
+    ) {
+      const incoming = await db.category.findUnique({
+        where: { id: fields.categoryId },
+        select: { slug: true },
+      });
+      if (incoming?.slug === FALLBACK_CATEGORY_SLUG) delete fields.categoryId;
+    }
 
     const current = row as unknown as Record<string, unknown>;
     const owner = offers[0];

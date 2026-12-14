@@ -323,7 +323,7 @@ useHead({
       <article>
         <h3>Наличие</h3>
         <p>Цены и остатки обновляются каждый день — то, что видите в каталоге, актуально.</p>
-        <NuxtLink to="/catalog?inStock=1">Товары в наличии →</NuxtLink>
+        <NuxtLink to="/catalog?inStock=1" rel="nofollow">Товары в наличии →</NuxtLink>
       </article>
     </section>
 

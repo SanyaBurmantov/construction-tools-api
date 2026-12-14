@@ -108,6 +108,22 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   The parsers' fallback «Неразобранные товары поставщиков»
   (`FALLBACK_CATEGORY_SLUG`) is created `isVisible: false`, so it is in no
   storefront listing; its URL and its products' URLs still work.
+  **It empties itself every night** (2026-12-14,
+  `products/fallback-placement.ts` + `catalog-normalizer/fallback-placement.service.ts`,
+  a step of the nightly normalizer after the category-fit repair): 671
+  products sat there, 73 added in December, and only an admin moved them. Each
+  goes to the category its closest **published** namesakes live in — ten
+  nearest by trigram `similarity` (`%`, `Product_name_idx`, ≥ 0.3); only a
+  neighbour of the same kind votes (head noun, `offers/item-kind.ts`); the
+  winner needs ≥ 3 votes and ≥ 70 % of them. Two guards from the measurement
+  on all 671 against the 124 752 published names (265 placed, the rest stay
+  hidden): a name of under three words («Прокладка (к-т)», «Втулка Б» voted
+  with spare parts into «Гайковерты») is left alone, and a category naming a
+  square-drive size the product does not have («Вороток 3/4''» → «1/2"
+  Воротки») is refused. ≤ 300 moves a night, `lockedFields: categoryId`
+  skipped. **The fallback never overrides a real category on re-parse**
+  (`forExistingProduct`): the supplier still files the item nowhere, and
+  without the guard every parse would hide it again until the next night.
 
 - **A product goes where its own name says, not where the supplier filed it**
   (2026-12-04, `products/category-fit.ts` + `parser/categories/product-category-fit.service.ts`).
