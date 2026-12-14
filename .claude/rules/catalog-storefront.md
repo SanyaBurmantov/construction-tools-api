@@ -171,7 +171,15 @@ Product pages are `og:type=product` with `product:price:*`. `Offer.itemCondition
 written `seoTitle` still wins. `Offer.availability` is InStock / BackOrder only
 for `in_stock` / `out_of_stock`; «Уточняйте наличие» leaves it out. The
 listing order always ends in `id` (`DEFAULT_LISTING_ORDER`): same-named twins
-tied on rank and name and OFFSET paging repeated one and lost the other. A category's `seoDescription` equal to its name counts as
+tied on rank and name and OFFSET paging repeated one and lost the other.
+A product whose exact name another published product carries (`nameShared`,
+by `@@index([status, name])`) shows brand and SKU in its title, H1, meta and
+JSON-LD name (`utils/product-title.ts`). The pager is real links only on the
+unfiltered default order (`crawlablePages`); `?search=` is closed in
+robots.txt. Brand filters (`?brands=`) stay followable: Google shows 288 such
+addresses (31 clicks in 28 days, 14.12) despite the canonical. The brand page
+renders 12 of the brand's products, and brands with ≥10 products are in
+sitemap-static. Product cards show «Статьи по теме» of their section. A category's `seoDescription` equal to its name counts as
 empty and the template is used until an AI task writes one — and **nothing
 seeds that echo any more**: `CategoryTreeService` created every category with
 `seoTitle`/`seoDescription` = its own name (2 715 of 3 312 rows on prod,

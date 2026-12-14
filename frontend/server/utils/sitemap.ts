@@ -44,6 +44,13 @@ const FETCH_TIMEOUT_MS = 60_000
 /** The backend's `ARTICLE_SECTION_PATH` (and `utils/article-section.ts`). */
 const ARTICLE_PREFIX: Record<string, string> = { REFERENCE: '/spravochnik', GUIDE: '/stati' }
 
+/**
+ * A brand page is worth a sitemap entry once it has some goods to show: it
+ * lists the brand's products since 14.12, and the sitemap had only `/brand`,
+ * none of the 643 brand pages (SEO audit, 14.12).
+ */
+const BRAND_MIN_PRODUCTS = 10
+
 const STATIC_PATHS = ['/', '/catalog', '/sales', '/brand', '/delivery', '/organizaciyam', '/contacts', '/about', '/garantiya', '/usloviya', '/privacy']
 
 export type SitemapSnapshot = {
@@ -54,6 +61,8 @@ export type SitemapSnapshot = {
   landings: Array<{ path: string, lastmod?: string }>
   /** Published articles: `/spravochnik/<slug>` or `/stati/<slug>`. */
   articles: Array<{ path: string, lastmod?: string }>
+  /** Brands with at least `BRAND_MIN_PRODUCTS` products: `/brand/<slug>`. */
+  brands: string[]
   fetchedAt: number
 }
 
@@ -79,7 +88,7 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
   const apiBase = String(config.apiBaseServer).replace(/\/$/, '')
 
   // No `?depth=`: the full tree is what the sitemap needs.
-  const [products, categories, landings, articles] = await Promise.all([
+  const [products, categories, landings, articles, brands] = await Promise.all([
     $fetch<ProductEntry[]>(`${apiBase}/products/sitemap`, { timeout: FETCH_TIMEOUT_MS }),
     $fetch<CategoryTreeNode[]>(`${apiBase}/categories/tree`, { timeout: FETCH_TIMEOUT_MS }),
     // Additive: without the landings the sitemap is still complete for what
@@ -91,6 +100,11 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
     // Additive too, for the same reason.
     $fetch<Array<{ slug: string, section: string, updatedAt?: string }>>(
       `${apiBase}/articles/sitemap`,
+      { timeout: FETCH_TIMEOUT_MS },
+    ).catch(() => []),
+    // Additive too.
+    $fetch<Array<{ slug?: string | null, _count?: { products?: number } }>>(
+      `${apiBase}/brands`,
       { timeout: FETCH_TIMEOUT_MS },
     ).catch(() => []),
   ])
@@ -121,6 +135,11 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
         path: `${ARTICLE_PREFIX[article.section]}/${article.slug}`,
         lastmod: toLastmod(article.updatedAt),
       })),
+    brands: (Array.isArray(brands) ? brands : [])
+      .filter(brand => (brand._count?.products ?? 0) >= BRAND_MIN_PRODUCTS)
+      .map(brand => brand.slug ?? '')
+      .filter(slug => /^[a-z0-9-]+$/.test(slug))
+      .sort(),
     fetchedAt: Date.now(),
   }
 }
@@ -179,6 +198,7 @@ export function staticUrls(origin: string, data?: SitemapSnapshot): SitemapUrl[]
     ...STATIC_PATHS.map(path => ({ loc: `${origin}${path}` })),
     ...sections.map(path => ({ loc: `${origin}${path}` })),
     ...articles.map(article => ({ loc: `${origin}${article.path}`, lastmod: article.lastmod })),
+    ...(data?.brands ?? []).map(slug => ({ loc: `${origin}/brand/${slug}` })),
   ]
 }
 

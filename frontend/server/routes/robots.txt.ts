@@ -3,8 +3,10 @@ import { setResponseHeader } from 'h3'
 /**
  * Crawl rules. The catalogue, products, brands and info pages are open; what
  * is closed is either private (account, cart, checkout, admin), personal
- * (favourites, comparison), a duplicate of a catalogue listing (/search), or
- * not a page at all (/api). Those client-rendered screens carry `noindex`
+ * (favourites, comparison), a duplicate of a catalogue listing (/search and
+ * `?search=` on the catalogue — linked from the home page's «Популярное»,
+ * no search page ever had an impression in Google, 14.12), or not a page at
+ * all (/api). Those client-rendered screens carry `noindex`
  * too, but only after JavaScript runs, which Yandex often does not do — so
  * the rule lives here.
  *
@@ -28,6 +30,8 @@ Disallow: /verify-email
 Disallow: /favorites
 Disallow: /compare
 Disallow: /search
+Disallow: /*?search=
+Disallow: /*&search=
 Disallow: /api/
 
 User-agent: Yandex
@@ -42,6 +46,8 @@ Disallow: /verify-email
 Disallow: /favorites
 Disallow: /compare
 Disallow: /search
+Disallow: /*?search=
+Disallow: /*&search=
 Disallow: /api/
 Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid&fbclid&_openstat
 Clean-param: sort /catalog

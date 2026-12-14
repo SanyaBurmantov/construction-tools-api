@@ -631,6 +631,13 @@ const extraFiltersCount = computed(() => activeFiltersCount.value - (pathBrandId
 const canonicalPage = computed(() =>
   page.value > 1 && !extraFiltersCount.value && sort.value === 'default' ? page.value : 1
 )
+/**
+ * Page links are real `<a href>` only on the unfiltered default order. A
+ * filtered or re-sorted page canonicalises to the plain category, and its
+ * page links were 49 crawlable addresses of that kind on 30 pages (SEO audit,
+ * 14.12); there the pager stays buttons.
+ */
+const crawlablePages = computed(() => !extraFiltersCount.value && sort.value === 'default')
 const pageSuffix = computed(() => (page.value > 1 ? ` — страница ${page.value}` : ''))
 const landing = computed(() => props.landing ?? null)
 /**
@@ -1006,7 +1013,7 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
           :page="page"
           :pages="products?.pagination.pages || 0"
           :total="products?.pagination.total"
-          :href-for="pageHref"
+          :href-for="crawlablePages ? pageHref : undefined"
           @change="setPage"
         />
       </div>

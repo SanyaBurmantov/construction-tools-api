@@ -405,7 +405,19 @@ export class ProductService {
 
     const { sourceProducts, ...rest } = product;
     void sourceProducts;
-    const categoryAncestors = await this.categoryAncestors(product.categoryId);
+    const [categoryAncestors, twin] = await Promise.all([
+      this.categoryAncestors(product.categoryId),
+      // Exact name only — that is how the suppliers' twins arrive, and
+      // `@@index([status, name])` answers it.
+      this.prisma.product.findFirst({
+        where: {
+          status: 'PUBLISHED',
+          name: product.name,
+          id: { not: product.id },
+        },
+        select: { id: true },
+      }),
+    ]);
 
     const unavailable = pageState === 'unavailable';
     return {
@@ -421,6 +433,13 @@ export class ProductService {
        * used to jump from «Каталог» straight to the leaf.
        */
       categoryAncestors,
+      /**
+       * Another published product has the same name — «Головка 30мм (6гр.),
+       * 1/2''» of Forsage, RockFORCE, FORCEKRAFT and JCB (37 such pairs among
+       * 140 cards checked, SEO audit 14.12). The page then adds the brand and
+       * the SKU to its title and H1, or Google sees one page five times.
+       */
+      nameShared: twin !== null,
       // The gallery feeds `og:image` and the product JSON-LD as well as the
       // page, so a supplier's "нет фото" asset would be what we hand Google
       // as the product photo.

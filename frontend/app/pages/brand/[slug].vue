@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import type { BrandCategoriesResponse, BrandCategory } from '~/types/api'
+import type { BrandCategoriesResponse, BrandCategory, ProductsResponse } from '~/types/api'
+import { toCardProduct } from '~/composables/useProductActions'
 
 // Slugs are `[a-z0-9-]` (prod has no other), and anything else 404s before
 // a fetch: `/product/..%2Fprice-list.xlsx` used to send SSR — unthrottled,
@@ -31,6 +32,26 @@ if (error.value) {
 }
 
 const brand = computed(() => data.value?.brand || null)
+
+/** Two rows of the catalogue's grid. */
+const BRAND_PRODUCTS = 12
+
+/**
+ * The brand's products in the catalogue's default order (complete cards
+ * first), rendered on the server. Every link on this page led to a filtered
+ * listing (`?brands=`) and none to a product (0 of 12 brands, SEO audit
+ * 14.12), so a crawler never reached the goods from here. Only what a card
+ * draws goes into the payload; a failed request just leaves the block out.
+ */
+const { data: brandProducts } = await useAsyncData(
+  () => `brand-products:${slug.value}`,
+  () => brand.value?.id
+    ? $fetch<ProductsResponse>(`${apiBase}/products`, { params: { brandId: brand.value.id, limit: BRAND_PRODUCTS } })
+        .then(page => page.data.map(toCardProduct))
+        .catch(() => [])
+    : Promise.resolve([]),
+  { default: () => [] }
+)
 const categories = computed(() => data.value?.categories || [])
 const totalProducts = computed(() =>
   categories.value.reduce((sum, category) => sum + category.count, 0)
@@ -129,6 +150,13 @@ useHead(() => ({ link: [{ rel: 'canonical', href: canonical.value }] }))
       />
     </section>
 
+    <section v-if="brandProducts.length" class="brand-products">
+      <h2>Товары {{ brand?.name }}</h2>
+      <div class="product-grid">
+        <ProductCatalogCard v-for="product in brandProducts" :key="product.id" :product="product" />
+      </div>
+    </section>
+
     <section v-if="brandText.length" class="brand-about">
       <h2>О бренде {{ brand?.name }}</h2>
       <p v-for="(paragraph, index) in brandText" :key="index">{{ paragraph }}</p>
@@ -148,6 +176,12 @@ useHead(() => ({ link: [{ rel: 'canonical', href: canonical.value }] }))
   flex-wrap: wrap;
   gap: var(--space-2);
   margin-top: var(--space-2);
+}
+
+.brand-products h2 {
+  margin-bottom: var(--space-3);
+  color: var(--text-strong);
+  font-size: var(--text-lg);
 }
 
 .brand-about {

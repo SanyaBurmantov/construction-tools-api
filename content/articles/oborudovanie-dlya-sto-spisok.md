@@ -16,7 +16,7 @@ categories: podemnoe-oborudovanie, shinomontazhnoe-oborudovanie, diagnostichesko
 **Обязательно:**
 
 - [Подъёмник](/stati/kakoi-podemnik-vybrat-dlya-sto) — двухстоечный для ремонта или четырёхстоечный для обслуживания.
-- [Домкрат подкатной](/catalog/podemnoe-domkraty-podkatnye) и страховочные подставки.
+- [Домкрат подкатной](/catalog/podkatnye-gidravlicheskie-domkraty) и страховочные подставки.
 - Стойка трансмиссионная — для снятия КПП и редукторов.
 - Маслосборник и воронки.
 
@@ -59,7 +59,7 @@ categories: podemnoe-oborudovanie, shinomontazhnoe-oborudovanie, diagnostichesko
 
 - [Гидравлический пресс](/catalog/gidravlicheskie-pressy) — сайлентблоки, подшипники ступиц.
 - [Кран гаражный](/catalog/krany-gidravlicheskie-garazhnye) и [кантователь двигателя](/catalog/kantovatel-dvigatelya).
-- [Мойка деталей](/catalog/oborudovanie-dlya-moiki-detalei).
+- [Мойка деталей](/catalog/moechnoe-i-uborochnoe-oborudovanie).
 
 ## Воздух
 

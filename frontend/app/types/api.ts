@@ -421,6 +421,8 @@ export type ProductDetail = CatalogProduct & {
   seoDescription?: string | null
   /** The category's parents, root first (for the breadcrumbs). */
   categoryAncestors?: Array<{ id: string, name: string, slug: string }>
+  /** Another published product has the same name: title and H1 add brand and SKU. */
+  nameShared?: boolean
   /**
    * No supplier carries it right now: the page stays up as «нет в наличии»,
    * without a price (backend products/product-page-visibility.ts).

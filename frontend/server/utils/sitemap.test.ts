@@ -1,7 +1,7 @@
 // node --experimental-strip-types --test server/utils/*.test.ts (npm test)
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { productUrls, renderSitemapIndex, renderUrlset, type SitemapSnapshot } from './sitemap.ts'
+import { productUrls, renderSitemapIndex, renderUrlset, staticUrls, type SitemapSnapshot } from './sitemap.ts'
 
 const PHOTO = 'https://storage-1339.s3hoster.by/gost-by-media/v/7d/7d31936cca4ce9b13180ec2a4a72bd73d4f03576/640.webp'
 
@@ -13,6 +13,7 @@ const snapshot: SitemapSnapshot = {
   categories: [],
   landings: [],
   articles: [],
+  brands: [],
   fetchedAt: 0,
 }
 
@@ -42,4 +43,11 @@ test('the sitemap index never carries an image', () => {
 test('an image URL is escaped like any other', () => {
   const xml = renderUrlset([{ loc: 'https://gost.by/product/x', image: 'https://cdn.example/a.webp?x=1&y=2' }])
   assert.ok(xml.includes('<image:loc>https://cdn.example/a.webp?x=1&amp;y=2</image:loc>'))
+})
+
+test('brand pages go to the static sitemap', () => {
+  const urls = staticUrls('https://gost.by', { ...snapshot, brands: ['makita', 'starfix'] }).map(url => url.loc)
+  assert.ok(urls.includes('https://gost.by/brand/makita'))
+  assert.ok(urls.includes('https://gost.by/brand/starfix'))
+  assert.ok(urls.includes('https://gost.by/brand'))
 })
