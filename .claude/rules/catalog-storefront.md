@@ -161,7 +161,14 @@ that date is after today** — otherwise the field is left out, never
 re-dated (`utils/product-jsonld.ts`; a past date makes Google drop the
 offer, 12.11: tens of thousands of cards of unparsed suppliers), shipping and
 return policy; `description` is cut to ~1000 characters at a sentence.
-Product pages are `og:type=product` with `product:price:*`. `Offer.itemCondition` is
+Product pages are `og:type=product` with `product:price:*`. The product
+meta description (`utils/product-meta.ts`, unless we wrote `seoDescription`)
+is the name, then by priority while ≤160 chars: up to two characteristics a
+buyer chooses by (`utils/snippet-specs.ts` — a deny list drawn from 339 spec
+names on 300 random cards, 14.12: identity, shipping, flags, «Назначение»,
+«Тип», the bogus «Размеры ключей, мм»; ~30 % of cards have one), price,
+stock, «По счёту для организаций и ИП», delivery, brand, phone. Baseline
+CTR before it: 9.6 % at positions 1–3 (GSC 14.11–11.12). `Offer.itemCondition` is
 `UsedCondition` when the name or a section on the product's path says «б/у»
 (`offerItemCondition`); it used to be NewCondition for the б/у lifts too
 (14.12). A category whose name another listable category carries
