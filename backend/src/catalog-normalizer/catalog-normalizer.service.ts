@@ -13,6 +13,10 @@ import {
   ProductCategoryRepairService,
   ProductCategoryRepairReport,
 } from './product-category-repair.service';
+import {
+  FallbackPlacementService,
+  FallbackPlacementReport,
+} from './fallback-placement.service';
 
 /** Monitoring key, so a normalizer run shows up in /health/parser. */
 export const CATALOG_NORMALIZE_KEY = 'catalog-normalize';
@@ -34,6 +38,11 @@ export type CatalogNormalizeReport = {
    * none (`products/category-fit.ts`).
    */
   misfiledProducts: ProductCategoryRepairReport;
+  /**
+   * Products taken out of the parsers' hidden fallback category into the one
+   * their published namesakes live in (`products/fallback-placement.ts`).
+   */
+  unplacedProducts: FallbackPlacementReport;
   durationMs: number;
 };
 
@@ -62,6 +71,7 @@ export class CatalogNormalizerService {
     private readonly status: ParserRuntimeStatusService,
     private readonly identity: ProductIdentityService,
     private readonly misfiled: ProductCategoryRepairService,
+    private readonly unplaced: FallbackPlacementService,
   ) {}
 
   get isRunning() {
@@ -144,6 +154,7 @@ export class CatalogNormalizerService {
       // move into exist: a moved product leaves its characteristics in the
       // category it came from, and the fold below is what carries them over.
       const misfiledProducts = await this.misfiled.repair(dryRun);
+      const unplacedProducts = await this.unplaced.place(dryRun);
       // Before the spec pass, so the rows that move land in the categories
       // it then folds and normalizes. A parse does the same per product;
       // this catches products moved without a re-parse (admin, offline
@@ -159,6 +170,7 @@ export class CatalogNormalizerService {
         specs,
         categories,
         misfiledProducts,
+        unplacedProducts,
         movedProductSpecs,
         durationMs: Date.now() - startedAt,
       };
