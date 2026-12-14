@@ -161,7 +161,14 @@ that date is after today** — otherwise the field is left out, never
 re-dated (`utils/product-jsonld.ts`; a past date makes Google drop the
 offer, 12.11: tens of thousands of cards of unparsed suppliers), shipping and
 return policy; `description` is cut to ~1000 characters at a sentence.
-Product pages are `og:type=product` with `product:price:*`. A category's `seoDescription` equal to its name counts as
+Product pages are `og:type=product` with `product:price:*`. `Offer.itemCondition` is
+`UsedCondition` when the name or a section on the product's path says «б/у»
+(`offerItemCondition`); it used to be NewCondition for the б/у lifts too
+(14.12). A category whose name another listable category carries
+(`nameShared` from `GET /categories/:slug`; 90 names × 212 categories in Dec
+2026) gets its parent in the template title and description — «Дрели
+(Электроинструмент)» — `categoryTitleName` in `utils/category-seo.ts`; a
+written `seoTitle` still wins. A category's `seoDescription` equal to its name counts as
 empty and the template is used until an AI task writes one — and **nothing
 seeds that echo any more**: `CategoryTreeService` created every category with
 `seoTitle`/`seoDescription` = its own name (2 715 of 3 312 rows on prod,
