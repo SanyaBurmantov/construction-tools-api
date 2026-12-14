@@ -134,6 +134,16 @@ Category tree and browsing API, facets, curated blocks, the home page, category 
   «Популярное:» under the search is `GET /search/popular` (terms ≥2
   visitors in 30 days) once there are three, else the first tiles.
 
+**«Смотрите также» on a few category pages** (14.12,
+`utils/category-see-also.ts`, a written slug → slugs list): the used-equipment
+pages bring a fifth of the catalogue's search clicks at positions 6–7 and
+held one or two items, both used lifts out of stock — the block links the new
+lifts, tyre and alignment sections. Each target is fetched with
+`GET /categories/:slug` (only id, name, slug, count, image reach the payload);
+a hidden, empty or vanished one drops out. Hidden while a filter is on. Their
+texts and titles were rewritten the same day (backup of the old ones taken
+before the PATCH).
+
 **The catalogue size is never typed in** (12.11): the pages said «95 000+»
 and «более 50 тысяч» at once. Home hero, /organizaciyam (text + meta),
 /about, the 404 and `/llms.txt` print `catalogSizeText()`

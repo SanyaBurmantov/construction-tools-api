@@ -3,6 +3,7 @@ import { reachGoal } from '~/utils/metrika'
 import { parseSpecFilters, serializeSpecFilters } from '~/utils/spec-filter'
 import type { BreadcrumbItem, CatalogProductsResponse, CategoryPage, FacetItem, SpecFacet, CatalogLanding } from '~/types/api'
 import { toCardProduct } from '~/composables/useProductActions'
+import { CATEGORY_SEE_ALSO } from '~/utils/category-see-also'
 
 
 const props = defineProps<{
@@ -366,6 +367,25 @@ function contextCount(id: string) {
  * a row of them: switch on "только со скидкой" at the top level and every
  * category without a discounted product stayed in the list reading "0".
  */
+/**
+ * «Смотрите также» (`utils/category-see-also.ts`): only the fields a card
+ * draws go into the payload, and a section that is gone, hidden or empty
+ * drops out — a dead link is worse than none.
+ */
+const { data: seeAlso } = await useAsyncData(
+  () => `catalog-see-also:${props.categorySlug || ''}`,
+  async () => {
+    const slugs = CATEGORY_SEE_ALSO[props.categorySlug || ''] ?? []
+    const pages = await Promise.all(slugs.map(slug =>
+      $fetch<CategoryPage>(`${apiBase}/categories/${slug}`).catch(() => null)
+    ))
+    return pages
+      .filter((page): page is CategoryPage => !!page && page.isVisible !== false && page.productCount > 0)
+      .map(page => ({ id: page.id, name: page.name, slug: page.slug, count: page.productCount, image: page.image ?? null }))
+  },
+  { default: () => [] }
+)
+
 const categoryLinks = computed(() => {
   const items = category.value
     ? category.value.children
@@ -887,6 +907,21 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
         variant="chip"
       />
     </UiScroller>
+
+    <section v-if="seeAlso.length && !activeFiltersCount" class="category-browse" aria-labelledby="see-also-title">
+      <h2 id="see-also-title" class="content-title">Смотрите также</h2>
+      <div class="category-grid is-compact">
+        <UiCategoryCard
+          v-for="item in seeAlso"
+          :key="item.id"
+          :name="item.name"
+          :to="`/catalog/${item.slug}`"
+          :count="item.count"
+          :image="item.image"
+          variant="compact"
+        />
+      </div>
+    </section>
 
     <div class="layout">
       <UiDrawer v-model:open="filtersOpen" title="Фильтры">
