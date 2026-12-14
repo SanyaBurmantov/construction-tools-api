@@ -1,4 +1,9 @@
-import { sitemapImage, sitemapLastmod, slimDoneAt } from './sitemap-entry';
+import {
+  isCompleteCard,
+  sitemapImage,
+  sitemapLastmod,
+  slimDoneAt,
+} from './sitemap-entry';
 
 const OWN =
   'https://storage-1339.s3hoster.by/gost-by-media/v/7d/7d31936cca4ce9b13180ec2a4a72bd73d4f03576';
@@ -71,5 +76,21 @@ describe('slimDoneAt', () => {
     expect(slimDoneAt('https://content.tools.by/x.jpg')).toBeNull();
     expect(slimDoneAt('done:nonsense')).toBeNull();
     expect(slimDoneAt(null)).toBeNull();
+  });
+});
+
+describe('isCompleteCard', () => {
+  it('is a card in stock with a photo and a description', () => {
+    expect(isCompleteCard({ stockStatus: 'in_stock', listingRank: 3 })).toBe(
+      true,
+    );
+    // A photo without text, sold out, or «уточняйте наличие» is not.
+    expect(isCompleteCard({ stockStatus: 'in_stock', listingRank: 2 })).toBe(
+      false,
+    );
+    expect(
+      isCompleteCard({ stockStatus: 'out_of_stock', listingRank: 3 }),
+    ).toBe(false);
+    expect(isCompleteCard({ stockStatus: null, listingRank: 3 })).toBe(false);
   });
 });

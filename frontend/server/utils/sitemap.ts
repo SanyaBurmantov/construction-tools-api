@@ -4,8 +4,15 @@
  *
  * Why an index: the single file used to list ~55 000 URLs in 9 MB — over the
  * protocol's 50 000-URL limit, so a crawler may reject it outright. The index
- * points at `sitemap-static.xml`, `sitemap-categories.xml` and
- * `sitemap-products-N.xml` (`PRODUCTS_PER_SITEMAP` URLs each). The child files
+ * points at `sitemap-static.xml`, `sitemap-categories.xml`, `sitemap-top-N.xml`
+ * and `sitemap-products-N.xml` (`PRODUCTS_PER_SITEMAP` URLs each).
+ *
+ * Why two product groups (14.12): half the products are unknown to Google
+ * (URL Inspection, 73 of 150) and the crawl has not come back for a month.
+ * `sitemap-top-N` holds the complete cards on sale (in stock, photo and
+ * description — the backend's `top`), `sitemap-products-N` the rest, so
+ * Search Console's indexing report, filtered by sitemap, shows how each group
+ * fares. No URL left the sitemap: the agreed measurement first. The child files
  * live at the site root on purpose: a sitemap may only list URLs at or below
  * its own directory, so `/sitemaps/products-1.xml` could not list `/product/…`.
  *
@@ -26,7 +33,8 @@ import { createError } from 'h3'
  * `lastmod`: when the page text or its main photo changed (older APIs sent
  * `updatedAt`); `image`: the main photo, our own copy only.
  */
-type ProductEntry = { slug: string, lastmod?: string | null, updatedAt?: string | null, image?: string | null }
+type ProductEntry = { slug: string, lastmod?: string | null, updatedAt?: string | null, image?: string | null, top?: boolean }
+type ProductUrl = { slug: string, lastmod?: string, image?: string }
 type CategoryTreeNode = { slug: string, children?: CategoryTreeNode[] }
 /**
  * `image`: the page's main photo, as `<image:image>` (2026-12-09). On 27.11 every
@@ -54,8 +62,12 @@ const BRAND_MIN_PRODUCTS = 10
 const STATIC_PATHS = ['/', '/catalog', '/sales', '/brand', '/delivery', '/organizaciyam', '/contacts', '/about', '/garantiya', '/usloviya', '/privacy']
 
 export type SitemapSnapshot = {
-  /** Sorted by slug, so a product stays in the same chunk between snapshots. */
-  products: Array<{ slug: string, lastmod?: string, image?: string }>
+  /**
+   * Complete cards on sale, then the rest. Each sorted by slug, so a product
+   * stays in the same chunk between snapshots (until it changes group).
+   */
+  top: ProductUrl[]
+  products: ProductUrl[]
   categories: string[]
   /** Published «категория + бренд» landings: `<category slug>/<brand slug>`. */
   landings: Array<{ path: string, lastmod?: string }>
@@ -113,15 +125,17 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
     throw new Error('Unexpected sitemap payload from the API')
   }
 
+  const toUrl = (product: ProductEntry): ProductUrl => ({
+    slug: product.slug,
+    lastmod: toLastmod(product.lastmod ?? product.updatedAt),
+    image: isHttpsUrl(product.image) ? product.image : undefined,
+  })
+  const bySlug = (a: ProductUrl, b: ProductUrl) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0)
+  const listed = products.filter(product => product.slug)
+
   return {
-    products: products
-      .filter(product => product.slug)
-      .map(product => ({
-        slug: product.slug,
-        lastmod: toLastmod(product.lastmod ?? product.updatedAt),
-        image: isHttpsUrl(product.image) ? product.image : undefined,
-      }))
-      .sort((a, b) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0)),
+    top: listed.filter(product => product.top).map(toUrl).sort(bySlug),
+    products: listed.filter(product => !product.top).map(toUrl).sort(bySlug),
     categories: [...new Set(flattenCategories(categories).filter(Boolean))],
     landings: (Array.isArray(landings) ? landings : [])
       .filter(landing => /^[a-z0-9-]+$/.test(landing.categorySlug) && /^[a-z0-9-]+$/.test(landing.brandSlug))
@@ -179,8 +193,13 @@ export async function getSitemapSnapshot(): Promise<SitemapSnapshot> {
   }
 }
 
-export function productChunkCount(data: SitemapSnapshot) {
-  return Math.max(1, Math.ceil(data.products.length / PRODUCTS_PER_SITEMAP))
+/** The product files: `sitemap-top-N.xml` and `sitemap-products-N.xml`. */
+export type ProductGroup = 'top' | 'products'
+
+/** At least one `products` file, as before; no `top` file while it is empty. */
+export function productChunkCount(data: SitemapSnapshot, group: ProductGroup) {
+  const chunks = Math.ceil(data[group].length / PRODUCTS_PER_SITEMAP)
+  return group === 'products' ? Math.max(1, chunks) : chunks
 }
 
 export function siteOrigin() {
@@ -210,9 +229,9 @@ export function categoryUrls(origin: string, data: SitemapSnapshot): SitemapUrl[
 }
 
 /** `page` is 1-based; an out-of-range page is an empty list. */
-export function productUrls(origin: string, data: SitemapSnapshot, page: number): SitemapUrl[] {
+export function productUrls(origin: string, data: SitemapSnapshot, group: ProductGroup, page: number): SitemapUrl[] {
   const start = (page - 1) * PRODUCTS_PER_SITEMAP
-  return data.products
+  return data[group]
     .slice(start, start + PRODUCTS_PER_SITEMAP)
     .map(product => ({ loc: `${origin}/product/${product.slug}`, lastmod: product.lastmod, image: product.image }))
 }

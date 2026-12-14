@@ -16,7 +16,25 @@ export type SitemapEntry = {
   slug: string;
   lastmod: Date | null;
   image?: string;
+  /**
+   * A complete card on sale — in stock, a real photo and a description
+   * (`isCompleteCard`). The storefront lists these in sitemap files of their
+   * own, so Search Console reports their indexing apart from the rest.
+   */
+  top?: true;
 };
+
+/** `listingRank` is photo 2 + description 1 (`ListingRankService`). */
+const COMPLETE_CARD_RANK = 3;
+
+export function isCompleteCard(row: {
+  stockStatus: string | null;
+  listingRank: number;
+}): boolean {
+  return (
+    row.stockStatus === 'in_stock' && row.listingRank >= COMPLETE_CARD_RANK
+  );
+}
 
 /** The row the sitemap query returns for a product's first photo. */
 export type FirstImageRow = {

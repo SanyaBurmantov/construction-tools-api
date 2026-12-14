@@ -40,6 +40,7 @@ import { MEDIA_SLIM_CURSOR_KEY } from '../media/media-slim.service';
 import {
   type FirstImageRow,
   type SitemapEntry,
+  isCompleteCard,
   sitemapImage,
   sitemapLastmod,
   slimDoneAt,
@@ -723,7 +724,13 @@ export class ProductService {
     const [rows, firstImages, cursor] = await Promise.all([
       this.prisma.product.findMany({
         where: { status: 'PUBLISHED' },
-        select: { id: true, slug: true, contentUpdatedAt: true },
+        select: {
+          id: true,
+          slug: true,
+          contentUpdatedAt: true,
+          stockStatus: true,
+          listingRank: true,
+        },
         orderBy: { contentUpdatedAt: 'desc' },
       }),
       this.prisma.$queryRaw<FirstImageRow[]>`
@@ -758,6 +765,7 @@ export class ProductService {
           slimmed,
         ),
         ...(image ? { image } : {}),
+        ...(isCompleteCard(row) ? { top: true as const } : {}),
       };
     });
   }
