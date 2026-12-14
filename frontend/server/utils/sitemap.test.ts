@@ -1,11 +1,12 @@
 // node --experimental-strip-types --test server/utils/*.test.ts (npm test)
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { productUrls, renderSitemapIndex, renderUrlset, staticUrls, type SitemapSnapshot } from './sitemap.ts'
+import { productChunkCount, productUrls, renderSitemapIndex, renderUrlset, staticUrls, type SitemapSnapshot } from './sitemap.ts'
 
 const PHOTO = 'https://storage-1339.s3hoster.by/gost-by-media/v/7d/7d31936cca4ce9b13180ec2a4a72bd73d4f03576/640.webp'
 
 const snapshot: SitemapSnapshot = {
+  top: [],
   products: [
     { slug: 'a-tovar', lastmod: '2026-11-28T10:00:00.000Z', image: PHOTO },
     { slug: 'b-tovar', lastmod: '2026-11-01T00:00:00.000Z' },
@@ -18,7 +19,7 @@ const snapshot: SitemapSnapshot = {
 }
 
 test('a product with a photo lists it as <image:image>, one without does not', () => {
-  const xml = renderUrlset(productUrls('https://gost.by', snapshot, 1))
+  const xml = renderUrlset(productUrls('https://gost.by', snapshot, 'products', 1))
   assert.match(xml, /<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9" xmlns:image="http:\/\/www\.google\.com\/schemas\/sitemap-image\/1\.1">/)
   assert.ok(xml.includes(`<loc>https://gost.by/product/a-tovar</loc>
     <lastmod>2026-11-28T10:00:00.000Z</lastmod>
@@ -50,4 +51,14 @@ test('brand pages go to the static sitemap', () => {
   assert.ok(urls.includes('https://gost.by/brand/makita'))
   assert.ok(urls.includes('https://gost.by/brand/starfix'))
   assert.ok(urls.includes('https://gost.by/brand'))
+})
+
+test('complete cards get files of their own; the rest keep sitemap-products', () => {
+  const split: SitemapSnapshot = { ...snapshot, top: [{ slug: 'c-tovar' }] }
+  assert.equal(productChunkCount(split, 'top'), 1)
+  assert.equal(productChunkCount(split, 'products'), 1)
+  assert.deepEqual(productUrls('https://gost.by', split, 'top', 1).map(url => url.loc), ['https://gost.by/product/c-tovar'])
+  // No top file while there is nothing in it; the products file is always there.
+  assert.equal(productChunkCount(snapshot, 'top'), 0)
+  assert.equal(productChunkCount({ ...snapshot, products: [] }, 'products'), 1)
 })

@@ -26,12 +26,14 @@ export default defineEventHandler(async (event) => {
     { loc: `${origin}/sitemap-static.xml` },
     ...(categoryUrls(origin, data).length ? [{ loc: `${origin}/sitemap-categories.xml` }] : []),
   ]
-  const chunks = productChunkCount(data)
-  for (let page = 1; page <= chunks; page += 1) {
-    sitemaps.push({
-      loc: `${origin}/sitemap-products-${page}.xml`,
-      lastmod: latestLastmod(productUrls(origin, data, page)),
-    })
+  for (const group of ['top', 'products'] as const) {
+    const chunks = productChunkCount(data, group)
+    for (let page = 1; page <= chunks; page += 1) {
+      sitemaps.push({
+        loc: `${origin}/sitemap-${group}-${page}.xml`,
+        lastmod: latestLastmod(productUrls(origin, data, group, page)),
+      })
+    }
   }
 
   setResponseHeader(event, 'content-type', 'application/xml; charset=utf-8')
