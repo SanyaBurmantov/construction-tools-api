@@ -301,12 +301,13 @@ describe('ProductService.findAllFiltered', () => {
     await service.findAllFiltered({ search: 'дрель', sortBy: 'price' });
 
     const args = productFindMany.mock.calls[0][0] as never as {
-      orderBy: Record<string, string>;
+      orderBy: unknown;
       where: { AND: Array<{ id?: { in?: string[] } }> };
     };
-    expect(args.orderBy).toEqual({
-      priceValue: { sort: 'asc', nulls: 'last' },
-    });
+    expect(args.orderBy).toEqual([
+      { priceValue: { sort: 'asc', nulls: 'last' } },
+      { id: 'asc' },
+    ]);
     // the search still narrows the page
     expect(args.where.AND[0]).toEqual({ id: { in: ['p1'] } });
   });
@@ -334,7 +335,12 @@ describe('ProductService.findAllFiltered', () => {
     const args = productFindMany.mock.calls[0][0] as never as {
       orderBy: unknown;
     };
-    expect(args.orderBy).toEqual([{ listingRank: 'desc' }, { name: 'asc' }]);
+    // `id` breaks ties, so a page never repeats or skips a same-named twin.
+    expect(args.orderBy).toEqual([
+      { listingRank: 'desc' },
+      { name: 'asc' },
+      { id: 'asc' },
+    ]);
   });
 
   // Prisma rejects `nulls` on non-nullable columns, so only priceValue and
@@ -345,9 +351,9 @@ describe('ProductService.findAllFiltered', () => {
     await service.findAllFiltered({ sortBy: 'createdAt', sortOrder: 'desc' });
 
     const args = productFindMany.mock.calls[0][0] as never as {
-      orderBy: Record<string, unknown>;
+      orderBy: unknown;
     };
-    expect(args.orderBy).toEqual({ createdAt: 'desc' });
+    expect(args.orderBy).toEqual([{ createdAt: 'desc' }, { id: 'asc' }]);
   });
 
   it('keeps the nulls option when sorting by rating', async () => {
@@ -356,11 +362,12 @@ describe('ProductService.findAllFiltered', () => {
     await service.findAllFiltered({ sortBy: 'rating', sortOrder: 'desc' });
 
     const args = productFindMany.mock.calls[0][0] as never as {
-      orderBy: Record<string, unknown>;
+      orderBy: unknown;
     };
-    expect(args.orderBy).toEqual({
-      ratingAvg: { sort: 'desc', nulls: 'last' },
-    });
+    expect(args.orderBy).toEqual([
+      { ratingAvg: { sort: 'desc', nulls: 'last' } },
+      { id: 'asc' },
+    ]);
   });
 
   it('filters to discounted products when onSale is set', async () => {

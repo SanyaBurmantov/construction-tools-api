@@ -271,6 +271,19 @@ function escapeLike(value: string) {
   return value.replace(/[\\%_]/g, (char) => `\\${char}`);
 }
 
+/**
+ * The catalogue's default order. `id` last: twins share a rank and a name
+ * («Головка 30мм 6гр 1/2"» of Forsage and of RockFORCE), and without a unique
+ * key Postgres may order a tie differently on every query — with OFFSET paging
+ * one twin landed on pages 1 and 2 and the other on neither: 92 distinct of 96
+ * places on /catalog/otvertki-nabory (SEO audit, 14.12).
+ */
+const DEFAULT_LISTING_ORDER: Prisma.ProductOrderByWithRelationInput[] = [
+  { listingRank: 'desc' },
+  { name: 'asc' },
+  { id: 'asc' },
+];
+
 @Injectable()
 export class ProductService {
   private readonly logger = new Logger(ProductService.name);
@@ -392,7 +405,19 @@ export class ProductService {
 
     const { sourceProducts, ...rest } = product;
     void sourceProducts;
-    const categoryAncestors = await this.categoryAncestors(product.categoryId);
+    const [categoryAncestors, twin] = await Promise.all([
+      this.categoryAncestors(product.categoryId),
+      // Exact name only — that is how the suppliers' twins arrive, and
+      // `@@index([status, name])` answers it.
+      this.prisma.product.findFirst({
+        where: {
+          status: 'PUBLISHED',
+          name: product.name,
+          id: { not: product.id },
+        },
+        select: { id: true },
+      }),
+    ]);
 
     const unavailable = pageState === 'unavailable';
     return {
@@ -408,6 +433,13 @@ export class ProductService {
        * used to jump from «Каталог» straight to the leaf.
        */
       categoryAncestors,
+      /**
+       * Another published product has the same name — «Головка 30мм (6гр.),
+       * 1/2''» of Forsage, RockFORCE, FORCEKRAFT and JCB (37 such pairs among
+       * 140 cards checked, SEO audit 14.12). The page then adds the brand and
+       * the SKU to its title and H1, or Google sees one page five times.
+       */
+      nameShared: twin !== null,
       // The gallery feeds `og:image` and the product JSON-LD as well as the
       // page, so a supplier's "нет фото" asset would be what we hand Google
       // as the product photo.
@@ -894,21 +926,22 @@ export class ProductService {
     // instead of leading the list as NULLs.
     const NULLABLE_SORT_FIELDS = new Set<string>(['priceValue', 'ratingAvg']);
 
-    const orderBy:
-      | Prisma.ProductOrderByWithRelationInput
-      | Prisma.ProductOrderByWithRelationInput[] = (() => {
+    const orderBy: Prisma.ProductOrderByWithRelationInput[] = (() => {
       // Default order: complete cards (photo, description) first, then by
       // name — see ListingRankService.
-      if (!filter.sortBy) return [{ listingRank: 'desc' }, { name: 'asc' }];
+      if (!filter.sortBy) return DEFAULT_LISTING_ORDER;
 
       const field = SORT_FIELDS[filter.sortBy];
       const direction = filter.sortOrder ?? 'asc';
 
-      return {
-        [field]: NULLABLE_SORT_FIELDS.has(field)
-          ? { sort: direction, nulls: 'last' }
-          : direction,
-      } as Prisma.ProductOrderByWithRelationInput;
+      return [
+        {
+          [field]: NULLABLE_SORT_FIELDS.has(field)
+            ? { sort: direction, nulls: 'last' }
+            : direction,
+        } as Prisma.ProductOrderByWithRelationInput,
+        { id: 'asc' },
+      ];
     })();
     // no explicit sort + active search → keep the relevance ranking
     const useRelevance = !filter.sortBy && searchTerm !== undefined;
@@ -1071,7 +1104,7 @@ export class ProductService {
         await this.prisma.product.findMany({
           where,
           select: { id: true },
-          orderBy: [{ listingRank: 'desc' }, { name: 'asc' }],
+          orderBy: DEFAULT_LISTING_ORDER,
           skip,
           take: limit,
         })

@@ -631,6 +631,13 @@ const extraFiltersCount = computed(() => activeFiltersCount.value - (pathBrandId
 const canonicalPage = computed(() =>
   page.value > 1 && !extraFiltersCount.value && sort.value === 'default' ? page.value : 1
 )
+/**
+ * Page links are real `<a href>` only on the unfiltered default order. A
+ * filtered or re-sorted page canonicalises to the plain category, and its
+ * page links were 49 crawlable addresses of that kind on 30 pages (SEO audit,
+ * 14.12); there the pager stays buttons.
+ */
+const crawlablePages = computed(() => !extraFiltersCount.value && sort.value === 'default')
 const pageSuffix = computed(() => (page.value > 1 ? ` — страница ${page.value}` : ''))
 const landing = computed(() => props.landing ?? null)
 /**
@@ -639,11 +646,15 @@ const landing = computed(() => props.landing ?? null)
  * template already says better («… купить в Беларуси — цены»); the rule is
  * shared with the description, `utils/category-seo.ts`.
  */
+const titleName = computed(() => {
+  const current = category.value
+  return current ? categoryTitleName(current.name, current.ancestors.at(-1)?.name, current.nameShared) : ''
+})
 const pageTitle = computed(() => {
   if (landing.value) return `${landing.value.seoTitle}${pageSuffix.value} | Gost.by`
   const current = category.value
   const head = (current && writtenCategorySeo(current.seoTitle, current.name, SEO_TITLE_MIN))
-    ?? (current ? `${current.name} купить в Беларуси — цены` : 'Каталог инструмента и крепежа')
+    ?? (current ? `${titleName.value} купить в Беларуси — цены` : 'Каталог инструмента и крепежа')
   return `${head}${pageSuffix.value} | Gost.by`
 })
 /**
@@ -660,7 +671,7 @@ const pageDescription = computed(() => {
   const pageNote = page.value > 1 ? ` Страница ${page.value}.` : ''
   if (written) return written + pageNote
   const from = priceRange.value?.min ? `, цены от ${formatPrice(priceRange.value.min, 'BYN')}` : ''
-  return `${current.name} — ${pluralize(current.productCount, 'product')} в каталоге Gost.by${from}. `
+  return `${titleName.value} — ${pluralize(current.productCount, 'product')} в каталоге Gost.by${from}. `
     + `Оплата по счёту для организаций, доставка по Беларуси, самовывоз в Витебске.${pageNote}`
 })
 const listingUrl = computed(() =>
@@ -1002,7 +1013,7 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
           :page="page"
           :pages="products?.pagination.pages || 0"
           :total="products?.pagination.total"
-          :href-for="pageHref"
+          :href-for="crawlablePages ? pageHref : undefined"
           @change="setPage"
         />
       </div>

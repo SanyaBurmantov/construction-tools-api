@@ -5,7 +5,7 @@ title: Шаг метрической резьбы: таблица М3–М30
 seoTitle: Шаг резьбы М6, М8, М10, М12: таблица основного и мелкого шага
 seoDescription: Шаг метрической резьбы М3–М30 по ISO 261 и ГОСТ 8724: основной и мелкий шаг, как обозначают, как измерить шаг резьбомером или штангенциркулем, где нужен мелкий шаг.
 lead: Шаг — расстояние между соседними витками резьбы. У каждого диаметра есть основной (крупный) шаг и несколько мелких. Таблица М3–М30, как читать обозначение и как определить шаг на месте.
-categories: metricheskii-krepezh, rezbonareznoi-instrument, metalloobrabotka-vosstanovlenie-rezby
+categories: metricheskii-krepezh, rezbonareznoi-instrument
 ---
 ## Как обозначают шаг
 
@@ -47,10 +47,10 @@ categories: metricheskii-krepezh, rezbonareznoi-instrument, metalloobrabotka-vos
 
 > Перед нарезкой резьбы метчиком диаметр сверла подбирают по шагу: для основного и мелкого шага он разный. Значения — в [таблице свёрл под резьбу](/spravochnik/tablica-sverl-pod-rezbu-i-otverstiy-pod-bolt).
 
-::products search="набор" category=metalloobrabotka-metchiki-plashki-nabory limit=8 title="Наборы метчиков и плашек"
+::products search="набор метчиков" category=rezbonareznoi-instrument limit=8 title="Наборы метчиков и плашек"
 
 ## Если резьба сорвана
 
 Сорванную резьбу не обязательно переходить на больший размер — её восстанавливают спиральной вставкой или футоркой того же размера и шага. Как это сделать — в статье [как восстановить сорванную резьбу](/stati/kak-vosstanovit-sorvannuyu-rezbu).
 
-::products category=metalloobrabotka-vosstanovlenie-rezby limit=4 title="Наборы для восстановления резьбы"
+::products search="восстановления резьбы" category=rezbonareznoi-instrument limit=4 title="Наборы для восстановления резьбы"

@@ -234,6 +234,25 @@ describe('CategoriesService.getBySlug', () => {
     expect(page.children.map((child) => child.slug)).toEqual(['dreli']);
   });
 
+  it('flags a name another listable category carries too', async () => {
+    expect((await buildService().getBySlug('dreli')).nameShared).toBe(false);
+
+    const twin = rows.map((row) =>
+      row.id === 'c3' ? { ...row, name: ' ДРЁЛИ' } : row,
+    );
+    expect((await buildServiceWith(twin).getBySlug('dreli')).nameShared).toBe(
+      true,
+    );
+
+    // A hidden twin is not on the storefront, so it competes with nothing.
+    const hiddenTwin = twin.map((row) =>
+      row.id === 'c3' ? { ...row, isVisible: false } : row,
+    );
+    expect(
+      (await buildServiceWith(hiddenTwin).getBySlug('dreli')).nameShared,
+    ).toBe(false);
+  });
+
   it('throws 404 for an unknown slug', async () => {
     await expect(buildService().getBySlug('nope')).rejects.toThrow(
       NotFoundException,

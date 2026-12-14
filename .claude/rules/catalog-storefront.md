@@ -161,7 +161,25 @@ that date is after today** — otherwise the field is left out, never
 re-dated (`utils/product-jsonld.ts`; a past date makes Google drop the
 offer, 12.11: tens of thousands of cards of unparsed suppliers), shipping and
 return policy; `description` is cut to ~1000 characters at a sentence.
-Product pages are `og:type=product` with `product:price:*`. A category's `seoDescription` equal to its name counts as
+Product pages are `og:type=product` with `product:price:*`. `Offer.itemCondition` is
+`UsedCondition` when the name or a section on the product's path says «б/у»
+(`offerItemCondition`); it used to be NewCondition for the б/у lifts too
+(14.12). A category whose name another listable category carries
+(`nameShared` from `GET /categories/:slug`; 90 names × 212 categories in Dec
+2026) gets its parent in the template title and description — «Дрели
+(Электроинструмент)» — `categoryTitleName` in `utils/category-seo.ts`; a
+written `seoTitle` still wins. `Offer.availability` is InStock / BackOrder only
+for `in_stock` / `out_of_stock`; «Уточняйте наличие» leaves it out. The
+listing order always ends in `id` (`DEFAULT_LISTING_ORDER`): same-named twins
+tied on rank and name and OFFSET paging repeated one and lost the other.
+A product whose exact name another published product carries (`nameShared`,
+by `@@index([status, name])`) shows brand and SKU in its title, H1, meta and
+JSON-LD name (`utils/product-title.ts`). The pager is real links only on the
+unfiltered default order (`crawlablePages`); `?search=` is closed in
+robots.txt. Brand filters (`?brands=`) stay followable: Google shows 288 such
+addresses (31 clicks in 28 days, 14.12) despite the canonical. The brand page
+renders 12 of the brand's products, and brands with ≥10 products are in
+sitemap-static. Product cards show «Статьи по теме» of their section. A category's `seoDescription` equal to its name counts as
 empty and the template is used until an AI task writes one — and **nothing
 seeds that echo any more**: `CategoryTreeService` created every category with
 `seoTitle`/`seoDescription` = its own name (2 715 of 3 312 rows on prod,

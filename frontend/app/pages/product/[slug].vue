@@ -3,7 +3,8 @@ import type { CatalogProduct } from '~/composables/useProductActions'
 import type { BreadcrumbItem, ProductDetail, ProductRecommendations } from '~/types/api'
 import { company } from '~/data/company'
 import { copyText } from '~/utils/clipboard'
-import { jsonLdDescription, priceValidUntil } from '~/utils/product-jsonld'
+import { jsonLdDescription, offerItemCondition, priceValidUntil } from '~/utils/product-jsonld'
+import { productTitleName } from '~/utils/product-title'
 
 /** «Арт. … ⧉» beside the brand: one click puts the article on the clipboard. */
 const skuToast = useAppToast()
@@ -221,6 +222,12 @@ const priceCheckedLabel = computed(() =>
  * that is their SEO blurb with their phone and «в Минске» in it. See
  * utils/product-meta.ts.
  */
+/** The name with brand and SKU when other products share it (utils/product-title.ts). */
+const displayName = computed(() => {
+  const p = product.value
+  return p ? productTitleName(p.name, p.brand?.name, p.sku, p.nameShared) : ''
+})
+
 const metaDescription = computed(() => {
   const p = product.value
   if (!p?.name) return 'Карточка товара Gost.by'
@@ -228,7 +235,7 @@ const metaDescription = computed(() => {
   // supplier's own SEO text.
   if (p.seoDescription?.trim()) return p.seoDescription.trim()
   return buildProductMetaDescription({
-    name: p.name,
+    name: displayName.value,
     brand: p.brand?.name,
     price: p.priceValue,
     currency: p.priceCurrency,
@@ -240,11 +247,11 @@ const metaDescription = computed(() => {
 useSeoMeta({
   title: () => {
     const p = product.value
-    const title = p?.seoTitle?.trim() || p?.name
+    const title = p?.seoTitle?.trim() || displayName.value
     return title ? `${title} | Gost.by` : 'Товар | Gost.by'
   },
   description: () => metaDescription.value,
-  ogTitle: () => product.value?.name || 'Товар | Gost.by',
+  ogTitle: () => displayName.value || 'Товар | Gost.by',
   ogDescription: () => metaDescription.value,
   ogUrl: () => canonicalUrl.value,
   ogImage: () => ogImage.value,
@@ -276,7 +283,7 @@ useHead(() => {
   const productLd: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'Product',
-    name: p.name,
+    name: displayName.value,
     url: canonicalUrl.value,
   }
   if (p.sku) productLd.sku = p.sku
@@ -297,11 +304,16 @@ useHead(() => {
       '@type': 'Offer',
       price: p.priceValue,
       priceCurrency: currency.value,
-      availability:
-        p.stockStatus === 'out_of_stock'
-          ? 'https://schema.org/BackOrder'
-          : 'https://schema.org/InStock',
-      itemCondition: 'https://schema.org/NewCondition',
+      // «Уточняйте наличие» (any other status, as useProductActions labels it)
+      // is not a promise of stock: the field is left out rather than say
+      // InStock (SEO audit, 14.12: 10 of 100 cards).
+      ...(p.stockStatus === 'in_stock' ? { availability: 'https://schema.org/InStock' } : {}),
+      ...(p.stockStatus === 'out_of_stock' ? { availability: 'https://schema.org/BackOrder' } : {}),
+      itemCondition: offerItemCondition([
+        p.name,
+        p.category?.name,
+        ...(p.categoryAncestors ?? []).map((ancestor) => ancestor.name),
+      ]),
       url: canonicalUrl.value,
       seller: { '@type': 'Organization', name: 'Gost.by' },
       ...(validUntil ? { priceValidUntil: validUntil } : {}),
@@ -381,7 +393,7 @@ useHead(() => {
               </button>
             </div>
 
-            <h1>{{ product.name }}</h1>
+            <h1>{{ displayName }}</h1>
 
             <div class="meta">
               <UiRating
@@ -582,6 +594,10 @@ useHead(() => {
         :error="recommendationsError"
         @retry="refreshRecommendations()"
       />
+
+      <!-- Articles about the product's section: the guides linked to the
+           catalogue, but no card linked back (0 of 30, SEO audit 14.12). -->
+      <CatalogArticles v-if="product.category?.slug" :category-slug="product.category.slug" />
 
 
 
