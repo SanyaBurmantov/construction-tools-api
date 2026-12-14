@@ -7,6 +7,10 @@ import {
   type FitCandidate,
 } from '../../products/category-fit';
 import { accessoryRouteFor } from '../../products/accessory-routes';
+import {
+  MACHINE_ROUTE_SOURCES,
+  machineRouteFor,
+} from '../../products/machine-routes';
 import { resolveCategoryKey } from '../../categories/resolve-category-key';
 
 /** How long a parent's children are reused for; a parse asks per product. */
@@ -90,6 +94,16 @@ export class ProductCategoryFitService {
       }
     }
 
+    // Plain drills that came into «Шуруповерты» with a merged supplier
+    // section go to the drill sections (`products/machine-routes.ts`).
+    const drill = machineRouteFor(productName);
+    if (drill && (await this.isMachineRouteSource(categoryId))) {
+      const target = await this.categoryByPathKey(drill);
+      if (target && target.id !== categoryId) {
+        return { fits: false, moveTo: target };
+      }
+    }
+
     // A root names a department, not a kind of item, and the parsers'
     // fallback names nothing at all.
     if (!category?.parentId) return { fits: true };
@@ -101,6 +115,17 @@ export class ProductCategoryFitService {
       await this.siblings(category.parentId, categoryId),
     );
     return fit.moveTo?.id === categoryId ? { fits: true } : fit;
+  }
+
+  /**
+   * Whether the category is one the machine routes sort — compared by id, so
+   * a source reached through an alias or an older key still counts.
+   */
+  private async isMachineRouteSource(categoryId: string): Promise<boolean> {
+    for (const key of MACHINE_ROUTE_SOURCES) {
+      if ((await this.categoryByPathKey(key))?.id === categoryId) return true;
+    }
+    return false;
   }
 
   /** Forget the cached tree — for a test, or after a merge moved branches. */
@@ -141,7 +166,7 @@ export class ProductCategoryFitService {
     // or a renamed section would silently switch a route off.
     if (!row && !this.missingWarned.has(pathKey)) {
       this.missingWarned.add(pathKey);
-      this.logger.warn(`Accessory route target "${pathKey}" does not exist`);
+      this.logger.warn(`Route target "${pathKey}" does not exist`);
     }
     return row;
   }
