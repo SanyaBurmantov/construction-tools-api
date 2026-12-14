@@ -1,0 +1,33 @@
+[
+ {
+  "id": "7f2426ac-03d8-4308-b5a8-6e9570762d9d",
+  "slug": "shlifovalnaya-pnevmaticheskaya-mashinka-mirka-os343db-75h100mm",
+  "url": "https://www.mirka.com/en/p/8991610111/",
+  "checkedAt": "2026-12-14",
+  "specs": {
+   "Орбита": "3 мм",
+   "Подошва": "75×100 мм",
+   "Пылеудаление": "мешок, собственное разрежение"
+  },
+  "note": "OS 343DB = исполнение с мешком; OS343CV (8991600111) — центральный пылеотвод."
+ },
+ {
+  "id": "d997744c-007c-498b-b34f-46769f1394ce",
+  "slug": "sistema-pyleudaleniya-dx08-dlya-dhr280-dhr282-199581-0",
+  "url": "https://www.makita.co.nz/accessories/item/demo-353",
+  "checkedAt": "2026-12-14",
+  "specs": {
+   "Совместимость": "DHR280, DHR282",
+   "Фильтр": "HEPA с механизмом очистки"
+  },
+  "note": "Название у Makita NZ: «Dust Extractor Attachment with HEPA Filter Cleaning Mechanism»; там номер 199579-7, у нас 199581-0 (европейский)."
+ },
+ {
+  "id": "ee0a3145-290f-4702-a75a-ddf5f2fe5392",
+  "slug": "manometr-dlya-izmereniya-davleniya-topliva-v-komplekte-s-perehodnikami-9pr-f-946g08",
+  "url": null,
+  "checkedAt": "2026-12-14",
+  "specs": {},
+  "note": "F-946G08 у производителя не найден (есть MEGATOOLS MT-946G08 на 10 предметов — другой бренд). Текст по данным карточки."
+ }
+]
