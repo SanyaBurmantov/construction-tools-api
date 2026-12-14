@@ -800,6 +800,33 @@ describe('public product payload', () => {
       { url: 'https://th-tool.by/shop/products/real.970.webp' },
     ]);
   });
+
+  // A photo row keeps the supplier's address in `sourceUrl` (the mirror's
+  // key); a bare `images: { orderBy }` sent it to every catalogue and product
+  // page — 1 185 of 1 185 sampled photos on prod, 14.12.
+  it('reads only the drawn photo columns, never the supplier address', async () => {
+    const { service, prisma, productFindMany } = buildService();
+    const productFindFirst = jest.fn<Promise<unknown>, [unknown]>(() =>
+      Promise.reject(new Error('stop after the query')),
+    );
+    (prisma.product as unknown as Record<string, unknown>).findFirst =
+      productFindFirst;
+    const drawn = { id: true, url: true, alt: true };
+
+    await service.findAllFiltered({});
+    const listArgs = productFindMany.mock.calls.find(
+      ([args]) => (args as { include?: object }).include,
+    )?.[0] as { include: { images: { select: object } } };
+    expect(listArgs.include.images.select).toEqual(drawn);
+
+    await expect(service.getProductBySlug('drel')).rejects.toThrow(
+      'stop after the query',
+    );
+    const pageArgs = productFindFirst.mock.calls[0][0] as {
+      include: { images: { select: object } };
+    };
+    expect(pageArgs.include.images.select).toEqual(drawn);
+  });
 });
 
 describe('product field classification', () => {

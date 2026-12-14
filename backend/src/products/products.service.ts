@@ -150,10 +150,20 @@ const PUBLIC_CATEGORY_SELECT = {
   select: { id: true, name: true, slug: true, parentId: true },
 } as const;
 
+/**
+ * The photos as the storefront draws them. The whole row also carried
+ * `sourceUrl` — the photo's address at the supplier, which stays in the
+ * database as the mirror's key (`media.md`) but must not leave the admin.
+ */
+const PUBLIC_IMAGES = {
+  orderBy: { order: 'asc' },
+  select: { id: true, url: true, alt: true },
+} as const;
+
 const LIST_INCLUDE = {
   brand: true,
   category: PUBLIC_CATEGORY_SELECT,
-  images: { orderBy: { order: 'asc' } },
+  images: PUBLIC_IMAGES,
   productSpecs: {
     include: { specification: true },
   },
@@ -326,7 +336,7 @@ export class ProductService {
       include: {
         brand: true,
         category: PUBLIC_CATEGORY_SELECT,
-        images: { orderBy: { order: 'asc' } },
+        images: PUBLIC_IMAGES,
         // Supplier rows are counted, never returned: they carry the purchase
         // URL and our cost, which must not leave the admin surface.
         sourceProducts: {
