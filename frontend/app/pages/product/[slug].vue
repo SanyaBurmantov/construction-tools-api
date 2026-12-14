@@ -241,6 +241,7 @@ const metaDescription = computed(() => {
     currency: p.priceCurrency,
     priceFrom: hasMultipleOffers.value,
     stockStatus: p.stockStatus,
+    specs: p.productSpecs,
   })
 })
 
