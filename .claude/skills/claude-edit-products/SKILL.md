@@ -29,9 +29,9 @@ step is read-only. Within a run the owner does not want a card-by-card review (2
 - **Useful**: it answers what the table under it cannot — what for, how to choose, with what, how
   not to get it wrong. A description that is the name split into lines is a fail even when every
   check passes (owner, 2026-12-10).
-- **True**: knowledge of the kind of item only when established and certain; the card's own figures
-  and model fits only from its data; model-specific engineering (belt vs chain, engine codes, years)
-  only from the data (`WRITING.md`).
+- **Verified** — follow [WRITING.md](WRITING.md) for each SKU. Search the web for the
+  manufacturer's exact variant, compare its documented contents with the shop's offer
+  and record the evidence or gaps. Never infer a full kit from a partial list.
 - **Unique**: shingles of 4 content words by stems against the supplier text — under 50% is refused;
   Claude's texts reach a median of 100%. Supplier texts sit on dozens of shops (21vek, shop.by,
   toolspro.by… 93–100% copies).
@@ -67,7 +67,9 @@ node $H/apply.js $W/cards.json $W/texts.json           # 6, writes + «изме�
 1. **Export.** Each card carries `supplierShort`/`supplierDescription` (what is on the site now —
    the source of facts, never a draft), `specs` (paperwork fields removed), the old SEO pair. The
    file is the **rollback**.
-2. **Brief**: `WRITING.md` plus the run's goal (ad keywords, Google queries per card…).
+2. **Research and brief** — include `WRITING.md`, the selection goal and the verification
+   record and search intent for each SKU. If official facts extend the export, use a separate
+   `check-cards.json` for validation. Keep `cards.json` for publication and rollback.
 3. **Write** — one subagent, parts of 20, each part to a full pass of the check before the next.
    Start as the export grows. Review a pair of similar cards against their sources using
    WRITING.md before scaling up. Ask for a report every five parts.
@@ -84,7 +86,7 @@ node $H/apply.js $W/cards.json $W/texts.json           # 6, writes + «изме�
    including title, meta description and both visible descriptions. Allow for page caching.
 7. **Record** `cards.json`, `final.json` (what was written), `report.json`, `rollback.json` (`[{id,
    descriptionShort: supplierShort, descriptionFull: supplierDescription, seoTitle: oldSeoTitle ??
-   "", seoDescription: oldSeoDescription ?? ""}]`), the brief and a README in
+   "", seoDescription: oldSeoDescription ?? ""}]`), per-SKU sources, the brief and a README in
    `ai-pilot/<skill>-<date>/` and commit them; a re-measure date in `ToDo.md`.
 
 **Rollback**: `node $H/apply.js cards.json rollback.json --rollback` (writes the supplier text and the
