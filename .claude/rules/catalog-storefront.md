@@ -168,7 +168,10 @@ Product pages are `og:type=product` with `product:price:*`. `Offer.itemCondition
 (`nameShared` from `GET /categories/:slug`; 90 names × 212 categories in Dec
 2026) gets its parent in the template title and description — «Дрели
 (Электроинструмент)» — `categoryTitleName` in `utils/category-seo.ts`; a
-written `seoTitle` still wins. A category's `seoDescription` equal to its name counts as
+written `seoTitle` still wins. `Offer.availability` is InStock / BackOrder only
+for `in_stock` / `out_of_stock`; «Уточняйте наличие» leaves it out. The
+listing order always ends in `id` (`DEFAULT_LISTING_ORDER`): same-named twins
+tied on rank and name and OFFSET paging repeated one and lost the other. A category's `seoDescription` equal to its name counts as
 empty and the template is used until an AI task writes one — and **nothing
 seeds that echo any more**: `CategoryTreeService` created every category with
 `seoTitle`/`seoDescription` = its own name (2 715 of 3 312 rows on prod,

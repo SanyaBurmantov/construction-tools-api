@@ -297,10 +297,11 @@ useHead(() => {
       '@type': 'Offer',
       price: p.priceValue,
       priceCurrency: currency.value,
-      availability:
-        p.stockStatus === 'out_of_stock'
-          ? 'https://schema.org/BackOrder'
-          : 'https://schema.org/InStock',
+      // «Уточняйте наличие» (any other status, as useProductActions labels it)
+      // is not a promise of stock: the field is left out rather than say
+      // InStock (SEO audit, 14.12: 10 of 100 cards).
+      ...(p.stockStatus === 'in_stock' ? { availability: 'https://schema.org/InStock' } : {}),
+      ...(p.stockStatus === 'out_of_stock' ? { availability: 'https://schema.org/BackOrder' } : {}),
       itemCondition: offerItemCondition([
         p.name,
         p.category?.name,
