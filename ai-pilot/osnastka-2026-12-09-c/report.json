@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-09",
+  "categorySlug": "osnastka-k-elektroinstrumentu",
+  "source": "https://gost.by/api/products",
+  "cards": 500,
+  "fields": {
+    "descriptionShort": 500,
+    "descriptionFull": 500,
+    "seoTitle": 500,
+    "seoDescription": 500
+  },
+  "branches": {
+    "sverlenie": 172,
+    "osnastka-dlya-drelei-shurupovertov": 49,
+    "shlifovanie-i-polirovanie": 65,
+    "pily-i-pilki": 12,
+    "osnastka-dlya-uglovyh-shlifmashin": 31,
+    "osnastka-k-elektroinstrumentu-koronki": 10,
+    "frezerovanie": 11,
+    "almaznaya-rezka-shlifovanie-i-sverlenie": 36,
+    "prinadlezhnosti-dlya-elektroinstrumenta": 60,
+    "razrushenie-kamnya-i-betona": 30,
+    "osnastka-dlya-mnogofunkcionalnogo-instrumenta": 14,
+    "nabory-osnastki": 8,
+    "osnastka-dlya-impulsnyh-payalnikov-dlya-plastika-wortex": 2
+  },
+  "uniquenessAgainstPublicSnapshot": {
+    "descriptionShort": {
+      "median": 100.0,
+      "min": 50,
+      "comparedCards": 500
+    },
+    "descriptionFull": {
+      "median": 100.0,
+      "min": 75,
+      "comparedCards": 500
+    }
+  },
+  "aiDetector": "not-run",
+  "baseline": "admin-api",
+  "published": 500,
+  "verifiedOnPublicApi": 500,
+  "markedAi": 500,
+  "replacements": 0,
+  "remainingToPublish": 0,
+  "previousBatchOverlap": 0,
+  "publishedAt": "2026-12-09T08:10:28.683898+00:00"
+}

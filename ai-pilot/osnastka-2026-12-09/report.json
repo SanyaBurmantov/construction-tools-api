@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "categorySlug": "osnastka-k-elektroinstrumentu",
+  "source": "https://gost.by/api/products",
+  "cards": 500,
+  "fields": {
+    "descriptionShort": 500,
+    "descriptionFull": 500,
+    "seoTitle": 500,
+    "seoDescription": 500
+  },
+  "branches": {
+    "sverlenie": 101,
+    "osnastka-dlya-drelei-shurupovertov": 100,
+    "shlifovanie-i-polirovanie": 75,
+    "pily-i-pilki": 67,
+    "osnastka-dlya-uglovyh-shlifmashin": 69,
+    "osnastka-k-elektroinstrumentu-koronki": 66,
+    "frezerovanie": 22
+  },
+  "uniquenessAgainstPublicSnapshot": {
+    "descriptionShort": {
+      "median": 100.0,
+      "min": 61.5,
+      "comparedCards": 500
+    },
+    "descriptionFull": {
+      "median": 100.0,
+      "min": 63.6,
+      "comparedCards": 500
+    }
+  },
+  "aiDetector": "not-run",
+  "baseline": "admin-api",
+  "published": 500,
+  "verifiedOnPublicApi": 500,
+  "markedAi": 500,
+  "replacements": 8,
+  "remainingToPublish": 0,
+  "publishedAt": "2026-12-09T07:46:14.976238+00:00",
+  "initialCardsFoundInPendingAi": 464,
+  "deepSeekCancellation": {
+    "cancelled": 109,
+    "alreadyFinished": 0,
+    "pendingItemsInCancelledTasks": 24280,
+    "deepSeekActiveAfter": 0,
+    "otherActiveAfter": 0,
+    "checkedAt": "2026-12-09T07:46:14.927Z"
+  }
+}

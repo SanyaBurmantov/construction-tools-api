@@ -25,3 +25,4 @@ hs_err_pid*.log
 # real storefront is frontend/. Untracked rather than deleted so whoever wants
 # anything out of it still can; safe to `rm -rf` once nobody does.
 frontend-new/
+.agents/
