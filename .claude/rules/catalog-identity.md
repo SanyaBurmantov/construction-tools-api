@@ -309,6 +309,25 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   bits, the BULL/WORTEX one-battery lines (their 38 drill-drivers wait for a
   check). Analysis: `seo/obedinenie-razdelov-2026-12-14.md` (drills and
   compressors there too; compressors are already one section — no merge).
+  **The same day, three more kinds** (owner: «свёрла плюс УШМ и
+  гайковёрты»; Codex's part 2 of the same file ranked them). Metal drills —
+  ~1 200 in 11 sections, «сверло по металлу» 135 936 a month — gather in
+  «Оснастка / Сверление / Сверла по металлу»: the spiral and stepped
+  supplier sections move under it **with their URLs** (articles render
+  product blocks of `sverla-spiralnye-po-metallu` and `sverla-stupenchatye`
+  by slug — a merge would have emptied them), the hand-tool «Сверла, фрезы»
+  is merged in, and `metalDrillRouteFor` (`accessory-routes.ts`, rule v4)
+  sends on what a «по металлу» section holds that is not a metal drill: 58
+  SDS bits, 15 concrete and wood drills, 62 stepped drills to their section,
+  12 reamers and an extractor set to «Металлообработка» — simulated on all
+  1 126 names. Angle grinders: the two general sections merge into «Угловые
+  шлифмашины (болгарки)», the two cordless twins into «Аккумуляторные УШМ»,
+  which becomes its subsection. Impact wrenches: the 7-item twin merges into
+  «Электроинструмент / Гайковерты», both cordless sections become
+  subsections. **Why it stays fixed** (the cause, not the symptom): a merge
+  or a move leaves the supplier's old breadcrumb as a `CategoryPathAlias`,
+  so the next parse lands in the survivor; the routes run inside
+  `ProductIdentityService.save()`, so a re-parse cannot put a product back.
 
 - **A category named after a supplier's article number is not a category**
   (2026-12-06). «Аксессуары / Брелоки» had 14 children, 12 of them named

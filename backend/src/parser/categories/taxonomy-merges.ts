@@ -1379,6 +1379,77 @@ export const TAXONOMY_MERGES: TaxonomyMerge[] = [
     asChild: true,
   },
 
+  // Metal drills, angle grinders and impact wrenches, 2026-12-14 (owner:
+  // «давай свёрла плюс УШМ и гайковёрты»), the same way as the screwdrivers:
+  // one department per kind (`seo/obedinenie-razdelov-2026-12-14.md`, part 2).
+  //
+  // ~1 200 metal drills sat in 11 sections — «сверло по металлу» is
+  // 135 936 a month in Wordstat, and our page for it stood at 33. They
+  // gather in the advertised «Оснастка»: the spiral and stepped sections
+  // move under «Сверла по металлу» with their URLs (articles show products
+  // of both by slug), the hand-tool «Сверла, фрезы» (315 metal drills and
+  // 39 stepped) is merged in; concrete and wood drills, reamers and
+  // extractor sets are sent on by name (`products/accessory-routes.ts`,
+  // `metalDrillRouteFor`).
+  {
+    from: 'nabory-instrumentov-i-specinstrument/rezhushchii-instrument/sverla-spiralnye-po-metallu',
+    into: 'osnastka-k-elektroinstrumentu/sverlenie/sverla-po-metallu',
+    why: '569 спиральных свёрл по металлу — подразделом «Свёрл по металлу», адрес остаётся (на него ссылаются статьи)',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/rezhushchii-instrument/sverla-stupenchatye',
+    into: 'osnastka-k-elektroinstrumentu/sverlenie/sverla-po-metallu',
+    why: '19 ступенчатых свёрл — подразделом «Свёрл по металлу»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/metalloobrabotka/sverla-frezy',
+    into: 'osnastka-k-elektroinstrumentu/sverlenie/sverla-po-metallu',
+    why: '369 товаров: 315 свёрл по металлу и 39 ступенчатых, фрез нет',
+  },
+
+  // Angle grinders: 275 in seven sections, two general and two cordless
+  // twins. The survivor carries «болгарки» in its name and sits right under
+  // «Электроинструмент»; the other one brings its one- and two-handed
+  // subsections. The cordless twins fold into the shorter «Аккумуляторные
+  // УШМ» (the one with impressions), which becomes a subsection.
+  {
+    from: 'elektroinstrument/obshchestroitelnyi-instrument/ugloshlifmashiny',
+    into: 'elektroinstrument/uglovye-shlifmashiny-bolgarki',
+    why: '96 УШМ с подразделами одноручных и двуручных к 86 в «Угловых шлифмашинах (болгарках)»',
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornaya-tehnika/akkumulyatornye-ugloshlifmashiny',
+    into: 'elektroinstrument/akkumulyatornye-ushm',
+    why: '50 аккумуляторных УШМ к 28 — один вид под двумя названиями',
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornye-ushm',
+    into: 'elektroinstrument/uglovye-shlifmashiny-bolgarki',
+    why: 'аккумуляторные УШМ — подразделом «Угловых шлифмашин»',
+    asChild: true,
+  },
+
+  // Impact wrenches: 294 in seven sections.
+  {
+    from: 'elektroinstrument/obshchestroitelnyi-instrument/gaikoverty',
+    into: 'elektroinstrument/gaikoverty',
+    why: '7 сетевых гайковёртов — тот же раздел под «Общестроительным инструментом»',
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornaya-tehnika/akkumulyatornye-gaikoverty',
+    into: 'elektroinstrument/gaikoverty',
+    why: '79 аккумуляторных гайковёртов — подразделом «Гайковертов»',
+    asChild: true,
+  },
+  {
+    from: 'elektroinstrument/gaikoverty-akkumulyatornye-udarnye',
+    into: 'elektroinstrument/gaikoverty',
+    why: '94 ударных аккумуляторных — подразделом «Гайковертов»',
+    asChild: true,
+  },
+
   // Left over from folding «Измерительные приборы и инструменты» into
   // «Измерительный инструмент» the same night: the same kinds named twice.
   {

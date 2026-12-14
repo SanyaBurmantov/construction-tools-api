@@ -30,6 +30,8 @@
 
 const O = 'osnastka-k-elektroinstrumentu';
 const DRILLING = `${O}/sverlenie`;
+const METAL_DRILLS = `${DRILLING}/sverla-po-metallu`;
+const STEPPED_DRILLS = `${METAL_DRILLS}/sverla-stupenchatye`;
 const HOLE_SAWS = `${O}/koronki`;
 const DIAMOND = `${O}/almaznaya-rezka-shlifovanie-i-sverlenie`;
 const DRIVERS = `${O}/osnastka-dlya-drelei-shurupovertov`;
@@ -76,7 +78,8 @@ export const ACCESSORY_ROUTE_SOURCES = [
 /** Every section a route can name — the spec checks each is in the list. */
 export const ACCESSORY_ROUTE_TARGETS = [
   DRILLING,
-  `${DRILLING}/sverla-po-metallu`,
+  METAL_DRILLS,
+  STEPPED_DRILLS,
   `${DRILLING}/sverla-po-derevu`,
   `${DRILLING}/sverla-po-betonu-dlya-perforatorov-sds-plus`,
   `${DRILLING}/sverla-po-betonu-dlya-perforatorov-sds-max`,
@@ -175,12 +178,12 @@ function drill(n: string): string {
     return `${DRILLING}/sverla-po-betonu-dlya-perforatorov-sds-max`;
   if (SDS_PLUS.test(n))
     return `${DRILLING}/sverla-po-betonu-dlya-perforatorov-sds-plus`;
-  if (/по металлу|hss/.test(n)) return `${DRILLING}/sverla-po-metallu`;
+  if (/по металлу|hss/.test(n)) return METAL_DRILLS;
   if (/по дереву|перов|форстнер/.test(n)) return `${DRILLING}/sverla-po-derevu`;
   if (/по стеклу|кафел|керам|плитк|ceramic/.test(n)) {
     return `${DRILLING}/sverla-po-steklu-kafelyu-keramike-keramogranitu`;
   }
-  if (/^сверл\S* по (бетону|камню)/.test(n)) {
+  if (/^(набор\S* )?сверл\S* по (бетону|камню)/.test(n)) {
     return `${DRILLING}/sverla-po-betonu-kamnyu-cilindricheskii-hvostovik`;
   }
   return DRILLING;
@@ -217,7 +220,12 @@ function bit(n: string): string {
  * where two could match («Набор бит» before «Набор …» of anything else).
  */
 const ROUTES: Array<[RegExp, (n: string) => string | null]> = [
-  // Drilling. «Набор сверл» follows the drills; «Сверло-фреза» is a drill.
+  // Drilling. Stepped drills have a section of their own (2026-12-14);
+  // «Набор сверл» follows the drills; «Сверло-фреза» is a drill.
+  [
+    /^(набор\S* )?(ступен\S* сверл|сверл\S* (по металлу )?ступен)/,
+    () => STEPPED_DRILLS,
+  ],
   [/^(набор\S* )?(алмазн\S* )?(сверл(о|а)?([ -]|$)|бур(ы|ов)?( |$))/, drill],
   // Hole saws and the self-feed bits that cut the same holes in wood.
   [/^(набор\S* )?(алмазн\S* )?корон(к|ок)/, holeSaw],
@@ -401,6 +409,52 @@ function gardenRoute(n: string): string | null {
   return null;
 }
 
+function routeByName(n: string): string | null {
+  for (const [starts, route] of ROUTES) {
+    if (starts.test(n)) return route(n);
+  }
+  return null;
+}
+
+/**
+ * The metal-drill sections (2026-12-14, `taxonomy-merges.ts`): «Сверла по
+ * металлу» in «Оснастка» and the two supplier sections gathered into it —
+ * «Сверла спиральные по металлу» (moved under it, its old key) and «Сверла,
+ * фрезы» (merged in). A section that says «по металлу» makes a drill that
+ * names no material a metal drill, so only what the name says is something
+ * else moves: concrete and wood drills, SDS bits, Forstner bits, stepped
+ * drills to their own section, and the hand reamers and extractor sets that
+ * came with the supplier's «Режущий инструмент». Checked on every name of
+ * the three (1 438, 2026-12-14).
+ */
+export const METAL_DRILL_SOURCES = [
+  METAL_DRILLS,
+  'nabory-instrumentov-i-specinstrument/rezhushchii-instrument/sverla-spiralnye-po-metallu',
+  'ruchnoi-instrument/metalloobrabotka/sverla-frezy',
+];
+
+const METALWORKING = 'ruchnoi-instrument/metalloobrabotka';
+export const METAL_DRILL_TARGETS = [
+  `${METALWORKING}/razvertki`,
+  `${METALWORKING}/ekstraktory`,
+];
+
+/**
+ * Where a product of a metal-drill section belongs, or null to leave it.
+ * Supplier article codes in front of the name («TDB103K5 Сверло …») are
+ * skipped.
+ */
+export function metalDrillRouteFor(
+  productName: string | null | undefined,
+): string | null {
+  if (!productName) return null;
+  const n = normalize(productName).replace(/^[a-z0-9-]*\d[a-z0-9-]* /, '');
+  if (/^развертк/.test(n)) return `${METALWORKING}/razvertki`;
+  if (/^набор\S* экстрактор/.test(n)) return `${METALWORKING}/ekstraktory`;
+  const route = routeByName(n);
+  return route === DRILLING || route === METAL_DRILLS ? null : route;
+}
+
 /**
  * The `pathKey` of the section a product from `categoryPathKey` belongs in, or
  * null to leave it where it is (another category, or a name no route knows).
@@ -417,8 +471,7 @@ export function accessoryRouteFor(
     return null;
   }
   const n = normalize(productName);
-  for (const [starts, route] of ROUTES) {
-    if (starts.test(n)) return route(n);
-  }
+  const route = ROUTES.find(([starts]) => starts.test(n));
+  if (route) return route[1](n);
   return categoryPathKey.startsWith(POWER_TOOLS) ? gardenRoute(n) : null;
 }
