@@ -1,0 +1,29 @@
+[
+ {
+  "id": "88ee80af-8361-4cc2-90cd-7c2d039f1c6a",
+  "url": "https://www.makita.co.nz/products/model/DUB362Z",
+  "checkedAt": "2026-12-15",
+  "specs": {
+   "Питание": "2 × 18 В LXT (36 В)",
+   "Макс. объём воздуха": "13,4 м³/мин",
+   "Объём воздуха на малой скорости": "6,9 м³/мин"
+  }
+ },
+ {
+  "id": "c7aa06eb-942e-49c8-9ef1-73169a9f978e",
+  "url": "https://makita.com.co/sites/default/files/hp1631_30_view.pdf",
+  "checkedAt": "2026-12-15",
+  "specs": {
+   "Патрон": "быстрозажимной"
+  },
+  "note": "HP1631 keyless, HP1630 keyed; ключ S-13 только у HP1630 (инструкция)"
+ },
+ {
+  "id": "87e27f02-af17-4519-ade0-180b5b4e7933",
+  "url": "https://makita.com.co/sites/default/files/hp1631_30_view.pdf",
+  "checkedAt": "2026-12-15",
+  "specs": {
+   "Патрон": "ключевой, ключ S-13"
+  }
+ }
+]

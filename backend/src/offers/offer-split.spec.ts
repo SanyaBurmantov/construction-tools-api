@@ -39,6 +39,22 @@ describe('planSplit', () => {
     ).toEqual([]);
   });
 
+  // tools.by lists UB1103 and UB1103-1: one blower, merged by an admin.
+  it('leaves an offer a merge brought here on the card', () => {
+    const merged = { ...offer('a', 'UB1103', 'tools'), merged: true };
+    expect(planSplit([merged, offer('b', 'UB1103-1', 'tools')])).toEqual([]);
+    expect(planSplit([offer('b', 'UB1103-1', 'tools'), merged])).toEqual([]);
+  });
+
+  it('still splits the articles nobody merged', () => {
+    const merged = { ...offer('a', 'F-1', 'th'), merged: true };
+    expect(
+      planSplit([offer('b', 'RF-1'), merged, offer('c', 'PA-1')]).map(
+        (g) => g.article,
+      ),
+    ).toEqual(['PA1']);
+  });
+
   it('normalises articles', () => {
     expect(articleKey('C0044[ GM ]')).toBe('C0044GM');
     expect(articleKey(null)).toBe('');
