@@ -1,0 +1,76 @@
+{
+ "before": [
+  {
+   "id": "840d1338-e270-4562-b870-99d7e6155713",
+   "name": "038K6M3000 Компрессометр для бензиновых двигателей 0-20 бар.",
+   "categoryId": "964ba905-87c0-4bc7-bf5a-192a3e71306f",
+   "lockedFields": [
+    "seoTitle",
+    "seoDescription",
+    "descriptionShort",
+    "descriptionFull"
+   ]
+  },
+  {
+   "id": "3e76aa31-1fb9-4e28-b5bc-74a10d386796",
+   "name": "Удлинитель 3м (4 роз., 2,2кВт, б/з, ПВС 2х0,75) Юпитер",
+   "categoryId": "c0b4def8-097d-4e87-8d3a-f6d2cf1a6772",
+   "lockedFields": [
+    "descriptionShort",
+    "descriptionFull",
+    "seoTitle",
+    "seoDescription"
+   ]
+  },
+  {
+   "id": "7125f52f-68d8-422a-98dc-aaa2ca3f72eb",
+   "name": "Дрель ударная WORTEX DS 1307-1 в кор. 800 Вт, 1 скор, 25 мм в дер., ключевой патрон 13 мм.",
+   "categoryId": "bf516835-bc41-48c0-acc7-6075190d8718",
+   "lockedFields": [
+    "descriptionShort",
+    "descriptionFull",
+    "seoTitle",
+    "seoDescription"
+   ]
+  },
+  {
+   "id": "4fa3b67f-6ecb-42e3-80f6-9a6a6e9961ff",
+   "name": "Воздуходувка электрическая MAKITA UB 1103 в кор.",
+   "categoryId": "ad241f61-f024-44f4-96cb-08a8000d0a03",
+   "lockedFields": [
+    "descriptionShort",
+    "descriptionFull",
+    "seoTitle",
+    "seoDescription"
+   ]
+  },
+  {
+   "id": "43ea4c4e-c898-442f-8f12-cc104e321b1b",
+   "name": "Воздуходувка электрическая MAKITA UB 1103 в кор.",
+   "categoryId": "ad241f61-f024-44f4-96cb-08a8000d0a03",
+   "lockedFields": []
+  }
+ ],
+ "after": [
+  {
+   "id": "840d1338-e270-4562-b870-99d7e6155713",
+   "name": "Компрессометр Spin 04.053.00 для бензиновых двигателей, 0–20 бар"
+  },
+  {
+   "id": "3e76aa31-1fb9-4e28-b5bc-74a10d386796",
+   "name": "Удлинитель Юпитер JP8101-25, 3 м, 4 розетки, 2,2 кВт, без заземления, ПВС 2×0,75"
+  },
+  {
+   "id": "7125f52f-68d8-422a-98dc-aaa2ca3f72eb",
+   "name": "Дрель ударная Wortex DS 1307-1, 800 Вт, ключевой патрон 13 мм"
+  },
+  {
+   "id": "4fa3b67f-6ecb-42e3-80f6-9a6a6e9961ff",
+   "categoryId": "45c7743f-fcc0-43d9-bdfd-c54c23811ecf"
+  },
+  {
+   "id": "43ea4c4e-c898-442f-8f12-cc104e321b1b",
+   "categoryId": "45c7743f-fcc0-43d9-bdfd-c54c23811ecf"
+  }
+ ]
+}
