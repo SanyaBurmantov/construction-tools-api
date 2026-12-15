@@ -1579,6 +1579,8 @@ model PageView {
   source    String?
   /// Entry page: the external referrer's host. 404: the full address of the
   /// page that linked to it (ours or someone else's), ≤ 500 characters.
+  /// Any other page: the path of our page the visitor came from (since
+  /// 2026-12-15 — «переходы в карточки»).
   referrer  String?
 
   @@index([createdAt])

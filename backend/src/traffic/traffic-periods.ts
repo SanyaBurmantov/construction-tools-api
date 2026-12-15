@@ -38,6 +38,15 @@ export function monthStart(now: Date, offset = 0): Date {
   );
 }
 
+/** UTC instant of 00:00 Minsk on the day `offset` days away (0 = today). */
+export function dayStart(now: Date, offset = 0): Date {
+  const m = minsk(now);
+  return new Date(
+    Date.UTC(m.getUTCFullYear(), m.getUTCMonth(), m.getUTCDate() + offset) -
+      MINSK_OFFSET_MS,
+  );
+}
+
 /** Day of the month today in Minsk (1-based) and the month's length. */
 export function dayOfMonth(now: Date): number {
   return minsk(now).getUTCDate();

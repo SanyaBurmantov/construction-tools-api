@@ -1,0 +1,1237 @@
+{
+ "metrika": {
+  "landings": [
+   {
+    "path": "/",
+    "visits": 164
+   },
+   {
+    "path": "/catalog/osnastka-k-elektroinstrumentu",
+    "visits": 111
+   },
+   {
+    "path": "/cart",
+    "visits": 101
+   },
+   {
+    "path": "/catalog/elektroinstrument",
+    "visits": 72
+   },
+   {
+    "path": "/catalog/nerzhaveyushchii-krepezh",
+    "visits": 66
+   },
+   {
+    "path": "/catalog/pnevmaticheskoe-i-gidravlicheskoe-oborudovanie",
+    "visits": 42
+   },
+   {
+    "path": "/catalog",
+    "visits": 21
+   },
+   {
+    "path": "/product/lopata-snegovaya-polikarbonat-460h400mm-s-alyum-cherenkom-startul-profi-st9057-4",
+    "visits": 14
+   },
+   {
+    "path": "/product/manometr-dlya-izmereniya-davleniya-topliva-v-komplekte-s-perehodnikami-9pr-f-946g08",
+    "visits": 12
+   },
+   {
+    "path": "/product/orbitalnaya-ploskoshlifovalnaya-mashinka-mirka-os343cv-75h100mm",
+    "visits": 12
+   },
+   {
+    "path": "/catalog/podemniki-dlya-sto-b-u",
+    "visits": 9
+   },
+   {
+    "path": "/product/shlifovalnaya-pnevmaticheskaya-mashinka-mirka-os343db-75h100mm",
+    "visits": 9
+   },
+   {
+    "path": "/contacts",
+    "visits": 8
+   },
+   {
+    "path": "/product/cilindr-gidravlicheskii-dlya-pressa-gidravlicheskogo-50t-v-komplekte-s-nasosom-i-manometrom",
+    "visits": 8
+   },
+   {
+    "path": "/product/sistema-pyleudaleniya-dx08-dlya-dhr280-dhr282-199581-0",
+    "visits": 7
+   }
+  ],
+  "pages": [
+   {
+    "path": "/",
+    "views": 242
+   },
+   {
+    "path": "/cart",
+    "views": 125
+   },
+   {
+    "path": "/product/manometr-dlya-izmereniya-davleniya-topliva-v-komplekte-s-perehodnikami-9pr-f-946g08",
+    "views": 122
+   },
+   {
+    "path": "/catalog/osnastka-k-elektroinstrumentu",
+    "views": 116
+   },
+   {
+    "path": "/catalog/elektroinstrument",
+    "views": 74
+   },
+   {
+    "path": "/catalog/nerzhaveyushchii-krepezh",
+    "views": 67
+   },
+   {
+    "path": "/catalog/pnevmaticheskoe-i-gidravlicheskoe-oborudovanie",
+    "views": 45
+   },
+   {
+    "path": "/catalog",
+    "views": 38
+   },
+   {
+    "path": "/product/orbitalnaya-ploskoshlifovalnaya-mashinka-mirka-os343cv-75h100mm",
+    "views": 29
+   },
+   {
+    "path": "/product/lopata-snegovaya-polikarbonat-460h400mm-s-alyum-cherenkom-startul-profi-st9057-4",
+    "views": 22
+   },
+   {
+    "path": "/product/shlifovalnaya-pnevmaticheskaya-mashinka-mirka-os343db-75h100mm",
+    "views": 17
+   },
+   {
+    "path": "/catalog/podemniki-dlya-sto-b-u",
+    "views": 12
+   },
+   {
+    "path": "/product/cilindr-gidravlicheskii-dlya-pressa-gidravlicheskogo-50t-v-komplekte-s-nasosom-i-manometrom",
+    "views": 10
+   },
+   {
+    "path": "/product/6474536-1-2-dinamometricheskii-klyuch-dlya-pravoi-i-levoi-rezby-40-210nm-force",
+    "views": 9
+   },
+   {
+    "path": "/contacts",
+    "views": 8
+   }
+  ],
+  "sources": [
+   {
+    "source": "Переходы из поисковых систем · Google",
+    "visits": 316
+   },
+   {
+    "source": "Переходы по рекламе · Google Ads",
+    "visits": 287
+   },
+   {
+    "source": "Прямые заходы",
+    "visits": 271
+   },
+   {
+    "source": "Внутренние переходы · gost.by",
+    "visits": 85
+   },
+   {
+    "source": "Переходы по ссылкам на сайтах · l.threads.com",
+    "visits": 20
+   },
+   {
+    "source": "Переходы из поисковых систем · Яндекс",
+    "visits": 19
+   },
+   {
+    "source": "Переходы по ссылкам на сайтах · metrika.yandex.by",
+    "visits": 9
+   },
+   {
+    "source": "Переходы с сохранённых страниц",
+    "visits": 8
+   },
+   {
+    "source": "Переходы по ссылкам на сайтах · e.mail.ru",
+    "visits": 6
+   },
+   {
+    "source": "Переходы по ссылкам на сайтах · zovplita.bitrix24.by",
+    "visits": 6
+   },
+   {
+    "source": "Переходы из социальных сетей · instagram.com",
+    "visits": 5
+   }
+  ],
+  "robotVisits30": 0,
+  "note": "с роботами, только после cookie-согласия"
+ },
+ "own": {
+  "landings": [
+   {
+    "path": "/",
+    "visits": 501
+   },
+   {
+    "path": "/catalog/osnastka-k-elektroinstrumentu",
+    "visits": 331
+   },
+   {
+    "path": "/catalog/hoztovary",
+    "visits": 268
+   },
+   {
+    "path": "/stati/bu-podemnik-dlya-sto-chto-proverit",
+    "visits": 268
+   },
+   {
+    "path": "/catalog",
+    "visits": 265
+   },
+   {
+    "path": "/catalog/nerzhaveyushchii-krepezh",
+    "visits": 201
+   },
+   {
+    "path": "/catalog/elektroinstrument",
+    "visits": 200
+   },
+   {
+    "path": "/catalog/pnevmaticheskoe-i-gidravlicheskoe-oborudovanie",
+    "visits": 149
+   },
+   {
+    "path": "/cart",
+    "visits": 65
+   },
+   {
+    "path": "/product/manometr-dlya-izmereniya-davleniya-topliva-v-komplekte-s-perehodnikami-9pr-f-946g08",
+    "visits": 48
+   },
+   {
+    "path": "/catalog/specodezhda",
+    "visits": 47
+   },
+   {
+    "path": "/catalog/podemniki-dlya-sto-b-u",
+    "visits": 32
+   },
+   {
+    "path": "/catalog/oprokidyvatel-avto",
+    "visits": 21
+   },
+   {
+    "path": "/catalog/kostyumy-rabochie",
+    "visits": 20
+   },
+   {
+    "path": "/catalog/sredstva-individualnoi-zashchity-i-specodezhda",
+    "visits": 20
+   }
+  ],
+  "pages": [
+   {
+    "path": "/catalog/osnastka-k-elektroinstrumentu",
+    "views": 719
+   },
+   {
+    "path": "/catalog",
+    "views": 707
+   },
+   {
+    "path": "/",
+    "views": 583
+   },
+   {
+    "path": "/cart",
+    "views": 331
+   },
+   {
+    "path": "/catalog/elektroinstrument",
+    "views": 308
+   },
+   {
+    "path": "/catalog/krepezh",
+    "views": 296
+   },
+   {
+    "path": "/compare",
+    "views": 276
+   },
+   {
+    "path": "/catalog/hoztovary",
+    "views": 273
+   },
+   {
+    "path": "/stati/bu-podemnik-dlya-sto-chto-proverit",
+    "views": 269
+   },
+   {
+    "path": "/catalog/nerzhaveyushchii-krepezh",
+    "views": 269
+   },
+   {
+    "path": "/catalog/instrument-dlya-kuzovnogo-remonta-i-zhestyanyh-rabot",
+    "views": 269
+   },
+   {
+    "path": "/product/almaznyi-gibkii-shlifkrug-cherepashka-100mm-p50-suh-gepard-gp5023-50",
+    "views": 268
+   },
+   {
+    "path": "/product/almaznyi-gibkii-shlifkrug-cherepashka-100mm-p800-suh-gepard-gp5023-800",
+    "views": 268
+   },
+   {
+    "path": "/product/almaznyi-gibkii-shlifkrug-cherepashka-100mm-p1500-suh-gepard-gp5023-1500",
+    "views": 268
+   },
+   {
+    "path": "/product/zaklepka-rezbovaya-shestigrannaya-m8-cilindricheskii-bortik-belyi-cink-10-sht-v-zip-loke-starfix-smz1-44217-10",
+    "views": 268
+   }
+  ],
+  "note": "все посетители, 30 дней"
+ },
+ "popular": [
+  "tretya-ruka-dlya-shms-4639-5id-nordberg-46h",
+  "038k6m3000-kompressometr-dlya-benzinovyh-dvigatelei-0-20-bar",
+  "bumaga-nazhdachnaya-samoochishchayushchayasya-180-230-280-5sht-up",
+  "klyuchi-g-obraznye-6-grannye-dlinnye-nabor-9pr-1-5-2-2-5-3-6-8-10mm",
+  "nabor-instrumentov-v-yashchike-357pr-f-55320",
+  "vakuumnyi-nasos-odnostupenchatyi-170-l-min-nordberg-nfp117",
+  "smazochno-ochistitelnaya-smes-wd-40-5-l",
+  "regulyator-davleniya-vozduha-1-4-0-10bar-rab-temperatura-5-60",
+  "shlang-pvh-maslostoikii-4mm-h-6mm-h-25m",
+  "podshlemnik-shapka-vyazanaya-dvoinaya-chernaya"
+ ],
+ "search": {
+  "totals": {
+   "searches": 262,
+   "terms": 221,
+   "zero": 17,
+   "zeroShare": 0.0648854961832061,
+   "clicks": 169,
+   "clickRate": 0.6450381679389313,
+   "searchers": 92
+  },
+  "top": [
+   {
+    "term": "маска полнолицевая без фильтра 6950",
+    "searches": 8,
+    "results": 14,
+    "clicks": 2,
+    "clickRate": 0.25,
+    "lastAt": "2026-12-11T07:10:40.272Z"
+   },
+   {
+    "term": "диск пильный 350",
+    "searches": 4,
+    "results": 3,
+    "clicks": 1,
+    "clickRate": 0.25,
+    "lastAt": "2026-12-04T15:21:01.832Z"
+   },
+   {
+    "term": "rt-iw2900",
+    "searches": 3,
+    "results": 22,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T16:05:38.751Z"
+   },
+   {
+    "term": "шпатель",
+    "searches": 3,
+    "results": 2445,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T01:30:00.710Z"
+   },
+   {
+    "term": "4932471309",
+    "searches": 3,
+    "results": 1178,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-04T13:43:38.877Z"
+   },
+   {
+    "term": "hw1000c",
+    "searches": 3,
+    "results": 5,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-11-20T07:34:50.828Z"
+   },
+   {
+    "term": "f-55320",
+    "searches": 2,
+    "results": 2,
+    "clicks": 2,
+    "clickRate": 1,
+    "lastAt": "2026-12-14T18:39:24.508Z"
+   },
+   {
+    "term": "пневматическая орбитальная шлифовальная машинка",
+    "searches": 2,
+    "results": 463,
+    "clicks": 1,
+    "clickRate": 0.5,
+    "lastAt": "2026-12-11T22:07:31.212Z"
+   },
+   {
+    "term": "mirka",
+    "searches": 2,
+    "results": 820,
+    "clicks": 2,
+    "clickRate": 1,
+    "lastAt": "2026-12-11T22:05:35.750Z"
+   },
+   {
+    "term": "4мм х 6мм х 25м",
+    "searches": 2,
+    "results": 59,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-11T07:10:28.763Z"
+   },
+   {
+    "term": "отвертка",
+    "searches": 2,
+    "results": 3387,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T19:53:43.815Z"
+   },
+   {
+    "term": "мультиметр квт",
+    "searches": 2,
+    "results": 39,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T16:02:50.324Z"
+   },
+   {
+    "term": "тележка инструментальная 3-х полочная",
+    "searches": 2,
+    "results": 616,
+    "clicks": 2,
+    "clickRate": 1,
+    "lastAt": "2026-12-10T15:50:30.793Z"
+   },
+   {
+    "term": "шланг пвх",
+    "searches": 2,
+    "results": 1823,
+    "clicks": 1,
+    "clickRate": 0.5,
+    "lastAt": "2026-12-10T10:17:25.086Z"
+   },
+   {
+    "term": "a85550",
+    "searches": 2,
+    "results": 3,
+    "clicks": 3,
+    "clickRate": 1.5,
+    "lastAt": "2026-12-09T06:07:03.417Z"
+   },
+   {
+    "term": "заклепк алюминий 18",
+    "searches": 2,
+    "results": 19,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T06:06:39.495Z"
+   },
+   {
+    "term": "тележк инстру",
+    "searches": 2,
+    "results": 612,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-08T15:35:50.966Z"
+   },
+   {
+    "term": "набор",
+    "searches": 2,
+    "results": 12624,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-08T07:24:57.587Z"
+   },
+   {
+    "term": "jbc-7909",
+    "searches": 2,
+    "results": 3,
+    "clicks": 3,
+    "clickRate": 1.5,
+    "lastAt": "2026-12-07T13:18:21.937Z"
+   },
+   {
+    "term": "набор электроинструмента",
+    "searches": 2,
+    "results": 2122,
+    "clicks": 3,
+    "clickRate": 1.5,
+    "lastAt": "2026-12-05T21:16:55.830Z"
+   },
+   {
+    "term": "sr 1803",
+    "searches": 2,
+    "results": 62,
+    "clicks": 1,
+    "clickRate": 0.5,
+    "lastAt": "2026-12-04T20:17:20.723Z"
+   },
+   {
+    "term": "зажим с фиксатором 180мм",
+    "searches": 2,
+    "results": 190,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-11-30T06:40:19.937Z"
+   },
+   {
+    "term": "ce002gz01",
+    "searches": 2,
+    "results": 4,
+    "clicks": 1,
+    "clickRate": 0.5,
+    "lastAt": "2026-11-21T19:57:30.333Z"
+   },
+   {
+    "term": "mil",
+    "searches": 2,
+    "results": 307,
+    "clicks": 2,
+    "clickRate": 1,
+    "lastAt": "2026-11-20T04:06:41.472Z"
+   },
+   {
+    "term": "одна упаковка",
+    "searches": 2,
+    "results": 319,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-11-19T06:39:02.607Z"
+   },
+   {
+    "term": "wd 40",
+    "searches": 2,
+    "results": 1204,
+    "clicks": 2,
+    "clickRate": 1,
+    "lastAt": "2026-11-18T14:14:19.229Z"
+   },
+   {
+    "term": "973520-8400",
+    "searches": 2,
+    "results": 8,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-11-17T06:01:55.491Z"
+   },
+   {
+    "term": "sm-72538",
+    "searches": 2,
+    "results": 4,
+    "clicks": 1,
+    "clickRate": 0.5,
+    "lastAt": "2026-11-16T16:52:05.473Z"
+   },
+   {
+    "term": "63701",
+    "searches": 2,
+    "results": 17,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-11-16T07:18:26.425Z"
+   },
+   {
+    "term": "код товара: 47172",
+    "searches": 1,
+    "results": 2,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-14T20:23:34.174Z"
+   },
+   {
+    "term": "47172",
+    "searches": 1,
+    "results": 17,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-14T20:23:24.192Z"
+   },
+   {
+    "term": "jonnesway 3/8″",
+    "searches": 1,
+    "results": 1511,
+    "clicks": 1,
+    "clickRate": 1,
+    "lastAt": "2026-12-14T20:23:03.822Z"
+   },
+   {
+    "term": "jonnesway",
+    "searches": 1,
+    "results": 2644,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-14T20:22:15.644Z"
+   },
+   {
+    "term": "jonnesway r3803 3/8″, 115 мм",
+    "searches": 1,
+    "results": 134,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-14T20:19:39.793Z"
+   },
+   {
+    "term": "jonnesway r3803",
+    "searches": 1,
+    "results": 1510,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-14T20:19:20.634Z"
+   },
+   {
+    "term": "электродрель",
+    "searches": 1,
+    "results": 1385,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-14T11:29:11.645Z"
+   },
+   {
+    "term": "ремкомплект к домкрату th22005cb",
+    "searches": 1,
+    "results": 145,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-12T08:15:51.280Z"
+   },
+   {
+    "term": "шлифовальная пневматическая машинка",
+    "searches": 1,
+    "results": 680,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-11T22:07:45.543Z"
+   },
+   {
+    "term": "пневматическая шлифовальная машинка с автономным пылеотводом mirka",
+    "searches": 1,
+    "results": 150,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-11T22:05:48.476Z"
+   },
+   {
+    "term": "rf-1141343b",
+    "searches": 1,
+    "results": 6,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-11T07:16:59.613Z"
+   },
+   {
+    "term": "f-1141353",
+    "searches": 1,
+    "results": 9,
+    "clicks": 1,
+    "clickRate": 1,
+    "lastAt": "2026-12-11T07:13:54.259Z"
+   },
+   {
+    "term": "1141353",
+    "searches": 1,
+    "results": 30,
+    "clicks": 1,
+    "clickRate": 1,
+    "lastAt": "2026-12-11T07:13:27.428Z"
+   },
+   {
+    "term": "полка трехполочн",
+    "searches": 1,
+    "results": 0,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-11T07:12:52.401Z"
+   },
+   {
+    "term": "акция",
+    "searches": 1,
+    "results": 294,
+    "clicks": 2,
+    "clickRate": 2,
+    "lastAt": "2026-12-10T19:47:51.102Z"
+   },
+   {
+    "term": "пресс-клещи пк-16м (квт)",
+    "searches": 1,
+    "results": 5,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T16:07:36.911Z"
+   },
+   {
+    "term": "мультиметр кви",
+    "searches": 1,
+    "results": 39,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T16:02:10.852Z"
+   },
+   {
+    "term": "мультиметр",
+    "searches": 1,
+    "results": 361,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T16:00:32.739Z"
+   },
+   {
+    "term": "квт",
+    "searches": 1,
+    "results": 365,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T16:00:18.272Z"
+   },
+   {
+    "term": "kvt",
+    "searches": 1,
+    "results": 365,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T16:00:08.173Z"
+   },
+   {
+    "term": "орбитальная плоскошлифовальная машинка mirka os343dv 75х100мм",
+    "searches": 1,
+    "results": 82,
+    "clicks": 1,
+    "clickRate": 1,
+    "lastAt": "2026-12-10T12:57:15.019Z"
+   },
+   {
+    "term": "61377",
+    "searches": 1,
+    "results": 33,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T10:20:31.005Z"
+   },
+   {
+    "term": "шланг авх",
+    "searches": 1,
+    "results": 1817,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T09:52:53.050Z"
+   },
+   {
+    "term": "шланг",
+    "searches": 1,
+    "results": 1834,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T09:52:43.640Z"
+   },
+   {
+    "term": "маслобензостойкий",
+    "searches": 1,
+    "results": 182,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T09:52:33.271Z"
+   },
+   {
+    "term": "нагнетатель",
+    "searches": 1,
+    "results": 394,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T07:53:33.640Z"
+   },
+   {
+    "term": "лазрная сварка",
+    "searches": 1,
+    "results": 16,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-10T07:51:08.952Z"
+   },
+   {
+    "term": "штраборез",
+    "searches": 1,
+    "results": 8,
+    "clicks": 3,
+    "clickRate": 3,
+    "lastAt": "2026-12-10T07:45:35.113Z"
+   },
+   {
+    "term": "коронка 22 mil",
+    "searches": 1,
+    "results": 415,
+    "clicks": 2,
+    "clickRate": 2,
+    "lastAt": "2026-12-10T06:26:55.182Z"
+   },
+   {
+    "term": "katana",
+    "searches": 1,
+    "results": 67,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T14:36:44.582Z"
+   },
+   {
+    "term": "лопатки на ротор rp-7460",
+    "searches": 1,
+    "results": 2,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T12:39:20.106Z"
+   },
+   {
+    "term": "лопатки ротора rp-7460",
+    "searches": 1,
+    "results": 12,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T12:30:02.074Z"
+   },
+   {
+    "term": "копрессор скипер",
+    "searches": 1,
+    "results": 0,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T11:47:56.411Z"
+   },
+   {
+    "term": "съсемни",
+    "searches": 1,
+    "results": 1,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T11:01:56.139Z"
+   },
+   {
+    "term": "jtc8448",
+    "searches": 1,
+    "results": 1,
+    "clicks": 1,
+    "clickRate": 1,
+    "lastAt": "2026-12-09T08:26:26.615Z"
+   },
+   {
+    "term": "домкрат гидравлический 20njyy",
+    "searches": 1,
+    "results": 2057,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T08:16:51.421Z"
+   },
+   {
+    "term": "домкрат гидравлический dp20p50",
+    "searches": 1,
+    "results": 2049,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T08:16:16.420Z"
+   },
+   {
+    "term": "hitachi",
+    "searches": 1,
+    "results": 0,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T07:50:37.861Z"
+   },
+   {
+    "term": "щиток защитный jvs-201 vader jeta safety",
+    "searches": 1,
+    "results": 2,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T07:11:20.654Z"
+   },
+   {
+    "term": "jvs-201",
+    "searches": 1,
+    "results": 168,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T07:10:31.433Z"
+   },
+   {
+    "term": "перфоратор bosch gbh 2-26",
+    "searches": 1,
+    "results": 201,
+    "clicks": 1,
+    "clickRate": 1,
+    "lastAt": "2026-12-09T06:58:56.687Z"
+   },
+   {
+    "term": "перфоратор bosch",
+    "searches": 1,
+    "results": 219,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T06:58:09.944Z"
+   },
+   {
+    "term": "шлиф круги",
+    "searches": 1,
+    "results": 1110,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T06:44:21.497Z"
+   },
+   {
+    "term": "ножовка по газобетону 700",
+    "searches": 1,
+    "results": 7,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-09T06:24:24.411Z"
+   },
+   {
+    "term": "лопата снеговая поликарбонат",
+    "searches": 1,
+    "results": 54,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-08T13:26:17.478Z"
+   },
+   {
+    "term": "заклепка алюмин 18",
+    "searches": 1,
+    "results": 521,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-08T13:21:30.828Z"
+   },
+   {
+    "term": "заклепка 18",
+    "searches": 1,
+    "results": 995,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-08T13:21:22.014Z"
+   },
+   {
+    "term": "rotake 8813",
+    "searches": 1,
+    "results": 53,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-08T12:12:31.913Z"
+   },
+   {
+    "term": "t30808",
+    "searches": 1,
+    "results": 5,
+    "clicks": 1,
+    "clickRate": 1,
+    "lastAt": "2026-12-08T10:48:44.478Z"
+   },
+   {
+    "term": "t30808-rk",
+    "searches": 1,
+    "results": 4,
+    "clicks": 1,
+    "clickRate": 1,
+    "lastAt": "2026-12-08T10:36:50.811Z"
+   },
+   {
+    "term": "af10430017",
+    "searches": 1,
+    "results": 30,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-08T09:13:43.031Z"
+   },
+   {
+    "term": "набор ключей джонсвей",
+    "searches": 1,
+    "results": 1379,
+    "clicks": 1,
+    "clickRate": 1,
+    "lastAt": "2026-12-08T07:26:27.460Z"
+   },
+   {
+    "term": "набор ключей",
+    "searches": 1,
+    "results": 11790,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-08T07:25:16.122Z"
+   },
+   {
+    "term": "гвозди строительные 4.0х120 мм гост 4028-63",
+    "searches": 1,
+    "results": 73,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-08T06:49:24.086Z"
+   },
+   {
+    "term": "ситомо",
+    "searches": 1,
+    "results": 38,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-07T13:17:06.148Z"
+   },
+   {
+    "term": "jtc",
+    "searches": 1,
+    "results": 5846,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-07T12:56:47.037Z"
+   },
+   {
+    "term": "edon",
+    "searches": 1,
+    "results": 2,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-07T10:55:25.558Z"
+   },
+   {
+    "term": "перфоратор",
+    "searches": 1,
+    "results": 408,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-05T21:12:18.912Z"
+   },
+   {
+    "term": "лампа лосева",
+    "searches": 1,
+    "results": 286,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-05T21:11:53.622Z"
+   },
+   {
+    "term": "лампа малера",
+    "searches": 1,
+    "results": 286,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-05T21:11:23.771Z"
+   },
+   {
+    "term": "лампа",
+    "searches": 1,
+    "results": 434,
+    "clicks": 1,
+    "clickRate": 1,
+    "lastAt": "2026-12-05T21:09:18.646Z"
+   },
+   {
+    "term": "licota aqt-n3110",
+    "searches": 1,
+    "results": 1030,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-05T19:35:08.944Z"
+   },
+   {
+    "term": "1019295",
+    "searches": 1,
+    "results": 4,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-05T02:41:18.840Z"
+   },
+   {
+    "term": "лента свето",
+    "searches": 1,
+    "results": 303,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-05T00:42:58.011Z"
+   },
+   {
+    "term": "rgb",
+    "searches": 1,
+    "results": 11,
+    "clicks": 1,
+    "clickRate": 1,
+    "lastAt": "2026-12-05T00:39:38.320Z"
+   },
+   {
+    "term": "fk 82548",
+    "searches": 1,
+    "results": 53,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-04T21:59:05.479Z"
+   },
+   {
+    "term": "цилиндр гидравлический для пресса гидравлического 50т в комплекте с насосом и манометром",
+    "searches": 1,
+    "results": 118,
+    "clicks": 1,
+    "clickRate": 1,
+    "lastAt": "2026-12-04T16:31:22.698Z"
+   },
+   {
+    "term": "паяльная станц",
+    "searches": 1,
+    "results": 35,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-04T15:24:57.666Z"
+   },
+   {
+    "term": "gfzkmyfz cnfyw",
+    "searches": 1,
+    "results": 0,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-04T15:24:52.816Z"
+   },
+   {
+    "term": "коврик для пайки",
+    "searches": 1,
+    "results": 115,
+    "clicks": 0,
+    "clickRate": 0,
+    "lastAt": "2026-12-04T15:21:06.950Z"
+   },
+   {
+    "term": "подшлемник",
+    "searches": 1,
+    "results": 890,
+    "clicks": 2,
+    "clickRate": 2,
+    "lastAt": "2026-12-04T12:01:42.295Z"
+   }
+  ],
+  "zero": [
+   {
+    "term": "полка трехполочн",
+    "searches": 1,
+    "lastAt": "2026-12-11T07:12:52.401Z"
+   },
+   {
+    "term": "копрессор скипер",
+    "searches": 1,
+    "lastAt": "2026-12-09T11:47:56.411Z"
+   },
+   {
+    "term": "hitachi",
+    "searches": 1,
+    "lastAt": "2026-12-09T07:50:37.861Z"
+   },
+   {
+    "term": "gfzkmyfz cnfyw",
+    "searches": 1,
+    "lastAt": "2026-12-04T15:24:52.816Z"
+   },
+   {
+    "term": "шайба с.12.38.м3 гост 11371-78",
+    "searches": 1,
+    "lastAt": "2026-12-04T07:22:53.846Z"
+   },
+   {
+    "term": "шайба с.12.38.м3 гост 11371-78 - это медные шайбы м12",
+    "searches": 1,
+    "lastAt": "2026-12-04T07:22:51.804Z"
+   },
+   {
+    "term": "6ммх27ммх1.25",
+    "searches": 1,
+    "lastAt": "2026-12-02T11:11:10.999Z"
+   },
+   {
+    "term": "саморез 5/80 с конусной головкой нержавеющий",
+    "searches": 1,
+    "lastAt": "2026-12-01T09:21:21.122Z"
+   },
+   {
+    "term": "smp4-85608-1",
+    "searches": 1,
+    "lastAt": "2026-11-30T11:19:30.060Z"
+   },
+   {
+    "term": "smz1-94635-10",
+    "searches": 1,
+    "lastAt": "2026-11-30T10:25:04.763Z"
+   },
+   {
+    "term": "jndthnrf",
+    "searches": 1,
+    "lastAt": "2026-11-30T08:56:01.980Z"
+   },
+   {
+    "term": "ybdtkbh",
+    "searches": 1,
+    "lastAt": "2026-11-27T07:23:25.099Z"
+   },
+   {
+    "term": "снеговая лопата-скрепер lwi талос глубокая морозостойкая 500*350",
+    "searches": 1,
+    "lastAt": "2026-11-26T07:09:20.591Z"
+   },
+   {
+    "term": "снеговая лопата-скрепер lwi талос глубокая морозостойкая 500*350 lwi-л26",
+    "searches": 1,
+    "lastAt": "2026-11-26T07:08:55.322Z"
+   },
+   {
+    "term": "4813330000857",
+    "searches": 1,
+    "lastAt": "2026-11-22T10:44:09.861Z"
+   },
+   {
+    "term": "piw12k-120a/1",
+    "searches": 1,
+    "lastAt": "2026-11-21T08:46:11.982Z"
+   },
+   {
+    "term": "63701https://gost.by/product/nabor-torcevyh-udarnyh-golovok-sumake-sis-4403",
+    "searches": 1,
+    "lastAt": "2026-11-16T06:58:32.138Z"
+   }
+  ],
+  "picked": [
+   "vozduhoduvka-elektricheskaya-makita-ub-1103-v-kor-ub1103-1",
+   "ochistitel-tormozov-mastak-401-12001-20-l-v-plastikovoi-kanistre",
+   "nabor-golovok-torcevyh-udarnyh-jonnesway-s03a3112s-3-8-dr-8-19-mm-12-predmetov",
+   "drel-udarnaya-wortex-lx-ds-1308-1-v-kor-800-vt-1-skor-25-mm-v-der-klyuchevoi-patron-13-mm-0329087",
+   "drel-udarnaya-wortex-ds-1307-1-v-kor-800-vt-1-skor-25-mm-v-der-klyuchevoi-patron-13-mm-1325477",
+   "lopata-snegovaya-polikarbonat-460h400mm-s-alyum-cherenkom-startul-profi-st9057-4",
+   "pnevmaticheskaya-shlifovalnaya-mashinka-sumake-st-7717",
+   "pnevmaticheskaya-shlifovalnaya-mashinka-sumake-st-7717",
+   "pnevmaticheskaya-shlifovalnaya-mashinka-s-avtonomnym-pyleotvodom-mirka-os-353-db",
+   "promo-komplekt-mirka-deos-mirka-de-1230-l-pc",
+   "mirka-vc-915-kitru-mobilnyi-pylesos-dlya-shlifovalnogo-instrumenta",
+   "udlinitel-3m-4-roz-2-2kvt-b-z-pvs-2h0-75-yupiter-jp8101-25",
+   "telezhka-instrumentalnaya-metallicheskaya-3-h-polochnaya-sch-tw-1141343b",
+   "telezhka-instrumentalnaya-metallicheskaya-3-h-polochnaya-if-f-1141343b",
+   "pnevmaticheskaya-orbitalnaya-shlifovalnaya-mashinka-jeta-pro-j-1035",
+   "pnevmaticheskaya-orbitalnaya-shlifovalnaya-mashinka-jeta-pro-j-1035",
+   "orbitalnaya-ploskoshlifovalnaya-mashinka-mirka-os343cv-75h100mm",
+   "dopolnitelnaya-sekciya-dlya-shkafa-s-perforirovannymi-dvercami-locker-verstakoff-shr-14-l300",
+   "dopolnitelnaya-sekciya-dlya-shkafa-s-perforirovannymi-dvercami-locker-verstakoff-shr-14-l300",
+   "shlifovalnaya-pnevmaticheskaya-mashinka-mirka-os343db-75h100mm"
+  ]
+ }
+}

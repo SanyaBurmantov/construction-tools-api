@@ -1,0 +1,24 @@
+[
+ {
+  "id": "62e7190f-2b23-46ee-9585-547af66914f5",
+  "slug": "orbitalnaya-ploskoshlifovalnaya-mashinka-mirka-os343cv-75h100mm",
+  "url": "https://www.mirka.com/en/p/8991600111/",
+  "checkedAt": "2026-12-14",
+  "specs": {
+   "Орбита": "3,0 мм",
+   "Подошва": "75×100 мм, Grip 33H + Pad Saver",
+   "Пылеотвод": "центральный (CV)",
+   "Абразив": "листы Abranet 75×100 мм или рулоны 75 мм",
+   "Вес": "0,72 кг"
+  },
+  "note": "Официальная страница и даташит GO (https://goind.com.au/cdn/shop/files/GO_Data_Sheet_Mirka_OS_343CV_75_x_100_mm_3.0_mm_orbit.pdf); 10 000 об/мин — из карточки."
+ },
+ {
+  "id": "92ddff84-b204-4211-a85b-97fca26955a6",
+  "slug": "cilindr-gidravlicheskii-dlya-pressa-gidravlicheskogo-20t-v-komplekte-s-nasosom-i-manometrom",
+  "url": null,
+  "checkedAt": "2026-12-14",
+  "specs": {},
+  "note": "FK-0100-3W у производителя не найден; такой же комплект продаётся как JBC-0100-3W (магазин, не производитель). Текст — по данным карточки."
+ }
+]
