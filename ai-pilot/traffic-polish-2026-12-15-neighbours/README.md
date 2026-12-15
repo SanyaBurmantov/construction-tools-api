@@ -41,6 +41,9 @@ UB003CZ: питание от ранцевого PDC1200/PDC1500 — из опи�
 
 Дубли (UB1103 / UB1103-1 у tools.by, GTE-OM3650 / GTE-OMЗ650 у dukon) — один поставщик, два артикула: слияние
 откатил бы OfferSplitCron. Исправлено в коде (`SourceProduct.merged`, `catalog-identity.md`); слияние — после выкатки.
+Выкачено (prod `fbe8ca6`, API поднялся 11:48 UTC), слиты `POST /admin/offers/merge` (владелец: «да»):
+UB1103 `43ea4c4e` → UB1103-1 `4fa3b67f`, GTE-OMЗ650 `70ba656f` → GTE-OM3650 `f6ed0403`. У выживших по два
+предложения и через 12 минут (дольше цикла OfferSplitCron), старые адреса — 301. Состояние до слияния — `merge-before.jsonl`.
 
 ## Проверки
 
