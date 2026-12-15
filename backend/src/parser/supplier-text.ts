@@ -188,9 +188,11 @@ export function stripVarDump(text: string): string {
  * (2026-12-04); 4 — `repairHomoglyphs` (2026-12-05); 5 — a SEO field that only
  * repeats the card is cleared, two glued sentences get their space back, a
  * chip row in front of «Описание:» goes with it, a link in the text goes, and
- * a description that is only the name is cleared (2026-12-06).
+ * a description that is only the name is cleared (2026-12-06). 6 — a name's
+ * price-list abbreviations are spelled out, «в чем.» → «в чемодане»,
+ * «Аккум.» → «Аккумуляторная» (`expandAbbreviations`, 2026-12-15).
  */
-export const SUPPLIER_TEXT_RULE_VERSION = 5;
+export const SUPPLIER_TEXT_RULE_VERSION = 6;
 
 /**
  * Smallest repeated block that is collapsed, in non-space characters. A
