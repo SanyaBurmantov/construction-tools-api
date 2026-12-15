@@ -1,6 +1,7 @@
 import {
   change,
   dayOfMonth,
+  dayStart,
   daysInMonth,
   lastMonths,
   minskDate,
@@ -11,6 +12,16 @@ import {
 describe('traffic periods (Minsk time)', () => {
   // 2026-11-05 10:00 Minsk.
   const now = new Date('2026-11-05T07:00:00Z');
+
+  it('starts the Minsk day at 21:00 UTC the evening before', () => {
+    expect(dayStart(now).toISOString()).toBe('2026-11-04T21:00:00.000Z');
+    // 7 calendar days including today, across a month boundary.
+    expect(dayStart(now, -6).toISOString()).toBe('2026-10-29T21:00:00.000Z');
+    // 01:30 Minsk on the 1st is already the 1st, not the 31st.
+    expect(dayStart(new Date('2026-11-30T22:30:00Z')).toISOString()).toBe(
+      '2026-11-30T21:00:00.000Z',
+    );
+  });
 
   it('lists the last months oldest first, across a year boundary', () => {
     expect(lastMonths(now, 12)).toEqual([

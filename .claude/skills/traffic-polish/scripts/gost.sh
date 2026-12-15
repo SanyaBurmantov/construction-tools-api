@@ -10,7 +10,9 @@
 #
 #   gost.sh signals [DAYS]      read-only: both counters + search journal + popular → JSON
 #   gost.sh cards N [DAYS]      read-only: the N pages that bring traffic, each with
-#                               the state of its card (what is missing) → JSON
+#                               the state of its card (what is missing) → JSON;
+#                               today's entry pages (and cards opened from our own
+#                               pages, with `from`) first, then the week's, then 30 days
 #   gost.sh neighbours SLUG...  read-only: every product the given cards link to
 #                               (похожие, размерные сетки, «Подходит для»…), each
 #                               with what its own card is still missing → JSON
@@ -68,10 +70,12 @@ j = lambda n: json.loads((d / n).read_text() or '{}')
 m, o, s, p = j('m.json'), j('o.json'), j('s.json'), j('p.json')
 print(json.dumps({
   'metrika': {'landings': m.get('landings'), 'pages': m.get('pages'),
+              'periods': m.get('periods'),
               'sources': m.get('sources'), 'robotVisits30': m.get('robotVisits30'),
               'note': 'с роботами, только после cookie-согласия'},
   'own': {'landings': o.get('landings'), 'pages': o.get('pages'),
-          'note': 'все посетители, 30 дней'},
+          'transitions': o.get('transitions'), 'periods': o.get('periods'),
+          'note': 'все посетители; landings/pages за 30 дней, periods — сегодня и 7 дней'},
   'popular': [r.get('slug') for r in (p.get('data') or [])],
   'search': {'totals': s.get('totals'), 'top': s.get('top'), 'zero': s.get('zero'),
              'picked': [ (e.get('product') or {}).get('slug')
@@ -97,13 +101,16 @@ SKIP = {'/', '/cart', '/catalog', '/brand', '/login', '/register', '/account',
         '/privacy', '/usloviya', '/garantiya', '/organizaciyam', '/sales',
         '/spravochnik', '/stati', '/search'}
 rows = {}
+EMPTY = {'mLandings': 0, 'oLandings': 0, 'mViews': 0, 'oViews': 0,
+         'today': 0, 'week': 0, 'score': 0.0}
+def row_of(path):
+    return rows.setdefault(path, {'path': path, **EMPTY, 'from': {}})
 def add(items, key, weight):
     for r in items or []:
         path = (r.get('path') or '').rstrip('/') or '/'
         if path in SKIP or not path.startswith(('/product/', '/catalog/', '/brand/')):
             continue
-        row = rows.setdefault(path, {'path': path, 'mLandings': 0, 'oLandings': 0,
-                                     'mViews': 0, 'oViews': 0, 'score': 0.0})
+        row = row_of(path)
         v = r.get('visits') if 'visits' in r else r.get('views')
         row[key] += v or 0
         row['score'] += (v or 0) * weight
@@ -111,13 +118,29 @@ add(m.get('landings'), 'mLandings', 2.0)   # an entry page is the page that rank
 add(o.get('landings'), 'oLandings', 2.0)
 add(m.get('pages'), 'mViews', 1.0)         # views: interest once inside
 add(o.get('pages'), 'oViews', 1.0)
+# Today's and this week's entries (both counters, summed) go first: texts are
+# rewritten from each day's entries, and a page that brought people only
+# today is lost under the 30-day leaders (owner, 2026-12-15). Cards opened
+# from our own pages (a category listing, search) count too, with where from.
+for c in (m, o):
+    periods = c.get('periods') or {}
+    for window in ('today', 'week'):
+        p_ = periods.get(window) or {}
+        add(p_.get('landings'), window, 0.0)
+        add(p_.get('transitions'), window, 0.0)
+for t in o.get('transitions') or []:
+    if t.get('path', '').startswith('/product/'):
+        row_of(t['path'])['from'][t.get('from')] = t.get('visits') or 0
 popular = [r.get('slug') for r in (p.get('data') or [])]
 for slug in popular:                        # orders×5 cart×3 search×2 visits×1
-    rows.setdefault('/product/' + slug, {'path': '/product/' + slug, 'mLandings': 0,
-        'oLandings': 0, 'mViews': 0, 'oViews': 0, 'score': 0.0})['score'] += 1.0
+    row_of('/product/' + slug)['score'] += 1.0
 for path, row in rows.items():
     row['popular'] = path.startswith('/product/') and path[9:] in popular
-print(json.dumps(sorted(rows.values(), key=lambda r: -r['score'])[:n], ensure_ascii=False))
+    row['window'] = ('today' if row['today'] else
+                     'week' if row['week'] else '30d')
+WINDOW = {'today': 0, 'week': 1, '30d': 2}
+order = sorted(rows.values(), key=lambda r: (WINDOW[r['window']], -r['score']))
+print(json.dumps(order[:n], ensure_ascii=False))
 PY
     # Read each card (sequential and unhurried — it is our own site, but the
     # API runs on two cores beside the shop).

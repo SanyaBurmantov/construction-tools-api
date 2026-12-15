@@ -475,6 +475,12 @@ export type TrafficMonth = {
   devices: Record<TrafficDevice, number>
 }
 export type TrafficDay = { day: number, visits: number | null }
+export type TrafficPaths = {
+  landings: Array<{ path: string, visits: number }>
+  pages: Array<{ path: string, views: number }>
+  /** Our counter only: from which of our pages people opened a product card. */
+  transitions?: Array<{ from: string, path: string, visits: number }>
+}
 export type TrafficReport = {
   generatedAt: string
   summary: TrafficSummary
@@ -484,8 +490,11 @@ export type TrafficReport = {
     previous: { month: string, days: TrafficDay[] }
   }
   sources: Array<{ source: string, visits: number }>
-  landings: Array<{ path: string, visits: number }>
-  pages: Array<{ path: string, views: number }>
+  /** 30 days; `periods` holds the same lists for today and the last 7 days. */
+  landings: TrafficPaths['landings']
+  pages: TrafficPaths['pages']
+  transitions?: TrafficPaths['transitions']
+  periods: { today: TrafficPaths, week: TrafficPaths }
   notFound: Array<{ path: string, views: number, visitors: number, referrer: string | null, lastAt: string | null }>
   recentNotFound: Array<{ id: string, createdAt: string, path: string, referrer: string | null, device: TrafficDevice, isEntry: boolean }>
 }

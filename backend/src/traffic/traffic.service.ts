@@ -6,6 +6,7 @@ import { deviceFromAgent, isBotAgent, type Device } from './visitor-agent';
 import {
   change,
   dayOfMonth,
+  dayStart,
   daysInMonth,
   lastMonths,
   monthStart,
@@ -67,6 +68,12 @@ export class TrafficService {
         ? referrerHost
         : undefined;
 
+    // Any other page: our page the visitor came from (a click in a category
+    // listing, search, another card) — the «переходы в карточки» report.
+    const internalFrom =
+      referrerUrl && referrerHost && !external
+        ? referrerUrl.pathname.slice(0, 300)
+        : null;
     const referrer =
       dto.status === 404
         ? referrerUrl
@@ -74,7 +81,7 @@ export class TrafficService {
           : null
         : dto.entry
           ? (external ?? null)
-          : null;
+          : internalFrom;
     const source = dto.entry
       ? trafficSourceLabel({
           utmSource: dto.utmSource,
@@ -163,6 +170,47 @@ export class TrafficService {
     };
   }
 
+  /**
+   * Entry pages, most viewed pages and moves into product cards since `from`. The screen has three
+   * windows — today, 7 days, 30 days: texts are rewritten from each day's
+   * entries, and a page that brought people only today or this week is lost
+   * under the 30-day leaders (owner, 2026-12-15).
+   */
+  private async topPaths(from: Date) {
+    const [landings, pages, transitions] = await Promise.all([
+      this.prisma.$queryRaw<Array<{ path: string; visits: bigint }>>`
+          SELECT path, count(*) AS visits
+          FROM "PageView" WHERE "createdAt" >= ${from} AND "isEntry"
+          GROUP BY 1 ORDER BY 2 DESC LIMIT 15`,
+      this.prisma.$queryRaw<Array<{ path: string; views: bigint }>>`
+          SELECT path, count(*) AS views
+          FROM "PageView" WHERE "createdAt" >= ${from} AND status = 200
+          GROUP BY 1 ORDER BY 2 DESC LIMIT 15`,
+      // Which of our pages people opened a product card from — the category
+      // listings to tune and the cards they lead to (owner, 2026-12-15).
+      this.prisma.$queryRaw<
+        Array<{ from_path: string; path: string; visits: bigint }>
+      >`
+          SELECT referrer AS from_path, path, count(*) AS visits
+          FROM "PageView"
+          WHERE "createdAt" >= ${from} AND status = 200 AND NOT "isEntry"
+            AND referrer IS NOT NULL AND path LIKE '/product/%'
+          GROUP BY 1, 2 ORDER BY 3 DESC LIMIT 30`,
+    ]);
+    return {
+      landings: landings.map((r) => ({
+        path: r.path,
+        visits: Number(r.visits),
+      })),
+      pages: pages.map((r) => ({ path: r.path, views: Number(r.views) })),
+      transitions: transitions.map((r) => ({
+        from: r.from_path,
+        path: r.path,
+        visits: Number(r.visits),
+      })),
+    };
+  }
+
   /** The `/admin/traffic` screen. */
   async report(now = new Date()) {
     const months = lastMonths(now, 12);
@@ -176,8 +224,9 @@ export class TrafficService {
       monthlyDevices,
       daily,
       sources,
-      landings,
-      pages,
+      last30Paths,
+      weekPaths,
+      todayPaths,
       notFound,
       recent404,
     ] = await Promise.all([
@@ -220,14 +269,9 @@ export class TrafficService {
           SELECT coalesce(source, 'direct') AS source, count(*) AS visits
           FROM "PageView" WHERE "createdAt" >= ${since30} AND "isEntry"
           GROUP BY 1 ORDER BY 2 DESC LIMIT 15`,
-      this.prisma.$queryRaw<Array<{ path: string; visits: bigint }>>`
-          SELECT path, count(*) AS visits
-          FROM "PageView" WHERE "createdAt" >= ${since30} AND "isEntry"
-          GROUP BY 1 ORDER BY 2 DESC LIMIT 15`,
-      this.prisma.$queryRaw<Array<{ path: string; views: bigint }>>`
-          SELECT path, count(*) AS views
-          FROM "PageView" WHERE "createdAt" >= ${since30} AND status = 200
-          GROUP BY 1 ORDER BY 2 DESC LIMIT 15`,
+      this.topPaths(since30),
+      this.topPaths(dayStart(now, -6)),
+      this.topPaths(dayStart(now)),
       this.prisma.$queryRaw<
         Array<{
           path: string;
@@ -316,11 +360,8 @@ export class TrafficService {
         source: r.source,
         visits: Number(r.visits),
       })),
-      landings: landings.map((r) => ({
-        path: r.path,
-        visits: Number(r.visits),
-      })),
-      pages: pages.map((r) => ({ path: r.path, views: Number(r.views) })),
+      ...last30Paths,
+      periods: { today: todayPaths, week: weekPaths },
       notFound: notFound.map((r) => ({
         path: r.path,
         views: Number(r.views),

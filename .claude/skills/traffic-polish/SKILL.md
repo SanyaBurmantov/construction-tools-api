@@ -42,7 +42,13 @@ pick; **«Популярное»** — orders ×5, cart ×3, search clicks ×2, 
 
 Fill the run's `N` cards in this order, and write each one's reason:
 
-1. **Winners** — the products of `ranked.json`.
+1. **Winners** — the products of `ranked.json`. Entry pages come in three
+   windows (both counters' `periods`, owner 2026-12-15): **today's** first,
+   then the **week's**, then 30 days — each row's `window` says which. A run
+   a day takes today's; the week catches a day that was skipped. Cards
+   people opened from our own pages count too: `from` names the listing
+   (`own.transitions` in `signals`) — that listing's first screen is the
+   place to look next.
 2. **Their neighbours** — the cards a winner's page links to: the size line
    in the buy box first (it prints the siblings' names on the winner itself),
    then «Похожие», then «Подходит для» / «Аксессуары»; at most 12 per winner,

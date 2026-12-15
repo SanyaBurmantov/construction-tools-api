@@ -86,7 +86,18 @@ Request timing and SLOs, pg_stat_statements, facets cache, our page-view counter
   stretch* of last month, never the whole of it. The dashboard shows four
   tiles from `GET /admin/traffic/summary`. `TRAFFIC_LOG_TTL_DAYS` (730),
   purged nightly by the worker. Starts empty on 2026-11-05 — Metrika keeps
-  the history before that.
+  the history before that. Entry pages and most viewed pages come in **three
+  windows** — today (Minsk day), 7 calendar days, 30 days (`landings` /
+  `pages` stay the 30-day lists, `periods.today` / `periods.week` the rest;
+  same in Metrika): cards are rewritten from each day's entries, and a page
+  that brought people only today was lost under the 30-day leaders (owner,
+  2026-12-15). `/traffic-polish` takes today's first, then the week's.
+  **Moves into cards** (`transitions`, our counter only, same windows): a
+  page that is neither an entry nor a 404 keeps in `referrer` the path of
+  our page the visitor came from (the plugin sends it on a client-side move,
+  `document.referrer` on a load) — which listing or search opened which
+  card, to tune both (owner, 2026-12-15). No new column: `referrer`'s
+  meaning is fixed by `isEntry` / `status`.
   **Yandex Metrika on the same screen** (`traffic/metrika.service.ts`,
   `metrika-report.ts` pure + tested): switch «Яндекс.Метрика / Наш счётчик»,
   default Metrika once connected. Counter 113800110 (`METRIKA_COUNTER_ID`),
