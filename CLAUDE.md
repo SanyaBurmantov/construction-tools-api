@@ -74,7 +74,9 @@ Skills (`.claude/skills/`): `add-parser`, `parser-ops`, `deploy-prod`,
 (Search Console, indexing experiments), `claude-edit-products`,
 `random-card-normalize` (100 random cards: four text fields, layout, AI flag),
 `traffic-polish` (the pages that already bring traffic — entry pages, clicked
-and searched products — polished and pushed; reads the admin API over HTTPS). A hook
+and searched products — polished and pushed; reads the admin API over HTTPS), `google-top-products` /
+`google-top-categories` (pages Google already shows in its top 20, rewritten in
+waves by impressions). A hook
 (`.claude/hooks/format-backend.sh`) runs prettier on every backend `.ts` file
 Claude edits. Also: `SUPPLIER_PARSER_DEVELOPMENT_GUIDE.md` (field-by-field
 normalization); `feature.md` (recommendations in depth); `detector/README.md`;
