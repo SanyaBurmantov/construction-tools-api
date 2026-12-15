@@ -45,6 +45,153 @@ export function repairHomoglyphs(text: string): string {
   );
 }
 
+/** «2 скорости», «5 режимов»: the noun after a count, by Russian rules. */
+function countForm(count: string, forms: [string, string, string]): string {
+  const n = Number(count) % 100;
+  if (n >= 11 && n <= 14) return forms[2];
+  if (n % 10 === 1) return forms[0];
+  if (n % 10 >= 2 && n % 10 <= 4) return forms[1];
+  return forms[2];
+}
+
+const counted =
+  (forms: [string, string, string]) => (_match: string, count: string) =>
+    `${count} ${countForm(count, forms)}`;
+
+/** Not a letter on either side: the abbreviation is a word of its own. */
+const standalone = (body: string) =>
+  new RegExp(`(?<!\\p{L})${body}(?!\\p{L})`, 'giu');
+
+/**
+ * Supplier price-list abbreviations spelled out (2026-12-15, owner: «"в чем."
+ * это норм?»). One supplier names its BULL / WORTEX lines like a price list —
+ * «Аккум. дрель-шуруповерт BULL SR 1203 в чем. БЕСЩЕТ., 12 В» — and that is
+ * the card's h1, its breadcrumb and the title Google shows: «в чем.» reads as
+ * «в чём?», and nobody searches «аккум.». Counted on 3 710 names of the
+ * catalogue: «в кор.» 1 176, «в чем.» 346, «БЕСЩЕТ.» ~350, the rest tens.
+ * Only abbreviations that stand for one thing are here, each with its
+ * period, so a size, an article or a common short form («шт.», «мм»,
+ * «макс.», «з/у», «акб», «БЗП») is never touched.
+ */
+const ABBREVIATIONS: Array<
+  [RegExp, string | ((match: string, ...groups: string[]) => string)]
+> = [
+  [standalone('в\\s+чем\\.'), 'в чемодане'],
+  [standalone('в\\s+кор\\.'), 'в коробке'],
+  [/(?<!\p{L})в\s+кор\.(?=\p{L})/giu, 'в коробке '],
+  // «MAKITA XGT AS 001 GZ кор.»; «1" вн. кор.» of the PP fittings is not a box.
+  [/(?<=[\p{Lu}\d]\s)кор\.$/u, 'в коробке'],
+  [standalone('бесщ[её]т\\.?\\s*двиг\\.?'), 'бесщеточный двигатель'],
+  [standalone('рег\\.\\s*об\\.?(?![/])'), 'регулировка оборотов'],
+  [standalone('рег\\.\\s*скор\\.'), 'регулировка скорости'],
+  [standalone('плав\\.\\s*пуск\\.?'), 'плавный пуск'],
+  [standalone('конст\\.\\s*эл(?:ектр)?\\.'), 'константная электроника'],
+  [
+    standalone('(\\d+)\\s*скор\\.?'),
+    counted(['скорость', 'скорости', 'скоростей']),
+  ],
+  [standalone('(\\d+)\\s*реж\\.'), counted(['режим', 'режима', 'режимов'])],
+  [
+    // «с 2 аккум.» needs the instrumental case — left as it is.
+    standalone('(?<!(?<!\\p{L})с\\s+)(\\d+)\\s*акк(?:ум)?\\.'),
+    counted(['аккумулятор', 'аккумулятора', 'аккумуляторов']),
+  ],
+  // «аккум. 500мАч» — the battery and its capacity.
+  [/(?<!\p{L})аккум\.\s*(?=\d)/giu, 'аккумулятор '],
+  [/(?<!\p{L})шир\.\s*скаш\.\s*/giu, 'ширина скашивания '],
+  [/(?<!\p{L})шир\.\s*/giu, 'ширина '],
+  [/(?<!\p{L})глуб\.\s*/giu, 'глубина '],
+  [/(?<!\p{L})выс\.\s*/giu, 'высота '],
+  [standalone('в\\s+дер\\.'), 'в дереве'],
+  [/(?<!\p{L})дер\.\s*(?=\d)/giu, 'по дереву '],
+  [standalone('сух\\.\\s*свер\\.'), 'сухое сверление'],
+  [standalone('микроуд\\.'), 'микроудар'],
+  [standalone('импульс\\.'), 'импульсный режим'],
+  [standalone('удар\\.(?=\\s*,)'), 'ударный режим'],
+  [/(?<!\p{L})конт\.\s*(?=\d)/giu, 'контейнер '],
+  [/(?<!\p{L})полуавт\.\s*/giu, 'полуавтоматическая '],
+  [/(?<!\p{L})авт\.\s*подача/giu, 'автоматическая подача'],
+];
+
+/**
+ * «БЕСЩЕТ.» and «САМОХОД.» describe the item, so they take its gender:
+ * «Аккумуляторная дрель-шуруповерт … бесщеточная», «Газонокосилка …
+ * самоходная». «БЕСЩЁТ.ДВИГ.» is the motor and is in the table above.
+ */
+const BRUSHLESS = /(?<!\p{L})бесщ[её]т(?:\.|(?!\p{L}))/giu;
+const SELF_PROPELLED = /(?<!\p{L})самоход\./giu;
+
+/**
+ * «Аккум.» agrees with the noun it describes: with the word after it —
+ * «Аккумуляторная дрель-шуруповерт», «Аккумуляторный перфоратор»,
+ * «Аккумуляторные ножницы», «+ аккумуляторная дрель» — or, with no Russian
+ * word after it, with the first word of the name: «Пылесос аккумуляторный
+ * XGT», «б/у Триммер аккумуляторный WORTEX». An abbreviation («УШМ») keeps
+ * «Аккум.»: its gender is not in its ending. «акк.» is expanded only at the
+ * start — inside a name it is «4A акк. и зар. уст-вом», the battery itself.
+ */
+const CORDLESS_BEFORE_WORD =
+  /(?<!\p{L})(аккум\.|^(?:б\/у\s+)?акк\.)\s*(?=([а-яё][а-яё-]{2,}))/giu;
+const CORDLESS_AFTER_FIRST_WORD =
+  /^((?:б\/у\s+)?)([а-яё-]{3,})(\s+)аккум\.(?!\p{L})/iu;
+
+/** Feminine nouns ending in «ь» that meet «Аккум.» in the catalogue. */
+const FEMININE_SOFT = new Set(['дрель']);
+
+/** The adjective ending that agrees with `noun`: «ый», «ая», «ое», «ые». */
+function agreeingEnding(noun: string): string | null {
+  if (noun === noun.toUpperCase()) return null;
+  // «дрель-шуруповерт» agrees with «дрель», «мини-пила» with «пила».
+  const word = noun
+    .toLowerCase()
+    .replace(/^мини-/, '')
+    .split('-')[0];
+  if (/(ый|ий|ой)$/.test(word)) return 'ый';
+  if (/(ая|яя)$/.test(word)) return 'ая';
+  if (/(ое|ее)$/.test(word)) return 'ое';
+  if (/(ые|ие)$/.test(word)) return 'ые';
+  if (/[ая]$/.test(word)) return 'ая';
+  if (/[ыи]$/.test(word)) return 'ые';
+  if (/[оеё]$/.test(word)) return 'ое';
+  if (word.endsWith('ь')) return FEMININE_SOFT.has(word) ? 'ая' : 'ый';
+  return 'ый';
+}
+
+/** The ending the item's own name takes, from its first Russian word. */
+function headEnding(name: string): string {
+  const first = /(?<!\p{L})[а-яё][а-яё-]{2,}/iu.exec(name);
+  return (first && agreeingEnding(first[0])) ?? 'ый';
+}
+
+export function expandAbbreviations(name: string): string {
+  let result = name
+    .replace(CORDLESS_BEFORE_WORD, (match, abbr: string, noun: string) => {
+      const ending = agreeingEnding(noun);
+      if (!ending) return match;
+      const prefix = /^б\/у\s+/i.exec(abbr)?.[0] ?? '';
+      const capital = abbr[prefix.length] !== abbr[prefix.length].toLowerCase();
+      return `${prefix}${capital ? 'А' : 'а'}ккумуляторн${ending} `;
+    })
+    .replace(
+      CORDLESS_AFTER_FIRST_WORD,
+      (match, prefix: string, noun: string, space: string) => {
+        const ending = agreeingEnding(noun);
+        return ending ? `${prefix}${noun}${space}аккумуляторн${ending}` : match;
+      },
+    );
+  for (const [pattern, replacement] of ABBREVIATIONS)
+    result =
+      typeof replacement === 'string'
+        ? result.replace(pattern, replacement)
+        : result.replace(pattern, replacement);
+  const ending = headEnding(result);
+  return collapse(
+    result
+      .replace(BRUSHLESS, `бесщеточн${ending}`)
+      .replace(SELF_PROPELLED, `самоходн${ending}`),
+  );
+}
+
 export type ProductNameContext = {
   /** The category the product is in — «Торцевые головки». */
   categoryName?: string | null;
@@ -120,7 +267,7 @@ export function normalizeProductName(
   raw: string | null | undefined,
   context: ProductNameContext = {},
 ): string {
-  const name = repairHomoglyphs(collapse(raw ?? ''));
+  const name = expandAbbreviations(repairHomoglyphs(collapse(raw ?? '')));
   if (!name || !name.startsWith('(')) return name;
 
   if (!isLabelOnlyName(name)) {

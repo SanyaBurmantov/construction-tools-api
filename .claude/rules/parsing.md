@@ -490,6 +490,23 @@ the fallback category. It is applied for every parser inside
 by `ProductTextCleanupService`, which now also writes `name` — unless an admin
 or an AI task locked it (`keepName`).
 
+**A name is not a price-list line** (v6, 2026-12-15, owner: «"в чем." это
+норм?»). One supplier names its BULL / WORTEX / MAKITA items like a price
+list — «Аккум. дрель-шуруповерт BULL SR 1203 в чем. БЕСЩЕТ., 12 В» — and the
+name is the h1, the breadcrumb and the title Google shows: «в чем.» reads as
+«в чём?», nobody searches «аккум.». On 3 710 names fetched by substring
+(the admin list, `search=`): «в кор.» 1 176, «Аккум.» ~1 090, «в чем.» 346,
+«БЕСЩЕТ.» ~350; the rule rewrites 1 931 of them. `expandAbbreviations`
+(`product-name.ts`, inside `normalizeProductName`) spells out only
+abbreviations that mean one thing, each with its period; «Аккум.»,
+«БЕСЩЕТ.» and «САМОХОД.» agree with the item's noun («Аккумуляторная
+дрель», «Пылесос аккумуляторный»), counts with their number («3 режима»).
+Common short forms stay: «шт.», «мм», «макс.», «з/у», «акб», «БЗП», and
+so does whatever the rule cannot decline («Аккум. УШМ», «с 2 аккум.»,
+«акк.» inside a name — the battery). The slug does not move: it is minted
+once, at creation. A name an admin or an AI task wrote is not touched; fix
+those by hand.
+
 **A text repeated back to back is one text** (`collapseRepeatedText`, v2,
 2026-11-12). dukon.by renders the description once per trade offer (1 л /
 5 л / 20 кг, all but the shown one `display:none`) and the parser read the
