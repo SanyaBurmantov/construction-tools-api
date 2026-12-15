@@ -395,6 +395,12 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   `/admin/duplicates` off such groups (th-tool.by also reuses one EAN per
   series). Articles of *different* suppliers prove nothing — each `sku` is
   that supplier's own number.
+  **A merge is the exception** (2026-12-15, owner: «почини дубли»): a
+  supplier does list one item twice under two articles — tools.by UB1103 /
+  UB1103-1, dukon GTE-OM3650 / GTE-OMЗ650 with a Cyrillic «З» — and an admin
+  merge of such a pair would be split again within ten minutes. `merge()` marks
+  the offers it moves `SourceProduct.merged`, and the split neither takes
+  them off nor counts their article (`planSplit`, the candidates query).
   **`Product.costPrice` comes from the most expensive offer in stock**
   (`best-offer.ts`; owner, 2026-11-23: «для пользователя показывать тот,
   который самый дорогой» — it was the cheapest until then), never from

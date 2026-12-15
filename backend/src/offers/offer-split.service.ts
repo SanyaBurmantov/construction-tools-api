@@ -33,7 +33,7 @@ export class OfferSplitService {
         SELECT "productId", "sourceId",
           count(DISTINCT upper(regexp_replace(coalesce("sku", ''), '[^0-9A-Za-zА-Яа-яЁё]', '', 'g')))
             FILTER (WHERE regexp_replace(coalesce("sku", ''), '[^0-9A-Za-zА-Яа-яЁё]', '', 'g') <> '') AS articles
-        FROM "SourceProduct" WHERE "productId" IS NOT NULL
+        FROM "SourceProduct" WHERE "productId" IS NOT NULL AND NOT "merged"
         GROUP BY 1, 2
       ) per_source
       WHERE articles > 1
@@ -69,7 +69,14 @@ export class OfferSplitService {
     // The owner first, exactly as ProductIdentityService orders them.
     const offers = await this.prisma.sourceProduct.findMany({
       where: { productId },
-      select: { id: true, sourceId: true, url: true, sku: true, name: true },
+      select: {
+        id: true,
+        sourceId: true,
+        url: true,
+        sku: true,
+        name: true,
+        merged: true,
+      },
       orderBy: [{ createdAt: 'asc' }, { id: 'asc' }],
     });
     const groups = planSplit(offers);
