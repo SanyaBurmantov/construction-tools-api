@@ -1,4 +1,14 @@
-import { Controller, Get, Param, Query } from '@nestjs/common';
+import {
+  Controller,
+  Get,
+  NotFoundException,
+  Param,
+  Query,
+  Req,
+  Res,
+} from '@nestjs/common';
+import type { Request, Response } from 'express';
+import { isInternalAddress } from '../common/guards/internal-aware-throttler.guard';
 import { CategoriesService } from './categories.service';
 
 @Controller('categories')
@@ -16,6 +26,19 @@ export class CategoriesController {
   getTree(@Query('depth') depth?: string) {
     const levels = Number.parseInt(depth ?? '', 10);
     return this.service.getTree(levels > 0 ? levels : undefined);
+  }
+
+  /**
+   * `lastmod` for every category URL, for the frontend's sitemap. Must also
+   * precede ':slug'. Internal only, like `/products/sitemap`: it is the Nuxt
+   * server's own call from inside the Docker network, and edit dates of every
+   * section are nobody else's business.
+   */
+  @Get('sitemap')
+  async getSitemapData(@Req() request: Request, @Res() res: Response) {
+    if (!isInternalAddress(request.ip))
+      throw new NotFoundException('Category not found');
+    res.type('application/json').send(await this.service.getSitemap());
   }
 
   @Get(':slug')

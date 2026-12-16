@@ -72,6 +72,34 @@ export class CategoriesService {
   }
 
   /**
+   * The category URLs the sitemap lists, each with the date its own text last
+   * changed. Same set as `getTree()` (so a pruned or hidden branch is out),
+   * read separately because `contentUpdatedAt` has no business in the tree the
+   * storefront embeds into every page. A section nobody has written yet
+   * reports `null` — no `lastmod` rather than a made-up one.
+   */
+  async getSitemap(): Promise<Array<{ slug: string; lastmod: string | null }>> {
+    const listed = new Set<string>();
+    const walk = (nodes: CategoryTreeNode[]) => {
+      for (const node of nodes) {
+        listed.add(node.slug);
+        walk(node.children ?? []);
+      }
+    };
+    walk(await this.getTree());
+
+    const rows = await this.prisma.category.findMany({
+      select: { slug: true, contentUpdatedAt: true },
+    });
+    return rows
+      .filter((row) => listed.has(row.slug))
+      .map((row) => ({
+        slug: row.slug,
+        lastmod: row.contentUpdatedAt?.toISOString() ?? null,
+      }));
+  }
+
+  /**
    * The categories of `ids` that a storefront listing may show right now —
    * visible, with published products, under no switched-off ancestor and not
    * the parsers' fallback — with their counts. A curated list (the header

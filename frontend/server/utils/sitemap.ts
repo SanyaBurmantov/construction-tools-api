@@ -25,6 +25,7 @@ import { createError } from 'h3'
 /** `lastmod`: when the page text changed (older APIs sent `updatedAt`). */
 type ProductEntry = { slug: string, lastmod?: string | null, updatedAt?: string | null }
 type CategoryTreeNode = { slug: string, children?: CategoryTreeNode[] }
+type CategoryLastmod = { slug: string, lastmod?: string | null }
 export type SitemapUrl = { loc: string, lastmod?: string }
 
 /** Comfortably under the 50 000 limit, and ~1.5 MB of XML per file. */
@@ -41,7 +42,8 @@ const STATIC_PATHS = ['/', '/catalog', '/sales', '/brand', '/delivery', '/organi
 export type SitemapSnapshot = {
   /** Sorted by slug, so a product stays in the same chunk between snapshots. */
   products: Array<{ slug: string, lastmod?: string }>
-  categories: string[]
+  /** `lastmod`: when the section's own text changed, absent while nobody wrote it. */
+  categories: Array<{ slug: string, lastmod?: string }>
   /** Published «категория + бренд» landings: `<category slug>/<brand slug>`. */
   landings: Array<{ path: string, lastmod?: string }>
   /** Published articles: `/spravochnik/<slug>` or `/stati/<slug>`. */
@@ -67,9 +69,14 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
   const apiBase = String(config.apiBaseServer).replace(/\/$/, '')
 
   // No `?depth=`: the full tree is what the sitemap needs.
-  const [products, categories, landings, articles] = await Promise.all([
+  const [products, categories, categoryDates, landings, articles] = await Promise.all([
     $fetch<ProductEntry[]>(`${apiBase}/products/sitemap`, { timeout: FETCH_TIMEOUT_MS }),
     $fetch<CategoryTreeNode[]>(`${apiBase}/categories/tree`, { timeout: FETCH_TIMEOUT_MS }),
+    // `lastmod` per category, additive like the landings below: an older API
+    // that does not serve it leaves the URLs exactly as they were listed
+    // before — present, without a date — instead of breaking the sitemap.
+    $fetch<CategoryLastmod[]>(`${apiBase}/categories/sitemap`, { timeout: FETCH_TIMEOUT_MS })
+      .catch(() => []),
     // Additive: without the landings the sitemap is still complete for what
     // it always listed, so their failure is not an outage.
     $fetch<Array<{ categorySlug: string, brandSlug: string, updatedAt?: string }>>(
@@ -87,12 +94,21 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
     throw new Error('Unexpected sitemap payload from the API')
   }
 
+  const categoryLastmods = new Map(
+    (Array.isArray(categoryDates) ? categoryDates : [])
+      .filter(row => row.slug && row.lastmod)
+      .map(row => [row.slug, row.lastmod as string]),
+  )
+
   return {
     products: products
       .filter(product => product.slug)
       .map(product => ({ slug: product.slug, lastmod: toLastmod(product.lastmod ?? product.updatedAt) }))
       .sort((a, b) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0)),
-    categories: [...new Set(flattenCategories(categories).filter(Boolean))],
+    categories: [...new Set(flattenCategories(categories).filter(Boolean))].map(slug => ({
+      slug,
+      lastmod: toLastmod(categoryLastmods.get(slug)),
+    })),
     landings: (Array.isArray(landings) ? landings : [])
       .filter(landing => /^[a-z0-9-]+$/.test(landing.categorySlug) && /^[a-z0-9-]+$/.test(landing.brandSlug))
       .map(landing => ({
@@ -168,7 +184,7 @@ export function staticUrls(origin: string, data?: SitemapSnapshot): SitemapUrl[]
 
 export function categoryUrls(origin: string, data: SitemapSnapshot): SitemapUrl[] {
   return [
-    ...data.categories.map(slug => ({ loc: `${origin}/catalog/${slug}` })),
+    ...data.categories.map(category => ({ loc: `${origin}/catalog/${category.slug}`, lastmod: category.lastmod })),
     ...data.landings.map(landing => ({ loc: `${origin}/catalog/${landing.path}`, lastmod: landing.lastmod })),
   ]
 }
