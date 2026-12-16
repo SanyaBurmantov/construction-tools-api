@@ -36,6 +36,7 @@ import { createError } from 'h3'
 type ProductEntry = { slug: string, lastmod?: string | null, updatedAt?: string | null, image?: string | null, top?: boolean }
 type ProductUrl = { slug: string, lastmod?: string, image?: string }
 type CategoryTreeNode = { slug: string, children?: CategoryTreeNode[] }
+type CategoryLastmod = { slug: string, lastmod?: string | null }
 /**
  * `image`: the page's main photo, as `<image:image>` (2026-12-09). On 27.11 every
  * photo got a new URL and Google's product snippets lost their pictures; the
@@ -68,7 +69,8 @@ export type SitemapSnapshot = {
    */
   top: ProductUrl[]
   products: ProductUrl[]
-  categories: string[]
+  /** `lastmod`: when the section's own text changed, absent while nobody wrote it. */
+  categories: Array<{ slug: string, lastmod?: string }>
   /** Published «категория + бренд» landings: `<category slug>/<brand slug>`. */
   landings: Array<{ path: string, lastmod?: string }>
   /** Published articles: `/spravochnik/<slug>` or `/stati/<slug>`. */
@@ -100,9 +102,14 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
   const apiBase = String(config.apiBaseServer).replace(/\/$/, '')
 
   // No `?depth=`: the full tree is what the sitemap needs.
-  const [products, categories, landings, articles, brands] = await Promise.all([
+  const [products, categories, categoryDates, landings, articles, brands] = await Promise.all([
     $fetch<ProductEntry[]>(`${apiBase}/products/sitemap`, { timeout: FETCH_TIMEOUT_MS }),
     $fetch<CategoryTreeNode[]>(`${apiBase}/categories/tree`, { timeout: FETCH_TIMEOUT_MS }),
+    // `lastmod` per category, additive like the landings below: an older API
+    // that does not serve it leaves the URLs exactly as they were listed
+    // before — present, without a date — instead of breaking the sitemap.
+    $fetch<CategoryLastmod[]>(`${apiBase}/categories/sitemap`, { timeout: FETCH_TIMEOUT_MS })
+      .catch(() => []),
     // Additive: without the landings the sitemap is still complete for what
     // it always listed, so their failure is not an outage.
     $fetch<Array<{ categorySlug: string, brandSlug: string, updatedAt?: string }>>(
@@ -132,11 +139,19 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
   })
   const bySlug = (a: ProductUrl, b: ProductUrl) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0)
   const listed = products.filter(product => product.slug)
+  const categoryLastmods = new Map(
+    (Array.isArray(categoryDates) ? categoryDates : [])
+      .filter(row => row.slug && row.lastmod)
+      .map(row => [row.slug, row.lastmod as string]),
+  )
 
   return {
     top: listed.filter(product => product.top).map(toUrl).sort(bySlug),
     products: listed.filter(product => !product.top).map(toUrl).sort(bySlug),
-    categories: [...new Set(flattenCategories(categories).filter(Boolean))],
+    categories: [...new Set(flattenCategories(categories).filter(Boolean))].map(slug => ({
+      slug,
+      lastmod: toLastmod(categoryLastmods.get(slug)),
+    })),
     landings: (Array.isArray(landings) ? landings : [])
       .filter(landing => /^[a-z0-9-]+$/.test(landing.categorySlug) && /^[a-z0-9-]+$/.test(landing.brandSlug))
       .map(landing => ({
@@ -223,7 +238,7 @@ export function staticUrls(origin: string, data?: SitemapSnapshot): SitemapUrl[]
 
 export function categoryUrls(origin: string, data: SitemapSnapshot): SitemapUrl[] {
   return [
-    ...data.categories.map(slug => ({ loc: `${origin}/catalog/${slug}` })),
+    ...data.categories.map(category => ({ loc: `${origin}/catalog/${category.slug}`, lastmod: category.lastmod })),
     ...data.landings.map(landing => ({ loc: `${origin}/catalog/${landing.path}`, lastmod: landing.lastmod })),
   ]
 }

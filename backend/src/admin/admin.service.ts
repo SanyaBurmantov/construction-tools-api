@@ -36,7 +36,11 @@ import { ParserLogService } from '../parser/parser-log.service';
 import { ParserRuntimeStatusService } from '../parser/parser-runtime-status.service';
 import { AdminImportSourceProductDto } from './dto/admin-import-source-product.dto';
 import { redirectOldSlug } from '../products/product-slug';
-import { IndexNowService, productPath } from '../seo/indexnow.service';
+import {
+  IndexNowService,
+  categoryPath,
+  productPath,
+} from '../seo/indexnow.service';
 import { definedOnly } from '../common/utils/defined-only';
 import { PARSER_SOURCES } from '../parser/parser-settings.service';
 import { UPSELL_LABELS, type UpsellSource } from '../orders/upsell-source';
@@ -1145,7 +1149,21 @@ export class AdminService {
       parentId !== current.parentId ||
       path.join('/') !== current.path.join('/');
 
-    return this.prisma.$transaction(async (tx) => {
+    // The section's page text changed: its sitemap `lastmod` moves and Yandex
+    // is told, exactly as for a product card. Without it the 600 category
+    // texts written by hand since 2026-12-04 reached neither — a category URL
+    // carried no `lastmod` at all and nothing was queued for IndexNow.
+    const textChanged =
+      slug !== current.slug ||
+      (dto.name !== undefined && dto.name.trim() !== current.name) ||
+      (dto.description !== undefined &&
+        (dto.description ?? '') !== (current.description ?? '')) ||
+      (dto.seoTitle !== undefined &&
+        dto.seoTitle.trim() !== (current.seoTitle ?? '')) ||
+      (dto.seoDescription !== undefined &&
+        dto.seoDescription !== (current.seoDescription ?? ''));
+
+    const updated = await this.prisma.$transaction(async (tx) => {
       const updated = await tx.category.update({
         where: { id },
         data: {
@@ -1171,6 +1189,7 @@ export class AdminService {
             ? { isFeatured: dto.isFeatured }
             : {}),
           ...(moved ? { path, level: parentPath.length } : {}),
+          ...(textChanged ? { contentUpdatedAt: new Date() } : {}),
         },
       });
       if (moved) {
@@ -1197,6 +1216,15 @@ export class AdminService {
       // A move rewrites every descendant row by row; Prisma's default 5 s
       // interactive-transaction timeout failed moves of large branches.
     }, CATEGORY_TX_OPTIONS);
+
+    if (textChanged) {
+      await this.indexNow.enqueue([
+        categoryPath(updated.slug),
+        slug !== current.slug ? categoryPath(current.slug) : null,
+      ]);
+    }
+
+    return updated;
   }
 
   /** Every category below `id`, breadth-first. */

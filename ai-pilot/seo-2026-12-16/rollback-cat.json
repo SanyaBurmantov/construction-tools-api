@@ -1,0 +1,2217 @@
+{
+ "akkumulyatornaya-tehnika-akkumulyatornye-gaikoverty": {
+  "id": "69e9b2c4-871c-43d5-87f9-f4b70fbff98d",
+  "name": "Аккумуляторные гайковерты",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "akkumulyatornaya-tehnika-akkumulyatornye-dreli-shurupoverty": {
+  "id": "e267fc5d-b801-4d71-ab0a-2d82a127699b",
+  "name": "Аккумуляторные дрели-шуруповерты",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "protivootkatnye-upory": {
+  "id": "1c115d2e-42a3-4c1e-878e-f5a3c4df1268",
+  "name": "Противооткатные упоры",
+  "description": null,
+  "seoDescription": ""
+ },
+ "dalnomery": {
+  "id": "4a51f777-1120-4118-83e6-12520c4a7942",
+  "name": "Дальномеры",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "stroitelnoe-oborudovanie-stanki": {
+  "id": "fb4d5e33-1e6c-4c40-8a93-af19f1950af3",
+  "name": "Станки",
+  "description": null,
+  "seoDescription": ""
+ },
+ "akkumulyatornaya-tehnika-akkumulyatornye-ugloshlifmashiny": {
+  "id": "9e838382-e70c-4ed3-b299-030dc89fa570",
+  "name": "Аккумуляторные углошлифмашины",
+  "description": null,
+  "seoDescription": ""
+ },
+ "refraktometry": {
+  "id": "4c254d50-2ea1-40f1-aa07-5167b814d8c6",
+  "name": "Рефрактометры",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "stendy-dlya-opressovki-gbc": {
+  "id": "d89a721e-72e6-42a8-b51c-dc106af4b5a4",
+  "name": "Стенды для опрессовки ГБЦ",
+  "description": null,
+  "seoDescription": ""
+ },
+ "akkumulyatornaya-tehnika-akkumulyatornye-udarnye-dreli-shurupoverty": {
+  "id": "0d51d0b2-3cdd-4dbd-8c69-648b49dc01fc",
+  "name": "Аккумуляторные ударные дрели-шуруповерты",
+  "description": null,
+  "seoDescription": ""
+ },
+ "elektroinstrumenty-bull-makita-wortex-fiolent-obshchestroitelnyi-instrument-ugloshlifmashiny": {
+  "id": "f62f8ebd-f54b-4a05-86e8-52bf5d7f3bed",
+  "name": "Углошлифмашины",
+  "description": null,
+  "seoDescription": ""
+ },
+ "klepalnye-stanki": {
+  "id": "db750912-1d74-4c6f-8058-da656c79bdd5",
+  "name": "Клепальные станки",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "ruchnoi-instrument-nozhnicy-po-metallu": {
+  "id": "ef8a3dfa-5674-4d3a-95e4-23c91a1cdaf8",
+  "name": "Ножницы по металлу",
+  "description": null,
+  "seoDescription": ""
+ },
+ "plunzhernye-podemniki": {
+  "id": "c4ec5df8-e744-4bf4-86f2-93d41bc3047d",
+  "name": "Плунжерные подъемники",
+  "description": null,
+  "seoDescription": ""
+ },
+ "probki-slivnogo-poddona": {
+  "id": "1d2b8b76-33c6-4bf5-8b22-78bc842eb435",
+  "name": "Пробки сливного поддона",
+  "description": null,
+  "seoDescription": ""
+ },
+ "shchetki-metallicheskie": {
+  "id": "e43b29f0-f7c1-4f96-ba20-668a7b92a44a",
+  "name": "Щетки металлические",
+  "description": null,
+  "seoDescription": ""
+ },
+ "akkumulyatornaya-tehnika-akkumulyatornye-shurupoverty": {
+  "id": "547f6c99-ddcf-4a80-a870-e9d862ab7028",
+  "name": "Аккумуляторные шуруповерты",
+  "description": null,
+  "seoDescription": ""
+ },
+ "instrument-dlya-montazha-trub": {
+  "id": "e7678d39-f10d-4d62-a820-958f89bbe039",
+  "name": "Инструмент для монтажа труб",
+  "description": null,
+  "seoDescription": ""
+ },
+ "motopompy-eso-makita-dgm": {
+  "id": "f64ceec7-e194-4b5c-acb6-02005126bf15",
+  "name": "Мотопомпы ЕСО, MAKITA, DGM",
+  "description": null,
+  "seoDescription": ""
+ },
+ "semniki-povodkov-stekloochistitelya": {
+  "id": "e585620e-dc02-47ba-8f06-58e0093d07d8",
+  "name": "Съёмники поводков стеклоочистителя",
+  "description": null,
+  "seoDescription": ""
+ },
+ "zapchasti-dlya-ik-sushek": {
+  "id": "647f531c-133f-451f-80c9-5369898de84b",
+  "name": "Запчасти для ИК сушек",
+  "description": null,
+  "seoDescription": ""
+ },
+ "zapchasti-i-aksessuary-dlya-elektroinstrumenta": {
+  "id": "34d84363-39fe-4ce1-ba45-c19021bc894e",
+  "name": "Запчасти и аксессуары для электроинструмента",
+  "description": null,
+  "seoDescription": ""
+ },
+ "maslo-dlya-zapravki-avtomobilnyh-kondicionerov": {
+  "id": "15c04c0c-11e8-4aef-9d11-41e7eba62d63",
+  "name": "Масло для заправки автомобильных кондиционеров",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "pechi-na-otrabotannom-masle": {
+  "id": "3e133391-e1ec-445d-84f4-7f33edc1e204",
+  "name": "Печи на отработанном масле",
+  "description": null,
+  "seoDescription": ""
+ },
+ "vozdushnyi-instrument-dlya-deteilinga": {
+  "id": "3bd2854a-7bc5-4b07-b0cd-02392720f9ec",
+  "name": "Воздушный инструмент для детейлинга",
+  "description": null,
+  "seoDescription": ""
+ },
+ "dovorotnye-shkaly": {
+  "id": "5e684ddf-e189-49d7-958f-ec517e5c3ed9",
+  "name": "Доворотные шкалы",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "lenta-svetodiodnaya-i-draivera-k-nei": {
+  "id": "702f4d84-3a49-4fd9-956c-647ac82ca8a7",
+  "name": "Лента светодиодная и драйвера к ней",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "nabory-dlya-uborki": {
+  "id": "c835c4c2-d30e-4f0e-87cb-6bdf90b70d4b",
+  "name": "Наборы для уборки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "elektroinstrumenty-bull-makita-wortex-fiolent-chemodany-boksy": {
+  "id": "cc37f429-a7ee-4844-b083-060ecf694d56",
+  "name": "Чемоданы, боксы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "voltmetry-multimetry-indikatory-napryazheniya-testery": {
+  "id": "3c8f4332-4da2-4367-af49-7516624b209b",
+  "name": "Вольтметры, мультиметры, индикаторы напряжения, тестеры",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "magnitnye-tovary": {
+  "id": "7e4a48df-f216-4384-9a6f-29cc73518f85",
+  "name": "Магнитные товары",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "sushilki-dlya-posudy": {
+  "id": "7ff6d7cf-a89d-4b73-bd1e-c5c70b64ccf4",
+  "name": "Сушилки для посуды",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "metly-veniki": {
+  "id": "16ac9fb0-b5fe-480b-a2c8-47740b180031",
+  "name": "Метлы, веники",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "etazherki-stellazhi-polki": {
+  "id": "8c0effb3-7645-4ca8-8a2d-679020e9c2e8",
+  "name": "Этажерки, стеллажи, полки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "emkosti-kryshki": {
+  "id": "2a705da7-e634-423c-b581-7579b5ca1512",
+  "name": "Емкости, крышки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "skameiki-dlya-razdevalok": {
+  "id": "a25f2af0-80c3-4555-9b12-0e4629e7920f",
+  "name": "Скамейки для раздевалок",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "akkumulyatornye-batareiki-i-zaryadnye-ustroistva": {
+  "id": "212cc2de-2b3e-4cef-a702-48dbc91a805c",
+  "name": "Аккумуляторные батарейки и зарядные устройства",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "bokaly": {
+  "id": "f30e14e4-464e-4200-b0d8-93ad9eaba3ea",
+  "name": "Бокалы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "dlya-stekol": {
+  "id": "f4dca91d-f731-4043-a6c4-61dbd1b2f210",
+  "name": "Для стёкол",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kosy-vily-i-pr": {
+  "id": "219990d8-2bba-4dce-944f-7ddb6cf3b5d4",
+  "name": "Косы, вилы и пр.",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "lyuki-sadovye": {
+  "id": "68e0a4ba-b6ef-4825-b1ea-0ef8ff1275fd",
+  "name": "Люки садовые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "metallorukav-gofrirovannaya-truba-metallicheskaya": {
+  "id": "4407498f-58d7-43d9-afe7-19f7fb3717c7",
+  "name": "Металлорукав , гофрированная труба металлическая",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "organaizery-sumki-setki": {
+  "id": "d56f598d-008d-4886-88b1-30b09d1c0379",
+  "name": "Органайзеры, сумки, сетки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "podushki": {
+  "id": "8fac35ef-9937-44d9-8b12-2f0462113257",
+  "name": "Подушки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "sovki": {
+  "id": "487530ab-7bc9-41b1-b4b0-5ba4bc243f8a",
+  "name": "Совки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "sredstva-ochistki-i-zashchity-ot-rzhavchiny": {
+  "id": "2fdcebc7-6d78-4409-b68f-523b99643cf5",
+  "name": "Средства очистки и защиты от ржавчины",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shkafy-dlya-sumok": {
+  "id": "75103ade-7e8b-4db2-8d39-f7f4ca6e3085",
+  "name": "Шкафы для сумок",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "gorelki-gazovye": {
+  "id": "090d8a04-d40a-4b5d-ae04-e429da473e10",
+  "name": "Горелки газовые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "telezhki-platformennye": {
+  "id": "7e9d1f24-a45d-49b5-b475-73a84b69fc3c",
+  "name": "Тележки платформенные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "din-reiki-shiny-dop-ustroistva-na-din-reiku": {
+  "id": "44a3181e-a098-4da3-8bf8-a1d7cfcfc728",
+  "name": "DIN-рейки, шины, доп.устройства на DIN-рейку",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "venchiki-kistochki": {
+  "id": "d08506b6-5323-4f98-a87b-4e2a99b78799",
+  "name": "Венчики, кисточки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kamery-latki-nipelya": {
+  "id": "84924a2f-400c-4ddb-8465-fdd5bc8c7ced",
+  "name": "Камеры, латки, нипеля",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "mangaly": {
+  "id": "44a7d135-af0e-4327-b693-b28b7c03d408",
+  "name": "Мангалы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "perchatki-dlya-zashchity-ot-ponizhennyh-temperatur": {
+  "id": "f7811ef5-5c7f-4721-b066-7a56172b26be",
+  "name": "Перчатки для защиты от пониженных температур",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "hodovaya-chast-podshipniki": {
+  "id": "492e8723-b738-41d1-9c13-032fc3d17daf",
+  "name": "Подшипники",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "pomoshchniki-na-kuhne": {
+  "id": "788d356f-8fd0-4691-a102-068568dd584d",
+  "name": "Помощники на кухне",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "reduktory-propanovye": {
+  "id": "ad79f657-4657-4047-90ff-65ba436eeb75",
+  "name": "Редукторы пропановые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "salfetki-dlya-uborki-tryapki": {
+  "id": "019ee5c3-6f08-4428-aa84-6212b5a424ef",
+  "name": "Салфетки для уборки, тряпки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "silovye-vilki": {
+  "id": "c05c3001-78d2-403e-b033-2d28c0f402bd",
+  "name": "Силовые вилки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "uhod-za-dvigatelem": {
+  "id": "996ae904-9fc1-444e-8254-b13cc5a8e827",
+  "name": "Уход за двигателем",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kastryuli-emalirovannye": {
+  "id": "d9581b40-9b36-4857-beb4-c729a7ceb264",
+  "name": "Кастрюли эмалированные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "elektroinstrumenty-bull-makita-wortex-fiolent-obshchestroitelnyi-instrument-ugloshlifmashiny-odnoruchnye-ugloshlifmashiny": {
+  "id": "d15be5fc-7813-4063-9d81-ffbe8bab2fe3",
+  "name": "Одноручные углошлифмашины",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "svetilniki-svetodiodnye-lineinye": {
+  "id": "52b84bec-301f-4e3e-be97-b6755f5df485",
+  "name": "Светильники светодиодные линейные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "tarelki-keramicheskie": {
+  "id": "36107aed-10d3-4f3a-bf3a-6e3f9202e1c0",
+  "name": "Тарелки керамические",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "udliniteli-na-katushke": {
+  "id": "86acf5a7-74b9-48d3-a362-d154a68d4149",
+  "name": "Удлинители на катушке",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "formy-iz-zharoprochnogo-stekla": {
+  "id": "19aae378-e66d-4ce3-a24d-9a4cb3b523fc",
+  "name": "Формы из жаропрочного стекла",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "detektory-provodki-pirometry-teplovizory": {
+  "id": "829bd0f8-bd6a-42f2-9be7-671684fff6c6",
+  "name": "Детекторы проводки, пирометры, тепловизоры",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "dizelnye-pushki": {
+  "id": "5205eb21-2cc3-4f53-9154-a5bf62919722",
+  "name": "Дизельные пушки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "komplektuyushchie-dlya-santehniki": {
+  "id": "d952bfab-e288-4d7e-9ea4-0d00b6c0ae8c",
+  "name": "Комплектующие для сантехники",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "markery-karandashi-stroitelnye": {
+  "id": "7576bfea-88e8-4938-8948-73874348ab7c",
+  "name": "Маркеры, карандаши строительные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "nozhki-gribkov": {
+  "id": "44d106b2-6129-4099-8bf4-549b39183377",
+  "name": "Ножки грибков",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "specialnyi-instrument-sistema-zazhiganiya": {
+  "id": "d72a7c8e-f2ba-4a8d-adb3-f74ffe4512a8",
+  "name": "Система зажигания",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "teploventilyatory": {
+  "id": "3a49a479-5078-4955-b6dd-69e92b06fe0c",
+  "name": "Тепловентиляторы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "avvg-kabel": {
+  "id": "43a05c52-0965-47af-96fc-3c1f24c4323f",
+  "name": "АВВГ кабель",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "generatory-benzinovye": {
+  "id": "b8ae5fa1-b17e-4e24-b090-4067c6e9a010",
+  "name": "Бензиновые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "veshalki": {
+  "id": "a7c715d3-250a-4324-9474-f0e043546e8e",
+  "name": "Вешалки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "dekorativnoe-osveshchenie-vnutri-salona": {
+  "id": "e11ab45c-7ed0-43fb-9ec9-efe1d94fea80",
+  "name": "Внутри салона",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "vorsovye": {
+  "id": "21383946-e394-4000-bbd1-21f56f9386a2",
+  "name": "Ворсовые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zacepnye-domkraty": {
+  "id": "4ea7a84f-5a3b-434c-b04f-d63578a0c5fd",
+  "name": "Зацепные домкраты",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zashchitnye-ochki": {
+  "id": "dd4192ce-4989-427c-9722-24694b9b3e55",
+  "name": "Защитные очки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zashchitnye-pokrytiya-dlya-kuzova-avtomobilya": {
+  "id": "2eb22f30-5a19-4fbb-95eb-8dec746383a9",
+  "name": "Защитные покрытия для кузова автомобиля",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "klemmy-dlya-akb": {
+  "id": "b7b769e7-851f-44ad-b601-4b07dd1ad71b",
+  "name": "Клеммы для АКБ",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "lebedki-12v": {
+  "id": "994b1e09-d883-4298-a6cf-7e281625b1bf",
+  "name": "Лебедки 12В",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "neitralizatory-zapahov-dlya-avtomobilei": {
+  "id": "72426633-5a68-4147-a944-910ab64c56b9",
+  "name": "Нейтрализаторы запахов для автомобилей",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "ochistiteli-topliva-i-toplivnoi-sistemy": {
+  "id": "1e41e533-5176-4344-af60-383e3d95fcf0",
+  "name": "Очистители топлива и топливной системы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "pylesosy-bytovye": {
+  "id": "c56e2bf4-4791-4a45-8c36-d284c9262201",
+  "name": "Пылесосы бытовые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "rezbovye-latunnye-fitingi-dlya-polotencesushitelei-av-engineering": {
+  "id": "2f55cbd1-345d-450d-a9d0-40bcc532c120",
+  "name": "Резьбовые латунные фитинги для полотенцесушителей, AV Engineering",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "tumby-antistaticheskie": {
+  "id": "4c35aa09-610b-4beb-98cc-c9db824d8b86",
+  "name": "Тумбы антистатические",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shampuni": {
+  "id": "06fbfd69-915a-4b1f-9574-88c373c41234",
+  "name": "Шампуни",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "elektrody-dlya-nerzh-stali": {
+  "id": "06a290ae-cde1-4777-8901-b0884eea34a0",
+  "name": "Электроды для нерж. стали",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "elektrody-dlya-svarki-postoyannym-tokom": {
+  "id": "88121293-056b-4743-8cf9-51b3fe2ccf62",
+  "name": "Электроды для сварки постоянным током",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "bylectrica-seriya-garmoniya-skrytaya-ustanovka": {
+  "id": "d3230d1f-c41e-41d9-8684-a5fa980a9f12",
+  "name": "BYLECTRICA Серия Гармония скрытая установка",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "voski": {
+  "id": "46c894c5-13e8-4ddf-86c9-7431b7979f85",
+  "name": "Воски",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "dekorativnye-lampy": {
+  "id": "601433c2-51be-45cd-b165-80bad13e6c95",
+  "name": "Декоративные лампы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zavarochniki-kofeiniki": {
+  "id": "50c54928-3c15-4e38-ad8e-59c97acea97d",
+  "name": "Заварочники, кофейники",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "samorez-dlya-listovogo-metalla-korob": {
+  "id": "b26b8973-23fb-4341-909d-2a06c4c23144",
+  "name": "Саморез для листового металла короб",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "klemmy-zazemleniya": {
+  "id": "82e2b8b6-14e5-4d44-b379-68cc3f772ddd",
+  "name": "Клеммы заземления",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "pusko-zaryadnoe-konvertery": {
+  "id": "d3a880bd-4c53-4524-9c65-a2badac5feb6",
+  "name": "Конвертеры",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "magnity-derzhateli-dlya-svarki": {
+  "id": "dc03f258-c13d-4cae-aa59-3a32ed864638",
+  "name": "Магниты держатели для сварки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "nagrevateli-gazovye-perenosnye": {
+  "id": "c207f1a4-b190-41e9-a988-63ad75bc468d",
+  "name": "Нагреватели газовые переносные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "organaizery-lotki-dlya-metizov": {
+  "id": "0a52db1a-d4c1-49a8-8d63-ad84084b2ab5",
+  "name": "Органайзеры, лотки для метизов",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "pnevmaticheskie-podemniki": {
+  "id": "3718d310-93f3-4aa6-aaea-f7ea1114f8f6",
+  "name": "Пневматические подъемники",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "svarochnoe-svarka-kombinirovannaya-mig-mma": {
+  "id": "58e8a722-93c1-46d0-87cd-5c53caa0e81d",
+  "name": "Сварка комбинированная MIG/MMA",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "osveshchenie-led-svetilniki-downlight": {
+  "id": "b990c4d7-4566-4c08-a318-60dde2cc2f91",
+  "name": "Светильники downlight",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "tolshchinomery": {
+  "id": "0cd4f6cb-057f-4b9d-ba1e-2b90258b29df",
+  "name": "Толщиномеры",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "elektrorubanki": {
+  "id": "6033172a-bb55-487c-8d3e-9b012b6b8ab7",
+  "name": "Электрорубанки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "bury-pochvennye-prochie-prinadlezhnosti-eco": {
+  "id": "07982cda-1711-4a94-83f3-d655a5360620",
+  "name": "Буры почвенные, прочие принадлежности ECO",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "domashnee-hozyaistvo-i-organizaciya-veshalki": {
+  "id": "729025d7-26e1-4590-b1f7-19c6375ecc33",
+  "name": "Вешалки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "grm": {
+  "id": "88ed385f-0449-4ba3-8ada-96b1b7784ca6",
+  "name": "ГРМ",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "datchiki-dvizheniya": {
+  "id": "42e130ab-c7cf-469a-b8c4-8c0ee8ec8879",
+  "name": "Датчики движения",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "doski-razdelochnye": {
+  "id": "8bc4d934-1c30-417d-9856-15693c63e82f",
+  "name": "Доски разделочные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "dlya-zameny-tehzhidkostei-smazka-moiki-detalei": {
+  "id": "c830cea8-0d37-4790-b7aa-fda44f40b702",
+  "name": "Мойки деталей",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "hoztovary-nozhnicy": {
+  "id": "2015ad81-6723-459b-ad8a-100195df83de",
+  "name": "Ножницы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kuzovnoe-obratnye-molotki": {
+  "id": "395e1b4f-d704-4d2d-862c-84c8746bcb8d",
+  "name": "Обратные молотки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "podemniki-dlya-motociklov": {
+  "id": "4b2971b0-844d-46ae-98a4-17ff60879e03",
+  "name": "Подъёмники для мотоциклов",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kompressory-porshnevye-remennoi-privod-380v": {
+  "id": "d6fba2ca-b0fd-4057-8604-98fc92552d5d",
+  "name": "Поршневые ременной привод 380В",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "svarochnoe-svarka-elektrodnaya-mma": {
+  "id": "c36060c2-a09a-4e51-a922-13fded495168",
+  "name": "Сварка электродная ММА",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shlangi-toplivnye": {
+  "id": "dfa9b5ff-9832-428f-8b4c-c5d4c0e52c6b",
+  "name": "Шланги топливные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "di-solle": {
+  "id": "dd64fe8d-3c5f-474f-9a71-9ec33145e3f6",
+  "name": "Di Solle",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "vvg-png-a-ls-ploskii-obolochka-ponizhennoi-pozharoopasnosti-iz-pvh-plastikata-kategoriya-a": {
+  "id": "bd661135-8fb9-49da-ae90-2be0e0c6d1f0",
+  "name": "ВВГ-Пнг(A)-LS Плоский, оболочка пониженной пожароопасности из ПВХ пластиката ,категория А",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "vnutrennie-aktivnye": {
+  "id": "83804663-8dcc-4663-b989-64ad2b0b951c",
+  "name": "Внутренние активные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zashchitnye-sostavy": {
+  "id": "dd6e172c-3bb8-496a-814a-91d5626f2ce2",
+  "name": "Защитные составы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kluppy-i-prinadlenosti-k-nim": {
+  "id": "68c910dd-d339-4303-843d-2838be59221d",
+  "name": "Клуппы и принадлености к ним",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kollektornye-shkafy-wester": {
+  "id": "dbb24e02-9770-441a-ae34-31a5b9ad0d75",
+  "name": "Коллекторные шкафы WESTER",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "komplektuyushchie-dlya-umyvalnikov-i-pedestalov": {
+  "id": "6cd11235-ce42-4c99-a7df-6b8552198c37",
+  "name": "Комплектующие для умывальников и пьедесталов",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "lozhki-kuhonnye": {
+  "id": "530d95ef-549e-4b80-b0e1-293a32646ee8",
+  "name": "Ложки кухонные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "multivarki": {
+  "id": "a2dfbc86-8d5a-46de-aaa2-5e49eee1dad4",
+  "name": "Мультиварки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "na-magnite": {
+  "id": "8220496a-b4e8-40a6-8ffa-14175cc4410a",
+  "name": "На магните",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "nasos": {
+  "id": "18853813-e6c4-470e-9f90-24e28f0b686a",
+  "name": "Насос",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "nozhnicy-kuhonnye": {
+  "id": "696a1f3d-36db-426e-a390-83536fe4365b",
+  "name": "Ножницы кухонные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "pokryvala": {
+  "id": "31dec738-29fa-4b31-a33a-5fc95ce62baf",
+  "name": "Покрывала",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zvonki-dvernye": {
+  "id": "17e6f8c9-595d-4bec-b80a-a3af1f5816c5",
+  "name": "Звонки дверные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "invertory-svarochnye": {
+  "id": "49b96e50-c6cb-4f75-9365-c3b6b635865c",
+  "name": "Инверторы сварочные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "klipsy-avtomobilnye": {
+  "id": "7877ac57-e732-4d5f-b7dc-821ebc7d1635",
+  "name": "Клипсы автомобильные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "klyuchi-universalnye": {
+  "id": "23593812-78d1-4405-832c-256471350d4b",
+  "name": "Ключи универсальные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "oborudovanie-dlya-himchistki-salona-avtomobilya": {
+  "id": "01f01320-4f5e-4b19-bd12-840895478d97",
+  "name": "Оборудование для химчистки салона автомобиля",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "otvertki-elektrika": {
+  "id": "4ae92ace-6333-437f-b8dc-eca2c35f929a",
+  "name": "Отвертки электрика",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "ploskogubcy-kruglogubcy-bokorezy-dielektricheskie": {
+  "id": "6e4eacf1-3dcd-4bc2-8a04-09c97869b810",
+  "name": "Плоскогубцы, круглогубцы, бокорезы диэлектрические",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "podnosy": {
+  "id": "da99d7c2-0728-43c8-93b6-fc38e0e83a14",
+  "name": "Подносы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "regulyatory-kombinirovannye": {
+  "id": "e7b35c87-49f2-4f81-b3e7-249a90286646",
+  "name": "Регуляторы комбинированные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "reduktory-uglekislotnye": {
+  "id": "fc9fd04b-db21-462d-8bff-2b6568fb7a99",
+  "name": "Редукторы углекислотные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "rukavicy-kragi": {
+  "id": "315fcba4-bc52-455c-819b-c3244fe550b1",
+  "name": "Рукавицы, краги",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "ruli": {
+  "id": "e6291034-9631-4aa1-b8c0-e88f43663c10",
+  "name": "Рули",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "stanki-dlya-protochki-tormoznyh-diskov": {
+  "id": "bee48d0d-2582-41db-b68f-37b51a92497c",
+  "name": "Станки для проточки тормозных дисков",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "styazhki-gruza": {
+  "id": "fce96090-c051-457a-a34c-be4fa7cf00f6",
+  "name": "Стяжки груза",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "materialy-rashodnye-trubki-termousadochnye": {
+  "id": "80ec8dbf-7aa3-4d40-9da6-53e0107cf21f",
+  "name": "Трубки термоусадочные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "urovnemery": {
+  "id": "44b1e42a-012c-42ef-8a82-74e442602fc0",
+  "name": "Уровнемеры",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "bylectrica-seriya-master-skrytaya-ustanovka": {
+  "id": "43dbf995-4075-48fd-b190-bd2dab98b52c",
+  "name": "BYLECTRICA Серия Мастер скрытая установка",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "bylectrica-bez-serii-otkrytaya-ustanovki": {
+  "id": "fe14b01a-97dc-4acf-9ab2-10be6684cf75",
+  "name": "BYLECTRICA без серии открытая установки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "diski-shlifovalnye-lepestkovye-torcevye": {
+  "id": "042de41a-ba43-4f8e-9280-2177025e924b",
+  "name": "Диски шлифовальные лепестковые торцевые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "patron-e27": {
+  "id": "8d55b0d7-1b62-4e2f-b0d2-590672de5fb2",
+  "name": "Патрон Е27",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "avtomobilnye-kompressory-dlya-podkachki-shin": {
+  "id": "47fe94a3-e5bc-4efe-a784-5d5f21384510",
+  "name": "Автомобильные компрессоры для подкачки шин",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "avtomobilnye-tovary-instrumenty-avtohimiya-i-avtokosmetika": {
+  "id": "6a7b89a5-fdda-4eb3-948d-c18448409523",
+  "name": "Автохимия и автокосметика",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "apparaty-vysokogo-davleniya": {
+  "id": "0f3ddd0c-b741-4dc2-b64b-3083e4733c64",
+  "name": "Аппараты высокого давления",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "aeratory-gazona": {
+  "id": "f113d659-f469-4e67-a5eb-b4e063ff366b",
+  "name": "Аэраторы газона",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "benzorezy": {
+  "id": "c2df3611-5ebe-4a64-bb29-265838097f54",
+  "name": "Бензорезы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "gorelki-na-otrabotannom-masle": {
+  "id": "7c2c41f9-0b12-4b06-8bc1-acb65b444caf",
+  "name": "Горелки на отработанном масле",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "granuly-dlya-balansirovki": {
+  "id": "e8bb5321-f892-4c82-9142-8c0646ab2af1",
+  "name": "Гранулы для балансировки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zatochnye-stanki-tochila": {
+  "id": "79cbbb1f-032f-484c-be52-5bd543ddd6a6",
+  "name": "Заточные станки (точила)",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zolotniki-i-nipelya": {
+  "id": "a8511281-de72-460f-937c-83dc421fdfd4",
+  "name": "Золотники и нипеля",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "lezviya-dlya-narezki-protektora": {
+  "id": "c74dbc42-d6ca-4291-bf89-205d0be98e92",
+  "name": "Лезвия для нарезки протектора",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "poliroli-paneli": {
+  "id": "56fd7f7a-f6e7-457c-a13d-c6fa7cbce880",
+  "name": "Полироли панели",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "preobrazovatel-rzhavchiny": {
+  "id": "2e7a3409-0432-4df2-8581-e494c63d76b5",
+  "name": "Преобразователь ржавчины",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zapchasti-krepezh-pricepnye-ustroistva": {
+  "id": "301a946d-3626-475d-ac6d-596968960aeb",
+  "name": "Прицепные устройства",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "dvigatel-raznoe": {
+  "id": "b13a22ea-8a31-4241-8d05-2fdd86d8211e",
+  "name": "Разное",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "stropy": {
+  "id": "f52a576e-24e9-4947-927c-faa64ac1a629",
+  "name": "Стропы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "trubki-zashchitnye-gofrirovannye-peshel": {
+  "id": "821dd96a-c225-4889-b71a-c3de39138361",
+  "name": "Трубки защитные гофрированные (пешель)",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shkvorni": {
+  "id": "e1ac51b9-1206-4c65-b6e5-10b2763f61f7",
+  "name": "Шкворни",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shlifovalnye-treugolniki": {
+  "id": "7f600980-d40c-4d99-bb34-6e512e3f5af6",
+  "name": "Шлифовальные треугольники",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "gibkie-valy": {
+  "id": "756335ce-aceb-4884-a076-57310f69fbb4",
+  "name": "Гибкие валы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kabel-kanal-cvetnoi": {
+  "id": "7c598f9f-5897-4aa1-b941-9a4c9383a4c1",
+  "name": "Кабель-канал Цветной",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "elektronika": {
+  "id": "c2d0eea4-36fd-491a-8c00-8ac333e7423f",
+  "name": "Электроника",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "dvigateli-dlya-kultivatorov": {
+  "id": "bb1d7df1-e097-4c7b-8e2d-88e368d5cd2f",
+  "name": "Двигатели для культиваторов",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "paneli-svetodiodnye": {
+  "id": "4ecb0a34-f907-42bb-883e-2344c56ef7b0",
+  "name": "Панели светодиодные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "salatniki-steklyannye": {
+  "id": "7a800cb9-f684-49bf-a421-654468fd8c7b",
+  "name": "Салатники стеклянные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "sredstva-dlya-mytya-posudy": {
+  "id": "1b6889dd-2565-463b-b35d-9f5d8f810c24",
+  "name": "Средства для мытья посуды",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "udliniteli-sadovye-i-bryzgozashchishchennye-ot-ip44": {
+  "id": "a63211f9-0652-482c-ac91-d9b1eae3e4ab",
+  "name": "Удлинители садовые и брызгозащищенные от IP44",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "vesy-dlya-freona": {
+  "id": "1b2fb579-1249-4ca9-a6d4-d599f40b1bd5",
+  "name": "Весы для фреона",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zakolki": {
+  "id": "5540ac1b-0f2a-45bc-bffd-41102d1b059f",
+  "name": "Заколки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "inzhektory-masla": {
+  "id": "c4869e56-5cb0-4a0e-ba93-cf81def40333",
+  "name": "Инжекторы масла",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "komplekty-rihtovochnoi-gidravliki": {
+  "id": "e61cf2f1-1786-42e5-a235-58085bb1c41e",
+  "name": "Комплекты рихтовочной гидравлики",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kompressory-avtomobilnye": {
+  "id": "9b687319-a4bf-4b1f-ac6b-eadb4ac2b591",
+  "name": "Компрессоры автомобильные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "leiki": {
+  "id": "e9ce08bc-bd30-47d5-9587-decce54f33b2",
+  "name": "Лейки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "porshnevye-remennoi-privod-220v": {
+  "id": "b2614e87-524e-4ec6-9d5f-63f281bfcdc8",
+  "name": "Поршневые ременной привод 220В",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "streichplenka": {
+  "id": "6c18f3a6-a281-4f1a-bbc4-091ca19ae138",
+  "name": "Стрейчпленка",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "apparaty-dlya-svarki-polimernyh-trub": {
+  "id": "3d4d9776-fb14-4192-8b98-682b4a454d45",
+  "name": "Аппараты для сварки полимерных труб",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "apparaty-napornogo-tipa": {
+  "id": "b35bbcab-d5f5-40f2-8d0d-dd99db71f2b2",
+  "name": "Аппараты напорного типа",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "aerogrili": {
+  "id": "b73d0cf1-f28d-456c-9d25-22c3d5b46780",
+  "name": "Аэрогрили",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "vesy-napolnye": {
+  "id": "458ffd5e-50dc-40fc-ba09-4bf19f55eddb",
+  "name": "Весы напольные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "instrument-dlya-snyatiya-izolyacii": {
+  "id": "e9f6b1ef-549a-4f1c-9d44-ae18114b4210",
+  "name": "Инструмент для снятия изоляции",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "mikrovolnovye-pechi": {
+  "id": "bbc2c9c4-f737-4742-806c-c4608b0c8bda",
+  "name": "Микроволновые печи",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "nasadki-raspyleniya": {
+  "id": "dc1bd25f-af51-4dff-aac6-502cb50c2a8c",
+  "name": "Насадки распыления",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "pasty-moyushchie-dlya-ruk": {
+  "id": "b4e098a2-49b9-4d40-976c-1316741c6daf",
+  "name": "Пасты моющие для рук",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "payalniki-payalnye-stancii": {
+  "id": "c7c3e6e6-fed7-4204-9057-d485550f8ef1",
+  "name": "Паяльники, паяльные станции",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "pereklyuchatel-na-shnur-bra": {
+  "id": "c860801d-2845-4c2d-ac98-820fa612d748",
+  "name": "Переключатель на шнур /бра",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "prisadki-v-dvigatel-radiator": {
+  "id": "c4a7c67b-79f7-49fa-8e7f-4f72b93157f6",
+  "name": "Присадки в двигатель, радиатор",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "elektrotovary-pylesosy": {
+  "id": "dc2d5b2d-e5f5-4a9c-90be-f39ebcd05578",
+  "name": "Пылесосы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "universalnoe-primenenie-remni-cepi": {
+  "id": "da4ab859-882f-42f8-bda5-739114b6baf4",
+  "name": "Ремни, цепи",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "sopladerzhateli": {
+  "id": "6735a02b-94da-4ee6-aea5-b1ddd539dfa2",
+  "name": "Сопладержатели",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "semniki-soshek-rulevyh": {
+  "id": "cc983694-fd6c-4d43-9820-b70510fa9622",
+  "name": "Съемники сошек рулевых",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "tenty": {
+  "id": "d91bbc54-6d5d-4a11-a3b2-db20fbcc5f67",
+  "name": "Тенты",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kamery-pokryshki-kolesa": {
+  "id": "12658e74-7879-4087-b672-47bb75b3ba2b",
+  "name": "Камеры, покрышки, колёса",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "aksessuary-dlya-trimmerov": {
+  "id": "66f07571-3c87-42c0-8e09-a11a4bab0dba",
+  "name": "Аксессуары для триммеров",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shinomontazhnoe-gaiki-kolesnye": {
+  "id": "f0da1b77-ec56-4fdc-9038-312eb4671654",
+  "name": "Гайки колесные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "generatory-azota": {
+  "id": "f4cd015d-e117-4515-97c8-c7204b0985ae",
+  "name": "Генераторы азота",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "gravery": {
+  "id": "9d01b6b3-2936-464c-af67-2eab651b5aa0",
+  "name": "Граверы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "pusko-zaryadnoe-zaryadnye-ustroistva": {
+  "id": "6d98a137-7549-4958-83d0-22b8ba467b68",
+  "name": "Зарядные устройства",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zashchitnye-prokladki-dlya-shlifmashinok": {
+  "id": "fa0148c7-753a-4817-8f50-07a0154b72cd",
+  "name": "Защитные прокладки для шлифмашинок",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "meshki-dlya-ovoshchei-stroitelnogo-musora": {
+  "id": "1034d648-3dfc-4f3c-a3f4-3fd73dd02987",
+  "name": "Мешки для овощей, строительного мусора",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "ochistiteli-montazhnoi-peny-silikona": {
+  "id": "518ea4b5-5474-46ea-8465-76323ea7030e",
+  "name": "Очистители монтажной пены, силикона",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "paneli-potolochnye": {
+  "id": "057df5db-c1cb-43d9-b7b2-b97bc86ca63b",
+  "name": "Панели потолочные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "prinadlezhnosti-dlya-plazmennoi-rezki-cut": {
+  "id": "b0f72013-4bfa-4780-a170-92c569dc4cd4",
+  "name": "Принадлежности для плазменной резки (CUT)",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "prinadlezhnosti-dlya-svarki-prochie": {
+  "id": "970c8443-d71f-41c9-a41c-5157fc950e88",
+  "name": "Принадлежности для сварки прочие",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "remkomplekty-dlya-dinamometricheskih-klyuchei": {
+  "id": "7c3cd0ee-9bf6-4bac-bbfb-4ef26af11ee7",
+  "name": "Ремкомплекты для динамометрических ключей",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "specializirovannyi-elektroinstrument": {
+  "id": "577b38a5-2c0a-4110-9b4b-9bfde956d897",
+  "name": "Специализированный электроинструмент",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "udobreniya": {
+  "id": "c62da83f-83a3-477e-9eef-c77b11e4645d",
+  "name": "Удобрения",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "uplotnitelnye-kolca-kondicionera": {
+  "id": "27a58d9e-921c-45b6-a5bc-7a6b2690f469",
+  "name": "Уплотнительные кольца кондиционера",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kuzovnoe-cilindry": {
+  "id": "1b237a6a-bdcd-45b9-ab40-ee5264b2f53d",
+  "name": "Цилиндры",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shipovalnoe-oborudovanie": {
+  "id": "be459f62-27fa-4f2f-afd4-1e0a050a57c4",
+  "name": "Шиповальное оборудование",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "avtomobilnye-nabory-volat": {
+  "id": "8ff23cfd-d6ce-4d88-ae56-eb7995a24545",
+  "name": "Автомобильные наборы ВОЛАТ",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "durshlagi-voronki-i-sitechki": {
+  "id": "938bc655-cb40-46d9-a188-8d7f72efce4e",
+  "name": "Дуршлаги, воронки и ситечки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zamena-pylnika": {
+  "id": "a7491e31-d915-4eec-b828-fd083abb9f30",
+  "name": "Замена пыльника",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "membrannye-nasosy": {
+  "id": "8211773b-db96-439e-9dec-775ac6a23fd1",
+  "name": "Мембранные насосы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "modelnye": {
+  "id": "0d972906-3d8b-4426-beea-41480f9f82e9",
+  "name": "Модельные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "nakladka-dlya-zashchity-oboev-pod-vyklyuchatel-ili-rozetku": {
+  "id": "ce7008a6-2df4-47d6-b8c5-8557eb5d3c21",
+  "name": "Накладка для защиты обоев под выключатель или розетку",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "universalnoe-primenenie-osnastka-zapchasti": {
+  "id": "1b94fd72-01a0-4608-baca-15ed20b3a950",
+  "name": "Оснастка, запчасти",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "diagnosticheskoe-proslushivanie": {
+  "id": "a531c094-a038-4049-bbbc-e218df178e36",
+  "name": "Прослушивание",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "spoilera": {
+  "id": "5fe77b3f-ddbf-41cb-8e2b-a04088c24230",
+  "name": "Спойлера",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "toplivnaya-sistema-stend-dlya-proverki-forsunok": {
+  "id": "ed21c47b-24b4-4679-a339-76bc3551b8fe",
+  "name": "Стенд для проверки форсунок",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "teplonositel": {
+  "id": "d5909126-92be-4b75-84d4-fe03ad9f1898",
+  "name": "Теплоноситель",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shkafy-metallicheskie-sushilnye": {
+  "id": "25d2f24f-fdd7-4d6a-aaeb-c83d7d0ad693",
+  "name": "Шкафы металлические сушильные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "aksessuary-dlya-prigotovleniya-vypechki-desertov-garnirov": {
+  "id": "39715b26-a6d2-448d-be90-aecfc40fbaf4",
+  "name": "Аксессуары для приготовления выпечки, десертов, гарниров",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "buksirovochnye-trosy": {
+  "id": "0cfe1ce6-4d84-46bc-a3e6-54851fe3e8d4",
+  "name": "Буксировочные тросы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "generatory-i-elektrostancii": {
+  "id": "8d57954a-bf69-4bff-8917-c5ea613260cd",
+  "name": "Генераторы и электростанции",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "domkraty-povyshennoi-gruzopodemnosti": {
+  "id": "e8aa059b-6d0f-420f-ac86-5a52c2803086",
+  "name": "Домкраты повышенной грузоподъёмности",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zamki-nakladnye": {
+  "id": "c62b5ead-37c1-4ca6-8adb-f4408d1b3ae6",
+  "name": "Замки накладные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "zashchita-kapota": {
+  "id": "40e694dd-779a-4ecd-9eb7-ebb7c8c8a5c4",
+  "name": "Защита капота",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "peskostruinoe-inzhektornye-apparaty": {
+  "id": "727c5a9a-5e90-4cb3-9083-c0b30ef2be7e",
+  "name": "Инжекторные аппараты",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "instrument-dlya-opressovki-kabelya-press-kleshchi-gidravlicheskie-obzhim-klem": {
+  "id": "34834889-a051-4aba-bff4-35997b18a432",
+  "name": "Инструмент для опрессовки кабеля, пресс-клещи гидравлические, обжим клем",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kisti-shchetki-skrebki-dlya-avtomobilya": {
+  "id": "a4638ab8-4d35-4e1e-b796-db4dc817117c",
+  "name": "Кисти, щетки, скребки для автомобиля",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kofevarki": {
+  "id": "7a01427e-94fd-4c7e-827b-e90011de993e",
+  "name": "Кофеварки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kuvshiny-dekantery-shtofy": {
+  "id": "49c6e9ed-a4e0-4001-a46d-f71c82d3b349",
+  "name": "Кувшины, декантеры, штофы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "mebel-dlya-moiki-i-deteilinga": {
+  "id": "c64e921c-5baa-4495-97fe-210e9218ca2e",
+  "name": "Мебель для мойки и детейлинга",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "elektrotovary-parkovochniki": {
+  "id": "4bdc76ef-b5f3-4de3-a448-504531668c99",
+  "name": "Парковочники",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "podstavki-pod-goryachee": {
+  "id": "e7cd52e2-6638-436a-b195-fd2776d0cb8d",
+  "name": "Подставки под горячее",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "predohraniteli-avtomobilnye": {
+  "id": "3425d37e-e9a3-4ae4-96c6-67eac020ab5a",
+  "name": "Предохранители автомобильные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "uglovye-klyuchi": {
+  "id": "83e3ada8-c676-4c20-afd2-6c0998edb038",
+  "name": "Угловые ключи",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "holodnaya-svarka": {
+  "id": "3d2d3aa7-de55-422f-bcd7-b047fc0f3874",
+  "name": "Холодная сварка",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shvvp-provod": {
+  "id": "440b4fcd-c0fb-4bb0-9a65-68a3083faf5e",
+  "name": "ШВВП провод",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shtativy-shtangi-reiki-derzhateli-dlya-nivelirov": {
+  "id": "df0d0fc8-f7d7-4a9e-a8d5-be85fbfdc3aa",
+  "name": "Штативы, штанги, рейки, держатели для нивелиров",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "skovorody-litye": {
+  "id": "de2cc60d-ece8-4da4-bf22-f86d7a8023b3",
+  "name": "Сковороды литые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "slivnye-trapy-alcaplast": {
+  "id": "39f75b14-6882-43d6-bfd8-32874b178f14",
+  "name": "Сливные трапы AlcaPlast",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "podemniki-2-h-stoechnye": {
+  "id": "b6647086-ac19-432c-8da4-59dcc7fde76b",
+  "name": "2-х стоечные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "betonosmesiteli-rastvorosmesiteli": {
+  "id": "6d54bfe7-6cf7-469c-abc3-4fb2237262ea",
+  "name": "Бетоносмесители, растворосмесители",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "gazovye-obogrevateli-kalorifery": {
+  "id": "4b0896a1-43c6-40c3-9455-4c2486a5c6b4",
+  "name": "Газовые обогреватели-калориферы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "golovy-kompressornye": {
+  "id": "3917d2db-4c69-4d9f-b6e8-4c21d0958a29",
+  "name": "Головы компрессорные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "datchiki-davleniya-shin": {
+  "id": "3f1d8746-ffa1-4291-8e22-c55efc53b87e",
+  "name": "Датчики давления шин",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "specodezhda-zashchita-zashchita": {
+  "id": "c0891966-03dd-4a07-aca4-d67af4d2698d",
+  "name": "Защита",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "instrument-dlya-regulirovki-dvigatelya": {
+  "id": "ae4d9f79-8330-4b9c-9f79-077f90c3b956",
+  "name": "Инструмент для регулировки двигателя",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "malyarnyi-otdelochnyi-instrument": {
+  "id": "d0903b76-81f8-4b3c-a506-14f2a3931d6b",
+  "name": "Малярный, отделочный инструмент",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "manometry-svarochnye": {
+  "id": "86232c02-0337-4fc5-8b73-d8bfa1fa3077",
+  "name": "Манометры сварочные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "nakolenniki": {
+  "id": "38d34c08-65a0-41d1-8f36-bb849c71e7d3",
+  "name": "Наколенники",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "novogodnii-assortiment": {
+  "id": "eaa7f77f-d00d-43f5-97b5-20df9f2c9dfb",
+  "name": "Новогодний ассортимент",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "odnostoechnye-podemniki": {
+  "id": "9baaab34-b789-43cf-9ec3-72613fe9a11c",
+  "name": "Одностоечные подъемники",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "peredvizhnye-dizelnye-kompressornye-stancii": {
+  "id": "7e0ab2e1-224a-4091-b019-76f0fcb34624",
+  "name": "Передвижные дизельные компрессорные станции",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "podmetalnye-mashiny": {
+  "id": "42186c74-a96a-4a95-9eba-a6620a8d70c8",
+  "name": "Подметальные машины",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "regruvery": {
+  "id": "2b7fc294-b5a1-4760-a8fb-82b0d4c4c03f",
+  "name": "Регруверы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "rukav-kislorodnyi": {
+  "id": "c442406f-390c-47e1-800e-211ad4e9a740",
+  "name": "Рукав кислородный",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "stendy-dlya-proverki-generatorov-i-starterov": {
+  "id": "a44ff3a0-7443-47c5-b627-a34aac10d823",
+  "name": "Стенды для проверки генераторов и стартеров",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "telezhki-skladnye-gruzovye": {
+  "id": "7bd16eb3-4a31-4281-871d-5114ad24dcc4",
+  "name": "Тележки складные, грузовые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "bandazhi-lenty": {
+  "id": "ca63cc93-4690-4c40-9ed4-102344e3595e",
+  "name": "Бандажи ленты",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "blendery-pogruzhnye": {
+  "id": "e6aa1d53-1e38-45b3-8534-19791e53839b",
+  "name": "Блендеры погружные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "vetroviki-kleyushchiesya-voron-glass": {
+  "id": "0f5188aa-a79a-4d71-b9e2-d30e6934872d",
+  "name": "Ветровики клеющиеся VORON GLASS",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "diagnosticheskoe-izmeriteli-vakuuma": {
+  "id": "8d67fcad-cb84-4b4a-8f95-b7e5503bc701",
+  "name": "Измерители вакуума",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "oborudovanie-i-himiya-dlya-deteilinga-oborudovanie-i-himiya-dlya-deteilinga-oborudovanie-i-himiya-dlya-deteilinga": {
+  "id": "c8b5aa29-bb5e-420d-97c1-eca24f25ceeb",
+  "name": "Оборудование и химия для детейлинга",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "palatki-i-tenty": {
+  "id": "56d6ad48-4d19-422e-b576-0887172b9871",
+  "name": "Палатки и тенты",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "provoda-prikurivaniya-avto": {
+  "id": "403f7ccc-f366-4da3-83ea-d10eaf05f2a2",
+  "name": "Провода прикуривания АВТО",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "provoloka-svarochnaya-f1-0mm": {
+  "id": "18adc96c-7fb5-4545-8d23-087ab4990657",
+  "name": "Проволока сварочная ф1,0мм",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "reduktory-argonovye": {
+  "id": "6550f01b-e882-431b-9fba-7765b2459c64",
+  "name": "Редукторы аргоновые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "sistemy-hraneniya-metizov": {
+  "id": "effb7ac4-0556-40f4-9f04-66e09368bdc9",
+  "name": "Системы хранения метизов",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "semniki-vtulok": {
+  "id": "4592a7ef-f372-4503-ab37-465ae3c0abd8",
+  "name": "Съёмники втулок",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "termosumki": {
+  "id": "f7346fb3-157a-4e37-be16-3e61dc8ded6c",
+  "name": "Термосумки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "tros-din-3055-a2": {
+  "id": "ac638070-f36c-4b87-b0c0-ee7dde7b50a9",
+  "name": "Трос DIN 3055 А2",
+  "description": null,
+  "seoDescription": "Трос DIN 3055 из нержавеющей стали А2 в бухтах разного диаметра и длины. Доставка по Беларуси, оплата по безналу для организаций.",
+  "seoTitle": ""
+ },
+ "truboobrabatyvayushchee-oborudovanie-truborezy": {
+  "id": "b2a51c0b-4348-4b0a-ae0a-e3a9140efe78",
+  "name": "Труборезы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "urovni-magnitnye": {
+  "id": "702ec7d2-73c2-400a-b1b8-6cf75e4d04c8",
+  "name": "Уровни магнитные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "bytovaya-tehnika-feny": {
+  "id": "9c612eb0-ea1f-4ee8-9a38-7fd5620a590e",
+  "name": "Фены",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "chehol-dlya-klyuchei": {
+  "id": "426e11ae-5a16-4dca-9bde-060932f389bb",
+  "name": "Чехол для ключей",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shaiby-mednye-i-alyuminievye": {
+  "id": "983c7a3d-9f0b-4ec1-952f-57237a3017af",
+  "name": "Шайбы медные и алюминиевые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shkafy-dlya-gazovyh-ballonov": {
+  "id": "a71b3f1c-f4c7-40c8-8a6e-fb80a3e65cdb",
+  "name": "Шкафы для газовых баллонов",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "mutlusan-seriya-nemliyer-otkrytaya-ustanovka-ip44": {
+  "id": "82238ef5-5a4b-4c79-9adf-7d0fae4083f4",
+  "name": "Mutlusan Серия Nemliyer открытая установка IP44",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "polipropilenovyi-vodoprovod-seryi-fv-plast": {
+  "id": "7fce6d8f-de59-4d7b-ad7b-dd6e3fb61b96",
+  "name": "Полипропиленовый водопровод, серый. FV Plast",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "provoloka-svarochnaya-f0-8mm": {
+  "id": "8d13e4e5-ce57-471c-9c62-5516d51c5116",
+  "name": "Проволока сварочная ф0,8мм",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "reduktory-kislorodnye": {
+  "id": "ab3a057b-327d-4349-a7d6-0e2ef92b5986",
+  "name": "Редукторы кислородные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "rukava-napornye-vsasyvayushchie": {
+  "id": "0be0f165-91ce-4e7e-95bc-8c6f7a5cf518",
+  "name": "Рукава напорные, всасывающие",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "rukoyatki-cherenki-dlya-shchetok": {
+  "id": "9b25a5c8-763a-4f3d-a1e7-27da667c1d8f",
+  "name": "Рукоятки, черенки для щеток",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "rulonka": {
+  "id": "77142112-cb6f-493e-9840-1909861c3d5c",
+  "name": "Рулонка",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "samoreguliruyushchii-kabel-zashchita-ot-zamerzaniya-trub-i-elementov-truboprovoda": {
+  "id": "f729b249-f4f7-47e4-978b-a658402e1677",
+  "name": "Саморегулирующий кабель Защита от замерзания труб и элементов трубопровода",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "sredstva-dlya-zashchity-salona-avtomobilya": {
+  "id": "a79c3dd6-a32e-4bf1-a137-5fd152586022",
+  "name": "Средства для защиты салона автомобиля",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "semniki-katushek-zazhiganiya": {
+  "id": "6999e6ca-2d7b-416a-b7be-dc704bc2fe10",
+  "name": "Съёмники катушек зажигания",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "semniki-klemm-akkumulyatora": {
+  "id": "38a1f4e9-b241-432f-8cc5-6b8a4ba0bfeb",
+  "name": "Съёмники клемм аккумулятора",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "cepnye-barabany-zvezdochki-dlya-cepnyh-pil": {
+  "id": "7fbdddb1-5c1c-4baf-8df1-9c78ce1f5973",
+  "name": "Цепные барабаны (звездочки) для цепных пил",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "napilniki-dlya-zatochki-cepei": {
+  "id": "91286d8c-d6af-45a4-adbd-7ae1cc7f610a",
+  "name": "Напильники для заточки цепей",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "poliroli": {
+  "id": "c718351c-29b9-4060-845e-eeb031dbf6fd",
+  "name": "Полироли",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "svetilniki-na-solnechnyh-batareyah": {
+  "id": "8583db89-ef03-4d50-98d5-1d3611c115f6",
+  "name": "Светильники на солнечных батареях",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "osveshchenie-dekorativnoe-svetilniki-nastolnye": {
+  "id": "1f5b63ec-9cca-44ff-b367-42cb30d65d49",
+  "name": "Светильники настольные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "soputstvuyushchie-tovary-dlya-paiki": {
+  "id": "9c4a96ed-2bf4-435f-b673-96157a54034d",
+  "name": "Сопутствующие товары для пайки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "fonari-perenoski": {
+  "id": "b01264fc-80cc-4d36-a298-9fd816873c8f",
+  "name": "Фонари-переноски",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kabel-svarochnyi-razemy": {
+  "id": "bf6f9ad2-c02e-40fa-b1f8-6ee0cb4105e4",
+  "name": "Кабель сварочный, разъемы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "lampy-t8-svetilniki-g13": {
+  "id": "da5e57f5-8814-41e2-b34f-c16f4be58ce9",
+  "name": "Лампы Т8, светильники G13",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "miksery-dlya-stroitelnyh-smesei": {
+  "id": "6b7e60da-5e2a-4688-8fa3-3c3cdaea0bcd",
+  "name": "Миксеры для строительных смесей",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "ognetushiteli": {
+  "id": "93600ef3-ab1a-481b-bb39-4506a84572e0",
+  "name": "Огнетушители",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "preparaty-dlya-sada-i-ogoroda": {
+  "id": "99c6c896-0dd5-4f50-aced-a03cbc69cebb",
+  "name": "Препараты для сада и огорода",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "prinadlezhnosti-i-aksessuary-dlya-svarki-i-paiki": {
+  "id": "d6f8d8ba-74a3-4c07-a34e-0adbd12808a2",
+  "name": "Принадлежности и аксессуары для сварки и пайки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "provoloka-svarochnaya-flux": {
+  "id": "e1dc75c4-b1d0-41dc-8911-3fb78fa229fa",
+  "name": "Проволока сварочная FLUX",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "promyshlennye-osushiteli-vozduha": {
+  "id": "fe868402-b3e5-4491-bccd-6e98710a0d08",
+  "name": "Промышленные осушители воздуха",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "prochie-hoztovary": {
+  "id": "4c6fccdb-134c-4491-86ab-9dceef165680",
+  "name": "Прочие хозтовары",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "stendy-remontnye": {
+  "id": "d225c916-536e-4130-b5bb-7fd2efa5a14b",
+  "name": "Стенды ремонтные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "elektroinstrument-elektricheskie-kraskopulty": {
+  "id": "a9b3279f-cb3b-41dc-beb6-7cd9f415a22f",
+  "name": "Электрические краскопульты",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "hisar": {
+  "id": "38c65915-6999-4435-9db8-de9d033bff79",
+  "name": "Hisar",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "philips": {
+  "id": "a0e64142-de31-4b78-b7ba-411b5a662fe5",
+  "name": "Philips",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ }
+}

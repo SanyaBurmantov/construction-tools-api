@@ -1,0 +1,143 @@
+[
+ {
+  "slug": "zapchasti-krepezh-klipsy-pistony",
+  "name": "Клипсы, пистоны",
+  "missing": 90
+ },
+ {
+  "slug": "aksessuary-zapchasti-krepezh",
+  "name": "Запчасти, крепёж",
+  "missing": 86
+ },
+ {
+  "slug": "klyuchi",
+  "name": "Ключи",
+  "missing": 61
+ },
+ {
+  "slug": "ruchnoi-instrument-metalloobrabotka",
+  "name": "Металлообработка",
+  "missing": 61
+ },
+ {
+  "slug": "otvertki",
+  "name": "Отвёртки",
+  "missing": 60
+ },
+ {
+  "slug": "verstaki-slesarnye",
+  "name": "Верстаки слесарные",
+  "missing": 60
+ },
+ {
+  "slug": "kombinirovannye-klyuchi",
+  "name": "Комбинированные ключи",
+  "missing": 60
+ },
+ {
+  "slug": "elektroustanovochnye-izdeliya-i-aksessuary",
+  "name": "Электроустановочные изделия и аксессуары",
+  "missing": 60
+ },
+ {
+  "slug": "rezbonareznoi-instrument",
+  "name": "Резьбонарезной инструмент",
+  "missing": 60
+ },
+ {
+  "slug": "rozetki-i-vyklyuchateli-skrytoi-ustanovki",
+  "name": "Розетки и выключатели скрытой установки",
+  "missing": 60
+ },
+ {
+  "slug": "semniki",
+  "name": "Съёмники",
+  "missing": 58
+ },
+ {
+  "slug": "sharnirno-gubcevyi-instrument",
+  "name": "Шарнирно-губцевый инструмент",
+  "missing": 58
+ },
+ {
+  "slug": "santehnika-inzhenernaya",
+  "name": "Сантехника инженерная",
+  "missing": 58
+ },
+ {
+  "slug": "torcevye-nasadki-i-vstavki-bity",
+  "name": "Торцевые насадки и вставки (биты)",
+  "missing": 57
+ },
+ {
+  "slug": "ruchnoi-instrument-universalnyi",
+  "name": "Универсальный",
+  "missing": 55
+ },
+ {
+  "slug": "pnevmatika-zapchasti-dlya-pnevmoinstrumenta",
+  "name": "Запчасти для пневмоинструмента",
+  "missing": 54
+ },
+ {
+  "slug": "metricheskii-krepezh",
+  "name": "Метрический крепеж",
+  "missing": 14
+ },
+ {
+  "slug": "vnutrisalonnye",
+  "name": "Внутрисалонные",
+  "count": 1178,
+  "cards": 30,
+  "missing": 90
+ },
+ {
+  "slug": "remkomplekty-dlya-pnevmogaikovertov",
+  "name": "Ремкомплекты для пневмогайковертов",
+  "count": 1140,
+  "cards": 30,
+  "missing": 89
+ },
+ {
+  "slug": "nakidnye-klyuchi",
+  "name": "Накидные ключи",
+  "count": 1077,
+  "cards": 30,
+  "missing": 69
+ },
+ {
+  "slug": "sverla-po-metallu",
+  "name": "Сверла по металлу",
+  "count": 1370,
+  "cards": 30,
+  "missing": 65
+ },
+ {
+  "slug": "domkraty",
+  "name": "Домкраты",
+  "count": 1146,
+  "cards": 30,
+  "missing": 59
+ },
+ {
+  "slug": "nabory-instrumentov",
+  "name": "Наборы инструментов",
+  "count": 1409,
+  "cards": 30,
+  "missing": 58
+ },
+ {
+  "slug": "pnevmoosnastka",
+  "name": "Пневмооснастка",
+  "count": 1066,
+  "cards": 30,
+  "missing": 51
+ },
+ {
+  "slug": "zapchasti-dlya-pnevmoinstrumenta-gaikoverty",
+  "name": "Гайковерты",
+  "count": 1077,
+  "cards": 30,
+  "missing": 12
+ }
+]

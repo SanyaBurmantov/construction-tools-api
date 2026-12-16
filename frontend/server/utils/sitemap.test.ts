@@ -1,7 +1,7 @@
 // node --experimental-strip-types --test server/utils/*.test.ts (npm test)
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { productChunkCount, productUrls, renderSitemapIndex, renderUrlset, staticUrls, type SitemapSnapshot } from './sitemap.ts'
+import { categoryUrls, latestLastmod, productChunkCount, productUrls, renderSitemapIndex, renderUrlset, staticUrls, type SitemapSnapshot } from './sitemap.ts'
 
 const PHOTO = 'https://storage-1339.s3hoster.by/gost-by-media/v/7d/7d31936cca4ce9b13180ec2a4a72bd73d4f03576/640.webp'
 
@@ -61,4 +61,35 @@ test('complete cards get files of their own; the rest keep sitemap-products', ()
   // No top file while there is nothing in it; the products file is always there.
   assert.equal(productChunkCount(snapshot, 'top'), 0)
   assert.equal(productChunkCount({ ...snapshot, products: [] }, 'products'), 1)
+})
+
+const withCategories = (categories: SitemapSnapshot['categories']): SitemapSnapshot => ({ ...snapshot, categories })
+
+test('a category URL carries the date its own text changed', () => {
+  // Until 2026-12-16 category URLs had no lastmod at all, so 600 rewritten
+  // section texts gave Google no reason to re-read the page.
+  const urls = categoryUrls('https://gost.by', withCategories([
+    { slug: 'dalnomery', lastmod: '2026-12-16T20:00:00.000Z' },
+  ]))
+  assert.deepEqual(urls, [
+    { loc: 'https://gost.by/catalog/dalnomery', lastmod: '2026-12-16T20:00:00.000Z' },
+  ])
+})
+
+test('a section nobody has written is listed without a date', () => {
+  const urls = categoryUrls('https://gost.by', withCategories([{ slug: 'bokaly' }]))
+  assert.equal(urls.length, 1)
+  assert.equal(urls[0]!.loc, 'https://gost.by/catalog/bokaly')
+  assert.equal(urls[0]!.lastmod, undefined)
+  // The index reports nothing for a file whose URLs have no date.
+  assert.equal(latestLastmod(urls), undefined)
+})
+
+test('the index reports the newest date of the file', () => {
+  const urls = categoryUrls('https://gost.by', withCategories([
+    { slug: 'a', lastmod: '2026-12-01T00:00:00.000Z' },
+    { slug: 'b' },
+    { slug: 'c', lastmod: '2026-12-16T00:00:00.000Z' },
+  ]))
+  assert.equal(latestLastmod(urls), '2026-12-16T00:00:00.000Z')
 })

@@ -148,3 +148,22 @@ ISR route rules, the bounded page cache and its warm-up, canonical and legacy UR
   outage page cannot outlive the outage. On the client the catalogue keeps its
   inline alert instead — the page is already rendered and a blip must not throw
   the visitor out of it.
+
+- **A category URL carries a `lastmod` too** (16.12.2026). It never had one:
+  `categoryUrls()` listed `/catalog/<slug>` bare, `Category` had no timestamp
+  at all and `updateCategory` queued nothing for IndexNow — so the ~640
+  section texts written by hand since 04.12 gave Google no reason to re-read
+  the page and Yandex no ping, while every rewritten *card* got both. Now
+  `Category.contentUpdatedAt` moves when the section's own text changes
+  (name, `description`, `seoTitle`, `seoDescription`, or a re-slug) and
+  `/catalog/<slug>` is queued for IndexNow, exactly as a product is
+  (`admin.service.ts`, spec `admin-update-category.spec.ts`); the sitemap
+  reads the dates from **`GET /categories/sitemap`** — internal-only like
+  `/products/sitemap`, and fetched *beside* the tree rather than instead of
+  it, so the set of listed URLs still comes from `pruneUnlistable()` and an
+  older API simply leaves them dateless instead of breaking the file. Sending
+  the same text again is not a change (the admin form posts every field), and
+  a presentation-only change (`isVisible`, `isFeatured`, `sortOrder`) is not
+  either. The migration backfilled the sections that already had a text with
+  its own timestamp — there was no record of when each was edited, and the
+  alternative was leaving them dateless for ever.

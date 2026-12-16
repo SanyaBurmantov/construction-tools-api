@@ -1,0 +1,424 @@
+[
+ {
+  "slug": "specialnyi-instrument-universalnoe-primenenie-semniki",
+  "id": "41036963-248e-4698-8da9-d3c79c24302c",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "pnevmatika-instrument-produvochnye-pistolety",
+  "id": "44bde529-cdaf-46eb-ad84-537d3a7ec8ff",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "ochistiteli",
+  "id": "fe16ac62-6bca-454a-9e15-e1ff609914cf",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "rezinki-dlya-stekloochistitelei",
+  "id": "f026b9f1-b3ad-45cd-8860-97b0bbeb3c9e",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "germetiki",
+  "id": "2796db4e-630b-48e7-bc12-37f3fba18dd3",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "rezinovye",
+  "id": "7b1fb3a1-a1d5-4abe-8f1c-b6f3257087aa",
+  "before": {
+   "name": "Резиновые",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "predmety-pervoi-neobhodimosti-trosa",
+  "id": "28980964-c519-440f-8aba-faea974cb1ef",
+  "before": {
+   "name": "Троса",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "dekorativnoe-osveshchenie-dnevnye-ogni",
+  "id": "28b8abd3-eee8-463f-96de-51fdb800613b",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "pvh",
+  "id": "57911eb2-2ec9-40bc-b3b7-2e682c8f5909",
+  "before": {
+   "name": "ПВХ",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "shampury-i-reshetki",
+  "id": "1e5ec6a6-bcc7-44d4-bc6e-d346de90efbf",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "beskarkasnye",
+  "id": "972a9eb9-749d-4c7c-b21b-52fe9dcf6be3",
+  "before": {
+   "name": "Бескаркасные",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "razvetviteli",
+  "id": "266eceb4-dccc-457a-9439-a694ba2109b2",
+  "before": {
+   "name": "Разветвители",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "santehnika-chistka-praisa-rasprodazha",
+  "id": "0b6def0c-3b64-4a1b-b98d-6a535e489a8f",
+  "before": {
+   "name": "Чистка прайса (РАСПРОДАЖА)",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "velotehnika-aksessuary",
+  "id": "2b142f08-e0d2-4df4-811d-f30bcdd441ce",
+  "before": {
+   "name": "Аксессуары",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "konteinery-i-emkosti",
+  "id": "5c9bde83-9a32-4e38-94d9-1aefbdbdcd07",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "dacha-santehnika",
+  "id": "27526e17-b92e-47ea-8420-2d52e8d83700",
+  "before": {
+   "name": "Сантехника",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "bytovaya-tehnika-ventilyatory",
+  "id": "5387708b-95f2-4bee-94a8-7efd924b4bc6",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "lopaty-grabli-tyapki",
+  "id": "02f611a8-7468-4c5d-9bf5-ef4da4a4340a",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "chehly-na-podgolovnik",
+  "id": "1b24f1a9-7f4f-4627-8490-9675cac5ba1e",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "basseiny",
+  "id": "4a81404d-5579-4d69-983a-fd5b0d248201",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "v-krylo",
+  "id": "d314cc1f-1445-4c8f-ba5d-8a16c36dd96e",
+  "before": {
+   "name": "В крыло",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "kovriki-dlya-vypechki",
+  "id": "0de44d20-3a8f-4b76-8553-a14edb4d5a02",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "miski-iz-nerzhaveyushchei-stali",
+  "id": "86122f6a-a5b8-4b0a-9cfa-bfc282439819",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "podlokotniki",
+  "id": "c9c815ee-fa60-4dd0-8f9d-e2c7d12306ed",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "manometry-dlya-shin",
+  "id": "4c57c492-6835-4d44-b92a-ee668c9c8c30",
+  "before": {
+   "name": "Манометры для шин",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "dekorativnye",
+  "id": "f046122d-8a3a-4971-9af6-592180b55e14",
+  "before": {
+   "name": "Декоративные",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "pasty-i-salfetki-dlya-ochistki-ruk",
+  "id": "d7453a16-26a3-43b7-a3a6-9c33c175b2dc",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "kastryuli-iz-nerzhaveyushchei-stali",
+  "id": "cab9248f-a321-446b-85ac-dccfdf7a383f",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "kryshki",
+  "id": "6408a1f3-bd95-434c-96bb-f9c0ddf96a45",
+  "before": {
+   "name": "Крышки",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "chainiki-elektricheskie-termopoty-kipyatilniki",
+  "id": "011cf4bf-77d5-408b-bf4b-68af398426c9",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "gruppa-i-ii-iii-9-36kg",
+  "id": "1b0f6f25-1a94-4fd7-affb-68dac007668c",
+  "before": {
+   "name": "Группа I,II,III (9-36кг)",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "elektrotovary-modulyatory",
+  "id": "e5b0ab33-6b84-48de-9816-10f0c7c98806",
+  "before": {
+   "name": "Модуляторы",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "mylo-zhidkoe",
+  "id": "cebdd978-d9a0-484b-9e33-441732d7e002",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "prochee",
+  "id": "973601eb-710a-4fc4-8440-10afad37906a",
+  "before": {
+   "name": "Прочее",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "dovodchiki-dvernye",
+  "id": "dd608915-4362-4a41-a3fd-a35c484da8fc",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "antigeli",
+  "id": "a3962970-ad85-41a9-8064-4d89465ce4db",
+  "before": {
+   "name": "Антигели",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "kleya",
+  "id": "f58b63ba-e618-4b6f-b4af-5bc123658e53",
+  "before": {
+   "name": "Клея",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "na-kryshu",
+  "id": "5b19abef-1a20-4fe2-95c1-4077555025da",
+  "before": {
+   "name": "На крышу",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "nabory-avtokosmetiki",
+  "id": "991fd373-a87e-4c65-be00-e9ed546288f6",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "organaizery-moduli-boksy-dlya-hraneniya-melochei",
+  "id": "56e2862f-50a8-4e43-b1e4-7b7c0110216f",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "uhod-za-steklami",
+  "id": "c5726da3-2ad9-41cf-b0b4-4fe845e28c22",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "stoly-raskroinye",
+  "id": "655feaad-a678-4ac1-974a-0d10d683fa16",
+  "before": {
+   "name": "Столы раскройные",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "kombainy-kuhonnye",
+  "id": "bb35887e-ec1d-4109-be61-e1ffb4fce8a7",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "vazy-dlya-cvetov",
+  "id": "47bec936-0ae7-4ceb-be78-aa1c236b85c6",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "wd-40",
+  "id": "cbb2bd0b-cee7-47e3-a641-2bee3631e0e9",
+  "before": {
+   "name": "WD-40",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "zhidkie",
+  "id": "57155613-d5b2-4917-812b-2e2c72002fa5",
+  "before": {
+   "name": "Жидкие",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "kovriki-spalniki-shezlongi-gamaki",
+  "id": "420a620c-c549-4f55-a09b-8b69c7eb6b5a",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "kuhonnaya-utvar-i-inventar-terki",
+  "id": "3b49ea4f-fe2b-4999-b7e0-874805e6d176",
+  "before": {
+   "name": "Терки",
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "elektroinstrument-otboinye-molotki",
+  "id": "00dd02e8-02a1-45f7-80d2-0cdc890df347",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ },
+ {
+  "slug": "sumki-i-telezhki-hozyaistvennye-bagazhnye-zonty",
+  "id": "cbf023e6-a116-4cfc-9243-8325870eb52d",
+  "before": {
+   "description": null,
+   "seoDescription": ""
+  }
+ }
+]

@@ -28,6 +28,13 @@ model Category {
   image          String?
   seoTitle       String
   seoDescription String
+  /// When the page text of the section last changed (name, description, SEO)
+  /// — the `lastmod` of `/catalog/<slug>` in the sitemap, the same role
+  /// `Product.contentUpdatedAt` plays for a card. Null means nobody has
+  /// written this section yet: the parsers seed `seoTitle` with the name.
+  /// Sections that already had a text when the column was added carry the
+  /// migration's own timestamp — see its SQL.
+  contentUpdatedAt DateTime?
 
   /// Storefront ordering, lowest first. Ties fall back to product count, so
   /// the default 0 keeps the "biggest category first" behaviour until an admin
