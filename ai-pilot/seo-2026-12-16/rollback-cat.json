@@ -1,0 +1,334 @@
+{
+ "akkumulyatornaya-tehnika-akkumulyatornye-gaikoverty": {
+  "id": "69e9b2c4-871c-43d5-87f9-f4b70fbff98d",
+  "name": "Аккумуляторные гайковерты",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "akkumulyatornaya-tehnika-akkumulyatornye-dreli-shurupoverty": {
+  "id": "e267fc5d-b801-4d71-ab0a-2d82a127699b",
+  "name": "Аккумуляторные дрели-шуруповерты",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "protivootkatnye-upory": {
+  "id": "1c115d2e-42a3-4c1e-878e-f5a3c4df1268",
+  "name": "Противооткатные упоры",
+  "description": null,
+  "seoDescription": ""
+ },
+ "dalnomery": {
+  "id": "4a51f777-1120-4118-83e6-12520c4a7942",
+  "name": "Дальномеры",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "stroitelnoe-oborudovanie-stanki": {
+  "id": "fb4d5e33-1e6c-4c40-8a93-af19f1950af3",
+  "name": "Станки",
+  "description": null,
+  "seoDescription": ""
+ },
+ "akkumulyatornaya-tehnika-akkumulyatornye-ugloshlifmashiny": {
+  "id": "9e838382-e70c-4ed3-b299-030dc89fa570",
+  "name": "Аккумуляторные углошлифмашины",
+  "description": null,
+  "seoDescription": ""
+ },
+ "refraktometry": {
+  "id": "4c254d50-2ea1-40f1-aa07-5167b814d8c6",
+  "name": "Рефрактометры",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "stendy-dlya-opressovki-gbc": {
+  "id": "d89a721e-72e6-42a8-b51c-dc106af4b5a4",
+  "name": "Стенды для опрессовки ГБЦ",
+  "description": null,
+  "seoDescription": ""
+ },
+ "akkumulyatornaya-tehnika-akkumulyatornye-udarnye-dreli-shurupoverty": {
+  "id": "0d51d0b2-3cdd-4dbd-8c69-648b49dc01fc",
+  "name": "Аккумуляторные ударные дрели-шуруповерты",
+  "description": null,
+  "seoDescription": ""
+ },
+ "elektroinstrumenty-bull-makita-wortex-fiolent-obshchestroitelnyi-instrument-ugloshlifmashiny": {
+  "id": "f62f8ebd-f54b-4a05-86e8-52bf5d7f3bed",
+  "name": "Углошлифмашины",
+  "description": null,
+  "seoDescription": ""
+ },
+ "klepalnye-stanki": {
+  "id": "db750912-1d74-4c6f-8058-da656c79bdd5",
+  "name": "Клепальные станки",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "ruchnoi-instrument-nozhnicy-po-metallu": {
+  "id": "ef8a3dfa-5674-4d3a-95e4-23c91a1cdaf8",
+  "name": "Ножницы по металлу",
+  "description": null,
+  "seoDescription": ""
+ },
+ "plunzhernye-podemniki": {
+  "id": "c4ec5df8-e744-4bf4-86f2-93d41bc3047d",
+  "name": "Плунжерные подъемники",
+  "description": null,
+  "seoDescription": ""
+ },
+ "probki-slivnogo-poddona": {
+  "id": "1d2b8b76-33c6-4bf5-8b22-78bc842eb435",
+  "name": "Пробки сливного поддона",
+  "description": null,
+  "seoDescription": ""
+ },
+ "shchetki-metallicheskie": {
+  "id": "e43b29f0-f7c1-4f96-ba20-668a7b92a44a",
+  "name": "Щетки металлические",
+  "description": null,
+  "seoDescription": ""
+ },
+ "akkumulyatornaya-tehnika-akkumulyatornye-shurupoverty": {
+  "id": "547f6c99-ddcf-4a80-a870-e9d862ab7028",
+  "name": "Аккумуляторные шуруповерты",
+  "description": null,
+  "seoDescription": ""
+ },
+ "instrument-dlya-montazha-trub": {
+  "id": "e7678d39-f10d-4d62-a820-958f89bbe039",
+  "name": "Инструмент для монтажа труб",
+  "description": null,
+  "seoDescription": ""
+ },
+ "motopompy-eso-makita-dgm": {
+  "id": "f64ceec7-e194-4b5c-acb6-02005126bf15",
+  "name": "Мотопомпы ЕСО, MAKITA, DGM",
+  "description": null,
+  "seoDescription": ""
+ },
+ "semniki-povodkov-stekloochistitelya": {
+  "id": "e585620e-dc02-47ba-8f06-58e0093d07d8",
+  "name": "Съёмники поводков стеклоочистителя",
+  "description": null,
+  "seoDescription": ""
+ },
+ "zapchasti-dlya-ik-sushek": {
+  "id": "647f531c-133f-451f-80c9-5369898de84b",
+  "name": "Запчасти для ИК сушек",
+  "description": null,
+  "seoDescription": ""
+ },
+ "zapchasti-i-aksessuary-dlya-elektroinstrumenta": {
+  "id": "34d84363-39fe-4ce1-ba45-c19021bc894e",
+  "name": "Запчасти и аксессуары для электроинструмента",
+  "description": null,
+  "seoDescription": ""
+ },
+ "maslo-dlya-zapravki-avtomobilnyh-kondicionerov": {
+  "id": "15c04c0c-11e8-4aef-9d11-41e7eba62d63",
+  "name": "Масло для заправки автомобильных кондиционеров",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "pechi-na-otrabotannom-masle": {
+  "id": "3e133391-e1ec-445d-84f4-7f33edc1e204",
+  "name": "Печи на отработанном масле",
+  "description": null,
+  "seoDescription": ""
+ },
+ "vozdushnyi-instrument-dlya-deteilinga": {
+  "id": "3bd2854a-7bc5-4b07-b0cd-02392720f9ec",
+  "name": "Воздушный инструмент для детейлинга",
+  "description": null,
+  "seoDescription": ""
+ },
+ "dovorotnye-shkaly": {
+  "id": "5e684ddf-e189-49d7-958f-ec517e5c3ed9",
+  "name": "Доворотные шкалы",
+  "description": null,
+  "seoTitle": "",
+  "seoDescription": ""
+ },
+ "lenta-svetodiodnaya-i-draivera-k-nei": {
+  "id": "702f4d84-3a49-4fd9-956c-647ac82ca8a7",
+  "name": "Лента светодиодная и драйвера к ней",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "nabory-dlya-uborki": {
+  "id": "c835c4c2-d30e-4f0e-87cb-6bdf90b70d4b",
+  "name": "Наборы для уборки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "elektroinstrumenty-bull-makita-wortex-fiolent-chemodany-boksy": {
+  "id": "cc37f429-a7ee-4844-b083-060ecf694d56",
+  "name": "Чемоданы, боксы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "voltmetry-multimetry-indikatory-napryazheniya-testery": {
+  "id": "3c8f4332-4da2-4367-af49-7516624b209b",
+  "name": "Вольтметры, мультиметры, индикаторы напряжения, тестеры",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "magnitnye-tovary": {
+  "id": "7e4a48df-f216-4384-9a6f-29cc73518f85",
+  "name": "Магнитные товары",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "sushilki-dlya-posudy": {
+  "id": "7ff6d7cf-a89d-4b73-bd1e-c5c70b64ccf4",
+  "name": "Сушилки для посуды",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "metly-veniki": {
+  "id": "16ac9fb0-b5fe-480b-a2c8-47740b180031",
+  "name": "Метлы, веники",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "etazherki-stellazhi-polki": {
+  "id": "8c0effb3-7645-4ca8-8a2d-679020e9c2e8",
+  "name": "Этажерки, стеллажи, полки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "emkosti-kryshki": {
+  "id": "2a705da7-e634-423c-b581-7579b5ca1512",
+  "name": "Емкости, крышки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "skameiki-dlya-razdevalok": {
+  "id": "a25f2af0-80c3-4555-9b12-0e4629e7920f",
+  "name": "Скамейки для раздевалок",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "akkumulyatornye-batareiki-i-zaryadnye-ustroistva": {
+  "id": "212cc2de-2b3e-4cef-a702-48dbc91a805c",
+  "name": "Аккумуляторные батарейки и зарядные устройства",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "bokaly": {
+  "id": "f30e14e4-464e-4200-b0d8-93ad9eaba3ea",
+  "name": "Бокалы",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "dlya-stekol": {
+  "id": "f4dca91d-f731-4043-a6c4-61dbd1b2f210",
+  "name": "Для стёкол",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "kosy-vily-i-pr": {
+  "id": "219990d8-2bba-4dce-944f-7ddb6cf3b5d4",
+  "name": "Косы, вилы и пр.",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "lyuki-sadovye": {
+  "id": "68e0a4ba-b6ef-4825-b1ea-0ef8ff1275fd",
+  "name": "Люки садовые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "metallorukav-gofrirovannaya-truba-metallicheskaya": {
+  "id": "4407498f-58d7-43d9-afe7-19f7fb3717c7",
+  "name": "Металлорукав , гофрированная труба металлическая",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "organaizery-sumki-setki": {
+  "id": "d56f598d-008d-4886-88b1-30b09d1c0379",
+  "name": "Органайзеры, сумки, сетки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "podushki": {
+  "id": "8fac35ef-9937-44d9-8b12-2f0462113257",
+  "name": "Подушки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "sovki": {
+  "id": "487530ab-7bc9-41b1-b4b0-5ba4bc243f8a",
+  "name": "Совки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "sredstva-ochistki-i-zashchity-ot-rzhavchiny": {
+  "id": "2fdcebc7-6d78-4409-b68f-523b99643cf5",
+  "name": "Средства очистки и защиты от ржавчины",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "shkafy-dlya-sumok": {
+  "id": "75103ade-7e8b-4db2-8d39-f7f4ca6e3085",
+  "name": "Шкафы для сумок",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "gorelki-gazovye": {
+  "id": "090d8a04-d40a-4b5d-ae04-e429da473e10",
+  "name": "Горелки газовые",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "telezhki-platformennye": {
+  "id": "7e9d1f24-a45d-49b5-b475-73a84b69fc3c",
+  "name": "Тележки платформенные",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "din-reiki-shiny-dop-ustroistva-na-din-reiku": {
+  "id": "44a3181e-a098-4da3-8bf8-a1d7cfcfc728",
+  "name": "DIN-рейки, шины, доп.устройства на DIN-рейку",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ },
+ "venchiki-kistochki": {
+  "id": "d08506b6-5323-4f98-a87b-4e2a99b78799",
+  "name": "Венчики, кисточки",
+  "description": null,
+  "seoDescription": "",
+  "seoTitle": ""
+ }
+}

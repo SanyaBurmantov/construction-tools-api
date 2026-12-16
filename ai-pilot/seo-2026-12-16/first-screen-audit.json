@@ -1,0 +1,2529 @@
+{
+  "startedAt": "2026-12-16T20:46:41.569823+00:00",
+  "finishedAt": "2026-12-16T20:47:20.545482+00:00",
+  "methodology": {
+    "selection": "level >= 1, count descending, first 20; ties keep source order",
+    "endpoint": "GET /api/products?categorySlug=<slug>&limit=30; default listingRank order",
+    "missingText": "null, empty or whitespace; seoTitle also equals trimmed name",
+    "descriptionShortEqualsFull": "exact equality of nonempty text; both empty excluded",
+    "family": "brand name + name with integer/decimal numbers replaced by #; case preserved",
+    "summaryCounting": "screen appearances, including repeats across sections; unique counts separate",
+    "worstCards": "missing fields descending, ties keep listing order",
+    "top10Sections": "sum of missing four text fields and images; ties keep selection order"
+  },
+  "summary": {
+    "categoriesRead": 20,
+    "totalCardsRead": 600,
+    "uniqueCardsRead": 575,
+    "cardsWithAllFourTextFields": 146,
+    "uniqueCardsWithAllFourTextFields": 146,
+    "missing": {
+      "descriptionShort": 92,
+      "descriptionFull": 6,
+      "seoTitle": 454,
+      "seoDescription": 446,
+      "images": 14
+    },
+    "totalMissingFields": 1012,
+    "descriptionShortOver260": 36,
+    "descriptionShortEqualsFull": 118,
+    "top10SectionsByMissingFields": [
+      {
+        "slug": "zapchasti-krepezh-klipsy-pistony",
+        "name": "Клипсы, пистоны",
+        "cardsRead": 30,
+        "totalMissingFields": 90,
+        "missing": {
+          "descriptionShort": 30,
+          "descriptionFull": 0,
+          "seoTitle": 30,
+          "seoDescription": 30,
+          "images": 0
+        }
+      },
+      {
+        "slug": "aksessuary-zapchasti-krepezh",
+        "name": "Запчасти, крепёж",
+        "cardsRead": 30,
+        "totalMissingFields": 86,
+        "missing": {
+          "descriptionShort": 28,
+          "descriptionFull": 0,
+          "seoTitle": 29,
+          "seoDescription": 29,
+          "images": 0
+        }
+      },
+      {
+        "slug": "klyuchi",
+        "name": "Ключи",
+        "cardsRead": 30,
+        "totalMissingFields": 61,
+        "missing": {
+          "descriptionShort": 1,
+          "descriptionFull": 0,
+          "seoTitle": 30,
+          "seoDescription": 30,
+          "images": 0
+        }
+      },
+      {
+        "slug": "ruchnoi-instrument-metalloobrabotka",
+        "name": "Металлообработка",
+        "cardsRead": 30,
+        "totalMissingFields": 61,
+        "missing": {
+          "descriptionShort": 5,
+          "descriptionFull": 0,
+          "seoTitle": 28,
+          "seoDescription": 28,
+          "images": 0
+        }
+      },
+      {
+        "slug": "otvertki",
+        "name": "Отвёртки",
+        "cardsRead": 30,
+        "totalMissingFields": 60,
+        "missing": {
+          "descriptionShort": 0,
+          "descriptionFull": 0,
+          "seoTitle": 30,
+          "seoDescription": 30,
+          "images": 0
+        }
+      },
+      {
+        "slug": "verstaki-slesarnye",
+        "name": "Верстаки слесарные",
+        "cardsRead": 30,
+        "totalMissingFields": 60,
+        "missing": {
+          "descriptionShort": 0,
+          "descriptionFull": 0,
+          "seoTitle": 30,
+          "seoDescription": 30,
+          "images": 0
+        }
+      },
+      {
+        "slug": "kombinirovannye-klyuchi",
+        "name": "Комбинированные ключи",
+        "cardsRead": 30,
+        "totalMissingFields": 60,
+        "missing": {
+          "descriptionShort": 0,
+          "descriptionFull": 0,
+          "seoTitle": 30,
+          "seoDescription": 30,
+          "images": 0
+        }
+      },
+      {
+        "slug": "elektroustanovochnye-izdeliya-i-aksessuary",
+        "name": "Электроустановочные изделия и аксессуары",
+        "cardsRead": 30,
+        "totalMissingFields": 60,
+        "missing": {
+          "descriptionShort": 0,
+          "descriptionFull": 0,
+          "seoTitle": 30,
+          "seoDescription": 30,
+          "images": 0
+        }
+      },
+      {
+        "slug": "rezbonareznoi-instrument",
+        "name": "Резьбонарезной инструмент",
+        "cardsRead": 30,
+        "totalMissingFields": 60,
+        "missing": {
+          "descriptionShort": 0,
+          "descriptionFull": 0,
+          "seoTitle": 30,
+          "seoDescription": 30,
+          "images": 0
+        }
+      },
+      {
+        "slug": "rozetki-i-vyklyuchateli-skrytoi-ustanovki",
+        "name": "Розетки и выключатели скрытой установки",
+        "cardsRead": 30,
+        "totalMissingFields": 60,
+        "missing": {
+          "descriptionShort": 0,
+          "descriptionFull": 0,
+          "seoTitle": 30,
+          "seoDescription": 30,
+          "images": 0
+        }
+      }
+    ]
+  },
+  "categories": [
+    {
+      "slug": "klyuchi",
+      "name": "Ключи",
+      "level": 1,
+      "count": 8456,
+      "path": [
+        "Ручной инструмент",
+        "Ключи"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 1,
+        "descriptionFull": 0,
+        "seoTitle": 30,
+        "seoDescription": 30,
+        "images": 0
+      },
+      "totalMissingFields": 61,
+      "cardsWithAllFourTextFields": 0,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 1,
+      "families": [
+        {
+          "brand": "Thorvik",
+          "maskedName": "CWI# Ключ гаечный комбинированный дюймовый, #/#\"",
+          "count": 12,
+          "sampleName": "CWI0012 Ключ гаечный комбинированный дюймовый, 1/2\"",
+          "slugs": [
+            "cwi0012-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-2",
+            "cwi0014-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-4",
+            "cwi0034-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-3-4",
+            "cwi0038-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-3-8",
+            "cwi0058-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-5-8",
+            "cwi0078-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-7-8",
+            "cwi0516-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-5-16",
+            "cwi0716-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-7-16",
+            "cwi0916-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-9-16",
+            "cwi1116-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-11-16",
+            "cwi1316-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-13-16",
+            "cwi1516-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-15-16"
+          ]
+        },
+        {
+          "brand": "Thorvik",
+          "maskedName": "CWI# Ключ гаечный комбинированный дюймовый, #-#/#\"",
+          "count": 3,
+          "sampleName": "CWI0114 Ключ гаечный комбинированный дюймовый, 1-1/4\"",
+          "slugs": [
+            "cwi0114-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-1-4",
+            "cwi0116-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-1-16",
+            "cwi0118-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-1-8"
+          ]
+        },
+        {
+          "brand": "GARWIN INDUSTRIAL",
+          "maskedName": "GARWIN INDUSTRIAL #-# Ключ трубный цепной, усиленный, # мм, макс. диаметр # мм",
+          "count": 3,
+          "sampleName": "GARWIN INDUSTRIAL 604270-1280 Ключ трубный цепной, усиленный, 1280 мм, макс. диаметр 200 мм",
+          "slugs": [
+            "garwin-industrial-604270-1280-klyuch-trubnyi-cepnoi-usilennyi-1280-mm-maks-diametr-200-mm",
+            "garwin-industrial-604270-600-klyuch-trubnyi-cepnoi-usilennyi-600-mm-maks-diametr-125-mm",
+            "garwin-industrial-604270-900-klyuch-trubnyi-cepnoi-usilennyi-900-mm-maks-diametr-185-mm"
+          ]
+        },
+        {
+          "brand": "GARWIN PRO",
+          "maskedName": "GARWIN PRO #-#/# Ключ комбинированный дюймовый #/#\"",
+          "count": 3,
+          "sampleName": "GARWIN PRO 600510-13/16 Ключ комбинированный дюймовый 13/16\"",
+          "slugs": [
+            "garwin-pro-600510-13-16-klyuch-kombinirovannyi-dyuimovyi-13-16",
+            "garwin-pro-600510-3-8-klyuch-kombinirovannyi-dyuimovyi-3-8",
+            "garwin-pro-600510-5-16-klyuch-kombinirovannyi-dyuimovyi-5-16"
+          ]
+        },
+        {
+          "brand": "GARWIN PRO",
+          "maskedName": "GARWIN PRO #-#/# Ключ комбинированный дюймовый #-#/#\"",
+          "count": 2,
+          "sampleName": "GARWIN PRO 600510-1.1/16 Ключ комбинированный дюймовый 1-1/16\"",
+          "slugs": [
+            "garwin-pro-600510-1-1-16-klyuch-kombinirovannyi-dyuimovyi-1-1-16",
+            "garwin-pro-600510-1-1-4-klyuch-kombinirovannyi-dyuimovyi-1-1-4"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "ag010167-klyuch-ballonnyi-dvuhstoronnii-dlya-gruz-a-m-24h27-mm",
+          "name": "AG010167 Ключ баллонный двухсторонний для груз. а/м. 24х27 мм",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "3-h-storonnyaya-t-obraznaya-ruchka-jonnesway-s41h0812-s-torcevymi-golovkami-8-10-12-mm-140-130-mm",
+          "name": "3-х сторонняя Т-образная ручка JONNESWAY S41H0812 с торцевыми головками 8, 10, 12 мм, 140-130 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "5161-nabor-klyuchei-kombinirovannyh-16pr-6-24mm-v-keise-force",
+          "name": "5161 Набор ключей комбинированных 16пр. 6-24мм в кейсе \"FORCE\" ,",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "cwi0001-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1",
+          "name": "CWI0001 Ключ гаечный комбинированный дюймовый, 1\"",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "cwi0012-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-2",
+          "name": "CWI0012 Ключ гаечный комбинированный дюймовый, 1/2\"",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "torcevye-golovki",
+      "name": "Торцевые головки",
+      "level": 1,
+      "count": 8206,
+      "path": [
+        "Ручной инструмент",
+        "Торцевые головки"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 0,
+        "seoDescription": 0,
+        "images": 0
+      },
+      "totalMissingFields": 0,
+      "cardsWithAllFourTextFields": 30,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 0,
+      "families": [
+        {
+          "brand": "Ombra",
+          "maskedName": "# Головка торцевая #/#\"DR, # мм",
+          "count": 13,
+          "sampleName": "114004 Головка торцевая 1/4\"DR, 4 мм",
+          "slugs": [
+            "114004-golovka-torcevaya-1-4-dr-4-mm",
+            "114005-golovka-torcevaya-1-4-dr-5-mm",
+            "114006-golovka-torcevaya-1-4-dr-6-mm",
+            "114007-golovka-torcevaya-1-4-dr-7-mm",
+            "114008-golovka-torcevaya-1-4-dr-8-mm",
+            "114009-golovka-torcevaya-1-4-dr-9-mm",
+            "114010-golovka-torcevaya-1-4-dr-10-mm",
+            "114011-golovka-torcevaya-1-4-dr-11-mm",
+            "114012-golovka-torcevaya-1-4-dr-12-mm",
+            "114013-golovka-torcevaya-1-4-dr-13-mm",
+            "114014-golovka-torcevaya-1-4-dr-14-mm",
+            "114045-golovka-torcevaya-1-4-dr-4-5-mm",
+            "114055-golovka-torcevaya-1-4-dr-5-5-mm"
+          ]
+        },
+        {
+          "brand": "Forsage",
+          "maskedName": "#/#''Головка #мм (универс.профиль)",
+          "count": 4,
+          "sampleName": "1/2''Головка 11мм (универс.профиль)",
+          "slugs": [
+            "1-2-golovka-11mm-univers-profil",
+            "1-2-golovka-15mm-univers-profil",
+            "1-2-golovka-18mm-univers-profil",
+            "1-2-golovka-8mm-univers-profil"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "1-2-golovka-11mm-univers-profil",
+          "name": "1/2''Головка 11мм (универс.профиль)",
+          "missingFields": []
+        },
+        {
+          "slug": "1-2-golovka-15mm-univers-profil",
+          "name": "1/2''Головка 15мм (универс.профиль)",
+          "missingFields": []
+        },
+        {
+          "slug": "1-2-golovka-18mm-univers-profil",
+          "name": "1/2''Головка 18мм (универс.профиль)",
+          "missingFields": []
+        },
+        {
+          "slug": "1-2-golovka-8mm-univers-profil",
+          "name": "1/2''Головка 8мм (универс.профиль)",
+          "missingFields": []
+        },
+        {
+          "slug": "nabor-golovok-udarnyh-tonkostennyh-4-pr-stal-povyshennoi-prochnosti-rock-force-rf-4032th44",
+          "name": "1/2''Набор головок ударных тонкостенных 4 пр.(17,19+17.19 мм,в защитном кожухе ) 6гр.сталь повышенной прочности 440SCM",
+          "missingFields": []
+        }
+      ]
+    },
+    {
+      "slug": "torcevye-nasadki-i-vstavki-bity",
+      "name": "Торцевые насадки и вставки (биты)",
+      "level": 1,
+      "count": 3203,
+      "path": [
+        "Ручной инструмент",
+        "Торцевые насадки и вставки (биты)"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 17,
+        "descriptionFull": 0,
+        "seoTitle": 20,
+        "seoDescription": 20,
+        "images": 0
+      },
+      "totalMissingFields": 57,
+      "cardsWithAllFourTextFields": 10,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 2,
+      "families": [
+        {
+          "brand": "Ombra",
+          "maskedName": "# Насадка торцевая #/#\" DR с вставкой-битой TORX®, Т#",
+          "count": 10,
+          "sampleName": "112920 Насадка торцевая 1/2\" DR с вставкой-битой TORX®, Т20",
+          "slugs": [
+            "112920-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t20",
+            "112925-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t25",
+            "112927-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t27",
+            "112930-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t30",
+            "112940-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t40",
+            "112945-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t45",
+            "112950-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t50",
+            "112955-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t55",
+            "112960-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t60",
+            "112970-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t70"
+          ]
+        },
+        {
+          "brand": "RockFORCE",
+          "maskedName": "#/#''Бита #-гранная #ммL, H#",
+          "count": 4,
+          "sampleName": "5/16''Бита 6-гранная 70ммL, H10",
+          "slugs": [
+            "5-16-bita-6-grannaya-70mml-h10",
+            "5-16-bita-6-grannaya-70mml-h12",
+            "5-16-bita-6-grannaya-70mml-h14-rf-1547014",
+            "5-16-bita-6-grannaya-70mml-h8"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "1-2-golovka-bita-6-grannaya-12mm-110mml",
+          "name": "1/2''головка бита 6-гранная 12мм (110ммL)",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "1-4-bita-6-grannaya-s-otverstiem-3",
+          "name": "1/4''Бита 6-гранная с отверстием 3",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "1-4-bita-torks-30mml-t4",
+          "name": "1/4''Бита-торкс 30ммL T4",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "1-4-golovka-bita-shlicevaya-7mm",
+          "name": "1/4''Головка бита шлицевая 7мм",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "1-4-udlinitel-magnitnyi-s-bitoderzhatelem-60mm",
+          "name": "1/4''Удлинитель магнитный с битодержателем 60мм",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ruchnoi-instrument-metalloobrabotka",
+      "name": "Металлообработка",
+      "level": 1,
+      "count": 2747,
+      "path": [
+        "Ручной инструмент",
+        "Металлообработка"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 5,
+        "descriptionFull": 0,
+        "seoTitle": 28,
+        "seoDescription": 28,
+        "images": 0
+      },
+      "totalMissingFields": 61,
+      "cardsWithAllFourTextFields": 2,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 0,
+      "families": [
+        {
+          "brand": "Licota",
+          "maskedName": "Licota APH-# Выколотка #х# мм с гофрированной ручкой",
+          "count": 10,
+          "sampleName": "Licota APH-2102 Выколотка 140х2 мм с гофрированной ручкой",
+          "slugs": [
+            "licota-aph-2102-vykolotka-140h2-mm-s-gofrirovannoi-ruchkoi",
+            "licota-aph-2103-vykolotka-150h3-mm-s-gofrirovannoi-ruchkoi",
+            "licota-aph-2104-vykolotka-180h4-mm-s-gofrirovannoi-ruchkoi",
+            "licota-aph-2105-vykolotka-200h5-mm-s-gofrirovannoi-ruchkoi",
+            "licota-aph-2106-vykolotka-210h6-mm-s-gofrirovannoi-ruchkoi",
+            "licota-aph-2108-vykolotka-220h8-mm-s-gofrirovannoi-ruchkoi",
+            "licota-aph-2110-vykolotka-230h10-mm-s-gofrirovannoi-ruchkoi",
+            "licota-aph-2112-vykolotka-250h12-mm-s-gofrirovannoi-ruchkoi",
+            "licota-aph-2114-vykolotka-290h14-mm-s-gofrirovannoi-ruchkoi",
+            "licota-aph-2116-vykolotka-310h16-mm-s-gofrirovannoi-ruchkoi"
+          ]
+        },
+        {
+          "brand": "Licota",
+          "maskedName": "Licota APH-# Выколотка CrMo #х# мм",
+          "count": 6,
+          "sampleName": "Licota APH-3115002 Выколотка CrMo 2х150 мм",
+          "slugs": [
+            "licota-aph-3115002-vykolotka-crmo-2h150-mm",
+            "licota-aph-3115003-vykolotka-crmo-3h150-mm",
+            "licota-aph-3115004-vykolotka-crmo-4h150-mm",
+            "licota-aph-3115005-vykolotka-crmo-5h150-mm",
+            "licota-aph-3115006-vykolotka-crmo-6h150-mm",
+            "licota-aph-3115008-vykolotka-crmo-8h150-mm"
+          ]
+        },
+        {
+          "brand": "JONNESWAY",
+          "maskedName": "M# Выколотка d-# мм, L-# мм",
+          "count": 5,
+          "sampleName": "M63102 Выколотка d-2 мм, L-115 мм",
+          "slugs": [
+            "m63102-vykolotka-d-2-mm-l-115-mm",
+            "m63103-vykolotka-d-3-mm-l-125-mm",
+            "m63104-vykolotka-d-4-mm-l-150-mm",
+            "m63105-vykolotka-d-5-mm-l-165-mm",
+            "m63106-vykolotka-d-6-mm-l-180-mm"
+          ]
+        },
+        {
+          "brand": "Hammer",
+          "maskedName": "# Шлиф. круг самосцепл. Hammer Flex #-# Д#мм #отв. Р #, набор # шт",
+          "count": 2,
+          "sampleName": "54385 Шлиф. круг самосцепл. Hammer Flex 214-008 Д125мм 8отв. Р 220, набор 5 шт",
+          "slugs": [
+            "54385-shlif-krug-samoscepl-hammer-flex-214-008-d125mm-8otv-r-220-nabor-5-sht",
+            "54386-shlif-krug-samoscepl-hammer-flex-214-009-d125mm-8otv-r-240-nabor-5-sht"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "37075-nabor-sverl-hammer-flex-202-912-dr-set-no12-hex-5pcs-5-8mm-metall-kamen-5sht",
+          "name": "37075 Набор сверл Hammer Flex 202-912 DR set No12 HEX (5pcs) 5-8mm металл\\камень, 5шт.",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "37080-nabor-sverl-hammer-flex-202-906-dr-set-no6-5pcs-5-8mm-metall-kamen-5sht",
+          "name": "37080 Набор сверл Hammer Flex 202-906 DR set No6 (5pcs) 5-8mm металл\\камень, 5шт.",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "44710-nabor-aksessuarov-hammer-flex-219-002-md-ac-2-dlya-mini-drelei-137-sht",
+          "name": "44710 Набор аксессуаров Hammer Flex 219-002 MD AC - 2 для мини дрелей 137 шт.",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "54385-shlif-krug-samoscepl-hammer-flex-214-008-d125mm-8otv-r-220-nabor-5-sht",
+          "name": "54385 Шлиф. круг самосцепл. Hammer Flex 214-008 Д125мм 8отв. Р 220, набор 5 шт",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "54386-shlif-krug-samoscepl-hammer-flex-214-009-d125mm-8otv-r-240-nabor-5-sht",
+          "name": "54386 Шлиф. круг самосцепл. Hammer Flex 214-009 Д125мм 8отв. Р 240, набор 5 шт",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "aksessuary-zapchasti-krepezh",
+      "name": "Запчасти, крепёж",
+      "level": 1,
+      "count": 2715,
+      "path": [
+        "Аксессуары",
+        "Запчасти, крепёж"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 28,
+        "descriptionFull": 0,
+        "seoTitle": 29,
+        "seoDescription": 29,
+        "images": 0
+      },
+      "totalMissingFields": 86,
+      "cardsWithAllFourTextFields": 1,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 0,
+      "families": [
+        {
+          "brand": "Forsage",
+          "maskedName": "Заклепки резьбовые стальные #шт.",
+          "count": 7,
+          "sampleName": "Заклепки резьбовые стальные 20шт.",
+          "slugs": [
+            "zaklepki-rezbovye-stalnye-20sht-f-36470",
+            "zaklepki-rezbovye-stalnye-20sht",
+            "zaklepki-rezbovye-stalnye-20sht-f-36475",
+            "zaklepki-rezbovye-stalnye-20sht-f-36476",
+            "zaklepki-rezbovye-stalnye-20sht-f-36473",
+            "zaklepki-rezbovye-stalnye-20sht-f-36472",
+            "zaklepki-rezbovye-stalnye-20sht-f-36471"
+          ]
+        },
+        {
+          "brand": "Forsage",
+          "maskedName": "Заклепки резьбовые алюминиевые #шт.",
+          "count": 4,
+          "sampleName": "Заклепки резьбовые алюминиевые 20шт.",
+          "slugs": [
+            "zaklepki-rezbovye-alyuminievye-20sht-f-36453",
+            "zaklepki-rezbovye-alyuminievye-20sht",
+            "zaklepki-rezbovye-alyuminievye-20sht-f-36451",
+            "zaklepki-rezbovye-alyuminievye-20sht-f-36454"
+          ]
+        },
+        {
+          "brand": "RockFORCE",
+          "maskedName": "Заклепки резьбовые алюминиевые М# (#шт./к-т)",
+          "count": 4,
+          "sampleName": "Заклепки резьбовые алюминиевые М3 (20шт./к-т)",
+          "slugs": [
+            "zaklepki-rezbovye-alyuminievye-m3-20sht-k-t",
+            "zaklepki-rezbovye-alyuminievye-m4-20sht-k-t",
+            "zaklepki-rezbovye-alyuminievye-m5-20sht-k-t",
+            "zaklepki-rezbovye-alyuminievye-m6-20sht-k-t"
+          ]
+        },
+        {
+          "brand": "Forsage",
+          "maskedName": "Гроверы и шайбы, #пр.",
+          "count": 2,
+          "sampleName": "Гроверы и шайбы, 250пр.",
+          "slugs": [
+            "grovery-i-shaiby-250pr",
+            "grovery-i-shaiby-350pr"
+          ]
+        },
+        {
+          "brand": "RockFORCE",
+          "maskedName": "Заклепки резьбовые стальные М# (#шт./к-т)",
+          "count": 2,
+          "sampleName": "Заклепки резьбовые стальные М10 (20шт./к-т)",
+          "slugs": [
+            "zaklepki-rezbovye-stalnye-m10-20sht-k-t",
+            "zaklepki-rezbovye-stalnye-m12-20sht-k-t"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "gaiki-500pr-m3-m4-m5-m8-m10",
+          "name": "Гайки 500пр. (М3,М4, М5, М8, М10)",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "gaiki-barashkovye-150pr-m3-m4-m5-m6-m8-m10",
+          "name": "Гайки барашковые, 150пр. (М3, М4, М5, М6, М8, М10)",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "gaiki-samokontryashchiesya-146pr-m4-m5-m6-m8-m10-m12",
+          "name": "Гайки самоконтрящиеся, 146пр. ( М4, М5, М6, М8, М10, М12)",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "gaiki-samokontryashchiesya-195pr-m3-m4-m5-m6-m8-m10",
+          "name": "Гайки самоконтрящиеся, 195пр. (М3, М4, М5, М6, М8, М10)",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "gravery-shaiby-900pr",
+          "name": "Граверы. шайбы, 900пр.",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sverlenie",
+      "name": "Сверление",
+      "level": 1,
+      "count": 2701,
+      "path": [
+        "Оснастка к электроинструменту",
+        "Сверление"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 0,
+        "seoDescription": 0,
+        "images": 0
+      },
+      "totalMissingFields": 0,
+      "cardsWithAllFourTextFields": 30,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 0,
+      "families": [
+        {
+          "brand": "Bosch",
+          "maskedName": "#х#х# мм бур (сверло) SDS-plus # BOSCH",
+          "count": 5,
+          "sampleName": "10х100х160 мм бур (сверло) SDS-plus 1 BOSCH",
+          "slugs": [
+            "10h100h160-mm-bur-sverlo-sds-plus-1-bosch-2608680273",
+            "10h100h160-mm-bur-sverlo-sds-plus-1-bosch-2608579124",
+            "10h100h160-mm-bur-sverlo-sds-plus-1-bosch-2608579289",
+            "10h150h210-mm-bur-sverlo-sds-plus-1-bosch-2608680274",
+            "10h200h260-mm-bur-sverlo-sds-plus-1-bosch-2608680275"
+          ]
+        },
+        {
+          "brand": "Bosch",
+          "maskedName": "#х#х# мм бур (сверло) SDS-plus #X BOSCH",
+          "count": 5,
+          "sampleName": "10х100х160 мм бур (сверло) SDS-plus 5X BOSCH",
+          "slugs": [
+            "10h100h160-mm-bur-sverlo-sds-plus-5x-bosch-2608833902",
+            "10h100h165-mm-bur-sverlo-sds-plus-7x-bosch-2608576140",
+            "10h150h210-mm-bur-sverlo-sds-plus-5x-bosch-2608833903",
+            "10h200h260-mm-bur-sverlo-sds-plus-5x-bosch-2608833904",
+            "10h250h310-mm-bur-sverlo-sds-plus-5x-bosch-2608833801"
+          ]
+        },
+        {
+          "brand": "MAKITA",
+          "maskedName": "#х#х# мм бур (сверло) SDS-Plus #Cutter MAKITA",
+          "count": 3,
+          "sampleName": "10х100х160 мм бур (сверло) SDS-Plus 4Cutter MAKITA",
+          "slugs": [
+            "10h100h160-mm-bur-sverlo-sds-plus-4cutter-makita-b-62670",
+            "10h150h210-mm-bur-sverlo-sds-plus-4cutter-makita-b-62686",
+            "10h200h260-mm-bur-sverlo-sds-plus-4cutter-makita-b-62692"
+          ]
+        },
+        {
+          "brand": "GEPARD",
+          "maskedName": "#х#х# мм бур (сверло) SDS-plus GEPARD",
+          "count": 3,
+          "sampleName": "10х100х160 мм бур (сверло) SDS-plus GEPARD",
+          "slugs": [
+            "10h100h160-mm-bur-sverlo-sds-plus-gepard-gp0110-160",
+            "10h150h210-mm-bur-sverlo-sds-plus-gepard-gp0110-210",
+            "10h210h260-mm-bur-sverlo-sds-plus-gepard-gp0110-260"
+          ]
+        },
+        {
+          "brand": "ВОЛАТ",
+          "maskedName": "#х#х# мм бур (сверло) SDS-plus S# ВОЛАТ",
+          "count": 3,
+          "sampleName": "10х100х160 мм бур (сверло) SDS-plus S4 ВОЛАТ",
+          "slugs": [
+            "10h100h160-mm-bur-sverlo-sds-plus-s4-volat-82110-160",
+            "10h150h210-mm-bur-sverlo-sds-plus-s4-volat-82110-210",
+            "10h210h260-mm-bur-sverlo-sds-plus-s4-volat-82110-260"
+          ]
+        },
+        {
+          "brand": "GEPARD",
+          "maskedName": "#х#х# мм бур (сверло) SDS-plus QUADRO-X GEPARD",
+          "count": 2,
+          "sampleName": "10х100х160 мм бур (сверло) SDS-plus QUADRO-X GEPARD",
+          "slugs": [
+            "10h100h160-mm-bur-sverlo-sds-plus-quadro-x-gepard-gp1210-160",
+            "10h150h210-mm-bur-sverlo-sds-plus-quadro-x-gepard-gp1210-210"
+          ]
+        },
+        {
+          "brand": "ВОЛАТ",
+          "maskedName": "#х#х# мм бур (сверло) SDS-plus QUADRO-X ВОЛАТ",
+          "count": 2,
+          "sampleName": "10х100х160 мм бур (сверло) SDS-plus QUADRO-X ВОЛАТ",
+          "slugs": [
+            "10h100h160-mm-bur-sverlo-sds-plus-quadro-x-volat-83010-160",
+            "10h160h210-mm-bur-sverlo-sds-plus-quadro-x-volat-83010-210"
+          ]
+        },
+        {
+          "brand": "STARTUL",
+          "maskedName": "#х#х# мм бур (сверло) SDS-plus EXPERT STARTUL",
+          "count": 2,
+          "sampleName": "10х150х210 мм бур (сверло) SDS-plus EXPERT STARTUL",
+          "slugs": [
+            "10h150h210-mm-bur-sverlo-sds-plus-expert-startul-se8310-210",
+            "10h200h260-mm-bur-sverlo-sds-plus-expert-startul-se8310-260"
+          ]
+        },
+        {
+          "brand": "MAKITA",
+          "maskedName": "#х#х# мм бур (сверло) SDS-Plus MAKITA",
+          "count": 2,
+          "sampleName": "10х200х260 мм бур (сверло) SDS-Plus MAKITA",
+          "slugs": [
+            "sverlo-makita-sds-plus-10x260-d-00197",
+            "10h250h310-mm-bur-sverlo-sds-plus-makita-d-00206"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "10x150x215-mm-bur-sverlo-expert-sds-plus-7x-bosch-2608900098",
+          "name": "10x150x215 мм. бур (сверло) Expert SDS plus-7X BOSCH",
+          "missingFields": []
+        },
+        {
+          "slug": "10h100h160-mm-bur-sverlo-sds-plus-4cutter-makita-b-62670",
+          "name": "10х100х160 мм бур (сверло) SDS-Plus 4Cutter MAKITA",
+          "missingFields": []
+        },
+        {
+          "slug": "10h100h160-mm-bur-sverlo-sds-plus-1-bosch-2608680273",
+          "name": "10х100х160 мм бур (сверло) SDS-plus 1 BOSCH",
+          "missingFields": []
+        },
+        {
+          "slug": "10h100h160-mm-bur-sverlo-sds-plus-1-bosch-2608579124",
+          "name": "10х100х160 мм бур (сверло) SDS-plus 1 BOSCH",
+          "missingFields": []
+        },
+        {
+          "slug": "10h100h160-mm-bur-sverlo-sds-plus-1-bosch-2608579289",
+          "name": "10х100х160 мм бур (сверло) SDS-plus 1 BOSCH",
+          "missingFields": []
+        }
+      ]
+    },
+    {
+      "slug": "semniki",
+      "name": "Съёмники",
+      "level": 1,
+      "count": 2517,
+      "path": [
+        "Наборы инструментов и специнструмент",
+        "Съёмники"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 29,
+        "seoDescription": 29,
+        "images": 0
+      },
+      "totalMissingFields": 58,
+      "cardsWithAllFourTextFields": 1,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 6,
+      "families": [
+        {
+          "brand": "GARWIN PRO",
+          "maskedName": "GARWIN PRO #-# Съемник сегментный (сепаратор), # мм",
+          "count": 5,
+          "sampleName": "GARWIN PRO 760300-100 Съемник сегментный (сепаратор), 100 мм",
+          "slugs": [
+            "garwin-pro-760300-100-semnik-segmentnyi-separator-100-mm",
+            "garwin-pro-760300-150-semnik-segmentnyi-separator-150-mm",
+            "garwin-pro-760300-30-semnik-segmentnyi-separator-30-mm",
+            "garwin-pro-760300-50-semnik-segmentnyi-separator-50-mm",
+            "garwin-pro-760300-75-semnik-segmentnyi-separator-75-mm"
+          ]
+        },
+        {
+          "brand": "King Tony",
+          "maskedName": "KING TONY Съемник масляных фильтров, #-# мм, ременной",
+          "count": 2,
+          "sampleName": "KING TONY Съемник масляных фильтров, 20-100 мм, ременной",
+          "slugs": [
+            "king-tony-semnik-maslyanyh-filtrov-20-100-mm-remennoi",
+            "king-tony-semnik-maslyanyh-filtrov-20-150-mm-remennoi"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "9u0102-semnik-stopornyh-kolec-90gr-szhim-s-dlinnym-zhalom-force",
+          "name": "9U0102 Съемник стопорных колец 90гр. сжим с длинным жалом \"FORCE\",",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "ae310140a-semnik-sharnirnyh-soedinenii-rychazhnyi-zahvat-18-mm",
+          "name": "AE310140A Съемник шарнирных соединений рычажный, захват 18 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "ag010002-shchipcy-dlya-stopornyh-kolec-szhim-pryamoi-7",
+          "name": "AG010002 Щипцы для стопорных колец \"сжим прямой\" 7\"",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "ag010002s-universalnyi-nabor-shchipcov-dlya-stopornyh-kolec-razzhim-i-szhim-7-4-predmeta",
+          "name": "AG010002S Универсальный набор щипцов для стопорных колец \"разжим и сжим\" 7\", 4 предмета",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "ag010003-shchipcy-dlya-stopornyh-kolec-pryamye-szhim-9",
+          "name": "AG010003 Щипцы для стопорных колец прямые сжим 9\"",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "samorezy-i-shurupy",
+      "name": "Саморезы и шурупы",
+      "level": 1,
+      "count": 2472,
+      "path": [
+        "Крепеж",
+        "Саморезы и шурупы"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 0,
+        "seoDescription": 0,
+        "images": 0
+      },
+      "totalMissingFields": 0,
+      "cardsWithAllFourTextFields": 30,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 0,
+      "families": [],
+      "worstCards": [
+        {
+          "slug": "samorez-3-5h11-mm-dlya-list-metalla-fosfat-ostryi-1000-sht-v-kart-up-starfix-smc1-51814-1000",
+          "name": "Саморез 3.5х11 мм для лист. металла, фосфат, острый (1000 шт в карт. уп.) STARFIX",
+          "missingFields": []
+        },
+        {
+          "slug": "samorez-3-5h11-mm-dlya-list-metalla-fosfat-ostryi-250-sht-v-plast-kont-starfix-smp1-51814-250",
+          "name": "Саморез 3.5х11 мм для лист. металла, фосфат, острый (250 шт в пласт. конт.) STARFIX",
+          "missingFields": []
+        },
+        {
+          "slug": "samorez-3-5h11-mm-dlya-list-metalla-fosfat-ostryi-30000-sht-v-korobe-starfix-sm-20477-30000",
+          "name": "Саморез 3.5х11 мм для лист. металла, фосфат, острый (30000 шт в коробе) STARFIX",
+          "missingFields": []
+        },
+        {
+          "slug": "samorez-3-5h11-mm-dlya-list-metalla-fosfat-ostryi-5-kg-starfix-smv1-51814-5",
+          "name": "Саморез 3.5х11 мм для лист. металла, фосфат, острый (5 кг) STARFIX",
+          "missingFields": []
+        },
+        {
+          "slug": "samorez-3-5h11-mm-dlya-list-metalla-fosfat-ostryi-50-sht-v-zip-loke-starfix-smz1-51814-50",
+          "name": "Саморез 3.5х11 мм для лист. металла, фосфат, острый (50 шт в зип-локе) STARFIX",
+          "missingFields": []
+        }
+      ]
+    },
+    {
+      "slug": "pnevmatika-zapchasti-dlya-pnevmoinstrumenta",
+      "name": "Запчасти для пневмоинструмента",
+      "level": 1,
+      "count": 2436,
+      "path": [
+        "Пневматический инструмент",
+        "Запчасти для пневмоинструмента"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 10,
+        "descriptionFull": 6,
+        "seoTitle": 14,
+        "seoDescription": 10,
+        "images": 14
+      },
+      "totalMissingFields": 54,
+      "cardsWithAllFourTextFields": 16,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 0,
+      "families": [
+        {
+          "brand": "Sumake",
+          "maskedName": "Насадка плоская к пневмомолотку CR-MO, длина #мм, ширин #мм (#-гранная посадка)",
+          "count": 2,
+          "sampleName": "Насадка плоская к пневмомолотку CR-MO, длина 216мм, ширин 40мм (6-гранная посадка)",
+          "slugs": [
+            "nasadka-ploskaya-k-pnevmomolotku-cr-mo-dlina-216mm-shirin-40mm-6-grannaya-posadka",
+            "nasadka-ploskaya-k-pnevmomolotku-cr-mo-dlina-216mm-shirin-70mm-6-grannaya-posadka"
+          ]
+        },
+        {
+          "brand": "",
+          "maskedName": "Боек к пневмостеплеру F-#F#",
+          "count": 2,
+          "sampleName": "Боек к пневмостеплеру F-03F0015",
+          "slugs": [
+            "boek-k-pnevmostepleru-f-03f0015",
+            "boek-k-pnevmostepleru-f-03f0017"
+          ]
+        },
+        {
+          "brand": "",
+          "maskedName": "Вал к пневмогайковерту ST-#-#",
+          "count": 2,
+          "sampleName": "Вал к пневмогайковерту ST-55881-7",
+          "slugs": [
+            "val-k-pnevmogaikovertu-st-55881-7-474073l028",
+            "val-k-pnevmogaikovertu-st-55881-7"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "boek-k-pnevmostepleru-f-03f0015",
+          "name": "Боек к пневмостеплеру F-03F0015",
+          "missingFields": [
+            "descriptionShort",
+            "descriptionFull",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "boek-k-pnevmostepleru-f-03f0017",
+          "name": "Боек к пневмостеплеру F-03F0017",
+          "missingFields": [
+            "descriptionShort",
+            "descriptionFull",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "boek-k-shpilkozabivnomu-pnevmopistoletu-pt-635l-92605301a",
+          "name": "Боёк к шпилькозабивному пневмопистолету PT-635L (92605301A)",
+          "missingFields": [
+            "descriptionShort",
+            "descriptionFull",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "val-k-pnevmogaikovertu-st-55881-7-474073l028",
+          "name": "Вал к пневмогайковерту ST-55881-7",
+          "missingFields": [
+            "descriptionShort",
+            "descriptionFull",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "val-k-pnevmogaikovertu-st-55881-7",
+          "name": "Вал к пневмогайковерту ST-55881-7",
+          "missingFields": [
+            "descriptionShort",
+            "descriptionFull",
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "zapchasti-krepezh-klipsy-pistony",
+      "name": "Клипсы, пистоны",
+      "level": 2,
+      "count": 2340,
+      "path": [
+        "Аксессуары",
+        "Запчасти, крепёж",
+        "Клипсы, пистоны"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 30,
+        "descriptionFull": 0,
+        "seoTitle": 30,
+        "seoDescription": 30,
+        "images": 0
+      },
+      "totalMissingFields": 90,
+      "cardsWithAllFourTextFields": 0,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 0,
+      "families": [
+        {
+          "brand": "Forsage",
+          "maskedName": "Клипса для крепления внутренней обшивки а/м GM пластиковая (#шт/уп.)",
+          "count": 24,
+          "sampleName": "Клипса для крепления внутренней обшивки а/м GM пластиковая (100шт/уп.)",
+          "slugs": [
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0451-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0542-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0429-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0205-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0311-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0600-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0020-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0591-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0555-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0408-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0437-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0455-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0673-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c1102-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0460-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0680-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0430-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0036-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0434-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0418-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c1511-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c1098-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0018-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-plastikovaya-100sht-up-c0195-gm"
+          ]
+        },
+        {
+          "brand": "Forsage",
+          "maskedName": "Клипса для крепления внутренней обшивки а/м GM металлическая (#шт/уп.)",
+          "count": 6,
+          "sampleName": "Клипса для крепления внутренней обшивки а/м GM металлическая (100шт/уп.)",
+          "slugs": [
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-metallicheskaya-100sht-up-h2129-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-metallicheskaya-100sht-up",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-metallicheskaya-100sht-up-h2030-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-metallicheskaya-100sht-up-h2154-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-metallicheskaya-100sht-up-h2073-gm",
+            "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-metallicheskaya-100sht-up-h2128-gm"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-metallicheskaya-100sht-up-h2129-gm",
+          "name": "Клипса для крепления внутренней обшивки а/м GM металлическая (100шт/уп.)",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-metallicheskaya-100sht-up",
+          "name": "Клипса для крепления внутренней обшивки а/м GM металлическая (100шт/уп.)",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-metallicheskaya-100sht-up-h2030-gm",
+          "name": "Клипса для крепления внутренней обшивки а/м GM металлическая (100шт/уп.)",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-metallicheskaya-100sht-up-h2154-gm",
+          "name": "Клипса для крепления внутренней обшивки а/м GM металлическая (100шт/уп.)",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "klipsa-dlya-krepleniya-vnutrennei-obshivki-a-m-gm-metallicheskaya-100sht-up-h2073-gm",
+          "name": "Клипса для крепления внутренней обшивки а/м GM металлическая (100шт/уп.)",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "metricheskii-krepezh",
+      "name": "Метрический крепеж",
+      "level": 1,
+      "count": 2284,
+      "path": [
+        "Крепеж",
+        "Метрический крепеж"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 9,
+        "seoDescription": 5,
+        "images": 0
+      },
+      "totalMissingFields": 14,
+      "cardsWithAllFourTextFields": 21,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 0,
+      "families": [
+        {
+          "brand": "STARFIX",
+          "maskedName": "Болт М#х# мм шестигр., цинк, кл.пр. #, DIN # (# кг) STARFIX",
+          "count": 20,
+          "sampleName": "Болт М10х100 мм шестигр., цинк, кл.пр. 5.8, DIN 933 (20 кг) STARFIX",
+          "slugs": [
+            "bolt-m10h100-mm-shestigr-cink-kl-pr-5-8-din-933-20-kg-starfix-sm-17553-20",
+            "bolt-m10h100-mm-shestigr-cink-kl-pr-5-8-din-933-5-kg-starfix-smv1-17553-5",
+            "bolt-m10h100-mm-shestigr-cink-kl-pr-8-8-din-933-20-kg-starfix-sm-74667-20",
+            "bolt-m10h100-mm-shestigr-cink-kl-pr-8-8-din-933-5-kg-starfix-sm-74667-5",
+            "bolt-m10h110-mm-shestigr-cink-kl-pr-5-8-din-933-20-kg-starfix-sm-17563-20",
+            "bolt-m10h110-mm-shestigr-cink-kl-pr-5-8-din-933-5-kg-starfix-smv1-17563-5",
+            "bolt-m10h120-mm-shestigr-cink-kl-pr-5-8-din-933-20-kg-starfix-sm-17573-20",
+            "bolt-m10h120-mm-shestigr-cink-kl-pr-5-8-din-933-5-kg-starfix-smv1-17573-5",
+            "bolt-m10h120-mm-shestigr-cink-kl-pr-8-8-din-933-20-kg-starfix-sm-74687-20",
+            "bolt-m10h120-mm-shestigr-cink-kl-pr-8-8-din-933-5-kg-starfix-sm-74687-5",
+            "bolt-m10h140-mm-shestigr-cink-kl-pr-5-8-din-933-20-kg-starfix-sm-17593-20",
+            "bolt-m10h140-mm-shestigr-cink-kl-pr-5-8-din-933-5-kg-starfix-smv1-17593-5",
+            "bolt-m10h160-mm-shestigr-cink-kl-pr-5-8-din-933-20-kg-starfix-sm-17613-20",
+            "bolt-m10h160-mm-shestigr-cink-kl-pr-5-8-din-933-5-kg-starfix-smv1-17613-5",
+            "bolt-m10h180-mm-shestigr-cink-kl-pr-5-8-din-933-20-kg-starfix-sm-17633-20",
+            "bolt-m10h180-mm-shestigr-cink-kl-pr-5-8-din-933-5-kg-starfix-smv1-17633-5",
+            "bolt-m10h20-mm-shestigr-cink-kl-pr-5-8-din-933-20-kg-starfix-sm-17473-20",
+            "bolt-m10h20-mm-shestigr-cink-kl-pr-5-8-din-933-5-kg-starfix-smv1-17473-5",
+            "bolt-m10h20-mm-shestigr-cink-kl-pr-8-8-din-933-20-kg-starfix-sm-74587-20",
+            "bolt-m10h20-mm-shestigr-cink-kl-pr-8-8-din-933-5-kg-starfix-sm-74587-5"
+          ]
+        },
+        {
+          "brand": "STARFIX",
+          "maskedName": "Болт М#х# мм шестигр., цинк, кл.пр. #, DIN # (# шт в карт. уп.) STARFIX",
+          "count": 8,
+          "sampleName": "Болт М10х100 мм шестигр., цинк, кл.пр. 5.8, DIN 933 (20 шт в карт. уп.) STARFIX",
+          "slugs": [
+            "bolt-m10h100-mm-shestigr-cink-kl-pr-5-8-din-933-20-sht-v-kart-up-starfix-smc2-17553-20",
+            "bolt-m10h100-mm-shestigr-cink-kl-pr-8-8-din-933-20-sht-v-kart-up-starfix-smc2-74667-20",
+            "bolt-m10h110-mm-shestigr-cink-kl-pr-5-8-din-933-20-sht-v-kart-up-starfix-smc2-17563-20",
+            "bolt-m10h120-mm-shestigr-cink-kl-pr-5-8-din-933-20-sht-v-kart-up-starfix-smc2-17573-20",
+            "bolt-m10h140-mm-shestigr-cink-kl-pr-5-8-din-933-20-sht-v-kart-up-starfix-smc3-17593-20",
+            "bolt-m10h160-mm-shestigr-cink-kl-pr-5-8-din-933-10-sht-v-kart-up-starfix-smc3-17613-10",
+            "bolt-m10h180-mm-shestigr-cink-kl-pr-5-8-din-933-10-sht-v-kart-up-starfix-smc3-17633-10",
+            "bolt-m10h20-mm-shestigr-cink-kl-pr-5-8-din-933-50-sht-v-kart-up-starfix-smc1-17473-50"
+          ]
+        },
+        {
+          "brand": "STARFIX",
+          "maskedName": "Болт М#х# мм шестигр., цинк, кл.пр. #, DIN # (# шт в зип-локе) STARFIX",
+          "count": 2,
+          "sampleName": "Болт М10х100 мм шестигр., цинк, кл.пр. 8.8, DIN 933 (2 шт в зип-локе) STARFIX",
+          "slugs": [
+            "bolt-m10h100-mm-shestigr-cink-kl-pr-8-8-din-933-2-sht-v-zip-loke-starfix-smz2-74667-2",
+            "bolt-m10h120-mm-shestigr-cink-kl-pr-8-8-din-933-2-sht-v-zip-loke-starfix-smz3-74687-2"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "bolt-m10h100-mm-shestigr-cink-kl-pr-5-8-din-933-20-kg-starfix-sm-17553-20",
+          "name": "Болт М10х100 мм шестигр., цинк, кл.пр. 5.8, DIN 933 (20 кг) STARFIX",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "bolt-m10h100-mm-shestigr-cink-kl-pr-5-8-din-933-20-sht-v-kart-up-starfix-smc2-17553-20",
+          "name": "Болт М10х100 мм шестигр., цинк, кл.пр. 5.8, DIN 933 (20 шт в карт. уп.) STARFIX",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "bolt-m10h110-mm-shestigr-cink-kl-pr-5-8-din-933-20-sht-v-kart-up-starfix-smc2-17563-20",
+          "name": "Болт М10х110 мм шестигр., цинк, кл.пр. 5.8, DIN 933 (20 шт в карт. уп.) STARFIX",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "bolt-m10h110-mm-shestigr-cink-kl-pr-5-8-din-933-5-kg-starfix-smv1-17563-5",
+          "name": "Болт М10х110 мм шестигр., цинк, кл.пр. 5.8, DIN 933 (5 кг) STARFIX",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "bolt-m10h120-mm-shestigr-cink-kl-pr-5-8-din-933-20-sht-v-kart-up-starfix-smc2-17573-20",
+          "name": "Болт М10х120 мм шестигр., цинк, кл.пр. 5.8, DIN 933 (20 шт в карт. уп.) STARFIX",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "otvertki",
+      "name": "Отвёртки",
+      "level": 1,
+      "count": 1967,
+      "path": [
+        "Ручной инструмент",
+        "Отвёртки"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 30,
+        "seoDescription": 30,
+        "images": 0
+      },
+      "totalMissingFields": 60,
+      "cardsWithAllFourTextFields": 0,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 0,
+      "families": [
+        {
+          "brand": "JONNESWAY",
+          "maskedName": "D#P# Отвертка стержневая крестовая FULL STAR, PH#х# мм",
+          "count": 9,
+          "sampleName": "D04P060 Отвертка стержневая крестовая FULL STAR, PH0х60 мм",
+          "slugs": [
+            "d04p060-otvertka-sterzhnevaya-krestovaya-full-star-ph0h60-mm",
+            "d04p138-otvertka-sterzhnevaya-krestovaya-full-star-ph1h38-mm",
+            "d04p180-otvertka-sterzhnevaya-krestovaya-full-star-ph1h80-mm",
+            "d04p2100-otvertka-sterzhnevaya-krestovaya-full-star-ph2h100-mm",
+            "d04p2150-otvertka-sterzhnevaya-krestovaya-full-star-ph2h150-mm",
+            "d04p238-otvertka-sterzhnevaya-krestovaya-full-star-ph2h38-mm",
+            "d04p275-otvertka-sterzhnevaya-krestovaya-full-star-ph2h75-mm",
+            "d04p3125-otvertka-sterzhnevaya-krestovaya-full-star-ph3h125-mm",
+            "d04p3150-otvertka-sterzhnevaya-krestovaya-full-star-ph3h150-mm"
+          ]
+        },
+        {
+          "brand": "Ombra",
+          "maskedName": "# Отвертка стержневая двусторонняя ROUND GRIP, РН#,SL#x# мм",
+          "count": 5,
+          "sampleName": "755110 Отвертка стержневая двусторонняя ROUND GRIP, РН1,SL5x100 мм",
+          "slugs": [
+            "755110-otvertka-sterzhnevaya-dvustoronnyaya-round-grip-rn1-sl5x100-mm",
+            "755115-otvertka-sterzhnevaya-dvustoronnyaya-round-grip-rn1-sl5x150-mm",
+            "756210-otvertka-sterzhnevaya-dvustoronnyaya-round-grip-rn2-sl6x100-mm",
+            "756215-otvertka-sterzhnevaya-dvustoronnyaya-round-grip-rn2-sl6x150-mm",
+            "756238-otvertka-sterzhnevaya-dvustoronnyaya-round-grip-rn2-sl6x38-mm"
+          ]
+        },
+        {
+          "brand": "JONNESWAY",
+          "maskedName": "D#P# Отвертка стержневая крестовая HERCULES, PH#х# мм",
+          "count": 5,
+          "sampleName": "D03P180 Отвертка стержневая крестовая HERCULES, PH1х80 мм",
+          "slugs": [
+            "d03p180-otvertka-sterzhnevaya-krestovaya-hercules-ph1h80-mm",
+            "d03p2100-otvertka-sterzhnevaya-krestovaya-hercules-ph2h100-mm",
+            "d03p238-otvertka-sterzhnevaya-krestovaya-hercules-ph2h38-mm",
+            "d03p3125-otvertka-sterzhnevaya-krestovaya-hercules-ph3h125-mm",
+            "d03p3150-otvertka-sterzhnevaya-krestovaya-hercules-ph3h150-mm"
+          ]
+        },
+        {
+          "brand": "Ombra",
+          "maskedName": "# Отвертка стержневая шлицевая BASIC, SL#х# мм",
+          "count": 3,
+          "sampleName": "555075 Отвертка стержневая шлицевая BASIC, SL5.5х75 мм",
+          "slugs": [
+            "555075-otvertka-sterzhnevaya-shlicevaya-basic-sl5-5h75-mm",
+            "555125-otvertka-sterzhnevaya-shlicevaya-basic-sl5-5h125-mm",
+            "565038-otvertka-sterzhnevaya-shlicevaya-basic-sl6-5h38-mm"
+          ]
+        },
+        {
+          "brand": "Ombra",
+          "maskedName": "# Отвертка стержневая шлицевая ROUND GRIP, SL#x# мм",
+          "count": 2,
+          "sampleName": "750310 Отвертка стержневая шлицевая ROUND GRIP, SL3x100 мм",
+          "slugs": [
+            "750310-otvertka-sterzhnevaya-shlicevaya-round-grip-sl3x100-mm",
+            "752820-otvertka-sterzhnevaya-shlicevaya-round-grip-sl8x200-mm"
+          ]
+        },
+        {
+          "brand": "Ombra",
+          "maskedName": "# Набор отверток стержневых ROUND GRIP, # предметов",
+          "count": 2,
+          "sampleName": "975006 Набор отверток стержневых ROUND GRIP, 6 предметов",
+          "slugs": [
+            "975006-nabor-otvertok-sterzhnevyh-round-grip-6-predmetov",
+            "975008-nabor-otvertok-sterzhnevyh-round-grip-8-predmetov"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "555075-otvertka-sterzhnevaya-shlicevaya-basic-sl5-5h75-mm",
+          "name": "555075 Отвертка стержневая шлицевая BASIC, SL5.5х75 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "555125-otvertka-sterzhnevaya-shlicevaya-basic-sl5-5h125-mm",
+          "name": "555125 Отвертка стержневая шлицевая BASIC, SL5.5х125 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "565038-otvertka-sterzhnevaya-shlicevaya-basic-sl6-5h38-mm",
+          "name": "565038 Отвертка стержневая шлицевая BASIC, SL6.5х38 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "750106-otvertka-sterzhnevaya-6-v-1-round-grip-1-4-5-16-dr-sl5-6-ph1-2",
+          "name": "750106 Отвертка стержневая 6 в 1 ROUND GRIP 1/4\",5/16\"DR, SL5,6, PH1,2",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "750310-otvertka-sterzhnevaya-shlicevaya-round-grip-sl3x100-mm",
+          "name": "750310 Отвертка стержневая шлицевая ROUND GRIP, SL3x100 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "verstaki-slesarnye",
+      "name": "Верстаки слесарные",
+      "level": 1,
+      "count": 1942,
+      "path": [
+        "Металлическая мебель",
+        "Верстаки слесарные"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 30,
+        "seoDescription": 30,
+        "images": 0
+      },
+      "totalMissingFields": 60,
+      "cardsWithAllFourTextFields": 0,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 0,
+      "families": [
+        {
+          "brand": "Ombra",
+          "maskedName": "OWB#-# Верстак с одной тумбой, тумба с # ящиками, #х#х# мм",
+          "count": 2,
+          "sampleName": "OWB1-50 Верстак с одной тумбой, тумба с 5 ящиками, 1390х686х820 мм",
+          "slugs": [
+            "owb1-50-verstak-s-odnoi-tumboi-tumba-s-5-yashchikami-1390h686h820-mm",
+            "owb1-60-verstak-s-odnoi-tumboi-tumba-s-6-yashchikami-1390h686h820-mm"
+          ]
+        },
+        {
+          "brand": "Ombra",
+          "maskedName": "OWB#-# Верстак с двумя тумбами, тумбы по # ящиков, #х#х# мм",
+          "count": 2,
+          "sampleName": "OWB2-55 Верстак с двумя тумбами, тумбы по 5 ящиков, 1900х686х820 мм",
+          "slugs": [
+            "owb2-55-verstak-s-dvumya-tumbami-tumby-po-5-yashchikov-1900h686h820-mm",
+            "owb2-66-verstak-s-dvumya-tumbami-tumby-po-6-yashchikov-1900h686h820-mm"
+          ]
+        },
+        {
+          "brand": "RUNTEC",
+          "maskedName": "RUNTEC RTI#Z-TI#-NI-P#-#(#) Верстак серии Industrial, # мм, оцинк, тумба с #-ю ящиками, экран #, синий (светло-серый) RAL # (#)",
+          "count": 2,
+          "sampleName": "RUNTEC RTI15Z-TI7-NI-P15-5005(7035) Верстак серии Industrial, 1500 мм, оцинк, тумба с 7-ю ящиками, экран 500, синий (светло-серый) RAL 5005 (7035)",
+          "slugs": [
+            "runtec-rti15z-ti7-ni-p15-5005-7035-verstak-serii-industrial-1500-mm-ocink-tumba-s-7-yu-yashchikami-ekran-500-sinii-svetlo-seryi-ral-5005-7035",
+            "runtec-rti17z-ti5-ni-p17-5005-7035-verstak-serii-industrial-1700-mm-ocink-tumba-s-5-yu-yashchikami-ekran-500-sinii-svetlo-seryi-ral-5005-7035"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "owb-0514-panel-perforirovannaya-s-krepezhom-dlya-verstaka-s-odnoi-tumboi-1390h480h40mm",
+          "name": "OWB-0514 Панель перфорированная с крепежом для верстака с одной тумбой, 1390х480х40мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "owb-0519-panel-perforirovannaya-s-krepezhom-dlya-verstaka-s-dvumya-tumbami-1900h480h40mm",
+          "name": "OWB-0519 Панель перфорированная с крепежом для верстака с двумя тумбами, 1900х480х40мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "owb1-10-verstak-s-odnoi-tumboi-tumba-s-1-dvercei-1390h686h820-mm",
+          "name": "OWB1-10 Верстак с одной тумбой, тумба с 1 дверцей,1390х686х820 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "owb1-50-verstak-s-odnoi-tumboi-tumba-s-5-yashchikami-1390h686h820-mm",
+          "name": "OWB1-50 Верстак с одной тумбой, тумба с 5 ящиками, 1390х686х820 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "owb1-60-verstak-s-odnoi-tumboi-tumba-s-6-yashchikami-1390h686h820-mm",
+          "name": "OWB1-60 Верстак с одной тумбой, тумба с 6 ящиками, 1390х686х820 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kombinirovannye-klyuchi",
+      "name": "Комбинированные ключи",
+      "level": 2,
+      "count": 1932,
+      "path": [
+        "Ручной инструмент",
+        "Ключи",
+        "Комбинированные ключи"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 30,
+        "seoDescription": 30,
+        "images": 0
+      },
+      "totalMissingFields": 60,
+      "cardsWithAllFourTextFields": 0,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 1,
+      "families": [
+        {
+          "brand": "Thorvik",
+          "maskedName": "CWI# Ключ гаечный комбинированный дюймовый, #/#\"",
+          "count": 12,
+          "sampleName": "CWI0012 Ключ гаечный комбинированный дюймовый, 1/2\"",
+          "slugs": [
+            "cwi0012-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-2",
+            "cwi0014-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-4",
+            "cwi0034-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-3-4",
+            "cwi0038-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-3-8",
+            "cwi0058-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-5-8",
+            "cwi0078-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-7-8",
+            "cwi0516-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-5-16",
+            "cwi0716-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-7-16",
+            "cwi0916-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-9-16",
+            "cwi1116-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-11-16",
+            "cwi1316-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-13-16",
+            "cwi1516-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-15-16"
+          ]
+        },
+        {
+          "brand": "GARWIN PRO",
+          "maskedName": "GARWIN PRO #-#/# Ключ комбинированный дюймовый #/#\"",
+          "count": 5,
+          "sampleName": "GARWIN PRO 600510-13/16 Ключ комбинированный дюймовый 13/16\"",
+          "slugs": [
+            "garwin-pro-600510-13-16-klyuch-kombinirovannyi-dyuimovyi-13-16",
+            "garwin-pro-600510-3-8-klyuch-kombinirovannyi-dyuimovyi-3-8",
+            "garwin-pro-600510-5-16-klyuch-kombinirovannyi-dyuimovyi-5-16",
+            "garwin-pro-600510-7-16-klyuch-kombinirovannyi-dyuimovyi-7-16",
+            "garwin-pro-600510-7-8-klyuch-kombinirovannyi-dyuimovyi-7-8"
+          ]
+        },
+        {
+          "brand": "GARWIN PRO",
+          "maskedName": "GARWIN PRO GR-EC# Ключ комбинированный # мм",
+          "count": 4,
+          "sampleName": "GARWIN PRO GR-EC055 Ключ комбинированный 5,5 мм",
+          "slugs": [
+            "garwin-pro-gr-ec055-klyuch-kombinirovannyi-5-5-mm",
+            "garwin-pro-gr-ec25-klyuch-kombinirovannyi-25-mm",
+            "garwin-pro-gr-ec26-klyuch-kombinirovannyi-26-mm",
+            "garwin-pro-gr-ec27-klyuch-kombinirovannyi-27-mm"
+          ]
+        },
+        {
+          "brand": "Thorvik",
+          "maskedName": "CWI# Ключ гаечный комбинированный дюймовый, #-#/#\"",
+          "count": 3,
+          "sampleName": "CWI0114 Ключ гаечный комбинированный дюймовый, 1-1/4\"",
+          "slugs": [
+            "cwi0114-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-1-4",
+            "cwi0116-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-1-16",
+            "cwi0118-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-1-8"
+          ]
+        },
+        {
+          "brand": "GARWIN PRO",
+          "maskedName": "GARWIN PRO #-#/# Ключ комбинированный дюймовый #-#/#\"",
+          "count": 2,
+          "sampleName": "GARWIN PRO 600510-1.1/16 Ключ комбинированный дюймовый 1-1/16\"",
+          "slugs": [
+            "garwin-pro-600510-1-1-16-klyuch-kombinirovannyi-dyuimovyi-1-1-16",
+            "garwin-pro-600510-1-1-4-klyuch-kombinirovannyi-dyuimovyi-1-1-4"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "5161-nabor-klyuchei-kombinirovannyh-16pr-6-24mm-v-keise-force",
+          "name": "5161 Набор ключей комбинированных 16пр. 6-24мм в кейсе \"FORCE\" ,",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "cwi0001-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1",
+          "name": "CWI0001 Ключ гаечный комбинированный дюймовый, 1\"",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "cwi0012-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-2",
+          "name": "CWI0012 Ключ гаечный комбинированный дюймовый, 1/2\"",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "cwi0014-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-1-4",
+          "name": "CWI0014 Ключ гаечный комбинированный дюймовый, 1/4\"",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "cwi0034-klyuch-gaechnyi-kombinirovannyi-dyuimovyi-3-4",
+          "name": "CWI0034 Ключ гаечный комбинированный дюймовый, 3/4\"",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "elektroustanovochnye-izdeliya-i-aksessuary",
+      "name": "Электроустановочные изделия и аксессуары",
+      "level": 1,
+      "count": 1892,
+      "path": [
+        "Электротехническая продукция",
+        "Электроустановочные изделия и аксессуары"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 30,
+        "seoDescription": 30,
+        "images": 0
+      },
+      "totalMissingFields": 60,
+      "cardsWithAllFourTextFields": 0,
+      "descriptionShortOver260": 19,
+      "descriptionShortEqualsFull": 30,
+      "families": [
+        {
+          "brand": "BYLECTRICA",
+          "maskedName": "Блок выкл. # клав. + розетка (открытая, б/з) бежевая, Вариант, BYLECTRICA",
+          "count": 2,
+          "sampleName": "Блок выкл. 1 клав. + розетка (открытая, б/з) бежевая, Вариант, BYLECTRICA",
+          "slugs": [
+            "blok-vykl-1-klav-rozetka-otkrytaya-b-z-bezhevaya-variant-bylectrica-v-rc-7111-bezhevyi",
+            "blok-vykl-2-klav-rozetka-otkrytaya-b-z-bezhevaya-variant-bylectrica-2v-rc-7121-bezhevyi"
+          ]
+        },
+        {
+          "brand": "BYLECTRICA",
+          "maskedName": "Блок выкл. # клав. + розетка (открытая, б/з, брызг. защ.) белая, Пралеска Аква, Bylectrica",
+          "count": 2,
+          "sampleName": "Блок выкл. 1 клав. + розетка (открытая, б/з, брызг. защ.) белая, Пралеска Аква, Bylectrica",
+          "slugs": [
+            "blok-vykl-1-klav-rozetka-otkrytaya-b-z-bryzg-zashch-belaya-praleska-akva-bylectrica-v-rc-653",
+            "blok-vykl-2-klav-rozetka-otkrytaya-b-z-bryzg-zashch-belaya-praleska-akva-bylectrica-2v-rc-655"
+          ]
+        },
+        {
+          "brand": "BYLECTRICA",
+          "maskedName": "Блок выкл. # клав. + розетка (открытая, б/з, брызг. защ.) серая, Пралеска Аква, Bylectrica",
+          "count": 2,
+          "sampleName": "Блок выкл. 1 клав. + розетка (открытая, б/з, брызг. защ.) серая, Пралеска Аква, Bylectrica",
+          "slugs": [
+            "blok-vykl-1-klav-rozetka-otkrytaya-b-z-bryzg-zashch-seraya-praleska-akva-bylectrica-v-rc-653-03",
+            "blok-vykl-2-klav-rozetka-otkrytaya-b-z-bryzg-zashch-seraya-praleska-akva-bylectrica-2v-rc-655-03"
+          ]
+        },
+        {
+          "brand": "BYLECTRICA",
+          "maskedName": "Блок выкл. # клав. + розетка (открытая, с/з) белая, Вариант, Bylectrica",
+          "count": 2,
+          "sampleName": "Блок выкл. 1 клав. + розетка (открытая, с/з) белая, Вариант, Bylectrica",
+          "slugs": [
+            "blok-vykl-1-klav-rozetka-otkrytaya-s-z-belaya-variant-bylectrica-v-rc-7112",
+            "blok-vykl-2-klav-rozetka-otkrytaya-s-z-belaya-variant-bylectrica-2v-rc-7122"
+          ]
+        },
+        {
+          "brand": "BYLECTRICA",
+          "maskedName": "Блок выкл. # клав. + розетка (открытая, с/з) со световой индикацией, белая, Пралеска, BYLECTRICA",
+          "count": 2,
+          "sampleName": "Блок выкл. 1 клав. + розетка (открытая, с/з) со световой индикацией, белая, Пралеска, BYLECTRICA",
+          "slugs": [
+            "blok-vykl-1-klav-rozetka-otkrytaya-s-z-so-svetovoi-indikaciei-belaya-praleska-bylectrica-v-rc-567",
+            "blok-vykl-1-klav-rozetka-otkrytaya-s-z-so-svetovoi-indikaciei-belaya-praleska-bylectrica-v-rc-563"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "blok-vykl-1-klav-rozetka-otkrytaya-b-z-bezhevaya-variant-bylectrica-v-rc-7111-bezhevyi",
+          "name": "Блок выкл. 1 клав. + розетка (открытая, б/з) бежевая, Вариант, BYLECTRICA",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "blok-vykl-1-klav-rozetka-otkrytaya-b-z-belaya-variant-bylectrica-v-rc-7111",
+          "name": "Блок выкл. 1 клав. + розетка (открытая, б/з) белая, Вариант, Bylectrica",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "blok-vykl-1-klav-rozetka-otkrytaya-b-z-belaya-praleska-bylectrica-v-rc-521",
+          "name": "Блок выкл. 1 клав. + розетка (открытая, б/з) белая, Пралеска, BYLECTRICA",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "blok-vykl-1-klav-rozetka-otkrytaya-b-z-chernyi-matovyi-praleska-bylectrica-v-rc-521-chern-matov",
+          "name": "Блок выкл. 1 клав. + розетка (открытая, б/з) черный матовый, Пралеска, BYLECTRICA",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "blok-vykl-1-klav-rozetka-otkrytaya-b-z-bryzg-zashch-belaya-praleska-akva-bylectrica-v-rc-653",
+          "name": "Блок выкл. 1 клав. + розетка (открытая, б/з, брызг. защ.) белая, Пралеска Аква, Bylectrica",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rezbonareznoi-instrument",
+      "name": "Резьбонарезной инструмент",
+      "level": 1,
+      "count": 1842,
+      "path": [
+        "Ручной инструмент",
+        "Резьбонарезной инструмент"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 30,
+        "seoDescription": 30,
+        "images": 0
+      },
+      "totalMissingFields": 60,
+      "cardsWithAllFourTextFields": 0,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 2,
+      "families": [
+        {
+          "brand": "GARWIN INDUSTRIAL",
+          "maskedName": "GARWIN INDUSTRIAL #-M#*# Метчик машинный М#х# HSS-E, DIN #, #H, форма В, тип N",
+          "count": 8,
+          "sampleName": "GARWIN INDUSTRIAL 122405-M10*0,75 Метчик машинный М10х0,75 HSS-E, DIN 374, 6H, форма В, тип N",
+          "slugs": [
+            "garwin-industrial-122405-m10-0-75-metchik-mashinnyi-m10h0-75-hss-e-din-374-6h-forma-v-tip-n",
+            "garwin-industrial-122405-m10-1-25-metchik-mashinnyi-m10h1-25-hss-e-din-374-6h-forma-v-tip-n",
+            "garwin-industrial-122405-m12-1-metchik-mashinnyi-m12h1-hss-e-din-374-6h-forma-v-tip-n",
+            "garwin-industrial-122405-m12-1-25-metchik-mashinnyi-m12h1-25-hss-e-din-374-6h-forma-v-tip-n",
+            "garwin-industrial-122405-m20-1-5-metchik-mashinnyi-m20h1-5-hss-e-din-374-6h-forma-v-tip-n",
+            "garwin-industrial-122405-m6-0-5-metchik-mashinnyi-m6h0-5-hss-e-din-374-6h-forma-v-tip-n",
+            "garwin-industrial-122405-m6-0-75-metchik-mashinnyi-m6h0-75-hss-e-din-374-6h-forma-v-tip-n",
+            "garwin-industrial-122405-m8-0-75-metchik-mashinnyi-m8h0-75-hss-e-din-374-6h-forma-v-tip-n"
+          ]
+        },
+        {
+          "brand": "GARWIN INDUSTRIAL",
+          "maskedName": "GARWIN INDUSTRIAL #-M# Метчик машинный М#x# HSS-E, DIN #, #H, форма B, тип N",
+          "count": 5,
+          "sampleName": "GARWIN INDUSTRIAL 122050-M10 Метчик машинный М10x1,5 HSS-E, DIN 371, 6H, форма B, тип N",
+          "slugs": [
+            "garwin-industrial-122050-m10-metchik-mashinnyi-m10x1-5-hss-e-din-371-6h-forma-b-tip-n",
+            "garwin-industrial-122050-m12-metchik-mashinnyi-m12x1-75-hss-e-din-376-6h-forma-b-tip-n",
+            "garwin-industrial-122050-m14-metchik-mashinnyi-m14x2-hss-e-din-376-6h-forma-b-tip-n",
+            "garwin-industrial-122050-m6-metchik-mashinnyi-m6x1-hss-e-din-371-6h-forma-b-tip-n",
+            "garwin-industrial-122050-m8-metchik-mashinnyi-m8x1-25-hss-e-din-371-6h-forma-b-tip-n"
+          ]
+        },
+        {
+          "brand": "GARWIN INDUSTRIAL",
+          "maskedName": "GARWIN INDUSTRIAL #-M#*# Метчик машинный M#х# для глухих отверстий, HSS-E, DIN #, #H, форма С, тип N",
+          "count": 4,
+          "sampleName": "GARWIN INDUSTRIAL 123405-M10*1 Метчик машинный M10х1 для глухих отверстий, HSS-E, DIN 374, 6H, форма С, тип N",
+          "slugs": [
+            "garwin-industrial-123405-m10-1-metchik-mashinnyi-m10h1-dlya-gluhih-otverstii-hss-e-din-374-6h-forma-s-tip-n",
+            "garwin-industrial-123405-m12-1-metchik-mashinnyi-m12h1-dlya-gluhih-otverstii-hss-e-din-374-6h-forma-s-tip-n",
+            "garwin-industrial-123405-m12-1-25-metchik-mashinnyi-m12h1-25-dlya-gluhih-otverstii-hss-e-din-374-6h-forma-s-tip-n",
+            "garwin-industrial-123405-m6-0-5-metchik-mashinnyi-m6h0-5-dlya-gluhih-otverstii-hss-e-din-374-6h-forma-s-tip-n"
+          ]
+        },
+        {
+          "brand": "GARWIN INDUSTRIAL",
+          "maskedName": "GARWIN INDUSTRIAL #-M# Метчик машинный М#x# для глухих отверстий, HSS-E, DIN #, #H, форма C, тип N",
+          "count": 3,
+          "sampleName": "GARWIN INDUSTRIAL 123045-M14 Метчик машинный М14x2 для глухих отверстий, HSS-E, DIN 376, 6H, форма C, тип N",
+          "slugs": [
+            "garwin-industrial-123045-m14-metchik-mashinnyi-m14x2-dlya-gluhih-otverstii-hss-e-din-376-6h-forma-c-tip-n",
+            "garwin-industrial-123045-m6-metchik-mashinnyi-m6x1-dlya-gluhih-otverstii-hss-e-din-371-6h-forma-c-tip-n",
+            "garwin-industrial-123045-m8-metchik-mashinnyi-m8x1-25-dlya-gluhih-otverstii-hss-e-din-371-6h-forma-c-tip-n"
+          ]
+        },
+        {
+          "brand": "Thorvik",
+          "maskedName": "BES# Головка торцевая спиральная для поврежденного крепежа #/#\"DR, # мм",
+          "count": 2,
+          "sampleName": "BES1217 Головка торцевая спиральная для поврежденного крепежа 1/2\"DR, 17 мм",
+          "slugs": [
+            "bes1217-golovka-torcevaya-spiralnaya-dlya-povrezhdennogo-krepezha-1-2-dr-17-mm",
+            "bes1221-golovka-torcevaya-spiralnaya-dlya-povrezhdennogo-krepezha-1-2-dr-21-mm"
+          ]
+        },
+        {
+          "brand": "GARWIN INDUSTRIAL",
+          "maskedName": "GARWIN INDUSTRIAL #-M# Метчик машинный М#x# HSS-E, DIN #, #H, форма B, TIN, тип N",
+          "count": 2,
+          "sampleName": "GARWIN INDUSTRIAL 122060-M10 Метчик машинный М10x1,5 HSS-E, DIN 371, 6H, форма B, TIN, тип N",
+          "slugs": [
+            "garwin-industrial-122060-m10-metchik-mashinnyi-m10x1-5-hss-e-din-371-6h-forma-b-tin-tip-n",
+            "garwin-industrial-122060-m14-metchik-mashinnyi-m14x2-hss-e-din-376-6h-forma-b-tin-tip-n"
+          ]
+        },
+        {
+          "brand": "GARWIN INDUSTRIAL",
+          "maskedName": "GARWIN INDUSTRIAL #-#/#-# Метчик машинный G#/# # HSS-E, DIN #, форма В, тип N",
+          "count": 2,
+          "sampleName": "GARWIN INDUSTRIAL 122505-1/4-19 Метчик машинный G1/4 19 HSS-E, DIN 5156, форма В, тип N",
+          "slugs": [
+            "garwin-industrial-122505-1-4-19-metchik-mashinnyi-g1-4-19-hss-e-din-5156-forma-v-tip-n",
+            "garwin-industrial-122505-3-8-19-metchik-mashinnyi-g3-8-19-hss-e-din-5156-forma-v-tip-n"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "ase619-shpilkovert-ekscentrikovyi-1-2-dr-s-diapazonom-6-19-mm",
+          "name": "ASE619 Шпильковерт эксцентриковый 1/2''DR с диапазоном 6-19 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "bes1217-golovka-torcevaya-spiralnaya-dlya-povrezhdennogo-krepezha-1-2-dr-17-mm",
+          "name": "BES1217 Головка торцевая спиральная для поврежденного крепежа 1/2\"DR, 17 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "bes1221-golovka-torcevaya-spiralnaya-dlya-povrezhdennogo-krepezha-1-2-dr-21-mm",
+          "name": "BES1221 Головка торцевая спиральная для поврежденного крепежа 1/2\"DR, 21 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "cvjrtk-nabor-dlya-vosstanovleniya-rezby-osi-shrusa-8-predmetov",
+          "name": "CVJRTK Набор для восстановления резьбы оси ШРУСа, 8 предметов",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "garwin-industrial-00-00004497-plashka-m130h6",
+          "name": "GARWIN INDUSTRIAL 00-00004497 Плашка М130х6",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sharnirno-gubcevyi-instrument",
+      "name": "Шарнирно-губцевый инструмент",
+      "level": 1,
+      "count": 1754,
+      "path": [
+        "Ручной инструмент",
+        "Шарнирно-губцевый инструмент"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 29,
+        "seoDescription": 29,
+        "images": 0
+      },
+      "totalMissingFields": 58,
+      "cardsWithAllFourTextFields": 1,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 0,
+      "families": [
+        {
+          "brand": "GARWIN INDUSTRIAL",
+          "maskedName": "GARWIN INDUSTRIAL #-# Болторез # мм",
+          "count": 6,
+          "sampleName": "GARWIN INDUSTRIAL 706520-1050 Болторез 1050 мм",
+          "slugs": [
+            "garwin-industrial-706520-1050-boltorez-1050-mm",
+            "garwin-industrial-706520-350-boltorez-350-mm",
+            "garwin-industrial-706520-450-boltorez-450-mm",
+            "garwin-industrial-706520-600-boltorez-600-mm",
+            "garwin-industrial-706520-750-boltorez-750-mm",
+            "garwin-industrial-706520-900-boltorez-900-mm"
+          ]
+        },
+        {
+          "brand": "GARWIN INDUSTRIAL",
+          "maskedName": "GARWIN INDUSTRIAL #-#-blade Лезвие для болтореза (комплект) # мм",
+          "count": 6,
+          "sampleName": "GARWIN INDUSTRIAL 706520-1050-blade Лезвие для болтореза (комплект) 1050 мм",
+          "slugs": [
+            "garwin-industrial-706520-1050-blade-lezvie-dlya-boltoreza-komplekt-1050-mm",
+            "garwin-industrial-706520-350-blade-lezvie-dlya-boltoreza-komplekt-350-mm",
+            "garwin-industrial-706520-450-blade-lezvie-dlya-boltoreza-komplekt-450-mm",
+            "garwin-industrial-706520-600-blade-lezvie-dlya-boltoreza-komplekt-600-mm",
+            "garwin-industrial-706520-750-blade-lezvie-dlya-boltoreza-komplekt-750-mm",
+            "garwin-industrial-706520-900-blade-lezvie-dlya-boltoreza-komplekt-900-mm"
+          ]
+        },
+        {
+          "brand": "GARWIN PRO",
+          "maskedName": "GARWIN PRO #-# Бокорезы # мм",
+          "count": 4,
+          "sampleName": "GARWIN PRO 702043-140 Бокорезы 140 мм",
+          "slugs": [
+            "garwin-pro-702043-140-bokorezy-140-mm",
+            "garwin-pro-702043-160-bokorezy-160-mm",
+            "garwin-pro-702043-180-bokorezy-180-mm",
+            "garwin-pro-702045-180-bokorezy-180-mm"
+          ]
+        },
+        {
+          "brand": "GARWIN PRO",
+          "maskedName": "GARWIN PRO GP-WPX# Клещи переставные усиленные # мм",
+          "count": 3,
+          "sampleName": "GARWIN PRO GP-WPX07 Клещи переставные усиленные 175 мм",
+          "slugs": [
+            "garwin-pro-gp-wpx07-kleshchi-perestavnye-usilennye-175-mm",
+            "garwin-pro-gp-wpx10-kleshchi-perestavnye-usilennye-250-mm",
+            "garwin-pro-gp-wpx12-kleshchi-perestavnye-usilennye-300-mm"
+          ]
+        },
+        {
+          "brand": "GARWIN PRO",
+          "maskedName": "GARWIN PRO #-# Длинногубцы # мм",
+          "count": 2,
+          "sampleName": "GARWIN PRO 703525-160 Длинногубцы 160 мм",
+          "slugs": [
+            "garwin-pro-703525-160-dlinnogubcy-160-mm",
+            "garwin-pro-703525-200-dlinnogubcy-200-mm"
+          ]
+        },
+        {
+          "brand": "GARWIN PRO",
+          "maskedName": "GARWIN PRO #-# Длинногубцы загнутые # мм",
+          "count": 2,
+          "sampleName": "GARWIN PRO 703535-160 Длинногубцы загнутые 160 мм",
+          "slugs": [
+            "garwin-pro-703535-160-dlinnogubcy-zagnutye-160-mm",
+            "garwin-pro-703535-200-dlinnogubcy-zagnutye-200-mm"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "480007-nozhnicy-universalnye-175-mm",
+          "name": "480007 Ножницы универсальные, 175 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "48010l-nozhnicy-po-metallu-levogo-reza-250-mm",
+          "name": "48010L Ножницы по металлу левого реза, 250 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "48010r-nozhnicy-po-metallu-pravogo-reza-250-mm",
+          "name": "48010R Ножницы по металлу правого реза, 250 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "48010s-nozhnicy-po-metallu-pryamogo-reza-250-mm",
+          "name": "48010S Ножницы по металлу прямого реза, 250 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "ar030058-kleshchi-obzhimnye-so-vstavkami-v-nabore-7-predmetov",
+          "name": "AR030058 Клещи обжимные со вставками в наборе, 7 предметов",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "santehnika-inzhenernaya",
+      "name": "Сантехника инженерная",
+      "level": 1,
+      "count": 1628,
+      "path": [
+        "Сантехника",
+        "Сантехника инженерная"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 29,
+        "seoDescription": 29,
+        "images": 0
+      },
+      "totalMissingFields": 58,
+      "cardsWithAllFourTextFields": 1,
+      "descriptionShortOver260": 3,
+      "descriptionShortEqualsFull": 29,
+      "families": [
+        {
+          "brand": "РосТурПласт",
+          "maskedName": "Американка ПП вн. #х#/#\", сер. РТП",
+          "count": 5,
+          "sampleName": "Американка ПП вн. 20х1/2\", сер. РТП",
+          "slugs": [
+            "amerikanka-pp-vn-20h1-2-ser-rtp-15515",
+            "amerikanka-pp-vn-20h3-4-ser-rtp-15516",
+            "amerikanka-pp-vn-25h1-2-ser-rtp-15800",
+            "amerikanka-pp-vn-25h3-4-ser-rtp-15517",
+            "amerikanka-pp-vn-32h3-4-ser-rtp-15802"
+          ]
+        },
+        {
+          "brand": "BAREON",
+          "maskedName": "Американка ПП вн. #х#/#\", бел. BAREON",
+          "count": 4,
+          "sampleName": "Американка ПП вн. 20х1/2\", бел. BAREON",
+          "slugs": [
+            "amerikanka-pp-vn-20h1-2-bel-bareon-47382",
+            "amerikanka-pp-vn-20h3-4-bel-bareon-47380",
+            "amerikanka-pp-vn-25h3-4-bel-bareon-47379",
+            "amerikanka-pp-vn-32h3-4-bel-bareon-47381"
+          ]
+        },
+        {
+          "brand": "РосТурПласт",
+          "maskedName": "Американка ПП вн. #х#/#\", бел. РТП",
+          "count": 4,
+          "sampleName": "Американка ПП вн. 20х1/2\", бел. РТП",
+          "slugs": [
+            "amerikanka-pp-vn-20h1-2-bel-rtp-10615",
+            "amerikanka-pp-vn-25h1-2-bel-rtp-10618",
+            "amerikanka-pp-vn-25h3-4-bel-rtp-10619",
+            "amerikanka-pp-vn-32h3-4-bel-rtp-10620"
+          ]
+        },
+        {
+          "brand": "BAREON",
+          "maskedName": "Американка ПП вн. #х#\", бел. BAREON",
+          "count": 3,
+          "sampleName": "Американка ПП вн. 20х1\", бел. BAREON",
+          "slugs": [
+            "amerikanka-pp-vn-20h1-bel-bareon-47374",
+            "amerikanka-pp-vn-25h1-bel-bareon-47378",
+            "amerikanka-pp-vn-32h1-bel-bareon-47371"
+          ]
+        },
+        {
+          "brand": "РосТурПласт",
+          "maskedName": "Американка ПП вн. #х#\", бел. РТП",
+          "count": 3,
+          "sampleName": "Американка ПП вн. 20х1\", бел. РТП",
+          "slugs": [
+            "amerikanka-pp-vn-20h1-bel-rtp-10614",
+            "amerikanka-pp-vn-25h1-bel-rtp-10617",
+            "amerikanka-pp-vn-32h1-bel-rtp-10622"
+          ]
+        },
+        {
+          "brand": "AV Engineering",
+          "maskedName": "Американка #/#\" вн.-нар., AV Engineering (инд.упак.)",
+          "count": 2,
+          "sampleName": "Американка 1/2\" вн.-нар., AV Engineering (инд.упак.)",
+          "slugs": [
+            "amerikanka-1-2-vn-nar-av-engineering-ind-upak-ave308001l",
+            "amerikanka-3-4-vn-nar-av-engineering-ind-upak-ave308002l"
+          ]
+        },
+        {
+          "brand": "РосТурПласт",
+          "maskedName": "Американка ПП # мм вн.-вн., бел. РТП",
+          "count": 2,
+          "sampleName": "Американка ПП 20 мм вн.-вн., бел. РТП",
+          "slugs": [
+            "amerikanka-pp-20-mm-vn-vn-bel-rtp-14455",
+            "amerikanka-pp-25-mm-vn-vn-bel-rtp-14456"
+          ]
+        },
+        {
+          "brand": "РосТурПласт",
+          "maskedName": "Американка ПП вн. #х#\", сер. РТП",
+          "count": 2,
+          "sampleName": "Американка ПП вн. 25х1\", сер. РТП",
+          "slugs": [
+            "amerikanka-pp-vn-25h1-ser-rtp-15801",
+            "amerikanka-pp-vn-32h1-ser-rtp-15518"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "amerikanka-1-vn-nar-av-engineering-ind-upak-ave308003l",
+          "name": "Американка 1\" вн.-нар., AV Engineering (инд.упак.)",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "amerikanka-1-2-vn-nar-av-engineering-ind-upak-ave308001l",
+          "name": "Американка 1/2\" вн.-нар., AV Engineering (инд.упак.)",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "amerikanka-3-4-vn-nar-av-engineering-ind-upak-ave308002l",
+          "name": "Американка 3/4\" вн.-нар., AV Engineering (инд.упак.)",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "amerikanka-pp-usil-nar-20h1-2-bel-rtp-33594",
+          "name": "Американка ПП (усил.) нар. 20х1/2\", бел. РТП",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "amerikanka-pp-20-mm-vn-vn-bel-rtp-14455",
+          "name": "Американка ПП 20 мм вн.-вн., бел. РТП",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rozetki-i-vyklyuchateli-skrytoi-ustanovki",
+      "name": "Розетки и выключатели скрытой установки",
+      "level": 2,
+      "count": 1531,
+      "path": [
+        "Электротехническая продукция",
+        "Электроустановочные изделия и аксессуары",
+        "Розетки и выключатели скрытой установки"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 0,
+        "descriptionFull": 0,
+        "seoTitle": 30,
+        "seoDescription": 30,
+        "images": 0
+      },
+      "totalMissingFields": 60,
+      "cardsWithAllFourTextFields": 0,
+      "descriptionShortOver260": 14,
+      "descriptionShortEqualsFull": 30,
+      "families": [
+        {
+          "brand": "BYLECTRICA",
+          "maskedName": "Выключатель # клав. (скрытый, #А) белый, Astrum, BYLECTRICA",
+          "count": 2,
+          "sampleName": "Выключатель 1 клав. (скрытый, 10А) белый, Astrum, BYLECTRICA",
+          "slugs": [
+            "vyklyuchatel-1-klav-ckrytyi-10a-belyi-astrum-bylectrica-s1-10-2531",
+            "vyklyuchatel-1-klav-ckrytyi-10a-belyi-astrum-bylectrica-s1-10-3501"
+          ]
+        },
+        {
+          "brand": "BYLECTRICA",
+          "maskedName": "Выключатель # клав. (скрытый, #А) белый, Стиль, Bylectrica",
+          "count": 2,
+          "sampleName": "Выключатель 1 клав. (скрытый, 10А) белый, Стиль, Bylectrica",
+          "slugs": [
+            "vyklyuchatel-1-klav-ckrytyi-10a-belyi-stil-bylectrica-s1-10-525",
+            "vyklyuchatel-1-klav-ckrytyi-10a-belyi-stil-bylectrica-s1-10-801"
+          ]
+        },
+        {
+          "brand": "BYLECTRICA",
+          "maskedName": "Выключатель # клав. (скрытый, #А) белый, Уют, Bylectrica",
+          "count": 2,
+          "sampleName": "Выключатель 1 клав. (скрытый, 10А) белый, Уют, Bylectrica",
+          "slugs": [
+            "vyklyuchatel-1-klav-ckrytyi-10a-belyi-uyut-bylectrica-s1-10-860",
+            "vyklyuchatel-1-klav-ckrytyi-10a-belyi-uyut-bylectrica-s1-10-550"
+          ]
+        },
+        {
+          "brand": "BYLECTRICA",
+          "maskedName": "Выключатель # клав. (скрытый, #А) графит, Стиль, Bylectrica",
+          "count": 2,
+          "sampleName": "Выключатель 1 клав. (скрытый, 10А) графит, Стиль, Bylectrica",
+          "slugs": [
+            "vyklyuchatel-1-klav-ckrytyi-10a-grafit-stil-bylectrica-s1-10-525gr",
+            "vyklyuchatel-1-klav-ckrytyi-10a-grafit-stil-bylectrica-s1-10-801gr"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "blok-vykl-1-klav-rozetka-skrytaya-b-z-belaya-garmoniya-bylectrica-v-rc-539",
+          "name": "Блок выкл. 1 клав. + розетка (скрытая, б/з) белая, Гармония, Bylectrica",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "blok-vykl-2-klav-rozetka-skrytaya-b-z-belaya-uyut-bylectrica-2v-rc-727",
+          "name": "Блок выкл. 2 клав. + розетка (скрытая, б/з) белая, Уют, Bylectrica",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "blok-vykl-2-klav-rozetka-skrytaya-s-z-so-shtorkami-belaya-garmoniya-bylectrica-2v-rc-555",
+          "name": "Блок выкл. 2 клав. + розетка (скрытая, с/з, со шторками) белая, Гармония, Bylectrica",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "blok-vykl-3-klav-rozetka-skrytaya-b-z-belaya-garmoniya-bylectrica-3v-rc-537-z",
+          "name": "Блок выкл. 3 клав. + розетка (скрытая, б/з) белая, Гармония, BYLECTRICA",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "blok-vykl-3-klav-rozetka-skrytaya-s-z-belyi-master-bylectrica-3v-rc-7032",
+          "name": "Блок выкл. 3 клав. + розетка (скрытая, с/з) белый, Мастер, BYLECTRICA",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ruchnoi-instrument-universalnyi",
+      "name": "Универсальный",
+      "level": 1,
+      "count": 1426,
+      "path": [
+        "Ручной инструмент",
+        "Универсальный"
+      ],
+      "cardsRead": 30,
+      "missing": {
+        "descriptionShort": 1,
+        "descriptionFull": 0,
+        "seoTitle": 27,
+        "seoDescription": 27,
+        "images": 0
+      },
+      "totalMissingFields": 55,
+      "cardsWithAllFourTextFields": 3,
+      "descriptionShortOver260": 0,
+      "descriptionShortEqualsFull": 17,
+      "families": [
+        {
+          "brand": "Licota",
+          "maskedName": "Licota AHM-# Молоток с ручкой из дерева гикори # г",
+          "count": 6,
+          "sampleName": "Licota AHM-00200 Молоток с ручкой из дерева гикори 200 г",
+          "slugs": [
+            "licota-ahm-00200-molotok-s-ruchkoi-iz-dereva-gikori-200-g",
+            "licota-ahm-00300-molotok-s-ruchkoi-iz-dereva-gikori-300-g",
+            "licota-ahm-00400-molotok-s-ruchkoi-iz-dereva-gikori-400-g",
+            "licota-ahm-00500-molotok-s-ruchkoi-iz-dereva-gikori-500-g",
+            "licota-ahm-00800-molotok-s-ruchkoi-iz-dereva-gikori-800-g",
+            "licota-ahm-01000-molotok-s-ruchkoi-iz-dereva-gikori-1000-g"
+          ]
+        },
+        {
+          "brand": "GARWIN PRO",
+          "maskedName": "GARWIN PRO GHT-HW#C Молоток медный с деревянной рукояткой, # г",
+          "count": 5,
+          "sampleName": "GARWIN PRO GHT-HW0250C Молоток медный с деревянной рукояткой, 250 г",
+          "slugs": [
+            "garwin-pro-ght-hw0250c-molotok-mednyi-s-derevyannoi-rukoyatkoi-250-g",
+            "garwin-pro-ght-hw0800c-molotok-mednyi-s-derevyannoi-rukoyatkoi-800-g",
+            "garwin-pro-ght-hw1500c-molotok-mednyi-s-derevyannoi-rukoyatkoi-1500-g",
+            "garwin-pro-ght-hw2000c-molotok-mednyi-s-derevyannoi-rukoyatkoi-2000-g",
+            "garwin-pro-ght-hw2500c-molotok-mednyi-s-derevyannoi-rukoyatkoi-2500-g"
+          ]
+        },
+        {
+          "brand": "GARWIN INDUSTRIAL",
+          "maskedName": "GARWIN INDUSTRIAL #-# Молоток Garwin MONOLITH, обрезиненная рукоятка, # г",
+          "count": 4,
+          "sampleName": "GARWIN INDUSTRIAL 711200-1000 Молоток Garwin MONOLITH, обрезиненная рукоятка, 1000 г",
+          "slugs": [
+            "garwin-industrial-711200-1000-molotok-garwin-monolith-obrezinennaya-rukoyatka-1000-g",
+            "garwin-industrial-711200-300-molotok-garwin-monolith-obrezinennaya-rukoyatka-300-g",
+            "garwin-industrial-711200-500-molotok-garwin-monolith-obrezinennaya-rukoyatka-500-g",
+            "garwin-industrial-711200-800-molotok-garwin-monolith-obrezinennaya-rukoyatka-800-g"
+          ]
+        },
+        {
+          "brand": "Licota",
+          "maskedName": "Licota AHM-# Кувалда с ручкой из дерева гикори, # г",
+          "count": 4,
+          "sampleName": "Licota AHM-19100 Кувалда с ручкой из дерева гикори, 1000 г",
+          "slugs": [
+            "licota-ahm-19100-kuvalda-s-ruchkoi-iz-dereva-gikori-1000-g",
+            "licota-ahm-19125-kuvalda-s-ruchkoi-iz-dereva-gikori-1250-g",
+            "licota-ahm-19150-kuvalda-s-ruchkoi-iz-dereva-gikori-1500-g",
+            "licota-ahm-19200-kuvalda-s-ruchkoi-iz-dereva-gikori-2000-g"
+          ]
+        },
+        {
+          "brand": "GARWIN INDUSTRIAL",
+          "maskedName": "GARWIN INDUSTRIAL #-# Кувалда Garwin MONOLITH, обрезиненная рукоятка, # кг",
+          "count": 2,
+          "sampleName": "GARWIN INDUSTRIAL 712200-3000 Кувалда Garwin MONOLITH, обрезиненная рукоятка, 3 кг",
+          "slugs": [
+            "garwin-industrial-712200-3000-kuvalda-garwin-monolith-obrezinennaya-rukoyatka-3-kg",
+            "garwin-industrial-712200-5000-kuvalda-garwin-monolith-obrezinennaya-rukoyatka-5-kg"
+          ]
+        }
+      ],
+      "worstCards": [
+        {
+          "slug": "led-teleskopicheskii-fonar-s-magnitom-3-svetodioda-zerkalo",
+          "name": "LED Телескопический фонарь с магнитом (3 светодиода+зеркало)",
+          "missingFields": [
+            "descriptionShort",
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "ai050211-a-lopatka-montazhnaya-izognutaya-s-dvuhkomponentnoi-rukoyatkoi-6h125-mm",
+          "name": "AI050211-A Лопатка монтажная изогнутая с двухкомпонентной рукояткой, 6х125 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "ai050211-c-lopatka-montazhnaya-izognutaya-s-dvuhkomponentnoi-rukoyatkoi-11h300-mm",
+          "name": "AI050211-C Лопатка монтажная изогнутая с двухкомпонентной рукояткой, 11х300 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "ai050211-e-lopatka-montazhnaya-izognutaya-s-dvuhkomponentnoi-rukoyatkoi-11h450-mm",
+          "name": "AI050211-E Лопатка монтажная изогнутая с двухкомпонентной рукояткой, 11х450 мм",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        },
+        {
+          "slug": "garwin-industrial-711200-1000-molotok-garwin-monolith-obrezinennaya-rukoyatka-1000-g",
+          "name": "GARWIN INDUSTRIAL 711200-1000 Молоток Garwin MONOLITH, обрезиненная рукоятка, 1000 г",
+          "missingFields": [
+            "seoTitle",
+            "seoDescription"
+          ]
+        }
+      ]
+    }
+  ]
+}

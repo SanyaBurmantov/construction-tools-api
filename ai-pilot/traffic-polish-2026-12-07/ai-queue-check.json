@@ -1,0 +1,134 @@
+{
+ "checkedAt": "2026-12-07",
+ "why": "задача в очереди ИИ игнорирует lockedFields — проверяем, не перепишет ли она нашу правку",
+ "queuedTasks": 75,
+ "queuedStatus": "QUEUED, создано 2026-11-13, processed 0",
+ "queuedProducts": 4718,
+ "thisRunInQueue": [],
+ "earlierRunsInQueue": {
+  "05.12": [
+   {
+    "id": "75649dfa-aba8-4ebc-ac40-ffce309bbbaa",
+    "name": "Гайковерт NBTW-80L аккумуляторный NORGAU 057003180 (1.1/2\", 2000-8000 Nm)"
+   },
+   {
+    "id": "9a1742b0-ae35-4dc1-9527-3cf0e40424d0",
+    "name": "Компрессор HDC HD-A051 ременной"
+   }
+  ],
+  "06.12": [
+   {
+    "id": "f0c623fc-c757-418c-ab19-44115dd7cd40",
+    "name": "10х100х160 мм бур (сверло) SDS-plus 5X BOSCH"
+   },
+   {
+    "id": "198a80df-7fb0-4cec-b2b6-52c367c822e2",
+    "name": "10х100х160 мм бур (сверло) SDS-plus QUADRO-X ВОЛАТ"
+   },
+   {
+    "id": "6c8b5611-fc8e-4a78-8436-e9cd1d2d47b3",
+    "name": "10х150х210 мм бур (сверло) SDS-plus 1 BOSCH"
+   },
+   {
+    "id": "312a18a2-122a-4a11-90cd-701112ce36b7",
+    "name": "10х150х210 мм бур (сверло) SDS-plus 5X BOSCH"
+   },
+   {
+    "id": "c5eab98d-7991-4a7e-93aa-540f5058e282",
+    "name": "10х150х210 мм бур (сверло) SDS-plus S4 ВОЛАТ"
+   },
+   {
+    "id": "64054a34-1218-4135-a4cf-ed094e634203",
+    "name": "1/2''головка свечная с карданом 20.6мм"
+   },
+   {
+    "id": "f02f93cb-b201-444b-b24a-959231ec102d",
+    "name": "10х950х1000 мм бур (сверло) SDS-plus EXPERT STARTUL"
+   },
+   {
+    "id": "c38b6636-38f4-49ce-a935-9ac781140451",
+    "name": "11х200х260 мм бур (сверло) SDS-plus QUADRO-X GEPARD"
+   },
+   {
+    "id": "3231d79e-80d0-4129-9455-65b36580be53",
+    "name": "12х150х210 мм бур (сверло) SDS-plus 1 BOSCH"
+   },
+   {
+    "id": "51cc1fef-2f27-4bfc-9267-56f4d65b5f72",
+    "name": "12х150х210 мм бур (сверло) SDS-plus 5Х BOSCH"
+   },
+   {
+    "id": "70980a48-ff48-4ac6-9c6d-67cd1b6295c0",
+    "name": "12х150х210 мм бур (сверло) SDS-plus QUADRO-X GEPARD"
+   },
+   {
+    "id": "f6a6e27c-c59b-46f4-a5ab-313bca0d4641",
+    "name": "12х150х210 мм бур (сверло) SDS-plus S4 ВОЛАТ"
+   },
+   {
+    "id": "cfb32199-2e85-45b1-928b-d9d1939493a9",
+    "name": "12х200х260 мм бур (сверло) SDS-plus 5X BOSCH"
+   },
+   {
+    "id": "45339bae-10b3-427e-a010-f67a3db63d6b",
+    "name": "12х250х310 мм бур (сверло) SDS-plus 5X BOSCH"
+   },
+   {
+    "id": "66dc7b70-1dde-42d6-9bef-1fe3ef5f140e",
+    "name": "12х250х310 мм бур (сверло) SDS-plus QUADRO-X GEPARD"
+   },
+   {
+    "id": "08d4be0a-a90b-4e99-8680-c7439586dd68",
+    "name": "12х260х310 мм бур (сверло) SDS-plus GEPARD"
+   },
+   {
+    "id": "402d0840-a5c9-42cc-a81a-138ccc373a52",
+    "name": "12х950х1000 мм бур (сверло) SDS-plus EXPERT STARTUL"
+   },
+   {
+    "id": "7ec21a61-ad57-49b9-9b29-c22bbd4a96ab",
+    "name": "12х950х1000 мм бур (сверло) SDS-plus GEPARD"
+   },
+   {
+    "id": "d3c856ea-07a7-4e97-abda-90d81cacac60",
+    "name": "13х200х260 мм бур (сверло) SDS-plus 5X BOSCH"
+   },
+   {
+    "id": "e7136b34-9595-4c4b-9273-9fd614fb1073",
+    "name": "14х100х160 мм бур (сверло) SDS-plus GEPARD"
+   },
+   {
+    "id": "2ec12847-238a-4d80-95e2-062075c3e53a",
+    "name": "14х100х165 мм бур (сверло) SDS-plus 5X BOSCH"
+   },
+   {
+    "id": "ebd764fd-4475-4105-8d1d-588fca63dc61",
+    "name": "14х150х210 мм бур (сверло) SDS-plus EXPERT STARTUL"
+   },
+   {
+    "id": "e36ecddc-ea11-4bcb-92ef-61f42b5352de",
+    "name": "14х150х210 мм бур (сверло) SDS-plus GEPARD"
+   },
+   {
+    "id": "8de6af92-06d4-4876-83eb-b3e228e34b87",
+    "name": "14х150х210 мм бур (сверло) SDS-plus QUADRO-X GEPARD"
+   },
+   {
+    "id": "b8497e40-0caf-495d-9333-fdddc6d736e4",
+    "name": "14х200х260 мм бур (сверло) SDS-plus EXPERT STARTUL"
+   },
+   {
+    "id": "4c4d8d92-a2b4-46cc-b829-b0172226edcf",
+    "name": "14х200х260 мм бур (сверло) SDS-plus MAKITA"
+   },
+   {
+    "id": "7419fe18-4785-4548-8cf2-aa6f52965fae",
+    "name": "14х210х260 мм бур (сверло) SDS-plus GEPARD"
+   },
+   {
+    "id": "608a2d1e-7a8c-44b9-9af0-c6f45e15602a",
+    "name": "14х250х310 мм бур (сверло) SDS-plus QUADRO-X GEPARD"
+   }
+  ]
+ }
+}
