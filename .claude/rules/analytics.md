@@ -125,6 +125,14 @@ Request timing and SLOs, pg_stat_statements, facets cache, our page-view counter
   *where they came from* (that day: 286 visits from Google, 254 direct, 155
   from Google Ads, 151 from `l.threads.com`) and the only one with the
   history before 05.11.
+  **A page ours alone counts is a robot until shown otherwise** (16.12):
+  `/catalog/hoztovary` had 268 entries in a week in ours and 0 in Metrika —
+  every visit one page, «direct», desktop, a new visitor id each time, in the
+  week of the 13.12 spike (1 307 visits against ~500 a day). The bot list
+  in `visitor-agent.ts` misses a browser that runs our script and lies in its
+  User-Agent, and `PageView` keeps neither address nor agent, so it cannot
+  be named after the fact. Before taking such a page as a winner
+  (`/traffic-polish`), check it against Metrika.
 
 - **Metrika goals and e-commerce** (`utils/metrika.ts`, 05.11 — ads learn
   from orders, not clicks). **Metrika loads only after consent** (06.11,

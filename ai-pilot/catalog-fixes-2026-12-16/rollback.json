@@ -1,0 +1,524 @@
+[
+ {
+  "id": "27a061b1-f55e-40e5-abed-c6519b52701c",
+  "slug": "pistolet-pnevmatich-tornado-dlya-himchistki-a-m-s-mednoi-trubkoi-podachi-moyushchego-sr-va-i-shchetkoi-nasadkoi-profi-emkost1l-6bar-rashod-vozduha120-l-min",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "357c38f3-0824-4c43-a738-6ee714125e18",
+  "slug": "pistolet-pnevmatich-tornado-dlya-himchistki-a-m-s-mednoi-trubkoi-podachi-moyushchego-sr",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "0cdb52a4-fda2-4c07-8687-99a038813e3f",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-4000-10000ob-min-rashod-vozduha-400-l-min-6-9-6-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "bee58161-fcd6-4b67-93ac-e851a40977c6",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-4000-8000ob-min-rashod-vozduha-400-l-min-6-5-9-6-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "4642e6e9-7420-40d6-80b0-8789f01bcb2a",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-rashod-vozduha-400-l-min-6-5-10-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "1e120518-e723-4ce7-b065-c343639acf5f",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-rashod-vozduha-400-l-min-6-5-9-6-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "05d74e49-97a0-4c60-8fad-346504b23659",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-rashod-vozduha-400-l-min-6-5",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "b8ea6177-76ee-4350-a519-4159c1db26de",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-gibkim-nakonechnikom-i-emkostyu-1l-rashod-vozduha-400-l-min-6-9-6-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "f10025e8-4f66-4045-8935-a9c20d569d75",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-3600ob-min-2",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "1aa835e6-371d-471d-b33c-56f4d08f6411",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-3600ob-min-rashod-vozduha-120-l-min-6-9-2-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "295bbb06-ce8e-4ba4-81ec-b48a393fc8ac",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-3600ob-min",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "dac87125-17e6-4f3e-9e9a-ac1d011f3dc3",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-4000-8000ob-min-5",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "254df5d1-b6f8-41b1-b6e2-67b1565d1e03",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-4000-8000ob-min-3",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "ece2cfe5-c6dd-47a9-8a8e-b4a4eb42b825",
+  "slug": "pistolet-pnevmaticheskii-dlya-himchistki-salona-forsage-f-203812",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "64b70b90-8466-4afc-a94f-9e66dc6a8f1e",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-4000-8000ob-min",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "b198f0eb-4612-4a07-a691-8149d2ff5a51",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-4000-8000ob-min-2",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "12690d03-292e-4a0d-8619-a809ab97ce0e",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-4000-8000ob-min-4",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "4a3b68c8-7fb0-4523-8b33-759c47737701",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-4000-8000ob-min-7",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "8f798484-285e-4266-ad18-e9eeac1d16c1",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-4000-8000ob-min-rashod-vozduha-400-l-min-6-5-8-6-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "f95b41ab-5e52-462e-9235-0e2675d7a24e",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-4000-8000ob-min-rashod-vozduha-400-l-min-6-5-9-6-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "af601a30-7323-48ae-8d85-9db13f6c8a74",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-4000-8000ob-min-6",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "ff8aeb58-47b9-4289-9c2c-ea58db959eaa",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-4000-8000ob-min-rashod-vozduha-400-l-min-6-9-6-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "f7fb14d4-757b-42c5-b3ab-d3bd01c1308a",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-rashod-vozduha-400-l-min-6-9-6-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "40a05a6a-ea79-4518-8631-a5a19c615753",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-rashod-vozduha-400-l-min-6-5-9-6-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "1291d729-1994-494d-9fa0-a01689cdb25a",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-1l-rashod-vozduha",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "c80c028c-8c91-449d-8054-4c757a8f2767",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-emkostyu-200ml-4000-8000ob-min-rashod-vozduha-400-l-min-6-5-9-6-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "b3beb6b3-cbbe-43d2-b75b-54514a44f690",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-so-shlangom-podachi-moyushchego-sredstva-4000-10000ob-min-rashod-vozduha-400-l-min-6-9-6-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "ac71b90b-7a99-4b65-ab8e-7534b9aabc24",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-rashod-vozduha-400-l-min-6-9-6-bar",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "d74dbd4f-8b58-4801-acb7-461209b152dd",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-emkost-1l-6-bar-rashod",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "1c7af9c0-8477-4198-801f-509666e87e02",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-emkost-1l-6-bar-rashod-vozduha-120-l-min",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "1e54f7c8-927a-4cea-b010-95ef62fb7d1f",
+  "slug": "pistolet-pnevmaticheskii-dlya-himchistki-salona-rock-force-rf-20383",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "386cfbb0-4ae8-42c6-8c52-73a408ec3df5",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-komplektom-shlangov-i-smennoi-shchetkoi-nasadkoi",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "d4734be2-f77b-4dba-a0e0-e327b5898149",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-mednoi-trubkoi-podachi",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "bcf2d338-1cdf-482d-ab90-98035ff1c72b",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-mednoi-trubkoi-podachi-moyushchego-sredstva-profi-emkost-1l-6-bar-rashod-vozduha-120-l-m",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "e8a95775-2e23-4065-9b4a-5cb454b5be46",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-so-smennoi-shchetkoi-nasadkoi-2",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "6815edaf-14c7-4e7c-8a37-72f0cc57866f",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-so-smennoi-shchetkoi-nasadkoi-6-bar-rashod-vozduha-120-l-min",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "6abaab8a-ddab-4cf4-a97e-d878dc60aca7",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-so-smennoi-shchetkoi-nasadkoi",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "203f47bd-9890-4b31-9be9-26127b2883c1",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-so-smennoi-shchetkoi-nasadkoi-emkost-1l-6-bar-rashod-vozduha-120-l-min",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "68d0625c-4e77-4ec5-953c-d544073171af",
+  "slug": "pistolet-pnevmaticheskii-dlya-himchistki-a-m-fk-203836",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "4d664267-de47-482f-8e94-83e437dd15e0",
+  "slug": "pistolet-pnevmaticheskii-dlya-himchistki-a-m-fk-203824c",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "07c4ca39-fee9-4a1a-83d6-dc69ccc56df6",
+  "slug": "pistolet-pnevmaticheskii-dlya-himchistki-a-m",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "06b8a35d-3223-460a-8d49-3236b333f607",
+  "slug": "pistolet-pnevmaticheskii-dlya-himchistki-a-m-fk-203833",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "2808bca9-3a9b-4d75-8644-5be0daabd7b2",
+  "slug": "pistolet-pnevmaticheskii-dlya-himchistki-a-m-fk-203834",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "ff8df2a8-cf21-409e-9454-0ba57954c6d8",
+  "slug": "pistolet-pnevmaticheskii-dlya-himchistki-avtomobilya-fk-203840",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "39e5be05-a05f-4355-99db-33662a2f4515",
+  "slug": "pistolet-pnevmaticheskii-dlya-himchistki-avtomobilya",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "f6b0cc1d-368a-49a9-870c-3da6398f8ed8",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-nasadkoi-penogeneratorom-emkost1l-6bar-rashod-vozduha-120l-min",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "d65c35a2-d1c8-4d45-b567-c0d33f93282d",
+  "slug": "pistolet-pnevmaticheskii-tornado-dlya-himchistki-salona-a-m-s-nasadkoi-penogeneratorom",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "c6170f12-c82d-4886-978d-f7509372427f",
+  "slug": "uglovaya-zachistnaya-mashina-maxxt-mag1700-bolgarka-1700-w",
+  "categoryId": "e21a396e-e61b-474f-9af4-48c8ddf1581f",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "2aab56d7-9dcd-4167-a6ad-a465f9000356",
+  "slug": "uglovaya-shlifovalnaya-mashina-nordberg-ne209-diska-125-mm-900-vt-2",
+  "categoryId": "e21a396e-e61b-474f-9af4-48c8ddf1581f",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "2e658ec1-a223-4848-97f6-59974b5d0a42",
+  "slug": "uglovaya-shlifovalnaya-mashina-nordberg-ne209-diska-125-mm-900-vt",
+  "categoryId": "e21a396e-e61b-474f-9af4-48c8ddf1581f",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "ed8125c1-c401-4028-9cda-51a08a1e97dc",
+  "slug": "uglovaya-shlifovalnaya-mashina-technicom-tc-eag115-710-vt-220-v-11000-ob-min-disk-115-125-mm",
+  "categoryId": "e21a396e-e61b-474f-9af4-48c8ddf1581f",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "862c5168-ee60-4014-8e9f-55afc9f8cc9e",
+  "slug": "uglovaya-shlifmashina-milwaukee-agvk-24-230-ek-4933451413",
+  "categoryId": "e21a396e-e61b-474f-9af4-48c8ddf1581f",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "f1565d68-7ec0-4fe2-b340-147433874cc7",
+  "slug": "gaikovert-nbtw-14l-3-4-350-1350nm-akkumulyatornyi-norgau",
+  "categoryId": "5f86993d-d9b6-4f72-af91-79965de5126a",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "1969f380-31b6-4cd2-8ae8-40acfc2c308a",
+  "slug": "gaikovert-nbtw-21l-akkumulyatornyi-norgau-057003121-1-550-2100nm",
+  "categoryId": "5f86993d-d9b6-4f72-af91-79965de5126a",
+  "lockedFieldsBefore": [
+   "seoTitle",
+   "seoDescription"
+  ]
+ },
+ {
+  "id": "b246fa12-c85d-4f78-993e-184aad2836c0",
+  "slug": "gaikovert-nbtw-40l-akkumulyatornyi-norgau-057003140-1-1000-4000-nm",
+  "categoryId": "5f86993d-d9b6-4f72-af91-79965de5126a",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "4342e17c-1ad7-4b33-9669-d5352417bd08",
+  "slug": "gaikovert-nbtw-46l-akkumulyatornyi-norgau-057003146-1-1-2-1150-4500nm",
+  "categoryId": "5f86993d-d9b6-4f72-af91-79965de5126a",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "ec421fe7-ecce-46db-86a8-2b8e826cafa4",
+  "slug": "gaikovert-nbtw-5l-3-4-150-500nm-akkumulyatornyi-norgau",
+  "categoryId": "5f86993d-d9b6-4f72-af91-79965de5126a",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "d8b6b828-e418-4170-844a-4a4f8b887ccd",
+  "slug": "gaikovert-nbtw-60l-akkumulyatornyi-norgau-057003160-1-1-2-1500-6000-nm",
+  "categoryId": "5f86993d-d9b6-4f72-af91-79965de5126a",
+  "lockedFieldsBefore": [
+   "descriptionFull"
+  ]
+ },
+ {
+  "id": "75649dfa-aba8-4ebc-ac40-ffce309bbbaa",
+  "slug": "gaikovert-nbtw-80l-akkumulyatornyi-norgau-057003180-1-1-2-2000-8000-nm",
+  "categoryId": "5f86993d-d9b6-4f72-af91-79965de5126a",
+  "lockedFieldsBefore": [
+   "seoTitle",
+   "seoDescription",
+   "descriptionFull"
+  ]
+ },
+ {
+  "id": "71bdc885-ac15-491c-8de8-0e5bb2f92690",
+  "slug": "b-u-kuhonnyi-kombain-alttena-f9470-ucenennyi-0002910436-205100-u",
+  "categoryId": "769f4dac-2041-41bb-921d-7b4a2a7d718c",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "e80d750b-8b69-4f14-8d1a-e2ca6988b5e0",
+  "slug": "b-u-kuhonnyi-kombain-alttena-f9470-ucenennyi-0396122944-205100-u",
+  "categoryId": "49b96e50-c6cb-4f75-9365-c3b6b635865c",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "2506482e-3c72-49de-a91a-4c5f3b985d9d",
+  "slug": "plazmorez-alttena-p4000-ucenennyi-1157440800-206191-u",
+  "categoryId": "435e7937-f0c7-476c-b359-e83d0fcae7b5",
+  "lockedFieldsBefore": [
+   "descriptionShort",
+   "descriptionFull",
+   "seoTitle",
+   "seoDescription"
+  ]
+ },
+ {
+  "id": "2641f576-d64f-42b3-aac6-f4005a9e8c55",
+  "slug": "krug-otreznoi-125-22-2-1-5mm-sch-cw59952",
+  "name": "Круг отрезной 125*22,2*1,5мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "2d72c385-d56a-49e8-8b5b-7e261050c0a5",
+  "slug": "krug-otreznoi-125-22-2-1-5mm-jbc-cw59952",
+  "name": "Круг отрезной 125*22,2*1,5мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "cdbbb1fa-a297-4d81-a1d9-ac377c4f457b",
+  "slug": "krug-otreznoi-125-22-2-1-5mm-sch-cw6003",
+  "name": "Круг отрезной 125*22,2*1,5мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "e8648aef-e75c-4239-b3c8-a4d337d4ed6f",
+  "slug": "krug-otreznoi-125-22-2-1-5mm",
+  "name": "Круг отрезной 125*22,2*1,5мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "05143d09-ba06-4fbf-9c12-111dce1b8f89",
+  "slug": "krug-otreznoi-125-22-2-2mm",
+  "name": "Круг отрезной 125*22,2*2мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "3c4bfb6e-1592-4bff-95ea-31bf664ae254",
+  "slug": "krug-otreznoi-125-22-2-2mm-jbc-cw59982",
+  "name": "Круг отрезной 125*22,2*2мм",
+  "lockedFieldsBefore": [
+   "descriptionShort",
+   "descriptionFull",
+   "seoTitle",
+   "seoDescription"
+  ]
+ },
+ {
+  "id": "3b7f7ca2-a5ec-4ab8-b8fa-1fc1e0e1a5ee",
+  "slug": "krug-otreznoi-125-22-23-2-3mm",
+  "name": "Круг отрезной 125*22,23*2,3мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "f98b76bc-5573-4e71-96d9-b5849a76d504",
+  "slug": "krug-otreznoi-125-22-23-2-3mm-jbc-cw59962",
+  "name": "Круг отрезной 125*22,23*2,3мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "79c78502-1273-4624-aee2-b50ae8650c1a",
+  "slug": "krug-otreznoi-180-22-2-2mm-sch-cw59984",
+  "name": "Круг отрезной 180*22,2*2мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "82e4c3ee-3c0d-4ec7-b061-ff737011810c",
+  "slug": "krug-otreznoi-180-22-2-2mm-sch-cw6004",
+  "name": "Круг отрезной 180*22,2*2мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "c0ac70ae-3447-41bd-8f17-6bb469a85bc1",
+  "slug": "krug-otreznoi-180-22-2-2mm-jbc-cw6004",
+  "name": "Круг отрезной 180*22,2*2мм",
+  "lockedFieldsBefore": [
+   "descriptionShort",
+   "descriptionFull",
+   "seoTitle",
+   "seoDescription"
+  ]
+ },
+ {
+  "id": "f1967856-3343-4bf9-a8e4-ecc0ee4c9302",
+  "slug": "krug-otreznoi-180-22-2-2mm",
+  "name": "Круг отрезной 180*22,2*2мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "1be4d8fe-d65f-42be-8aea-d2e61f1cbef9",
+  "slug": "krug-otreznoi-230-22-2-2-5mm-sch-cw59955",
+  "name": "Круг отрезной 230*22,2*2,5мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "27bfcb62-1306-4e3f-808f-e7d18f8c1f9e",
+  "slug": "krug-otreznoi-230-22-2-2-5mm-jbc-cw6005",
+  "name": "Круг отрезной 230*22,2*2,5мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "5c07467d-310c-4913-85de-199192553ff9",
+  "slug": "krug-otreznoi-230-22-2-2-5mm",
+  "name": "Круг отрезной 230*22,2*2,5мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "6a2fed27-5979-49ed-83fd-d4d35db7430b",
+  "slug": "krug-otreznoi-230-22-2-2-5mm-sch-cw6005",
+  "name": "Круг отрезной 230*22,2*2,5мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "dd289ba7-e41e-473e-b2a6-f807fcf9f885",
+  "slug": "krug-otreznoi-230-22-2-2-5mm-jbc-cw59985",
+  "name": "Круг отрезной 230*22,2*2,5мм",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "f832987a-5c17-4143-b8ba-4fea22c8123a",
+  "slug": "nasadka-bita-torcevaya-1-2-slotted-0-8h1-2-mm-l-60-mm-king-tony-402208",
+  "name": "Насадка (бита) торцевая 1/2\", Slotted, 0,8х1,2 мм, L = 60 мм KING TONY 402208",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "21fe0900-8526-4481-9bcb-cc0d11272ca2",
+  "slug": "pistolet-pnevmaticheskii-tornado-s-nasadkoi-penogeneratorom-i-2-ya-nasadkami-dlya",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "de804105-85ae-4b0a-ab7d-da6ae5d6c272",
+  "slug": "pistolet-pnevmaticheskii-tornado-s-nasadkoi-penogeneratorom-i-2-ya-nasadkami-dlya-trudnodostupnyh-mest-emkost1l-6bar-rashod-vozduha-120l-min",
+  "categoryId": "c483b642-9632-400c-b445-5fcd67982690",
+  "lockedFieldsBefore": []
+ },
+ {
+  "id": "3a9e37f4-14fc-4120-af8d-91e584023a96",
+  "slug": "nabor-golovok-dlya-sekretnyh-boltov-i-gaek-jtc-4561-vw-audi-seat-skoda-porsche",
+  "categoryId": "71fc52b4-8545-4873-9dff-5c9c54e5238d",
+  "lockedFieldsBefore": []
+ }
+]
