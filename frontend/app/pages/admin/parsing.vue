@@ -187,6 +187,9 @@ const saveSourceSettings = (code: string) =>
     // validates `Min(1)`).
     if (source?.categoryBatchLimit !== undefined && changed('categoryBatchLimit'))
       body.categoryBatchLimit = Number(draft.categoryBatchLimit)
+    // Only a source with a price sweep has this one.
+    if (source?.priceSweepHours !== undefined && changed('priceSweepHours'))
+      body.priceSweepHours = Number(draft.priceSweepHours)
     if (changed('categoryIncludeRegex')) body.categoryIncludeRegex = draft.categoryIncludeRegex
     if (changed('categoryExcludeRegex')) body.categoryExcludeRegex = draft.categoryExcludeRegex
     if (!Object.keys(body).length) return `${code}: изменений нет`

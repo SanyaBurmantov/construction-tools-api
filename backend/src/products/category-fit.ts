@@ -27,8 +27,13 @@ import { headNoun, namesDifferentKinds } from '../offers/item-kind';
  * Bump when a rule in this file changes which products are moved: the repair
  * pass over the stored catalogue (`ProductCategoryRepairService`) carries the
  * number in its cursor, so it walks every product once under the new rule.
+ *
+ * v2 (2026-12-09): the accessory routes (`accessory-routes.ts`) run first.
+ * v3 (2026-12-14): plain drills leave «Шуруповерты» (`machine-routes.ts`).
+ * v4 (2026-12-14): metal drills gathered in «Оснастка» (`metalDrillRouteFor`),
+ * stepped drills to their own section.
  */
-export const CATEGORY_FIT_RULE_VERSION = 1;
+export const CATEGORY_FIT_RULE_VERSION = 4;
 
 /**
  * Category names that say where a thing is used, not what it is: a title

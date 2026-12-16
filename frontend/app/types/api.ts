@@ -394,6 +394,9 @@ export interface CategoryPage {
   /** false for an admin-hidden branch: its URL works, but it is not indexed */
   isVisible?: boolean
   productCount: number
+  image?: string | null
+  /** Another category on the storefront has the same name: the title adds the parent. */
+  nameShared?: boolean
   ancestors: Array<{ id: string, name: string, slug: string }>
   children: Array<{
     id: string
@@ -419,6 +422,8 @@ export type ProductDetail = CatalogProduct & {
   seoDescription?: string | null
   /** The category's parents, root first (for the breadcrumbs). */
   categoryAncestors?: Array<{ id: string, name: string, slug: string }>
+  /** Another published product has the same name: title and H1 add brand and SKU. */
+  nameShared?: boolean
   /**
    * No supplier carries it right now: the page stays up as «нет в наличии»,
    * without a price (backend products/product-page-visibility.ts).
@@ -470,6 +475,12 @@ export type TrafficMonth = {
   devices: Record<TrafficDevice, number>
 }
 export type TrafficDay = { day: number, visits: number | null }
+export type TrafficPaths = {
+  landings: Array<{ path: string, visits: number }>
+  pages: Array<{ path: string, views: number }>
+  /** Our counter only: from which of our pages people opened a product card. */
+  transitions?: Array<{ from: string, path: string, visits: number }>
+}
 export type TrafficReport = {
   generatedAt: string
   summary: TrafficSummary
@@ -479,8 +490,11 @@ export type TrafficReport = {
     previous: { month: string, days: TrafficDay[] }
   }
   sources: Array<{ source: string, visits: number }>
-  landings: Array<{ path: string, visits: number }>
-  pages: Array<{ path: string, views: number }>
+  /** 30 days; `periods` holds the same lists for today and the last 7 days. */
+  landings: TrafficPaths['landings']
+  pages: TrafficPaths['pages']
+  transitions?: TrafficPaths['transitions']
+  periods: { today: TrafficPaths, week: TrafficPaths }
   notFound: Array<{ path: string, views: number, visitors: number, referrer: string | null, lastAt: string | null }>
   recentNotFound: Array<{ id: string, createdAt: string, path: string, referrer: string | null, device: TrafficDevice, isEntry: boolean }>
 }

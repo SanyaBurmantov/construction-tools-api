@@ -150,6 +150,16 @@ Category tree and browsing API, facets, curated blocks, the home page, category 
   «Популярное:» under the search is `GET /search/popular` (terms ≥2
   visitors in 30 days) once there are three, else the first tiles.
 
+**«Смотрите также» on a few category pages** (14.12,
+`utils/category-see-also.ts`, a written slug → slugs list): the used-equipment
+pages bring a fifth of the catalogue's search clicks at positions 6–7 and
+held one or two items, both used lifts out of stock — the block links the new
+lifts, tyre and alignment sections. Each target is fetched with
+`GET /categories/:slug` (only id, name, slug, count, image reach the payload);
+a hidden, empty or vanished one drops out. Hidden while a filter is on. Their
+texts and titles were rewritten the same day (backup of the old ones taken
+before the PATCH).
+
 **The catalogue size is never typed in** (12.11): the pages said «95 000+»
 and «более 50 тысяч» at once. Home hero, /organizaciyam (text + meta),
 /about, the 404 and `/llms.txt` print `catalogSizeText()`
@@ -177,7 +187,32 @@ that date is after today** — otherwise the field is left out, never
 re-dated (`utils/product-jsonld.ts`; a past date makes Google drop the
 offer, 12.11: tens of thousands of cards of unparsed suppliers), shipping and
 return policy; `description` is cut to ~1000 characters at a sentence.
-Product pages are `og:type=product` with `product:price:*`. A category's `seoDescription` equal to its name counts as
+Product pages are `og:type=product` with `product:price:*`. The product
+meta description (`utils/product-meta.ts`, unless we wrote `seoDescription`)
+is the name, then by priority while ≤160 chars: up to two characteristics a
+buyer chooses by (`utils/snippet-specs.ts` — a deny list drawn from 339 spec
+names on 300 random cards, 14.12: identity, shipping, flags, «Назначение»,
+«Тип», the bogus «Размеры ключей, мм»; ~30 % of cards have one), price,
+stock, «По счёту для организаций и ИП», delivery, brand, phone. Baseline
+CTR before it: 9.6 % at positions 1–3 (GSC 14.11–11.12). `Offer.itemCondition` is
+`UsedCondition` when the name or a section on the product's path says «б/у»
+(`offerItemCondition`); it used to be NewCondition for the б/у lifts too
+(14.12). A category whose name another listable category carries
+(`nameShared` from `GET /categories/:slug`; 90 names × 212 categories in Dec
+2026) gets its parent in the template title and description — «Дрели
+(Электроинструмент)» — `categoryTitleName` in `utils/category-seo.ts`; a
+written `seoTitle` still wins. `Offer.availability` is InStock / BackOrder only
+for `in_stock` / `out_of_stock`; «Уточняйте наличие» leaves it out. The
+listing order always ends in `id` (`DEFAULT_LISTING_ORDER`): same-named twins
+tied on rank and name and OFFSET paging repeated one and lost the other.
+A product whose exact name another published product carries (`nameShared`,
+by `@@index([status, name])`) shows brand and SKU in its title, H1, meta and
+JSON-LD name (`utils/product-title.ts`). The pager is real links only on the
+unfiltered default order (`crawlablePages`); `?search=` is closed in
+robots.txt. Brand filters (`?brands=`) stay followable: Google shows 288 such
+addresses (31 clicks in 28 days, 14.12) despite the canonical. The brand page
+renders 12 of the brand's products, and brands with ≥10 products are in
+sitemap-static. Product cards show «Статьи по теме» of their section. A category's `seoDescription` equal to its name counts as
 empty and the template is used until an AI task writes one — and **nothing
 seeds that echo any more**: `CategoryTreeService` created every category with
 `seoTitle`/`seoDescription` = its own name (2 715 of 3 312 rows on prod,

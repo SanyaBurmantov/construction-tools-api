@@ -89,3 +89,17 @@ the API process): an `image` (category tile, any picture shown through
 a `banner` is one WebP ≤1920 px under `b/`. `<AdminImageUpload>` sits beside
 the link field in `/admin/banners` and `/admin/categories`; the field still
 takes a pasted link.
+
+- **A photo URL is part of the page Google indexed — don't rename them in
+  bulk.** The 27.11 slimming changed every stored photo's URL at once and
+  deleted the old files; in the ten days after it Google's product-snippet
+  impressions fell 60 % (540 → 215 a day, position 10.6 → 17.1) and image
+  search 64 % (Search Console, 2026-12-09) — the indexed pictures answered
+  404, and pages are re-read on Google's schedule. Since 09.12 the product
+  sitemap names each page's main photo (`<image:loc>`, our own copy only —
+  a supplier URL would say whose photo it is) and its `lastmod` is the later
+  of the text and the photo: `ImageMirror.storedAt`, or the end of the
+  slimming (`media.slim.cursor` = `done:<time>`) for a copy stored before it
+  (`products/sitemap-entry.ts`). If photo URLs ever must change again, the
+  same two levers apply — and keep the old files until Google has the new
+  ones.

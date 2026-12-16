@@ -34,6 +34,15 @@ export type TaxonomyMerge = {
   into: string;
   /** Why this one survives — the counts are from prod, 2026-12-04. */
   why: string;
+  /**
+   * Re-parent `from` **under** `into` instead of merging it away
+   * (`CategoryMergeService.moveUnder`, 2026-12-09): the section keeps its URL,
+   * its subsections and its text, only its place in the tree changes. For a
+   * whole department that sits under the wrong root — «Торцевые головки» under
+   * «Наборы и специнструмент» — where a merge would flatten it or 301 a good
+   * address.
+   */
+  asChild?: true;
 };
 
 export const TAXONOMY_MERGES: TaxonomyMerge[] = [
@@ -333,6 +342,1148 @@ export const TAXONOMY_MERGES: TaxonomyMerge[] = [
     into: 'krepezh/homuty/homuty-homut-chervyachnyi',
     why: 'те же червячные хомуты, 22 нержавеющих JTC, лежали в «Материалы расходные»',
   },
+
+  // Power-tool accessories filed under «Электроинструмент» by one supplier,
+  // beside the machines, while «Оснастка к электроинструменту» — the branch
+  // we advertise — has a section for each (owner, 2026-12-09: «это разве не
+  // оснастка?»). A buyer from the ad saw the оснастка page without ~1 350
+  // Milwaukee items, and two pages competed for «шлифлисты», «патрон».
+  {
+    from: 'elektroinstrument/shlifovalnaya-osnastka',
+    into: 'osnastka-k-elektroinstrumentu/shlifovanie-i-polirovanie',
+    why: 'шлифлисты, шлифленты, шлифовальные диски — 117 товаров (59 Milwaukee) лежали среди машин; в «Шлифовании и полировании» 434 и подразделы по видам',
+  },
+  {
+    from: 'elektroinstrument/aksessuary-i-zapchasti-dlya-elektroinstrumenta',
+    into: 'osnastka-k-elektroinstrumentu/prinadlezhnosti-dlya-elektroinstrumenta',
+    why: 'патроны, кожухи, опорные тарелки, удлинители, пылеотводы, станины — 254 принадлежности (184 Milwaukee), а не запчасти; «Запчасти» (102) остаются в «Электроинструменте»',
+  },
+  // The flat heap of every kind at once — drills, SDS bits, hole saws, discs,
+  // bits, blades, chisels. No single section of «Оснастка» is its twin, so it
+  // lands in «Принадлежности» and `products/accessory-routes.ts` takes each
+  // product on to its own section (1 582 of 1 927 on the names of 2026-12-09;
+  // thread dies, drain cables and the like stay in «Принадлежности»).
+  {
+    from: 'elektroinstrument/sverla-bury-zenkery-rashodniki-dlya-instrumenta',
+    into: 'osnastka-k-elektroinstrumentu/prinadlezhnosti-dlya-elektroinstrumenta',
+    why: '1662 товара оснастки (1107 Milwaukee) одной кучей среди машин; дальше их раскладывает accessory-routes.ts по разделам «Оснастки»',
+  },
+
+  // The rest of what did not belong in «Электроинструмент» (checked on all
+  // 5 467 products of the branch, 2026-12-09). Single misfiled items — garden
+  // machines of the cordless lines, router bits, bench-grinder wheels — are
+  // routed by name (`products/accessory-routes.ts`); whole sections are here.
+  {
+    from: 'elektroinstrument/dreli-udarnye/patrony',
+    into: 'osnastka-k-elektroinstrumentu/prinadlezhnosti-dlya-elektroinstrumenta/patrony-sverlilnye',
+    why: '50 цанговых и ключевых патронов Forsage/RockFORCE лежали под «Дрели ударные»; в «Оснастке» есть «Патроны сверлильные»',
+  },
+  {
+    from: 'elektroinstrument/fonari-perenoski-akkumulyatornye-svetodiodnye',
+    into: 'elektrotehnicheskaya-produkciya/svetotehnika/fonari',
+    why: '199 фонарей SCANGRIP, Nordberg, King Tony — налобные, карманные, переноски; не электроинструмент, их ищут в «Фонарях» (42)',
+  },
+  {
+    from: 'elektroinstrument/udliniteli',
+    into: 'elektrotehnicheskaya-produkciya/udliniteli-i-setevye-filtry/udliniteli-dlya-stroitelnyh-i-sadovyh-rabot',
+    why: '~45 сетевых удлинителей и катушек; ~15 удлинителей для головок Milwaukee accessory-routes.ts отправляет в оснастку для гайковертов',
+  },
+  {
+    from: 'elektroinstrument/udliniteli-elektricheskie',
+    into: 'elektrotehnicheskaya-produkciya/udliniteli-i-setevye-filtry/udliniteli-dlya-stroitelnyh-i-sadovyh-rabot',
+    why: 'те же удлинители на катушке, 2 товара Nordberg',
+  },
+  {
+    from: 'elektroinstrument/obshchestroitelnyi-instrument/verstaki',
+    into: 'oborudovanie/mebel-hranenie-instrumenta/verstaki',
+    why: '28 складных верстаков и козел WORTEX/BULL; верстаки (45) живут в «Оборудование / Мебель, хранение инструмента»',
+  },
+  {
+    from: 'stroitelnoe-oborudovanie-stanki-specodezhda/verstaki-stoiki-kozly',
+    into: 'oborudovanie/mebel-hranenie-instrumenta/verstaki',
+    why: 'третий раздел верстаков и козел, 8 товаров',
+  },
+  {
+    from: 'elektroinstrument/chemodany-boksy',
+    into: 'hranenie-instrumenta-yashchiki-sumki-poyasa-telezhki/yashchiki-instrumentalnye-plastmassovye',
+    why: '22 кейса MAKITA MAKPAC и платформы BULL Xcase — хранение инструмента (владелец, 2026-12-09)',
+  },
+  {
+    from: 'elektroinstrument/shlifovanie-i-polirovka/shlifovalnye-stanki/osnastka-dlya-shlifovaniya',
+    into: 'osnastka-k-elektroinstrumentu/shlifovanie-i-polirovanie/shliflenty-dlya-lentochnyh-shlifmashin',
+    why: '3 шлифленты к станку WORTEX GM 1228 под шлифовальными станками',
+  },
+
+  // Root review (owner, 2026-12-09: «посмотри все категории родительские»).
+  // Whole duplicate roots are folded by name in `taxonomy.ts`; these are the
+  // sections that belong to another root than their own. A key may name a
+  // section by the path the storefront shows even after `taxonomy.ts` moved
+  // its root — `resolveCategoryKey` follows the alias.
+  //
+  // «Оборудование» (2 838) is one supplier's catch-all: each of its sections
+  // is a department we already have as a root, where buyers look for it.
+  {
+    from: 'oborudovanie/dlya-zameny-teh-zhidkostei-smazka',
+    into: 'oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei',
+    why: '566 товаров для замены жидкостей и смазки — у них есть свой корень (1 392)',
+  },
+  {
+    from: 'oborudovanie/dlya-zameny-tehzhidkostei-smazka',
+    into: 'oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei',
+    why: 'то же, второе написание, 38 товаров',
+  },
+  {
+    from: 'oborudovanie/gidravlicheskoe',
+    into: 'gidravlicheskoe-oborudovanie',
+    why: '458 единиц гидравлики — к корню «Гидравлическое оборудование» (1 173)',
+  },
+  {
+    from: 'oborudovanie/shinomontazhnoe',
+    into: 'shinomontazhnoe-oborudovanie',
+    why: '453 — к корню «Шиномонтажное оборудование» (510)',
+  },
+  {
+    from: 'oborudovanie/mebel-hranenie-instrumenta',
+    into: 'metallicheskaya-mebel',
+    why: '411 верстаков, ящиков и шкафов — к «Металлической мебели» (5 212)',
+  },
+  {
+    from: 'oborudovanie/podemnoe',
+    into: 'podemnoe-oborudovanie',
+    why: '394 — к корню «Подъемное оборудование» (1 621)',
+  },
+  {
+    from: 'oborudovanie/podemniki',
+    into: 'podemnoe-oborudovanie',
+    why: '43 подъёмника — туда же',
+  },
+  {
+    from: 'oborudovanie/kuzovnoe',
+    into: 'oborudovanie-dlya-kuzovnogo-remonta',
+    why: '187 — к корню «Оборудование для кузовного ремонта» (294)',
+  },
+  {
+    from: 'oborudovanie/peskostruinoe',
+    into: 'dopolnitelnoe-oborudovanie/peskostruinoe-oborudovanie',
+    why: '118 пескоструйных аппаратов к 41 в «Пескоструйном оборудовании»',
+  },
+  {
+    from: 'oborudovanie/svarochnoe',
+    into: 'svarochnoe-oborudovanie-i-materialy',
+    why: '87 — к «Сварочному оборудованию и материалам»',
+  },
+  {
+    from: 'oborudovanie/moechnoe-uborochnoe',
+    into: 'moechnoe-i-uborochnoe-oborudovanie',
+    why: '37 — к «Моечному и уборочному оборудованию» (414)',
+  },
+  {
+    from: 'oborudovanie/pusko-zaryadnoe',
+    into: 'puskovye-i-zaryadnye-ustroistva',
+    why: '23 — к «Пусковым и зарядным устройствам» (177)',
+  },
+  {
+    from: 'oborudovanie/stanki/sverlilnye',
+    into: 'elektroinstrument/sverlilnye-stanki',
+    why: '17 сверлильных станков к 17 в «Электроинструмент / Сверлильные станки»',
+  },
+  {
+    from: 'oborudovanie/stanki',
+    into: 'elektroinstrument/derevoobrabotka',
+    why: 'рейсмусовые и раскроечные станки — деревообработка',
+  },
+  // What is left of «Оборудование» is nothing; the merge keeps its address
+  // alive as a 301 instead of the pruning deleting it into a 404.
+  {
+    from: 'oborudovanie',
+    into: 'dopolnitelnoe-oborudovanie',
+    why: 'пустой после переездов корень; адрес ведёт в «Дополнительное оборудование»',
+  },
+
+  // Generators: two tiny roots beside «Строительное оборудование /
+  // Электростанции».
+  {
+    from: 'generatory',
+    into: 'stroitelnoe-oborudovanie/elektrostancii',
+    why: '12 бензиновых генераторов отдельным корнем',
+  },
+  {
+    from: 'benzoinstrument-i-oborudovanie',
+    into: 'stroitelnoe-oborudovanie/elektrostancii',
+    why: '6 генераторов отдельным корнем',
+  },
+
+  // Tool storage: the cases, bags and boxes of «Строительное оборудование,
+  // станки, спецодежда» (merged into «Строительное оборудование» by name)
+  // go to the storage root.
+  {
+    from: 'stroitelnoe-oborudovanie-stanki-specodezhda/aksessuary-dlya-hraneniya-instrumenta',
+    into: 'hranenie-instrumenta-yashchiki-sumki-poyasa-telezhki',
+    why: '79 органайзеров и вставок для хранения инструмента',
+  },
+  {
+    from: 'stroitelnoe-oborudovanie-stanki-specodezhda/yashchiki-sumki-shkafy-dlya-instrumenta',
+    into: 'hranenie-instrumenta-yashchiki-sumki-poyasa-telezhki',
+    why: '62 ящика, сумки и шкафа для инструмента',
+  },
+
+  // The garden hand tools of «Дача, отдых и развлечения» (merged into
+  // «Товары для дома» by name) belong to the garden department.
+  {
+    from: 'dacha-otdyh-i-razvlecheniya/sadovyi-instrument',
+    into: 'sadovaya-tehnika-osnastka-i-prinadlezhnosti',
+    why: '297 садовых инструментов — в «Садовую технику» (1 935), а не в товары для дома',
+  },
+  {
+    from: 'dacha-otdyh-i-razvlecheniya/snegouborshchiki',
+    into: 'sadovaya-tehnika-osnastka-i-prinadlezhnosti/snegouborochnaya-tehnika',
+    why: '2 снегоуборщика к 7 в «Снегоуборочной технике»',
+  },
+
+  // Driver bits under the specialist-tool root.
+  {
+    from: 'nabory-instrumentov-i-specinstrument/osnastka-dlya-elektroinstrumenta',
+    into: 'osnastka-k-elektroinstrumentu/osnastka-dlya-drelei-shurupovertov',
+    why: '209 бит и головок для шуруповерта (RUNTEC, Milwaukee) — в «Оснастку», которую рекламируем',
+  },
+
+  // «Ручной инструмент» × «Наборы инструментов и специнструмент» (owner,
+  // 2026-12-09: «делай!» on the second level of the root review). Two suppliers
+  // filed the same mechanic's tools under both roots: «Ключи» 4 027 and 3 443,
+  // bits twice, ratchets and breaker bars three times, pliers four times. The
+  // generic hand tools now live in «Ручной инструмент»; «Наборы и
+  // специнструмент» keeps what its name says — sets and the specialist (car)
+  // tools. The survivor of a pair is the clean address (/klyuchi, /treshchotki,
+  // /torcevye-golovki); a whole section that only sat under the wrong root is
+  // **moved** (asChild) and keeps its URL. Twins are folded in before the
+  // survivor moves, children before their parent.
+  //
+  // Keys: the clean «Ключи» survives; its 20 kinds take in the 29 of the
+  // other «Ключи» and the brand-split «Ключи слесарные» (TOPTUL, STARTUL, ВОЛАТ
+  // are not kinds).
+  {
+    from: 'ruchnoi-instrument/klyuchi/kombinirovannye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/kombinirovannye-klyuchi',
+    why: '733 — те же комбинированные ключи',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/kombinirovannye-usilennye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/kombinirovannye-klyuchi',
+    why: '13 — те же комбинированные ключи',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/rozhkovye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/rozhkovye-klyuchi',
+    why: '455 — те же рожковые ключи',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/nakidnye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/nakidnye-klyuchi',
+    why: '363 — те же накидные ключи',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/g-obraznye-hex',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/shestigrannye-klyuchi',
+    why: '308 — те же шестигранные ключи',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/g-obraznye-torx',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/klyuchi-torx',
+    why: '237 — те же ключи torx',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/treshchetochnye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/gaechnye-klyuchi-s-treshchotkoi',
+    why: '185 — те же гаечные ключи с трещоткой',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/treshchetochnye-s-reversom',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/gaechnye-klyuchi-s-treshchotkoi',
+    why: '13 — те же гаечные ключи с трещоткой',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/treshchetochnye-s-twist',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/gaechnye-klyuchi-s-treshchotkoi',
+    why: '12 — те же гаечные ключи с трещоткой',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/torcovye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/torcevye-klyuchi',
+    why: '141 — те же торцевые ключи',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/razreznye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/razreznye-klyuchi',
+    why: '94 — те же разрезные ключи',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/gazovye-trubnye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/trubnye-klyuchi',
+    why: '89 — те же трубные ключи',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/razvodnye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/razvodnye-klyuchi',
+    why: '87 — те же разводные ключи',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/radiusnye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/radiusnye-klyuchi',
+    why: '55 — те же радиусные ключи',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi/svechnye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/svechnye-klyuchi',
+    why: '23 — те же свечные ключи',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/klyuchi/klyuchi-gazovye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/trubnye-klyuchi',
+    why: '18 газовых — это трубные ключи',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-kombinirovannye-toptul',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/kombinirovannye-klyuchi',
+    why: '227 — раздел по бренду, а не по виду ключа',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-kombinirovannye-pro-startul-startul',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/kombinirovannye-klyuchi',
+    why: '84 — раздел по бренду, а не по виду ключа',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-kombinirovannye-volat',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/kombinirovannye-klyuchi',
+    why: '24 — раздел по бренду, а не по виду ключа',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-imbusovye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/shestigrannye-klyuchi',
+    why: '134 — раздел по бренду, а не по виду ключа',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-nakidnye-toptul',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/nakidnye-klyuchi',
+    why: '134 — раздел по бренду, а не по виду ключа',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-nakidnye-pro-startul-startul',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/nakidnye-klyuchi',
+    why: '15 — раздел по бренду, а не по виду ключа',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-rozhkovye-toptul',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/rozhkovye-klyuchi',
+    why: '45 — раздел по бренду, а не по виду ключа',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-rozhkovye-pro-startul-startul',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/rozhkovye-klyuchi',
+    why: '23 — раздел по бренду, а не по виду ключа',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-trubnye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/trubnye-klyuchi',
+    why: '30 — раздел по бренду, а не по виду ключа',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-razvodnye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/razvodnye-klyuchi',
+    why: '27 — раздел по бренду, а не по виду ключа',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-torcevye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/torcevye-klyuchi',
+    why: '22 — раздел по бренду, а не по виду ключа',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-razreznye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi/razreznye-klyuchi',
+    why: '1 — раздел по бренду, а не по виду ключа',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye/klyuchi-dinamometricheskie',
+    into: 'nabory-instrumentov-i-specinstrument/dinamometricheskie-klyuchi',
+    why: '89 динамометрических — к 463 в «Динамометрических ключах»',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/klyuchi-slesarnye',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi',
+    why: 'остаток «Ключей слесарных» — в «Ключи»',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi-i-nabory',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi',
+    why: '65 комбинированных и динамометрических ключей одним списком',
+  },
+  {
+    from: 'ruchnoi-instrument/klyuchi',
+    into: 'nabory-instrumentov-i-specinstrument/klyuchi',
+    why: '4027 товаров; адрес /klyuchi чище, наборы и редкие виды переезжают подразделами со своими адресами',
+  },
+
+  // Bits: the socket bits («Насадка торцевая 1/2" с вставкой-битой») of one
+  // supplier, the 13 drive sizes of the other.
+  {
+    from: 'ruchnoi-instrument/bity',
+    into: 'nabory-instrumentov-i-specinstrument/torcevye-nasadki-i-vstavki-bity',
+    why: '1523 бит в 13 подразделах — к 1660 таких же; подразделы сохраняют адреса',
+  },
+
+  // Ratchets, breaker bars, extensions: the clean flat sections survive, and
+  // the drive sizes of «Воротки, удлинители, трещотки» move under them as
+  // subsections (their URLs stay).
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/1-2-treshchotki',
+    into: 'nabory-instrumentov-i-specinstrument/treshchotki',
+    why: '141 трещоток 1/2" — подразделом «Трещоток»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/1-2-vorotki',
+    into: 'nabory-instrumentov-i-specinstrument/vorotki',
+    why: '197 воротков 1/2" — подразделом «Воротков»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/1-2-udliniteli',
+    into: 'nabory-instrumentov-i-specinstrument/udliniteli-dlya-treshchotok-i-golovok',
+    why: '98 удлинителей 1/2" — подразделом «Удлинителей»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/1-4-treshchotki',
+    into: 'nabory-instrumentov-i-specinstrument/treshchotki',
+    why: '84 трещоток 1/4" — подразделом «Трещоток»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/1-4-vorotki',
+    into: 'nabory-instrumentov-i-specinstrument/vorotki',
+    why: '28 воротков 1/4" — подразделом «Воротков»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/1-4-udliniteli',
+    into: 'nabory-instrumentov-i-specinstrument/udliniteli-dlya-treshchotok-i-golovok',
+    why: '54 удлинителей 1/4" — подразделом «Удлинителей»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/3-8-treshchotki',
+    into: 'nabory-instrumentov-i-specinstrument/treshchotki',
+    why: '75 трещоток 3/8" — подразделом «Трещоток»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/3-8-vorotki',
+    into: 'nabory-instrumentov-i-specinstrument/vorotki',
+    why: '25 воротков 3/8" — подразделом «Воротков»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/3-8-udliniteli',
+    into: 'nabory-instrumentov-i-specinstrument/udliniteli-dlya-treshchotok-i-golovok',
+    why: '31 удлинителей 3/8" — подразделом «Удлинителей»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/3-4-treshchotki',
+    into: 'nabory-instrumentov-i-specinstrument/treshchotki',
+    why: '34 трещоток 3/4" — подразделом «Трещоток»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/3-4-vorotki',
+    into: 'nabory-instrumentov-i-specinstrument/vorotki',
+    why: '70 воротков 3/4" — подразделом «Воротков»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/3-4-udliniteli',
+    into: 'nabory-instrumentov-i-specinstrument/udliniteli-dlya-treshchotok-i-golovok',
+    why: '69 удлинителей 3/4" — подразделом «Удлинителей»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/1-treshchotki',
+    into: 'nabory-instrumentov-i-specinstrument/treshchotki',
+    why: '22 трещоток 1" — подразделом «Трещоток»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/1-vorotki',
+    into: 'nabory-instrumentov-i-specinstrument/vorotki',
+    why: '36 воротков 1" — подразделом «Воротков»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/1-udliniteli',
+    into: 'nabory-instrumentov-i-specinstrument/udliniteli-dlya-treshchotok-i-golovok',
+    why: '50 удлинителей 1" — подразделом «Удлинителей»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/adaptery-perehodniki',
+    into: 'nabory-instrumentov-i-specinstrument/perehodniki',
+    why: '187 переходников к 128',
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki/kardany',
+    into: 'nabory-instrumentov-i-specinstrument/sharniry-kardannye-dlya-udarnogo-instrumenta',
+    why: '53 карданов 1/2", 1/4" — к шарнирам карданным (69)',
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-udliniteli-treshchotki',
+    into: 'nabory-instrumentov-i-specinstrument/treshchotki',
+    why: 'пустой после переездов раздел; адрес ведёт в «Трещотки»',
+  },
+  {
+    from: 'ruchnoi-instrument/vorotki-treshchotki',
+    into: 'nabory-instrumentov-i-specinstrument/vorotki',
+    why: '14 воротков Maxpiler и Milwaukee',
+  },
+
+  // Socket heads of the third supplier (tools.by): heads by drive, flat into
+  // «Торцевые головки» (half of which is flat already); its sets into
+  // «Головки: наборы».
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-vorotki-treshchotki/golovki-golovki-s-nasadkami-bity-golovki-1-2',
+    into: 'nabory-instrumentov-i-specinstrument/torcevye-golovki',
+    why: '190 головок 1/2"',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-vorotki-treshchotki/golovki-golovki-s-nasadkami-bity-golovki-1-4',
+    into: 'nabory-instrumentov-i-specinstrument/torcevye-golovki',
+    why: '127 головок 1/4"',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-vorotki-treshchotki/golovki-golovki-s-nasadkami-bity-golovki-3-8',
+    into: 'nabory-instrumentov-i-specinstrument/torcevye-golovki',
+    why: '76 головок 3/8"',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-vorotki-treshchotki/golovki-golovki-s-nasadkami-bity-golovki-3-4',
+    into: 'nabory-instrumentov-i-specinstrument/torcevye-golovki',
+    why: '50 головок 3/4"',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-vorotki-treshchotki/golovki-golovki-s-nasadkami-bity-golovki-1',
+    into: 'nabory-instrumentov-i-specinstrument/torcevye-golovki',
+    why: '9 головок 1"',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-vorotki-treshchotki/nabory-golovok',
+    into: 'ruchnoi-instrument/golovki-nabory',
+    why: '22 наборов головок',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-vorotki-treshchotki',
+    into: 'nabory-instrumentov-i-specinstrument/torcevye-golovki',
+    why: 'пустой после переездов раздел',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-udarnye/golovki-golovki-s-nasadkami-bity-golovki-udarnye-1-2',
+    into: 'nabory-instrumentov-i-specinstrument/torcevye-golovki',
+    why: '83 ударных головок 1/2"',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-udarnye/golovki-golovki-s-nasadkami-bity-golovki-udarnye-1',
+    into: 'nabory-instrumentov-i-specinstrument/torcevye-golovki',
+    why: '31 ударных головок 1"',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-udarnye/golovki-golovki-s-nasadkami-bity-golovki-udarnye-3-4',
+    into: 'nabory-instrumentov-i-specinstrument/torcevye-golovki',
+    why: '29 ударных головок 3/4"',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-udarnye/golovki-golovki-s-nasadkami-bity-golovki-udarnye-3-8',
+    into: 'nabory-instrumentov-i-specinstrument/torcevye-golovki',
+    why: '18 ударных головок 3/8"',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-udarnye/nabory-golovok-udarnyh',
+    into: 'ruchnoi-instrument/golovki-nabory',
+    why: '19 наборов ударных головок',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/golovki-udliniteli-udarnye',
+    into: 'nabory-instrumentov-i-specinstrument/torcevye-golovki',
+    why: 'пустой после переездов раздел',
+  },
+
+  // Torque wrenches: the flat 463 survive; the drive sizes from
+  // «Измерительный» move under them, the multipliers join their twin.
+  {
+    from: 'ruchnoi-instrument/izmeritelnyi/dinamometricheskie-klyuchi-1-2',
+    into: 'nabory-instrumentov-i-specinstrument/dinamometricheskie-klyuchi',
+    why: '50 ключей 1/2" — подразделом',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/izmeritelnyi/dinamometricheskie-klyuchi-3-8',
+    into: 'nabory-instrumentov-i-specinstrument/dinamometricheskie-klyuchi',
+    why: '22 ключей 3/8" — подразделом',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/izmeritelnyi/dinamometricheskie-klyuchi-1-4',
+    into: 'nabory-instrumentov-i-specinstrument/dinamometricheskie-klyuchi',
+    why: '16 ключей 1/4" — подразделом',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/izmeritelnyi/dinamometricheskie-klyuchi-3-4',
+    into: 'nabory-instrumentov-i-specinstrument/dinamometricheskie-klyuchi',
+    why: '16 ключей 3/4" — подразделом',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/izmeritelnyi/dinamometricheskie-klyuchi-1',
+    into: 'nabory-instrumentov-i-specinstrument/dinamometricheskie-klyuchi',
+    why: '8 ключей 1" — подразделом',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/izmeritelnyi/zapchasti-dlya-dinamometricheskih-klyuchei',
+    into: 'nabory-instrumentov-i-specinstrument/dinamometricheskie-klyuchi',
+    why: '18 запчастей — подразделом ключей',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/izmeritelnyi/reduktory-usiliteli',
+    into: 'nabory-instrumentov-i-specinstrument/usiliteli-krutyashchego-momenta',
+    why: '11 — те же усилители крутящего момента',
+  },
+
+  // Pliers in four places: the clean «Шарнирно-губцевый инструмент»
+  // survives, the kinds fold by what they are (a «Клещи зажимные» is a locking
+  // plier, which the other supplier calls «Зажим с фиксатором»).
+  {
+    from: 'ruchnoi-instrument/sharnirno-gubcevyi/kleshchi-zazhimnye',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument/zazhimy-s-fiksatorom',
+    why: '157 — то же, что «Зажимы с фиксатором»',
+  },
+  {
+    from: 'ruchnoi-instrument/sharnirno-gubcevyi/ploskogubcy',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument/ploskogubcy-i-dlinnogubcy',
+    why: '118 — то же, что «Плоскогубцы и длинногубцы»',
+  },
+  {
+    from: 'ruchnoi-instrument/sharnirno-gubcevyi/utkonosy',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument/ploskogubcy-i-dlinnogubcy',
+    why: '77 — то же, что «Плоскогубцы и длинногубцы»',
+  },
+  {
+    from: 'ruchnoi-instrument/sharnirno-gubcevyi/bokorezy-kusachki',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument/bokorezy',
+    why: '71 — то же, что «Бокорезы»',
+  },
+  {
+    from: 'ruchnoi-instrument/sharnirno-gubcevyi/zaklepochniki',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument/zaklepochniki',
+    why: '48 — то же, что «Заклепочники»',
+  },
+  {
+    from: 'ruchnoi-instrument/sharnirno-gubcevyi/nabory-sharnirno-gubcevye',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument/nabory-sharnirno-gubcevogo-instrumenta',
+    why: '25 — то же, что «Наборы шарнирно-губцевого инструмента»',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/gubcevyi-instrument/ploskogubcy-passatizhi',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument/passatizhi',
+    why: '37 — то же, что «Пассатижи»',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/gubcevyi-instrument/zazhimnoi-gubcevyi-instrument',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument/zazhimy-s-fiksatorom',
+    why: '35 — то же, что «Зажимы с фиксатором»',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/gubcevyi-instrument/tonkogubcy-kruglogubcy-dlinnogubcy',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument/ploskogubcy-i-dlinnogubcy',
+    why: '26 — то же, что «Плоскогубцы и длинногубцы»',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/gubcevyi-instrument/kleshchi',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument/kleshchi',
+    why: '23 — то же, что «Клещи»',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/gubcevyi-instrument/kusachki-bokorezy',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument/bokorezy',
+    why: '23 — то же, что «Бокорезы»',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/gubcevyi-instrument',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument',
+    why: 'пустой после переездов раздел',
+  },
+  {
+    from: 'ruchnoi-instrument/gubcevyi-instrument',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument',
+    why: '85 губцевых одним списком',
+  },
+  {
+    from: 'ruchnoi-instrument/sharnirno-gubcevyi',
+    into: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument',
+    why: '868; остальные виды (стопорные кольца, переставные клещи…) переезжают подразделами',
+  },
+
+  // Vises and clamps: one «Тиски, струбцины» in «Ручной инструмент».
+  {
+    from: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument/strubciny-ruchnye',
+    into: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/tiski-strubciny/strubciny',
+    why: '34 струбцин к 51',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/tiski-slesarnye',
+    into: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/tiski-strubciny/tiski-slesarnye',
+    why: '78 слесарных тисков к 25',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/tiski-strubciny',
+    into: 'ruchnoi-instrument/tiski-strubciny',
+    why: '76; струбцины и слесарные тиски переезжают подразделами',
+  },
+  {
+    from: 'ruchnoi-instrument/metalloobrabotka/tiski-nakovalni',
+    into: 'ruchnoi-instrument/tiski-strubciny',
+    why: '345 тисков и наковален — к тискам',
+  },
+
+  // Striking tools: sledgehammers to «Кувалды», punches and chisels to
+  // «Металлообработка», where the rest of them are.
+  {
+    from: 'nabory-instrumentov-i-specinstrument/slesarnye-udarnye-instrumenty/kuvaldy',
+    into: 'ruchnoi-instrument/universalnyi/kuvaldy',
+    why: '39 кувалд к 85',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/slesarnye-udarnye-instrumenty/vykolotki-kernery-zubila',
+    into: 'ruchnoi-instrument/metalloobrabotka/vykolotki-proboiniki',
+    why: '129 выколоток, кернеров и зубил к 117',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/slesarnye-udarnye-instrumenty/borodki',
+    into: 'ruchnoi-instrument/metalloobrabotka/vykolotki-proboiniki',
+    why: '16 бородков — к выколоткам',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/slesarnye-udarnye-instrumenty/doloto',
+    into: 'ruchnoi-instrument/metalloobrabotka/zubila',
+    why: '14 — к зубилам',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/slesarnye-udarnye-instrumenty/kiyanki',
+    into: 'ruchnoi-instrument/universalnyi/molotki',
+    why: 'одна киянка — к молоткам',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/slesarnye-udarnye-instrumenty',
+    into: 'ruchnoi-instrument/metalloobrabotka/vykolotki-proboiniki',
+    why: 'пустой после переездов раздел',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/molotki-kuvaldy-kiyanki',
+    into: 'ruchnoi-instrument/universalnyi/molotki',
+    why: '151 — к 297 молоткам',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/zubila-borodki-vykolotki',
+    into: 'ruchnoi-instrument/metalloobrabotka/vykolotki-proboiniki',
+    why: '3 — к выколоткам',
+  },
+
+  // Pry bars: «Монтировки, ломы» names both.
+  {
+    from: 'nabory-instrumentov-i-specinstrument/montirovki',
+    into: 'ruchnoi-instrument/universalnyi/montirovki-lomy',
+    why: '117 монтажек и лопаток — к 191',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/lomy-montirovki',
+    into: 'ruchnoi-instrument/universalnyi/montirovki-lomy',
+    why: '23 — туда же',
+  },
+
+  // Threading: the flat 1 412 «Резьбонарезной инструмент» survives.
+  {
+    from: 'ruchnoi-instrument/metalloobrabotka/metchiki-plashki-vorotki',
+    into: 'nabory-instrumentov-i-specinstrument/rezbonareznoi-instrument',
+    why: '226 — метчики, плашки, восстановление резьбы',
+  },
+  {
+    from: 'ruchnoi-instrument/metalloobrabotka/metchiki-plashki-nabory',
+    into: 'nabory-instrumentov-i-specinstrument/rezbonareznoi-instrument',
+    why: '85 — метчики, плашки, восстановление резьбы',
+  },
+  {
+    from: 'ruchnoi-instrument/metalloobrabotka/vosstanovlenie-rezby',
+    into: 'nabory-instrumentov-i-specinstrument/rezbonareznoi-instrument',
+    why: '72 — метчики, плашки, восстановление резьбы',
+  },
+  {
+    from: 'ruchnoi-instrument/metalloobrabatyvayushchii-instrument/metchiki-i-metchikoderzhateli',
+    into: 'nabory-instrumentov-i-specinstrument/rezbonareznoi-instrument',
+    why: '16 — метчики, плашки, восстановление резьбы',
+  },
+  {
+    from: 'ruchnoi-instrument/metalloobrabatyvayushchii-instrument/plashki-i-plashkoderzhateli',
+    into: 'nabory-instrumentov-i-specinstrument/rezbonareznoi-instrument',
+    why: '9 — метчики, плашки, восстановление резьбы',
+  },
+  {
+    from: 'ruchnoi-instrument/metalloobrabatyvayushchii-instrument/nabory-metchikov-i-plashek',
+    into: 'nabory-instrumentov-i-specinstrument/rezbonareznoi-instrument',
+    why: '4 — метчики, плашки, восстановление резьбы',
+  },
+  {
+    from: 'ruchnoi-instrument/metalloobrabatyvayushchii-instrument',
+    into: 'nabory-instrumentov-i-specinstrument/rezbonareznoi-instrument',
+    why: '31 — метчики, плашки, восстановление резьбы',
+  },
+  {
+    from: 'ruchnoi-instrument/metchiki-plashki',
+    into: 'nabory-instrumentov-i-specinstrument/rezbonareznoi-instrument',
+    why: '6 — метчики, плашки, восстановление резьбы',
+  },
+  {
+    from: 'ruchnoi-instrument/slesarno-stolyarnyi-instrument/nabory-sety-dlya-telezhek-i-yashchikov',
+    into: 'nabory-instrumentov-i-specinstrument/instrumenty-dlya-instrumentalnyh-telezhek',
+    why: '79 ложементов для тележек — к 359 таким же',
+  },
+
+  // Measuring: the specialist root's calipers, micrometers and gauges go to
+  // the measuring department; rulers, levels and tape measures fold into the
+  // ones it has.
+  {
+    from: 'nabory-instrumentov-i-specinstrument/instrument-dlya-lineino-uglovyh-izmerenii/ruletki',
+    into: 'izmeritelnyi-instrument/ruletki-mernye-lenty',
+    why: '50 рулеток — к рулеткам отдела',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/instrument-dlya-lineino-uglovyh-izmerenii/urovni',
+    into: 'izmeritelnyi-instrument/urovni',
+    why: '28 уровней — к уровням отдела',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/instrument-dlya-lineino-uglovyh-izmerenii/lineiki',
+    into: 'izmeritelnyi-instrument/lineiki',
+    why: '10 линеек — к линейкам отдела',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/instrument-dlya-lineino-uglovyh-izmerenii/dalnomery',
+    into: 'izmeritelnyi-instrument/dalnomery',
+    why: '4 дальномеров',
+  },
+  {
+    from: 'ruchnoi-instrument/izmeritelnyi/ruletki',
+    into: 'izmeritelnyi-instrument/ruletki-mernye-lenty',
+    why: '26 рулеток — к рулеткам отдела',
+  },
+  {
+    from: 'ruchnoi-instrument/izmeritelnyi/lineiki',
+    into: 'izmeritelnyi-instrument/lineiki',
+    why: '7 линеек — к линейкам отдела',
+  },
+  {
+    from: 'ruchnoi-instrument/izmeritelnyi/dalnomery-urovni',
+    into: 'izmeritelnyi-instrument/urovni',
+    why: '6 дальномеров и уровней — к уровням',
+  },
+  {
+    from: 'ruchnoi-instrument/izmeritelnyi/areometry',
+    into: 'nabory-instrumentov-i-specinstrument/areometry',
+    why: '21 ареометров к 29',
+  },
+  {
+    from: 'ruchnoi-instrument/izmeritelnyi',
+    into: 'izmeritelnyi-instrument',
+    why: 'остаток (щупы, толщиномеры, термометры) — в измерительный отдел',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/instrument-dlya-lineino-uglovyh-izmerenii',
+    into: 'izmeritelnyi-instrument',
+    why: '526 штангенциркулей, индикаторов, нутромеров — в измерительный отдел',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/mikrometry',
+    into: 'izmeritelnyi-instrument',
+    why: '350 микрометров — в измерительный отдел',
+    asChild: true,
+  },
+
+  // Whole generic sections re-homed under «Ручной инструмент» — last, after
+  // their twins were folded in. URLs, subsections and texts stay.
+  {
+    from: 'nabory-instrumentov-i-specinstrument/klyuchi',
+    into: 'ruchnoi-instrument',
+    why: 'общий ручной инструмент, не набор и не специнструмент',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/torcevye-golovki',
+    into: 'ruchnoi-instrument',
+    why: 'общий ручной инструмент, не набор и не специнструмент',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/otvertki',
+    into: 'ruchnoi-instrument',
+    why: 'общий ручной инструмент, не набор и не специнструмент',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/torcevye-nasadki-i-vstavki-bity',
+    into: 'ruchnoi-instrument',
+    why: 'общий ручной инструмент, не набор и не специнструмент',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/treshchotki',
+    into: 'ruchnoi-instrument',
+    why: 'общий ручной инструмент, не набор и не специнструмент',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/vorotki',
+    into: 'ruchnoi-instrument',
+    why: 'общий ручной инструмент, не набор и не специнструмент',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/udliniteli-dlya-treshchotok-i-golovok',
+    into: 'ruchnoi-instrument',
+    why: 'общий ручной инструмент, не набор и не специнструмент',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/perehodniki',
+    into: 'ruchnoi-instrument',
+    why: 'общий ручной инструмент, не набор и не специнструмент',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/sharniry-kardannye-dlya-udarnogo-instrumenta',
+    into: 'ruchnoi-instrument',
+    why: 'общий ручной инструмент, не набор и не специнструмент',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/dinamometricheskie-klyuchi',
+    into: 'ruchnoi-instrument',
+    why: 'общий ручной инструмент, не набор и не специнструмент',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/sharnirno-gubcevyi-instrument',
+    into: 'ruchnoi-instrument',
+    why: 'общий ручной инструмент, не набор и не специнструмент',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/rezbonareznoi-instrument',
+    into: 'ruchnoi-instrument',
+    why: 'общий ручной инструмент, не набор и не специнструмент',
+    asChild: true,
+  },
+
+  // Rules of 2026-12-04/05 whose keys never matched (the section is still
+  // there under another chain).
+  {
+    from: 'nabory-instrumentov-i-specinstrument/universalnoe-primenenie/semniki-gidravlicheskie',
+    into: 'nabory-instrumentov-i-specinstrument/semniki/semniki-gidravlicheskie',
+    why: '52 гидравлических съёмника к 32',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/universalnoe-primenenie/semniki',
+    into: 'nabory-instrumentov-i-specinstrument/semniki',
+    why: '416 съёмников к 2039',
+  },
+  {
+    from: 'pnevmaticheskii-instrument/instrument/produvochnye-pistolety',
+    into: 'pnevmaticheskii-instrument/produvochnye-pistolety',
+    why: '40 продувочных пистолетов к 129',
+  },
+  {
+    from: 'pnevmaticheskii-instrument/osnastka/fitingi',
+    into: 'pnevmaticheskii-instrument/pnevmoosnastka/fitingi',
+    why: '12 фитингов к 987 пневмофитингам',
+  },
+  {
+    from: 'elektroinstrument/obrabotka-betona/perforatory',
+    into: 'elektroinstrument/perforatory',
+    why: '27 перфораторов к 127',
+  },
+
+  // Screwdrivers, 2026-12-14 (owner: «делай»). ~400 screwdrivers sat in
+  // eight sections; the page Google showed for «шуруповерт» held 24 of them,
+  // at position 48–62 (Search Console 14.11–11.12). «Электроинструмент /
+  // Шуруповерты» becomes the one department: the exact name and a clean URL.
+  // The twins and the two mixed sections are merged in (their plain drills
+  // are sent on by `products/machine-routes.ts`), the kinds move under it as
+  // subsections and keep their URLs. Pneumatic screwdrivers, spare parts,
+  // bits and the cordless platform lines are left where they are.
+  {
+    from: 'elektroinstrument/obshchestroitelnyi-instrument/dreli/shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '10 шуруповёртов MAKITA — тот же раздел под «Дрелями»',
+  },
+  {
+    from: 'elektroinstrument/elektricheskie-dreli-shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '100 товаров: 85 дрелей-шуруповёртов и шуруповёртов, 10 дрелей уходят в «Дрели» по названию',
+  },
+  {
+    from: 'elektroinstrument/shurupoverty-elektrootvertki',
+    into: 'elektroinstrument/shurupoverty',
+    why: '60 товаров: 58 дрелей-шуруповёртов и шуруповёртов, 2 электроотвёртки',
+  },
+  {
+    from: 'elektroinstrument/obshchestroitelnyi-instrument/dreli/dreli-shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '12 сетевых дрелей-шуруповёртов — подразделом «Шуруповертов»',
+    asChild: true,
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornaya-tehnika/akkumulyatornye-dreli-shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '95 аккумуляторных дрелей-шуруповёртов — подразделом',
+    asChild: true,
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornaya-tehnika/akkumulyatornye-shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '39 аккумуляторных шуруповёртов — подразделом',
+    asChild: true,
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornaya-tehnika/akkumulyatornye-udarnye-dreli-shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '33 ударные дрели-шуруповёрта — подразделом',
+    asChild: true,
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornaya-tehnika/akkumulyatornye-lentochnye-shurupoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: 'ленточный шуруповёрт — подразделом (адрес с показами)',
+    asChild: true,
+  },
+  {
+    from: 'elektroinstrument/vintoverty',
+    into: 'elektroinstrument/shurupoverty',
+    why: '59 винтовёртов — подразделом, под запрос «импакт»',
+    asChild: true,
+  },
+
+  // Metal drills, angle grinders and impact wrenches, 2026-12-14 (owner:
+  // «давай свёрла плюс УШМ и гайковёрты»), the same way as the screwdrivers:
+  // one department per kind (`seo/obedinenie-razdelov-2026-12-14.md`, part 2).
+  //
+  // ~1 200 metal drills sat in 11 sections — «сверло по металлу» is
+  // 135 936 a month in Wordstat, and our page for it stood at 33. They
+  // gather in the advertised «Оснастка»: the spiral and stepped sections
+  // move under «Сверла по металлу» with their URLs (articles show products
+  // of both by slug), the hand-tool «Сверла, фрезы» (315 metal drills and
+  // 39 stepped) is merged in; concrete and wood drills, reamers and
+  // extractor sets are sent on by name (`products/accessory-routes.ts`,
+  // `metalDrillRouteFor`).
+  {
+    from: 'nabory-instrumentov-i-specinstrument/rezhushchii-instrument/sverla-spiralnye-po-metallu',
+    into: 'osnastka-k-elektroinstrumentu/sverlenie/sverla-po-metallu',
+    why: '569 спиральных свёрл по металлу — подразделом «Свёрл по металлу», адрес остаётся (на него ссылаются статьи)',
+    asChild: true,
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/rezhushchii-instrument/sverla-stupenchatye',
+    into: 'osnastka-k-elektroinstrumentu/sverlenie/sverla-po-metallu',
+    why: '19 ступенчатых свёрл — подразделом «Свёрл по металлу»',
+    asChild: true,
+  },
+  {
+    from: 'ruchnoi-instrument/metalloobrabotka/sverla-frezy',
+    into: 'osnastka-k-elektroinstrumentu/sverlenie/sverla-po-metallu',
+    why: '369 товаров: 315 свёрл по металлу и 39 ступенчатых, фрез нет',
+  },
+
+  // Angle grinders: 275 in seven sections, two general and two cordless
+  // twins. The survivor carries «болгарки» in its name and sits right under
+  // «Электроинструмент»; the other one brings its one- and two-handed
+  // subsections. The cordless twins fold into the shorter «Аккумуляторные
+  // УШМ» (the one with impressions), which becomes a subsection.
+  {
+    from: 'elektroinstrument/obshchestroitelnyi-instrument/ugloshlifmashiny',
+    into: 'elektroinstrument/uglovye-shlifmashiny-bolgarki',
+    why: '96 УШМ с подразделами одноручных и двуручных к 86 в «Угловых шлифмашинах (болгарках)»',
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornaya-tehnika/akkumulyatornye-ugloshlifmashiny',
+    into: 'elektroinstrument/akkumulyatornye-ushm',
+    why: '50 аккумуляторных УШМ к 28 — один вид под двумя названиями',
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornye-ushm',
+    into: 'elektroinstrument/uglovye-shlifmashiny-bolgarki',
+    why: 'аккумуляторные УШМ — подразделом «Угловых шлифмашин»',
+    asChild: true,
+  },
+
+  // Impact wrenches: 294 in seven sections.
+  {
+    from: 'elektroinstrument/obshchestroitelnyi-instrument/gaikoverty',
+    into: 'elektroinstrument/gaikoverty',
+    why: '7 сетевых гайковёртов — тот же раздел под «Общестроительным инструментом»',
+  },
+  {
+    from: 'elektroinstrument/akkumulyatornaya-tehnika/akkumulyatornye-gaikoverty',
+    into: 'elektroinstrument/gaikoverty',
+    why: '79 аккумуляторных гайковёртов — подразделом «Гайковертов»',
+    asChild: true,
+  },
+  {
+    from: 'elektroinstrument/gaikoverty-akkumulyatornye-udarnye',
+    into: 'elektroinstrument/gaikoverty',
+    why: '94 ударных аккумуляторных — подразделом «Гайковертов»',
+    asChild: true,
+  },
+
+  // Left over from folding «Измерительные приборы и инструменты» into
+  // «Измерительный инструмент» the same night: the same kinds named twice.
+  {
+    from: 'izmeritelnyi-instrument/lazernye-niveliry',
+    into: 'izmeritelnyi-instrument/niveliry-lazernye-i-postroiteli-ploskostei',
+    why: '8 лазерных нивелиров к 16 — один вид под двумя названиями',
+  },
+  {
+    from: 'izmeritelnyi-instrument/lazernye-dalnomery',
+    into: 'izmeritelnyi-instrument/dalnomery',
+    why: '4 лазерных дальномера к 14 дальномерам',
+  },
+  {
+    from: 'izmeritelnyi-instrument/uglomery',
+    into: 'izmeritelnyi-instrument/uglomery-lineiki-stroitelnye',
+    why: '7 угломеров к 21 в «Угломеры, линейки строительные»',
+  },
+  {
+    from: 'izmeritelnyi-instrument/urovni-ruchnye-uklonomery',
+    into: 'izmeritelnyi-instrument/urovni',
+    why: '31 ручной уровень к 145 уровням',
+  },
+
+  // Pipe cutters in three places, 30 together.
+  {
+    from: 'ruchnoi-instrument/truborezy',
+    into: 'ruchnoi-instrument/metalloobrabotka/truborezy',
+    why: '8 труборезов к 13 в «Металлообработке»',
+  },
+  {
+    from: 'nabory-instrumentov-i-specinstrument/truborezy',
+    into: 'ruchnoi-instrument/metalloobrabotka/truborezy',
+    why: '9 труборезов — туда же, это не специнструмент',
+  },
 ];
 
 /**
@@ -345,14 +1496,19 @@ export function taxonomyMergeProblems(
   merges: TaxonomyMerge[] = TAXONOMY_MERGES,
 ): string[] {
   const problems: string[] = [];
-  const targets = new Set(merges.map((merge) => merge.into));
+  // A merge target that is merged on again is a chain; a merge target that is
+  // then *moved* is the normal order (fold the twin in, then re-home the
+  // survivor), so moves are left out of this check.
+  const targets = new Set(
+    merges.filter((merge) => !merge.asChild).map((merge) => merge.into),
+  );
   const seen = new Set<string>();
 
-  for (const { from, into } of merges) {
+  for (const { from, into, asChild } of merges) {
     if (from === into) problems.push(`${from}: сливается сама в себя`);
     if (seen.has(from)) problems.push(`${from}: правило повторяется`);
     seen.add(from);
-    if (targets.has(from)) {
+    if (!asChild && targets.has(from)) {
       problems.push(`${from}: и источник, и цель другого правила`);
     }
     if (into.startsWith(`${from}/`)) {

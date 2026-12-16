@@ -2,6 +2,7 @@ import { Cron } from '@nestjs/schedule';
 import { Injectable } from '@nestjs/common';
 import { ParserSettingsService } from '../parser-settings.service';
 import { ParserJobsService } from '../parser-jobs.service';
+import { isPriceSweepHour } from '../price-sweep';
 
 const SOURCE_CODE = 'tools-by';
 
@@ -43,6 +44,19 @@ export class ToolsByCron {
   async revalidateMonthly() {
     if (!(await this.isEnabled())) return;
     this.jobs.runFromCron(SOURCE_CODE, 'revalidate');
+  }
+
+  /**
+   * Prices and stock from the listings (`ToolsByPriceSweepService`), every
+   * `cron.tools-by.priceSweepHours` hours (UTC, from midnight). At :25 the
+   * :10 batch is usually done; the :40 slot is skipped while the pass runs.
+   */
+  @Cron('0 25 * * * *')
+  async sweepPrices() {
+    if (!(await this.isEnabled())) return;
+    const hours = await this.settings.getPriceSweepHours(SOURCE_CODE);
+    if (!isPriceSweepHour(new Date(), hours)) return;
+    this.jobs.runFromCron(SOURCE_CODE, 'prices', { waitForLock: true });
   }
 
   private isEnabled() {

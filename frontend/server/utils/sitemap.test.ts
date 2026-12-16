@@ -1,20 +1,74 @@
 // node --experimental-strip-types --test server/utils/*.test.ts (npm test)
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { categoryUrls, latestLastmod, type SitemapSnapshot } from './sitemap.ts'
+import { categoryUrls, latestLastmod, productChunkCount, productUrls, renderSitemapIndex, renderUrlset, staticUrls, type SitemapSnapshot } from './sitemap.ts'
 
-const snapshot = (categories: SitemapSnapshot['categories']): SitemapSnapshot => ({
-  products: [],
-  categories,
+const PHOTO = 'https://storage-1339.s3hoster.by/gost-by-media/v/7d/7d31936cca4ce9b13180ec2a4a72bd73d4f03576/640.webp'
+
+const snapshot: SitemapSnapshot = {
+  top: [],
+  products: [
+    { slug: 'a-tovar', lastmod: '2026-11-28T10:00:00.000Z', image: PHOTO },
+    { slug: 'b-tovar', lastmod: '2026-11-01T00:00:00.000Z' },
+  ],
+  categories: [],
   landings: [],
   articles: [],
+  brands: [],
   fetchedAt: 0,
+}
+
+test('a product with a photo lists it as <image:image>, one without does not', () => {
+  const xml = renderUrlset(productUrls('https://gost.by', snapshot, 'products', 1))
+  assert.match(xml, /<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9" xmlns:image="http:\/\/www\.google\.com\/schemas\/sitemap-image\/1\.1">/)
+  assert.ok(xml.includes(`<loc>https://gost.by/product/a-tovar</loc>
+    <lastmod>2026-11-28T10:00:00.000Z</lastmod>
+    <image:image>
+      <image:loc>${PHOTO}</image:loc>
+    </image:image>`))
+  const second = xml.slice(xml.indexOf('b-tovar'))
+  assert.ok(!second.slice(0, second.indexOf('</url>')).includes('image:'))
 })
+
+test('a file with no photo at all keeps the plain namespace', () => {
+  const xml = renderUrlset([{ loc: 'https://gost.by/catalog/krepezh' }])
+  assert.match(xml, /<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9">/)
+  assert.ok(!xml.includes('image:'))
+})
+
+test('the sitemap index never carries an image', () => {
+  const xml = renderSitemapIndex([{ loc: 'https://gost.by/sitemap-products-1.xml', image: PHOTO }])
+  assert.ok(!xml.includes('image:'))
+})
+
+test('an image URL is escaped like any other', () => {
+  const xml = renderUrlset([{ loc: 'https://gost.by/product/x', image: 'https://cdn.example/a.webp?x=1&y=2' }])
+  assert.ok(xml.includes('<image:loc>https://cdn.example/a.webp?x=1&amp;y=2</image:loc>'))
+})
+
+test('brand pages go to the static sitemap', () => {
+  const urls = staticUrls('https://gost.by', { ...snapshot, brands: ['makita', 'starfix'] }).map(url => url.loc)
+  assert.ok(urls.includes('https://gost.by/brand/makita'))
+  assert.ok(urls.includes('https://gost.by/brand/starfix'))
+  assert.ok(urls.includes('https://gost.by/brand'))
+})
+
+test('complete cards get files of their own; the rest keep sitemap-products', () => {
+  const split: SitemapSnapshot = { ...snapshot, top: [{ slug: 'c-tovar' }] }
+  assert.equal(productChunkCount(split, 'top'), 1)
+  assert.equal(productChunkCount(split, 'products'), 1)
+  assert.deepEqual(productUrls('https://gost.by', split, 'top', 1).map(url => url.loc), ['https://gost.by/product/c-tovar'])
+  // No top file while there is nothing in it; the products file is always there.
+  assert.equal(productChunkCount(snapshot, 'top'), 0)
+  assert.equal(productChunkCount({ ...snapshot, products: [] }, 'products'), 1)
+})
+
+const withCategories = (categories: SitemapSnapshot['categories']): SitemapSnapshot => ({ ...snapshot, categories })
 
 test('a category URL carries the date its own text changed', () => {
   // Until 2026-12-16 category URLs had no lastmod at all, so 600 rewritten
   // section texts gave Google no reason to re-read the page.
-  const urls = categoryUrls('https://gost.by', snapshot([
+  const urls = categoryUrls('https://gost.by', withCategories([
     { slug: 'dalnomery', lastmod: '2026-12-16T20:00:00.000Z' },
   ]))
   assert.deepEqual(urls, [
@@ -23,7 +77,7 @@ test('a category URL carries the date its own text changed', () => {
 })
 
 test('a section nobody has written is listed without a date', () => {
-  const urls = categoryUrls('https://gost.by', snapshot([{ slug: 'bokaly' }]))
+  const urls = categoryUrls('https://gost.by', withCategories([{ slug: 'bokaly' }]))
   assert.equal(urls.length, 1)
   assert.equal(urls[0]!.loc, 'https://gost.by/catalog/bokaly')
   assert.equal(urls[0]!.lastmod, undefined)
@@ -32,7 +86,7 @@ test('a section nobody has written is listed without a date', () => {
 })
 
 test('the index reports the newest date of the file', () => {
-  const urls = categoryUrls('https://gost.by', snapshot([
+  const urls = categoryUrls('https://gost.by', withCategories([
     { slug: 'a', lastmod: '2026-12-01T00:00:00.000Z' },
     { slug: 'b' },
     { slug: 'c', lastmod: '2026-12-16T00:00:00.000Z' },

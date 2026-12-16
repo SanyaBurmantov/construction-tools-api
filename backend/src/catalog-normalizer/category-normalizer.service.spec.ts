@@ -66,6 +66,11 @@ class FakePrisma {
       ),
   };
 
+  // `resolveCategoryKey` looks here when a key is not a live pathKey.
+  categoryPathAlias = {
+    findUnique: () => Promise.resolve(null),
+  };
+
   category = {
     findMany: (args: {
       where?: Record<string, unknown>;
@@ -74,7 +79,9 @@ class FakePrisma {
       const where = args.where ?? {};
       let rows = this.categories;
 
-      if ('parentId' in where) rows = rows.filter((c) => c.parentId === null);
+      if ('parentId' in where) {
+        rows = rows.filter((c) => c.parentId === (where.parentId ?? null));
+      }
       if (where.slug) {
         const not = (where.slug as { not: string }).not;
         rows = rows.filter((c) => c.slug !== not);
@@ -274,6 +281,12 @@ function fakeMerges(prisma: FakePrisma) {
       }
       prisma.categories = prisma.categories.filter((c) => c.id !== fromId);
       return Promise.resolve({ movedProducts: 0 });
+    }),
+    moveUnder: jest.fn((id: string, parentId: string) => {
+      prisma.writes += 1;
+      const row = prisma.categories.find((c) => c.id === id);
+      if (row) row.parentId = parentId;
+      return Promise.resolve({ ok: true, moved: true, merged: false });
     }),
   };
 }

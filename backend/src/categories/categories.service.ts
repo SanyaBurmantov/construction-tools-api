@@ -41,6 +41,11 @@ type CountedTree = {
   roots: CategoryTreeNode[];
 };
 
+/** Two names that differ only in case, «ё» or spaces are one name. */
+const sameName = (left: string, right: string) =>
+  left.trim().toLowerCase().replace(/ё/g, 'е') ===
+  right.trim().toLowerCase().replace(/ё/g, 'е');
+
 @Injectable()
 export class CategoriesService {
   private readonly logger = new Logger(CategoriesService.name);
@@ -111,21 +116,27 @@ export class CategoriesService {
     const out = new Map<string, CategoryTreeNode>();
     for (const id of ids) {
       const node = nodes.get(id);
-      if (!node || node.productCount <= 0) continue;
-      let listable = true;
-      for (
-        let at: CategoryTreeNode | undefined = node;
-        at;
-        at = at.parentId ? nodes.get(at.parentId) : undefined
-      ) {
-        if (!at.isVisible || at.slug === FALLBACK_CATEGORY_SLUG) {
-          listable = false;
-          break;
-        }
+      if (node && this.isListable(node, nodes)) {
+        out.set(id, { ...node, children: [] });
       }
-      if (listable) out.set(id, { ...node, children: [] });
     }
     return out;
+  }
+
+  /** Visible, with published products, under no switched-off ancestor and not the fallback. */
+  private isListable(
+    node: CategoryTreeNode,
+    nodes: Map<string, CategoryTreeNode>,
+  ): boolean {
+    if (node.productCount <= 0) return false;
+    for (
+      let at: CategoryTreeNode | undefined = node;
+      at;
+      at = at.parentId ? nodes.get(at.parentId) : undefined
+    ) {
+      if (!at.isVisible || at.slug === FALLBACK_CATEGORY_SLUG) return false;
+    }
+    return true;
   }
 
   /**
@@ -233,6 +244,12 @@ export class CategoriesService {
       seoDescription: category.seoDescription,
       isVisible: category.isVisible,
       productCount: node?.productCount ?? 0,
+      nameShared: [...nodes.values()].some(
+        (other) =>
+          other.id !== category.id &&
+          sameName(other.name, category.name) &&
+          this.isListable(other, nodes),
+      ),
       ancestors,
       children,
     };

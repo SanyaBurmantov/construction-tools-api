@@ -86,6 +86,17 @@ function createService(
     ),
     // The row lock taken before the field locks are read.
     $executeRaw: jest.fn(() => Promise.resolve(1)),
+    // The parsers' fallback is the category with id `fallback`.
+    category: {
+      findUnique: jest.fn(({ where }: { where: { id: string } }) =>
+        Promise.resolve({
+          slug:
+            where.id === 'fallback'
+              ? 'unmapped-supplier-products'
+              : `slug-${where.id}`,
+        }),
+      ),
+    },
     product: {
       findUnique: jest.fn(({ where }: { where: { id: string } }) =>
         Promise.resolve({
@@ -395,6 +406,46 @@ describe('ProductIdentityService parser invariants', () => {
       name: 'Молоток',
       contentUpdatedAt: expect.any(Date),
     });
+  });
+
+  it('never moves a placed product back into the fallback', async () => {
+    const { service, updated } = createService({
+      offers: { 's1|https://x/1': 'product-7' },
+      current: { 'product-7': { categoryId: 'covers' } },
+    });
+
+    await service.save({
+      sourceId: 's1',
+      url: 'https://x/1',
+      baseSlug: 'x',
+      data: {
+        update: { categoryId: 'fallback', sku: 'S' },
+        create: { name: 'x', slug: 'x' },
+      } as never,
+    });
+
+    // The supplier still files it nowhere; FallbackPlacementService put it
+    // into a real category, and that stays.
+    expect(updated[0].data).toEqual({ sku: 'S' });
+  });
+
+  it('a supplier moving a product to a real category still moves it', async () => {
+    const { service, updated } = createService({
+      offers: { 's1|https://x/1': 'product-7' },
+      current: { 'product-7': { categoryId: 'covers' } },
+    });
+
+    await service.save({
+      sourceId: 's1',
+      url: 'https://x/1',
+      baseSlug: 'x',
+      data: {
+        update: { categoryId: 'seat-covers' },
+        create: { name: 'x', slug: 'x' },
+      } as never,
+    });
+
+    expect(updated[0].data).toEqual({ categoryId: 'seat-covers' });
   });
 
   it('leaves fields an admin corrected alone on re-parse', async () => {

@@ -10,6 +10,9 @@ import { ThToolsParserService } from './sites/th-tools-source.parser';
 import { ToolsByParserService } from './sites/tools-by-source.parser';
 import { B2bitParserService } from './sites/b2bit-source.parser';
 import { DukonParserService } from './sites/dukon.parser';
+import { ThToolsPriceSweepService } from './sites/th-tools-price-sweep.service';
+import { ToolsByPriceSweepService } from './sites/tools-by-price-sweep.service';
+import { DukonPriceSweepService } from './sites/dukon-price-sweep.service';
 
 /** What an admin request may pass to a job. */
 export type JobParams = {
@@ -74,6 +77,9 @@ export class ParserJobsService {
     private readonly toolsBy: ToolsByParserService,
     private readonly dukon: DukonParserService,
     private readonly b2bit: B2bitParserService,
+    private readonly thToolsPrices: ThToolsPriceSweepService,
+    private readonly toolsByPrices: ToolsByPriceSweepService,
+    private readonly dukonPrices: DukonPriceSweepService,
   ) {}
 
   /** Jobs a source has, in the order they make sense to an operator. */
@@ -128,6 +134,13 @@ export class ParserJobsService {
                   ),
           },
           {
+            name: 'prices',
+            label: 'Обновить цены и наличие',
+            description:
+              'Проходит списки разделов th-tool.by по 200 товаров на странице (~200 запросов, ~20 минут на весь каталог) и обновляет цену и наличие у товаров в продаже. Товары, пропавшие из списков, ставит первыми в очередь на полное чтение. По расписанию — раз в N часов (настройка источника).',
+            run: () => this.thToolsPrices.run(),
+          },
+          {
             name: 'revalidate',
             label: 'Перечитать всё',
             description:
@@ -155,6 +168,13 @@ export class ParserJobsService {
               ),
           },
           {
+            name: 'prices',
+            label: 'Обновить цены и наличие',
+            description:
+              'Проходит списки 20 разделов tools.by (по 25 товаров на запрос) и обновляет цену и наличие у товаров в продаже. Товары, пропавшие из списков, ставит первыми в очередь на полное чтение. По расписанию — раз в N часов (настройка источника).',
+            run: () => this.toolsByPrices.run(),
+          },
+          {
             name: 'revalidate',
             label: 'Перечитать всё',
             description:
@@ -180,6 +200,13 @@ export class ParserJobsService {
                 params?.limit ?? (await this.settings.getBatchLimit(code)),
                 1,
               ),
+          },
+          {
+            name: 'prices',
+            label: 'Обновить цены и наличие',
+            description:
+              'Проходит списки верхних разделов каталога dukon.by (по 24 товара на страницу) и обновляет цену и наличие у товаров в продаже. Товары, пропавшие из списков, ставит первыми в очередь на полное чтение, новые — в очередь. По расписанию — раз в N часов (настройка источника).',
+            run: () => this.dukonPrices.run(),
           },
           {
             name: 'revalidate',

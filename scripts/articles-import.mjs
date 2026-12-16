@@ -5,15 +5,16 @@
  * same checks and the IndexNow ping apply. Upserts by slug: a new file is
  * created, an existing article gets the file's fields. No dependencies.
  *
- *   ADMIN_TOKEN=… node scripts/articles-import.mjs [dir] [--api URL] [--publish] [--dry-run]
+ *   ADMIN_TOKEN=… node scripts/articles-import.mjs [dir] [--api URL] [--only slug,slug] [--publish] [--dry-run]
+ *   Set GOST_ARTICLES_BEARER_TOKEN instead for an authenticated admin session.
  *
  * --api      the backend base URL (default http://localhost:8000 — inside the
  *            API container, as the category-text scripts run on prod)
+ * --only     import these slugs and check their links before writing
  * --publish  publish every imported article; without it a new article is a
  *            draft and an existing one keeps its published state
- * --dry-run  parse, resolve categories, check every site link of the body
- *            (`/catalog/…` in the tree, `/spravochnik|stati/…` among the
- *            files or already on the site), print the plan, write nothing
+ * --dry-run  parse, resolve categories, check relative catalogue, product and
+ *            article links, print the plan, write nothing
  *
  * File format: a `---` header of `key: value` lines (slug, section =
  * REFERENCE | GUIDE, title, seoTitle, seoDescription, lead, categories =
@@ -26,15 +27,13 @@ import path from 'node:path'
 const args = process.argv.slice(2)
 const flag = (name) => args.includes(name)
 const option = (name, fallback) => (args.includes(name) ? args[args.indexOf(name) + 1] : fallback)
-const dir = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--api') ?? 'content/articles'
+const dir = args.find((a, i) => !a.startsWith('--') && !['--api', '--only'].includes(args[i - 1])) ?? 'content/articles'
 const api = option('--api', process.env.API_URL || 'http://localhost:8000').replace(/\/+$/, '')
+const only = option('--only', '')
 const publish = flag('--publish')
 const dryRun = flag('--dry-run')
 const token = process.env.ADMIN_TOKEN
-if (!token && !dryRun) {
-  console.error('ADMIN_TOKEN is not set')
-  process.exit(1)
-}
+const bearer = process.env.GOST_ARTICLES_BEARER_TOKEN
 
 const REQUIRED = ['slug', 'section', 'title', 'seoTitle', 'seoDescription', 'lead']
 
@@ -62,7 +61,10 @@ export function parseFile(text) {
 async function call(method, url, body) {
   const res = await fetch(`${api}${url}`, {
     method,
-    headers: { 'content-type': 'application/json', 'x-admin-token': token ?? '' },
+    headers: {
+      'content-type': 'application/json',
+      ...(bearer ? { authorization: `Bearer ${bearer}` } : { 'x-admin-token': token }),
+    },
     body: body ? JSON.stringify(body) : undefined,
   })
   const text = await res.text()
@@ -71,6 +73,10 @@ async function call(method, url, body) {
 }
 
 async function main() {
+  if (flag('--only') && (!only?.trim() || only.startsWith('--'))) {
+    throw new Error('--only needs one or more comma-separated slugs')
+  }
+  if (!token && !bearer && !dryRun) throw new Error('Set ADMIN_TOKEN or GOST_ARTICLES_BEARER_TOKEN')
   const files = fs.readdirSync(dir).filter((f) => f.endsWith('.md')).sort()
   const articles = files.map((file) => {
     try {
@@ -79,6 +85,16 @@ async function main() {
       throw new Error(`${file}: ${error.message}`)
     }
   })
+  const slugs = new Set(only.split(',').map((slug) => slug.trim()).filter(Boolean))
+  if (only && !slugs.size) throw new Error('--only did not select any articles')
+  const byFileSlug = new Map(articles.map((article) => [article.slug, article]))
+  const selected = only
+    ? [...slugs].map((slug) => {
+        const article = byFileSlug.get(slug)
+        if (!article) throw new Error(`Unknown article slug: ${slug}`)
+        return article
+      })
+    : articles
 
   // Category slugs → ids from the storefront tree (visible, non-empty ones:
   // a link to any other would not render anyway).
@@ -90,14 +106,26 @@ async function main() {
   const STATIC = new Set(['/', '/catalog', '/sales', '/brand', '/delivery', '/organizaciyam', '/contacts', '/about', '/garantiya', '/usloviya', '/privacy', '/spravochnik', '/stati'])
   const PREFIX = { REFERENCE: '/spravochnik', GUIDE: '/stati' }
   const articlePaths = new Set(articles.map((a) => `${PREFIX[a.section]}/${a.slug}`))
-  const brokenLinks = (body) => {
+  const checkedProducts = new Map()
+  async function hasProduct(slug) {
+    if (checkedProducts.has(slug)) return checkedProducts.get(slug)
+    const response = await fetch(`${api}/products/${slug}`)
+    if (!response.ok && response.status !== 404) throw new Error(`Product ${slug}: HTTP ${response.status}`)
+    const found = response.ok && (await response.json()).slug === slug
+    checkedProducts.set(slug, found)
+    return found
+  }
+
+  const brokenLinks = async (body) => {
     const broken = []
     const links = [...body.matchAll(/\]\((\/[^)\s]*)\)/g)].map((m) => m[1].split('#')[0].split('?')[0])
     const blockCategories = [...body.matchAll(/^::products.*\bcategory=([a-z0-9-]+)/gm)].map((m) => `/catalog/${m[1]}`)
-    for (const link of [...links, ...blockCategories]) {
+    for (const link of new Set([...links, ...blockCategories])) {
       if (STATIC.has(link) || articlePaths.has(link)) continue
       const catalog = /^\/catalog\/([a-z0-9-]+)$/.exec(link)
       if (catalog && ids.has(catalog[1])) continue
+      const product = /^\/product\/([a-z0-9-]+)$/.exec(link)
+      if (product && await hasProduct(product[1])) continue
       broken.push(link)
     }
     return broken
@@ -105,8 +133,9 @@ async function main() {
 
   const existing = dryRun ? [] : await call('GET', '/admin/articles')
   const bySlug = new Map(existing.map((a) => [a.slug, a]))
+  const writes = []
   const report = []
-  for (const article of articles) {
+  for (const article of selected) {
     const unknown = article.categories.filter((slug) => !ids.has(slug))
     const payload = {
       slug: article.slug,
@@ -121,20 +150,23 @@ async function main() {
     }
     const current = bySlug.get(article.slug)
     const action = current ? 'update' : 'create'
-    if (!dryRun) {
-      if (current) await call('PATCH', `/admin/articles/${current.id}`, payload)
-      else await call('POST', '/admin/articles', payload)
-    }
+    writes.push({ current, payload })
     report.push({
       file: article.file,
       action,
       categories: payload.categoryIds.length,
       unknownCategories: unknown,
-      brokenLinks: brokenLinks(article.body),
+      brokenLinks: await brokenLinks(article.body),
     })
   }
-  console.log(JSON.stringify({ api, dryRun, publish, articles: report }, null, 1))
   const problems = report.filter((r) => r.unknownCategories.length || r.brokenLinks.length)
+  if (!dryRun && (!only || !problems.length)) {
+    for (const { current, payload } of writes) {
+      if (current) await call('PATCH', `/admin/articles/${current.id}`, payload)
+      else await call('POST', '/admin/articles', payload)
+    }
+  }
+  console.log(JSON.stringify({ api, dryRun, publish, articles: report }, null, 1))
   if (problems.length) {
     console.error(`${problems.length} article(s) with unknown categories or broken links`)
     process.exitCode = 2

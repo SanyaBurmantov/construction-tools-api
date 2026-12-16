@@ -5,7 +5,7 @@ title: Как восстановить сорванную резьбу
 seoTitle: Как восстановить сорванную резьбу: спиральные вставки, футорки, ремонтные наборы
 seoDescription: Способы восстановления резьбы: прогон метчиком, ремонтный размер, спиральная вставка, футорка-ввёртыш. Как пользоваться набором для восстановления резьбы М6, М8, М10, М12 и свечной резьбы.
 lead: Сорванная резьба в блоке двигателя, корпусе или детали — не повод менять деталь. Её восстанавливают до исходного размера вставкой или футоркой. Какие есть способы и как пользоваться ремонтным набором.
-categories: metalloobrabotka-vosstanovlenie-rezby, rezbonareznoi-instrument
+categories: rezbonareznoi-instrument
 ---
 ## Сначала оцените повреждение
 
@@ -41,6 +41,6 @@ categories: metalloobrabotka-vosstanovlenie-rezby, rezbonareznoi-instrument
 
 > Размер и шаг повреждённой резьбы определите до покупки набора — по [таблице шагов метрической резьбы](/spravochnik/shag-metricheskoi-rezby-tablica). Наборы делают под конкретный размер и шаг.
 
-::products category=metalloobrabotka-vosstanovlenie-rezby limit=8 title="Наборы для восстановления резьбы"
+::products search="восстановления резьбы" category=rezbonareznoi-instrument limit=8 title="Наборы для восстановления резьбы"
 
-::products search="набор" category=metalloobrabotka-metchiki-plashki-nabory limit=4 title="Наборы метчиков и плашек для прогона резьбы"
+::products search="набор метчиков" category=rezbonareznoi-instrument limit=4 title="Наборы метчиков и плашек для прогона резьбы"

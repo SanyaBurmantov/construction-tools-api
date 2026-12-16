@@ -3,6 +3,10 @@ import { SitemapsService } from './sitemaps/sitemaps.service';
 import { SitemapsModule } from './sitemaps/sitemaps.module';
 import { ThToolsCron } from './sites/th-tools.cron';
 import { ThToolsParserService } from './sites/th-tools-source.parser';
+import { ThToolsPriceSweepService } from './sites/th-tools-price-sweep.service';
+import { ToolsByPriceSweepService } from './sites/tools-by-price-sweep.service';
+import { PriceSweepWriter } from './price-sweep-writer.service';
+import { DukonPriceSweepService } from './sites/dukon-price-sweep.service';
 import { DukonParserService } from './sites/dukon.parser';
 import { DukonCron } from './sites/dukon.cron';
 import { ToolsByParserService } from './sites/tools-by-source.parser';
@@ -32,6 +36,10 @@ import { OffersModule } from '../offers/offers.module';
   providers: [
     SitemapsService,
     ThToolsParserService,
+    ThToolsPriceSweepService,
+    ToolsByPriceSweepService,
+    DukonPriceSweepService,
+    PriceSweepWriter,
     DukonParserService,
     ToolsByParserService,
     ToolsByCron,
@@ -63,6 +71,10 @@ import { OffersModule } from '../offers/offers.module';
   exports: [
     SitemapsService,
     ThToolsParserService,
+    ThToolsPriceSweepService,
+    ToolsByPriceSweepService,
+    DukonPriceSweepService,
+    PriceSweepWriter,
     DukonParserService,
     ToolsByParserService,
     B2bitParserService,

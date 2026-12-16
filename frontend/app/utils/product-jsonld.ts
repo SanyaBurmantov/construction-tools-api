@@ -54,3 +54,19 @@ export function jsonLdDescription(text: string | null | undefined, max: number =
   const words = space > max * 0.6 ? cut.slice(0, space) : cut
   return `${words.replace(/[\s,;:–—-]+$/u, '')}…`
 }
+
+/** «б/у» as a word: «Б/У», «б/у», «б / у» — not inside another word. */
+const USED_MARK = /(^|[^\p{L}])б\s*\/\s*у(?![\p{L}])/iu
+
+/**
+ * `Offer.itemCondition`. Used goods are marked by the supplier in the name
+ * («Б/у четырехстоечный подъемник ATIS…», «б/у Триммер … уцененный») or by
+ * the section they sit in («Подъёмники для СТО б/у»); every one of them was
+ * sent to Google as NewCondition, the б/у lifts included — the only niche
+ * where we are in the top ten (SEO audit, 14.12).
+ */
+export function offerItemCondition(names: Array<string | null | undefined>): string {
+  return names.some((name) => name && USED_MARK.test(name))
+    ? 'https://schema.org/UsedCondition'
+    : 'https://schema.org/NewCondition'
+}

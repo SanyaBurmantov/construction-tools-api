@@ -108,6 +108,22 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   The parsers' fallback «Неразобранные товары поставщиков»
   (`FALLBACK_CATEGORY_SLUG`) is created `isVisible: false`, so it is in no
   storefront listing; its URL and its products' URLs still work.
+  **It empties itself every night** (2026-12-14,
+  `products/fallback-placement.ts` + `catalog-normalizer/fallback-placement.service.ts`,
+  a step of the nightly normalizer after the category-fit repair): 671
+  products sat there, 73 added in December, and only an admin moved them. Each
+  goes to the category its closest **published** namesakes live in — ten
+  nearest by trigram `similarity` (`%`, `Product_name_idx`, ≥ 0.3); only a
+  neighbour of the same kind votes (head noun, `offers/item-kind.ts`); the
+  winner needs ≥ 3 votes and ≥ 70 % of them. Two guards from the measurement
+  on all 671 against the 124 752 published names (265 placed, the rest stay
+  hidden): a name of under three words («Прокладка (к-т)», «Втулка Б» voted
+  with spare parts into «Гайковерты») is left alone, and a category naming a
+  square-drive size the product does not have («Вороток 3/4''» → «1/2"
+  Воротки») is refused. ≤ 300 moves a night, `lockedFields: categoryId`
+  skipped. **The fallback never overrides a real category on re-parse**
+  (`forExistingProduct`): the supplier still files the item nowhere, and
+  without the guard every parse would hide it again until the next night.
 
 - **A product goes where its own name says, not where the supplier filed it**
   (2026-12-04, `products/category-fit.ts` + `parser/categories/product-category-fit.service.ts`).
@@ -189,6 +205,130 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   (`PATCH /admin/products/:id` `categoryId`, which locks the field) into the
   «Замки велосипедные» next door, and both texts were rewritten to match.
 
+- **Power-tool accessories live in «Оснастка», sorted by a written list**
+  (2026-12-09, owner: «сверла, буры, зенкеры — это разве не оснастка?»).
+  One supplier filed ~2 000 accessories under «Электроинструмент» beside the
+  machines: «Шлифовальная оснастка» (117), «Аксессуары и запчасти для
+  электроинструмента» (254) and a flat heap «Сверла, буры, зенкеры,
+  расходники» (1 662, 1 107 Milwaukee) — the advertised «Оснастка» page
+  lacked all of it. The first two are merges in `taxonomy-merges.ts`; the
+  heap has no twin, so it is merged into «Оснастка / Принадлежности» and
+  `products/accessory-routes.ts` sends each product on by what its name
+  **starts** with (drills by shank and material, hole saws by kind, discs by
+  diameter, bits, sockets, blades, chisels…): 1 582 of 1 927 real names
+  routed, the rest (thread dies, drain cables, covers, 300–400 mm cut-off
+  discs for chop saws) stay. It runs first in
+  `ProductCategoryFitService.verdictFor` — at parse and in the nightly repair
+  (`CATEGORY_FIT_RULE_VERSION` 2) — and only for products **directly** in
+  the heap or in «Принадлежности». A route's target missing on prod is
+  logged once (`Accessory route target … does not exist`) and moves nothing.
+  The pathKeys were derived from the names (SSH was refused that day), not
+  read off prod: check the normalizer log after the first night. A
+  `pathKey` is the chain of `generateSlug(name)` at creation — the URL slug
+  may carry a parent prefix (`elektroinstrument-perforatory`), the key does
+  not; only a category renamed since keeps an older key.
+  **The same day, the rest of «Электроинструмент»** (all 5 467 products
+  checked): whole sections merged — drill chucks (50) into «Патроны
+  сверлильные», work lights (199) into «Электротехника / Фонари», extension
+  cords (60) into «Удлинители для строительных и садовых работ», folding
+  workbenches (28 + 8 from a third place) into «Оборудование / Верстаки»,
+  MAKPAC / Xcase cases (22) into «Хранение инструмента / Ящики пластмассовые»
+  — and single items routed by name **anywhere under `elektroinstrument/`**
+  (245): the garden machines of the cordless lines (trimmers, mowers, blowers,
+  chainsaws, hedge trimmers, a snow thrower… → «Садовая техника»), router
+  bits, bench-grinder wheels, chainsaw chains and bars, socket extensions, a
+  thermal camera. A machine's name starts with the machine («Сверлильный
+  станок», «Фрезер», «Миксер строительный»), which is why every route is
+  anchored and «сверл» must be «сверло/сверла/сверл». Left on purpose:
+  batteries and chargers, «Запчасти», site vacuums, grinder and drill stands,
+  the lines' own radios.
+
+- **The roots, reviewed one by one** (2026-12-09, owner: «посмотри все
+  категории родительские и сделай всё по уму»). 65 roots for 126 k products,
+  a third of them a duplicate or a stray section. Duplicate roots fold by name
+  in `taxonomy.ts` (`Крепёж, метизы` → `Крепеж`, three welding roots into
+  one, two measuring roots, paint booths into «Окрасочное оборудование»,
+  heating and ventilation into «Климатическое», «Электрика» into
+  «Электротехническая продукция», «Диагностические линии», «Разметочные
+  машины», «Двери» → «Хозтовары», «Дача, отдых» → «Товары для дома»…).
+  Sections that belong to another root move by `taxonomy-merges.ts`: one
+  supplier's catch-all «Оборудование» (2 838) is dissolved section by section
+  into the departments we have as roots (fluids, hydraulics, tyre service,
+  lifts, body repair, welding, washing, chargers, furniture), and the empty
+  root is merged last so its address 301s instead of being pruned into a
+  404; generators into «Строительное оборудование / Электростанции»; storage
+  into «Хранение инструмента»; garden hand tools into «Садовая техника»;
+  driver bits from the specialist-tool root into «Оснастка». Left as they
+  are on purpose: «Пневматическое и гидравлическое оборудование» (advertised —
+  its URL is in the ads), the roots without sections («Стенды сход-развал»,
+  «Программное обеспечение для СТО» — a merge would put their products on a
+  root with no section).
+  **The same day, «Ручной инструмент» × «Наборы инструментов и
+  специнструмент»** (owner: «делай!»): two suppliers had filed the same
+  mechanic's tools under both — «Ключи» 4 027 and 3 443, bits twice,
+  ratchets and breaker bars three times, pliers four times, torque wrenches,
+  vises, thread-cutting, measuring. The generic hand tools now live in
+  «Ручной инструмент» (≈35.6 k); «Наборы и специнструмент» keeps what its name
+  says — sets and the car specialist tools (≈12.7 k); calipers, micrometers
+  and gauges went to «Измерительный инструмент». The survivor of a pair is
+  the clean address (`/klyuchi`, `/treshchotki`, `/torcevye-golovki`); kinds
+  fold by what they are, not by name (a «Клещи зажимные» is the other
+  supplier's «Зажим с фиксатором»; «Ключи комбинированные TOPTUL» is a brand,
+  not a kind). **A section under the wrong root is moved, not merged**
+  (`asChild: true` in `taxonomy-merges.ts` → `CategoryMergeService.moveUnder`):
+  it keeps its URL, subsections and text, its old keys become aliases, and a
+  same-named child of the new parent gets it merged in instead (no twin
+  siblings). Twins are folded in first, children before their parent, moves
+  last; a merge target that is moved afterwards is not a «chain» for
+  `taxonomyMergeProblems()`. The whole list was run on a copy of the prod
+  tree for two nights, with keys as name chains and as slug chains: 194
+  actions the first night, none the second, no key clash. Two rules warn
+  «merge skipped … does not exist» every night after they ran (their source
+  now resolves, through its alias, to the survivor) — expected, harmless.
+  **A key in a written list is resolved, not just looked up**
+  (`categories/resolve-category-key.ts`): a parser-created category keeps the
+  chain of its *names*, one a merge re-parented gets the chain of its
+  *slugs* (with the parent's prefix in the slug), and an exact lookup missed
+  12 of 86 keys — silently. Exact `pathKey` → `CategoryPathAlias` → a walk
+  down the tree by key segment (pathKey tail, slug, slug minus the parent
+  prefix, slugified name); two candidates for a segment resolve to nothing.
+  `mergeParallelSections` resolves each rule after the previous ones ran, and
+  the accessory routes resolve their targets the same way.
+
+- **One screwdriver department** (2026-12-14, owner: «делай»). ~400
+  screwdrivers sat in eight sections; the page Google showed for
+  «шуруповерт» (`elektroinstrument-shurupoverty`) held 24, at position 48–62.
+  `taxonomy-merges.ts` merges the twin under «Общестроительный инструмент /
+  Дрели» and two mixed supplier sections («Электрические
+  дрели-шуруповерты», «Шуруповерты, электроотвертки») into it, and moves the
+  kinds under it (`asChild`: corded drill-drivers, cordless, impact, collated,
+  «Винтоверты») with their URLs. The mixed sections brought 10 plain drills,
+  which `products/machine-routes.ts` sends on to «Дрели» / «Дрели ударные» by
+  name (`ProductCategoryFitService`, rule v3) — a cordless «Дрель … 60 Нм» is
+  a drill-driver and stays. Not merged: pneumatic screwdrivers, spare parts,
+  bits, the BULL/WORTEX one-battery lines (their 38 drill-drivers wait for a
+  check). Analysis: `seo/obedinenie-razdelov-2026-12-14.md` (drills and
+  compressors there too; compressors are already one section — no merge).
+  **The same day, three more kinds** (owner: «свёрла плюс УШМ и
+  гайковёрты»; Codex's part 2 of the same file ranked them). Metal drills —
+  ~1 200 in 11 sections, «сверло по металлу» 135 936 a month — gather in
+  «Оснастка / Сверление / Сверла по металлу»: the spiral and stepped
+  supplier sections move under it **with their URLs** (articles render
+  product blocks of `sverla-spiralnye-po-metallu` and `sverla-stupenchatye`
+  by slug — a merge would have emptied them), the hand-tool «Сверла, фрезы»
+  is merged in, and `metalDrillRouteFor` (`accessory-routes.ts`, rule v4)
+  sends on what a «по металлу» section holds that is not a metal drill: 58
+  SDS bits, 15 concrete and wood drills, 62 stepped drills to their section,
+  12 reamers and an extractor set to «Металлообработка» — simulated on all
+  1 126 names. Angle grinders: the two general sections merge into «Угловые
+  шлифмашины (болгарки)», the two cordless twins into «Аккумуляторные УШМ»,
+  which becomes its subsection. Impact wrenches: the 7-item twin merges into
+  «Электроинструмент / Гайковерты», both cordless sections become
+  subsections. **Why it stays fixed** (the cause, not the symptom): a merge
+  or a move leaves the supplier's old breadcrumb as a `CategoryPathAlias`,
+  so the next parse lands in the survivor; the routes run inside
+  `ProductIdentityService.save()`, so a re-parse cannot put a product back.
+
 - **A category named after a supplier's article number is not a category**
   (2026-12-06). «Аксессуары / Брелоки» had 14 children, 12 of them named
   `F0282`, `№838`, `L209`, `№081` … — KING's internal article groups, 90
@@ -255,6 +395,12 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   `/admin/duplicates` off such groups (th-tool.by also reuses one EAN per
   series). Articles of *different* suppliers prove nothing — each `sku` is
   that supplier's own number.
+  **A merge is the exception** (2026-12-15, owner: «почини дубли»): a
+  supplier does list one item twice under two articles — tools.by UB1103 /
+  UB1103-1, dukon GTE-OM3650 / GTE-OMЗ650 with a Cyrillic «З» — and an admin
+  merge of such a pair would be split again within ten minutes. `merge()` marks
+  the offers it moves `SourceProduct.merged`, and the split neither takes
+  them off nor counts their article (`planSplit`, the candidates query).
   **`Product.costPrice` comes from the most expensive offer in stock**
   (`best-offer.ts`; owner, 2026-11-23: «для пользователя показывать тот,
   который самый дорогой» — it was the cheapest until then), never from

@@ -176,7 +176,8 @@ const popularProducts = computed(() =>
 const heroLinks = computed(() => {
   const terms = popularSearches.value.terms
   if (terms.length >= 3) {
-    return terms.map(term => ({ key: `q:${term}`, label: term, to: `/catalog?search=${encodeURIComponent(term)}` }))
+    // Search results: closed in robots.txt, so no link equity to them.
+    return terms.map(term => ({ key: `q:${term}`, label: term, to: `/catalog?search=${encodeURIComponent(term)}`, rel: 'nofollow' }))
   }
   return topCategories.value.slice(0, 4).map(category => ({
     key: category.id,
@@ -280,7 +281,7 @@ useHead({
 
         <div class="hero-links">
           <span>Популярное:</span>
-          <NuxtLink v-for="link in heroLinks" :key="link.key" :to="link.to">
+          <NuxtLink v-for="link in heroLinks" :key="link.key" :to="link.to" :rel="link.rel">
             {{ link.label }}
           </NuxtLink>
         </div>
@@ -322,7 +323,7 @@ useHead({
       <article>
         <h3>Наличие</h3>
         <p>Цены и остатки обновляются каждый день — то, что видите в каталоге, актуально.</p>
-        <NuxtLink to="/catalog?inStock=1">Товары в наличии →</NuxtLink>
+        <NuxtLink to="/catalog?inStock=1" rel="nofollow">Товары в наличии →</NuxtLink>
       </article>
     </section>
 
@@ -362,7 +363,7 @@ useHead({
     <section v-if="popularProducts.length" class="block">
       <header class="block-head">
         <h2>Популярное у организаций</h2>
-        <UiButton variant="link" to="/catalog?inStock=1">Всё в наличии →</UiButton>
+        <UiButton variant="link" to="/catalog?inStock=1" rel="nofollow">Всё в наличии →</UiButton>
       </header>
       <div class="product-grid">
         <ProductCatalogCard
@@ -379,7 +380,7 @@ useHead({
     <section v-if="newest.data.length" class="block">
       <header class="block-head">
         <h2>Новинки</h2>
-        <UiButton variant="link" to="/catalog?sort=new">Смотреть все →</UiButton>
+        <UiButton variant="link" to="/catalog?sort=new" rel="nofollow">Смотреть все →</UiButton>
       </header>
       <div class="product-grid">
         <ProductCatalogCard v-for="product in newest.data" :key="product.id" :product="product" />

@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { reachGoal } from '~/utils/metrika'
+import { parseSpecFilters, serializeSpecFilters } from '~/utils/spec-filter'
 import type { BreadcrumbItem, CatalogProductsResponse, CategoryPage, FacetItem, SpecFacet, CatalogLanding } from '~/types/api'
 import { toCardProduct } from '~/composables/useProductActions'
+import { CATEGORY_SEE_ALSO } from '~/utils/category-see-also'
 
 
 const props = defineProps<{
@@ -117,31 +119,9 @@ const sort = computed(() => {
   return SORT_OPTIONS.some(option => option.value === raw) ? raw : 'default'
 })
 
-/**
- * Specification filters live in one query parameter as
- * `<specId>:<value>,<value>;<specId>:<value>` — one key keeps the URL readable
- * however many specifications the category has.
- */
 const specsRaw = computed(() => queryValue(route.query.specs) || '')
-const selectedSpecs = computed<Record<string, string[]>>(() => {
-  const result: Record<string, string[]> = {}
-  for (const chunk of specsRaw.value.split(';')) {
-    const separator = chunk.indexOf(':')
-    if (separator <= 0) continue
-    const id = chunk.slice(0, separator).trim()
-    const values = chunk.slice(separator + 1).split(',').map(v => v.trim()).filter(Boolean)
-    if (id && values.length) result[id] = values
-  }
-  return result
-})
+const selectedSpecs = computed(() => parseSpecFilters(specsRaw.value))
 const specFacets = computed<SpecFacet[]>(() => products.value?.facets?.specs || [])
-
-function serializeSpecs(map: Record<string, string[]>) {
-  return Object.entries(map)
-    .filter(([, values]) => values.length)
-    .map(([id, values]) => `${id}:${values.join(',')}`)
-    .join(';')
-}
 
 function toggleSpecValue(specId: string, value: string) {
   const next = { ...selectedSpecs.value }
@@ -149,14 +129,14 @@ function toggleSpecValue(specId: string, value: string) {
   next[specId] = current.includes(value)
     ? current.filter(v => v !== value)
     : [...current, value]
-  pushQuery({ specs: serializeSpecs(next) || undefined })
+  pushQuery({ specs: serializeSpecFilters(next) || undefined })
 }
 
 function clearSpec(specId: string) {
   const next = Object.fromEntries(
     Object.entries(selectedSpecs.value).filter(([id]) => id !== specId)
   )
-  pushQuery({ specs: serializeSpecs(next) || undefined })
+  pushQuery({ specs: serializeSpecFilters(next) || undefined })
 }
 const page = computed(() => Math.max(1, Number(queryValue(route.query.page)) || 1))
 const legacyCategoryId = computed(() => queryValue(route.query.categoryId))
@@ -387,6 +367,25 @@ function contextCount(id: string) {
  * a row of them: switch on "только со скидкой" at the top level and every
  * category without a discounted product stayed in the list reading "0".
  */
+/**
+ * «Смотрите также» (`utils/category-see-also.ts`): only the fields a card
+ * draws go into the payload, and a section that is gone, hidden or empty
+ * drops out — a dead link is worse than none.
+ */
+const { data: seeAlso } = await useAsyncData(
+  () => `catalog-see-also:${props.categorySlug || ''}`,
+  async () => {
+    const slugs = CATEGORY_SEE_ALSO[props.categorySlug || ''] ?? []
+    const pages = await Promise.all(slugs.map(slug =>
+      $fetch<CategoryPage>(`${apiBase}/categories/${slug}`).catch(() => null)
+    ))
+    return pages
+      .filter((page): page is CategoryPage => !!page && page.isVisible !== false && page.productCount > 0)
+      .map(page => ({ id: page.id, name: page.name, slug: page.slug, count: page.productCount, image: page.image ?? null }))
+  },
+  { default: () => [] }
+)
+
 const categoryLinks = computed(() => {
   const items = category.value
     ? category.value.children
@@ -652,6 +651,13 @@ const extraFiltersCount = computed(() => activeFiltersCount.value - (pathBrandId
 const canonicalPage = computed(() =>
   page.value > 1 && !extraFiltersCount.value && sort.value === 'default' ? page.value : 1
 )
+/**
+ * Page links are real `<a href>` only on the unfiltered default order. A
+ * filtered or re-sorted page canonicalises to the plain category, and its
+ * page links were 49 crawlable addresses of that kind on 30 pages (SEO audit,
+ * 14.12); there the pager stays buttons.
+ */
+const crawlablePages = computed(() => !extraFiltersCount.value && sort.value === 'default')
 const pageSuffix = computed(() => (page.value > 1 ? ` — страница ${page.value}` : ''))
 const landing = computed(() => props.landing ?? null)
 /**
@@ -660,11 +666,15 @@ const landing = computed(() => props.landing ?? null)
  * template already says better («… купить в Беларуси — цены»); the rule is
  * shared with the description, `utils/category-seo.ts`.
  */
+const titleName = computed(() => {
+  const current = category.value
+  return current ? categoryTitleName(current.name, current.ancestors.at(-1)?.name, current.nameShared) : ''
+})
 const pageTitle = computed(() => {
   if (landing.value) return `${landing.value.seoTitle}${pageSuffix.value} | Gost.by`
   const current = category.value
   const head = (current && writtenCategorySeo(current.seoTitle, current.name, SEO_TITLE_MIN))
-    ?? (current ? `${current.name} купить в Беларуси — цены` : 'Каталог инструмента и крепежа')
+    ?? (current ? `${titleName.value} купить в Беларуси — цены` : 'Каталог инструмента и крепежа')
   return `${head}${pageSuffix.value} | Gost.by`
 })
 /**
@@ -681,7 +691,7 @@ const pageDescription = computed(() => {
   const pageNote = page.value > 1 ? ` Страница ${page.value}.` : ''
   if (written) return written + pageNote
   const from = priceRange.value?.min ? `, цены от ${formatPrice(priceRange.value.min, 'BYN')}` : ''
-  return `${current.name} — ${pluralize(current.productCount, 'product')} в каталоге Gost.by${from}. `
+  return `${titleName.value} — ${pluralize(current.productCount, 'product')} в каталоге Gost.by${from}. `
     + `Оплата по счёту для организаций, доставка по Беларуси, самовывоз в Витебске.${pageNote}`
 })
 const listingUrl = computed(() =>
@@ -898,6 +908,21 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
       />
     </UiScroller>
 
+    <section v-if="seeAlso.length && !activeFiltersCount" class="category-browse" aria-labelledby="see-also-title">
+      <h2 id="see-also-title" class="content-title">Смотрите также</h2>
+      <div class="category-grid is-compact">
+        <UiCategoryCard
+          v-for="item in seeAlso"
+          :key="item.id"
+          :name="item.name"
+          :to="`/catalog/${item.slug}`"
+          :count="item.count"
+          :image="item.image"
+          variant="compact"
+        />
+      </div>
+    </section>
+
     <div class="layout">
       <UiDrawer v-model:open="filtersOpen" title="Фильтры">
         <CatalogFilters v-bind="filterProps" v-on="filterEvents" />
@@ -1023,7 +1048,7 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
           :page="page"
           :pages="products?.pagination.pages || 0"
           :total="products?.pagination.total"
-          :href-for="pageHref"
+          :href-for="crawlablePages ? pageHref : undefined"
           @change="setPage"
         />
       </div>

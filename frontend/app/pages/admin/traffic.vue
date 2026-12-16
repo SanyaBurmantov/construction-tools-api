@@ -159,6 +159,30 @@ const sourceColumns = [
   { key: 'source', label: 'Источник' },
   { key: 'visits', label: 'Визиты', align: 'end' as const, nowrap: true },
 ]
+/**
+ * Entry pages for today, 7 days or 30 days: texts are rewritten from each
+ * day's entries, and a page that brought people only today is lost under the
+ * 30-day leaders (owner, 2026-12-15).
+ */
+const landingPeriod = ref<'today' | 'week' | 'month'>('today')
+const landingPeriodTabs = [
+  { value: 'today', label: 'Сегодня' },
+  { value: 'week', label: '7 дней' },
+  { value: 'month', label: '30 дней' },
+]
+const periodPaths = computed(() => {
+  const r = report.value
+  if (!r) return null
+  return landingPeriod.value === 'month' ? r : r.periods[landingPeriod.value]
+})
+const landingRows = computed(() => periodPaths.value?.landings ?? [])
+const transitionRows = computed(() => periodPaths.value?.transitions ?? [])
+const transitionColumns = [
+  { key: 'from', label: 'Откуда' },
+  { key: 'path', label: 'Карточка' },
+  { key: 'visits', label: 'Переходы', align: 'end' as const, nowrap: true },
+]
+
 const landingColumns = [
   { key: 'path', label: 'Страница входа' },
   { key: 'visits', label: 'Визиты', align: 'end' as const, nowrap: true },
@@ -336,8 +360,9 @@ function referrerLabel(referrer: string | null): string {
             <template #cell-visits="{ row }">{{ formatCount(row.visits) }}</template>
           </UiTable>
         </UiCard>
-        <UiCard :title="urlListsIncludeRobots ? 'Страницы входа, 30 дней (с роботами)' : 'Страницы входа, 30 дней'">
-          <UiTable :columns="landingColumns" :rows="report.landings" row-key="path" empty-text="Визитов пока нет.">
+        <UiCard :title="urlListsIncludeRobots ? 'Страницы входа (с роботами)' : 'Страницы входа'">
+          <UiTabs v-model="landingPeriod" :tabs="landingPeriodTabs" />
+          <UiTable :columns="landingColumns" :rows="landingRows" row-key="path" empty-text="Визитов пока нет.">
             <template #cell-path="{ row }">
               <NuxtLink :to="row.path" target="_blank">{{ row.path }}</NuxtLink>
             </template>
@@ -345,6 +370,19 @@ function referrerLabel(referrer: string | null): string {
           </UiTable>
         </UiCard>
       </div>
+
+      <UiCard v-if="source === 'own'" title="Переходы в карточки — откуда открыли товар">
+        <UiTabs v-model="landingPeriod" :tabs="landingPeriodTabs" />
+        <UiTable :columns="transitionColumns" :rows="transitionRows" empty-text="Переходов пока нет.">
+          <template #cell-from="{ row }">
+            <NuxtLink :to="row.from" target="_blank">{{ row.from }}</NuxtLink>
+          </template>
+          <template #cell-path="{ row }">
+            <NuxtLink :to="row.path" target="_blank">{{ row.path }}</NuxtLink>
+          </template>
+          <template #cell-visits="{ row }">{{ formatCount(row.visits) }}</template>
+        </UiTable>
+      </UiCard>
 
       <UiCard v-if="source === 'own'" title="Последние «не найдено»">
         <UiTable :columns="recentColumns" :rows="report.recentNotFound" row-key="id" empty-text="Пока не было.">

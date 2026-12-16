@@ -43,6 +43,7 @@ code default*, and the admin writes the rows via `PATCH /admin/parser/cron` and
 | request delay | `parser.<code>.requestDelayMs` | `<SOURCE>_REQUEST_DELAY_MS` |
 | crawl page cap | `parser.<code>.maxPages` | `<SOURCE>_DISCOVERY_MAX_PAGES` |
 | categories per run | `cron.<code>.categoryBatchLimit` | `<SOURCE>_CATEGORY_BATCH_LIMIT` |
+| price sweep every N h (0 = off; th-tools, tools-by, dukon) | `cron.<code>.priceSweepHours` | `<SOURCE>_PRICE_SWEEP_HOURS` (default 4; dukon 8) |
 | category filters | `parser.<code>.category{Include,Exclude}` | `<SOURCE>_CATEGORY_*_REGEX` |
 | proxies | table `ParserProxy` (name + url) | `PARSER_PROXY_URL` (listed last, read-only) |
 | proxy of a source | `parser.<code>.proxyId` (`''` = none) | — (default: none, direct) |
@@ -73,6 +74,79 @@ not CSS classes, because the shop's theme markup churns. Switching a category
 off in the admin also sets `SourceCategory.isEnabled = false` for that branch,
 and the product parser skips (not fails) anything whose breadcrumb chain hits a
 disabled row — so an admin toggle stops the import, not just the crawl.
+
+**Prices and stock come from the listings, not only from product pages**
+(th-tool.by, 2026-12-10; owner: «нужны цены и наличие первостепенно»). The
+full parse is one product page per request — 150 per half hour behind the
+3 s delay — so a lap of ~40k products is 5–7 days and a card's price was up
+to a week old. A th-tool.by section listing carries 200 cards with price
+and availability (cookie `products_per_page=200`; 1000 is ignored and falls
+back to 30), so `ThToolsPriceSweepService` (`sites/th-tools-price-sweep*.ts`
++ pure `th-tools-listing.parse.ts`) reads the whole catalogue in ~200
+requests (204 pages, 16 min, 260 MB in a full test pass on 2026-12-10; through the paid proxy against ~15 GB for 40k
+product pages) and runs every `cron.th-tools.priceSweepHours` hours (cron
+at :15, UTC hours divisible by N; job `th-tools-prices`, button «Обновить
+цены и наличие»). Same politeness: one request at a time, the source delay,
+lock and route. Listing card prices were checked equal to the product
+pages' `itemprop` values. Rules (`sweepAction`, tested):
+- **A card without a price never withdraws one.** Listings show items out
+  of stock without a price (14 716 of 39 650 cards on 2026-12-10) while
+  their product pages still quote one (12 of 12 checked); the first
+  release nulled those prices through `offerPrice` and was fixed before its
+  first scheduled run. Only the full parse nulls a price.
+- It writes only an offer's `price`, `stock` (+ the snapshot's
+  `source.inStock`, which `pickBestOffer` reads) and `lastSync`, then
+  `recomputeFromOffers` — PricingService stays the only price writer.
+- **Only live offers**: product `PUBLISHED` and a price on our offer. A
+  product the nightly normalizer hid (footwear, a filter) keeps a priced
+  offer, and re-pricing it would let `publishIfReady` republish it — the
+  listing has no breadcrumbs to apply filters with.
+- What it cannot judge goes to the full parse by moving the queue row to
+  the front (`visitedAt = epoch`, after never-seen URLs): a live in-stock
+  offer **missing from every listing** of a complete pass (listings carry
+  out-of-stock items too, so a missing one is likely removed), and a priced card whose offer has no
+  price on our side. Unknown listing URLs are queued as new.
+- A pass with a failed page is incomplete: nothing is requeued as missing.
+  A pass that sees under half the live offers (`MIN_SEEN_SHARE`) is
+  reported failed — the markup or the page size changed.
+- Sections come from the home page menu (`/category/<one>/`), minus
+  `promotion` (a collection of items that live in their own sections).
+Texts, photos, specs and new products stay with the full parse.
+The database half is shared — `parser/price-sweep-writer.service.ts`
+(`PriceSweepWriter`: apply a page, requeue, the seen-share check) over the
+pure `parser/price-sweep.ts` (`sweepAction`, `isPriceSweepHour`); a
+supplier sweep only fetches its listings and parses its cards.
+**tools.by** (`sites/tools-by-price-sweep.service.ts` + pure
+`tools-by-listing.parse.ts`, cron :25): the 20 top sections come from the
+`catalog.filters` snapshot (the menu is lazy-loaded), 25 rows a request —
+the first page, then Livewire `loadMore` (`ToolsByParserService.walkListing`).
+A row has its own `.js-markup-price` and a cell per warehouse (Брикета,
+Дроздово): an icon (`remainder-b0` none, `remainder-b1…b3` days left,
+`reserve-*` «В резерве») or, for a small stock, **the count itself**
+(«4») — the first version read only icons and called 9 of 15 such items
+out of stock. In stock = any warehouse has it; checked against the product
+pages' JSON-LD, 37 of 37. tools.by does show prices for items out of stock.
+A section whose `loadMore` fails cannot resume (the snapshot is gone): the
+pass is then incomplete.
+**dukon.by** (2026-12-11, `sites/dukon-price-sweep.service.ts` + pure
+`dukon-listing.parse.ts`, cron :35, every 8 h): the top sections are the
+`/catalog/<one>/` links of `/catalog/` (a section's listing holds its whole
+subtree), 24 cards a page, `PAGEN_1` pages from `parseCatalogPaginationUrls`.
+A card (`li.prod-list__item[data-detail]`): price `.prod-cost-cur`; sold out
+= class `not_avaible` or a shown `.prod-exist .count_title` «Нет в
+наличии» (the card's `p.not_avaible_text` is `display: none` even then); in
+stock = the buy form `form.add2basketform`; neither = unknown. Fixture
+`dukon-listing.html` (cards pasted by the owner — dukon does not answer the
+sandbox). It holds the source lock like a batch: it takes the full parse's
+slots, it adds no parallel requests. Its first prod run is the real check —
+`liveSeen/liveOffers`, `stockChanged` — before trusting the 8 h default. Since it queues unknown listing URLs, dukon's
+catalogue crawl went **weekly** the same day (was daily — 2.5–7.5 h of the
+source's lock a day; owner: new items need not appear to the second). The
+06:00 UTC slot still fires daily and runs the crawl only when
+`isWeeklyRunDue` (`job-health.ts`): a week since the last success, or the
+last run failed — the release that switched it cut the running crawl short,
+and a fixed Sunday would have left it broken (and ERROR) for six days.
+`dukon-refresh` ages STALE after 7 d + 36 h.
 
 Canonical, complete example to copy from: **`backend/src/parser/sites/th-tools-source.parser.ts`**
 (service) + `th-tools.parser.ts` (pure parse fn) + `th-tools.cron.ts` (cron), with
@@ -124,7 +198,12 @@ the size-stripped URL, largest kept.
   per-run counters (`BatchResult`), which is what lets `getHealth()` call a job
   `ERROR` when most of a run failed — a run that fails on every URL still
   *finishes*, so staleness alone reported the classic silent parser death as
-  healthy. `ParserWatchdogCron` (:07/:37, off the parsing slots) is also what keeps the
+  healthy. **STALE is a pure rule** (`parser/job-health.ts`, 2026-12-11): a
+  price sweep has its own 20 h window — under the 2 h batch one every 4-hourly
+  sweep read STALE two hours after it ran and Telegram got an alert each
+  cycle — and a batch is not stale while its source's crawl or sweep holds
+  the lock (its clock restarts when that job finishes): the source was busy,
+  not the batch broken. `ParserWatchdogCron` (:07/:37, off the parsing slots) is also what keeps the
   catalogue fresh: `QueueRecoveryService` requeues every `DONE` row older than
   `PARSER_REFRESH_AFTER_HOURS` (24) for **all** sources, keeping `visitedAt`,
   so never-seen URLs go first and then the stalest snapshots. That is what
@@ -275,6 +354,18 @@ return `null`: the offer is withdrawn and the card goes priceless and out
 of stock like any unquoted item. Checked on 25 placeholder + 40 priced live
 pages (fixtures `dukon-price-*.html`). Never filter on «price = 1» — a real
 item sells at 0.90–1.00.
+**dukon's JSON-LD says InStock on every card, sold out or not** (2026-12-11).
+`parseStockStatus` trusted it first and read the page only without one, so
+every dukon offer was «в наличии» — 154 of 154 in a 240-product sample, a
+sold-out MIRKA OS343CV on sale at 1 056 BYN. The buy block is the truth: a
+sold-out card shows `p.not_avaible_text2` «Нет в наличии» and «Узнать о
+поступлении» (`.buy .open-popup`) — `isShownOutOfStock`, checked before the
+JSON-LD's InStock (its OutOfStock is still believed). Only a shown marker
+counts: the Bitrix template keeps a hidden «нет на складе»
+(`.bx_notavailable`, `display: none`) on every card. Fixture
+`dukon-out-of-stock.html`. th-tool.by (`itemprop="availability"`) and
+tools.by (JSON-LD) were checked against their live pages the same day — 8/8
+and 20/20, both InStock and OutOfStock: their markup is honest.
 
 **b2bit.by specifics** (added 2026-11-17; `b2bit.parse.ts` pure +
 `b2bit-source.parser.ts` service + `b2bit.cron.ts`). The B2B portal of «АйТи
@@ -398,6 +489,23 @@ the fallback category. It is applied for every parser inside
 `cleanProductTexts` (so `seoTitle` built from the broken name follows it) and
 by `ProductTextCleanupService`, which now also writes `name` — unless an admin
 or an AI task locked it (`keepName`).
+
+**A name is not a price-list line** (v6, 2026-12-15, owner: «"в чем." это
+норм?»). One supplier names its BULL / WORTEX / MAKITA items like a price
+list — «Аккум. дрель-шуруповерт BULL SR 1203 в чем. БЕСЩЕТ., 12 В» — and the
+name is the h1, the breadcrumb and the title Google shows: «в чем.» reads as
+«в чём?», nobody searches «аккум.». On 3 710 names fetched by substring
+(the admin list, `search=`): «в кор.» 1 176, «Аккум.» ~1 090, «в чем.» 346,
+«БЕСЩЕТ.» ~350; the rule rewrites 1 931 of them. `expandAbbreviations`
+(`product-name.ts`, inside `normalizeProductName`) spells out only
+abbreviations that mean one thing, each with its period; «Аккум.»,
+«БЕСЩЕТ.» and «САМОХОД.» agree with the item's noun («Аккумуляторная
+дрель», «Пылесос аккумуляторный»), counts with their number («3 режима»).
+Common short forms stay: «шт.», «мм», «макс.», «з/у», «акб», «БЗП», and
+so does whatever the rule cannot decline («Аккум. УШМ», «с 2 аккум.»,
+«акк.» inside a name — the battery). The slug does not move: it is minted
+once, at creation. A name an admin or an AI task wrote is not touched; fix
+those by hand.
 
 **A text repeated back to back is one text** (`collapseRepeatedText`, v2,
 2026-11-12). dukon.by renders the description once per trade offer (1 л /

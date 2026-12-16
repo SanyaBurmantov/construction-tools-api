@@ -63,6 +63,14 @@ export class ParserSourceSettingsDto {
   @Max(200)
   categoryBatchLimit?: number;
 
+  /** Hours between price-and-stock sweeps; 0 = off. Only a source with a sweep. */
+  @IsOptional()
+  @Type(() => Number)
+  @IsInt()
+  @Min(0)
+  @Max(24)
+  priceSweepHours?: number;
+
   // Regex source, validated for compilability in the service — an empty string
   // is a legitimate value meaning "no filter".
   @IsOptional()

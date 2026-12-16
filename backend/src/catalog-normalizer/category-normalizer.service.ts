@@ -1,3 +1,4 @@
+import { resolveCategoryKey } from '../categories/resolve-category-key';
 import { Injectable, Logger } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service';
 import { CategoryMergeService } from '../admin/category-merge.service';
@@ -423,18 +424,14 @@ export class CategoryNormalizerService {
       return 0;
     }
 
-    const keys = TAXONOMY_MERGES.flatMap((merge) => [merge.from, merge.into]);
-    const rows = await this.prisma.category.findMany({
-      where: { pathKey: { in: keys } },
-      select: { id: true, name: true, pathKey: true },
-    });
-    const byPathKey = new Map(rows.map((row) => [row.pathKey, row]));
-
+    // Resolved one rule at a time, against the tree as the previous rules
+    // left it: a key may be spelt by names or by slugs, or point at a section
+    // an earlier rule has just moved (`resolveCategoryKey`).
     let merged = 0;
     for (const rule of TAXONOMY_MERGES) {
-      const source = byPathKey.get(rule.from);
+      const source = await resolveCategoryKey(this.prisma, rule.from);
       if (!source) continue;
-      const target = byPathKey.get(rule.into);
+      const target = await resolveCategoryKey(this.prisma, rule.into);
       if (!target) {
         this.logger.warn(
           `Parallel-section merge skipped: "${rule.into}" does not exist (for "${rule.from}")`,
@@ -442,6 +439,8 @@ export class CategoryNormalizerService {
         continue;
       }
       if (source.id === target.id) continue;
+      // A move is done once the section sits under its new parent.
+      if (rule.asChild && source.parentId === target.id) continue;
 
       if (dryRun) {
         merged++;
@@ -449,14 +448,21 @@ export class CategoryNormalizerService {
       }
 
       try {
-        await this.merges.merge(source.id, target.id);
-        this.logger.log(
-          `Merged "${source.name}" (${rule.from}) into "${target.name}" (${rule.into}): ${rule.why}`,
-        );
+        if (rule.asChild) {
+          await this.merges.moveUnder(source.id, target.id);
+          this.logger.log(
+            `Moved "${source.name}" (${rule.from}) under "${target.name}" (${rule.into}): ${rule.why}`,
+          );
+        } else {
+          await this.merges.merge(source.id, target.id);
+          this.logger.log(
+            `Merged "${source.name}" (${rule.from}) into "${target.name}" (${rule.into}): ${rule.why}`,
+          );
+        }
         merged++;
       } catch (error) {
         this.logger.warn(
-          `Could not merge "${rule.from}" into "${rule.into}": ${
+          `Could not ${rule.asChild ? 'move' : 'merge'} "${rule.from}" into "${rule.into}": ${
             error instanceof Error ? error.message : String(error)
           }`,
         );

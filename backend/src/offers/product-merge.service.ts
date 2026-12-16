@@ -190,7 +190,8 @@ export class ProductMergeService {
       // Offers: the whole point of the merge.
       await tx.sourceProduct.updateMany({
         where: { productId: duplicateId },
-        data: { productId: targetId },
+        // `merged` keeps the split (offer-split.ts) from undoing this.
+        data: { productId: targetId, merged: true },
       });
 
       // Cascade-deleted relations — must move before the delete below.

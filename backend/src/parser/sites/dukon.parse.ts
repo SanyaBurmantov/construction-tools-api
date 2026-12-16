@@ -715,12 +715,37 @@ export function parseOldPrice($: cheerio.CheerioAPI, currentPrice?: number) {
   return undefined;
 }
 
+/**
+ * A sold-out dukon card says so in its buy block: «Нет в наличии»
+ * (`p.not_avaible_text2`, their spelling) and «Узнать о поступлении» in place
+ * of the cart button. Only a shown marker counts — the Bitrix template keeps a
+ * hidden «нет на складе» (`.bx_notavailable`, `display: none`) on every card.
+ */
+export function isShownOutOfStock($: cheerio.CheerioAPI) {
+  const markers = $('.not_avaible_text2, .buy .open-popup')
+    .toArray()
+    .filter((node) =>
+      /нет в наличии|узнать о поступлении/i.test(clean($(node).text())),
+    );
+  return markers.some(
+    (node) =>
+      !$(node)
+        .parents()
+        .addBack()
+        .toArray()
+        .some((el) => /display\s*:\s*none/i.test($(el).attr('style') ?? '')),
+  );
+}
+
 export function parseStockStatus(
   $: cheerio.CheerioAPI,
   jsonLdAvailability?: string,
 ): DukonStockStatus {
   const availability = jsonLdAvailability?.toLowerCase() || '';
   if (availability.includes('outofstock')) return 'out_of_stock';
+  // Before the JSON-LD's InStock, which dukon prints on every card, sold out
+  // or not: read first, it kept every dukon offer «в наличии» (2026-12-11).
+  if (isShownOutOfStock($)) return 'out_of_stock';
   if (availability.includes('preorder')) return 'preorder';
   if (availability.includes('instock')) return 'in_stock';
 

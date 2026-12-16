@@ -86,7 +86,18 @@ Request timing and SLOs, pg_stat_statements, facets cache, our page-view counter
   stretch* of last month, never the whole of it. The dashboard shows four
   tiles from `GET /admin/traffic/summary`. `TRAFFIC_LOG_TTL_DAYS` (730),
   purged nightly by the worker. Starts empty on 2026-11-05 — Metrika keeps
-  the history before that.
+  the history before that. Entry pages and most viewed pages come in **three
+  windows** — today (Minsk day), 7 calendar days, 30 days (`landings` /
+  `pages` stay the 30-day lists, `periods.today` / `periods.week` the rest;
+  same in Metrika): cards are rewritten from each day's entries, and a page
+  that brought people only today was lost under the 30-day leaders (owner,
+  2026-12-15). `/traffic-polish` takes today's first, then the week's.
+  **Moves into cards** (`transitions`, our counter only, same windows): a
+  page that is neither an entry nor a 404 keeps in `referrer` the path of
+  our page the visitor came from (the plugin sends it on a client-side move,
+  `document.referrer` on a load) — which listing or search opened which
+  card, to tune both (owner, 2026-12-15). No new column: `referrer`'s
+  meaning is fixed by `isEntry` / `status`.
   **Yandex Metrika on the same screen** (`traffic/metrika.service.ts`,
   `metrika-report.ts` pure + tested): switch «Яндекс.Метрика / Наш счётчик»,
   default Metrika once connected. Counter 113800110 (`METRIKA_COUNTER_ID`),
@@ -114,6 +125,14 @@ Request timing and SLOs, pg_stat_statements, facets cache, our page-view counter
   *where they came from* (that day: 286 visits from Google, 254 direct, 155
   from Google Ads, 151 from `l.threads.com`) and the only one with the
   history before 05.11.
+  **A page ours alone counts is a robot until shown otherwise** (16.12):
+  `/catalog/hoztovary` had 268 entries in a week in ours and 0 in Metrika —
+  every visit one page, «direct», desktop, a new visitor id each time, in the
+  week of the 13.12 spike (1 307 visits against ~500 a day). The bot list
+  in `visitor-agent.ts` misses a browser that runs our script and lies in its
+  User-Agent, and `PageView` keeps neither address nor agent, so it cannot
+  be named after the fact. Before taking such a page as a winner
+  (`/traffic-polish`), check it against Metrika.
 
 - **Metrika goals and e-commerce** (`utils/metrika.ts`, 05.11 — ads learn
   from orders, not clicks). **Metrika loads only after consent** (06.11,

@@ -26,6 +26,11 @@ const texts = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
     // Whatever text fields the file carries (seoTitle/seoDescription optional).
     const answer = Object.fromEntries(TEXT_FIELDS.filter((f) => typeof t[f] === 'string').map((f) => [f, t[f]]));
     const rejected = validateAnswer({ entity: 'PRODUCT', oldName: c.name, brand: c.brand, thin: false, source }, answer);
+    // Claude writes descriptions from its own knowledge of the kind of item (owner, 2026-12-10): the
+    // validator's «number/code not in the data» on a description is a warning to read, not a refusal.
+    // STRICT=1 restores the DeepSeek regime.
+    const warn = {};
+    if (!process.env.STRICT) for (const f of ['descriptionShort', 'descriptionFull']) if (rejected[f]) { warn[f] = rejected[f]; delete rejected[f]; }
     const ref = [c.supplierShort, c.supplierDescription].filter(Boolean).map((text) => ({ text, meta: {} }));
     const u = {};
     for (const f of ['descriptionShort', 'descriptionFull']) {
@@ -39,7 +44,7 @@ const texts = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
       const stock = typeof t[f] === 'string' && t[f].match(STOCK);
       if (stock) rejected[f] = (rejected[f] ? rejected[f] + '; ' : '') + `штамп «${stock[0]}»`;
     }
-    rows.push({ id: t.id, name: c.name, rejected, uShort: u.descriptionShort, uFull: u.descriptionFull });
+    rows.push({ id: t.id, name: c.name, rejected, warn, uShort: u.descriptionShort, uFull: u.descriptionFull });
   }
   // Detector: the container takes at most 32 texts a request (server.py MAX_BATCH).
   if (process.env.DETECTOR_URL) {

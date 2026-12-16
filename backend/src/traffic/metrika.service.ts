@@ -14,6 +14,7 @@ import {
 import {
   change,
   dayOfMonth,
+  dayStart,
   daysInMonth,
   lastMonths,
   minskDate,
@@ -61,7 +62,7 @@ type Settings = { token: string | null; counterId: string };
  * on the screen, checked against the counter before it is kept, never sent
  * back) or `METRIKA_TOKEN`. Each block is its own request, so one Metrika
  * refuses leaves the rest of the screen; the whole answer is cached 15 min
- * in the API process (≈ 15 requests per refresh, far below the API quota).
+ * in the API process (≈ 19 requests per refresh, far below the API quota).
  */
 @Injectable()
 export class MetrikaService {
@@ -188,6 +189,7 @@ export class MetrikaService {
     const prevToDateTo = minskDate(new Date(prevToDate.to.getTime() - 1));
     const yearFrom = minskDate(monthStart(now, -11));
     const last30From = minskDate(new Date(now.getTime() - 29 * 86_400_000));
+    const weekFrom = minskDate(dayStart(now, -6));
     const months = lastMonths(now, 12);
 
     const attempt = async <T>(
@@ -240,6 +242,53 @@ export class MetrikaService {
         },
       );
 
+    // Entry pages and most viewed pages from `date1` to today; the screen has
+    // three windows, as in our own counter (`TrafficService.topPaths`).
+    // 500 rows, not 100, for the same reason as «не найдено»: Metrika
+    // counts a *full URL*, so `/catalog` arrives as one row per filter
+    // combination and `?page=2` as its own. `pathRows` adds them up by
+    // path, and a row left outside the limit is lost from that sum —
+    // `/catalog` read 15 visits against our own counter's 282 (05.12).
+    const paths = async (date1: string, label: string) => {
+      const [landings, pages] = await Promise.all([
+        attempt(
+          `страницы входа, ${label}`,
+          () =>
+            this.get<MetrikaDataResponse>(token, '/stat/v1/data', {
+              ...base,
+              date1,
+              date2: today,
+              metrics: 'ym:s:visits',
+              dimensions: 'ym:s:startURL',
+              sort: '-ym:s:visits',
+              limit: 500,
+            }),
+          {} as MetrikaDataResponse,
+        ),
+        attempt(
+          `страницы, ${label}`,
+          () =>
+            this.get<MetrikaDataResponse>(token, '/stat/v1/data', {
+              ...base,
+              date1,
+              date2: today,
+              metrics: 'ym:pv:pageviews',
+              dimensions: 'ym:pv:URL',
+              sort: '-ym:pv:pageviews',
+              limit: 500,
+            }),
+          {} as MetrikaDataResponse,
+        ),
+      ]);
+      return {
+        landings: pathRows(landings).map((r) => ({
+          path: r.path,
+          visits: r.value,
+        })),
+        pages: pathRows(pages).map((r) => ({ path: r.path, views: r.value })),
+      };
+    };
+
     try {
       const [current, previousToDate, previousMonth, last30] =
         await Promise.all([
@@ -255,8 +304,9 @@ export class MetrikaService {
         daily,
         notFoundList,
         sources,
-        landings,
-        pages,
+        last30Paths,
+        weekPaths,
+        todayPaths,
         robots,
       ] = await Promise.all([
         attempt(
@@ -329,39 +379,9 @@ export class MetrikaService {
             }),
           {} as MetrikaDataResponse,
         ),
-        // 500 rows, not 100, for the same reason as «не найдено»: Metrika
-        // counts a *full URL*, so `/catalog` arrives as one row per filter
-        // combination and `?page=2` as its own. `pathRows` adds them up by
-        // path, and a row left outside the limit is lost from that sum —
-        // `/catalog` read 15 visits against our own counter's 282 (05.12).
-        attempt(
-          'страницы входа',
-          () =>
-            this.get<MetrikaDataResponse>(token, '/stat/v1/data', {
-              ...base,
-              date1: last30From,
-              date2: today,
-              metrics: 'ym:s:visits',
-              dimensions: 'ym:s:startURL',
-              sort: '-ym:s:visits',
-              limit: 500,
-            }),
-          {} as MetrikaDataResponse,
-        ),
-        attempt(
-          'страницы',
-          () =>
-            this.get<MetrikaDataResponse>(token, '/stat/v1/data', {
-              ...base,
-              date1: last30From,
-              date2: today,
-              metrics: 'ym:pv:pageviews',
-              dimensions: 'ym:pv:URL',
-              sort: '-ym:pv:pageviews',
-              limit: 500,
-            }),
-          {} as MetrikaDataResponse,
-        ),
+        paths(last30From, '30 дней'),
+        paths(weekFrom, '7 дней'),
+        paths(today, 'сегодня'),
         attempt(
           'роботы',
           () =>
@@ -426,11 +446,8 @@ export class MetrikaService {
           source: r.label,
           visits: r.value,
         })),
-        landings: pathRows(landings).map((r) => ({
-          path: r.path,
-          visits: r.value,
-        })),
-        pages: pathRows(pages).map((r) => ({ path: r.path, views: r.value })),
+        ...last30Paths,
+        periods: { today: todayPaths, week: weekPaths },
         notFound: notFoundRows(notFoundList),
         recentNotFound: [],
       };

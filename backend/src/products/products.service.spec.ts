@@ -301,12 +301,13 @@ describe('ProductService.findAllFiltered', () => {
     await service.findAllFiltered({ search: 'дрель', sortBy: 'price' });
 
     const args = productFindMany.mock.calls[0][0] as never as {
-      orderBy: Record<string, string>;
+      orderBy: unknown;
       where: { AND: Array<{ id?: { in?: string[] } }> };
     };
-    expect(args.orderBy).toEqual({
-      priceValue: { sort: 'asc', nulls: 'last' },
-    });
+    expect(args.orderBy).toEqual([
+      { priceValue: { sort: 'asc', nulls: 'last' } },
+      { id: 'asc' },
+    ]);
     // the search still narrows the page
     expect(args.where.AND[0]).toEqual({ id: { in: ['p1'] } });
   });
@@ -334,7 +335,12 @@ describe('ProductService.findAllFiltered', () => {
     const args = productFindMany.mock.calls[0][0] as never as {
       orderBy: unknown;
     };
-    expect(args.orderBy).toEqual([{ listingRank: 'desc' }, { name: 'asc' }]);
+    // `id` breaks ties, so a page never repeats or skips a same-named twin.
+    expect(args.orderBy).toEqual([
+      { listingRank: 'desc' },
+      { name: 'asc' },
+      { id: 'asc' },
+    ]);
   });
 
   // Prisma rejects `nulls` on non-nullable columns, so only priceValue and
@@ -345,9 +351,9 @@ describe('ProductService.findAllFiltered', () => {
     await service.findAllFiltered({ sortBy: 'createdAt', sortOrder: 'desc' });
 
     const args = productFindMany.mock.calls[0][0] as never as {
-      orderBy: Record<string, unknown>;
+      orderBy: unknown;
     };
-    expect(args.orderBy).toEqual({ createdAt: 'desc' });
+    expect(args.orderBy).toEqual([{ createdAt: 'desc' }, { id: 'asc' }]);
   });
 
   it('keeps the nulls option when sorting by rating', async () => {
@@ -356,11 +362,12 @@ describe('ProductService.findAllFiltered', () => {
     await service.findAllFiltered({ sortBy: 'rating', sortOrder: 'desc' });
 
     const args = productFindMany.mock.calls[0][0] as never as {
-      orderBy: Record<string, unknown>;
+      orderBy: unknown;
     };
-    expect(args.orderBy).toEqual({
-      ratingAvg: { sort: 'desc', nulls: 'last' },
-    });
+    expect(args.orderBy).toEqual([
+      { ratingAvg: { sort: 'desc', nulls: 'last' } },
+      { id: 'asc' },
+    ]);
   });
 
   it('filters to discounted products when onSale is set', async () => {
@@ -381,7 +388,8 @@ describe('ProductService.findAllFiltered', () => {
     const { service, productFindMany } = buildService();
 
     await service.findAllFiltered({
-      specs: 'moshchnost~vt:750,900;napryazhenie~v:220',
+      specs:
+        '!moshchnost~vt:750,900;obrabatyvaemyj-material:Керамика%2C Стекло.',
     });
 
     const args = productFindMany.mock.calls[0][0] as never as {
@@ -395,8 +403,8 @@ describe('ProductService.findAllFiltered', () => {
       valueNorm: { in: ['750', '900'] },
     });
     expect(args.where.AND![1].productSpecs.some).toEqual({
-      specification: { canonicalKey: 'napryazhenie~v' },
-      valueNorm: { in: ['220'] },
+      specification: { canonicalKey: 'obrabatyvaemyj-material' },
+      valueNorm: { in: ['Керамика, Стекло.'] },
     });
   });
 
@@ -791,6 +799,33 @@ describe('public product payload', () => {
     expect(product.images).toEqual([
       { url: 'https://th-tool.by/shop/products/real.970.webp' },
     ]);
+  });
+
+  // A photo row keeps the supplier's address in `sourceUrl` (the mirror's
+  // key); a bare `images: { orderBy }` sent it to every catalogue and product
+  // page — 1 185 of 1 185 sampled photos on prod, 14.12.
+  it('reads only the drawn photo columns, never the supplier address', async () => {
+    const { service, prisma, productFindMany } = buildService();
+    const productFindFirst = jest.fn<Promise<unknown>, [unknown]>(() =>
+      Promise.reject(new Error('stop after the query')),
+    );
+    (prisma.product as unknown as Record<string, unknown>).findFirst =
+      productFindFirst;
+    const drawn = { id: true, url: true, alt: true };
+
+    await service.findAllFiltered({});
+    const listArgs = productFindMany.mock.calls.find(
+      ([args]) => (args as { include?: object }).include,
+    )?.[0] as { include: { images: { select: object } } };
+    expect(listArgs.include.images.select).toEqual(drawn);
+
+    await expect(service.getProductBySlug('drel')).rejects.toThrow(
+      'stop after the query',
+    );
+    const pageArgs = productFindFirst.mock.calls[0][0] as {
+      include: { images: { select: object } };
+    };
+    expect(pageArgs.include.images.select).toEqual(drawn);
   });
 });
 

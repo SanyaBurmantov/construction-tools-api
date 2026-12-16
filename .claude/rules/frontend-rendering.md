@@ -132,13 +132,19 @@ ISR route rules, the bounded page cache and its warm-up, canonical and legacy UR
   signal to search engines to drop the pages), `/brand/:slug`, plus `/sales`
   and `/brand`, which degraded to an empty page. `/sitemap.xml` is a
   **sitemap index** (one file was 55k URLs, over the protocol's 50k) pointing
-  at `/sitemap-static.xml`, `/sitemap-categories.xml` and
-  `/sitemap-products-N.xml` (10k each, served by
+  at `/sitemap-static.xml`, `/sitemap-categories.xml`, `/sitemap-top-N.xml`
+  and `/sitemap-products-N.xml` (10k each; **top** = complete cards on sale —
+  in stock, photo and description, the backend's `isCompleteCard` — and
+  **products** = the rest, since 14.12, so Search Console's indexing report
+  filtered by sitemap compares the two groups; half the products were unknown
+  to Google and no URL may leave the sitemap before that measurement; served by
   `server/middleware/sitemap-parts.ts` — the router cannot match a partial
   segment, and children must sit at the root to list `/product/…`). All are
   cut from one in-process snapshot (`server/utils/sitemap.ts`, 1 h): a failed
   refresh keeps the previous snapshot, and with none they answer 503 instead
-  of a sitemap listing only the static URLs. Nitro never caches a 4xx/5xx, so the
+  of a sitemap listing only the static URLs. Product URLs carry their main
+  photo as `<image:image>` (Google image-sitemap namespace, only in a file that
+  has one) and a `lastmod` that moves with the photo too — see `media.md`. Nitro never caches a 4xx/5xx, so the
   outage page cannot outlive the outage. On the client the catalogue keeps its
   inline alert instead — the page is already rendered and a blip must not throw
   the visitor out of it.

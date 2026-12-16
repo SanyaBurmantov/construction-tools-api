@@ -4,6 +4,7 @@ import {
   getSitemapSnapshot,
   productChunkCount,
   productUrls,
+  type ProductGroup,
   renderUrlset,
   siteOrigin,
   staticUrls,
@@ -11,7 +12,8 @@ import {
 
 /**
  * The child sitemaps listed by `/sitemap.xml`:
- * `/sitemap-static.xml`, `/sitemap-categories.xml`, `/sitemap-products-N.xml`.
+ * `/sitemap-static.xml`, `/sitemap-categories.xml`, `/sitemap-top-N.xml`,
+ * `/sitemap-products-N.xml`.
  *
  * A middleware rather than a route file because the router matches whole path
  * segments only — `sitemap-products-[page].xml.ts` would never match — and
@@ -22,7 +24,7 @@ import {
  * in-process snapshot, which is the part worth caching and what keeps the
  * index and the children in agreement.
  */
-const PART_RE = /^\/sitemap-(static|categories|products-(\d{1,4}))\.xml$/
+const PART_RE = /^\/sitemap-(static|categories|(top|products)-(\d{1,4}))\.xml$/
 
 export default defineEventHandler(async (event) => {
   if (event.method !== 'GET' && event.method !== 'HEAD') return
@@ -38,11 +40,12 @@ export default defineEventHandler(async (event) => {
   } else if (match[1] === 'categories') {
     urls = categoryUrls(origin, data)
   } else {
-    const page = Number(match[2])
-    if (!Number.isInteger(page) || page < 1 || page > productChunkCount(data)) {
+    const group = match[2] as ProductGroup
+    const page = Number(match[3])
+    if (!Number.isInteger(page) || page < 1 || page > productChunkCount(data, group)) {
       throw createError({ statusCode: 404, statusMessage: 'Sitemap not found' })
     }
-    urls = productUrls(origin, data, page)
+    urls = productUrls(origin, data, group, page)
   }
 
   setResponseHeader(event, 'content-type', 'application/xml; charset=utf-8')

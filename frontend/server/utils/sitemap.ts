@@ -4,8 +4,15 @@
  *
  * Why an index: the single file used to list ~55 000 URLs in 9 MB — over the
  * protocol's 50 000-URL limit, so a crawler may reject it outright. The index
- * points at `sitemap-static.xml`, `sitemap-categories.xml` and
- * `sitemap-products-N.xml` (`PRODUCTS_PER_SITEMAP` URLs each). The child files
+ * points at `sitemap-static.xml`, `sitemap-categories.xml`, `sitemap-top-N.xml`
+ * and `sitemap-products-N.xml` (`PRODUCTS_PER_SITEMAP` URLs each).
+ *
+ * Why two product groups (14.12): half the products are unknown to Google
+ * (URL Inspection, 73 of 150) and the crawl has not come back for a month.
+ * `sitemap-top-N` holds the complete cards on sale (in stock, photo and
+ * description — the backend's `top`), `sitemap-products-N` the rest, so
+ * Search Console's indexing report, filtered by sitemap, shows how each group
+ * fares. No URL left the sitemap: the agreed measurement first. The child files
  * live at the site root on purpose: a sitemap may only list URLs at or below
  * its own directory, so `/sitemaps/products-1.xml` could not list `/product/…`.
  *
@@ -22,11 +29,20 @@
  */
 import { createError } from 'h3'
 
-/** `lastmod`: when the page text changed (older APIs sent `updatedAt`). */
-type ProductEntry = { slug: string, lastmod?: string | null, updatedAt?: string | null }
+/**
+ * `lastmod`: when the page text or its main photo changed (older APIs sent
+ * `updatedAt`); `image`: the main photo, our own copy only.
+ */
+type ProductEntry = { slug: string, lastmod?: string | null, updatedAt?: string | null, image?: string | null, top?: boolean }
+type ProductUrl = { slug: string, lastmod?: string, image?: string }
 type CategoryTreeNode = { slug: string, children?: CategoryTreeNode[] }
 type CategoryLastmod = { slug: string, lastmod?: string | null }
-export type SitemapUrl = { loc: string, lastmod?: string }
+/**
+ * `image`: the page's main photo, as `<image:image>` (2026-12-09). On 27.11 every
+ * photo got a new URL and Google's product snippets lost their pictures; the
+ * sitemap is how it learns the new ones without re-walking 100k pages.
+ */
+export type SitemapUrl = { loc: string, lastmod?: string, image?: string }
 
 /** Comfortably under the 50 000 limit, and ~1.5 MB of XML per file. */
 export const PRODUCTS_PER_SITEMAP = 10_000
@@ -37,17 +53,30 @@ const FETCH_TIMEOUT_MS = 60_000
 /** The backend's `ARTICLE_SECTION_PATH` (and `utils/article-section.ts`). */
 const ARTICLE_PREFIX: Record<string, string> = { REFERENCE: '/spravochnik', GUIDE: '/stati' }
 
+/**
+ * A brand page is worth a sitemap entry once it has some goods to show: it
+ * lists the brand's products since 14.12, and the sitemap had only `/brand`,
+ * none of the 643 brand pages (SEO audit, 14.12).
+ */
+const BRAND_MIN_PRODUCTS = 10
+
 const STATIC_PATHS = ['/', '/catalog', '/sales', '/brand', '/delivery', '/organizaciyam', '/contacts', '/about', '/garantiya', '/usloviya', '/privacy']
 
 export type SitemapSnapshot = {
-  /** Sorted by slug, so a product stays in the same chunk between snapshots. */
-  products: Array<{ slug: string, lastmod?: string }>
+  /**
+   * Complete cards on sale, then the rest. Each sorted by slug, so a product
+   * stays in the same chunk between snapshots (until it changes group).
+   */
+  top: ProductUrl[]
+  products: ProductUrl[]
   /** `lastmod`: when the section's own text changed, absent while nobody wrote it. */
   categories: Array<{ slug: string, lastmod?: string }>
   /** Published «категория + бренд» landings: `<category slug>/<brand slug>`. */
   landings: Array<{ path: string, lastmod?: string }>
   /** Published articles: `/spravochnik/<slug>` or `/stati/<slug>`. */
   articles: Array<{ path: string, lastmod?: string }>
+  /** Brands with at least `BRAND_MIN_PRODUCTS` products: `/brand/<slug>`. */
+  brands: string[]
   fetchedAt: number
 }
 
@@ -56,6 +85,10 @@ let inflight: Promise<SitemapSnapshot> | undefined
 
 function flattenCategories(nodes: CategoryTreeNode[]): string[] {
   return nodes.flatMap(node => [node.slug, ...flattenCategories(node.children || [])])
+}
+
+function isHttpsUrl(value?: string | null): value is string {
+  return typeof value === 'string' && /^https:\/\/[^\s<>"]+$/.test(value)
 }
 
 function toLastmod(value?: string | null) {
@@ -69,7 +102,7 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
   const apiBase = String(config.apiBaseServer).replace(/\/$/, '')
 
   // No `?depth=`: the full tree is what the sitemap needs.
-  const [products, categories, categoryDates, landings, articles] = await Promise.all([
+  const [products, categories, categoryDates, landings, articles, brands] = await Promise.all([
     $fetch<ProductEntry[]>(`${apiBase}/products/sitemap`, { timeout: FETCH_TIMEOUT_MS }),
     $fetch<CategoryTreeNode[]>(`${apiBase}/categories/tree`, { timeout: FETCH_TIMEOUT_MS }),
     // `lastmod` per category, additive like the landings below: an older API
@@ -88,12 +121,24 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
       `${apiBase}/articles/sitemap`,
       { timeout: FETCH_TIMEOUT_MS },
     ).catch(() => []),
+    // Additive too.
+    $fetch<Array<{ slug?: string | null, _count?: { products?: number } }>>(
+      `${apiBase}/brands`,
+      { timeout: FETCH_TIMEOUT_MS },
+    ).catch(() => []),
   ])
 
   if (!Array.isArray(products) || !Array.isArray(categories)) {
     throw new Error('Unexpected sitemap payload from the API')
   }
 
+  const toUrl = (product: ProductEntry): ProductUrl => ({
+    slug: product.slug,
+    lastmod: toLastmod(product.lastmod ?? product.updatedAt),
+    image: isHttpsUrl(product.image) ? product.image : undefined,
+  })
+  const bySlug = (a: ProductUrl, b: ProductUrl) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0)
+  const listed = products.filter(product => product.slug)
   const categoryLastmods = new Map(
     (Array.isArray(categoryDates) ? categoryDates : [])
       .filter(row => row.slug && row.lastmod)
@@ -101,10 +146,8 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
   )
 
   return {
-    products: products
-      .filter(product => product.slug)
-      .map(product => ({ slug: product.slug, lastmod: toLastmod(product.lastmod ?? product.updatedAt) }))
-      .sort((a, b) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0)),
+    top: listed.filter(product => product.top).map(toUrl).sort(bySlug),
+    products: listed.filter(product => !product.top).map(toUrl).sort(bySlug),
     categories: [...new Set(flattenCategories(categories).filter(Boolean))].map(slug => ({
       slug,
       lastmod: toLastmod(categoryLastmods.get(slug)),
@@ -121,6 +164,11 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
         path: `${ARTICLE_PREFIX[article.section]}/${article.slug}`,
         lastmod: toLastmod(article.updatedAt),
       })),
+    brands: (Array.isArray(brands) ? brands : [])
+      .filter(brand => (brand._count?.products ?? 0) >= BRAND_MIN_PRODUCTS)
+      .map(brand => brand.slug ?? '')
+      .filter(slug => /^[a-z0-9-]+$/.test(slug))
+      .sort(),
     fetchedAt: Date.now(),
   }
 }
@@ -160,8 +208,13 @@ export async function getSitemapSnapshot(): Promise<SitemapSnapshot> {
   }
 }
 
-export function productChunkCount(data: SitemapSnapshot) {
-  return Math.max(1, Math.ceil(data.products.length / PRODUCTS_PER_SITEMAP))
+/** The product files: `sitemap-top-N.xml` and `sitemap-products-N.xml`. */
+export type ProductGroup = 'top' | 'products'
+
+/** At least one `products` file, as before; no `top` file while it is empty. */
+export function productChunkCount(data: SitemapSnapshot, group: ProductGroup) {
+  const chunks = Math.ceil(data[group].length / PRODUCTS_PER_SITEMAP)
+  return group === 'products' ? Math.max(1, chunks) : chunks
 }
 
 export function siteOrigin() {
@@ -179,6 +232,7 @@ export function staticUrls(origin: string, data?: SitemapSnapshot): SitemapUrl[]
     ...STATIC_PATHS.map(path => ({ loc: `${origin}${path}` })),
     ...sections.map(path => ({ loc: `${origin}${path}` })),
     ...articles.map(article => ({ loc: `${origin}${article.path}`, lastmod: article.lastmod })),
+    ...(data?.brands ?? []).map(slug => ({ loc: `${origin}/brand/${slug}` })),
   ]
 }
 
@@ -190,11 +244,11 @@ export function categoryUrls(origin: string, data: SitemapSnapshot): SitemapUrl[
 }
 
 /** `page` is 1-based; an out-of-range page is an empty list. */
-export function productUrls(origin: string, data: SitemapSnapshot, page: number): SitemapUrl[] {
+export function productUrls(origin: string, data: SitemapSnapshot, group: ProductGroup, page: number): SitemapUrl[] {
   const start = (page - 1) * PRODUCTS_PER_SITEMAP
-  return data.products
+  return data[group]
     .slice(start, start + PRODUCTS_PER_SITEMAP)
-    .map(product => ({ loc: `${origin}/product/${product.slug}`, lastmod: product.lastmod }))
+    .map(product => ({ loc: `${origin}/product/${product.slug}`, lastmod: product.lastmod, image: product.image }))
 }
 
 /** The newest `lastmod` of a chunk — what the index reports for that file. */
@@ -217,12 +271,15 @@ export function escapeXml(value: string) {
 
 function entry(tag: 'url' | 'sitemap', url: SitemapUrl) {
   const lastmod = url.lastmod ? `\n    <lastmod>${url.lastmod}</lastmod>` : ''
-  return `  <${tag}>\n    <loc>${escapeXml(url.loc)}</loc>${lastmod}\n  </${tag}>`
+  const image = tag === 'url' && url.image
+    ? `\n    <image:image>\n      <image:loc>${escapeXml(url.image)}</image:loc>\n    </image:image>`
+    : ''
+  return `  <${tag}>\n    <loc>${escapeXml(url.loc)}</loc>${lastmod}${image}\n  </${tag}>`
 }
 
 export function renderUrlset(urls: SitemapUrl[]) {
   return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${urls.some(url => url.image) ? ' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"' : ''}>
 ${urls.map(url => entry('url', url)).join('\n')}
 </urlset>
 `

@@ -32,7 +32,19 @@ import {
 export const SEARCH_SYNONYMS_SETTING = 'search.synonyms';
 const SYNONYMS_TTL_MS = 60_000;
 import { isIdentitySpec, publicSpecs } from '../parser/spec-filterable';
-import { withoutPlaceholderImages } from '../common/utils/product-images';
+import {
+  PLACEHOLDER_IMAGE_MARKERS,
+  withoutPlaceholderImages,
+} from '../common/utils/product-images';
+import { MEDIA_SLIM_CURSOR_KEY } from '../media/media-slim.service';
+import {
+  type FirstImageRow,
+  type SitemapEntry,
+  isCompleteCard,
+  sitemapImage,
+  sitemapLastmod,
+  slimDoneAt,
+} from './sitemap-entry';
 
 /**
  * How many matches the indexed search collects, in relevance order.
@@ -138,10 +150,20 @@ const PUBLIC_CATEGORY_SELECT = {
   select: { id: true, name: true, slug: true, parentId: true },
 } as const;
 
+/**
+ * The photos as the storefront draws them. The whole row also carried
+ * `sourceUrl` — the photo's address at the supplier, which stays in the
+ * database as the mirror's key (`media.md`) but must not leave the admin.
+ */
+const PUBLIC_IMAGES = {
+  orderBy: { order: 'asc' },
+  select: { id: true, url: true, alt: true },
+} as const;
+
 const LIST_INCLUDE = {
   brand: true,
   category: PUBLIC_CATEGORY_SELECT,
-  images: { orderBy: { order: 'asc' } },
+  images: PUBLIC_IMAGES,
   productSpecs: {
     include: { specification: true },
   },
@@ -260,6 +282,19 @@ function escapeLike(value: string) {
   return value.replace(/[\\%_]/g, (char) => `\\${char}`);
 }
 
+/**
+ * The catalogue's default order. `id` last: twins share a rank and a name
+ * («Головка 30мм 6гр 1/2"» of Forsage and of RockFORCE), and without a unique
+ * key Postgres may order a tie differently on every query — with OFFSET paging
+ * one twin landed on pages 1 and 2 and the other on neither: 92 distinct of 96
+ * places on /catalog/otvertki-nabory (SEO audit, 14.12).
+ */
+const DEFAULT_LISTING_ORDER: Prisma.ProductOrderByWithRelationInput[] = [
+  { listingRank: 'desc' },
+  { name: 'asc' },
+  { id: 'asc' },
+];
+
 @Injectable()
 export class ProductService {
   private readonly logger = new Logger(ProductService.name);
@@ -301,7 +336,7 @@ export class ProductService {
       include: {
         brand: true,
         category: PUBLIC_CATEGORY_SELECT,
-        images: { orderBy: { order: 'asc' } },
+        images: PUBLIC_IMAGES,
         // Supplier rows are counted, never returned: they carry the purchase
         // URL and our cost, which must not leave the admin surface.
         sourceProducts: {
@@ -381,7 +416,19 @@ export class ProductService {
 
     const { sourceProducts, ...rest } = product;
     void sourceProducts;
-    const categoryAncestors = await this.categoryAncestors(product.categoryId);
+    const [categoryAncestors, twin] = await Promise.all([
+      this.categoryAncestors(product.categoryId),
+      // Exact name only — that is how the suppliers' twins arrive, and
+      // `@@index([status, name])` answers it.
+      this.prisma.product.findFirst({
+        where: {
+          status: 'PUBLISHED',
+          name: product.name,
+          id: { not: product.id },
+        },
+        select: { id: true },
+      }),
+    ]);
 
     const unavailable = pageState === 'unavailable';
     return {
@@ -397,6 +444,13 @@ export class ProductService {
        * used to jump from «Каталог» straight to the leaf.
        */
       categoryAncestors,
+      /**
+       * Another published product has the same name — «Головка 30мм (6гр.),
+       * 1/2''» of Forsage, RockFORCE, FORCEKRAFT and JCB (37 such pairs among
+       * 140 cards checked, SEO audit 14.12). The page then adds the brand and
+       * the SKU to its title and H1, or Google sees one page five times.
+       */
+      nameShared: twin !== null,
       // The gallery feeds `og:image` and the product JSON-LD as well as the
       // page, so a supplier's "нет фото" asset would be what we hand Google
       // as the product photo.
@@ -667,22 +721,63 @@ export class ProductService {
     return labels;
   }
 
-  /** Slim list of published products for sitemap generation. */
   /**
-   * `lastmod` is when the page text changed (`contentUpdatedAt`), not
+   * Slim list of published products for sitemap generation: the slug, when
+   * the page last changed and its main photo (`sitemap-entry.ts`).
+   * `lastmod` is the text (`contentUpdatedAt`) or the photo, never
    * `updatedAt`: every product is re-parsed daily, and a sitemap where all
    * 74k URLs changed "today" is one search engines stop believing.
+   * The first photo comes from one query over all published products — an
+   * hourly build, one short URL per product, no text column.
    */
-  async getSitemapEntries() {
-    const rows = await this.prisma.product.findMany({
-      where: { status: 'PUBLISHED' },
-      select: { slug: true, contentUpdatedAt: true },
-      orderBy: { contentUpdatedAt: 'desc' },
+  async getSitemapEntries(): Promise<SitemapEntry[]> {
+    const [rows, firstImages, cursor] = await Promise.all([
+      this.prisma.product.findMany({
+        where: { status: 'PUBLISHED' },
+        select: {
+          id: true,
+          slug: true,
+          contentUpdatedAt: true,
+          stockStatus: true,
+          listingRank: true,
+        },
+        orderBy: { contentUpdatedAt: 'desc' },
+      }),
+      this.prisma.$queryRaw<FirstImageRow[]>`
+        SELECT DISTINCT ON (pi."productId")
+               pi."productId", pi.url, m."storedAt"
+        FROM "ProductImage" pi
+        JOIN "Product" p ON p.id = pi."productId" AND p.status = 'PUBLISHED'
+        LEFT JOIN "ImageMirror" m
+               ON m."sourceUrl" = pi."sourceUrl" AND m.status = 'STORED'
+        WHERE ${Prisma.join(
+          PLACEHOLDER_IMAGE_MARKERS.map(
+            (marker) =>
+              Prisma.sql`position(${marker}::text in lower(pi.url)) = 0`,
+          ),
+          ' AND ',
+        )}
+        ORDER BY pi."productId", pi."order"`,
+      this.prisma.siteSetting.findUnique({
+        where: { key: MEDIA_SLIM_CURSOR_KEY },
+      }),
+    ]);
+    const slimmed = slimDoneAt(cursor?.value);
+    const photos = new Map(firstImages.map((row) => [row.productId, row]));
+    return rows.map((row) => {
+      const photo = photos.get(row.id);
+      const image = sitemapImage(photo?.url);
+      return {
+        slug: row.slug,
+        lastmod: sitemapLastmod(
+          row.contentUpdatedAt,
+          image ? (photo?.storedAt ?? null) : null,
+          slimmed,
+        ),
+        ...(image ? { image } : {}),
+        ...(isCompleteCard(row) ? { top: true as const } : {}),
+      };
     });
-    return rows.map((row) => ({
-      slug: row.slug,
-      lastmod: row.contentUpdatedAt,
-    }));
   }
 
   private sitemapJson?: { expires: number; body: Promise<string> };
@@ -849,21 +944,22 @@ export class ProductService {
     // instead of leading the list as NULLs.
     const NULLABLE_SORT_FIELDS = new Set<string>(['priceValue', 'ratingAvg']);
 
-    const orderBy:
-      | Prisma.ProductOrderByWithRelationInput
-      | Prisma.ProductOrderByWithRelationInput[] = (() => {
+    const orderBy: Prisma.ProductOrderByWithRelationInput[] = (() => {
       // Default order: complete cards (photo, description) first, then by
       // name — see ListingRankService.
-      if (!filter.sortBy) return [{ listingRank: 'desc' }, { name: 'asc' }];
+      if (!filter.sortBy) return DEFAULT_LISTING_ORDER;
 
       const field = SORT_FIELDS[filter.sortBy];
       const direction = filter.sortOrder ?? 'asc';
 
-      return {
-        [field]: NULLABLE_SORT_FIELDS.has(field)
-          ? { sort: direction, nulls: 'last' }
-          : direction,
-      } as Prisma.ProductOrderByWithRelationInput;
+      return [
+        {
+          [field]: NULLABLE_SORT_FIELDS.has(field)
+            ? { sort: direction, nulls: 'last' }
+            : direction,
+        } as Prisma.ProductOrderByWithRelationInput,
+        { id: 'asc' },
+      ];
     })();
     // no explicit sort + active search → keep the relevance ranking
     const useRelevance = !filter.sortBy && searchTerm !== undefined;
@@ -1026,7 +1122,7 @@ export class ProductService {
         await this.prisma.product.findMany({
           where,
           select: { id: true },
-          orderBy: [{ listingRank: 'desc' }, { name: 'asc' }],
+          orderBy: DEFAULT_LISTING_ORDER,
           skip,
           take: limit,
         })

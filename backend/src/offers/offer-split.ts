@@ -17,6 +17,8 @@ export type SplitOffer = {
   url: string;
   sku: string | null;
   name: string;
+  /** Moved here by a merge: a person decided it is this product. */
+  merged?: boolean;
 };
 
 export type SplitGroup = {
@@ -34,14 +36,16 @@ export function articleKey(sku: string | null | undefined): string {
  * `offers` in ownership order (oldest first, as ProductIdentityService reads
  * them). The owner's article — and every offer without one — stays on the
  * card; each other (supplier, article) becomes a product of its own. A
- * product whose suppliers each name one article (or none) is left alone.
+ * product whose suppliers each name one article (or none) is left alone, and
+ * so is an offer a merge brought here — it neither splits off nor counts.
  */
 export function planSplit(offers: SplitOffer[]): SplitGroup[] {
   const owner = offers[0];
   if (!owner) return [];
   const ownerArticle = articleKey(owner.sku);
+  const loose = offers.filter((offer) => !offer.merged);
   const groups = new Map<string, SplitGroup>();
-  for (const offer of offers) {
+  for (const offer of loose) {
     const article = articleKey(offer.sku);
     if (!article) continue;
     if (offer.sourceId === owner.sourceId && article === ownerArticle) continue;
@@ -58,7 +62,7 @@ export function planSplit(offers: SplitOffer[]): SplitGroup[] {
   // merge; an article from another supplier is that supplier's number for
   // the same thing.
   const articlesBySource = new Map<string, Set<string>>();
-  for (const offer of offers) {
+  for (const offer of loose) {
     const article = articleKey(offer.sku);
     if (!article) continue;
     const set = articlesBySource.get(offer.sourceId) ?? new Set<string>();

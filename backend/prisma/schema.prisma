@@ -433,6 +433,11 @@ model SourceProduct {
   /// column share one timestamp and fall back to `id` — any stable order will do.
   createdAt        DateTime        @default(now())
   lastSync         DateTime        @default(now())
+  /// Moved onto this product by a merge (ProductMergeService). The split
+  /// (offers/offer-split.ts) leaves it there: once someone merged a supplier's
+  /// two listings of one item (tools.by UB1103 / UB1103-1, dukon GTE-OM3650 /
+  /// GTE-OMЗ650), the split took them apart again within ten minutes.
+  merged           Boolean         @default(false)
 
   @@unique([sourceId, url])
   @@index([productId])
@@ -1586,6 +1591,8 @@ model PageView {
   source    String?
   /// Entry page: the external referrer's host. 404: the full address of the
   /// page that linked to it (ours or someone else's), ≤ 500 characters.
+  /// Any other page: the path of our page the visitor came from (since
+  /// 2026-12-15 — «переходы в карточки»).
   referrer  String?
 
   @@index([createdAt])

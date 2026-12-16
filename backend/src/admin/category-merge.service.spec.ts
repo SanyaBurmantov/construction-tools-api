@@ -371,3 +371,72 @@ describe('CategoryMergeService: the survivor keeps the clean address', () => {
     );
   });
 });
+
+describe('CategoryMergeService.moveUnder', () => {
+  it('re-parents the subtree and keeps the category, its products and its address', async () => {
+    const { service, tx } = buildService();
+    const result = await service.moveUnder('child', 'other');
+
+    expect(tx.category.update).toHaveBeenCalledWith({
+      where: { id: 'child' },
+      data: {
+        parentId: 'other',
+        path: ['other', 'child'],
+        level: 1,
+        pathKey: 'other/child',
+      },
+    });
+    expect(tx.category.update).toHaveBeenCalledWith({
+      where: { id: 'grandchild' },
+      data: {
+        path: ['other', 'child', 'grandchild'],
+        level: 2,
+        pathKey: 'other/child/grandchild',
+      },
+    });
+    // The old keys stay resolvable for the supplier's breadcrumbs.
+    expect(tx.categoryPathAlias.upsert).toHaveBeenCalledWith({
+      where: { pathKey: 'root/child' },
+      create: { pathKey: 'root/child', categoryId: 'child' },
+      update: { categoryId: 'child' },
+    });
+    expect(tx.product.updateMany).not.toHaveBeenCalled();
+    expect(tx.category.delete).not.toHaveBeenCalled();
+    expect(tx.categoryRedirect.upsert).not.toHaveBeenCalled();
+    expect(result).toEqual({ ok: true, moved: true, merged: false });
+  });
+
+  it('does nothing when the category is already there', async () => {
+    const { service, tx } = buildService();
+    expect(await service.moveUnder('child', 'root')).toEqual({
+      ok: true,
+      moved: false,
+      merged: false,
+    });
+    expect(tx.category.update).not.toHaveBeenCalled();
+  });
+
+  it('merges into a same-named child of the new parent instead of placing a twin beside it', async () => {
+    const { service, tx } = buildService(rootsWithTwins);
+    const result = await service.moveUnder('supplier-engine', 'canon');
+
+    expect(result).toEqual({ ok: true, moved: false, merged: true });
+    expect(tx.product.updateMany).toHaveBeenCalledWith({
+      where: { categoryId: 'supplier-engine' },
+      data: { categoryId: 'canon-engine' },
+    });
+    expect(tx.category.delete).toHaveBeenCalledWith({
+      where: { id: 'supplier-engine' },
+    });
+  });
+
+  it('refuses a move under itself or its own subtree', async () => {
+    const { service } = buildService();
+    await expect(service.moveUnder('root', 'root')).rejects.toThrow(
+      BadRequestException,
+    );
+    await expect(service.moveUnder('root', 'grandchild')).rejects.toThrow(
+      BadRequestException,
+    );
+  });
+});
