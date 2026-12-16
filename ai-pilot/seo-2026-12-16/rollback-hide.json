@@ -1,0 +1,26 @@
+[
+ {
+  "id": "3076de99-951a-4728-bc10-a700143ad3ff",
+  "slug": "dyubel-dlya-kabel-kanala",
+  "name": "Дюбель для кабель-канала",
+  "isVisible": true
+ },
+ {
+  "id": "ad9234d3-dc8f-4588-9d93-f5e4bb621d89",
+  "slug": "aksessuary-izmeritelnye-pribory",
+  "name": "Измерительные приборы",
+  "isVisible": true
+ },
+ {
+  "id": "9183ed6c-1614-470c-acfe-07360fcfd069",
+  "slug": "sredstva-dlya-moiki-i-uhoda-za-avtomobilem-sredstva-dlya-moiki-i-uhoda-za-avtomobilem",
+  "name": "Средства для мойки и ухода за автомобилем",
+  "isVisible": true
+ },
+ {
+  "id": "4fa7e110-2d03-4924-8b0a-d458ee97d143",
+  "slug": "shinomontazhnoe-oborudovanie-b-u",
+  "name": "Шиномонтажное оборудование Б/У",
+  "isVisible": true
+ }
+]

@@ -20,5 +20,10 @@ for r in queue:
                 time.sleep(2)
         time.sleep(0.3)
     out.append(r)
-json.dump(out, open(os.path.join(RUN, "cat-batch.json"), "w"), ensure_ascii=False, indent=1)
+# Дописываем, а не перезаписываем: валидатор разделов читает cat-batch.json,
+# и прошлые волны должны остаться в нём — иначе они «исчезают из батча».
+dst = os.path.join(RUN, "cat-batch.json")
+have = {r["slug"]: r for r in (json.load(open(dst)) if os.path.exists(dst) else [])}
+have.update({r["slug"]: r for r in out})
+json.dump(list(have.values()), open(dst, "w"), ensure_ascii=False, indent=1)
 print("разделов в батче:", len(out))

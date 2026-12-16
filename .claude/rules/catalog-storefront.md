@@ -62,6 +62,22 @@ Category tree and browsing API, facets, curated blocks, the home page, category 
   category (`parentId`, `slug`) rebuild `path`/`level`/`pathKey` for the whole
   subtree (old keys kept as aliases, see `catalog-identity.md`) and leave the old slug behind
   as a `CategoryRedirect`.
+  **A section with one or two products is hidden** (owner, 16.12.2026:
+  «дублирующие категории надо скрывать»). We import every supplier category,
+  and some of them are packaging, not departments: «Гайка шестигранная 6
+  поштучно», «Дюбель для гипсокартона DRIVA зип-лок / картон / пакет /
+  пластиковый контейнер» — 238 leaves of the 3 058 held ≤ 2 published
+  products each, every one its own page in `sitemap-categories.xml` next to
+  128k cards that could actually rank. They were set `isVisible: false`
+  (admin PATCH, list and rollback in `ai-pilot/seo-2026-12-16`), which is the
+  right tool and not a delete: the URL keeps answering, the products stay in
+  the parent's grid — `loadCategoryScope()` walks descendants without looking
+  at visibility — and the breadcrumb still names the section, while the tree,
+  the menu, the facets, the search suggestions and the sitemap lose it.
+  Two things to know: a hidden section does **not** come back by itself when
+  the supplier fills it (nothing watches that), and the 373 sections with 3–5
+  products were left alone on purpose — four jacks are still a department.
+
   **Phones (≤ 560px)**: category tiles three to a row, product cards two to
   a row (`.product-grid`, `storefront.scss`) with the spec preview hidden and
   «В корзину» as a cart icon beside the price; a card's name is clamped to

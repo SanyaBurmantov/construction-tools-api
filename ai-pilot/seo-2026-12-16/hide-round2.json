@@ -1,0 +1,52 @@
+[
+ {
+  "id": "3076de99-951a-4728-bc10-a700143ad3ff",
+  "name": "Дюбель для кабель-канала",
+  "slug": "dyubel-dlya-kabel-kanala",
+  "count": 2,
+  "level": 2,
+  "path": [
+   "Крепеж",
+   "Дюбельная техника",
+   "Дюбель для кабель-канала"
+  ],
+  "kids": 0
+ },
+ {
+  "id": "ad9234d3-dc8f-4588-9d93-f5e4bb621d89",
+  "name": "Измерительные приборы",
+  "slug": "aksessuary-izmeritelnye-pribory",
+  "count": 2,
+  "level": 1,
+  "path": [
+   "Аксессуары",
+   "Измерительные приборы"
+  ],
+  "kids": 0
+ },
+ {
+  "id": "9183ed6c-1614-470c-acfe-07360fcfd069",
+  "name": "Средства для мойки и ухода за автомобилем",
+  "slug": "sredstva-dlya-moiki-i-uhoda-za-avtomobilem-sredstva-dlya-moiki-i-uhoda-za-avtomobilem",
+  "count": 1,
+  "level": 2,
+  "path": [
+   "Автохимия и автокосметика",
+   "Средства для мойки и ухода за автомобилем",
+   "Средства для мойки и ухода за автомобилем"
+  ],
+  "kids": 0
+ },
+ {
+  "id": "4fa7e110-2d03-4924-8b0a-d458ee97d143",
+  "name": "Шиномонтажное оборудование Б/У",
+  "slug": "shinomontazhnoe-oborudovanie-b-u",
+  "count": 1,
+  "level": 1,
+  "path": [
+   "Б/У оборудование для автосервиса",
+   "Шиномонтажное оборудование Б/У"
+  ],
+  "kids": 0
+ }
+]
