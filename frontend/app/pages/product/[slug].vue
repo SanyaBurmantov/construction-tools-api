@@ -4,7 +4,7 @@ import type { BreadcrumbItem, ProductDetail, ProductRecommendations } from '~/ty
 import { company } from '~/data/company'
 import { copyText } from '~/utils/clipboard'
 import { jsonLdDescription, offerItemCondition, priceValidUntil } from '~/utils/product-jsonld'
-import { productTitleName } from '~/utils/product-title'
+import { productPageTitle, productTitleName, searchTitleName } from '~/utils/product-title'
 
 /** «Арт. … ⧉» beside the brand: one click puts the article on the clipboard. */
 const skuToast = useAppToast()
@@ -227,6 +227,8 @@ const displayName = computed(() => {
   const p = product.value
   return p ? productTitleName(p.name, p.brand?.name, p.sku, p.nameShared) : ''
 })
+/** The same, with the supplier's typing cleaned, for the search result. */
+const searchName = computed(() => searchTitleName(displayName.value))
 
 const metaDescription = computed(() => {
   const p = product.value
@@ -235,7 +237,7 @@ const metaDescription = computed(() => {
   // supplier's own SEO text.
   if (p.seoDescription?.trim()) return p.seoDescription.trim()
   return buildProductMetaDescription({
-    name: displayName.value,
+    name: searchName.value,
     brand: p.brand?.name,
     price: p.priceValue,
     currency: p.priceCurrency,
@@ -248,11 +250,11 @@ const metaDescription = computed(() => {
 useSeoMeta({
   title: () => {
     const p = product.value
-    const title = p?.seoTitle?.trim() || displayName.value
-    return title ? `${title} | Gost.by` : 'Товар | Gost.by'
+    const title = p?.seoTitle?.trim() || searchName.value
+    return title ? productPageTitle(title) : 'Товар | Gost.by'
   },
   description: () => metaDescription.value,
-  ogTitle: () => displayName.value || 'Товар | Gost.by',
+  ogTitle: () => searchName.value || 'Товар | Gost.by',
   ogDescription: () => metaDescription.value,
   ogUrl: () => canonicalUrl.value,
   ogImage: () => ogImage.value,
