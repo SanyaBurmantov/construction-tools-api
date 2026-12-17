@@ -337,10 +337,14 @@ useHead(() => {
     }
   }
 
+  // A Product with neither an offer nor a rating is an error in Google's
+  // report and earns no snippet: a card without a price (withdrawn, or the
+  // price is not known) carries none.
+  const hasLd = productLd.offers || productLd.aggregateRating
   return {
     link: [{ rel: 'canonical', href: canonicalUrl.value }],
     meta: productOgMeta.value,
-    script: [{ type: 'application/ld+json', innerHTML: JSON.stringify(productLd) }],
+    ...(hasLd ? { script: [{ type: 'application/ld+json', innerHTML: JSON.stringify(productLd) }] } : {}),
   }
 })
 </script>

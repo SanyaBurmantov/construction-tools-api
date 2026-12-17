@@ -102,6 +102,8 @@ useSeoMeta({
   ogDescription: seoDescription,
   ogUrl: canonicalUrl,
   ogType: 'website',
+  // No discounts — nothing to index: a soft 404 otherwise. The sitemap drops it too.
+  robots: () => (data.value.pagination.total ? undefined : 'noindex, follow'),
 })
 useHead(() => ({ link: [{ rel: 'canonical', href: canonicalUrl.value }] }))
 </script>

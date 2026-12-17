@@ -224,7 +224,8 @@ useHead({
         legalName: company.name,
         taxID: company.unp,
         url: homeUrl,
-        logo: `${homeUrl}logo-mark.svg`,
+        // Google takes a raster logo only (PNG/WebP, ≥112×112), not SVG.
+        logo: `${homeUrl}icon-512.png`,
         image: `${homeUrl}og-image.png`,
         telephone: company.phone,
         email: company.email,

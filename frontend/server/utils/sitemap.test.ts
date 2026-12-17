@@ -15,6 +15,7 @@ const snapshot: SitemapSnapshot = {
   landings: [],
   articles: [],
   brands: [],
+  hasSales: true,
   fetchedAt: 0,
 }
 
@@ -51,6 +52,11 @@ test('brand pages go to the static sitemap', () => {
   assert.ok(urls.includes('https://gost.by/brand/makita'))
   assert.ok(urls.includes('https://gost.by/brand/starfix'))
   assert.ok(urls.includes('https://gost.by/brand'))
+})
+
+test('/sales leaves the static sitemap while nothing is on sale', () => {
+  assert.ok(staticUrls('https://gost.by', snapshot).some(url => url.loc === 'https://gost.by/sales'))
+  assert.ok(!staticUrls('https://gost.by', { ...snapshot, hasSales: false }).some(url => url.loc === 'https://gost.by/sales'))
 })
 
 test('complete cards get files of their own; the rest keep sitemap-products', () => {

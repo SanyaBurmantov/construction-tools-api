@@ -7,6 +7,7 @@ import {
   productUrls,
   renderSitemapIndex,
   siteOrigin,
+  staticUrls,
   type SitemapUrl,
 } from '../utils/sitemap'
 
@@ -22,9 +23,10 @@ export default defineEventHandler(async (event) => {
   const data = await getSitemapSnapshot()
   const origin = siteOrigin()
 
+  const categories = categoryUrls(origin, data)
   const sitemaps: SitemapUrl[] = [
-    { loc: `${origin}/sitemap-static.xml` },
-    ...(categoryUrls(origin, data).length ? [{ loc: `${origin}/sitemap-categories.xml` }] : []),
+    { loc: `${origin}/sitemap-static.xml`, lastmod: latestLastmod(staticUrls(origin, data)) },
+    ...(categories.length ? [{ loc: `${origin}/sitemap-categories.xml`, lastmod: latestLastmod(categories) }] : []),
   ]
   for (const group of ['top', 'products'] as const) {
     const chunks = productChunkCount(data, group)

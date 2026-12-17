@@ -92,7 +92,8 @@ const pageTitle = computed(() =>
 const brandText = computed(() =>
   (brand.value?.description ?? '').split(/\n+/).map(line => typograf(line.trim())).filter(Boolean)
 )
-const canonical = computed(() => absoluteUrl(`/brand/${slug.value}`))
+// The API finds a brand by its id too: the canonical is the slug, not what was typed.
+const canonical = computed(() => absoluteUrl(`/brand/${brand.value?.slug || slug.value}`))
 
 useSeoMeta({
   title: () => pageTitle.value,
