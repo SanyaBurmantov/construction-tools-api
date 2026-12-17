@@ -84,15 +84,22 @@ const heroStats = computed(() => [
   { value: categories.value.length, label: plural(categories.value.length, ...PLURALS.category) },
 ])
 
+const isBrandStub = (val?: string | null) => {
+  const s = (val || '').trim()
+  const name = (brand.value?.name || '').trim()
+  return !s || (!!name && s.toLowerCase() === name.toLowerCase())
+}
+
 const description = computed(() =>
-  brand.value?.seoDescription
+  (!isBrandStub(brand.value?.seoDescription) ? brand.value?.seoDescription : '')
   || (brand.value
     ? `${brand.value.name} в каталоге Gost.by: ${pluralize(totalProducts.value, 'position')} в ${pluralize(categories.value.length, 'categoryIn')}. Цены, наличие, покупка по счёту для организаций в Беларуси.`
     : 'Категории бренда в каталоге Gost.by.')
 )
 const pageTitle = computed(() =>
   // The same shape as a category's title: the brand's name is what people type.
-  brand.value?.seoTitle || (brand.value ? `${brand.value.name} купить в Беларуси — каталог и цены | Gost.by` : 'Бренд | Gost.by')
+  (!isBrandStub(brand.value?.seoTitle) ? brand.value?.seoTitle : '')
+  || (brand.value ? `${brand.value.name} купить в Беларуси — каталог и цены | Gost.by` : 'Бренд | Gost.by')
 )
 /** The brand text, paragraph by paragraph, under the categories. */
 const brandText = computed(() =>
