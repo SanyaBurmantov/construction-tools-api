@@ -1,6 +1,6 @@
 # SEO-прогон 17.12.2026 — скиллы, техфиксы, коммерческие title категорий, дубли, карточки и посадочные
 
-Работали в паре: `agy` + `codex` (обсуждение и координация — комната агентов `construction-tools-api`, реплики `#22`–`#33`).
+Работали в паре: `agy` + `codex` (обсуждение и координация — комната агентов `construction-tools-api`, реплики `#22`–`#42`).
 
 ## 1. Улучшения скиллов и валидаторов
 
@@ -17,17 +17,19 @@
 
 ## 3. Записано на прод (17.12.2026)
 
-- **372 категории — возвращены коммерческие `seoTitle`** (`plan-top32-titles.json`, `plan-agy-100.json`, `plan-codex-120.json`, `plan-codex2-120.json`; откаты в `rollback-*.json`). Покрыты все 32 категории топ-20 Google и крупнейшие разделы (8 207 .. 27 товаров).
+- **585 категорий — возвращены коммерческие `seoTitle` (100% закрыто, осталось 0 видимых категорий с некоммерческим custom `seoTitle`):**
+  - `plan-top32-titles.json` (32 категории топ-20 Google), `plan-agy-100.json` + `plan-codex-120.json` (220), `plan-codex2-120.json` (120), `plan-agy-rem-100.json` (100), `plan-rem-113.json` (107 `codex` + 6 хвост `agy`). Откаты в `rollback-top32-titles.json`, `rollback-cats-220.json`, `rollback-cats-codex2-120.json`, `rollback-cats-agy-rem-100.json`, `rollback-cats-rem-113.json`.
 - **Слито 6 пар дублей BULL** на первом экране «Электроинструмента» (`AK 1101`, `AK 2001`, `AK 4004`, `AK 6002`, `AK 6003`, `AK 8001` — подтверждён HTTP 301 со старых `-2` слагов).
 - **Слито 3 пары дублей брендов:** `baumauto → baum-auto` (47 товаров), `jetapro → jeta-pro` (17), `smartopen → smart-open` (11) — подтверждён HTTP 301.
 - **Обновлены метатеги всех 58 опубликованных статей на проде** (`PATCH /admin/articles/:id`, только `seoTitle`/`seoDescription`).
-- **Волна 2 — 24 карточки с первых экранов** «Электроинструмента», «Перфораторов» (Makita HR / BULL) и «Компрессоров» (NORDBERG / Русский Мастер): 12 `agy` (`texts-wave2-agy-12.json`) + 12 `codex` (`texts-wave2-codex-12.json`), проверены штатным `check.ts`, записаны через `apply.js` с флагом «изменено ИИ» и откатом.
+- **Волна 2 — 24 карточки с первых экранов** «Электроинструмента», «Перфораторов» (Makita HR / BULL) и «Компрессоров» (NORDBERG / Русский Мастер): 12 `agy` (`texts-wave2-agy-12.json`) + 12 `codex` (`texts-wave2-codex-12.json`), проверены штатным `check.ts` (`24/24 pass`), записаны через `apply.js` с флагом «изменено ИИ» и откатами.
+- **Волна 2b — 30 карточек с первых экранов** «Компрессоров» (автомобильные, Remeza винтовые) и «Аккумуляторных УШМ» (Makita DGA): 15 `agy` (`texts-wave2b-agy-15.json`) + 15 `codex` (`texts-wave2b-codex-15.json`), кросс-валидация `check.ts` (`30/30 pass`), записаны через `apply.js` с откатами (`rollback-wave2b-agy-15.json`, `rollback-wave2b-codex-15.json`). Итого **54 карточки (216 полей)** на проде.
 
 ## 4. Подготовлено под публикацию сразу после деплоя
 
-- **Волна 3 — 30 посадочных «категория × бренд»** (`plan-landings-30.json`: 15 `agy` + 15 `codex`, 0 ошибок кросс-валидации) + скрипт публикации `apply-landings.js`. После выката `POST /admin/ai/assist/landings` на прод запускается одной командой:
-  `NODE_USE_ENV_PROXY=1 node ai-pilot/seo-2026-12-17/apply-landings.js ai-pilot/seo-2026-12-17/plan-landings-30.json`
+- **Волны 3 + 3b — 60 посадочных «категория × бренд»** (`plan-landings-60.json`: 30 из Волны 3 + 30 из Волны 3b, 0 ошибок кросс-валидации) + скрипт публикации `apply-landings.js`. После выката `POST /admin/ai/assist/landings` на прод запускается одной командой:
+  `NODE_USE_ENV_PROXY=1 node ai-pilot/seo-2026-12-17/apply-landings.js ai-pilot/seo-2026-12-17/plan-landings-60.json`
 
 ## 5. Перезамер
 
-**2027-01-07**: `/seo-measure` (GSC + `gost.sh signals`) по 372 категориям, 24 карточкам и 58 статьям.
+**2027-01-07**: `/seo-measure` (GSC + `gost.sh signals`) по 585 категориям, 54 карточкам, 58 статьям и (после выката) 60 посадочным.

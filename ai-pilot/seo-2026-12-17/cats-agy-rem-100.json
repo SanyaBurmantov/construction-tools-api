@@ -1,0 +1,702 @@
+[
+  {
+    "id": "49be6c9c-306a-4604-8b55-be4cede6c8e7",
+    "slug": "stendy-dlya-forsunok",
+    "name": "Стенды для форсунок",
+    "count": 34,
+    "seoTitle": "Стенды для проверки и чистки форсунок"
+  },
+  {
+    "id": "81ea6bd7-fb13-493c-a33e-98cb5f1f0ab3",
+    "slug": "klei-i-germetiki",
+    "name": "Клеи и герметики",
+    "count": 34,
+    "seoTitle": "Клеи для стёкол и кузовные шовные герметики"
+  },
+  {
+    "id": "50718c8b-b5ce-485d-be4d-8e3bfa80ed30",
+    "slug": "sistema-vodootvedeniya-ecoteck",
+    "name": "Система водоотведения Ecoteck",
+    "count": 34,
+    "seoTitle": "Система водоотведения Ecoteck: лотки и дождеприёмники"
+  },
+  {
+    "id": "ce26d86b-f91b-4eca-99ba-f9f37ce1a416",
+    "slug": "baki-membrannye",
+    "name": "Баки мембранные",
+    "count": 33,
+    "seoTitle": "Мембранные расширительные баки для воды и отопления"
+  },
+  {
+    "id": "b0a707a7-49d1-48ad-8ffd-f8c7c8829bca",
+    "slug": "kuzovnoe-gidrostyazhki",
+    "name": "Гидростяжки",
+    "count": 33,
+    "seoTitle": "Гидростяжки и наборы гидравлики для кузовных работ"
+  },
+  {
+    "id": "9fb9c9b6-e6c1-48de-b6fd-d4cbf94b5210",
+    "slug": "gidravlicheskoe-krany",
+    "name": "Краны",
+    "count": 33,
+    "seoTitle": "Гидравлические гаражные краны со стрелой"
+  },
+  {
+    "id": "81d0cfbb-f127-4a17-a9eb-26bbb148ba7a",
+    "slug": "ruchnye-pily-nozhovki-lobziki",
+    "name": "Ручные пилы, ножовки, лобзики",
+    "count": 33,
+    "seoTitle": "Ручные пилы и ножовки по металлу и дереву"
+  },
+  {
+    "id": "a533abf4-58fc-4977-8713-f691b4820f4f",
+    "slug": "kollektornye-gruppy-komplektuyushchie",
+    "name": "Коллекторные группы: комплектующие",
+    "count": 33,
+    "seoTitle": "Комплектующие коллекторных групп: вентили, гидрострелки"
+  },
+  {
+    "id": "bbfd6e4a-4fd1-413b-89b6-3c751983566d",
+    "slug": "razbaviteli-i-ochistiteli",
+    "name": "Разбавители и очистители",
+    "count": 33,
+    "seoTitle": "Разбавители, обезжириватели и очистители для покраски"
+  },
+  {
+    "id": "46f4a25e-3286-4bd0-be1f-f43935b1325e",
+    "slug": "pribory-dlya-regulirovki-sveta-far",
+    "name": "Приборы для регулировки света фар",
+    "count": 32,
+    "seoTitle": "Приборы для регулировки света фар с лазером"
+  },
+  {
+    "id": "aa954d71-b2e3-4138-84e2-19e3dfbc77b2",
+    "slug": "shinomontazhnoe-rashodniki",
+    "name": "Расходники",
+    "count": 32,
+    "seoTitle": "Расходники для шиномонтажа: латки, жгуты, клеи"
+  },
+  {
+    "id": "ab9810e8-3f04-4a98-b42b-8eefbeb0ca2f",
+    "slug": "skoby-gvozdi-dlya-stroitelnogo-steplera",
+    "name": "Скобы, гвозди для строительного степлера",
+    "count": 32,
+    "seoTitle": "Скобы и гвозди для строительных степлеров"
+  },
+  {
+    "id": "49d1d1da-bf90-4430-9258-8486d840c2ac",
+    "slug": "sumki-poyasa-dlya-instrumenta-wortex",
+    "name": "Сумки, пояса для инструмента WORTEX",
+    "count": 32,
+    "seoTitle": "Сумки, пояса и органайзеры для инструмента"
+  },
+  {
+    "id": "d31f68e9-92ab-484f-b23f-c12a648e6389",
+    "slug": "kusachki",
+    "name": "Кусачки",
+    "count": 32,
+    "seoTitle": "Кусачки и бокорезы разной длины, торцевые"
+  },
+  {
+    "id": "068d4ffa-2706-4a3d-a114-01936c485e61",
+    "slug": "prinadlezhnosti-dlya-ochistitelei-vysokogo-davleniya-wortex",
+    "name": "Принадлежности для очистителей высокого давления WORTEX",
+    "count": 32,
+    "seoTitle": "Насадки и принадлежности для моек WORTEX"
+  },
+  {
+    "id": "47c23510-2865-43c4-9709-c9e14ea23ab2",
+    "slug": "snegovye-lopaty-dvizhki-ledoruby",
+    "name": "Снеговые лопаты, движки, ледорубы",
+    "count": 32,
+    "seoTitle": "Снеговые лопаты, движки и ледорубы"
+  },
+  {
+    "id": "59331c5d-0cb6-4257-9650-1eee8e2d119a",
+    "slug": "semniki-homutov",
+    "name": "Съёмники хомутов",
+    "count": 32,
+    "seoTitle": "Съёмники хомутов: пружинные, системы выпуска"
+  },
+  {
+    "id": "1ee5a575-426e-4921-89aa-44392f39d7d1",
+    "slug": "bylectrica-seriya-variant-otkrytaya-ustanovka",
+    "name": "BYLECTRICA Серия Вариант открытая установка",
+    "count": 32,
+    "seoTitle": "Розетки и выключатели BYLECTRICA «Вариант»"
+  },
+  {
+    "id": "8cf52318-deed-4996-9c78-e38618013f64",
+    "slug": "zapchasti-dlya-svarochnyh-apparatov",
+    "name": "Запчасти для сварочных аппаратов",
+    "count": 31,
+    "seoTitle": "Запчасти для сварочных аппаратов и споттеров"
+  },
+  {
+    "id": "663cf654-3702-426c-a43d-785700871efa",
+    "slug": "kraskonagnetatelnye-baki",
+    "name": "Красконагнетательные баки",
+    "count": 31,
+    "seoTitle": "Красконагнетательные баки с регулятором давления"
+  },
+  {
+    "id": "cb3f0615-f11a-496d-b56d-135467a8f8ff",
+    "slug": "shinomontazhnoe-osnastka",
+    "name": "Оснастка",
+    "count": 31,
+    "seoTitle": "Оснастка для шиномонтажа: башмаки, накладки, упоры"
+  },
+  {
+    "id": "3fbad756-1a00-44fb-883e-db3a2310ed16",
+    "slug": "shpilkoverty",
+    "name": "Шпильковерты",
+    "count": 31,
+    "seoTitle": "Шпильковёрты эксцентриковые и цанговые"
+  },
+  {
+    "id": "cb9cd60d-bbec-4bb3-88ab-0686da41a051",
+    "slug": "mebel-hranenie-instrumenta-yashchiki-plastikovye",
+    "name": "Ящики пластиковые",
+    "count": 31,
+    "seoTitle": "Пластиковые ящики и органайзеры для крепежа"
+  },
+  {
+    "id": "11d197d7-2b3c-4019-8dd0-4c88d0f1bc62",
+    "slug": "gorelki",
+    "name": "Горелки",
+    "count": 31,
+    "seoTitle": "Газосварочные горелки ацетиленовые и пропановые"
+  },
+  {
+    "id": "a4eaeac2-3c07-40fd-9a02-90ec5626d1a6",
+    "slug": "dvigatel-datchiki",
+    "name": "Датчики",
+    "count": 31,
+    "seoTitle": "Головки для лямбда-зонда и датчиков двигателя"
+  },
+  {
+    "id": "e071b127-8708-4b6b-8612-597312951aed",
+    "slug": "stoiki-podkatnye",
+    "name": "Стойки подкатные",
+    "count": 30,
+    "seoTitle": "Подкатные инструментальные стойки на колёсах"
+  },
+  {
+    "id": "390b4b88-583b-40d8-9d60-3b831fec2994",
+    "slug": "golovki-dlya-shurupoverta",
+    "name": "Головки для шуруповерта",
+    "count": 30,
+    "seoTitle": "Головки-биты для шуруповёрта магнитные"
+  },
+  {
+    "id": "26e7ed68-1170-4400-83fd-b036a818fd41",
+    "slug": "instrument-dlya-paiki",
+    "name": "Инструмент для пайки",
+    "count": 30,
+    "seoTitle": "Инструмент для пайки: газовые и электрические паяльники"
+  },
+  {
+    "id": "adc080e9-bf72-473d-b895-1b128777ab16",
+    "slug": "komplektuyushchie-dlya-vann-i-poddonov",
+    "name": "Комплектующие для ванн и поддонов",
+    "count": 30,
+    "seoTitle": "Комплектующие для ванн и душевых поддонов"
+  },
+  {
+    "id": "7c97bb1b-ecb2-410c-9bd1-4fbd475f5183",
+    "slug": "nozhi-dlya-gazonokosilok",
+    "name": "Ножи для газонокосилок",
+    "count": 30,
+    "seoTitle": "Ножи для газонокосилок под разную ширину скашивания"
+  },
+  {
+    "id": "85d5c03b-7c85-41dd-9e1b-83e423a8c1f6",
+    "slug": "nozhnicy-po-metallu",
+    "name": "Ножницы по металлу",
+    "count": 30,
+    "seoTitle": "Ножницы по металлу прямого, левого и правого реза"
+  },
+  {
+    "id": "22cfe5d6-c2bc-4bcb-bbe3-058cf3163d59",
+    "slug": "promyshlennye-kraskopulty",
+    "name": "Промышленные краскопульты",
+    "count": 30,
+    "seoTitle": "Промышленные краскопульты и автоматические распылители"
+  },
+  {
+    "id": "532dc57d-c611-4569-ac6f-3728a8f012da",
+    "slug": "radiatory-alyuminievye-i-bimetallicheskie",
+    "name": "Радиаторы алюминиевые и биметаллические",
+    "count": 30,
+    "seoTitle": "Радиаторы алюминиевые и биметаллические секционные"
+  },
+  {
+    "id": "79ebca5c-2bc1-41fe-9c15-b64ac7df68eb",
+    "slug": "leiden-electric-seriya-bailly-otkrytaya-ustanovka",
+    "name": "LEIDEN ELECTRIC Серия Bailly открытая установка",
+    "count": 30,
+    "seoTitle": "Розетки и выключатели LEIDEN ELECTRIC Bailly"
+  },
+  {
+    "id": "ca902f18-2e7f-4111-973e-4ce18b6551da",
+    "slug": "opryskivateli-akkumulyatornye",
+    "name": "Опрыскиватели аккумуляторные",
+    "count": 29,
+    "seoTitle": "Аккумуляторные опрыскиватели ранцевые и ручные"
+  },
+  {
+    "id": "e081a9de-c90d-4164-8d67-8b073bfab512",
+    "slug": "dlya-zameny-teh-zhidkostei-smazka-osnastka",
+    "name": "Оснастка",
+    "count": 29,
+    "seoTitle": "Оснастка для смазочных шприцев: наконечники и шланги"
+  },
+  {
+    "id": "89ec4fac-b627-4a05-876a-d0b0054bf58e",
+    "slug": "pistolety-dlya-peny-germetika",
+    "name": "Пистолеты для пены, герметика",
+    "count": 29,
+    "seoTitle": "Пистолеты для герметика, пены и химического анкера"
+  },
+  {
+    "id": "321728d4-ee67-41b9-bef1-2e1dd6ecabb7",
+    "slug": "techeiskateli-freona",
+    "name": "Течеискатели фреона",
+    "count": 29,
+    "seoTitle": "Течеискатели фреона: электронные и УФ-наборы"
+  },
+  {
+    "id": "60ba70b5-fa29-43ae-92cb-509411b8cec7",
+    "slug": "vilki-elektricheskie",
+    "name": "Вилки электрические",
+    "count": 29,
+    "seoTitle": "Электрические вилки разборные с заземлением"
+  },
+  {
+    "id": "3ae5c473-4772-4852-88d7-e29bb5d473a2",
+    "slug": "pvs-provod",
+    "name": "ПВС провод",
+    "count": 29,
+    "seoTitle": "Провод ПВС в бухтах: сечения и число жил"
+  },
+  {
+    "id": "5f4d6642-7b21-4546-8c4d-5a17cf3ddc20",
+    "slug": "stanki-dlya-pravki-diskov",
+    "name": "Станки для правки дисков",
+    "count": 29,
+    "seoTitle": "Станки для правки колёсных дисков"
+  },
+  {
+    "id": "f26fdfcb-0040-4a99-9088-3eb4bf1a2949",
+    "slug": "yupiter-seriya-standart-skrytaya-ustanovka",
+    "name": "Юпитер Серия Стандарт скрытая установка",
+    "count": 29,
+    "seoTitle": "Розетки и выключатели «Юпитер» скрытой установки"
+  },
+  {
+    "id": "93b7aeba-f83f-49bd-967c-556f3dc70f99",
+    "slug": "programmnoe-obespechenie-dlya-sto",
+    "name": "Программное обеспечение для СТО",
+    "count": 28,
+    "seoTitle": "Подписки на обновление диагностических сканеров"
+  },
+  {
+    "id": "8de55571-7aff-4f46-9244-50abac55433c",
+    "slug": "zerkala-teleskopicheskie",
+    "name": "Зеркала телескопические",
+    "count": 28,
+    "seoTitle": "Телескопические зеркала с подсветкой и магнитом"
+  },
+  {
+    "id": "cb8d880d-c5da-4e79-a320-e8c13adb6c0e",
+    "slug": "prinadlezhnosti-dlya-svarki-neplavyashchimsya-elektrodom-tig",
+    "name": "Принадлежности для сварки неплавящимся электродом (TIG)",
+    "count": 28,
+    "seoTitle": "Принадлежности для аргонодуговой сварки: сопла и цанги"
+  },
+  {
+    "id": "033674eb-1188-4850-9c34-bf2648fe36e2",
+    "slug": "uglomery-lineiki-stroitelnye",
+    "name": "Угломеры, линейки строительные",
+    "count": 28,
+    "seoTitle": "Угломеры и строительные линейки металлические"
+  },
+  {
+    "id": "ceb4e556-1685-449e-8f15-738b191c2767",
+    "slug": "peskostruinoe-kamery",
+    "name": "Камеры",
+    "count": 28,
+    "seoTitle": "Пескоструйные камеры настольные и напольные"
+  },
+  {
+    "id": "fd65170c-2363-44b0-8ffb-4ca9e41d323a",
+    "slug": "remkomplekty",
+    "name": "Ремкомплекты",
+    "count": 28,
+    "seoTitle": "Ремкомплекты для краскопультов: клапаны и уплотнения"
+  },
+  {
+    "id": "ce420c5e-dd96-46ff-96c7-e4c3ae0dba63",
+    "slug": "semniki-pistonov",
+    "name": "Съемники пистонов",
+    "count": 28,
+    "seoTitle": "Съёмники пистонов обшивки дверей и панелей"
+  },
+  {
+    "id": "8339a3dc-10eb-40e7-a07c-8472ce19e8e9",
+    "slug": "blok-naruzhnoi-ustanovki",
+    "name": "Блок наружной установки",
+    "count": 28,
+    "seoTitle": "Блоки наружной установки: выключатель и розетка"
+  },
+  {
+    "id": "460ea9b8-bdba-47f9-9f50-09a236eac035",
+    "slug": "stroitelnye-i-otdelochnye-materialy-germetiki",
+    "name": "Герметики",
+    "count": 27,
+    "seoTitle": "Герметики акриловые, силиконовые и каучуковые"
+  },
+  {
+    "id": "d68e2b62-617f-443c-ad12-ea658592fd1e",
+    "slug": "podemniki-zapchasti",
+    "name": "Запчасти",
+    "count": 27,
+    "seoTitle": "Запчасти для автомобильных подъёмников"
+  },
+  {
+    "id": "cb414528-2c39-4f3f-8f0c-df8f2305b701",
+    "slug": "magnitnye-tarelki",
+    "name": "Магнитные тарелки",
+    "count": 27,
+    "seoTitle": "Магнитные лотки и тарелки для крепежа"
+  },
+  {
+    "id": "05841645-5292-42e9-86cf-7e5e4d8fe81e",
+    "slug": "nasosy-cirkulyacionnye",
+    "name": "Насосы циркуляционные",
+    "count": 27,
+    "seoTitle": "Циркуляционные насосы для отопления и ГВС"
+  },
+  {
+    "id": "3c997dd0-04e9-491d-8174-496b876f5986",
+    "slug": "specialnyi-instrument-salon",
+    "name": "Салон",
+    "count": 27,
+    "seoTitle": "Инструмент для салона: съёмники пистонов и клипс"
+  },
+  {
+    "id": "6400b4ea-585c-4a24-9918-91ff4e8ac46f",
+    "slug": "tovary-soputstvuyushchie-dlya-nasosov",
+    "name": "Товары сопутствующие для насосов",
+    "count": 27,
+    "seoTitle": "Автоматика и комплектующие для насосов"
+  },
+  {
+    "id": "9afc165f-7e1c-48d0-8f49-5a13e33ff615",
+    "slug": "aksessuary-dlya-tv-telefona-interneta-slabotochnaya-provodka",
+    "name": "Аксессуары для ТВ, телефона, интернета (слаботочная проводка)",
+    "count": 27,
+    "seoTitle": "Аксессуары слаботочной проводки: разъёмы и делители"
+  },
+  {
+    "id": "9183a2fd-151f-40da-888e-2c5ebf41955b",
+    "slug": "kaski-maski",
+    "name": "Каски, маски",
+    "count": 27,
+    "seoTitle": "Защитные каски строительные с подвеской"
+  },
+  {
+    "id": "7bb12a66-c70e-4c43-9588-ae7e04a449f3",
+    "slug": "manzhety-perehodnye",
+    "name": "Манжеты переходные",
+    "count": 27,
+    "seoTitle": "Переходные манжеты для труб: конусные и лепестковые"
+  },
+  {
+    "id": "aacec14b-0503-45a2-818d-f77669191666",
+    "slug": "prinadlezhnosti-dlya-ochistitelei-vysokogo-davleniya-eco",
+    "name": "Принадлежности для очистителей высокого давления ECO",
+    "count": 27,
+    "seoTitle": "Насадки и принадлежности для моек ECO"
+  },
+  {
+    "id": "019b7fe8-f2e2-48d1-aff8-15dc74d54b48",
+    "slug": "rashodnye-materialy",
+    "name": "Расходные материалы",
+    "count": 27,
+    "seoTitle": "Расходные материалы для сантехники: герметики резьбы"
+  },
+  {
+    "id": "01915ec1-4daf-4b5b-8aa3-49f3e219219c",
+    "slug": "shiny-dlya-cepnyh-pil",
+    "name": "Шины для цепных пил",
+    "count": 27,
+    "seoTitle": "Шины для цепных пил: длина, шаг, паз, хвостовик"
+  },
+  {
+    "id": "04591562-477c-40f2-bc20-2fcc43815860",
+    "slug": "mutlusan-seriya-bron-otkrytaya-ustanovka",
+    "name": "Mutlusan Серия BRON открытая установка",
+    "count": 27,
+    "seoTitle": "Розетки и выключатели MUTLUSAN BRON открытые"
+  },
+  {
+    "id": "20f67d29-9f37-492e-8e1a-d65646cdf9ee",
+    "slug": "lopaty-shtykovye",
+    "name": "Лопаты штыковые",
+    "count": 27,
+    "seoTitle": "Штыковые лопаты с ребрами жёсткости и черенком"
+  },
+  {
+    "id": "5a5384ea-edd3-4327-a0b3-be0b86301bd3",
+    "slug": "flyusy",
+    "name": "Флюсы",
+    "count": 27,
+    "seoTitle": "Флюсы для пайки: канифоль, гели, паяльные пасты"
+  },
+  {
+    "id": "df779067-0d4b-4702-b0cb-cfb553950976",
+    "slug": "avtomaticheskoe-oborudovanie-dlya-moiki-detalei-i-agregatov",
+    "name": "Автоматическое оборудование для мойки деталей и агрегатов",
+    "count": 26,
+    "seoTitle": "Автоматические мойки деталей и агрегатов"
+  },
+  {
+    "id": "93c0a2d3-e31a-4bb4-9605-488992bf08f0",
+    "slug": "moiki-detalei-i-agregatov",
+    "name": "Мойки деталей и агрегатов",
+    "count": 26,
+    "seoTitle": "Мойки деталей и агрегатов с подогревом"
+  },
+  {
+    "id": "c9fbc93c-603a-4e80-ab2f-c46dfa903137",
+    "slug": "shlifovalnyi-sherohovalnyi-instrument",
+    "name": "Шлифовальный, шероховальный инструмент",
+    "count": 26,
+    "seoTitle": "Шероховальный инструмент для ремонта шин"
+  },
+  {
+    "id": "8336ace7-cab0-44ec-a76d-09345700ed6b",
+    "slug": "kombinezony-rabochie",
+    "name": "Комбинезоны рабочие",
+    "count": 26,
+    "seoTitle": "Рабочие защитные комбинезоны с капюшоном"
+  },
+  {
+    "id": "8174e65c-5549-4e48-ac73-066a3f109174",
+    "slug": "elementy-tachek-eco",
+    "name": "Элементы тачек ECO",
+    "count": 26,
+    "seoTitle": "Колёса и камеры для садовых тачек"
+  },
+  {
+    "id": "da1c3cdb-542c-4925-ba2a-5cfd8e85b5a5",
+    "slug": "installyacii-alcaplast",
+    "name": "Инсталляции Alcaplast",
+    "count": 26,
+    "seoTitle": "Инсталляции Alcaplast для подвесных унитазов"
+  },
+  {
+    "id": "410e86cf-83ec-43b6-9b44-eb4da38bbb57",
+    "slug": "manometricheskie-kollektory",
+    "name": "Манометрические коллекторы",
+    "count": 25,
+    "seoTitle": "Манометрические коллекторы для хладагента"
+  },
+  {
+    "id": "e1f6f029-ee58-4d01-957d-5761e3fcca1e",
+    "slug": "nabory-elektroinstrumentov",
+    "name": "Наборы электроинструментов",
+    "count": 25,
+    "seoTitle": "Наборы электроинструментов аккумуляторные"
+  },
+  {
+    "id": "461a3aa9-190a-406a-8598-5a77cfcd4573",
+    "slug": "plenka-ukryvnoi-material",
+    "name": "Пленка, укрывной материал",
+    "count": 25,
+    "seoTitle": "Плёнка полиэтиленовая и укрывной материал в рулонах"
+  },
+  {
+    "id": "d76e6f8e-185d-4951-9e7b-c61253324fb0",
+    "slug": "syraya-rezina",
+    "name": "Сырая резина",
+    "count": 25,
+    "seoTitle": "Сырая резина для вулканизации шин и камер"
+  },
+  {
+    "id": "e60f00f1-3535-46f9-9e6f-bbe96ff45abd",
+    "slug": "shchupy-dlya-proverki-urovnya-masla",
+    "name": "Щупы для проверки уровня масла",
+    "count": 25,
+    "seoTitle": "Щупы для проверки уровня масла и наборы щупов"
+  },
+  {
+    "id": "61174116-18d8-4b05-ae79-9b1bdfbbf9f8",
+    "slug": "motokosy",
+    "name": "Мотокосы",
+    "count": 25,
+    "seoTitle": "Мотокосы бензиновые с ножом и леской"
+  },
+  {
+    "id": "0b3583d4-f6d2-45f6-ae10-3af7a2d8091e",
+    "slug": "stulya-antistaticheskie",
+    "name": "Стулья антистатические",
+    "count": 25,
+    "seoTitle": "Антистатические стулья и скамьи для участков сборки"
+  },
+  {
+    "id": "476ec6e9-af20-4f9c-8e13-5a59895cf107",
+    "slug": "bloki-skrytoi-ustanovki",
+    "name": "Блоки скрытой установки",
+    "count": 25,
+    "seoTitle": "Блоки скрытой установки: выключатель и розетка"
+  },
+  {
+    "id": "38b9b498-3ca2-400f-9bd3-050368fb4364",
+    "slug": "dveri-zamki",
+    "name": "Замки",
+    "count": 24,
+    "seoTitle": "Электромагнитные замки для дверей и СКУД"
+  },
+  {
+    "id": "3a013c25-2fd2-41ec-8f5d-2f8c0f2343b2",
+    "slug": "gidravlicheskoe-zapchasti",
+    "name": "Запчасти",
+    "count": 24,
+    "seoTitle": "Запчасти для гидравлики: манометры, ремкомплекты"
+  },
+  {
+    "id": "0dab42e7-23df-47d3-ada2-62ff33b90596",
+    "slug": "podemnoe-kantovateli",
+    "name": "Кантователи",
+    "count": 24,
+    "seoTitle": "Кантователи двигателя передвижные с крестовиной"
+  },
+  {
+    "id": "e8833fbd-a400-405f-98df-c67ba0b0607b",
+    "slug": "niveliry-lazernye-i-postroiteli-ploskostei",
+    "name": "Нивелиры лазерные и построители плоскостей",
+    "count": 24,
+    "seoTitle": "Лазерные нивелиры и построители плоскостей"
+  },
+  {
+    "id": "bbbcf4e3-0fb4-4a92-ae87-a2d1cba2f792",
+    "slug": "sekatory-kustorezy-nozhnicy-nozhi",
+    "name": "Секаторы, кусторезы, ножницы, ножи",
+    "count": 24,
+    "seoTitle": "Секаторы, садовые ножницы и кусторезы"
+  },
+  {
+    "id": "2b2a989a-af1d-4bb7-9307-a3bf0de46131",
+    "slug": "specialnyi-instrument-sceplenie",
+    "name": "Сцепление",
+    "count": 24,
+    "seoTitle": "Инструмент для сцепления: оправки центровки диска"
+  },
+  {
+    "id": "fb7bcb88-e93a-445f-a8f8-1c081cf85f0a",
+    "slug": "trubogiby-gidravlicheskie-ruchnye",
+    "name": "Трубогибы гидравлические ручные",
+    "count": 24,
+    "seoTitle": "Трубогибы гидравлические и ручные рычажные"
+  },
+  {
+    "id": "bf5a0af8-85c7-44fc-90d4-c46094d6f6f2",
+    "slug": "udliniteli-dlya-ventilei",
+    "name": "Удлинители для вентилей",
+    "count": 24,
+    "seoTitle": "Удлинители для вентилей шин прямые и угловые"
+  },
+  {
+    "id": "66379599-327d-411e-8a56-5115f97d8f07",
+    "slug": "ustanovki-dlya-zameny-tormoznoi-zhidkosti",
+    "name": "Установки для замены тормозной жидкости",
+    "count": 24,
+    "seoTitle": "Установки для замены тормозной жидкости и адаптеры"
+  },
+  {
+    "id": "5f99e35c-2262-4d73-bcb8-72832f2d5f91",
+    "slug": "shchetki-dlya-snega-skrebki-dlya-lda-vodosgony",
+    "name": "Щетки для снега, скребки для льда, водосгоны",
+    "count": 24,
+    "seoTitle": "Щётки для снега, скребки для льда и водосгоны"
+  },
+  {
+    "id": "dfcb4554-5605-4dea-9ef2-bee05a3efb9d",
+    "slug": "bortorasshiriteli",
+    "name": "Борторасширители",
+    "count": 24,
+    "seoTitle": "Борторасширители и бортоотжиматели для шин"
+  },
+  {
+    "id": "7476cfa3-4be7-4c26-a17d-aa685f70a480",
+    "slug": "instrument-dlya-prochistki-trub",
+    "name": "Инструмент для прочистки труб",
+    "count": 24,
+    "seoTitle": "Инструмент для прочистки труб: тросы и вантузы"
+  },
+  {
+    "id": "944deb9c-4d07-4f6e-a860-78eb417f3865",
+    "slug": "reechnye-domkraty-hai-dzhek",
+    "name": "Реечные домкраты Хай-Джек",
+    "count": 24,
+    "seoTitle": "Реечные домкраты с большим ходом подъёма"
+  },
+  {
+    "id": "724a0563-b9e9-4b07-98ae-9ed898f5e3c6",
+    "slug": "rezbovye-chugunnye-fitingi-ocinkovannye-av-engineering",
+    "name": "Резьбовые чугунные фитинги оцинкованные. AV Engineering",
+    "count": 24,
+    "seoTitle": "Чугунные оцинкованные резьбовые фитинги"
+  },
+  {
+    "id": "f2be703d-b334-4419-9c4b-18d9b59152aa",
+    "slug": "truby-gofrirovannye-pvh-pnd",
+    "name": "Трубы гофрированные ПВХ, ПНД",
+    "count": 24,
+    "seoTitle": "Гофрированные трубы для кабеля с зондом"
+  },
+  {
+    "id": "0caf2c0c-859a-43d6-89fd-eeaf3e5e04c0",
+    "slug": "shkafy-metallicheskie-buhgalterskie",
+    "name": "Шкафы металлические бухгалтерские",
+    "count": 24,
+    "seoTitle": "Бухгалтерские металлические шкафы с замком"
+  },
+  {
+    "id": "443794e7-980c-4fda-a8a3-8145544bab8e",
+    "slug": "dvigatel-shkivy",
+    "name": "Шкивы",
+    "count": 24,
+    "seoTitle": "Съёмники и фиксаторы шкивов двигателя"
+  },
+  {
+    "id": "7999f4c3-b953-4278-abeb-3adbbfda6b20",
+    "slug": "yashchiki-instrumentalnye-plastmassovye",
+    "name": "Ящики инструментальные пластмассовые",
+    "count": 23,
+    "seoTitle": "Пластмассовые инструментальные ящики и органайзеры"
+  },
+  {
+    "id": "7642c2a0-9491-4a7a-91e1-cd6d281f9d53",
+    "slug": "antistaticheskie-shkafy",
+    "name": "Антистатические шкафы",
+    "count": 23,
+    "seoTitle": "Антистатические шкафы для электроники и архива"
+  },
+  {
+    "id": "99012654-0e69-4e63-9121-57145dd65c06",
+    "slug": "kartridzhi-dlya-ochistki-vody",
+    "name": "Картриджи для очистки воды",
+    "count": 23,
+    "seoTitle": "Картриджи для фильтров воды: механика, уголь, смола"
+  },
+  {
+    "id": "9f084867-0f4a-41f5-a57f-d119d167c4e8",
+    "slug": "elektrika-avtomobilya-provodka",
+    "name": "Проводка",
+    "count": 23,
+    "seoTitle": "Инструмент для автомобильной проводки и коннекторы"
+  }
+]
