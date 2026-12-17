@@ -17,9 +17,10 @@ then 5–9, then 3–4); `--exclude=REGEX` on the slug (default: used goods,
 
 `H=.claude/skills/claude-edit-products/scripts/https` (export, check, apply —
 shared with every product rewrite), `SK=.claude/skills/google-top-products/scripts`,
-`W` = the session scratchpad. Credentials: `GOST_ADMIN_LOGIN/PASS` from
+`W` = the session scratchpad. Credentials: `GOST_ADMIN_LOGIN/PASS` and `GOST_PROXY` from
 `~/.claude/settings.json` → `env` (export them into the shell without
-printing); `GSC_MEMORY` = the gsc-service-account memory file.
+printing). The site is reached only through `GOST_PROXY` (owner, 2026-12-17):
+`lib.js` routes every request through it; a manual check is `curl -x "$GOST_PROXY"`; `GSC_MEMORY` = the gsc-service-account memory file.
 
 ## 1. Pick (read-only)
 
