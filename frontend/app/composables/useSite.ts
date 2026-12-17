@@ -1,4 +1,6 @@
+import type { MaybeRefOrGetter } from 'vue'
 import { absoluteImageUrl } from '~/utils/og-image'
+import { formatPageTitle } from '~/utils/seo-helpers'
 
 /**
  * Site origin and API base, resolved once instead of in every page.
@@ -18,28 +20,36 @@ export function useSite() {
 }
 
 /**
- * Title, description, Open Graph and canonical for a page in one call.
- * `title` is the bare page name; the « | Gost.by» suffix is added here.
+ * Title, description, Open Graph, Twitter Card and canonical for a page in one
+ * call. `title` is the bare page name; the « | Gost.by» suffix is added here
+ * unless the title already contains `Gost.by`. Accepts reactive getters so
+ * shared views (e.g. ArticleView) update metadata on route change.
  */
 export function usePageSeo(options: {
-  title: string
-  description: string
-  path: string
-  image?: string
-  robots?: string
+  title: MaybeRefOrGetter<string>
+  description: MaybeRefOrGetter<string>
+  path: MaybeRefOrGetter<string>
+  image?: MaybeRefOrGetter<string | undefined>
+  robots?: MaybeRefOrGetter<string | undefined>
 }) {
   const { siteUrl, absoluteUrl } = useSite()
-  const title = `${options.title} | Gost.by`
-  const url = absoluteUrl(options.path)
+  const title = () => formatPageTitle(toValue(options.title))
+  const description = () => toValue(options.description)
+  const url = () => absoluteUrl(toValue(options.path))
+  const image = () => {
+    const src = toValue(options.image)
+    return src ? absoluteImageUrl(siteUrl, src) : undefined
+  }
   useSeoMeta({
     title,
-    description: options.description,
+    description,
     ogTitle: title,
-    ogDescription: options.description,
+    ogDescription: description,
     ogUrl: url,
     ogType: 'website',
-    ...(options.image ? { ogImage: absoluteImageUrl(siteUrl, options.image) } : {}),
-    ...(options.robots ? { robots: options.robots } : {}),
+    twitterCard: 'summary_large_image',
+    ...(options.image !== undefined ? { ogImage: image } : {}),
+    ...(options.robots !== undefined ? { robots: () => toValue(options.robots) } : {}),
   })
-  useHead({ link: [{ rel: 'canonical', href: url }] })
+  useHead(() => ({ link: [{ rel: 'canonical', href: url() }] }))
 }

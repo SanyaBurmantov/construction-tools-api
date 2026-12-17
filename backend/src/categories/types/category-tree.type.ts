@@ -31,6 +31,11 @@ export type CategoryPage = {
    * such a page `noindex, follow`.
    */
   isVisible: boolean;
+  /**
+   * False when hidden itself, under a hidden ancestor, the parser fallback
+   * category, or empty: the storefront marks the page `noindex, follow`.
+   */
+  isListable: boolean;
   productCount: number;
   /**
    * Another listable category carries the same name («Дрели» ×5, «Разное»

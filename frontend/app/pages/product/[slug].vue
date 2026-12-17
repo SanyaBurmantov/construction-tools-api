@@ -344,7 +344,7 @@ useHead(() => {
   return {
     link: [{ rel: 'canonical', href: canonicalUrl.value }],
     meta: productOgMeta.value,
-    ...(hasLd ? { script: [{ type: 'application/ld+json', innerHTML: JSON.stringify(productLd) }] } : {}),
+    ...(hasLd ? { script: [{ type: 'application/ld+json', innerHTML: serializeJsonLd(productLd) }] } : {}),
   }
 })
 </script>

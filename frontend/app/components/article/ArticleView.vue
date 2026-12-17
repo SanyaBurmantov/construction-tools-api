@@ -2,6 +2,8 @@
 import type { Article, ArticleSection, BreadcrumbItem } from '~/types/api'
 import { articleContents, parseArticle, readingMinutes } from '~/utils/article-markup'
 import { ARTICLE_SECTIONS, articleUrl } from '~/utils/article-section'
+import { defaultOgImageUrl } from '~/utils/og-image'
+import { serializeJsonLd } from '~/utils/seo-helpers'
 
 /**
  * One article of `/spravochnik` or `/stati`. An article asked for under the
@@ -40,27 +42,32 @@ const breadcrumbs = computed<BreadcrumbItem[]>(() => [
 ])
 
 usePageSeo({
-  title: article.value?.seoTitle ?? sectionMeta.value.label,
-  description: article.value?.seoDescription ?? sectionMeta.value.description,
-  path: path.value,
+  title: () => article.value?.seoTitle ?? sectionMeta.value.label,
+  description: () => article.value?.seoDescription ?? sectionMeta.value.description,
+  path: () => path.value,
 })
 useSeoMeta({ ogType: 'article' })
 
-/** `<` escaped: the text is the admin's, and a closing script tag in it must not end ours. */
 const articleLd = computed(() => {
   if (!article.value) return ''
-  return JSON.stringify({
+  return serializeJsonLd({
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: article.value.title,
     description: article.value.seoDescription,
+    image: defaultOgImageUrl(siteUrl),
     mainEntityOfPage: absoluteUrl(path.value),
     datePublished: article.value.publishedAt ?? article.value.updatedAt,
     dateModified: article.value.updatedAt,
     inLanguage: 'ru',
     author: { '@type': 'Organization', name: 'Gost.by', url: siteUrl },
-    publisher: { '@type': 'Organization', name: 'Gost.by', url: siteUrl },
-  }).replace(/</g, '\\u003c')
+    publisher: {
+      '@type': 'Organization',
+      name: 'Gost.by',
+      url: siteUrl,
+      logo: { '@type': 'ImageObject', url: absoluteUrl('/icon-512.png') },
+    },
+  })
 })
 useHead(() => ({
   script: articleLd.value ? [{ key: 'article-ld', type: 'application/ld+json', innerHTML: articleLd.value }] : [],

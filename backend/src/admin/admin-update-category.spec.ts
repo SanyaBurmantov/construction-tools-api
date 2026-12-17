@@ -60,9 +60,8 @@ function build(current: Record<string, unknown> = {}) {
       }),
     ),
   } as unknown as PrismaService;
-  const indexNow = {
-    enqueue: jest.fn(() => Promise.resolve()),
-  } as unknown as IndexNowService;
+  const enqueue = jest.fn(() => Promise.resolve());
+  const indexNow = { enqueue } as unknown as IndexNowService;
   const unused = null as never;
   const service = new AdminService(
     prisma,
@@ -76,7 +75,7 @@ function build(current: Record<string, unknown> = {}) {
     unused,
     indexNow,
   );
-  return { service, update, enqueue: indexNow.enqueue as jest.Mock };
+  return { service, update, enqueue };
 }
 
 describe('AdminService.updateCategory — page text', () => {
@@ -86,7 +85,7 @@ describe('AdminService.updateCategory — page text', () => {
       description: 'Лазерные дальномеры 30–100 м.',
       seoDescription: 'Лазерные дальномеры 30–100 м, точность ±1,5–2 мм.',
     });
-    expect(update.mock.calls[0]![0].data.contentUpdatedAt).toBeInstanceOf(Date);
+    expect(update.mock.calls[0][0].data.contentUpdatedAt).toBeInstanceOf(Date);
     expect(enqueue).toHaveBeenCalledWith(['/catalog/dalnomery', null]);
   });
 
@@ -100,7 +99,7 @@ describe('AdminService.updateCategory — page text', () => {
       name: 'Дальномеры',
       description: 'Лазерные дальномеры 30–100 м.',
     });
-    expect(update.mock.calls[0]![0].data.contentUpdatedAt).toBeUndefined();
+    expect(update.mock.calls[0][0].data.contentUpdatedAt).toBeUndefined();
     expect(enqueue).not.toHaveBeenCalled();
   });
 
@@ -116,7 +115,7 @@ describe('AdminService.updateCategory — page text', () => {
   it('a presentation-only change is not a text change', async () => {
     const { service, update, enqueue } = build();
     await service.updateCategory('c1', { isFeatured: true, sortOrder: 3 });
-    expect(update.mock.calls[0]![0].data.contentUpdatedAt).toBeUndefined();
+    expect(update.mock.calls[0][0].data.contentUpdatedAt).toBeUndefined();
     expect(enqueue).not.toHaveBeenCalled();
   });
 });

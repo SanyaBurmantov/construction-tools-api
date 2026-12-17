@@ -199,7 +199,7 @@ const priceMax = defineModel<string>('priceMax', { default: '' })
 
     <section v-for="spec in visibleSpecFacets" :key="spec.id" class="group">
       <h3>
-        {{ spec.name }}<template v-if="spec.unit">, {{ spec.unit }}</template>
+        {{ spec.name }}{{ spec.unit ? `, ${spec.unit}` : '' }}
         <button
           v-if="selectedSpecs[spec.id]?.length"
           type="button"

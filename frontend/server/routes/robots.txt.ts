@@ -49,9 +49,8 @@ Disallow: /search
 Disallow: /*?search=
 Disallow: /*&search=
 Disallow: /api/
-Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&ysclid&gclid&fbclid&_openstat
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&ysclid&gclid&gbraid&wbraid&fbclid&msclkid&_openstat&roistat&from
 Clean-param: sort /catalog
-Clean-param: sort /brand
 
 Sitemap: ${siteUrl}/sitemap.xml
 `

@@ -14,6 +14,9 @@ const SORT_OPTIONS = [
 ]
 
 const page = computed(() => Math.max(1, Number(route.query.page) || 1))
+if (import.meta.server && page.value > MAX_CATALOG_PAGE) {
+  throw createError({ statusCode: 404, statusMessage: 'Страница не найдена', fatal: true })
+}
 const sort = computed(() => String(route.query.sort || 'new'))
 
 /**
@@ -102,6 +105,7 @@ useSeoMeta({
   ogDescription: seoDescription,
   ogUrl: canonicalUrl,
   ogType: 'website',
+  twitterCard: 'summary_large_image',
   // No discounts — nothing to index: a soft 404 otherwise. The sitemap drops it too.
   robots: () => (data.value.pagination.total ? undefined : 'noindex, follow'),
 })
@@ -162,7 +166,7 @@ useHead(() => ({ link: [{ rel: 'canonical', href: canonicalUrl.value }] }))
         :page="data.pagination.page"
         :pages="data.pagination.pages"
         :total="data.pagination.total"
-        :href-for="pageHref"
+        :href-for="sort === 'new' ? pageHref : undefined"
         @change="setQuery({ page: $event > 1 ? $event : undefined })"
       />
     </template>

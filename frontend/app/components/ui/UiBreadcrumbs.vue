@@ -94,7 +94,7 @@ onBeforeUnmount(() => {
 })
 
 useHead({
-  script: [{ type: 'application/ld+json', innerHTML: () => JSON.stringify(jsonLd.value) }],
+  script: [{ type: 'application/ld+json', innerHTML: () => serializeJsonLd(jsonLd.value) }],
 })
 </script>
 
