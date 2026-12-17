@@ -28,6 +28,8 @@
 # nothing. Log in once, then work.
 set -e
 BASE=${GOST_BASE:-https://gost.by}
+# Сайт — только через прокси владельца (GOST_PROXY в env настроек, 17.12.2026): curl берёт его из https_proxy.
+[ -n "${GOST_PROXY:-}" ] && export https_proxy="$GOST_PROXY" HTTPS_PROXY="$GOST_PROXY"
 [ -n "$GOST_ADMIN_LOGIN" ] && [ -n "$GOST_ADMIN_PASS" ] || {
   echo "set GOST_ADMIN_LOGIN and GOST_ADMIN_PASS (user settings env)" >&2; exit 1; }
 D=$(mktemp -d); trap 'rm -rf "$D"' EXIT INT TERM

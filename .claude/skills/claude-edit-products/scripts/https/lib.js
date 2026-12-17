@@ -5,6 +5,12 @@ const fs = require('fs'), os = require('os'), path = require('path');
 const BASE = process.env.GOST_BASE || 'https://gost.by';
 const CACHE = path.join(process.env.TMPDIR || os.tmpdir(), `gost-token-${process.getuid?.() ?? 'u'}.json`);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// The site is reached only through the proxy the owner gave (GOST_PROXY, user settings env; owner,
+// 2026-12-17): the sandbox's default route stopped reaching gost.by. undici comes from backend/.
+// Its own fetch, not Node's: a dispatcher from another undici version is refused.
+const undici = process.env.GOST_PROXY && require(path.resolve(__dirname, '../../../../../backend/node_modules/undici'));
+const dispatcher = undici && new undici.ProxyAgent(process.env.GOST_PROXY);
+const site = (url, init) => (undici ? undici.fetch(url, { ...init, dispatcher }) : fetch(url, init));
 let token = null;
 async function getToken() {
   if (token) return token;
@@ -14,7 +20,7 @@ async function getToken() {
   } catch {}
   const { GOST_ADMIN_LOGIN: login, GOST_ADMIN_PASS: password } = process.env;
   if (!login || !password) throw new Error('set GOST_ADMIN_LOGIN and GOST_ADMIN_PASS (user settings env)');
-  const r = await fetch(`${BASE}/api/auth/login`, {
+  const r = await site(`${BASE}/api/auth/login`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-auth-transport': 'bearer', 'x-requested-with': 'XMLHttpRequest' },
     body: JSON.stringify({ login, password }),
@@ -28,7 +34,7 @@ async function getToken() {
 async function api(method, p, body) {
   const admin = p.startsWith('admin/');
   for (let i = 0; i < 6; i++) {
-    const r = await fetch(`${BASE}/api/${p}`, {
+    const r = await site(`${BASE}/api/${p}`, {
       method,
       headers: {
         ...(admin ? { authorization: 'Bearer ' + (await getToken()) } : {}),
