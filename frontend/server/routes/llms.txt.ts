@@ -41,6 +41,11 @@ export default defineEventHandler(async (event) => {
 - [Гарантия и сервис](${siteUrl}/garantiya)
 - [Контакты](${siteUrl}/contacts)
 
+## Справочник и статьи
+
+- [Справочник по крепежу и инструменту](${siteUrl}/spravochnik): таблицы ГОСТ, DIN, ISO, классы прочности, подбор размеров
+- [Статьи](${siteUrl}/stati): выбор оборудования для СТО, безналичные закупки для организаций и ИП
+
 ## Optional
 
 - [О компании](${siteUrl}/about)

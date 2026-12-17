@@ -139,6 +139,12 @@ function clearSpec(specId: string) {
   pushQuery({ specs: serializeSpecFilters(next) || undefined })
 }
 const page = computed(() => Math.max(1, Number(queryValue(route.query.page)) || 1))
+// Backend rejects page > MAX_CATALOG_PAGE with 400, which used to make
+// `error.value` truthy and bypass the out-of-range 404 check below — turning
+// `?page=99999` into a cached empty 200 with a self-canonical.
+if (import.meta.server && page.value > MAX_CATALOG_PAGE) {
+  throw createError({ statusCode: 404, statusMessage: 'Страница не найдена', fatal: true })
+}
 const legacyCategoryId = computed(() => queryValue(route.query.categoryId))
 
 // price inputs are the only "draft" inputs (applied on submit)
@@ -671,11 +677,11 @@ const titleName = computed(() => {
   return current ? categoryTitleName(current.name, current.ancestors.at(-1)?.name, current.nameShared) : ''
 })
 const pageTitle = computed(() => {
-  if (landing.value) return `${landing.value.seoTitle}${pageSuffix.value} | Gost.by`
+  if (landing.value) return formatPageTitle(`${landing.value.seoTitle}${pageSuffix.value}`)
   const current = category.value
   const head = (current && writtenCategorySeo(current.seoTitle, current.name, SEO_TITLE_MIN))
     ?? (current ? `${titleName.value} купить в Беларуси — цены` : 'Каталог инструмента и крепежа')
-  return `${head}${pageSuffix.value} | Gost.by`
+  return formatPageTitle(`${head}${pageSuffix.value}`)
 })
 /**
  * A written description wins — the AI tasks fill `seoDescription` per
@@ -715,9 +721,16 @@ useSeoMeta({
   ogImageWidth: () => (products.value?.data?.[0]?.images?.[0]?.url ? OG_IMAGE_WIDTH : undefined),
   ogImageHeight: () => (products.value?.data?.[0]?.images?.[0]?.url ? OG_IMAGE_HEIGHT : undefined),
   twitterCard: 'summary_large_image',
-  // A hidden branch (e.g. «Неразобранные товары поставщиков») stays reachable
-  // by URL but must not compete in search with the real departments.
-  robots: () => (category.value?.isVisible === false ? 'noindex, follow' : undefined)
+  // Search results, hidden branches (or children of hidden branches), and empty
+  // categories stay reachable by URL but must not compete in search or index as soft-404s.
+  robots: () => (
+    search.value
+    || category.value?.isVisible === false
+    || category.value?.isListable === false
+    || (category.value && category.value.productCount === 0)
+      ? 'noindex, follow'
+      : undefined
+  )
 })
 
 // The BreadcrumbList JSON-LD comes from <UiBreadcrumbs>.

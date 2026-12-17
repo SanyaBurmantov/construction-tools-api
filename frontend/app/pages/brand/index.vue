@@ -136,6 +136,8 @@ usePageSeo({ title: 'Бренды', description, path: '/brand' })
             v-if="brand.logo"
             :src="brand.logo"
             :alt="brand.name"
+            width="120"
+            height="80"
             loading="lazy"
             decoding="async"
           >
@@ -213,6 +215,8 @@ usePageSeo({ title: 'Бренды', description, path: '/brand' })
 }
 
 .tile-media img {
+  width: auto;
+  height: auto;
   max-width: 100%;
   max-height: 100%;
   object-fit: contain;

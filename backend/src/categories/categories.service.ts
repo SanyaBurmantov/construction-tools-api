@@ -243,6 +243,7 @@ export class CategoriesService {
       seoTitle: category.seoTitle,
       seoDescription: category.seoDescription,
       isVisible: category.isVisible,
+      isListable: node ? this.isListable(node, nodes) : false,
       productCount: node?.productCount ?? 0,
       nameShared: [...nodes.values()].some(
         (other) =>

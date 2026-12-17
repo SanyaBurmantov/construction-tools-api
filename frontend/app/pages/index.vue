@@ -208,6 +208,7 @@ useSeoMeta({
   ogDescription: description,
   ogType: 'website',
   ogUrl: homeUrl,
+  twitterCard: 'summary_large_image',
 })
 
 useHead({
@@ -215,7 +216,7 @@ useHead({
   script: [
     {
       type: 'application/ld+json',
-      innerHTML: JSON.stringify({
+      innerHTML: serializeJsonLd({
         '@context': 'https://schema.org',
         '@type': 'Store',
         name: 'Gost.by',
@@ -234,6 +235,12 @@ useHead({
           streetAddress: company.storeAddress.replace(/^г\.\s*Витебск,\s*/, ''),
           addressLocality: 'Витебск',
           addressCountry: 'BY',
+        },
+        openingHoursSpecification: {
+          '@type': 'OpeningHoursSpecification',
+          dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+          opens: '09:00',
+          closes: '18:00',
         },
         areaServed: { '@type': 'Country', name: 'Беларусь' },
         paymentAccepted: 'Безналичный расчёт по счёту',
@@ -432,7 +439,7 @@ useHead({
           class="brand-card"
         >
           <span class="brand-mark">
-            <img v-if="brand.logo" :src="brand.logo" :alt="brand.name" loading="lazy" decoding="async">
+            <img v-if="brand.logo" :src="brand.logo" :alt="brand.name" width="132" height="40" loading="lazy" decoding="async">
             <span v-else class="brand-wordmark">{{ brand.name }}</span>
           </span>
           <span class="brand-body">
@@ -727,6 +734,8 @@ useHead({
 /* Logos come in every proportion: a box, not a height, keeps a wide
    wordmark (King Tony) and a square badge (JTC) the same visual weight. */
 .brand-mark img {
+  width: auto;
+  height: auto;
   max-width: min(100%, 132px);
   max-height: 40px;
   object-fit: contain;

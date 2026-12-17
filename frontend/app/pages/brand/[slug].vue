@@ -33,6 +33,12 @@ if (error.value) {
 
 const brand = computed(() => data.value?.brand || null)
 
+// The API accepts a brand UUID as well as its slug: redirect to the canonical
+// slug URL (301) so `/brand/<uuid>` never competes with `/brand/<slug>`.
+if (brand.value?.slug && slug.value !== brand.value.slug) {
+  await navigateTo(`/brand/${brand.value.slug}`, { redirectCode: 301, replace: true })
+}
+
 /** Two rows of the catalogue's grid. */
 const BRAND_PRODUCTS = 12
 
@@ -102,6 +108,8 @@ useSeoMeta({
   ogDescription: () => description.value,
   ogType: 'website',
   ogUrl: () => canonical.value,
+  twitterCard: 'summary_large_image',
+  robots: () => (totalProducts.value ? undefined : 'noindex, follow'),
 })
 
 // A getter, so the canonical follows the slug when the page is reused.

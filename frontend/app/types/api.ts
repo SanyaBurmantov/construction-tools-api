@@ -393,6 +393,8 @@ export interface CategoryPage {
   seoDescription?: string | null
   /** false for an admin-hidden branch: its URL works, but it is not indexed */
   isVisible?: boolean
+  /** false when hidden itself, under a hidden ancestor, fallback or empty */
+  isListable?: boolean
   productCount: number
   image?: string | null
   /** Another category on the storefront has the same name: the title adds the parent. */
