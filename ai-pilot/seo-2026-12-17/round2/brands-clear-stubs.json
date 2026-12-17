@@ -1,0 +1,2922 @@
+[
+  {
+    "id": "2e52b9a0-ea7b-483f-8df5-c9e5598c87ef",
+    "slug": "duralex",
+    "name": "DURALEX",
+    "count": 19,
+    "prevSeoTitle": "DURALEX",
+    "prevSeoDescription": "DURALEX"
+  },
+  {
+    "id": "04bea959-a0f1-47ba-9790-420e7c390bd3",
+    "slug": "drester",
+    "name": "Drester",
+    "count": 19,
+    "prevSeoTitle": "Drester",
+    "prevSeoDescription": "Drester"
+  },
+  {
+    "id": "2492821a-9841-419e-8021-73fec1435bae",
+    "slug": "eqfs",
+    "name": "EQFS",
+    "count": 19,
+    "prevSeoTitle": "EQFS",
+    "prevSeoDescription": "EQFS"
+  },
+  {
+    "id": "580f3825-1eb5-45d4-8722-e9e0a9e742f1",
+    "slug": "ingreen",
+    "name": "INGREEN",
+    "count": 19,
+    "prevSeoTitle": "INGREEN",
+    "prevSeoDescription": "INGREEN"
+  },
+  {
+    "id": "5339c6f4-47c4-4a11-a51f-d859a0c83cf0",
+    "slug": "larius",
+    "name": "Larius",
+    "count": 19,
+    "prevSeoTitle": "Larius",
+    "prevSeoDescription": "Larius"
+  },
+  {
+    "id": "2eee484f-1231-41c7-bef1-a15cf6526c56",
+    "slug": "nilfisk-alto",
+    "name": "Nilfisk-ALTO",
+    "count": 19,
+    "prevSeoTitle": "Nilfisk-ALTO",
+    "prevSeoDescription": "Nilfisk-ALTO"
+  },
+  {
+    "id": "4c2fa5e0-1678-4f31-9941-839facbc5447",
+    "slug": "redhotdot",
+    "name": "RedHotDot",
+    "count": 19,
+    "prevSeoTitle": "RedHotDot",
+    "prevSeoDescription": "RedHotDot"
+  },
+  {
+    "id": "edf52ef3-3c41-4bd4-bb61-c150dd439d79",
+    "slug": "zoom",
+    "name": "ZOOM",
+    "count": 19,
+    "prevSeoTitle": "ZOOM",
+    "prevSeoDescription": "ZOOM"
+  },
+  {
+    "id": "56371094-10e2-4921-9e7a-b666e45f5c62",
+    "slug": "yustaplast",
+    "name": "ЮстаПласт",
+    "count": 19,
+    "prevSeoTitle": "ЮстаПласт",
+    "prevSeoDescription": "ЮстаПласт"
+  },
+  {
+    "id": "3a47b166-b37b-4e9f-ba8b-75309120092c",
+    "slug": "kota",
+    "name": "KOTA",
+    "count": 18,
+    "prevSeoTitle": "KOTA",
+    "prevSeoDescription": "KOTA"
+  },
+  {
+    "id": "cbe8ee3a-1814-4796-967b-e4df28c0a2d9",
+    "slug": "luga",
+    "name": "Luga",
+    "count": 18,
+    "prevSeoTitle": "Luga",
+    "prevSeoDescription": "Luga"
+  },
+  {
+    "id": "0c5e1b3b-0c1b-45fe-aefc-63458be16644",
+    "slug": "munhwa",
+    "name": "MUNHWA",
+    "count": 18,
+    "prevSeoTitle": "MUNHWA",
+    "prevSeoDescription": "MUNHWA"
+  },
+  {
+    "id": "8cce6b54-96a6-4f80-a6b5-1f8c9a5a0260",
+    "slug": "norm",
+    "name": "NORM",
+    "count": 18,
+    "prevSeoTitle": "NORM",
+    "prevSeoDescription": "NORM"
+  },
+  {
+    "id": "31878c95-fbcc-4d6c-a9da-d4e4abe0e86c",
+    "slug": "beissbarth",
+    "name": "Beissbarth",
+    "count": 17,
+    "prevSeoTitle": "Beissbarth",
+    "prevSeoDescription": "Beissbarth"
+  },
+  {
+    "id": "d59601ea-031c-4799-97d6-601c04866f84",
+    "slug": "forsage-velo",
+    "name": "Forsage-вело",
+    "count": 17,
+    "prevSeoTitle": "Forsage-вело",
+    "prevSeoDescription": "Forsage-вело"
+  },
+  {
+    "id": "80e179f2-cf06-4e09-8ca4-8615834925f8",
+    "slug": "lorien",
+    "name": "ЛОРИЭН",
+    "count": 17,
+    "prevSeoTitle": "ЛОРИЭН",
+    "prevSeoDescription": "ЛОРИЭН"
+  },
+  {
+    "id": "d57a80c3-85ad-4e5e-bb7c-e013e9f70638",
+    "slug": "rk",
+    "name": "РК",
+    "count": 17,
+    "prevSeoTitle": "РК",
+    "prevSeoDescription": "РК"
+  },
+  {
+    "id": "d7e9a6af-2e85-45bc-9c58-b73f43f00d7d",
+    "slug": "santehkrep",
+    "name": "Сантехкреп",
+    "count": 17,
+    "prevSeoTitle": "Сантехкреп",
+    "prevSeoDescription": "Сантехкреп"
+  },
+  {
+    "id": "650baf6c-b6a1-4afe-bf0e-bde20756f450",
+    "slug": "bahco",
+    "name": "Bahco",
+    "count": 16,
+    "prevSeoTitle": "Bahco",
+    "prevSeoDescription": "Bahco"
+  },
+  {
+    "id": "f5139f33-3624-4656-9ed0-a245352c4449",
+    "slug": "batyr",
+    "name": "Batyr",
+    "count": 16,
+    "prevSeoTitle": "Batyr",
+    "prevSeoDescription": "Batyr"
+  },
+  {
+    "id": "0bfef8ca-877b-4163-baa9-c04779f5d8fc",
+    "slug": "ecoterm",
+    "name": "ECOTERM",
+    "count": 16,
+    "prevSeoTitle": "ECOTERM",
+    "prevSeoDescription": "ECOTERM"
+  },
+  {
+    "id": "1e91e8cc-0e5a-457b-8c23-ce80f1681871",
+    "slug": "m7",
+    "name": "M7",
+    "count": 16,
+    "prevSeoTitle": "M7",
+    "prevSeoDescription": "M7"
+  },
+  {
+    "id": "f2618444-b5a2-4c8b-81c0-ec952c3c99a1",
+    "slug": "oboronhim",
+    "name": "ОБОРОНХИМ",
+    "count": 16,
+    "prevSeoTitle": "ОБОРОНХИМ",
+    "prevSeoDescription": "ОБОРОНХИМ"
+  },
+  {
+    "id": "421d07e7-5ca4-4399-8720-0f8b158871df",
+    "slug": "big-red",
+    "name": "Big Red",
+    "count": 15,
+    "prevSeoTitle": "Big Red",
+    "prevSeoDescription": "Big Red"
+  },
+  {
+    "id": "d8e6ad09-fda9-4de5-a9a5-513cf0846f8f",
+    "slug": "cemo",
+    "name": "CEMO",
+    "count": 15,
+    "prevSeoTitle": "CEMO",
+    "prevSeoDescription": "CEMO"
+  },
+  {
+    "id": "fba50a0c-17d6-48f7-880c-ad88d4bbc000",
+    "slug": "eurocel",
+    "name": "EUROCEL",
+    "count": 15,
+    "prevSeoTitle": "EUROCEL",
+    "prevSeoDescription": "EUROCEL"
+  },
+  {
+    "id": "5178ce4f-8ca3-46a0-b731-ceaa6d63ac57",
+    "slug": "gunter",
+    "name": "GUNTER",
+    "count": 15,
+    "prevSeoTitle": "GUNTER",
+    "prevSeoDescription": "GUNTER"
+  },
+  {
+    "id": "9da2a60a-5216-4001-b40f-bf41d5287427",
+    "slug": "sata",
+    "name": "Sata",
+    "count": 15,
+    "prevSeoTitle": "Sata",
+    "prevSeoDescription": "Sata"
+  },
+  {
+    "id": "4e294f9b-c721-4f45-a9a6-3e801e4ef636",
+    "slug": "tyrolit",
+    "name": "Tyrolit",
+    "count": 15,
+    "prevSeoTitle": "Tyrolit",
+    "prevSeoDescription": "Tyrolit"
+  },
+  {
+    "id": "4fb69287-1513-4081-909e-a36420c3373d",
+    "slug": "wd-40",
+    "name": "WD-40",
+    "count": 15,
+    "prevSeoTitle": "WD-40",
+    "prevSeoDescription": "WD-40"
+  },
+  {
+    "id": "9aa0c5cd-dbea-439c-bb73-38f4b66f79c1",
+    "slug": "wiederkraft",
+    "name": "WIEDERKRAFT",
+    "count": 15,
+    "prevSeoTitle": "WIEDERKRAFT",
+    "prevSeoDescription": "WIEDERKRAFT"
+  },
+  {
+    "id": "9e54ff48-36fa-4a5c-b9ed-c034f96a028c",
+    "slug": "brennenstuhl",
+    "name": "Brennenstuhl",
+    "count": 14,
+    "prevSeoTitle": "Brennenstuhl",
+    "prevSeoDescription": "Brennenstuhl"
+  },
+  {
+    "id": "fd6d82cd-cb2a-4798-b212-cbea78d17230",
+    "slug": "color-expert",
+    "name": "COLOR EXPERT",
+    "count": 14,
+    "prevSeoTitle": "COLOR EXPERT",
+    "prevSeoDescription": "COLOR EXPERT"
+  },
+  {
+    "id": "a1a21a18-509a-422a-ba7a-a4af4e42e84c",
+    "slug": "flexifoam",
+    "name": "Flexifoam",
+    "count": 14,
+    "prevSeoTitle": "Flexifoam",
+    "prevSeoDescription": "Flexifoam"
+  },
+  {
+    "id": "3ef2b053-34b6-4c7e-a132-95b1e5041ae8",
+    "slug": "plast-team",
+    "name": "PLAST TEAM",
+    "count": 14,
+    "prevSeoTitle": "PLAST TEAM",
+    "prevSeoDescription": "PLAST TEAM"
+  },
+  {
+    "id": "244731d9-621a-4057-99a3-eb1dc9fac897",
+    "slug": "proconnect",
+    "name": "PROCONNECT",
+    "count": 14,
+    "prevSeoTitle": "PROCONNECT",
+    "prevSeoDescription": "PROCONNECT"
+  },
+  {
+    "id": "7e71b240-b538-47bb-8342-1ba991b99ef0",
+    "slug": "geizer",
+    "name": "Гейзер",
+    "count": 14,
+    "prevSeoTitle": "Гейзер",
+    "prevSeoDescription": "Гейзер"
+  },
+  {
+    "id": "ece46d6d-ea1e-4904-bd00-c2ba4e81b588",
+    "slug": "akfix",
+    "name": "AKFIX",
+    "count": 13,
+    "prevSeoTitle": "AKFIX",
+    "prevSeoDescription": "AKFIX"
+  },
+  {
+    "id": "3419530a-8873-4475-845c-da710677a1e9",
+    "slug": "becool",
+    "name": "Becool",
+    "count": 13,
+    "prevSeoTitle": "Becool",
+    "prevSeoDescription": "Becool"
+  },
+  {
+    "id": "dff4fe40-1738-48ff-b17e-d6336c8c7756",
+    "slug": "geko",
+    "name": "Geko",
+    "count": 13,
+    "prevSeoTitle": "Geko",
+    "prevSeoDescription": "Geko"
+  },
+  {
+    "id": "47dc3584-89a5-4793-9176-779030e16003",
+    "slug": "italco",
+    "name": "Italco",
+    "count": 13,
+    "prevSeoTitle": "Italco",
+    "prevSeoDescription": "Italco"
+  },
+  {
+    "id": "3a70af17-1d32-4a17-a0c2-42a431f94df2",
+    "slug": "urzus",
+    "name": "URZUS",
+    "count": 13,
+    "prevSeoTitle": "URZUS",
+    "prevSeoDescription": "URZUS"
+  },
+  {
+    "id": "b62b0a80-6f6d-4d24-874a-45899a4bd4b0",
+    "slug": "mehinstrument",
+    "name": "МЕХИНСТРУМЕНТ",
+    "count": 13,
+    "prevSeoTitle": "МЕХИНСТРУМЕНТ",
+    "prevSeoDescription": "МЕХИНСТРУМЕНТ"
+  },
+  {
+    "id": "2313f792-a88e-494c-97e7-646ce53f396d",
+    "slug": "sika",
+    "name": "SIKA",
+    "count": 12,
+    "prevSeoTitle": "SIKA",
+    "prevSeoDescription": "SIKA"
+  },
+  {
+    "id": "1d684e05-65e0-4e52-94d6-9bb44f2b42c1",
+    "slug": "sintec",
+    "name": "SINTEC",
+    "count": 12,
+    "prevSeoTitle": "SINTEC",
+    "prevSeoDescription": "SINTEC"
+  },
+  {
+    "id": "4d623f6b-fc61-470a-811d-7ef8ed4e5be0",
+    "slug": "spin-clean",
+    "name": "Spin&Clean",
+    "count": 12,
+    "prevSeoTitle": "Spin&Clean",
+    "prevSeoDescription": "Spin&Clean"
+  },
+  {
+    "id": "acfe6b02-faa6-430a-87f8-ca29afc00d03",
+    "slug": "vepa",
+    "name": "VEPA",
+    "count": 12,
+    "prevSeoTitle": "VEPA",
+    "prevSeoDescription": "VEPA"
+  },
+  {
+    "id": "ac805b53-40b2-43c9-bf3c-a8974ccd57ca",
+    "slug": "kom",
+    "name": "КОМ",
+    "count": 12,
+    "prevSeoTitle": "КОМ",
+    "prevSeoDescription": "КОМ"
+  },
+  {
+    "id": "30a7c95b-71ae-4011-8b03-e33b74b07fc3",
+    "slug": "sverlov",
+    "name": "СверлоВ",
+    "count": 12,
+    "prevSeoTitle": "СверлоВ",
+    "prevSeoDescription": "СверлоВ"
+  },
+  {
+    "id": "79dbb8d2-8f01-4eb4-9ea7-1820e335556a",
+    "slug": "baum",
+    "name": "Baum",
+    "count": 11,
+    "prevSeoTitle": "Baum",
+    "prevSeoDescription": "Baum"
+  },
+  {
+    "id": "bbfe1d0c-01a7-49e4-a630-06d049448958",
+    "slug": "decorix",
+    "name": "DECORIX",
+    "count": 11,
+    "prevSeoTitle": "DECORIX",
+    "prevSeoDescription": "DECORIX"
+  },
+  {
+    "id": "e970776c-3168-4eae-a162-c1d0c4d06c92",
+    "slug": "evercoat",
+    "name": "EVERCOAT",
+    "count": 11,
+    "prevSeoTitle": "EVERCOAT",
+    "prevSeoDescription": "EVERCOAT"
+  },
+  {
+    "id": "85c9d291-b7ec-4ab5-abbb-6a823c8cc059",
+    "slug": "marmiton",
+    "name": "MARMITON",
+    "count": 11,
+    "prevSeoTitle": "MARMITON",
+    "prevSeoDescription": "MARMITON"
+  },
+  {
+    "id": "63ff7561-40c0-48af-b86a-bb35c36327af",
+    "slug": "oregon",
+    "name": "OREGON",
+    "count": 11,
+    "prevSeoTitle": "OREGON",
+    "prevSeoDescription": "OREGON"
+  },
+  {
+    "id": "71340f08-38a1-422a-a160-bfcc1209c25e",
+    "slug": "pobeda",
+    "name": "POBEDA",
+    "count": 11,
+    "prevSeoTitle": "POBEDA",
+    "prevSeoDescription": "POBEDA"
+  },
+  {
+    "id": "c5d9f8d4-8998-440b-a453-d4052e1f94ca",
+    "slug": "puli",
+    "name": "PULI",
+    "count": 11,
+    "prevSeoTitle": "PULI",
+    "prevSeoDescription": "PULI"
+  },
+  {
+    "id": "07e20bc8-05b2-4e3f-b0af-09a3271a9231",
+    "slug": "mkd",
+    "name": "МКД",
+    "count": 11,
+    "prevSeoTitle": "МКД",
+    "prevSeoDescription": "МКД"
+  },
+  {
+    "id": "27e8d468-13cf-4ba0-9f9b-80a92e05d0b5",
+    "slug": "novogaz",
+    "name": "НОВОГАЗ",
+    "count": 11,
+    "prevSeoTitle": "НОВОГАЗ",
+    "prevSeoDescription": "НОВОГАЗ"
+  },
+  {
+    "id": "6f1f3b86-1961-42d7-9568-49d4148513f4",
+    "slug": "astra",
+    "name": "Astra",
+    "count": 10,
+    "prevSeoTitle": "Astra",
+    "prevSeoDescription": "Astra"
+  },
+  {
+    "id": "782ca2e8-9a5a-4965-9ffb-cf335eba584d",
+    "slug": "bestway",
+    "name": "BESTWAY",
+    "count": 10,
+    "prevSeoTitle": "BESTWAY",
+    "prevSeoDescription": "BESTWAY"
+  },
+  {
+    "id": "cdc0cd15-e390-4ec5-baf3-25001693e2bd",
+    "slug": "brisk",
+    "name": "BRISK",
+    "count": 10,
+    "prevSeoTitle": "BRISK",
+    "prevSeoDescription": "BRISK"
+  },
+  {
+    "id": "6e3ec7df-2bbe-483b-a415-9c561543d061",
+    "slug": "di-solle",
+    "name": "DI SOLLE",
+    "count": 10,
+    "prevSeoTitle": "DI SOLLE",
+    "prevSeoDescription": "DI SOLLE"
+  },
+  {
+    "id": "98cc1238-74e9-4ea3-8134-b148f9a45800",
+    "slug": "fermer",
+    "name": "FERMER",
+    "count": 10,
+    "prevSeoTitle": "FERMER",
+    "prevSeoDescription": "FERMER"
+  },
+  {
+    "id": "df29048a-c5b3-4135-974f-99b93d66e224",
+    "slug": "intex",
+    "name": "INTEX",
+    "count": 10,
+    "prevSeoTitle": "INTEX",
+    "prevSeoDescription": "INTEX"
+  },
+  {
+    "id": "28e9cc62-8023-4b88-981c-a2398054a1cc",
+    "slug": "libry",
+    "name": "LIBRY",
+    "count": 10,
+    "prevSeoTitle": "LIBRY",
+    "prevSeoDescription": "LIBRY"
+  },
+  {
+    "id": "8a0c25dc-e42f-41d5-a509-20fee3777f1d",
+    "slug": "oliver",
+    "name": "OLIVER",
+    "count": 10,
+    "prevSeoTitle": "OLIVER",
+    "prevSeoDescription": "OLIVER"
+  },
+  {
+    "id": "19962509-0fcb-4cfd-b9b8-45c4e83dba75",
+    "slug": "sanfix",
+    "name": "SANFIX",
+    "count": 10,
+    "prevSeoTitle": "SANFIX",
+    "prevSeoDescription": "SANFIX"
+  },
+  {
+    "id": "8e4e9cff-b158-450e-88a0-fc11226e05f8",
+    "slug": "sonca",
+    "name": "Sonca",
+    "count": 10,
+    "prevSeoTitle": "Sonca",
+    "prevSeoDescription": "Sonca"
+  },
+  {
+    "id": "ab0b0b2a-0e7b-45b4-a729-45b33941bef8",
+    "slug": "system4you",
+    "name": "System4you",
+    "count": 10,
+    "prevSeoTitle": "System4you",
+    "prevSeoDescription": "System4you"
+  },
+  {
+    "id": "4ebe0548-30bd-4207-ae14-76a1d9843490",
+    "slug": "truenergy",
+    "name": "TRUENERGY",
+    "count": 10,
+    "prevSeoTitle": "TRUENERGY",
+    "prevSeoDescription": "TRUENERGY"
+  },
+  {
+    "id": "7f1d806a-30a8-48a1-bb93-937467ddd6ac",
+    "slug": "viprom",
+    "name": "ВИПРОМ",
+    "count": 10,
+    "prevSeoTitle": "ВИПРОМ",
+    "prevSeoDescription": "ВИПРОМ"
+  },
+  {
+    "id": "81bd4b22-f3a3-48b7-9233-a653564456df",
+    "slug": "szsm",
+    "name": "СЗСМ",
+    "count": 10,
+    "prevSeoTitle": "СЗСМ",
+    "prevSeoDescription": "СЗСМ"
+  },
+  {
+    "id": "793f1640-c2bc-4260-817d-25eed140df60",
+    "slug": "daewoo",
+    "name": "DAEWOO",
+    "count": 9,
+    "prevSeoTitle": "DAEWOO",
+    "prevSeoDescription": "DAEWOO"
+  },
+  {
+    "id": "3ed3faf1-9977-471d-a3ba-59d3bdd94a15",
+    "slug": "ecotherm",
+    "name": "EcoTherm",
+    "count": 9,
+    "prevSeoTitle": "EcoTherm",
+    "prevSeoDescription": "EcoTherm"
+  },
+  {
+    "id": "cd774a88-409b-48f0-aebb-636e9e870ed6",
+    "slug": "favor-cool",
+    "name": "Favor Cool",
+    "count": 9,
+    "prevSeoTitle": "Favor Cool",
+    "prevSeoDescription": "Favor Cool"
+  },
+  {
+    "id": "90c8f685-ad48-4d96-a77a-29d84ab0d8b3",
+    "slug": "huberth",
+    "name": "Huberth",
+    "count": 9,
+    "prevSeoTitle": "Huberth",
+    "prevSeoDescription": "Huberth"
+  },
+  {
+    "id": "2027688b-f597-46a9-a66f-c4ae1d20a621",
+    "slug": "irt",
+    "name": "IRT",
+    "count": 9,
+    "prevSeoTitle": "IRT",
+    "prevSeoDescription": "IRT"
+  },
+  {
+    "id": "0a8af550-03ec-4997-b9a4-7e2cadd4c11f",
+    "slug": "notedo",
+    "name": "NOTEDO",
+    "count": 9,
+    "prevSeoTitle": "NOTEDO",
+    "prevSeoDescription": "NOTEDO"
+  },
+  {
+    "id": "53eca26e-6f52-498c-b418-71fb90917bd8",
+    "slug": "telwin",
+    "name": "Telwin",
+    "count": 9,
+    "prevSeoTitle": "Telwin",
+    "prevSeoDescription": "Telwin"
+  },
+  {
+    "id": "88b47b37-1c1f-4813-9877-7ee4a85339d7",
+    "slug": "texa",
+    "name": "Texa",
+    "count": 9,
+    "prevSeoTitle": "Texa",
+    "prevSeoDescription": "Texa"
+  },
+  {
+    "id": "03f8831b-1d29-47ac-8fe9-0f3ea82c48b5",
+    "slug": "volz",
+    "name": "Volz",
+    "count": 9,
+    "prevSeoTitle": "Volz",
+    "prevSeoDescription": "Volz"
+  },
+  {
+    "id": "cfda2aad-d7d3-4b5a-9082-db3b124caa6a",
+    "slug": "liana",
+    "name": "ЛИАНА",
+    "count": 9,
+    "prevSeoTitle": "ЛИАНА",
+    "prevSeoDescription": "ЛИАНА"
+  },
+  {
+    "id": "28fa6298-6e69-4844-a667-3201f574633d",
+    "slug": "plastkraft",
+    "name": "ПЛАСТКРАФТ",
+    "count": 9,
+    "prevSeoTitle": "ПЛАСТКРАФТ",
+    "prevSeoDescription": "ПЛАСТКРАФТ"
+  },
+  {
+    "id": "de95c75a-854a-454a-8b2c-a692a274a29b",
+    "slug": "trek",
+    "name": "ТРЕК",
+    "count": 9,
+    "prevSeoTitle": "ТРЕК",
+    "prevSeoDescription": "ТРЕК"
+  },
+  {
+    "id": "fe604206-b2d3-4dd5-aa7d-03f49fc404af",
+    "slug": "termopress",
+    "name": "Термопресс",
+    "count": 9,
+    "prevSeoTitle": "Термопресс",
+    "prevSeoDescription": "Термопресс"
+  },
+  {
+    "id": "121413cb-4102-4b41-a9bb-a47cd66b2265",
+    "slug": "braumauto",
+    "name": "BraumAuto",
+    "count": 8,
+    "prevSeoTitle": "BraumAuto",
+    "prevSeoDescription": "BraumAuto"
+  },
+  {
+    "id": "28f3e3b0-a436-439e-bac1-92ca4942dad4",
+    "slug": "c-40",
+    "name": "C-40",
+    "count": 8,
+    "prevSeoTitle": "C-40",
+    "prevSeoDescription": "C-40"
+  },
+  {
+    "id": "1a8ee87e-d151-4e93-9be9-4af453a274bd",
+    "slug": "foresttank-rossiya",
+    "name": "FORESTTANK (Россия)",
+    "count": 8,
+    "prevSeoTitle": "FORESTTANK (Россия)",
+    "prevSeoDescription": "FORESTTANK (Россия)"
+  },
+  {
+    "id": "9f14bbf8-7517-4b00-ac67-12128320ac1a",
+    "slug": "h-d",
+    "name": "H-D",
+    "count": 8,
+    "prevSeoTitle": "H-D",
+    "prevSeoDescription": "H-D"
+  },
+  {
+    "id": "89c18405-e1e0-4852-b8b2-dff0d88f1fcf",
+    "slug": "horn-bauer",
+    "name": "HORN & BAUER",
+    "count": 8,
+    "prevSeoTitle": "HORN & BAUER",
+    "prevSeoDescription": "HORN & BAUER"
+  },
+  {
+    "id": "0ef9b87a-568d-45e9-a926-cef40f97bcdb",
+    "slug": "keizen",
+    "name": "KEIZEN",
+    "count": 8,
+    "prevSeoTitle": "KEIZEN",
+    "prevSeoDescription": "KEIZEN"
+  },
+  {
+    "id": "c8ab5ca7-ef0c-4807-a397-4230b4480bf4",
+    "slug": "trustfield",
+    "name": "Trustfield",
+    "count": 8,
+    "prevSeoTitle": "Trustfield",
+    "prevSeoDescription": "Trustfield"
+  },
+  {
+    "id": "eddb85ea-95d9-4dc4-b504-b49087fcaf4d",
+    "slug": "vorel",
+    "name": "Vorel",
+    "count": 8,
+    "prevSeoTitle": "Vorel",
+    "prevSeoDescription": "Vorel"
+  },
+  {
+    "id": "9e0d582f-596d-4a6a-8388-9145e0822a8f",
+    "slug": "arteks",
+    "name": "Артекс",
+    "count": 8,
+    "prevSeoTitle": "Артекс",
+    "prevSeoDescription": "Артекс"
+  },
+  {
+    "id": "69979ba7-1e0e-468b-9d83-1e0747b463f8",
+    "slug": "tornado",
+    "name": "Торнадо",
+    "count": 8,
+    "prevSeoTitle": "Торнадо",
+    "prevSeoDescription": "Торнадо"
+  },
+  {
+    "id": "b738f2e2-47a4-4e19-8c2b-6af75243b725",
+    "slug": "ani",
+    "name": "ANI",
+    "count": 7,
+    "prevSeoTitle": "ANI",
+    "prevSeoDescription": "ANI"
+  },
+  {
+    "id": "70b2d144-1f5d-44fc-853d-7022ffff7119",
+    "slug": "auarita",
+    "name": "Auarita",
+    "count": 7,
+    "prevSeoTitle": "Auarita",
+    "prevSeoDescription": "Auarita"
+  },
+  {
+    "id": "b7f9c268-3e86-4765-a260-36a8b9ff92e8",
+    "slug": "binzel",
+    "name": "BINZEL",
+    "count": 7,
+    "prevSeoTitle": "BINZEL",
+    "prevSeoDescription": "BINZEL"
+  },
+  {
+    "id": "373ea137-3615-4f76-bfa3-8b43181758f5",
+    "slug": "contracor",
+    "name": "Contracor",
+    "count": 7,
+    "prevSeoTitle": "Contracor",
+    "prevSeoDescription": "Contracor"
+  },
+  {
+    "id": "3cf7bf69-a0a6-4a96-bea7-5f25354ece3e",
+    "slug": "dahua",
+    "name": "Dahua",
+    "count": 7,
+    "prevSeoTitle": "Dahua",
+    "prevSeoDescription": "Dahua"
+  },
+  {
+    "id": "8c42ec3c-85d1-4830-8d4e-a92a61eaa954",
+    "slug": "fv-plast",
+    "name": "FV Plast",
+    "count": 7,
+    "prevSeoTitle": "FV Plast",
+    "prevSeoDescription": "FV Plast"
+  },
+  {
+    "id": "63c294c6-1f5a-4678-925d-16c3347d44c9",
+    "slug": "forsage-electro",
+    "name": "Forsage electro",
+    "count": 7,
+    "prevSeoTitle": "Forsage electro",
+    "prevSeoDescription": "Forsage electro"
+  },
+  {
+    "id": "fb6ce92d-3234-40dc-af3f-c6be5688fb9c",
+    "slug": "garwin",
+    "name": "GARWIN",
+    "count": 7,
+    "prevSeoTitle": "GARWIN",
+    "prevSeoDescription": "GARWIN"
+  },
+  {
+    "id": "5ccc2ce2-cc37-4048-9dd9-7db9d1de1bfe",
+    "slug": "general-fittings",
+    "name": "General Fittings",
+    "count": 7,
+    "prevSeoTitle": "General Fittings",
+    "prevSeoDescription": "General Fittings"
+  },
+  {
+    "id": "5a665003-625e-47b8-a2c5-f7fc4f579ee8",
+    "slug": "hunter",
+    "name": "HUNTER",
+    "count": 7,
+    "prevSeoTitle": "HUNTER",
+    "prevSeoDescription": "HUNTER"
+  },
+  {
+    "id": "6ac81203-93ba-454a-8879-aa7738c5dd24",
+    "slug": "hemei",
+    "name": "Hemei",
+    "count": 7,
+    "prevSeoTitle": "Hemei",
+    "prevSeoDescription": "Hemei"
+  },
+  {
+    "id": "61a831a0-5e5c-4395-804c-35b1fe4b8dcc",
+    "slug": "john-bean",
+    "name": "JOHN BEAN",
+    "count": 7,
+    "prevSeoTitle": "JOHN BEAN",
+    "prevSeoDescription": "JOHN BEAN"
+  },
+  {
+    "id": "f0595d6e-90d2-4ba0-af87-6b422c2a639a",
+    "slug": "maha",
+    "name": "MAHA",
+    "count": 7,
+    "prevSeoTitle": "MAHA",
+    "prevSeoDescription": "MAHA"
+  },
+  {
+    "id": "2f097852-4e1e-41fe-8725-457d618f5012",
+    "slug": "oleo-mac",
+    "name": "OLEO-MAC",
+    "count": 7,
+    "prevSeoTitle": "OLEO-MAC",
+    "prevSeoDescription": "OLEO-MAC"
+  },
+  {
+    "id": "9a2266da-c89e-4c88-8cb9-029664996f1b",
+    "slug": "riparts",
+    "name": "RIparts",
+    "count": 7,
+    "prevSeoTitle": "RIparts",
+    "prevSeoDescription": "RIparts"
+  },
+  {
+    "id": "076a44e4-d47c-455c-943a-a43f3c6184b0",
+    "slug": "telly-tools",
+    "name": "TELLY TOOLS",
+    "count": 7,
+    "prevSeoTitle": "TELLY TOOLS",
+    "prevSeoDescription": "TELLY TOOLS"
+  },
+  {
+    "id": "7c966a07-b32f-410a-8f37-a3bac731d019",
+    "slug": "taitek",
+    "name": "Taitek",
+    "count": 7,
+    "prevSeoTitle": "Taitek",
+    "prevSeoDescription": "Taitek"
+  },
+  {
+    "id": "67fc965d-de75-4ebe-b65e-b0a43d2c50d8",
+    "slug": "valbrenta-chemicals",
+    "name": "VALBRENTA CHEMICALS",
+    "count": 7,
+    "prevSeoTitle": "VALBRENTA CHEMICALS",
+    "prevSeoDescription": "VALBRENTA CHEMICALS"
+  },
+  {
+    "id": "3e56d244-6312-4efe-bb63-7c1be94d4a4b",
+    "slug": "wilo",
+    "name": "WILO",
+    "count": 7,
+    "prevSeoTitle": "WILO",
+    "prevSeoDescription": "WILO"
+  },
+  {
+    "id": "2d4adffe-8f0a-4f06-acd5-ec8718927a17",
+    "slug": "moiz",
+    "name": "МОИЗ",
+    "count": 7,
+    "prevSeoTitle": "МОИЗ",
+    "prevSeoDescription": "МОИЗ"
+  },
+  {
+    "id": "9a11ff0b-7a29-42ac-8c5e-df7c836a055c",
+    "slug": "rodemos",
+    "name": "РОДЕМОС",
+    "count": 7,
+    "prevSeoTitle": "РОДЕМОС",
+    "prevSeoDescription": "РОДЕМОС"
+  },
+  {
+    "id": "91dfc665-c0a7-4276-a55d-5ac0cdf685ae",
+    "slug": "tehstend",
+    "name": "ТехСтенд",
+    "count": 7,
+    "prevSeoTitle": "ТехСтенд",
+    "prevSeoDescription": "ТехСтенд"
+  },
+  {
+    "id": "21d6ba85-7434-4504-b7e0-f6030d7358e3",
+    "slug": "bruner",
+    "name": "BRUNER",
+    "count": 6,
+    "prevSeoTitle": "BRUNER",
+    "prevSeoDescription": "BRUNER"
+  },
+  {
+    "id": "07567c6b-8e36-41cb-bba1-bac144d21c92",
+    "slug": "crown-markery",
+    "name": "CROWN маркеры",
+    "count": 6,
+    "prevSeoTitle": "CROWN маркеры",
+    "prevSeoDescription": "CROWN маркеры"
+  },
+  {
+    "id": "5948ec98-4d27-45ea-aba9-1f0648f248eb",
+    "slug": "ctr",
+    "name": "CTR",
+    "count": 6,
+    "prevSeoTitle": "CTR",
+    "prevSeoDescription": "CTR"
+  },
+  {
+    "id": "91288581-804a-4e18-946c-0688c08d956c",
+    "slug": "forch",
+    "name": "FORCH",
+    "count": 6,
+    "prevSeoTitle": "FORCH",
+    "prevSeoDescription": "FORCH"
+  },
+  {
+    "id": "c8f5546a-fdb2-4966-b569-563ac278e571",
+    "slug": "intenso",
+    "name": "INTENSO",
+    "count": 6,
+    "prevSeoTitle": "INTENSO",
+    "prevSeoDescription": "INTENSO"
+  },
+  {
+    "id": "6951ad33-b19f-4915-a191-53043e6bd018",
+    "slug": "lav",
+    "name": "LAV",
+    "count": 6,
+    "prevSeoTitle": "LAV",
+    "prevSeoDescription": "LAV"
+  },
+  {
+    "id": "63e96908-0e4a-4d7b-b8c5-544bbcdfe42d",
+    "slug": "marten",
+    "name": "Marten",
+    "count": 6,
+    "prevSeoTitle": "Marten",
+    "prevSeoDescription": "Marten"
+  },
+  {
+    "id": "ccd67553-b1d2-41f6-95fa-68ed5fc4e054",
+    "slug": "optimus",
+    "name": "Optimus",
+    "count": 6,
+    "prevSeoTitle": "Optimus",
+    "prevSeoDescription": "Optimus"
+  },
+  {
+    "id": "e9cfb364-8e95-4d6a-a163-3464ec4c6a62",
+    "slug": "pressol",
+    "name": "PRESSOL",
+    "count": 6,
+    "prevSeoTitle": "PRESSOL",
+    "prevSeoDescription": "PRESSOL"
+  },
+  {
+    "id": "2ac43f6e-1103-4f7c-9555-8c78fcfa5d05",
+    "slug": "rat-mouse",
+    "name": "RAT&MOUSE",
+    "count": 6,
+    "prevSeoTitle": "RAT&MOUSE",
+    "prevSeoDescription": "RAT&MOUSE"
+  },
+  {
+    "id": "845295c7-9ec1-48cd-a4f9-e006321ca630",
+    "slug": "royal-thermo",
+    "name": "ROYAL THERMO",
+    "count": 6,
+    "prevSeoTitle": "ROYAL THERMO",
+    "prevSeoDescription": "ROYAL THERMO"
+  },
+  {
+    "id": "8d091faa-6636-48b7-b02a-58b292c1524c",
+    "slug": "ritcar",
+    "name": "Ritcar",
+    "count": 6,
+    "prevSeoTitle": "Ritcar",
+    "prevSeoDescription": "Ritcar"
+  },
+  {
+    "id": "d2726d85-95ad-4370-a840-c9b662312cdd",
+    "slug": "svip",
+    "name": "SVIP",
+    "count": 6,
+    "prevSeoTitle": "SVIP",
+    "prevSeoDescription": "SVIP"
+  },
+  {
+    "id": "a9e7a290-7e56-41e7-a07a-77c847087829",
+    "slug": "toya",
+    "name": "Toya",
+    "count": 6,
+    "prevSeoTitle": "Toya",
+    "prevSeoDescription": "Toya"
+  },
+  {
+    "id": "a8271a5e-297b-4999-a8e1-8fe273780119",
+    "slug": "vident",
+    "name": "Vident",
+    "count": 6,
+    "prevSeoTitle": "Vident",
+    "prevSeoDescription": "Vident"
+  },
+  {
+    "id": "193ddbdd-c83e-4b39-aa32-1b2a7757edef",
+    "slug": "wirt",
+    "name": "WIRT",
+    "count": 6,
+    "prevSeoTitle": "WIRT",
+    "prevSeoDescription": "WIRT"
+  },
+  {
+    "id": "a3d6b1e4-610f-493c-ab94-0d344a15041c",
+    "slug": "yokistar",
+    "name": "Yokistar",
+    "count": 6,
+    "prevSeoTitle": "Yokistar",
+    "prevSeoDescription": "Yokistar"
+  },
+  {
+    "id": "0513ae40-4a25-4886-9152-43e8e0457a66",
+    "slug": "agrovit",
+    "name": "АГРОВИТ",
+    "count": 6,
+    "prevSeoTitle": "АГРОВИТ",
+    "prevSeoDescription": "АГРОВИТ"
+  },
+  {
+    "id": "630cccf0-1168-455b-87be-99d627f53a77",
+    "slug": "niz",
+    "name": "НИЗ",
+    "count": 6,
+    "prevSeoTitle": "НИЗ",
+    "prevSeoDescription": "НИЗ"
+  },
+  {
+    "id": "b7bfd204-94b0-45b9-aa22-c7ab33315279",
+    "slug": "chuiko",
+    "name": "Чуйко",
+    "count": 6,
+    "prevSeoTitle": "Чуйко",
+    "prevSeoDescription": "Чуйко"
+  },
+  {
+    "id": "ac8ce18a-2444-4a83-b81d-60eaed55d552",
+    "slug": "yunisovservis",
+    "name": "ЮниСовСервис",
+    "count": 6,
+    "prevSeoTitle": "ЮниСовСервис",
+    "prevSeoDescription": "ЮниСовСервис"
+  },
+  {
+    "id": "cb94a463-f737-4354-a861-477e466302aa",
+    "slug": "yampol",
+    "name": "ЯМПОЛЬ",
+    "count": 6,
+    "prevSeoTitle": "ЯМПОЛЬ",
+    "prevSeoDescription": "ЯМПОЛЬ"
+  },
+  {
+    "id": "23141be9-54ed-4335-bae6-6e84844079cb",
+    "slug": "yarpozhinvest",
+    "name": "ЯРПОЖИНВЕСТ",
+    "count": 6,
+    "prevSeoTitle": "ЯРПОЖИНВЕСТ",
+    "prevSeoDescription": "ЯРПОЖИНВЕСТ"
+  },
+  {
+    "id": "a7cc916d-fc7b-47d6-aa0c-47fb0738adfa",
+    "slug": "aroma-republic",
+    "name": "AROMA REPUBLIC",
+    "count": 5,
+    "prevSeoTitle": "AROMA REPUBLIC",
+    "prevSeoDescription": "AROMA REPUBLIC"
+  },
+  {
+    "id": "46a33874-369a-4693-ab04-2fcb413ce9d8",
+    "slug": "asturomec",
+    "name": "Asturomec",
+    "count": 5,
+    "prevSeoTitle": "Asturomec",
+    "prevSeoDescription": "Asturomec"
+  },
+  {
+    "id": "4e720cb0-4561-4473-b757-24d32a23afd1",
+    "slug": "avtostar",
+    "name": "AvtostaR",
+    "count": 5,
+    "prevSeoTitle": "AvtostaR",
+    "prevSeoDescription": "AvtostaR"
+  },
+  {
+    "id": "b31bbf1c-1794-4b6f-ad9b-4ac08a3d7b6b",
+    "slug": "berlingo",
+    "name": "BERLINGO",
+    "count": 5,
+    "prevSeoTitle": "BERLINGO",
+    "prevSeoDescription": "BERLINGO"
+  },
+  {
+    "id": "14e42872-f2d4-4087-b94c-059c7a5cc9e2",
+    "slug": "blocker",
+    "name": "BLOCKER",
+    "count": 5,
+    "prevSeoTitle": "BLOCKER",
+    "prevSeoDescription": "BLOCKER"
+  },
+  {
+    "id": "44986854-6b3d-4892-bc85-978e3e4d832d",
+    "slug": "dremel",
+    "name": "DREMEL",
+    "count": 5,
+    "prevSeoTitle": "DREMEL",
+    "prevSeoDescription": "DREMEL"
+  },
+  {
+    "id": "49689a1b-80d3-4a8b-b44d-4c2fa0d4db92",
+    "slug": "felix",
+    "name": "FELIX",
+    "count": 5,
+    "prevSeoTitle": "FELIX",
+    "prevSeoDescription": "FELIX"
+  },
+  {
+    "id": "a4b57538-3cec-45b6-855d-48aeb92952e9",
+    "slug": "groz",
+    "name": "GROZ",
+    "count": 5,
+    "prevSeoTitle": "GROZ",
+    "prevSeoDescription": "GROZ"
+  },
+  {
+    "id": "e62dfb58-d53d-4753-b6cf-967dc02392fb",
+    "slug": "jbm",
+    "name": "JBM",
+    "count": 5,
+    "prevSeoTitle": "JBM",
+    "prevSeoDescription": "JBM"
+  },
+  {
+    "id": "6b04e7a1-b547-43ba-bfeb-472e263103d7",
+    "slug": "kraftwell",
+    "name": "KRAFTWELL",
+    "count": 5,
+    "prevSeoTitle": "KRAFTWELL",
+    "prevSeoDescription": "KRAFTWELL"
+  },
+  {
+    "id": "69d4bf30-7b64-465c-9437-c0aaa247b8cc",
+    "slug": "lamper",
+    "name": "LAMPER",
+    "count": 5,
+    "prevSeoTitle": "LAMPER",
+    "prevSeoDescription": "LAMPER"
+  },
+  {
+    "id": "c90efa46-876b-4ad3-a0ee-8d1f7292207f",
+    "slug": "linom",
+    "name": "LINOM",
+    "count": 5,
+    "prevSeoTitle": "LINOM",
+    "prevSeoDescription": "LINOM"
+  },
+  {
+    "id": "aa84812a-dc97-4421-83f4-e2c1395fbbb3",
+    "slug": "l-ornay",
+    "name": "L`Ornay",
+    "count": 5,
+    "prevSeoTitle": "L`Ornay",
+    "prevSeoDescription": "L`Ornay"
+  },
+  {
+    "id": "022a0d82-5944-4be0-800e-ae861518d40f",
+    "slug": "novoabrasive",
+    "name": "NovoAbrasive",
+    "count": 5,
+    "prevSeoTitle": "NovoAbrasive",
+    "prevSeoDescription": "NovoAbrasive"
+  },
+  {
+    "id": "0ef2c122-886d-4df5-bd4e-acf1ae80a1b2",
+    "slug": "prowin",
+    "name": "Prowin",
+    "count": 5,
+    "prevSeoTitle": "Prowin",
+    "prevSeoDescription": "Prowin"
+  },
+  {
+    "id": "57867866-a321-4272-9ce2-9f9d7930c615",
+    "slug": "ransburg",
+    "name": "Ransburg",
+    "count": 5,
+    "prevSeoTitle": "Ransburg",
+    "prevSeoDescription": "Ransburg"
+  },
+  {
+    "id": "f02fe2e5-1048-481b-b976-da4ac50c1d6c",
+    "slug": "rehau",
+    "name": "Rehau",
+    "count": 5,
+    "prevSeoTitle": "Rehau",
+    "prevSeoDescription": "Rehau"
+  },
+  {
+    "id": "bd3f33d9-95a9-4864-aa2f-4ec324ee33b8",
+    "slug": "stx",
+    "name": "STX",
+    "count": 5,
+    "prevSeoTitle": "STX",
+    "prevSeoDescription": "STX"
+  },
+  {
+    "id": "bc620906-7150-4b5f-968d-5e791667b4ae",
+    "slug": "tesla",
+    "name": "TESLA",
+    "count": 5,
+    "prevSeoTitle": "TESLA",
+    "prevSeoDescription": "TESLA"
+  },
+  {
+    "id": "9349ba5a-7b69-4458-91f6-7519954d4c9f",
+    "slug": "temid",
+    "name": "Temid",
+    "count": 5,
+    "prevSeoTitle": "Temid",
+    "prevSeoDescription": "Temid"
+  },
+  {
+    "id": "6b1daefc-8e3b-430c-972a-bb160891f541",
+    "slug": "tritech",
+    "name": "Tritech",
+    "count": 5,
+    "prevSeoTitle": "Tritech",
+    "prevSeoDescription": "Tritech"
+  },
+  {
+    "id": "d30ee170-bb33-422c-85ed-03b89fa91edd",
+    "slug": "universal",
+    "name": "UNIVersal",
+    "count": 5,
+    "prevSeoTitle": "UNIVersal",
+    "prevSeoDescription": "UNIVersal"
+  },
+  {
+    "id": "4598fa55-1c69-460b-aed1-ceefa4223012",
+    "slug": "unimetal",
+    "name": "Unimetal",
+    "count": 5,
+    "prevSeoTitle": "Unimetal",
+    "prevSeoDescription": "Unimetal"
+  },
+  {
+    "id": "0b236c28-4859-4b11-adcb-bf2bc8572dd2",
+    "slug": "viega",
+    "name": "VIEGA",
+    "count": 5,
+    "prevSeoTitle": "VIEGA",
+    "prevSeoDescription": "VIEGA"
+  },
+  {
+    "id": "89f4b968-e253-4690-8559-73890f6539b7",
+    "slug": "value",
+    "name": "Value",
+    "count": 5,
+    "prevSeoTitle": "Value",
+    "prevSeoDescription": "Value"
+  },
+  {
+    "id": "cdf4c7d4-3b24-432f-82c8-83c0f8efcaa0",
+    "slug": "baz",
+    "name": "БАЗ",
+    "count": 5,
+    "prevSeoTitle": "БАЗ",
+    "prevSeoDescription": "БАЗ"
+  },
+  {
+    "id": "cb0838da-2936-4b18-b5a5-076fb39108f7",
+    "slug": "belstab",
+    "name": "Белстаб",
+    "count": 5,
+    "prevSeoTitle": "Белстаб",
+    "prevSeoDescription": "Белстаб"
+  },
+  {
+    "id": "6a3bbc67-e3d7-458e-9362-3c8bbc9aca6c",
+    "slug": "radian",
+    "name": "РАДИАН",
+    "count": 5,
+    "prevSeoTitle": "РАДИАН",
+    "prevSeoDescription": "РАДИАН"
+  },
+  {
+    "id": "7faa030a-aea2-4e00-8761-95ead0c74f8a",
+    "slug": "rs",
+    "name": "РС",
+    "count": 5,
+    "prevSeoTitle": "РС",
+    "prevSeoDescription": "РС"
+  },
+  {
+    "id": "4b5c11da-1429-4b57-98d9-e2c449ff6ef4",
+    "slug": "sko",
+    "name": "СКО",
+    "count": 5,
+    "prevSeoTitle": "СКО",
+    "prevSeoDescription": "СКО"
+  },
+  {
+    "id": "ae194aca-6064-4b09-ab3c-222bf95303c7",
+    "slug": "stavr",
+    "name": "Ставр",
+    "count": 5,
+    "prevSeoTitle": "Ставр",
+    "prevSeoDescription": "Ставр"
+  },
+  {
+    "id": "273c953d-8a2d-4047-b6c2-3a2013cdf0c0",
+    "slug": "transteks",
+    "name": "ТРАНСТЭКС",
+    "count": 5,
+    "prevSeoTitle": "ТРАНСТЭКС",
+    "prevSeoDescription": "ТРАНСТЭКС"
+  },
+  {
+    "id": "b90499dc-df8e-4b18-a798-70eef35f1d94",
+    "slug": "tehnosoyuz",
+    "name": "Техносоюз",
+    "count": 5,
+    "prevSeoTitle": "Техносоюз",
+    "prevSeoDescription": "Техносоюз"
+  },
+  {
+    "id": "9dbe579b-db89-4ec1-9d96-382569f1895b",
+    "slug": "hozlider",
+    "name": "ХОЗЛИДЕР",
+    "count": 5,
+    "prevSeoTitle": "ХОЗЛИДЕР",
+    "prevSeoDescription": "ХОЗЛИДЕР"
+  },
+  {
+    "id": "e04159b5-2e38-463f-913a-d62975255aa1",
+    "slug": "everplast",
+    "name": "ЭВЕРПЛАСТ",
+    "count": 5,
+    "prevSeoTitle": "ЭВЕРПЛАСТ",
+    "prevSeoDescription": "ЭВЕРПЛАСТ"
+  },
+  {
+    "id": "e4fed8af-7e37-44f9-99fe-8d5f412276f4",
+    "slug": "asturo",
+    "name": "Asturo",
+    "count": 4,
+    "prevSeoTitle": "Asturo",
+    "prevSeoDescription": "Asturo"
+  },
+  {
+    "id": "2b8b7f39-1cba-4a35-b68c-ceef4da68f51",
+    "slug": "babyhit",
+    "name": "BABYHIT",
+    "count": 4,
+    "prevSeoTitle": "BABYHIT",
+    "prevSeoDescription": "BABYHIT"
+  },
+  {
+    "id": "4fb3a3ad-ce81-487c-ac6e-bb0b79f297f0",
+    "slug": "bit",
+    "name": "BIT",
+    "count": 4,
+    "prevSeoTitle": "BIT",
+    "prevSeoDescription": "BIT"
+  },
+  {
+    "id": "057512e7-0cf3-4439-890a-4a4e22d3a923",
+    "slug": "boyscout",
+    "name": "BOYSCOUT",
+    "count": 4,
+    "prevSeoTitle": "BOYSCOUT",
+    "prevSeoDescription": "BOYSCOUT"
+  },
+  {
+    "id": "c085c667-679d-4a1b-8ed4-43520b3052a8",
+    "slug": "brain-bee",
+    "name": "Brain Bee",
+    "count": 4,
+    "prevSeoTitle": "Brain Bee",
+    "prevSeoDescription": "Brain Bee"
+  },
+  {
+    "id": "7b3e85b1-dfc3-4424-836e-9d1cc6797b67",
+    "slug": "carlton",
+    "name": "CARLTON",
+    "count": 4,
+    "prevSeoTitle": "CARLTON",
+    "prevSeoDescription": "CARLTON"
+  },
+  {
+    "id": "536b3931-eca3-421e-8702-df63a4bb7fe3",
+    "slug": "errecom",
+    "name": "Errecom",
+    "count": 4,
+    "prevSeoTitle": "Errecom",
+    "prevSeoDescription": "Errecom"
+  },
+  {
+    "id": "095d9568-e28c-45a9-b022-4df05c744131",
+    "slug": "euroforce",
+    "name": "Euroforce",
+    "count": 4,
+    "prevSeoTitle": "Euroforce",
+    "prevSeoDescription": "Euroforce"
+  },
+  {
+    "id": "0505b715-94f8-4724-91bf-29ea27b2eb10",
+    "slug": "greenowl",
+    "name": "GreenOwl",
+    "count": 4,
+    "prevSeoTitle": "GreenOwl",
+    "prevSeoDescription": "GreenOwl"
+  },
+  {
+    "id": "5e09dd79-f659-4d45-9625-326437964c37",
+    "slug": "handok",
+    "name": "HANDOK",
+    "count": 4,
+    "prevSeoTitle": "HANDOK",
+    "prevSeoDescription": "HANDOK"
+  },
+  {
+    "id": "11816ea9-cc76-4fbb-8f6e-98c164bba0d7",
+    "slug": "kanzler",
+    "name": "KANZLER",
+    "count": 4,
+    "prevSeoTitle": "KANZLER",
+    "prevSeoDescription": "KANZLER"
+  },
+  {
+    "id": "79eb4354-4dd4-48f1-b665-7ed40f26c3fd",
+    "slug": "king-roy",
+    "name": "King Roy",
+    "count": 4,
+    "prevSeoTitle": "King Roy",
+    "prevSeoDescription": "King Roy"
+  },
+  {
+    "id": "2451018c-3f9f-4346-a796-8b7d91e30bd5",
+    "slug": "portotecnica",
+    "name": "Portotecnica",
+    "count": 4,
+    "prevSeoTitle": "Portotecnica",
+    "prevSeoDescription": "Portotecnica"
+  },
+  {
+    "id": "99a487d0-1c1e-404d-a73b-928a42d995cb",
+    "slug": "raco",
+    "name": "RACO",
+    "count": 4,
+    "prevSeoTitle": "RACO",
+    "prevSeoDescription": "RACO"
+  },
+  {
+    "id": "8a78dc7e-fc8b-4908-ac32-19c4aa18642b",
+    "slug": "wave",
+    "name": "WAVE",
+    "count": 4,
+    "prevSeoTitle": "WAVE",
+    "prevSeoDescription": "WAVE"
+  },
+  {
+    "id": "9aed6101-d124-4487-8bed-e795c9210ecd",
+    "slug": "tomskii-instrument",
+    "name": "Томский инструмент",
+    "count": 4,
+    "prevSeoTitle": "Томский инструмент",
+    "prevSeoDescription": "Томский инструмент"
+  },
+  {
+    "id": "efed7486-4ee9-4034-a873-9eedebe75ded",
+    "slug": "3m",
+    "name": "3М",
+    "count": 3,
+    "prevSeoTitle": "3М",
+    "prevSeoDescription": "3М"
+  },
+  {
+    "id": "87eaf204-91e0-476f-8524-d09f18ebac23",
+    "slug": "alttena",
+    "name": "ALTTENA",
+    "count": 3,
+    "prevSeoTitle": "ALTTENA",
+    "prevSeoDescription": "ALTTENA"
+  },
+  {
+    "id": "cc5e1623-baaa-4382-98af-e8a2cfc94418",
+    "slug": "askaynak",
+    "name": "ASKAYNAK",
+    "count": 3,
+    "prevSeoTitle": "ASKAYNAK",
+    "prevSeoDescription": "ASKAYNAK"
+  },
+  {
+    "id": "4b46ef5d-2730-4b57-97fc-d644ce8a375f",
+    "slug": "awtools",
+    "name": "AWTOOLS",
+    "count": 3,
+    "prevSeoTitle": "AWTOOLS",
+    "prevSeoDescription": "AWTOOLS"
+  },
+  {
+    "id": "7bd5dcf9-7074-493c-a7f8-91f7bb2ca19b",
+    "slug": "diva-la-opala",
+    "name": "DIVA LA OPALA",
+    "count": 3,
+    "prevSeoTitle": "DIVA LA OPALA",
+    "prevSeoDescription": "DIVA LA OPALA"
+  },
+  {
+    "id": "d29b2f4b-0c39-4162-9373-87483ab09fc0",
+    "slug": "dino",
+    "name": "Dino",
+    "count": 3,
+    "prevSeoTitle": "Dino",
+    "prevSeoDescription": "Dino"
+  },
+  {
+    "id": "b9f5f0fb-ecc4-45a0-9050-8756a4d337f9",
+    "slug": "etra",
+    "name": "ETRA",
+    "count": 3,
+    "prevSeoTitle": "ETRA",
+    "prevSeoDescription": "ETRA"
+  },
+  {
+    "id": "1971e31c-fd2f-4342-a0fd-2ae5aa34c8bb",
+    "slug": "f-s",
+    "name": "F&S",
+    "count": 3,
+    "prevSeoTitle": "F&S",
+    "prevSeoDescription": "F&S"
+  },
+  {
+    "id": "2a34ff53-7e98-4742-9ecd-b94480d086c9",
+    "slug": "fbt",
+    "name": "FBT",
+    "count": 3,
+    "prevSeoTitle": "FBT",
+    "prevSeoDescription": "FBT"
+  },
+  {
+    "id": "7355d5e5-934b-4b4a-a94d-d915427cc32d",
+    "slug": "forcekraft-ptstel",
+    "name": "FORCEKRAFT-Ptstel",
+    "count": 3,
+    "prevSeoTitle": "FORCEKRAFT-Ptstel",
+    "prevSeoDescription": "FORCEKRAFT-Ptstel"
+  },
+  {
+    "id": "2c976414-656d-4af6-86e4-fb3512672d3d",
+    "slug": "forcekraft-wester",
+    "name": "FORCEKRAFT-WESTER",
+    "count": 3,
+    "prevSeoTitle": "FORCEKRAFT-WESTER",
+    "prevSeoDescription": "FORCEKRAFT-WESTER"
+  },
+  {
+    "id": "b662696b-85be-45d9-91a8-14859bf22515",
+    "slug": "flying",
+    "name": "Flying",
+    "count": 3,
+    "prevSeoTitle": "Flying",
+    "prevSeoDescription": "Flying"
+  },
+  {
+    "id": "1f91eecd-0ee8-4ba6-84c7-8b1952ecde8d",
+    "slug": "fubag",
+    "name": "Fubag",
+    "count": 3,
+    "prevSeoTitle": "Fubag",
+    "prevSeoDescription": "Fubag"
+  },
+  {
+    "id": "9ecd1342-10c6-40d5-a781-bdadf4eed6ba",
+    "slug": "g-lauf",
+    "name": "G.LAUF",
+    "count": 3,
+    "prevSeoTitle": "G.LAUF",
+    "prevSeoDescription": "G.LAUF"
+  },
+  {
+    "id": "d7cbe1f3-2355-4579-8aac-322064c3e5d2",
+    "slug": "hisar",
+    "name": "HISAR",
+    "count": 3,
+    "prevSeoTitle": "HISAR",
+    "prevSeoDescription": "HISAR"
+  },
+  {
+    "id": "4e31b457-0dee-4042-a503-71dfb48936bc",
+    "slug": "hisar-optima",
+    "name": "HISAR OPTIMA",
+    "count": 3,
+    "prevSeoTitle": "HISAR OPTIMA",
+    "prevSeoDescription": "HISAR OPTIMA"
+  },
+  {
+    "id": "dd8ec86a-884e-44f0-aec5-7e3d19cced0b",
+    "slug": "hogert-technik",
+    "name": "HOGERT technik",
+    "count": 3,
+    "prevSeoTitle": "HOGERT technik",
+    "prevSeoDescription": "HOGERT technik"
+  },
+  {
+    "id": "bec43cbf-f1d9-44fc-8399-987570736216",
+    "slug": "infl",
+    "name": "INFL",
+    "count": 3,
+    "prevSeoTitle": "INFL",
+    "prevSeoDescription": "INFL"
+  },
+  {
+    "id": "ce2e91ce-6845-4edb-9ea2-1a6797c4ab69",
+    "slug": "lihtarspezial",
+    "name": "LIHTARSPEZIAL",
+    "count": 3,
+    "prevSeoTitle": "LIHTARSPEZIAL",
+    "prevSeoDescription": "LIHTARSPEZIAL"
+  },
+  {
+    "id": "b90111dd-3c64-43a0-b570-c70a41dc32d1",
+    "slug": "livarna-titan",
+    "name": "Livarna TITAN",
+    "count": 3,
+    "prevSeoTitle": "Livarna TITAN",
+    "prevSeoDescription": "Livarna TITAN"
+  },
+  {
+    "id": "2a354a8d-8c4c-4139-85c5-1673c96f7f2b",
+    "slug": "marshal",
+    "name": "MARSHAL",
+    "count": 3,
+    "prevSeoTitle": "MARSHAL",
+    "prevSeoDescription": "MARSHAL"
+  },
+  {
+    "id": "a85e29e7-fec3-4455-a73a-2e98180b95b0",
+    "slug": "metos",
+    "name": "METOS",
+    "count": 3,
+    "prevSeoTitle": "METOS",
+    "prevSeoDescription": "METOS"
+  },
+  {
+    "id": "1717f09b-81df-43b3-85ba-95f5950c9d4b",
+    "slug": "molot",
+    "name": "MOLOT",
+    "count": 3,
+    "prevSeoTitle": "MOLOT",
+    "prevSeoDescription": "MOLOT"
+  },
+  {
+    "id": "5f6da0d6-f5a7-475f-82b8-146a26658ae1",
+    "slug": "mobilcar",
+    "name": "MobilCar",
+    "count": 3,
+    "prevSeoTitle": "MobilCar",
+    "prevSeoDescription": "MobilCar"
+  },
+  {
+    "id": "4b2c28f6-fde3-4d86-940e-5a002dcc96e8",
+    "slug": "pso",
+    "name": "PSO",
+    "count": 3,
+    "prevSeoTitle": "PSO",
+    "prevSeoDescription": "PSO"
+  },
+  {
+    "id": "227b28ee-c726-4197-8a85-3e47e4a9c090",
+    "slug": "sinaer",
+    "name": "Sinaer",
+    "count": 3,
+    "prevSeoTitle": "Sinaer",
+    "prevSeoDescription": "Sinaer"
+  },
+  {
+    "id": "80a27140-0fc7-4140-bc3c-7242d4219af9",
+    "slug": "uyecove",
+    "name": "UYECOVE",
+    "count": 3,
+    "prevSeoTitle": "UYECOVE",
+    "prevSeoDescription": "UYECOVE"
+  },
+  {
+    "id": "49ee0bb9-89f5-4173-ab9d-cfd8a24614ad",
+    "slug": "zvg",
+    "name": "ZVG",
+    "count": 3,
+    "prevSeoTitle": "ZVG",
+    "prevSeoDescription": "ZVG"
+  },
+  {
+    "id": "44fef955-1bf6-4c35-8123-4c30635f7e36",
+    "slug": "belpaket",
+    "name": "БЕЛПАКЕТ",
+    "count": 3,
+    "prevSeoTitle": "БЕЛПАКЕТ",
+    "prevSeoDescription": "БЕЛПАКЕТ"
+  },
+  {
+    "id": "23f4a0ab-06b2-41b1-a3b0-fde5877c386b",
+    "slug": "ghz",
+    "name": "ГХЗ",
+    "count": 3,
+    "prevSeoTitle": "ГХЗ",
+    "prevSeoDescription": "ГХЗ"
+  },
+  {
+    "id": "cb1a9dd7-b5c4-4b0d-9158-787a39e7303d",
+    "slug": "zavod-1",
+    "name": "ЗАВОД № 1",
+    "count": 3,
+    "prevSeoTitle": "ЗАВОД № 1",
+    "prevSeoDescription": "ЗАВОД № 1"
+  },
+  {
+    "id": "0b023bea-6c44-4782-a259-ae826492ff7d",
+    "slug": "mamont",
+    "name": "МАМОНТ",
+    "count": 3,
+    "prevSeoTitle": "МАМОНТ",
+    "prevSeoDescription": "МАМОНТ"
+  },
+  {
+    "id": "5656e624-ea7d-4e82-927d-5209c05170db",
+    "slug": "mobil",
+    "name": "Мобил",
+    "count": 3,
+    "prevSeoTitle": "Мобил",
+    "prevSeoDescription": "Мобил"
+  },
+  {
+    "id": "5972ea15-02d8-4611-b7f3-7b8a4b3c6dca",
+    "slug": "nova-roll",
+    "name": "НОВА РОЛЛ",
+    "count": 3,
+    "prevSeoTitle": "НОВА РОЛЛ",
+    "prevSeoDescription": "НОВА РОЛЛ"
+  },
+  {
+    "id": "06b7f730-a783-4f51-a4b7-e8e1ba596469",
+    "slug": "ogn",
+    "name": "Огн",
+    "count": 3,
+    "prevSeoTitle": "Огн",
+    "prevSeoDescription": "Огн"
+  },
+  {
+    "id": "9de5a7f9-c4e7-4343-966b-04d8f946c670",
+    "slug": "pechnye-shtuchki",
+    "name": "ПЕЧНЫЕ ШТУЧКИ",
+    "count": 3,
+    "prevSeoTitle": "ПЕЧНЫЕ ШТУЧКИ",
+    "prevSeoDescription": "ПЕЧНЫЕ ШТУЧКИ"
+  },
+  {
+    "id": "2a8a1da3-9dd1-451a-add1-4e284026cfed",
+    "slug": "sokol",
+    "name": "СОКОЛ",
+    "count": 3,
+    "prevSeoTitle": "СОКОЛ",
+    "prevSeoDescription": "СОКОЛ"
+  },
+  {
+    "id": "05275f43-1304-4b62-9bcb-b32d713e58fd",
+    "slug": "elektrod-bor",
+    "name": "Электрод-Бор",
+    "count": 3,
+    "prevSeoTitle": "Электрод-Бор",
+    "prevSeoDescription": "Электрод-Бор"
+  },
+  {
+    "id": "58de31af-eece-4aee-a0fc-14f0ad3a9416",
+    "slug": "agp",
+    "name": "AGP",
+    "count": 2,
+    "prevSeoTitle": "AGP",
+    "prevSeoDescription": "AGP"
+  },
+  {
+    "id": "9f477e6a-b386-4f95-b29b-16ce5b08193d",
+    "slug": "atek",
+    "name": "Atek",
+    "count": 2,
+    "prevSeoTitle": "Atek",
+    "prevSeoDescription": "Atek"
+  },
+  {
+    "id": "600deee5-7d7a-4051-b998-84a7385cb8f9",
+    "slug": "bakimay",
+    "name": "BAKIMAY",
+    "count": 2,
+    "prevSeoTitle": "BAKIMAY",
+    "prevSeoDescription": "BAKIMAY"
+  },
+  {
+    "id": "fa473f06-a5de-4da6-8288-0e824af22d30",
+    "slug": "bio-probiotic",
+    "name": "BIO-PROBIOTIC",
+    "count": 2,
+    "prevSeoTitle": "BIO-PROBIOTIC",
+    "prevSeoDescription": "BIO-PROBIOTIC"
+  },
+  {
+    "id": "882db2a0-20fe-4f98-ba1a-122863bc285c",
+    "slug": "d-d",
+    "name": "D&D",
+    "count": 2,
+    "prevSeoTitle": "D&D",
+    "prevSeoDescription": "D&D"
+  },
+  {
+    "id": "08e00d73-064b-4a96-aee0-0e1ac2afde47",
+    "slug": "debever",
+    "name": "DEBEVER",
+    "count": 2,
+    "prevSeoTitle": "DEBEVER",
+    "prevSeoDescription": "DEBEVER"
+  },
+  {
+    "id": "01594d99-191c-48cc-b7d5-6ff27e3d4679",
+    "slug": "dstech",
+    "name": "DSTech",
+    "count": 2,
+    "prevSeoTitle": "DSTech",
+    "prevSeoDescription": "DSTech"
+  },
+  {
+    "id": "0ce2813e-5006-421e-93c5-08924c2f47bc",
+    "slug": "dub",
+    "name": "DUB",
+    "count": 2,
+    "prevSeoTitle": "DUB",
+    "prevSeoDescription": "DUB"
+  },
+  {
+    "id": "258db05a-9d97-4fe0-bb76-30252d46c2ae",
+    "slug": "evrica",
+    "name": "Evrica",
+    "count": 2,
+    "prevSeoTitle": "Evrica",
+    "prevSeoDescription": "Evrica"
+  },
+  {
+    "id": "5dfef327-1268-4036-9ccb-a0d114860eff",
+    "slug": "forcekraft-huttenberg",
+    "name": "FORCEKRAFT-Huttenberg",
+    "count": 2,
+    "prevSeoTitle": "FORCEKRAFT-Huttenberg",
+    "prevSeoDescription": "FORCEKRAFT-Huttenberg"
+  },
+  {
+    "id": "fc0123e6-cd9c-4e5a-9d5c-6bf8fbb55378",
+    "slug": "forcekraft-kraft-royal",
+    "name": "FORCEKRAFT-KRAFT ROYAL",
+    "count": 2,
+    "prevSeoTitle": "FORCEKRAFT-KRAFT ROYAL",
+    "prevSeoDescription": "FORCEKRAFT-KRAFT ROYAL"
+  },
+  {
+    "id": "d75d6069-df1b-4949-b61f-ef078984790a",
+    "slug": "fixtop",
+    "name": "Fixtop",
+    "count": 2,
+    "prevSeoTitle": "Fixtop",
+    "prevSeoDescription": "Fixtop"
+  },
+  {
+    "id": "3ade328c-655e-4bac-81ee-a9e1427d7218",
+    "slug": "go-out",
+    "name": "Go out!",
+    "count": 2,
+    "prevSeoTitle": "Go out!",
+    "prevSeoDescription": "Go out!"
+  },
+  {
+    "id": "577dbaf3-a1f7-4fdc-88f7-38a7d45b2796",
+    "slug": "hi-gear",
+    "name": "HI-GEAR",
+    "count": 2,
+    "prevSeoTitle": "HI-GEAR",
+    "prevSeoDescription": "HI-GEAR"
+  },
+  {
+    "id": "5ef5449b-9931-488d-a503-3ae562a8431f",
+    "slug": "hanko",
+    "name": "Hanko",
+    "count": 2,
+    "prevSeoTitle": "Hanko",
+    "prevSeoDescription": "Hanko"
+  },
+  {
+    "id": "72ca9e62-9ea8-46d4-a453-fc40b7e1c7eb",
+    "slug": "inforkom-tools",
+    "name": "INFORKOM TOOLS",
+    "count": 2,
+    "prevSeoTitle": "INFORKOM TOOLS",
+    "prevSeoDescription": "INFORKOM TOOLS"
+  },
+  {
+    "id": "81c01a2c-5bcf-4a90-bcb6-a8aff777e30f",
+    "slug": "ipc-soteco",
+    "name": "IPC Soteco",
+    "count": 2,
+    "prevSeoTitle": "IPC Soteco",
+    "prevSeoDescription": "IPC Soteco"
+  },
+  {
+    "id": "00b2108c-3c39-4b10-92e4-41ba64919d76",
+    "slug": "keeplex",
+    "name": "KEEPLEX",
+    "count": 2,
+    "prevSeoTitle": "KEEPLEX",
+    "prevSeoDescription": "KEEPLEX"
+  },
+  {
+    "id": "29ce1322-0dd5-479d-9034-27f0ee3a3ff1",
+    "slug": "kermi",
+    "name": "KERMI",
+    "count": 2,
+    "prevSeoTitle": "KERMI",
+    "prevSeoDescription": "KERMI"
+  },
+  {
+    "id": "bc2e6548-7774-4dcc-8406-7dd5d8dcac4a",
+    "slug": "komfort",
+    "name": "Komfort",
+    "count": 2,
+    "prevSeoTitle": "Komfort",
+    "prevSeoDescription": "Komfort"
+  },
+  {
+    "id": "9f88920d-7571-47b8-9775-8d931fef1677",
+    "slug": "lemark",
+    "name": "Lemark",
+    "count": 2,
+    "prevSeoTitle": "Lemark",
+    "prevSeoDescription": "Lemark"
+  },
+  {
+    "id": "3bd6e710-b19b-4554-92b6-7c9ae2b8a78b",
+    "slug": "mago",
+    "name": "MAGO",
+    "count": 2,
+    "prevSeoTitle": "MAGO",
+    "prevSeoDescription": "MAGO"
+  },
+  {
+    "id": "11bcba7c-04f2-4d88-b698-a37bd29b1348",
+    "slug": "mastech",
+    "name": "MASTECH",
+    "count": 2,
+    "prevSeoTitle": "MASTECH",
+    "prevSeoDescription": "MASTECH"
+  },
+  {
+    "id": "e356a4d0-06b5-4954-83ab-0e0c52d6ca82",
+    "slug": "metrix",
+    "name": "METRIX",
+    "count": 2,
+    "prevSeoTitle": "METRIX",
+    "prevSeoDescription": "METRIX"
+  },
+  {
+    "id": "6f984f1e-3743-4353-acde-1b0b2ef4ece8",
+    "slug": "mhr",
+    "name": "MHR",
+    "count": 2,
+    "prevSeoTitle": "MHR",
+    "prevSeoDescription": "MHR"
+  },
+  {
+    "id": "a6a3b057-4b2f-464c-8948-cf51af1c1916",
+    "slug": "mkm",
+    "name": "MKM",
+    "count": 2,
+    "prevSeoTitle": "MKM",
+    "prevSeoDescription": "MKM"
+  },
+  {
+    "id": "d40b41d3-f88c-432a-95af-2064dadee2c9",
+    "slug": "martinnoir",
+    "name": "MartinNoir",
+    "count": 2,
+    "prevSeoTitle": "MartinNoir",
+    "prevSeoDescription": "MartinNoir"
+  },
+  {
+    "id": "bdd07890-61f2-493c-8777-1519077b9843",
+    "slug": "neon-night",
+    "name": "NEON-NIGHT",
+    "count": 2,
+    "prevSeoTitle": "NEON-NIGHT",
+    "prevSeoDescription": "NEON-NIGHT"
+  },
+  {
+    "id": "7267bda9-b649-4212-be3f-56668520d29e",
+    "slug": "nika-detskoe",
+    "name": "NIKA детское",
+    "count": 2,
+    "prevSeoTitle": "NIKA детское",
+    "prevSeoDescription": "NIKA детское"
+  },
+  {
+    "id": "27ba5928-589b-4b5f-9dff-72e6045d24f9",
+    "slug": "noritazeh",
+    "name": "NORITAZEH",
+    "count": 2,
+    "prevSeoTitle": "NORITAZEH",
+    "prevSeoDescription": "NORITAZEH"
+  },
+  {
+    "id": "f903b837-dcd8-4bf1-956b-aa47f1c0fe33",
+    "slug": "nova",
+    "name": "NOVA",
+    "count": 2,
+    "prevSeoTitle": "NOVA",
+    "prevSeoDescription": "NOVA"
+  },
+  {
+    "id": "16ce7215-3f61-48a0-b12d-ebd54f0d03a9",
+    "slug": "oasis",
+    "name": "OASIS",
+    "count": 2,
+    "prevSeoTitle": "OASIS",
+    "prevSeoDescription": "OASIS"
+  },
+  {
+    "id": "3b334896-074f-453c-8f0d-55d75fbd8fdb",
+    "slug": "officespace",
+    "name": "OFFICESPACE",
+    "count": 2,
+    "prevSeoTitle": "OFFICESPACE",
+    "prevSeoDescription": "OFFICESPACE"
+  },
+  {
+    "id": "ecf45837-5d44-4241-a723-43f1d40b1fce",
+    "slug": "profsil",
+    "name": "PROFSIL",
+    "count": 2,
+    "prevSeoTitle": "PROFSIL",
+    "prevSeoDescription": "PROFSIL"
+  },
+  {
+    "id": "0327559f-aa89-41f0-b0c9-1afa562c54a8",
+    "slug": "puli-forsage",
+    "name": "PULI-Forsage",
+    "count": 2,
+    "prevSeoTitle": "PULI-Forsage",
+    "prevSeoDescription": "PULI-Forsage"
+  },
+  {
+    "id": "2ac59cdf-3962-4dff-b6a5-7d046e8a6fbe",
+    "slug": "rex",
+    "name": "REX",
+    "count": 2,
+    "prevSeoTitle": "REX",
+    "prevSeoDescription": "REX"
+  },
+  {
+    "id": "736903f2-f658-4f00-bbd3-42305fdaf67f",
+    "slug": "sakura-steklo",
+    "name": "SAKURA (стекло)",
+    "count": 2,
+    "prevSeoTitle": "SAKURA (стекло)",
+    "prevSeoDescription": "SAKURA (стекло)"
+  },
+  {
+    "id": "e1933509-e2d2-4198-b140-282c35da962e",
+    "slug": "sibiria",
+    "name": "SIBIRIA",
+    "count": 2,
+    "prevSeoTitle": "SIBIRIA",
+    "prevSeoDescription": "SIBIRIA"
+  },
+  {
+    "id": "54f028f3-739f-4574-8a84-9b17dfdd8044",
+    "slug": "sugar-spice",
+    "name": "SUGAR&SPICE",
+    "count": 2,
+    "prevSeoTitle": "SUGAR&SPICE",
+    "prevSeoDescription": "SUGAR&SPICE"
+  },
+  {
+    "id": "aea55618-4414-45c1-b584-947e486b53bd",
+    "slug": "sv-class",
+    "name": "SV-class",
+    "count": 2,
+    "prevSeoTitle": "SV-class",
+    "prevSeoDescription": "SV-class"
+  },
+  {
+    "id": "2745bd0e-5035-4a37-9e3a-b5a753db38cb",
+    "slug": "tigard",
+    "name": "TIGARD",
+    "count": 2,
+    "prevSeoTitle": "TIGARD",
+    "prevSeoDescription": "TIGARD"
+  },
+  {
+    "id": "3e1494cb-421e-47c8-99fc-a2b84c2f3abd",
+    "slug": "tecnove",
+    "name": "Tecnove",
+    "count": 2,
+    "prevSeoTitle": "Tecnove",
+    "prevSeoDescription": "Tecnove"
+  },
+  {
+    "id": "842bfd63-6fb4-40eb-91d4-21c5a53e2ac3",
+    "slug": "venwell",
+    "name": "Venwell",
+    "count": 2,
+    "prevSeoTitle": "Venwell",
+    "prevSeoDescription": "Venwell"
+  },
+  {
+    "id": "93b07c22-2cc7-4911-a213-582bcd4fab2b",
+    "slug": "wintools",
+    "name": "WINTOOLS",
+    "count": 2,
+    "prevSeoTitle": "WINTOOLS",
+    "prevSeoDescription": "WINTOOLS"
+  },
+  {
+    "id": "92568b3f-cee5-43ae-b6e8-3f31d5092b8b",
+    "slug": "bzpi",
+    "name": "БЗПИ",
+    "count": 2,
+    "prevSeoTitle": "БЗПИ",
+    "prevSeoDescription": "БЗПИ"
+  },
+  {
+    "id": "d22593c7-7409-4d59-8681-8831c7bd5b56",
+    "slug": "btz",
+    "name": "БТЗ",
+    "count": 2,
+    "prevSeoTitle": "БТЗ",
+    "prevSeoDescription": "БТЗ"
+  },
+  {
+    "id": "941c2181-ed2e-41c8-a9cd-b131807e3b62",
+    "slug": "gamma",
+    "name": "ГАММА",
+    "count": 2,
+    "prevSeoTitle": "ГАММА",
+    "prevSeoDescription": "ГАММА"
+  },
+  {
+    "id": "5601e528-c3cb-437e-8b1a-ad77b0a4d68b",
+    "slug": "dohs",
+    "name": "ДОХС",
+    "count": 2,
+    "prevSeoTitle": "ДОХС",
+    "prevSeoDescription": "ДОХС"
+  },
+  {
+    "id": "808e072a-ae8e-4103-90ce-d8cf53571bfb",
+    "slug": "krdp",
+    "name": "КРДП",
+    "count": 2,
+    "prevSeoTitle": "КРДП",
+    "prevSeoDescription": "КРДП"
+  },
+  {
+    "id": "0856c4c0-3db9-4d00-973c-e4536dc4de60",
+    "slug": "setki-navapolackiya",
+    "name": "СЕТКI НАВАПОЛАЦКIЯ",
+    "count": 2,
+    "prevSeoTitle": "СЕТКI НАВАПОЛАЦКIЯ",
+    "prevSeoDescription": "СЕТКI НАВАПОЛАЦКIЯ"
+  },
+  {
+    "id": "af3fdccf-6f5e-4a13-9abf-2b30e06e576f",
+    "slug": "chetyre-sezona",
+    "name": "ЧЕТЫРЕ СЕЗОНА",
+    "count": 2,
+    "prevSeoTitle": "ЧЕТЫРЕ СЕЗОНА",
+    "prevSeoDescription": "ЧЕТЫРЕ СЕЗОНА"
+  },
+  {
+    "id": "a13fca6d-710a-456d-8c9d-012f47ad52d2",
+    "slug": "chefi",
+    "name": "Чефи",
+    "count": 2,
+    "prevSeoTitle": "Чефи",
+    "prevSeoDescription": "Чефи"
+  },
+  {
+    "id": "47f2710d-5ce7-42fc-a328-dbb87d4d0e99",
+    "slug": "chip",
+    "name": "ЧиП",
+    "count": 2,
+    "prevSeoTitle": "ЧиП",
+    "prevSeoDescription": "ЧиП"
+  },
+  {
+    "id": "68a1d9e8-99dc-46b5-9383-4334b150d530",
+    "slug": "apo",
+    "name": "APO",
+    "count": 1,
+    "prevSeoTitle": "APO",
+    "prevSeoDescription": "APO"
+  },
+  {
+    "id": "19cc6ac1-c77e-4b8e-94cb-1928916f6894",
+    "slug": "asm",
+    "name": "ASM",
+    "count": 1,
+    "prevSeoTitle": "ASM",
+    "prevSeoDescription": "ASM"
+  },
+  {
+    "id": "33182a65-a323-447b-8b3c-612dd0adaae5",
+    "slug": "airon",
+    "name": "AirON",
+    "count": 1,
+    "prevSeoTitle": "AirON",
+    "prevSeoDescription": "AirON"
+  },
+  {
+    "id": "296614c5-b17c-462f-820a-475ca84121e4",
+    "slug": "airlessco",
+    "name": "Airlessco",
+    "count": 1,
+    "prevSeoTitle": "Airlessco",
+    "prevSeoDescription": "Airlessco"
+  },
+  {
+    "id": "d5fa3733-0b7e-4a78-ad74-ba2cac01ea85",
+    "slug": "apach",
+    "name": "Apach",
+    "count": 1,
+    "prevSeoTitle": "Apach",
+    "prevSeoDescription": "Apach"
+  },
+  {
+    "id": "19453625-660a-4b39-b781-4e36ece5d23a",
+    "slug": "apelas",
+    "name": "Apelas",
+    "count": 1,
+    "prevSeoTitle": "Apelas",
+    "prevSeoDescription": "Apelas"
+  },
+  {
+    "id": "3f81ad45-d1ba-4012-92fe-edabf2eed151",
+    "slug": "armytek",
+    "name": "Armytek",
+    "count": 1,
+    "prevSeoTitle": "Armytek",
+    "prevSeoDescription": "Armytek"
+  },
+  {
+    "id": "8d62b309-dec6-4728-be57-13b90df61382",
+    "slug": "avapax",
+    "name": "Avapax",
+    "count": 1,
+    "prevSeoTitle": "Avapax",
+    "prevSeoDescription": "Avapax"
+  },
+  {
+    "id": "3cf38251-d100-46fc-80b8-31e0853b3849",
+    "slug": "b-t",
+    "name": "B&T",
+    "count": 1,
+    "prevSeoTitle": "B&T",
+    "prevSeoDescription": "B&T"
+  },
+  {
+    "id": "e0189fe9-9f9e-4672-b7d7-d8e2b8c3fea4",
+    "slug": "ballu",
+    "name": "BALLU",
+    "count": 1,
+    "prevSeoTitle": "BALLU",
+    "prevSeoDescription": "BALLU"
+  },
+  {
+    "id": "cdc7198e-02b0-4526-af7e-d3f461dcec94",
+    "slug": "bamperus",
+    "name": "BAMPERUS",
+    "count": 1,
+    "prevSeoTitle": "BAMPERUS",
+    "prevSeoDescription": "BAMPERUS"
+  },
+  {
+    "id": "8bd252e6-068f-4edb-83c2-1f5743dc8fad",
+    "slug": "bim",
+    "name": "BIM",
+    "count": 1,
+    "prevSeoTitle": "BIM",
+    "prevSeoDescription": "BIM"
+  },
+  {
+    "id": "dab99ab0-cf7a-4106-bfbe-a08d14189004",
+    "slug": "blabar",
+    "name": "BLABAR",
+    "count": 1,
+    "prevSeoTitle": "BLABAR",
+    "prevSeoDescription": "BLABAR"
+  },
+  {
+    "id": "3c130973-751d-4dbb-87f0-e27e6f33db08",
+    "slug": "bobcat",
+    "name": "BOBCAT",
+    "count": 1,
+    "prevSeoTitle": "BOBCAT",
+    "prevSeoDescription": "BOBCAT"
+  },
+  {
+    "id": "48e8fd7a-eefe-4d48-8743-d04b1623d76b",
+    "slug": "boxer",
+    "name": "Boxer",
+    "count": 1,
+    "prevSeoTitle": "Boxer",
+    "prevSeoDescription": "Boxer"
+  },
+  {
+    "id": "1efce118-2bed-49cb-a7a6-db42405bc334",
+    "slug": "bright",
+    "name": "Bright",
+    "count": 1,
+    "prevSeoTitle": "Bright",
+    "prevSeoDescription": "Bright"
+  },
+  {
+    "id": "cd899ac3-89b0-4cdc-ab12-10e02c868642",
+    "slug": "centropen",
+    "name": "CENTROPEN",
+    "count": 1,
+    "prevSeoTitle": "CENTROPEN",
+    "prevSeoDescription": "CENTROPEN"
+  },
+  {
+    "id": "5e560423-cca7-4bd0-a6f6-3321e2ccb7c3",
+    "slug": "control-cleaner",
+    "name": "Control Cleaner",
+    "count": 1,
+    "prevSeoTitle": "Control Cleaner",
+    "prevSeoDescription": "Control Cleaner"
+  },
+  {
+    "id": "ca868e3f-d7e1-4ea5-8b94-97d1535a4665",
+    "slug": "diager",
+    "name": "DIAGER",
+    "count": 1,
+    "prevSeoTitle": "DIAGER",
+    "prevSeoDescription": "DIAGER"
+  },
+  {
+    "id": "2b90f918-aaea-4f6f-801e-c86d09c450ca",
+    "slug": "dr-max",
+    "name": "DR. MAX",
+    "count": 1,
+    "prevSeoTitle": "DR. MAX",
+    "prevSeoDescription": "DR. MAX"
+  },
+  {
+    "id": "54b315a5-51a6-4979-8b79-a17ee1f8d2e5",
+    "slug": "durr",
+    "name": "Durr",
+    "count": 1,
+    "prevSeoTitle": "Durr",
+    "prevSeoDescription": "Durr"
+  },
+  {
+    "id": "6c0e8d66-c978-4c4f-9541-a829b24f0282",
+    "slug": "flex",
+    "name": "FLEX",
+    "count": 1,
+    "prevSeoTitle": "FLEX",
+    "prevSeoDescription": "FLEX"
+  },
+  {
+    "id": "772864d4-687a-468a-8296-bddd96e50013",
+    "slug": "forcekraft-walterstahl",
+    "name": "FORCEKRAFT-WALTERSTAHL",
+    "count": 1,
+    "prevSeoTitle": "FORCEKRAFT-WALTERSTAHL",
+    "prevSeoDescription": "FORCEKRAFT-WALTERSTAHL"
+  },
+  {
+    "id": "819db7fe-8377-4d77-8baf-d94746038065",
+    "slug": "fumybat",
+    "name": "FUMYBAT",
+    "count": 1,
+    "prevSeoTitle": "FUMYBAT",
+    "prevSeoDescription": "FUMYBAT"
+  },
+  {
+    "id": "5da179a8-4016-4b97-9d13-5fc82f436e44",
+    "slug": "feiyuan",
+    "name": "Feiyuan",
+    "count": 1,
+    "prevSeoTitle": "Feiyuan",
+    "prevSeoDescription": "Feiyuan"
+  },
+  {
+    "id": "4f5debbe-cfd8-49af-92dd-10885db9e68a",
+    "slug": "fiac",
+    "name": "Fiac",
+    "count": 1,
+    "prevSeoTitle": "Fiac",
+    "prevSeoDescription": "Fiac"
+  },
+  {
+    "id": "1f8c83b7-077e-4913-bab8-02a180a897e6",
+    "slug": "forcekraft-clas",
+    "name": "Forcekraft-CLAS",
+    "count": 1,
+    "prevSeoTitle": "Forcekraft-CLAS",
+    "prevSeoDescription": "Forcekraft-CLAS"
+  },
+  {
+    "id": "454fd49d-709f-4ffd-bd1e-133989598f18",
+    "slug": "gpi",
+    "name": "GPI",
+    "count": 1,
+    "prevSeoTitle": "GPI",
+    "prevSeoDescription": "GPI"
+  },
+  {
+    "id": "a9a5331d-09ac-407e-b94e-0962a405017d",
+    "slug": "gys",
+    "name": "GYS",
+    "count": 1,
+    "prevSeoTitle": "GYS",
+    "prevSeoDescription": "GYS"
+  },
+  {
+    "id": "4f174e79-64da-4ecf-a22d-b194f05ecd1c",
+    "slug": "hvban",
+    "name": "HVBAN",
+    "count": 1,
+    "prevSeoTitle": "HVBAN",
+    "prevSeoDescription": "HVBAN"
+  },
+  {
+    "id": "e0dc91ec-6ff7-428c-8ef2-294c88473ed7",
+    "slug": "hunter-engineering",
+    "name": "Hunter Engineering",
+    "count": 1,
+    "prevSeoTitle": "Hunter Engineering",
+    "prevSeoDescription": "Hunter Engineering"
+  },
+  {
+    "id": "815c43ea-d8d5-41f3-84b5-66b12cd38504",
+    "slug": "jaltest",
+    "name": "JALTEST",
+    "count": 1,
+    "prevSeoTitle": "JALTEST",
+    "prevSeoDescription": "JALTEST"
+  },
+  {
+    "id": "cc66e816-e0be-420a-9f51-94339991e682",
+    "slug": "kaufmann",
+    "name": "KAUFMANN",
+    "count": 1,
+    "prevSeoTitle": "KAUFMANN",
+    "prevSeoDescription": "KAUFMANN"
+  },
+  {
+    "id": "5d81edef-4092-4e36-b756-a931fe2f624d",
+    "slug": "kolner",
+    "name": "Kolner",
+    "count": 1,
+    "prevSeoTitle": "Kolner",
+    "prevSeoDescription": "Kolner"
+  },
+  {
+    "id": "356501bd-3622-45b0-9098-2b05b7a88801",
+    "slug": "kruckemeyer",
+    "name": "Kruckemeyer",
+    "count": 1,
+    "prevSeoTitle": "Kruckemeyer",
+    "prevSeoDescription": "Kruckemeyer"
+  },
+  {
+    "id": "07bd7e19-c140-4f12-8046-d026e0594f50",
+    "slug": "luxi",
+    "name": "Luxi",
+    "count": 1,
+    "prevSeoTitle": "Luxi",
+    "prevSeoDescription": "Luxi"
+  },
+  {
+    "id": "9bc37615-f9b3-434e-8224-7b9d6f2be2cc",
+    "slug": "luxor",
+    "name": "Luxor",
+    "count": 1,
+    "prevSeoTitle": "Luxor",
+    "prevSeoDescription": "Luxor"
+  },
+  {
+    "id": "d348ede3-8d1d-466e-b0ce-f6e63bf5b6e6",
+    "slug": "master",
+    "name": "MASTER",
+    "count": 1,
+    "prevSeoTitle": "MASTER",
+    "prevSeoDescription": "MASTER"
+  },
+  {
+    "id": "1166167b-318a-46dd-a6e2-ee65474c5fd0",
+    "slug": "maxima",
+    "name": "Maxima",
+    "count": 1,
+    "prevSeoTitle": "Maxima",
+    "prevSeoDescription": "Maxima"
+  },
+  {
+    "id": "98b65156-88cd-4fd0-b48d-7b53152b4938",
+    "slug": "monotex",
+    "name": "Monotex",
+    "count": 1,
+    "prevSeoTitle": "Monotex",
+    "prevSeoDescription": "Monotex"
+  },
+  {
+    "id": "35d050bb-da67-4658-918f-b26606b46a31",
+    "slug": "n-t",
+    "name": "N&T",
+    "count": 1,
+    "prevSeoTitle": "N&T",
+    "prevSeoDescription": "N&T"
+  },
+  {
+    "id": "88145376-0131-4df9-8ffd-0ac1eea919b9",
+    "slug": "quick-lock",
+    "name": "QUICK LOCK",
+    "count": 1,
+    "prevSeoTitle": "QUICK LOCK",
+    "prevSeoDescription": "QUICK LOCK"
+  },
+  {
+    "id": "8c4c20ce-6562-44ba-9b67-e6b625a062fe",
+    "slug": "qwerty",
+    "name": "QWERTY",
+    "count": 1,
+    "prevSeoTitle": "QWERTY",
+    "prevSeoDescription": "QWERTY"
+  },
+  {
+    "id": "1f8aa4c9-3822-4531-80a0-6afd34f1ab7c",
+    "slug": "refmaster",
+    "name": "Refmaster",
+    "count": 1,
+    "prevSeoTitle": "Refmaster",
+    "prevSeoDescription": "Refmaster"
+  },
+  {
+    "id": "4ed45140-570b-48c4-a186-af3d731aac92",
+    "slug": "rubber-cut",
+    "name": "Rubber Cut",
+    "count": 1,
+    "prevSeoTitle": "Rubber Cut",
+    "prevSeoDescription": "Rubber Cut"
+  },
+  {
+    "id": "7e61559c-836f-4f59-b906-f41ddb4f1260",
+    "slug": "senso",
+    "name": "SENSO",
+    "count": 1,
+    "prevSeoTitle": "SENSO",
+    "prevSeoDescription": "SENSO"
+  },
+  {
+    "id": "1375013c-00a9-4c4a-8e72-14f53495ea27",
+    "slug": "sigma",
+    "name": "SIGMA",
+    "count": 1,
+    "prevSeoTitle": "SIGMA",
+    "prevSeoDescription": "SIGMA"
+  },
+  {
+    "id": "a646d219-68ff-4230-81f9-514149c8d749",
+    "slug": "suniso",
+    "name": "SUNISO",
+    "count": 1,
+    "prevSeoTitle": "SUNISO",
+    "prevSeoDescription": "SUNISO"
+  },
+  {
+    "id": "7da71c3f-c7d5-4822-8d53-c50fc965d362",
+    "slug": "saint-gobain",
+    "name": "Saint Gobain",
+    "count": 1,
+    "prevSeoTitle": "Saint Gobain",
+    "prevSeoDescription": "Saint Gobain"
+  },
+  {
+    "id": "fd1a982e-fcb2-4990-aaf6-2a42e3050bee",
+    "slug": "scheppack",
+    "name": "Scheppack",
+    "count": 1,
+    "prevSeoTitle": "Scheppack",
+    "prevSeoDescription": "Scheppack"
+  },
+  {
+    "id": "9c63760d-73ee-4291-8d67-51a942700a90",
+    "slug": "skiper",
+    "name": "Skiper",
+    "count": 1,
+    "prevSeoTitle": "Skiper",
+    "prevSeoDescription": "Skiper"
+  },
+  {
+    "id": "0fdfdef0-14ac-41d7-ad29-7c1cacd5782a",
+    "slug": "triton",
+    "name": "TRITON",
+    "count": 1,
+    "prevSeoTitle": "TRITON",
+    "prevSeoDescription": "TRITON"
+  },
+  {
+    "id": "052c3d09-5a1c-49b0-84e0-e2b8e8b6b6ac",
+    "slug": "tektino",
+    "name": "Tektino",
+    "count": 1,
+    "prevSeoTitle": "Tektino",
+    "prevSeoDescription": "Tektino"
+  },
+  {
+    "id": "f3b3215e-24c1-45e3-8c48-8fc62b15ffdf",
+    "slug": "thermex",
+    "name": "Thermex",
+    "count": 1,
+    "prevSeoTitle": "Thermex",
+    "prevSeoDescription": "Thermex"
+  },
+  {
+    "id": "f2411201-41a0-4aba-81a8-e88f92a6948a",
+    "slug": "tiandy",
+    "name": "Tiandy",
+    "count": 1,
+    "prevSeoTitle": "Tiandy",
+    "prevSeoDescription": "Tiandy"
+  },
+  {
+    "id": "38af01f1-eb0d-460e-9dc4-640a90a73ae7",
+    "slug": "titan",
+    "name": "Titan",
+    "count": 1,
+    "prevSeoTitle": "Titan",
+    "prevSeoDescription": "Titan"
+  },
+  {
+    "id": "a01de9c0-8530-4402-8e0b-6bf5fbf9039a",
+    "slug": "topauto",
+    "name": "TopAuto",
+    "count": 1,
+    "prevSeoTitle": "TopAuto",
+    "prevSeoDescription": "TopAuto"
+  },
+  {
+    "id": "ee8d1fbe-5bca-4c8d-bf77-9011b7651f88",
+    "slug": "universal-9000",
+    "name": "UNIVERSAL 9000",
+    "count": 1,
+    "prevSeoTitle": "UNIVERSAL 9000",
+    "prevSeoDescription": "UNIVERSAL 9000"
+  },
+  {
+    "id": "28a3fd8c-cc51-43db-931e-277c21e25783",
+    "slug": "ugreen",
+    "name": "Ugreen",
+    "count": 1,
+    "prevSeoTitle": "Ugreen",
+    "prevSeoDescription": "Ugreen"
+  },
+  {
+    "id": "d7505139-5262-4512-a2c4-8b9e84daf2c0",
+    "slug": "valu-air",
+    "name": "VALU-AIR",
+    "count": 1,
+    "prevSeoTitle": "VALU-AIR",
+    "prevSeoDescription": "VALU-AIR"
+  },
+  {
+    "id": "81868641-5fef-4a13-970c-326c3d927f66",
+    "slug": "wigam-s-p-a",
+    "name": "WIGAM S.p.a",
+    "count": 1,
+    "prevSeoTitle": "WIGAM S.p.a",
+    "prevSeoDescription": "WIGAM S.p.a"
+  },
+  {
+    "id": "5e0bfca7-9b89-4268-8495-46f8c4f8c877",
+    "slug": "econ",
+    "name": "eCon",
+    "count": 1,
+    "prevSeoTitle": "eCon",
+    "prevSeoDescription": "eCon"
+  },
+  {
+    "id": "75e5c764-3002-45d6-bd30-3c555fdcc0a7",
+    "slug": "agrosnab",
+    "name": "АГРОСНАБ",
+    "count": 1,
+    "prevSeoTitle": "АГРОСНАБ",
+    "prevSeoDescription": "АГРОСНАБ"
+  },
+  {
+    "id": "8bdebb2c-0c4b-47b6-93f8-37d214673c72",
+    "slug": "backina-banya",
+    "name": "БАЦЬКИНА БАНЯ",
+    "count": 1,
+    "prevSeoTitle": "БАЦЬКИНА БАНЯ",
+    "prevSeoDescription": "БАЦЬКИНА БАНЯ"
+  },
+  {
+    "id": "5b3884fa-866a-44a4-b916-6260dcfe0c48",
+    "slug": "belhim",
+    "name": "БЕЛХИМ",
+    "count": 1,
+    "prevSeoTitle": "БЕЛХИМ",
+    "prevSeoDescription": "БЕЛХИМ"
+  },
+  {
+    "id": "0bc3bbb6-2054-452a-8698-da69b7855271",
+    "slug": "vashe-hozyaistvo",
+    "name": "ВАШЕ ХОЗЯЙСТВО",
+    "count": 1,
+    "prevSeoTitle": "ВАШЕ ХОЗЯЙСТВО",
+    "prevSeoDescription": "ВАШЕ ХОЗЯЙСТВО"
+  },
+  {
+    "id": "19b00c2e-e44f-41d9-95e5-ac5ae5c32f0b",
+    "slug": "vibromash",
+    "name": "Вибромаш",
+    "count": 1,
+    "prevSeoTitle": "Вибромаш",
+    "prevSeoDescription": "Вибромаш"
+  },
+  {
+    "id": "e03a3247-1f10-46d9-8dc8-f90b8503663e",
+    "slug": "vittol",
+    "name": "Виттол",
+    "count": 1,
+    "prevSeoTitle": "Виттол",
+    "prevSeoDescription": "Виттол"
+  },
+  {
+    "id": "5a151312-6016-40db-9476-374549f60915",
+    "slug": "donmet",
+    "name": "ДОНМЕТ",
+    "count": 1,
+    "prevSeoTitle": "ДОНМЕТ",
+    "prevSeoDescription": "ДОНМЕТ"
+  },
+  {
+    "id": "c610f9f6-6ce5-41bc-921c-6e675d989ff7",
+    "slug": "evrostretch",
+    "name": "ЕВРОСТРЕТЧ",
+    "count": 1,
+    "prevSeoTitle": "ЕВРОСТРЕТЧ",
+    "prevSeoDescription": "ЕВРОСТРЕТЧ"
+  },
+  {
+    "id": "afe2f640-fc70-4eb1-bf6d-2369a201f550",
+    "slug": "ks",
+    "name": "КС",
+    "count": 1,
+    "prevSeoTitle": "КС",
+    "prevSeoDescription": "КС"
+  },
+  {
+    "id": "92868851-c21a-45ee-8d40-c64523718591",
+    "slug": "kavik",
+    "name": "Кавик",
+    "count": 1,
+    "prevSeoTitle": "Кавик",
+    "prevSeoDescription": "Кавик"
+  },
+  {
+    "id": "c099dea3-8255-4ac8-9c0f-e4c8bd163142",
+    "slug": "lyukrai",
+    "name": "ЛЮКРАЙ",
+    "count": 1,
+    "prevSeoTitle": "ЛЮКРАЙ",
+    "prevSeoDescription": "ЛЮКРАЙ"
+  },
+  {
+    "id": "912564e0-547f-46b8-af11-a36a38316f88",
+    "slug": "milleteh",
+    "name": "Миллетех",
+    "count": 1,
+    "prevSeoTitle": "Миллетех",
+    "prevSeoDescription": "Миллетех"
+  },
+  {
+    "id": "482c2efa-64ba-4b1b-9e7c-31762f92981d",
+    "slug": "nare",
+    "name": "НАРЕ",
+    "count": 1,
+    "prevSeoTitle": "НАРЕ",
+    "prevSeoDescription": "НАРЕ"
+  },
+  {
+    "id": "b4f49d7a-cc3b-4529-8b9b-c1f44eaacc66",
+    "slug": "promet",
+    "name": "ПРОМЕТ",
+    "count": 1,
+    "prevSeoTitle": "ПРОМЕТ",
+    "prevSeoDescription": "ПРОМЕТ"
+  },
+  {
+    "id": "784f06b3-3b46-45fc-9fbe-a3ef91b5cb61",
+    "slug": "plazmatek",
+    "name": "Плазматек",
+    "count": 1,
+    "prevSeoTitle": "Плазматек",
+    "prevSeoDescription": "Плазматек"
+  },
+  {
+    "id": "cff8e706-ae95-4709-afb5-8ca69e855109",
+    "slug": "raduga",
+    "name": "РАДУГА",
+    "count": 1,
+    "prevSeoTitle": "РАДУГА",
+    "prevSeoDescription": "РАДУГА"
+  },
+  {
+    "id": "a2d04686-0bee-4fa6-9c23-c440313e9573",
+    "slug": "rmz",
+    "name": "РМЗ",
+    "count": 1,
+    "prevSeoTitle": "РМЗ",
+    "prevSeoDescription": "РМЗ"
+  },
+  {
+    "id": "118df981-c9de-430f-8351-216f5281763b",
+    "slug": "specinstrument",
+    "name": "Специнструмент",
+    "count": 1,
+    "prevSeoTitle": "Специнструмент",
+    "prevSeoDescription": "Специнструмент"
+  },
+  {
+    "id": "b066a673-d62a-46fd-8f27-bff76756e7d6",
+    "slug": "temp",
+    "name": "ТЕМП",
+    "count": 1,
+    "prevSeoTitle": "ТЕМП",
+    "prevSeoDescription": "ТЕМП"
+  },
+  {
+    "id": "8043c5ac-08da-4589-8f62-896aa6a05de9",
+    "slug": "shuiskoe-vedro",
+    "name": "ШУЙСКОЕ ВЕДРО",
+    "count": 1,
+    "prevSeoTitle": "ШУЙСКОЕ ВЕДРО",
+    "prevSeoDescription": "ШУЙСКОЕ ВЕДРО"
+  },
+  {
+    "id": "dd27b5a1-05e7-4c62-b7ca-cc149b9c777f",
+    "slug": "yashf",
+    "name": "ЯШФ",
+    "count": 1,
+    "prevSeoTitle": "ЯШФ",
+    "prevSeoDescription": "ЯШФ"
+  }
+]

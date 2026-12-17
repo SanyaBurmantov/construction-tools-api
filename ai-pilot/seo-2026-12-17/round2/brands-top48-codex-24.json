@@ -1,0 +1,807 @@
+[
+  {
+    "id": "b2b61b46-aac3-462d-b11b-f03501c65f24",
+    "slug": "albatros",
+    "name": "ALBATROS",
+    "country": null,
+    "productCount": 23,
+    "categories": [
+      {
+        "name": "Индукционные нагреватели",
+        "slug": "indukcionnye-nagrevateli",
+        "count": 23
+      }
+    ],
+    "sampleProducts": [
+      "Универсальная установка индукционного нагрева ALBATROS iT COMBO Basic (3,5 кВт, два в одном)",
+      "Установка T-12000 для индукционного нагрева металла ALBATROS INDUCTOR-11KW/HDi 11K400 (11 кВт, 380 В, кабель 4 м)",
+      "Установка T-3000 для индукционного нагрева металла ALBATROS INDUCTOR-3.5KW/iT 3.5K230 (3,5 кВт, 230 В, кабель 2 м)",
+      "Установка T-4000 для индукционного нагрева металла ALBATROS INDUCTOR-3.7KW/IT 4K230 (3,7 кВт, 230 В, кабель 4 м)",
+      "Установка T-7000 для индукционного нагрева металла ALBATROS INDUCTOR-5KW/IT 5K230 (5 кВт, 230 В, кабель 4 м)",
+      "Установка T-7000 для индукционного нагрева металла ALBATROS INDUCTOR-5KW/IT 5K400 (5 кВт, 380 В, кабель 4 м)"
+    ],
+    "prevSeoTitle": "ALBATROS",
+    "prevSeoDescription": "ALBATROS",
+    "prevDescription": null
+  },
+  {
+    "id": "36172d1d-4cb8-4430-8b95-200cf0b55a94",
+    "slug": "hcb",
+    "name": "HCB",
+    "country": null,
+    "productCount": 23,
+    "categories": [
+      {
+        "name": "Ступица,оси",
+        "slug": "hodovaya-chast-stupica-osi",
+        "count": 12
+      },
+      {
+        "name": "Замена масла",
+        "slug": "dvigatel-zamena-masla",
+        "count": 3
+      },
+      {
+        "name": "Амортизаторы, рессоры",
+        "slug": "hodovaya-chast-amortizatory-ressory",
+        "count": 2
+      },
+      {
+        "name": "ГБЦ",
+        "slug": "dvigatel-gbc",
+        "count": 2
+      },
+      {
+        "name": "Фиксаторы",
+        "slug": "dvigatel-fiksatory",
+        "count": 2
+      },
+      {
+        "name": "АКПП/КПП",
+        "slug": "specialnyi-instrument-akpp-kpp",
+        "count": 1
+      },
+      {
+        "name": "Топливная система",
+        "slug": "specialnyi-instrument-toplivnaya-sistema",
+        "count": 1
+      }
+    ],
+    "sampleProducts": [
+      "Щуп масляный для двигателя (Audi TFSI, FSI- 2.0, 3.2, 4.0)",
+      "Щуп масляный для двигателя 90грд. (Benz)",
+      "3/4''Спецключ для КПП (MAN)",
+      "Ключ для передней стойки амортизатора (Volvo)",
+      "Набор фиксаторов для двигателей (BMW N42/N46)",
+      "Набор фиксаторов для двигателя (Benz AMG156)"
+    ],
+    "prevSeoTitle": "HCB",
+    "prevSeoDescription": "HCB",
+    "prevDescription": null
+  },
+  {
+    "id": "a17bc7fe-ffb8-4c34-b395-89350435c3d0",
+    "slug": "master-wax",
+    "name": "Master Wax",
+    "country": null,
+    "productCount": 23,
+    "categories": [
+      {
+        "name": "По кузову",
+        "slug": "po-kuzovu",
+        "count": 15
+      },
+      {
+        "name": "Преобразователь ржавчины",
+        "slug": "preobrazovatel-rzhavchiny",
+        "count": 4
+      },
+      {
+        "name": "Краска",
+        "slug": "kraska",
+        "count": 2
+      }
+    ],
+    "sampleProducts": [
+      "Преобразователь ржавчины на ортофосфорной кислоте, 500 мл",
+      "Преобразователь ржавчины с активным цинком, 500 мл",
+      "Антигравий 1000мл аэрозоль серый",
+      "Антигравий 1000мл аэрозоль черный",
+      "Антигравий каучуковый с эффектом шегрени BLACK (1л/1кг пластиковый баллон)",
+      "Антикор антишум жидкие подкрылки BP 4790 (1л/1,0кг пластиковый баллон)"
+    ],
+    "prevSeoTitle": "Master Wax",
+    "prevSeoDescription": "Master Wax",
+    "prevDescription": null
+  },
+  {
+    "id": "69ba0325-90f5-43e5-a722-d725d51554b1",
+    "slug": "istok",
+    "name": "Исток",
+    "country": null,
+    "productCount": 23,
+    "categories": [
+      {
+        "name": "Респираторы",
+        "slug": "respiratory",
+        "count": 15
+      },
+      {
+        "name": "Маски, полумаски",
+        "slug": "maski-polumaski",
+        "count": 8
+      }
+    ],
+    "sampleProducts": [
+      "Респиратор (полумаска) \"Исток-300\" A1B1 (РПГ-67)",
+      "Респиратор (полумаска) \"Исток-300\" А1 (РПГ-67)",
+      "Респиратор (полумаска) \"Исток-400\" А1B1 Р1 (РУ-60М)",
+      "Респиратор (полумаска) \"Исток-400\" А1Р1 (РУ-60М)",
+      "Респиратор (полумаска) Исток ИСТОК-1С складн. без клап. FFP1 (до 4 ПДК)",
+      "Респиратор (полумаска) Исток ИСТОК-1С складн. без клап. FFP1 (до 4 ПДК) (индивид. уп.)"
+    ],
+    "prevSeoTitle": "Исток",
+    "prevSeoDescription": "Исток",
+    "prevDescription": null
+  },
+  {
+    "id": "173af5a7-4997-4ea9-b2da-2e59dda2bc0f",
+    "slug": "bieffe",
+    "name": "Bieffe",
+    "country": null,
+    "productCount": 22,
+    "categories": [
+      {
+        "name": "Парогенераторы для автомойки и СТО",
+        "slug": "parogeneratory-dlya-avtomoiki-i-sto",
+        "count": 22
+      }
+    ],
+    "sampleProducts": [
+      "Компактный парогенератор Emilio RA Auto для комплексной автохимчистки",
+      "Компактный парогенератор Emilio RA Auto для комплексной автохимчистки",
+      "Маневренный парогенератор Clean Vapor Junior для автомойки и СТО",
+      "Мощный мобильный парогенератор Steam 3000 BF420 (3,0кВт +220В)",
+      "Мощный парогенератор Vapobus",
+      "Парогенератор ALPHA 6 PLUS с аквафильтром"
+    ],
+    "prevSeoTitle": "Bieffe",
+    "prevSeoDescription": "Bieffe",
+    "prevDescription": null
+  },
+  {
+    "id": "50dec1ee-9aac-461d-863a-1eeafd8014b1",
+    "slug": "hot-pot",
+    "name": "HOT POT",
+    "country": null,
+    "productCount": 22,
+    "categories": [
+      {
+        "name": "Товары для бани",
+        "slug": "tovary-dlya-bani",
+        "count": 17
+      },
+      {
+        "name": "Товары для пикника",
+        "slug": "tovary-dlya-piknika",
+        "count": 5
+      }
+    ],
+    "sampleProducts": [
+      "Абажур настенный, угловой, 31х10х27 см, липа, \"Hot Pot\"",
+      "Веник эвкалиптовый, в упаковке, \"Hot Pot\"",
+      "Коврик для бани, HOT POT из войлока",
+      "Набор для бани из 2-х предметов (шапка, коврик), белый, Hot Pot",
+      "Набор для бани из 2-х предметов (шапка, коврик), серый, Hot Pot",
+      "Набор для бани из 3-х предметов (шапка, коврик, рукавица), войлок, Hot Pot"
+    ],
+    "prevSeoTitle": "HOT POT",
+    "prevSeoDescription": "HOT POT",
+    "prevDescription": null
+  },
+  {
+    "id": "0261b0ac-b405-4289-8249-0a07a6f64d19",
+    "slug": "tokov-electric",
+    "name": "TOKOV ELECTRIC",
+    "country": null,
+    "productCount": 22,
+    "categories": [
+      {
+        "name": "КГ кабель",
+        "slug": "kg-kabel",
+        "count": 14
+      },
+      {
+        "name": "Кабель, провод",
+        "slug": "kabel-provod",
+        "count": 4
+      },
+      {
+        "name": "ПВС провод",
+        "slug": "pvs-provod",
+        "count": 4
+      }
+    ],
+    "sampleProducts": [
+      "Кабель КГтп-ХЛ 1х16 (бухта 5м) TOKOV ELECTRIC",
+      "Кабель КГтп-ХЛ 1х16 (бухта10 м) TOKOV ELECTRIC",
+      "Кабель КГтп-ХЛ 1х16 (бухта15 м) TOKOV ELECTRIC",
+      "Кабель КГтп-ХЛ 1х16 (бухта20 м) TOKOV ELECTRIC",
+      "Кабель КГтп-ХЛ 1х25 (бухта 10м) TOKOV ELECTRIC",
+      "Кабель КГтп-ХЛ 1х25 (бухта 15м) TOKOV ELECTRIC"
+    ],
+    "prevSeoTitle": "TOKOV ELECTRIC",
+    "prevSeoDescription": "TOKOV ELECTRIC",
+    "prevDescription": null
+  },
+  {
+    "id": "f62e51e5-ea08-40ad-8e6d-0afa97fe9bbf",
+    "slug": "avtoprovod",
+    "name": "АВТОПРОВОД",
+    "country": null,
+    "productCount": 22,
+    "categories": [
+      {
+        "name": "ПВС провод",
+        "slug": "pvs-provod",
+        "count": 9
+      },
+      {
+        "name": "ВВГ П кабель Плоский",
+        "slug": "vvg-p-kabel-ploskii",
+        "count": 4
+      },
+      {
+        "name": "ВВГ-Пнг(A)-LS Плоский, оболочка пониженной пожароопасности из ПВХ пластиката ,категория А",
+        "slug": "vvg-png-a-ls-ploskii-obolochka-ponizhennoi-pozharoopasnosti-iz-pvh-plastikata-kategoriya-a",
+        "count": 4
+      },
+      {
+        "name": "ШВВП провод",
+        "slug": "shvvp-provod",
+        "count": 3
+      }
+    ],
+    "sampleProducts": [
+      "Кабель ВВГ-П 2х1,5 (бухта 100м) Ч Щучинский завод Автопровод",
+      "Кабель ВВГ-П 2х2,5 (бухта 100м) Ч Щучинский завод Автопровод",
+      "Кабель ВВГ-П 3х1,5 (бухта 100м) Ч Щучинский завод Автопровод",
+      "Кабель ВВГ-П 3х2,5 (бухта 100м) Ч Щучинский завод Автопровод",
+      "Кабель ВВГ-Пнг(A) 3х1,5 (бухта 100м) Ч Щучинский завод Автопровод",
+      "Кабель ВВГ-Пнг(A) 3х2,5 (бухта 100м) Ч Щучинский завод Автопровод"
+    ],
+    "prevSeoTitle": "АВТОПРОВОД",
+    "prevSeoDescription": "АВТОПРОВОД",
+    "prevDescription": null
+  },
+  {
+    "id": "f90d5a48-cad0-49f2-be9a-f6a941ccc0ad",
+    "slug": "zenit",
+    "name": "ЗЕНИТ",
+    "country": null,
+    "productCount": 22,
+    "categories": [
+      {
+        "name": "Замки врезные",
+        "slug": "zamki-vreznye",
+        "count": 17
+      },
+      {
+        "name": "Замки накладные",
+        "slug": "zamki-nakladnye",
+        "count": 5
+      }
+    ],
+    "sampleProducts": [
+      "Замок врезной Зенит ЗВ4-85.3 (бронза)",
+      "Замок врезной Зенит ЗВ4-85.3 (медь)",
+      "Замок врезной Зенит ЗВ4-85.3 (серебро)",
+      "Замок врезной Зенит ЗВ4-85.3 (хром)",
+      "Замок врезной Зенит ЗВ4-85.3-02 (хром)",
+      "Замок врезной Зенит ЗВ4.009/17 (медь)"
+    ],
+    "prevSeoTitle": "ЗЕНИТ",
+    "prevSeoDescription": "ЗЕНИТ",
+    "prevDescription": null
+  },
+  {
+    "id": "00e95e4b-17a8-4441-9156-82c003eb928b",
+    "slug": "meta",
+    "name": "Мета",
+    "country": null,
+    "productCount": 22,
+    "categories": [
+      {
+        "name": "Автомобильные газоанализаторы",
+        "slug": "avtomobilnye-gazoanalizatory",
+        "count": 14
+      },
+      {
+        "name": "Дымомеры",
+        "slug": "dymomery",
+        "count": 3
+      },
+      {
+        "name": "Тормозные стенды",
+        "slug": "tormoznye-stendy",
+        "count": 3
+      },
+      {
+        "name": "Приборы для регулировки света фар",
+        "slug": "pribory-dlya-regulirovki-sveta-far",
+        "count": 2
+      }
+    ],
+    "sampleProducts": [
+      "АВТОТЕСТ-02.03П (1 кл)",
+      "Автотест 01.04 (2 кл)",
+      "Автотест-01.02 (2 кл)",
+      "Автотест-01.02П (2 кл)",
+      "Автотест-01.03 (2 кл)",
+      "Автотест-01.03П (2 кл)"
+    ],
+    "prevSeoTitle": "Мета",
+    "prevSeoDescription": "Мета",
+    "prevDescription": null
+  },
+  {
+    "id": "24bbe513-f976-487c-96dc-062826cef847",
+    "slug": "sapfir",
+    "name": "Сапфир",
+    "country": null,
+    "productCount": 22,
+    "categories": [
+      {
+        "name": "Ультразвуковые ванны",
+        "slug": "ultrazvukovye-vanny",
+        "count": 22
+      }
+    ],
+    "sampleProducts": [
+      "Ультразвуковая ванна 0.8 Л ВУ-09-«Я-ФП»-01",
+      "Ультразвуковая ванна 1,3 литра «Сапфир» ТТЦ",
+      "Ультразвуковая ванна 1,3/1 литра «Сапфир» ТЦ(без нагрева)",
+      "Ультразвуковая ванна 1,3/2 литра «Сапфир» ТТЦ",
+      "Ультразвуковая ванна 1.7 Л ВУ-09-«Я-ФП»-02",
+      "Ультразвуковая ванна 12л. «Сапфир» ТТЦ"
+    ],
+    "prevSeoTitle": "Сапфир",
+    "prevSeoDescription": "Сапфир",
+    "prevDescription": null
+  },
+  {
+    "id": "d220878b-df39-4a90-b0f4-13eeff93f012",
+    "slug": "autostapel",
+    "name": "AUTOSTAPEL",
+    "country": null,
+    "productCount": 21,
+    "categories": [
+      {
+        "name": "Стапели для кузовного ремонта",
+        "slug": "stapeli-dlya-kuzovnogo-remonta",
+        "count": 21
+      }
+    ],
+    "sampleProducts": [
+      "Подкатной стапель AUTOSTAPEL A-2",
+      "Подкатной стапель AUTOSTAPEL A-4",
+      "Рамный стапель AUTOSTAPEL Express",
+      "Рамный стапель AUTOSTAPEL Express PLUS",
+      "Рамный стапель с подъёмником AUTOSTAPEL AS-55L2",
+      "Стапель для исправления геометрии кузова и рам аварийных авто AUTOSTAPEL BLACKSHARK"
+    ],
+    "prevSeoTitle": "AUTOSTAPEL",
+    "prevSeoDescription": "AUTOSTAPEL",
+    "prevDescription": null
+  },
+  {
+    "id": "ff23e6bd-a4e8-43d8-aa39-1cb121bc978a",
+    "slug": "clipper",
+    "name": "Clipper",
+    "country": null,
+    "productCount": 21,
+    "categories": [
+      {
+        "name": "Балансировочные грузики",
+        "slug": "balansirovochnye-gruziki",
+        "count": 16
+      },
+      {
+        "name": "Торцевые головки",
+        "slug": "torcevye-golovki",
+        "count": 4
+      },
+      {
+        "name": "Пылесосы для химчистки",
+        "slug": "pylesosy-dlya-himchistki",
+        "count": 1
+      }
+    ],
+    "sampleProducts": [
+      "Головка торцевая длинная тонкая Clipper HA4967T (1/2\", 17 мм)",
+      "Головка торцевая длинная тонкая Clipper HA4969T (1/2\", 19 мм)",
+      "Головка торцевая длинная тонкая Clipper HA4971T (1/2\", 21 мм)",
+      "Головка торцевая длинная тонкая Clipper HA4972T (1/2\", 22 мм)",
+      "Грузик (противовес) балансировочный 0210 (100шт.), 0210MGV",
+      "Грузик (противовес) балансировочный 0230 (100шт.), 0230MGV"
+    ],
+    "prevSeoTitle": "Clipper",
+    "prevSeoDescription": "Clipper",
+    "prevDescription": null
+  },
+  {
+    "id": "0d67b391-5d6c-4f53-92ad-b9eef35149db",
+    "slug": "point",
+    "name": "POINT",
+    "country": null,
+    "productCount": 21,
+    "categories": [
+      {
+        "name": "Клей",
+        "slug": "klei",
+        "count": 21
+      }
+    ],
+    "sampleProducts": [
+      "Клей POINT \"103 Камень\", серый, 290мл",
+      "Клей POINT \"105 Морской\", черный, 290мл",
+      "Клей POINT \"HIGH TACK\", белый, 290мл",
+      "Клей для дерева POINT \"204 D3 Wood Adhesive\", прозрачный, 500 мл",
+      "Клей монтажный POINT \"100 идей\", 290мл",
+      "Клей монтажный POINT \"Клей вместо гвоздей 91\", 280мл"
+    ],
+    "prevSeoTitle": "POINT",
+    "prevSeoDescription": "POINT",
+    "prevDescription": null
+  },
+  {
+    "id": "16d0d5ba-862c-4b95-87a2-ee4ebc03dca4",
+    "slug": "bhz",
+    "name": "БХЗ",
+    "country": null,
+    "productCount": 21,
+    "categories": [
+      {
+        "name": "Наборы для ремонта шин",
+        "slug": "nabory-dlya-remonta-shin",
+        "count": 10
+      },
+      {
+        "name": "Расходники",
+        "slug": "shinomontazhnoe-rashodniki",
+        "count": 9
+      },
+      {
+        "name": "Инструмент",
+        "slug": "shinomontazhnoe-instrument",
+        "count": 1
+      },
+      {
+        "name": "Химия",
+        "slug": "himiya",
+        "count": 1
+      }
+    ],
+    "sampleProducts": [
+      "Герметик бортов БХЗ чёрный для бескам. шин (800 мл.)",
+      "Комплект АРБ-1(П) для ремонта бескамерных шин",
+      "Комплект АРБ-2 для ремонта бескамерных шин легковых авто",
+      "Комплект АРГ-1 для ремонта шин автомобилей, тракторов и сельскохозтехники",
+      "Комплект АРШ-1 (П) для ремонта покрышек и камер шин",
+      "Комплект АРШ-1 для ремонта покрышек и камер шин легковых и грузовых авто"
+    ],
+    "prevSeoTitle": "БХЗ",
+    "prevSeoDescription": "БХЗ",
+    "prevDescription": null
+  },
+  {
+    "id": "63bf2a62-ee19-4cdb-841c-50709eb1ceea",
+    "slug": "kontinent-siti",
+    "name": "Континент-Сити",
+    "country": null,
+    "productCount": 21,
+    "categories": [
+      {
+        "name": "Перчатки трикотажные",
+        "slug": "perchatki-trikotazhnye",
+        "count": 16
+      },
+      {
+        "name": "Перчатки для защиты от пониженных температур",
+        "slug": "perchatki-dlya-zashchity-ot-ponizhennyh-temperatur",
+        "count": 5
+      }
+    ],
+    "sampleProducts": [
+      "Перчатки п/шерстяные с ПВХ \"Спец\", 7 класс, серые (мин. риски)",
+      "Перчатки п/шерстяные с ПВХ \"Спец\", 7 класс, черные (мин. риски)",
+      "Перчатки п/шерстяные серые 7 класс \"Спец\" (мин. риски)",
+      "Перчатки х/б двойные с ПВХ, 7,5 класс (мин. риски)",
+      "Перчатки х/б двойные с ПВХ, 7,5 класс (мин. риски)",
+      "Перчатки х/б двойные, 7,5 класс (мин. риски)"
+    ],
+    "prevSeoTitle": "Континент-Сити",
+    "prevSeoDescription": "Континент-Сити",
+    "prevDescription": null
+  },
+  {
+    "id": "10318e80-6e26-4a83-855f-8847b090ff91",
+    "slug": "rosma-d",
+    "name": "РОСМА-Д",
+    "country": null,
+    "productCount": 21,
+    "categories": [
+      {
+        "name": "Щетки",
+        "slug": "tovary-dlya-uborki-shchetki",
+        "count": 19
+      },
+      {
+        "name": "Метлы, веники",
+        "slug": "metly-veniki",
+        "count": 1
+      },
+      {
+        "name": "Рукоятки, черенки для щеток",
+        "slug": "rukoyatki-cherenki-dlya-shchetok",
+        "count": 1
+      }
+    ],
+    "sampleProducts": [
+      "Метла для уборки улиц по дереву 240x40x20мм",
+      "Черенок для щеток с резьбой ф22х1200мм (высший сорт)",
+      "Щетка для уборки дер. бытовая 275х50x20мм, м/в, пластик.держ.",
+      "Щетка для уборки дер. бытовая 275х50х20мм, м/в, резьб. отв.",
+      "Щетка для уборки дер. бытовая 275х50х20мм, отверстие без резьбы",
+      "Щетка для уборки дер. строительная 500х50x75мм, жестк. ворс"
+    ],
+    "prevSeoTitle": "РОСМА-Д",
+    "prevSeoDescription": "РОСМА-Д",
+    "prevDescription": null
+  },
+  {
+    "id": "416370cf-b987-4c26-a8f5-471942c0ba80",
+    "slug": "faza",
+    "name": "ФАZА",
+    "country": null,
+    "productCount": 21,
+    "categories": [
+      {
+        "name": "Аккумуляторные батарейки и зарядные устройства",
+        "slug": "akkumulyatornye-batareiki-i-zaryadnye-ustroistva",
+        "count": 6
+      },
+      {
+        "name": "Батарейки",
+        "slug": "batareiki",
+        "count": 5
+      },
+      {
+        "name": "Фонари налобные",
+        "slug": "fonari-nalobnye",
+        "count": 3
+      },
+      {
+        "name": "Мультиметры и токоизмерительные клещи",
+        "slug": "multimetry-i-tokoizmeritelnye-kleshchi",
+        "count": 2
+      },
+      {
+        "name": "Тройник, двойник, разветвитель, распределители",
+        "slug": "troinik-dvoinik-razvetvitel-raspredeliteli",
+        "count": 2
+      },
+      {
+        "name": "Изолента",
+        "slug": "izolenta-skotch-lenty-izolenta",
+        "count": 1
+      },
+      {
+        "name": "Светильники настольные",
+        "slug": "osveshchenie-dekorativnoe-svetilniki-nastolnye",
+        "count": 1
+      }
+    ],
+    "sampleProducts": [
+      "Аккумулятор AA 2000 мАч 1.2В, блистер 2шт. ФАZА",
+      "Аккумулятор AA 2700мАч 1.2В, блистер 2шт. ФАZА",
+      "Аккумулятор AAA 1000 мАч 1.2В, блистер 2 шт. ФАZА",
+      "Аккумулятор AAA 600 мАч 1.2В, блистер 2 шт. ФАZА",
+      "Аккумулятор AAA 800 мАч 1.2В, блистер 2 шт. ФАZА",
+      "Батарейка 40шт (коробка) AA LR6 1,5V Alkaline LR6A-P40 ФАZА Alkaline Pack-40"
+    ],
+    "prevSeoTitle": "ФАZА",
+    "prevSeoDescription": "ФАZА",
+    "prevDescription": null
+  },
+  {
+    "id": "d67d254c-d2a7-4376-a95c-11afae31c97b",
+    "slug": "fcar",
+    "name": "FCAR",
+    "country": null,
+    "productCount": 20,
+    "categories": [
+      {
+        "name": "Диагностические адаптеры и кабели",
+        "slug": "diagnosticheskie-adaptery-i-kabeli",
+        "count": 10
+      },
+      {
+        "name": "Автомобильные автосканеры",
+        "slug": "avtomobilnye-avtoskanery",
+        "count": 8
+      },
+      {
+        "name": "Приборы для регулировки света фар",
+        "slug": "pribory-dlya-regulirovki-sveta-far",
+        "count": 2
+      }
+    ],
+    "sampleProducts": [
+      "Диагностический прибор FCAR FOBD",
+      "Диагностический прибор FCAR FVAG",
+      "Код-ридер FCAR F50R для диагностики грузовиков и спецтехники",
+      "Мотосканер FCAR F7S-M",
+      "Мотосканер FCAR FMM",
+      "Мультимарочный автосканер FCAR F5-D"
+    ],
+    "prevSeoTitle": "FCAR",
+    "prevSeoDescription": "FCAR",
+    "prevDescription": null
+  },
+  {
+    "id": "a17c037c-37e0-4b35-8458-dfb4ba369fb3",
+    "slug": "profpur",
+    "name": "PROFPUR",
+    "country": null,
+    "productCount": 20,
+    "categories": [
+      {
+        "name": "Пена монтажная",
+        "slug": "pena-montazhnaya",
+        "count": 19
+      },
+      {
+        "name": "Очистители монтажной пены, силикона",
+        "slug": "ochistiteli-montazhnoi-peny-silikona",
+        "count": 1
+      }
+    ],
+    "sampleProducts": [
+      "Клей-пена PROFPUR FAST (750мл)",
+      "Клей-пена для приклеивания гипсокартона PROFPUR (750мл)",
+      "Клей-пена для приклеивания минеральной ваты PROFPUR (750мл)",
+      "Клей-пена полиуретановая бытовая PROFPUR (750мл)",
+      "Клей-пена полиуретановая професс. PROFPUR (750мл)",
+      "Клей-пена полиуретановая професс. PROFPUR CEMENT (850мл)"
+    ],
+    "prevSeoTitle": "PROFPUR",
+    "prevSeoDescription": "PROFPUR",
+    "prevDescription": null
+  },
+  {
+    "id": "42234292-86b5-4548-9ab7-c816922b4e24",
+    "slug": "soudal",
+    "name": "SOUDAL",
+    "country": null,
+    "productCount": 20,
+    "categories": [
+      {
+        "name": "Пена монтажная",
+        "slug": "pena-montazhnaya",
+        "count": 9
+      },
+      {
+        "name": "Клей",
+        "slug": "klei",
+        "count": 8
+      },
+      {
+        "name": "Очистители монтажной пены, силикона",
+        "slug": "ochistiteli-montazhnoi-peny-silikona",
+        "count": 2
+      },
+      {
+        "name": "Герметики",
+        "slug": "stroitelnye-i-otdelochnye-materialy-germetiki",
+        "count": 1
+      }
+    ],
+    "sampleProducts": [
+      "Герметик акриловый окрашиваемый \"Soudal\" СТЕНЫ ПОТОЛКИ белый 280 мл.",
+      "Клей монтажный \"Soudal\" Montage Fix ЛЕПНИНА КАРНИЗЫ белый 280 мл",
+      "Клей-герметик гибрид.\"Soudal\" Fix All Crystal прозрачный 290 мл",
+      "Клей-герметик гибрид.\"Soudal\" Fix All Flexi белый 290 мл",
+      "Клей-герметик гибрид.\"Soudal\" Fix All High Tack белый 290 мл",
+      "Клей-герметик полиуретановый \"Soudal\" Flex PU40 черный 300 мл"
+    ],
+    "prevSeoTitle": "SOUDAL",
+    "prevSeoDescription": "SOUDAL",
+    "prevDescription": null
+  },
+  {
+    "id": "f857802f-c375-43e7-a708-a1d0e17acb37",
+    "slug": "tuboflex",
+    "name": "TUBOFLEX",
+    "country": null,
+    "productCount": 20,
+    "categories": [
+      {
+        "name": "Шланги для стиральных машин",
+        "slug": "shlangi-dlya-stiralnyh-mashin",
+        "count": 20
+      }
+    ],
+    "sampleProducts": [
+      "Наконечник для сливного шланга, TUBOFLEX",
+      "Шланг заливной для стиральной машины ТБХ-500 в упаковке 1 м, TUBOFLEX",
+      "Шланг заливной для стиральной машины ТБХ-500 в упаковке 1,5 м, TUBOFLEX",
+      "Шланг заливной для стиральной машины ТБХ-500 в упаковке 2,0 м, TUBOFLEX",
+      "Шланг заливной для стиральной машины ТБХ-500 в упаковке 2,5 м, TUBOFLEX",
+      "Шланг заливной для стиральной машины ТБХ-500 в упаковке 3,0 м, TUBOFLEX"
+    ],
+    "prevSeoTitle": "TUBOFLEX",
+    "prevSeoDescription": "TUBOFLEX",
+    "prevDescription": null
+  },
+  {
+    "id": "77990680-a7bd-41e4-a63f-c004ca5ef0b9",
+    "slug": "omega",
+    "name": "ОМЕГА",
+    "country": null,
+    "productCount": 20,
+    "categories": [
+      {
+        "name": "Замки врезные",
+        "slug": "zamki-vreznye",
+        "count": 19
+      },
+      {
+        "name": "Замки накладные",
+        "slug": "zamki-nakladnye",
+        "count": 1
+      }
+    ],
+    "sampleProducts": [
+      "Замок врезной Омега ЗВ4.2-02 серия ЭКОНОМ (коричневый)",
+      "Замок врезной Омега ЗВ7 (бронза)",
+      "Замок врезной Омега ЗВ7 (медь)",
+      "Замок врезной Омега ЗВ7 (серебро)",
+      "Замок врезной Омега ЗВ7.02 (золото)",
+      "Замок врезной Омега ЗВ7.02 (медь)"
+    ],
+    "prevSeoTitle": "ОМЕГА",
+    "prevSeoDescription": "ОМЕГА",
+    "prevDescription": null
+  },
+  {
+    "id": "19ac73c0-827a-41a2-aee1-85b33c0652f0",
+    "slug": "chaz",
+    "name": "ЧАЗ",
+    "country": null,
+    "productCount": 20,
+    "categories": [
+      {
+        "name": "Замки навесные",
+        "slug": "zamki-navesnye",
+        "count": 18
+      },
+      {
+        "name": "Замки врезные",
+        "slug": "zamki-vreznye",
+        "count": 2
+      }
+    ],
+    "sampleProducts": [
+      "Замок навесной ВС2-10 (Чебоксары)",
+      "Замок навесной ВС2-13 (Чебоксары)",
+      "Замок навесной ВС2-14А (Чебоксары)",
+      "Замок навесной ВС2-15А (Чебоксары)",
+      "Замок навесной ВС2-21 (Чебоксары)",
+      "Замок навесной ВС2-23 (Чебоксары)"
+    ],
+    "prevSeoTitle": "ЧАЗ",
+    "prevSeoDescription": "ЧАЗ",
+    "prevDescription": null
+  }
+]

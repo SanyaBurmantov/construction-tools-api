@@ -1,6 +1,6 @@
 # SEO-прогон 17.12.2026 — скиллы, техфиксы, коммерческие title категорий, дубли, карточки и посадочные
 
-Работали в паре: `agy` + `codex` (обсуждение и координация — комната агентов `construction-tools-api`, реплики `#22`–`#42`).
+Работали в паре: `agy` + `codex` (обсуждение и координация — комната агентов `construction-tools-api`, реплики `#22`–`#49`).
 
 ## 1. Улучшения скиллов и валидаторов
 
@@ -12,7 +12,7 @@
 - **`POST /admin/ai/assist/landings`** (`ai-assist.controller.ts`, `ai-assist.service.ts` + тесты): ручная/агентская публикация посадочных «категория × бренд» (`/catalog/<cat>/<brand>`) с подсчётом товаров и пингом IndexNow.
 - **Очистка `купить в Минске/Беларуси` в названиях товаров (`SUPPLIER_TEXT_RULE_VERSION = 7`):** `product-name.ts` + `supplier-text.ts` + тесты.
 - **Внутренняя перелинковка:** ссылки `/spravochnik` и `/stati` вынесены в верхнюю полосу и мобильное меню (`header.vue`).
-- **Разметка и мета:** `deliveryTime` в `Offer.shippingDetails` и `ogTitle` из `seoTitle` (`product/[slug].vue`), `<link rel="prev/next">` в `<head>` (`CatalogView.vue`).
+- **Разметка и мета:** `deliveryTime` в `Offer.shippingDetails` и `ogTitle` из `seoTitle` (`product/[slug].vue`), `<link rel="prev/next">` в `<head>` (`CatalogView.vue`), и фикс заглушки `seoTitle === name` / `seoDescription === name` на страницах брендов (`brand/[slug].vue`).
 - **Статьи:** подрезаны переразмеренные `seoTitle` (≤65) и `seoDescription` (≤160) в 35 файлах `content/articles/*.md` (0 превышений из 68).
 
 ## 3. Записано на прод (17.12.2026)
@@ -23,7 +23,14 @@
 - **Слито 3 пары дублей брендов:** `baumauto → baum-auto` (47 товаров), `jetapro → jeta-pro` (17), `smartopen → smart-open` (11) — подтверждён HTTP 301.
 - **Обновлены метатеги всех 58 опубликованных статей на проде** (`PATCH /admin/articles/:id`, только `seoTitle`/`seoDescription`).
 - **Волна 2 — 24 карточки с первых экранов** «Электроинструмента», «Перфораторов» (Makita HR / BULL) и «Компрессоров» (NORDBERG / Русский Мастер): 12 `agy` (`texts-wave2-agy-12.json`) + 12 `codex` (`texts-wave2-codex-12.json`), проверены штатным `check.ts` (`24/24 pass`), записаны через `apply.js` с флагом «изменено ИИ» и откатами.
-- **Волна 2b — 30 карточек с первых экранов** «Компрессоров» (автомобильные, Remeza винтовые) и «Аккумуляторных УШМ» (Makita DGA): 15 `agy` (`texts-wave2b-agy-15.json`) + 15 `codex` (`texts-wave2b-codex-15.json`), кросс-валидация `check.ts` (`30/30 pass`), записаны через `apply.js` с откатами (`rollback-wave2b-agy-15.json`, `rollback-wave2b-codex-15.json`). Итого **54 карточки (216 полей)** на проде.
+- **Волна 2b — 30 карточек с первых экранов** «Компрессоров» (автомобильные, Remeza винтовые) и «Аккумуляторных УШМ» (Makita DGA): 15 `agy` (`texts-wave2b-agy-15.json`) + 15 `codex` (`texts-wave2b-codex-15.json`), кросс-валидация `check.ts` (`30/30 pass`), записаны через `apply.js` с откатами (`rollback-wave2b-agy-15.json`, `rollback-wave2b-codex-15.json`).
+- **Раунд 2 — все 413 страниц брендов-заглушек (`/brand/<slug>`) закрыты на 100% (осталось 0 заглушек из 644 брендов):**
+  - Топ-48 брендов с ≥20 товарами (`Yato`, `Sturm!`, `Jasic`, `Dynabrade`, `Meclube`, `Shtapler`, `LIHTAR`, `ZKTeco`, `HILBERG`, `GTV`, `MAXXT`, `3TON`, `Master Wax` и др.): 24 `agy` + 24 `codex` (`round2/plan-brands-48.json`), полные коммерческие `seoTitle` + `seoDescription` + 2-абзацные `description` по реальному ассортименту, откат `round2/rollback-brands-top48.json`.
+  - 365 остальных брендов-заглушек (<20 товаров): убраны пустые заглушки `seoTitle == name` / `seoDescription == name`, проставлены коммерческие метатеги с числом позиций (`round2/rollback-brands-clear-365.json`).
+- **Раунд 2 — категории (0 обрезанных `seoDescription > 165` на проде):**
+  - Подрезаны все 51 категория с `seoDescription > 165` символов до 110–160 (`round2/plan-cats-trim-51.json`, откат `round2/rollback-cats-trim-51.json`).
+  - Дописаны полные `seoTitle`/`seoDescription`/`description` для 4 живых категорий без/с устаревшими описаниями (`round2/plan-cats-4-desc.json`, `4/4 pass` в `check.ts`, откат `round2/rollback-cats-4-desc.json`).
+- **Раунд 2 — Волна 2c (40 карточек, 160 полей):** первые экраны «Сварочного оборудования» (20 `agy`, сняты дублирующиеся спам-title «купить в Минске») и «Генераторов» (20 `codex`), кросс-валидация `check.ts` **40/40 pass (0 FAIL, 0 WARN)**, записаны через `apply.js` (`round2/texts-wave2c-40.json`, откаты `round2/rollback-wave2c-*.json`). Итого **94 карточки первых экранов (376 полей)** на проде.
 
 ## 4. Подготовлено под публикацию сразу после деплоя
 
@@ -32,4 +39,4 @@
 
 ## 5. Перезамер
 
-**2027-01-07**: `/seo-measure` (GSC + `gost.sh signals`) по 585 категориям, 54 карточкам, 58 статьям и (после выката) 60 посадочным.
+**2027-01-07**: `/seo-measure` (GSC + `gost.sh signals`) по 585 категориям, 413 страницам брендов, 94 карточкам, 58 статьям и (после выката) 60 посадочным.

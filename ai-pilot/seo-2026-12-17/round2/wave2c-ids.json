@@ -1,0 +1,202 @@
+[
+  {
+    "id": "144672f4-2383-461d-b501-2f611f6a7795",
+    "slug": "nordberg-rashodnyi-material-derzhatel-f013-shaib-adapter",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "97dfe818-2583-4ea4-ac76-68d3e3881b80",
+    "slug": "apparat-argonodugovoi-svarki-200a-220v-twt200ac-dc-ae-t",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "fdb66f85-fd7a-4e38-9ff4-534f2cccf5b3",
+    "slug": "apparat-argonodugovoi-svarki-200a-220v-cifrovoi-twt200acdcpd-ae-t",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "35bde479-2473-482f-9aee-c80eb2d84eae",
+    "slug": "apparat-dlya-kontaktnoi-tochechnoi-svarki-spotter-atis-s40-220-v",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "7ec20321-0e40-46d1-b92b-ada6da2bc98c",
+    "slug": "apparat-dlya-kontaktnoi-tochechnoi-svarki-spotter-atis-s50-220-380-v",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "9bb34c23-dbda-4a83-ba65-949ac0a30863",
+    "slug": "apparat-dlya-kontaktnoi-tochechnoi-svarki-spotter-atis-s52l-220-380",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "10283bf5-7b23-4d96-b4eb-18da1d83073a",
+    "slug": "apparat-dlya-kontaktnoi-tochechnoi-svarki-spotter-atis-s54l-220-380-v",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "96f6e5dd-60a8-43f5-83af-df53f3842f04",
+    "slug": "apparat-dlya-kontaktnoi-tochechnoi-svarki-atis-s50l-220-380-v",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "d95cfd76-277e-40f5-a9bf-567c4571456a",
+    "slug": "apparat-dugovoi-svarki-mma-tig-dc-invertornyi-mmax-9",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "c7e65e08-fe14-45a2-a96c-d291ec5af224",
+    "slug": "apparat-dugovoi-svarki-mma-invertornyi-mmax-7",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "18b97273-152d-4632-b09b-909661801103",
+    "slug": "apparat-kontaktnoi-svarki-contact-dot-8000",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "ab7019ec-1775-4e66-87a7-9d4ee9510474",
+    "slug": "apparat-kontaktnoi-svarki-inverter-dot-13000a",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "c51e36bb-060e-4bbf-94bb-7d3bedb1dcd9",
+    "slug": "apparat-kontaktnoi-tochechnoi-svarki-nordberg-ws4-220v",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "b43aadb2-000c-48ee-ac19-e9c5bd8bc556",
+    "slug": "apparat-plazmennoi-rezki-jasic-cut-100-l201",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "6842f7b5-24fb-49d0-bf21-59562198f05f",
+    "slug": "apparat-svarochnyi-mig-mag-mma-invertornyi-hot-mig-1",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "917fe57e-3e46-4be2-a7b5-f306a3669ca1",
+    "slug": "apparat-svarochnyi-invertornyi-mig-mma-220v-nordberg-wmi181",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "f67332b2-877c-4938-a87e-a2271163e45f",
+    "slug": "apparat-svarochnyi-invertornyi-mig-mag-mma-380-v-nordberg-wmi252",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "c1918879-68ef-4013-a67c-81c749476174",
+    "slug": "apparat-svarochnyi-invertornyi-nordberg-wmi201-mig-mma-220v",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "49b38ece-b620-4629-9baa-722d149b21f3",
+    "slug": "apparat-svarochnyi-invertornyi-tig-mma-220-v-nordberg-wt201",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "2837e26a-309c-44a0-8f64-75d7da20f2e1",
+    "slug": "apparat-svarochnyi-spotter-dlya-alyuminiya-nordberg-ws1-220-v",
+    "cat": "svarochnoe-oborudovanie"
+  },
+  {
+    "id": "20f4b30a-8b94-4732-b0cc-fcab3663ce48",
+    "slug": "blok-avtomatiki-eco-pe-ats-ec1712-6",
+    "cat": "generatory"
+  },
+  {
+    "id": "8c23705b-dfd8-4e70-974b-05e08c14f324",
+    "slug": "blok-avtomatiki-eco-pe-ats-ucenennyi-0267894412-ec1712-6-u",
+    "cat": "generatory"
+  },
+  {
+    "id": "70f8c6fe-fa50-4a12-85cf-eeef18e5bc12",
+    "slug": "generator-avtonomnyi-benzinovyi-1670-5000vt-nom-3-roz-220v-50gc-roz-400v-dvig-13l-s-bak-dlya-benzina-25l-benzin-ai-92-vremya-rab-8ch-shum-97db",
+    "cat": "generatory"
+  },
+  {
+    "id": "7e7f3762-aa8b-4a01-905f-d353b93f183c",
+    "slug": "generator-avtonomnyi-benzinovyi-2000vt-nom-2-roz-220v-50gc-dvigatel-7l-s-bak-dlya-benzina-15l-benzin-ai-92-vremya-rab-8ch-shum-95db",
+    "cat": "generatory"
+  },
+  {
+    "id": "1806f4b4-2210-4f24-aa60-b960ee75c477",
+    "slug": "generator-avtonomnyi-benzinovyi-650vt-nom",
+    "cat": "generatory"
+  },
+  {
+    "id": "853cfdc8-a08f-4fd9-a0a8-328c998f3a0e",
+    "slug": "generator-avtonomnyi-benzinovyi-650vt-nom-f-fy950-2",
+    "cat": "generatory"
+  },
+  {
+    "id": "a7a8ee87-e78f-42b5-a0e4-8428cc9615da",
+    "slug": "generator-benzinovyi-s-tranzistornym-zapuskom-15l-2000vt-7l-s",
+    "cat": "generatory"
+  },
+  {
+    "id": "9fa6fdf3-3e22-4558-ad2a-eb23cd2a0e6d",
+    "slug": "generator-benzinovyi-s-tranzistornym-zapuskom-3-5l-650vt-2l-s",
+    "cat": "generatory"
+  },
+  {
+    "id": "e1b8f549-7cf4-4d19-8a89-5ead48e8ba34",
+    "slug": "generator-benzinovyi-s-tranzistornym-zapuskom-3-5l-650vt-2l-s-rf-fy950-1",
+    "cat": "generatory"
+  },
+  {
+    "id": "e834888c-d3b8-4d57-83c1-3a05742b5f76",
+    "slug": "generator-benzinovyi-s-elektrozapuskom-25l-1670-5000vt-13l-s",
+    "cat": "generatory"
+  },
+  {
+    "id": "eb1c73af-cbbc-4744-bc76-9ecab2662e07",
+    "slug": "transportirovochnyi-komplekt-dlya-generatorov-eco-pe-ts2-5-9-kvt-ecx2012-2",
+    "cat": "generatory"
+  },
+  {
+    "id": "dfde2b21-90d6-4423-8385-7471c5e10d88",
+    "slug": "elektrostanciya-generator-benzinovyi-eco-pe-1302rs",
+    "cat": "generatory"
+  },
+  {
+    "id": "6be404f6-219a-45cd-b68d-58674163141b",
+    "slug": "elektrostanciya-generator-benzinovyi-eco-pe-3001rs",
+    "cat": "generatory"
+  },
+  {
+    "id": "820ea247-48ee-4537-a902-24734f626d78",
+    "slug": "elektrostanciya-generator-benzinovyi-eco-pe-4001rs",
+    "cat": "generatory"
+  },
+  {
+    "id": "f77e0e2f-d12b-435f-9061-763377bba59d",
+    "slug": "elektrostanciya-generator-benzinovyi-eco-pe-4001rs-black-edition-ec1565-1",
+    "cat": "generatory"
+  },
+  {
+    "id": "89c1fa7f-f97a-4021-bfdc-6306d286a1a1",
+    "slug": "elektrostanciya-generator-benzinovyi-eco-pe-7001rs",
+    "cat": "generatory"
+  },
+  {
+    "id": "c800edaa-f8fe-4470-bfd8-772f54ab133c",
+    "slug": "elektrostanciya-generator-benzinovyi-eco-pe-7001rs-black-edition-ec1566-2",
+    "cat": "generatory"
+  },
+  {
+    "id": "120d2068-217d-4df2-b5d3-c56c064d00dc",
+    "slug": "elektrostanciya-generator-benzinovyi-eco-pe-9001e3fp",
+    "cat": "generatory"
+  },
+  {
+    "id": "fdaf96bb-9e7a-48bb-96b5-0391c95c5447",
+    "slug": "elektrostanciya-generator-benzinovyi-eco-pe-9001es",
+    "cat": "generatory"
+  },
+  {
+    "id": "ae19bc9e-f47a-4424-a84a-19020e518383",
+    "slug": "elektrostanciya-generator-invertornyi-benzinovyi-eco-pe-10000esi-ec1710-3",
+    "cat": "generatory"
+  }
+]
