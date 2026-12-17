@@ -1250,6 +1250,118 @@ export class AiAssistService {
     };
   }
 
+  async upsertLanding(input: {
+    categoryId?: string;
+    categorySlug?: string;
+    brandId?: string;
+    brandSlug?: string;
+    h1: string;
+    description: string;
+    seoTitle: string;
+    seoDescription: string;
+    isPublished?: boolean;
+    model?: string;
+  }) {
+    const category = input.categoryId
+      ? await this.prisma.category.findUnique({
+          where: { id: input.categoryId },
+          select: { id: true, slug: true, pathKey: true, name: true },
+        })
+      : input.categorySlug
+        ? await this.prisma.category.findUnique({
+            where: { slug: input.categorySlug },
+            select: { id: true, slug: true, pathKey: true, name: true },
+          })
+        : null;
+    if (!category) throw new NotFoundException('Категория не найдена');
+
+    const brand = input.brandId
+      ? await this.prisma.brand.findUnique({
+          where: { id: input.brandId },
+          select: { id: true, slug: true, name: true },
+        })
+      : input.brandSlug
+        ? await this.prisma.brand.findUnique({
+            where: { slug: input.brandSlug },
+            select: { id: true, slug: true, name: true },
+          })
+        : null;
+    if (!brand) throw new NotFoundException('Бренд не найден');
+
+    const h1 = input.h1.trim().replace(/\s+/g, ' ');
+    const description = input.description.trim();
+    const seoTitle = input.seoTitle.trim().replace(/\s+/g, ' ');
+    const seoDescription = input.seoDescription.trim().replace(/\s+/g, ' ');
+    const markup = /[<>`]|\*\*|^\s*#|\]\(/m;
+
+    if (h1.length < 5 || h1.length > 90)
+      throw new BadRequestException('h1: 5–90 символов');
+    if (markup.test(h1)) throw new BadRequestException('h1: разметка');
+    if (description.length < 150 || description.length > 3000)
+      throw new BadRequestException('description: 150–3000 символов');
+    if (markup.test(description))
+      throw new BadRequestException('description: разметка');
+    if (seoTitle.length < 15 || seoTitle.length > 80)
+      throw new BadRequestException('seoTitle: 15–80 символов');
+    if (markup.test(seoTitle) || /gost\.by/i.test(seoTitle))
+      throw new BadRequestException('seoTitle: недопустимый формат');
+    if (seoDescription.length < 60 || seoDescription.length > 230)
+      throw new BadRequestException('seoDescription: 60–230 символов');
+    if (markup.test(seoDescription))
+      throw new BadRequestException('seoDescription: разметка');
+
+    const productCount = await this.prisma.product.count({
+      where: {
+        status: 'PUBLISHED',
+        brandId: brand.id,
+        category: {
+          OR: [
+            { id: category.id },
+            { pathKey: { startsWith: `${category.pathKey}/` } },
+          ],
+        },
+      },
+    });
+
+    const isPublished = input.isPublished !== false;
+    const model = input.model?.trim() || 'manual';
+    const landing = await this.prisma.brandCategoryLanding.upsert({
+      where: {
+        brandId_categoryId: { brandId: brand.id, categoryId: category.id },
+      },
+      create: {
+        brandId: brand.id,
+        categoryId: category.id,
+        h1,
+        description,
+        seoTitle,
+        seoDescription,
+        isPublished,
+        rejected: Prisma.DbNull,
+        productCount,
+        model,
+      },
+      update: {
+        h1,
+        description,
+        seoTitle,
+        seoDescription,
+        isPublished,
+        rejected: Prisma.DbNull,
+        productCount,
+        model,
+      },
+      include: {
+        brand: { select: { id: true, name: true, slug: true } },
+        category: { select: { id: true, name: true, slug: true } },
+      },
+    });
+    if (isPublished) {
+      await this.indexNow.enqueue([landingPath(category.slug, brand.slug)]);
+    }
+    return landing;
+  }
+
   async setLandingPublished(id: string, isPublished: boolean) {
     const landing = await this.prisma.brandCategoryLanding.findUnique({
       where: { id },

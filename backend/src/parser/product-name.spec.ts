@@ -247,4 +247,13 @@ describe('expandAbbreviations', () => {
       'Перфоратор MAKITA HR 2810 в чемодане',
     );
   });
+
+  it('strips supplier sales boilerplate from product names', () => {
+    expect(
+      normalizeProductName('Торцевые головки купить в Минске, JTC 1/2" 27 мм'),
+    ).toBe('Торцевые головки, JTC 1/2" 27 мм');
+    expect(
+      normalizeProductName('Перфоратор Bosch GBH 2-26 купить в Беларуси'),
+    ).toBe('Перфоратор Bosch GBH 2-26');
+  });
 });

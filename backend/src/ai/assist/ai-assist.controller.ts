@@ -144,6 +144,42 @@ export class AiAssistController {
     );
   }
 
+  @Post('landings')
+  upsertLanding(
+    @Body()
+    body: {
+      categoryId?: unknown;
+      categorySlug?: unknown;
+      brandId?: unknown;
+      brandSlug?: unknown;
+      h1?: unknown;
+      description?: unknown;
+      seoTitle?: unknown;
+      seoDescription?: unknown;
+      isPublished?: unknown;
+      model?: unknown;
+    },
+  ) {
+    return this.assist.upsertLanding({
+      categoryId:
+        typeof body?.categoryId === 'string' ? body.categoryId : undefined,
+      categorySlug:
+        typeof body?.categorySlug === 'string' ? body.categorySlug : undefined,
+      brandId: typeof body?.brandId === 'string' ? body.brandId : undefined,
+      brandSlug:
+        typeof body?.brandSlug === 'string' ? body.brandSlug : undefined,
+      h1: typeof body?.h1 === 'string' ? body.h1 : '',
+      description:
+        typeof body?.description === 'string' ? body.description : '',
+      seoTitle: typeof body?.seoTitle === 'string' ? body.seoTitle : '',
+      seoDescription:
+        typeof body?.seoDescription === 'string' ? body.seoDescription : '',
+      isPublished:
+        typeof body?.isPublished === 'boolean' ? body.isPublished : true,
+      model: typeof body?.model === 'string' ? body.model : undefined,
+    });
+  }
+
   @Patch('landings/:id')
   setLanding(@Param('id') id: string, @Body() body: { isPublished?: unknown }) {
     if (typeof body?.isPublished !== 'boolean') {

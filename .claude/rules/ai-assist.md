@@ -50,7 +50,9 @@ paths:
      только совет — значок на странице.
   7. **landings** — `BrandCategoryLanding` для (бренд, категория) с ≥6
      товарами: h1, текст, SEO, проверки `validateAnswer`; прошедшие
-     публикуются сами. Адрес — **`/catalog/<категория>/<бренд-slug>`**
+     публикуются сами (ручная/агентская публикация — `POST /admin/ai/assist/landings`,
+     принимает `categorySlug`/`categoryId` + `brandSlug`/`brandId` и тексты,
+     обновляет `productCount` и пингует IndexNow). Адрес — **`/catalog/<категория>/<бренд-slug>`**
      (`pages/catalog/[category]/[brand].vue` → `CatalogView` с `landing`:
      бренд из пути всегда выбран, в query не пишется, снять его = уйти в
      категорию; свой h1/title/description/текст, хлебная крошка бренда и

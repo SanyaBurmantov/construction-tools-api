@@ -56,7 +56,13 @@ Don't write the б/у СТО pages (`podemniki-dlya-sto-b-u`,
   организаций.» when space is short).
 - **`seoTitle`** — only when it says more than the template «<Название>
   купить в Беларуси — цены | Gost.by» (a standard, a size range, the main
-  brands); 15–70 characters, without «купить» and «| Gost.by».
+  brands); 15–70 characters, without «| Gost.by» (the template adds the brand
+  suffix automatically). **Important:** `CatalogView.vue` drops the template's
+  «купить в Беларуси — цены» whenever `seoTitle` is filled, so a custom
+  `seoTitle` **must keep commercial intent** («купить в Беларуси», «купить»,
+  «цены») — e.g. «Аккумуляторные лобзики купить в Беларуси: MAKITA, WORTEX» —
+  otherwise the category turns informational and loses commercial queries. Don't
+  narrow geo to «в Минске» (the shop delivers across Belarus).
 - **`name`** — not in this run; a rename («Головки торцовые» → «Торцевые
   головки») is its own decision (`PATCH`, the URL stays).
 
@@ -69,7 +75,14 @@ Fix every FAIL (the stop list: «позволяет», «лучше», «над�
 «являет», «данный», «широкий ассортимент», «в нашем каталоге»…; numbers
 written «25,32» read as a fraction; mixed alphabets are refused). Read every
 WARN: a number or Latin word not among the category's names is removed
-unless it is correct general knowledge of the kind.
+unless it is correct general knowledge of the kind; a `seoTitle` warning
+means commercial intent («купить в Беларуси» / «цены») is missing and will
+not be added by the template.
+
+**Working with Codex (`delegate.mjs`):** never use ad-hoc Python validators
+without the stop list and first-paragraph check — always validate Codex's
+output with this `check.ts`, keep the 500–1500 / 150–260 intro rules, and
+deduplicate slugs across waves before handing out batches.
 
 ## 3. Publish
 

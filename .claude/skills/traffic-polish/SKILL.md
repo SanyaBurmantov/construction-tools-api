@@ -128,25 +128,35 @@ The run adds only this:
 Output: `$W/texts.json` — `[{id, descriptionShort, descriptionFull, seoTitle,
 seoDescription}]`, all four fields per card. Up to ~30 cards Claude writes
 itself; more — one writer subagent in parts of 20 (`/claude-edit-products`:
-one writer, not a swarm); another AI (`delegate.mjs`) only on the owner's
-word, with `WRITING.md` and `cards.json` as its whole brief.
+one writer, not a swarm); another AI (`delegate.mjs`, e.g. Codex) on the
+owner's word, with `WRITING.md`, `cards.json` and the exact JSON format as its
+brief. **Always validate Codex batches with the same `check.ts`** (never a
+stripped validator without uniqueness or the stock-phrase list) and **deduplicate
+slugs across batches before assigning** — parent and child category listings
+overlap (`GET /products?categorySlug=X` includes descendants, which caused 37
+cards to be written twice on 16.12).
 
 ## 3. Category pages
 
 Written through `PATCH /admin/categories/:id` (`name`, `description`,
 `seoTitle`, `seoDescription`; the PATCH locks what it changes):
 
-- **`description`** — plain text in paragraphs: the first is the intro under
-  the heading (clamped at ~180 characters, so the answer goes there), the
-  whole goes under the grid on page 1. No HTML, no links. Name what is inside
-  (kinds, sizes, standards, brands), who buys it, what to check when choosing;
-  500–900 characters in 2–4 paragraphs.
+- **`description`** — plain text in paragraphs: the first (150–260 characters)
+  is the intro under the heading (clamped at ~180 characters, so the direct
+  answer goes there), the whole goes under the grid on page 1. No HTML, no
+  links. Name what is inside (kinds, sizes, standards, brands), who buys it,
+  what to check when choosing; 500–1500 characters in 2–4 paragraphs.
 - **`seoDescription`** — 120–160 characters ending «Доставка по Беларуси,
-  оплата по безналу для организаций.» A value equal to the name counts as
+  оплата по безналу для организаций.» (or «Оплата по безналу для организаций.»
+  when space is needed for key params). A value equal to the name counts as
   empty (`utils/category-seo.ts`).
 - **`seoTitle`** — the template «<Название> купить в Беларуси — цены | Gost.by»
   already beats a bare name; write one only when it says more (a standard, a
-  size range, the main brands).
+  size range, the main brands). Because `CatalogView.vue` drops the template's
+  «купить в Беларуси — цены» whenever `seoTitle` is filled, **keep commercial
+  intent inside a custom `seoTitle`** (e.g. «<Раздел> купить в Беларуси: <бренды
+  или размеры>», 15–70 characters, without «| Gost.by» or «в Минске»). Validate
+  category texts with `.claude/skills/google-top-categories/scripts/check.ts`.
 - **`name`** — the searched wording wins («Головки торцовые» → «Торцевые
   головки»); the URL does not move. Check `parser/categories/taxonomy-merges.ts`
   first: a department that exists twice wants a merge, not two texts.

@@ -42,12 +42,21 @@ function build(overrides: Record<string, unknown> = {}, answer?: unknown) {
     product: {
       findMany: jest.fn(() => Promise.resolve([])),
       findUnique: jest.fn(() => Promise.resolve(null)),
+      count: jest.fn(() => Promise.resolve(12)),
       update: jest.fn(() => Promise.resolve({})),
       updateMany: jest.fn(() => Promise.resolve({ count: 1 })),
     },
     category: {
       findUnique: jest.fn(() => Promise.resolve({ id: 'fallback' })),
       findMany: jest.fn(() => Promise.resolve([])),
+    },
+    brand: {
+      findUnique: jest.fn(() => Promise.resolve(null)),
+    },
+    brandCategoryLanding: {
+      upsert: jest.fn(({ create }: { create: Record<string, unknown> }) =>
+        Promise.resolve({ id: 'l1', ...create }),
+      ),
     },
     specification: { updateMany: jest.fn(() => Promise.resolve({ count: 2 })) },
     $queryRaw: jest.fn(() => Promise.resolve([])),
@@ -315,5 +324,70 @@ describe('placing an unplaced product by hand', () => {
       where: { id: 'p1' },
       data: { categoryId: 'c-any', aiLockedFields: ['categoryId'] },
     });
+  });
+});
+
+describe('AiAssistService.upsertLanding', () => {
+  it('upserts a category × brand landing and pings IndexNow when published', async () => {
+    const { service, prisma } = build();
+    prisma.category.findUnique.mockResolvedValue({
+      id: 'c1',
+      slug: 'perforatory',
+      pathKey: 'elektroinstrument/perforatory',
+      name: 'Перфораторы',
+    });
+    prisma.brand.findUnique.mockResolvedValue({
+      id: 'b1',
+      slug: 'makita',
+      name: 'MAKITA',
+    });
+    prisma.product.count.mockResolvedValue(18);
+    const description =
+      'Перфораторы Makita для бурения бетона, кирпича и камня с патронами SDS-plus и SDS-max.\n\n' +
+      'В каталоге собраны сетевые и аккумуляторные модели 18 В LXT и 40 В XGT для монтажных бригад и строительных организаций.';
+
+    const landing = await service.upsertLanding({
+      categorySlug: 'perforatory',
+      brandSlug: 'makita',
+      h1: 'Перфораторы Makita',
+      description,
+      seoTitle: 'Перфораторы Makita купить в Беларуси — цены',
+      seoDescription:
+        'Перфораторы Makita SDS-plus и SDS-max: сетевые и аккумуляторные модели. Доставка по Беларуси, оплата по безналу для организаций.',
+    });
+
+    expect(landing).toMatchObject({
+      brandId: 'b1',
+      categoryId: 'c1',
+      productCount: 18,
+      isPublished: true,
+      model: 'manual',
+    });
+    expect(prisma.brandCategoryLanding.upsert).toHaveBeenCalledTimes(1);
+  });
+
+  it('rejects markup or Gost.by inside seoTitle', async () => {
+    const { service, prisma } = build();
+    prisma.category.findUnique.mockResolvedValue({
+      id: 'c1',
+      slug: 'perforatory',
+      pathKey: 'perforatory',
+      name: 'Перфораторы',
+    });
+    prisma.brand.findUnique.mockResolvedValue({
+      id: 'b1',
+      slug: 'makita',
+      name: 'MAKITA',
+    });
+    await expect(
+      service.upsertLanding({
+        categorySlug: 'perforatory',
+        brandSlug: 'makita',
+        h1: 'Перфораторы Makita',
+        description: 'А'.repeat(200),
+        seoTitle: 'Перфораторы Makita | Gost.by',
+        seoDescription: 'Б'.repeat(120),
+      }),
+    ).rejects.toThrow('seoTitle');
   });
 });

@@ -1,0 +1,362 @@
+[
+  {
+    "brandId": "db931ef8-9722-4c59-b7fb-0890eb2b2ac2",
+    "brandName": "Forsage",
+    "brandSlug": "forsage",
+    "categoryId": "7bea3a99-8079-4715-970d-edded5f57788",
+    "categoryName": "Клипсы, пистоны",
+    "categorySlug": "zapchasti-krepezh-klipsy-pistony",
+    "count": 2338
+  },
+  {
+    "brandId": "76ce0be6-35b8-41ae-aeb7-54cf9903c48b",
+    "brandName": "Верстакофф",
+    "brandSlug": "verstakoff",
+    "categoryId": "6f566a3c-e585-40f1-b142-0f1d97e564ea",
+    "categoryName": "Верстаки слесарные",
+    "categorySlug": "verstaki-slesarnye",
+    "count": 1501
+  },
+  {
+    "brandId": "b89d48af-624e-4357-b0c3-f28bb9427802",
+    "brandName": "King Tony",
+    "brandSlug": "king-tony",
+    "categoryId": "e901d72b-3869-4b8c-a7cb-7643a46e30b0",
+    "categoryName": "Торцевые головки",
+    "categorySlug": "torcevye-golovki",
+    "count": 1080
+  },
+  {
+    "brandId": "b4b47dbe-9166-4e81-ad06-0be5b551664e",
+    "brandName": "JTC",
+    "brandSlug": "jtc",
+    "categoryId": "e901d72b-3869-4b8c-a7cb-7643a46e30b0",
+    "categoryName": "Торцевые головки",
+    "categorySlug": "torcevye-golovki",
+    "count": 756
+  },
+  {
+    "brandId": "b89d48af-624e-4357-b0c3-f28bb9427802",
+    "brandName": "King Tony",
+    "brandSlug": "king-tony",
+    "categoryId": "4d071359-afcd-42ae-a753-bd31149a1e2c",
+    "categoryName": "Торцевые насадки и вставки (биты)",
+    "categorySlug": "torcevye-nasadki-i-vstavki-bity",
+    "count": 561
+  },
+  {
+    "brandId": "b4b47dbe-9166-4e81-ad06-0be5b551664e",
+    "brandName": "JTC",
+    "brandSlug": "jtc",
+    "categoryId": "64f679f5-3f00-4359-ba85-b89589697053",
+    "categoryName": "Ремкомплекты для пневмогайковертов",
+    "categorySlug": "remkomplekty-dlya-pnevmogaikovertov",
+    "count": 534
+  },
+  {
+    "brandId": "44e8e236-63a5-463a-9bad-3cc5761a2da6",
+    "brandName": "Thorvik",
+    "brandSlug": "thorvik",
+    "categoryId": "e901d72b-3869-4b8c-a7cb-7643a46e30b0",
+    "categoryName": "Торцевые головки",
+    "categorySlug": "torcevye-golovki",
+    "count": 534
+  },
+  {
+    "brandId": "7b14efe0-d895-47d4-a0bf-4e011fe29b60",
+    "brandName": "TOPTUL",
+    "brandSlug": "toptul",
+    "categoryId": "e901d72b-3869-4b8c-a7cb-7643a46e30b0",
+    "categoryName": "Торцевые головки",
+    "categorySlug": "torcevye-golovki",
+    "count": 507
+  },
+  {
+    "brandId": "3e83c2db-2bb3-407d-92a9-2566cfc1bd94",
+    "brandName": "JONNESWAY",
+    "brandSlug": "jonnesway",
+    "categoryId": "e901d72b-3869-4b8c-a7cb-7643a46e30b0",
+    "categoryName": "Торцевые головки",
+    "categorySlug": "torcevye-golovki",
+    "count": 446
+  },
+  {
+    "brandId": "b4b47dbe-9166-4e81-ad06-0be5b551664e",
+    "brandName": "JTC",
+    "brandSlug": "jtc",
+    "categoryId": "4d071359-afcd-42ae-a753-bd31149a1e2c",
+    "categoryName": "Торцевые насадки и вставки (биты)",
+    "categorySlug": "torcevye-nasadki-i-vstavki-bity",
+    "count": 380
+  },
+  {
+    "brandId": "82752d5c-2d4b-480a-8b38-ad4e71a4aa4b",
+    "brandName": "NORDBERG",
+    "brandSlug": "nordberg",
+    "categoryId": "f5729340-1b7c-4d15-af73-493f5c7a8205",
+    "categoryName": "Аксессуары для шиномонтажных станков",
+    "categorySlug": "aksessuary-dlya-shinomontazhnyh-stankov",
+    "count": 324
+  },
+  {
+    "brandId": "db931ef8-9722-4c59-b7fb-0890eb2b2ac2",
+    "brandName": "Forsage",
+    "brandSlug": "forsage",
+    "categoryId": "16caaa54-363b-4dc6-82b6-ffad73047dcf",
+    "categoryName": "Комбинированные ключи",
+    "categorySlug": "kombinirovannye-klyuchi",
+    "count": 243
+  },
+  {
+    "brandId": "b4b47dbe-9166-4e81-ad06-0be5b551664e",
+    "brandName": "JTC",
+    "brandSlug": "jtc",
+    "categoryId": "0d6a4fd2-0fbe-495d-ae88-a15905d6023a",
+    "categoryName": "Инструмент для работы с ГРМ",
+    "categorySlug": "instrument-dlya-raboty-s-grm",
+    "count": 235
+  },
+  {
+    "brandId": "7e1a765f-3759-4abb-a212-a128e26fcf4e",
+    "brandName": "Milwaukee",
+    "brandSlug": "milwaukee",
+    "categoryId": "b36184ad-5e9f-4c91-8e1f-eccd700af3c7",
+    "categoryName": "Принадлежности для электроинструмента",
+    "categorySlug": "prinadlezhnosti-dlya-elektroinstrumenta",
+    "count": 233
+  },
+  {
+    "brandId": "7b14efe0-d895-47d4-a0bf-4e011fe29b60",
+    "brandName": "TOPTUL",
+    "brandSlug": "toptul",
+    "categoryId": "16caaa54-363b-4dc6-82b6-ffad73047dcf",
+    "categoryName": "Комбинированные ключи",
+    "categorySlug": "kombinirovannye-klyuchi",
+    "count": 227
+  },
+  {
+    "brandId": "9de74683-18de-421a-a52d-86c33e4a9e52",
+    "brandName": "RockFORCE",
+    "brandSlug": "rockforce",
+    "categoryId": "16caaa54-363b-4dc6-82b6-ffad73047dcf",
+    "categoryName": "Комбинированные ключи",
+    "categorySlug": "kombinirovannye-klyuchi",
+    "count": 219
+  },
+  {
+    "brandId": "b89d48af-624e-4357-b0c3-f28bb9427802",
+    "brandName": "King Tony",
+    "brandSlug": "king-tony",
+    "categoryId": "99a73afa-e535-4b9e-9db4-6de23d1f5299",
+    "categoryName": "Аксессуары для инструментов",
+    "categorySlug": "aksessuary-dlya-instrumentov",
+    "count": 213
+  },
+  {
+    "brandId": "7e1a765f-3759-4abb-a212-a128e26fcf4e",
+    "brandName": "Milwaukee",
+    "brandSlug": "milwaukee",
+    "categoryId": "07703977-8357-4659-94b5-e3cdb8af21fa",
+    "categoryName": "Сверла по бетону для перфораторов SDS-plus",
+    "categorySlug": "sverla-po-betonu-dlya-perforatorov-sds-plus",
+    "count": 213
+  },
+  {
+    "brandId": "b89d48af-624e-4357-b0c3-f28bb9427802",
+    "brandName": "King Tony",
+    "brandSlug": "king-tony",
+    "categoryId": "16caaa54-363b-4dc6-82b6-ffad73047dcf",
+    "categoryName": "Комбинированные ключи",
+    "categorySlug": "kombinirovannye-klyuchi",
+    "count": 212
+  },
+  {
+    "brandId": "7e1a765f-3759-4abb-a212-a128e26fcf4e",
+    "brandName": "Milwaukee",
+    "brandSlug": "milwaukee",
+    "categoryId": "77311a8e-c045-4895-99c4-5d3d8188c520",
+    "categoryName": "Сверление",
+    "categorySlug": "sverlenie",
+    "count": 212
+  },
+  {
+    "brandId": "db931ef8-9722-4c59-b7fb-0890eb2b2ac2",
+    "brandName": "Forsage",
+    "brandSlug": "forsage",
+    "categoryId": "a5aae851-27a3-41c2-83de-0cbd040cd577",
+    "categoryName": "Головки биты 1/2\"",
+    "categorySlug": "bity-golovki-bity-1-2",
+    "count": 207
+  },
+  {
+    "brandId": "9de74683-18de-421a-a52d-86c33e4a9e52",
+    "brandName": "RockFORCE",
+    "brandSlug": "rockforce",
+    "categoryId": "a5aae851-27a3-41c2-83de-0cbd040cd577",
+    "categoryName": "Головки биты 1/2\"",
+    "categorySlug": "bity-golovki-bity-1-2",
+    "count": 206
+  },
+  {
+    "brandId": "44e8e236-63a5-463a-9bad-3cc5761a2da6",
+    "brandName": "Thorvik",
+    "brandSlug": "thorvik",
+    "categoryId": "83d20c63-b175-412f-960e-1f955e59cbc1",
+    "categoryName": "Сверла спиральные по металлу",
+    "categorySlug": "sverla-spiralnye-po-metallu",
+    "count": 184
+  },
+  {
+    "brandId": "3e83c2db-2bb3-407d-92a9-2566cfc1bd94",
+    "brandName": "JONNESWAY",
+    "brandSlug": "jonnesway",
+    "categoryId": "9a018ccb-cda0-471d-bcbb-d993a394e4a9",
+    "categoryName": "Отвёртки",
+    "categorySlug": "otvertki",
+    "count": 174
+  },
+  {
+    "brandId": "44e8e236-63a5-463a-9bad-3cc5761a2da6",
+    "brandName": "Thorvik",
+    "brandSlug": "thorvik",
+    "categoryId": "3413b488-c6fe-470a-9ca4-5346fa95acda",
+    "categoryName": "Накидные ключи",
+    "categorySlug": "nakidnye-klyuchi",
+    "count": 167
+  },
+  {
+    "brandId": "7e1a765f-3759-4abb-a212-a128e26fcf4e",
+    "brandName": "Milwaukee",
+    "brandSlug": "milwaukee",
+    "categoryId": "41c18c76-90db-4e35-b311-92a793ba34b2",
+    "categoryName": "Сверла по металлу",
+    "categorySlug": "sverla-po-metallu",
+    "count": 166
+  },
+  {
+    "brandId": "db931ef8-9722-4c59-b7fb-0890eb2b2ac2",
+    "brandName": "Forsage",
+    "brandSlug": "forsage",
+    "categoryId": "74a2a9c3-b304-4931-993e-767b478a07e3",
+    "categoryName": "Абразив",
+    "categorySlug": "metalloobrabotka-abraziv",
+    "count": 165
+  },
+  {
+    "brandId": "9de74683-18de-421a-a52d-86c33e4a9e52",
+    "brandName": "RockFORCE",
+    "brandSlug": "rockforce",
+    "categoryId": "74a2a9c3-b304-4931-993e-767b478a07e3",
+    "categoryName": "Абразив",
+    "categorySlug": "metalloobrabotka-abraziv",
+    "count": 163
+  },
+  {
+    "brandId": "5bb222c0-9f70-4369-b07b-9db95f6a6fdf",
+    "brandName": "STARFIX",
+    "brandSlug": "starfix",
+    "categoryId": "c02b36f5-8037-49df-bb28-cbedf4502fe9",
+    "categoryName": "Болт шестигранный 5.8 короб",
+    "categorySlug": "bolt-shestigrannyi-5-8-korob",
+    "count": 150
+  },
+  {
+    "brandId": "82752d5c-2d4b-480a-8b38-ad4e71a4aa4b",
+    "brandName": "NORDBERG",
+    "brandSlug": "nordberg",
+    "categoryId": "4b93092b-a2ed-46dc-bfc3-fde0badc2d72",
+    "categoryName": "Аксессуары для гидравлического оборудования",
+    "categorySlug": "aksessuary-dlya-gidravlicheskogo-oborudovaniya",
+    "count": 148
+  },
+  {
+    "brandId": "5bb222c0-9f70-4369-b07b-9db95f6a6fdf",
+    "brandName": "STARFIX",
+    "brandSlug": "starfix",
+    "categoryId": "4c24e3ad-dc9f-4e98-8e4f-344e134cac82",
+    "categoryName": "Болт шестигранный 5.8 весовой",
+    "categorySlug": "bolt-shestigrannyi-5-8-vesovoi",
+    "count": 144
+  },
+  {
+    "brandId": "7b14efe0-d895-47d4-a0bf-4e011fe29b60",
+    "brandName": "TOPTUL",
+    "brandSlug": "toptul",
+    "categoryId": "8c71cb6c-5b44-48d2-9945-6108f2e9e2cc",
+    "categoryName": "Биты, насадки прочие",
+    "categorySlug": "bity-nasadki-prochie",
+    "count": 142
+  },
+  {
+    "brandId": "7b14efe0-d895-47d4-a0bf-4e011fe29b60",
+    "brandName": "TOPTUL",
+    "brandSlug": "toptul",
+    "categoryId": "3413b488-c6fe-470a-9ca4-5346fa95acda",
+    "categoryName": "Накидные ключи",
+    "categorySlug": "nakidnye-klyuchi",
+    "count": 136
+  },
+  {
+    "brandId": "9de74683-18de-421a-a52d-86c33e4a9e52",
+    "brandName": "RockFORCE",
+    "brandSlug": "rockforce",
+    "categoryId": "41c18c76-90db-4e35-b311-92a793ba34b2",
+    "categoryName": "Сверла по металлу",
+    "categorySlug": "sverla-po-metallu",
+    "count": 133
+  },
+  {
+    "brandId": "44e8e236-63a5-463a-9bad-3cc5761a2da6",
+    "brandName": "Thorvik",
+    "brandSlug": "thorvik",
+    "categoryId": "1f21038b-926b-408e-9e21-b38e676121fa",
+    "categoryName": "Резьбонарезной инструмент",
+    "categorySlug": "rezbonareznoi-instrument",
+    "count": 129
+  },
+  {
+    "brandId": "5bb222c0-9f70-4369-b07b-9db95f6a6fdf",
+    "brandName": "STARFIX",
+    "brandSlug": "starfix",
+    "categoryId": "428521e2-c4d8-4d6e-a07a-a2c8c40cffab",
+    "categoryName": "Болт шестигранный 5.8 картонная упаковка",
+    "categorySlug": "bolt-shestigrannyi-5-8-kartonnaya-upakovka",
+    "count": 127
+  },
+  {
+    "brandId": "ab775be7-aaa1-45bb-a10d-0814dc2f154d",
+    "brandName": "Wortex",
+    "brandSlug": "wortex",
+    "categoryId": "1fafc1c5-f5e5-4668-ae6d-d740672ab226",
+    "categoryName": "Аккумуляторный инструмент на 1 батарее WORTEX \"XLT ALL IN ONE\"",
+    "categorySlug": "akkumulyatornyi-instrument-na-1-bataree-wortex-xlt-all-in-one",
+    "count": 127
+  },
+  {
+    "brandId": "3e83c2db-2bb3-407d-92a9-2566cfc1bd94",
+    "brandName": "JONNESWAY",
+    "brandSlug": "jonnesway",
+    "categoryId": "4d071359-afcd-42ae-a753-bd31149a1e2c",
+    "categoryName": "Торцевые насадки и вставки (биты)",
+    "categorySlug": "torcevye-nasadki-i-vstavki-bity",
+    "count": 124
+  },
+  {
+    "brandId": "82752d5c-2d4b-480a-8b38-ad4e71a4aa4b",
+    "brandName": "NORDBERG",
+    "brandSlug": "nordberg",
+    "categoryId": "b155ad00-ad3b-480f-b6c4-9d1db6d17616",
+    "categoryName": "Фитинги",
+    "categorySlug": "pnevmoosnastka-fitingi",
+    "count": 117
+  },
+  {
+    "brandId": "9e2226ba-6237-423a-b7c9-edff9d768bdb",
+    "brandName": "Bosch",
+    "brandSlug": "bosch",
+    "categoryId": "07703977-8357-4659-94b5-e3cdb8af21fa",
+    "categoryName": "Сверла по бетону для перфораторов SDS-plus",
+    "categorySlug": "sverla-po-betonu-dlya-perforatorov-sds-plus",
+    "count": 114
+  }
+]

@@ -254,7 +254,7 @@ useSeoMeta({
     return title ? productPageTitle(title) : 'Товар | Gost.by'
   },
   description: () => metaDescription.value,
-  ogTitle: () => searchName.value || 'Товар | Gost.by',
+  ogTitle: () => product.value?.seoTitle?.trim() || searchName.value || 'Товар | Gost.by',
   ogDescription: () => metaDescription.value,
   ogUrl: () => canonicalUrl.value,
   ogImage: () => ogImage.value,
@@ -324,6 +324,11 @@ useHead(() => {
         '@type': 'OfferShippingDetails',
         shippingRate: { '@type': 'MonetaryAmount', value: courierCost.value, currency: 'BYN' },
         shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'BY' },
+        deliveryTime: {
+          '@type': 'ShippingDeliveryTime',
+          handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 1, unitCode: 'DAY' },
+          transitTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: 3, unitCode: 'DAY' },
+        },
       },
     }
   }

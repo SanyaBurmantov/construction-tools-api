@@ -39,7 +39,11 @@ for (const t of texts) {
   else if (s !== undefined && !TAIL.test(s)) add('seoDescription', 'без «…оплата по безналу для организаций.»');
   const title = fields.seoTitle;
   if (title !== undefined && (title.length < 15 || title.length > 70)) add('seoTitle', `длина ${title.length} (15–70)`);
-  if (title !== undefined && /купить|gost\.by/i.test(title)) add('seoTitle', '«купить» и «| Gost.by» добавляет шаблон');
+  if (title !== undefined && /gost\.by/i.test(title)) add('seoTitle', '«| Gost.by» добавляет шаблон');
+  if (title !== undefined && /в\s+минске/i.test(title)) add('seoTitle', 'не сужать гео до Минска (магазин работает по всей Беларуси)');
+  if (title !== undefined && !/купить|цен[аы]|беларус|опт|безнал/i.test(title)) {
+    warn.seoTitle = 'нет коммерческого маркера (шаблон «купить в Беларуси — цены» НЕ подставляется при заданном seoTitle)';
+  }
   for (const [f, v] of Object.entries(fields)) {
     const stock = v.match(STOCK); if (stock) add(f, `штамп «${stock[0]}»`);
     if (MARKUP.test(v)) add(f, 'разметка или ссылка');
@@ -50,3 +54,4 @@ for (const t of texts) {
   if (Object.keys(warn).length) console.log('WARN', c.slug, JSON.stringify(warn));
 }
 console.log(`${pass}/${texts.length} pass`);
+if (pass < texts.length) process.exitCode = 1;

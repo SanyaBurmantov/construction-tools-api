@@ -734,9 +734,27 @@ useSeoMeta({
 })
 
 // The BreadcrumbList JSON-LD comes from <UiBreadcrumbs>.
-useHead(() => ({
-  link: [{ rel: 'canonical', href: canonicalUrl.value }]
-}))
+useHead(() => {
+  const links: Array<{ rel: string, href: string }> = [
+    { rel: 'canonical', href: canonicalUrl.value },
+  ]
+  if (crawlablePages.value) {
+    const pages = products.value?.pagination.pages ?? 0
+    if (page.value > 1) {
+      links.push({
+        rel: 'prev',
+        href: page.value === 2 ? listingUrl.value : `${listingUrl.value}?page=${page.value - 1}`,
+      })
+    }
+    if (pages > 0 && page.value < pages) {
+      links.push({
+        rel: 'next',
+        href: `${listingUrl.value}?page=${page.value + 1}`,
+      })
+    }
+  }
+  return { link: links }
+})
 
 /**
  * A category text, split for the layout: its first paragraph is the intro
