@@ -2,9 +2,13 @@ import { BRANDS_CACHE_TTL_MS, BrandsService } from './brands.service';
 import type { PrismaService } from '../prisma/prisma.service';
 
 function setup(findMany: jest.Mock) {
-  return new BrandsService({
-    brand: { findMany },
-  } as unknown as PrismaService);
+  return new BrandsService(
+    {
+      brand: { findMany },
+    } as unknown as PrismaService,
+    {} as never,
+    {} as never,
+  );
 }
 
 describe('BrandsService.findAll', () => {
@@ -47,10 +51,14 @@ describe('BrandsService.findAll', () => {
 
 describe('BrandsService.getCategories — merged brands', () => {
   function service(alias: unknown) {
-    return new BrandsService({
-      brand: { findFirst: jest.fn().mockResolvedValue(null) },
-      brandAlias: { findUnique: jest.fn().mockResolvedValue(alias) },
-    } as unknown as PrismaService);
+    return new BrandsService(
+      {
+        brand: { findFirst: jest.fn().mockResolvedValue(null) },
+        brandAlias: { findUnique: jest.fn().mockResolvedValue(alias) },
+      } as unknown as PrismaService,
+      {} as never,
+      {} as never,
+    );
   }
 
   async function answer(alias: unknown) {
@@ -80,34 +88,38 @@ describe('BrandsService.showcase', () => {
       .mockResolvedValue([
         { brandId: 'b1', categoryId: 'keys', _count: { _all: 5 } },
       ]);
-    const service = new BrandsService({
-      category: {
-        findMany: jest.fn().mockResolvedValue([
-          {
-            id: 'hand',
-            parentId: null,
-            name: 'Ручной инструмент',
-            slug: 'hand',
-            isVisible: true,
-          },
-          {
-            id: 'keys',
-            parentId: 'hand',
-            name: 'Ключи',
-            slug: 'keys',
-            isVisible: true,
-          },
-        ]),
-      },
-      product: { groupBy },
-      brand: {
-        findMany: jest
-          .fn()
-          .mockResolvedValue([
-            { id: 'b1', name: 'Forsage', slug: 'forsage', logo: ' ' },
+    const service = new BrandsService(
+      {
+        category: {
+          findMany: jest.fn().mockResolvedValue([
+            {
+              id: 'hand',
+              parentId: null,
+              name: 'Ручной инструмент',
+              slug: 'hand',
+              isVisible: true,
+            },
+            {
+              id: 'keys',
+              parentId: 'hand',
+              name: 'Ключи',
+              slug: 'keys',
+              isVisible: true,
+            },
           ]),
-      },
-    } as unknown as PrismaService);
+        },
+        product: { groupBy },
+        brand: {
+          findMany: jest
+            .fn()
+            .mockResolvedValue([
+              { id: 'b1', name: 'Forsage', slug: 'forsage', logo: ' ' },
+            ]),
+        },
+      } as unknown as PrismaService,
+      {} as never,
+      {} as never,
+    );
 
     const tiles = await service.showcase(0);
     await service.showcase(1);

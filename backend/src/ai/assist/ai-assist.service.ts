@@ -1,3 +1,4 @@
+import { LandingLinksService } from '../../seo/landing-links.service';
 import {
   BadRequestException,
   ConflictException,
@@ -125,6 +126,7 @@ export class AiAssistService {
     private readonly ai: AiService,
     private readonly offers: OffersService,
     private readonly indexNow: IndexNowService,
+    private readonly landingLinks: LandingLinksService,
   ) {}
 
   /* ---- Settings and the day's usage --------------------------------------- */
@@ -1177,6 +1179,7 @@ export class AiAssistService {
           model: answer.model,
         },
       });
+      this.landingLinks.invalidate();
       if (isPublished) announce.push(landingPath(info.slug, info.brandSlug));
     }
     await this.indexNow.enqueue(announce);
@@ -1193,6 +1196,12 @@ export class AiAssistService {
     brand: { slug?: string; id?: string },
   ) {
     if (!brand.slug && !brand.id) return null;
+    const live = (await this.landingLinks.all()).some(
+      (row) =>
+        row.categorySlug === categorySlug &&
+        (brand.slug ? row.brandSlug === brand.slug : row.brandId === brand.id),
+    );
+    if (!live) return null;
     return this.prisma.brandCategoryLanding.findFirst({
       where: {
         isPublished: true,
@@ -1210,21 +1219,8 @@ export class AiAssistService {
   }
 
   /** Public: every published landing — the sitemap lists them. */
-  async publicLandings() {
-    const rows = await this.prisma.brandCategoryLanding.findMany({
-      where: { isPublished: true, category: { isVisible: true } },
-      select: {
-        updatedAt: true,
-        brand: { select: { slug: true } },
-        category: { select: { slug: true } },
-      },
-      orderBy: { createdAt: 'asc' },
-    });
-    return rows.map((row) => ({
-      categorySlug: row.category.slug,
-      brandSlug: row.brand.slug,
-      updatedAt: row.updatedAt,
-    }));
+  publicLandings(category?: string, brand?: string) {
+    return this.landingLinks.list(category, brand);
   }
 
   async listLandings(page = 1, published?: boolean) {
@@ -1356,6 +1352,7 @@ export class AiAssistService {
         category: { select: { id: true, name: true, slug: true } },
       },
     });
+    this.landingLinks.invalidate();
     if (isPublished) {
       await this.indexNow.enqueue([landingPath(category.slug, brand.slug)]);
     }
@@ -1375,6 +1372,7 @@ export class AiAssistService {
       where: { id },
       data: { isPublished },
     });
+    this.landingLinks.invalidate();
     await this.indexNow.enqueue([
       landingPath(landing.category.slug, landing.brand.slug),
     ]);
@@ -1384,6 +1382,7 @@ export class AiAssistService {
   /** Deleted — the job writes it again (a fresh text) on one of its next runs. */
   async deleteLanding(id: string) {
     await this.prisma.brandCategoryLanding.deleteMany({ where: { id } });
+    this.landingLinks.invalidate();
     return { ok: true };
   }
 

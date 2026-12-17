@@ -1,7 +1,7 @@
 // node --experimental-strip-types --test server/utils/*.test.ts (npm test)
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { categoryUrls, latestLastmod, productChunkCount, productUrls, renderSitemapIndex, renderUrlset, staticUrls, type SitemapSnapshot } from './sitemap.ts'
+import { categoryUrls, latestLastmod, productChunkCount, productUrls, renderSitemapIndex, renderUrlset, resolveOptional, staticUrls, type SitemapSnapshot } from './sitemap.ts'
 
 const PHOTO = 'https://storage-1339.s3hoster.by/gost-by-media/v/7d/7d31936cca4ce9b13180ec2a4a72bd73d4f03576/640.webp'
 
@@ -98,4 +98,23 @@ test('the index reports the newest date of the file', () => {
     { slug: 'c', lastmod: '2026-12-16T00:00:00.000Z' },
   ]))
   assert.equal(latestLastmod(urls), '2026-12-16T00:00:00.000Z')
+})
+
+test('category sitemap appends published brand landings with their lastmod', () => {
+  const urls = categoryUrls('https://gost.by', {
+    ...snapshot,
+    categories: [{ slug: 'perforatory' }],
+    landings: [{ path: 'perforatory/makita', lastmod: '2026-12-17T19:00:00.000Z' }],
+  })
+  assert.deepEqual(urls, [
+    { loc: 'https://gost.by/catalog/perforatory', lastmod: undefined },
+    { loc: 'https://gost.by/catalog/perforatory/makita', lastmod: '2026-12-17T19:00:00.000Z' },
+  ])
+})
+
+test('resolveOptional preserves previous cached entries on refresh failure', () => {
+  const prev = [{ path: 'perforatory/makita', lastmod: '2026-12-17T19:00:00.000Z' }]
+  assert.deepEqual(resolveOptional(undefined, prev, []), prev)
+  assert.deepEqual(resolveOptional([], prev, []), [])
+  assert.deepEqual(resolveOptional(undefined, undefined, []), [])
 })

@@ -1,3 +1,4 @@
+import { LandingLinksModule } from '../seo/landing-links.module';
 import { Module } from '@nestjs/common';
 import { ListingRankService } from './listing-rank.service';
 import { FacetsWarmupService } from './facets-warmup.service';
@@ -11,6 +12,7 @@ import {
 import { RecommendationsService } from './relations/recommendations.service';
 import { SimilarRefreshService } from './relations/similar-refresh.service';
 @Module({
+  imports: [LandingLinksModule],
   providers: [
     ProductService,
     ListingRankService,

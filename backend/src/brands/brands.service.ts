@@ -1,3 +1,5 @@
+import { CategoriesService } from '../categories/categories.service';
+import { LandingLinksService } from '../seo/landing-links.service';
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service';
 import { rankBrandShowcase } from './brand-showcase';
@@ -29,7 +31,11 @@ export interface BrandShowcaseTile {
 
 @Injectable()
 export class BrandsService {
-  constructor(private prisma: PrismaService) {}
+  constructor(
+    private prisma: PrismaService,
+    private readonly landingLinks: LandingLinksService,
+    private readonly categories: CategoriesService,
+  ) {}
 
   private cache: { promise: Promise<PublicBrands>; expiresAt: number } | null =
     null;
@@ -185,31 +191,20 @@ export class BrandsService {
       _count: { _all: true },
     });
 
-    const categories = counts.length
-      ? await this.prisma.category.findMany({
-          // A hidden category (the parsers' «Неразобранные товары
-          // поставщиков», or a branch an admin switched off) is not a link a
-          // brand page may offer — the same rule as the tree and the facets.
-          where: {
-            id: { in: counts.map((item) => item.categoryId) },
-            isVisible: true,
-          },
-          select: { id: true, name: true, slug: true },
-        })
-      : [];
+    const live = (await this.landingLinks.all()).filter(
+      (row) => row.brandId === brand.id,
+    );
+    const listable = await this.categories.listableByIds([
+      ...counts.map((row) => row.categoryId),
+      ...live.map((row) => row.categoryId),
+    ]);
+    const categories = [...listable.values()];
     const countByCategory = new Map(
-      counts.map((item) => [item.categoryId, item._count._all]),
+      counts.map((row) => [row.categoryId, row._count._all]),
     );
-    // A published «категория + бренд» landing: the brand page links to its
-    // pretty URL (`/catalog/<category>/<brand>`) instead of the filtered view.
-    const landings = new Set(
-      (
-        await this.prisma.brandCategoryLanding.findMany({
-          where: { brandId: brand.id, isPublished: true },
-          select: { categoryId: true },
-        })
-      ).map((row) => row.categoryId),
-    );
+    for (const row of live)
+      countByCategory.set(row.categoryId, row.productCount);
+    const landings = new Set(live.map((row) => row.categoryId));
 
     return {
       brand: {
@@ -220,7 +215,9 @@ export class BrandsService {
       },
       categories: categories
         .map((category) => ({
-          ...category,
+          id: category.id,
+          name: category.name,
+          slug: category.slug,
           count: countByCategory.get(category.id) ?? 0,
           landing: landings.has(category.id),
         }))

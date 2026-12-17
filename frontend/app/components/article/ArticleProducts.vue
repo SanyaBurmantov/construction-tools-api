@@ -40,7 +40,8 @@ const moreLink = computed(() =>
   <section v-if="items.length" class="article-products">
     <header class="head">
       <h2 class="title">{{ block.title || 'В наличии' }}</h2>
-      <UiButton variant="link" :to="moreLink">Смотреть все →</UiButton>
+      <!-- Search-only fallback points to `/search` (closed in robots.txt). -->
+      <UiButton variant="link" :to="moreLink" :rel="block.category ? undefined : 'nofollow'">Смотреть все →</UiButton>
     </header>
     <div class="product-grid">
       <ProductCatalogCard v-for="product in items" :key="product.id" :product="product" />
