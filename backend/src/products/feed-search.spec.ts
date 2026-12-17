@@ -1,4 +1,5 @@
-import { ProductService } from './products.service';
+import { FEED_MAX_ITEMS, ProductService } from './products.service';
+import { COMPLETE_CARD_RANK } from './sitemap-entry';
 import { ProductController } from './products.controller';
 import { feedDescription } from './feed-entry';
 import { isCodeLikeTerm, normalizeCode } from './search-fts';
@@ -67,6 +68,7 @@ describe('product feed', () => {
           status: 'PUBLISHED',
           stockStatus: 'in_stock',
           priceValue: { gt: 0 },
+          listingRank: { gte: COMPLETE_CARD_RANK },
         },
       }),
     );
@@ -117,6 +119,22 @@ describe('product feed', () => {
       orderBy: { order: 'asc' },
     });
     expect(args.select.images.where.AND).toHaveLength(3);
+  });
+  it('stops once FEED_MAX_ITEMS is reached to stay within the 384 MB container cap', async () => {
+    const { service, prisma } = setup();
+    let batch = 0;
+    prisma.product.findMany.mockImplementation(() => {
+      const start = batch++ * 500;
+      return Promise.resolve(
+        Array.from({ length: 500 }, (_, i) => ({
+          ...row,
+          id: String(start + i),
+        })),
+      );
+    });
+    const items = await service.getFeedEntries();
+    expect(items).toHaveLength(FEED_MAX_ITEMS);
+    expect(prisma.product.findMany).toHaveBeenCalledTimes(FEED_MAX_ITEMS / 500);
   });
   it('cleans and truncates descriptions at a word boundary', () => {
     const value = feedDescription(
