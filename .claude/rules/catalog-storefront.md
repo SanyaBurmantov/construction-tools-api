@@ -185,8 +185,11 @@ home page, /brand, /sales). Product JSON-LD carries `gtin*` from the barcode,
 `priceValidUntil` = last offer sync (`priceCheckedAt`) + 7 days **only while
 that date is after today** — otherwise the field is left out, never
 re-dated (`utils/product-jsonld.ts`; a past date makes Google drop the
-offer, 12.11: tens of thousands of cards of unparsed suppliers), shipping and
-return policy; `description` is cut to ~1000 characters at a sentence.
+offer, 12.11: tens of thousands of cards of unparsed suppliers), shipping
+(no return policy: Merchant listings are closed to BY); `description` is cut
+to ~1000 characters at a sentence. A card with neither a price nor a rating
+gets no Product JSON-LD at all — Google counts one without `offers` as an
+error (SEO audit, 17.12).
 Product pages are `og:type=product` with `product:price:*`. The product
 meta description (`utils/product-meta.ts`, unless we wrote `seoDescription`)
 is the name, then by priority while ≤160 chars: up to two characteristics a

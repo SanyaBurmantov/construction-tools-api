@@ -144,7 +144,11 @@ ISR route rules, the bounded page cache and its warm-up, canonical and legacy UR
   refresh keeps the previous snapshot, and with none they answer 503 instead
   of a sitemap listing only the static URLs. Product URLs carry their main
   photo as `<image:image>` (Google image-sitemap namespace, only in a file that
-  has one) and a `lastmod` that moves with the photo too — see `media.md`. Nitro never caches a 4xx/5xx, so the
+  has one) and a `lastmod` that moves with the photo too — see `media.md`.
+  The index gives every child file the newest `lastmod` inside it, the static
+  and categories files included (17.12: they had none). `/sales` with nothing
+  on sale is `noindex, follow` and left out of `sitemap-static.xml` (the
+  snapshot asks `GET /products?onSale=true&limit=1`; no answer keeps it listed). Nitro never caches a 4xx/5xx, so the
   outage page cannot outlive the outage. On the client the catalogue keeps its
   inline alert instead — the page is already rendered and a blip must not throw
   the visitor out of it.

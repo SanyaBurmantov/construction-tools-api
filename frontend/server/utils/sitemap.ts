@@ -77,6 +77,8 @@ export type SitemapSnapshot = {
   articles: Array<{ path: string, lastmod?: string }>
   /** Brands with at least `BRAND_MIN_PRODUCTS` products: `/brand/<slug>`. */
   brands: string[]
+  /** Whether anything is on sale: an empty `/sales` is `noindex` and left out. */
+  hasSales: boolean
   fetchedAt: number
 }
 
@@ -102,7 +104,7 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
   const apiBase = String(config.apiBaseServer).replace(/\/$/, '')
 
   // No `?depth=`: the full tree is what the sitemap needs.
-  const [products, categories, categoryDates, landings, articles, brands] = await Promise.all([
+  const [products, categories, categoryDates, landings, articles, brands, sales] = await Promise.all([
     $fetch<ProductEntry[]>(`${apiBase}/products/sitemap`, { timeout: FETCH_TIMEOUT_MS }),
     $fetch<CategoryTreeNode[]>(`${apiBase}/categories/tree`, { timeout: FETCH_TIMEOUT_MS }),
     // `lastmod` per category, additive like the landings below: an older API
@@ -126,6 +128,11 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
       `${apiBase}/brands`,
       { timeout: FETCH_TIMEOUT_MS },
     ).catch(() => []),
+    // Additive: unknown counts as «есть акции» — `/sales` stays listed, as before.
+    $fetch<{ pagination?: { total?: number } }>(`${apiBase}/products`, {
+      params: { onSale: true, limit: 1 },
+      timeout: FETCH_TIMEOUT_MS,
+    }).catch(() => undefined),
   ])
 
   if (!Array.isArray(products) || !Array.isArray(categories)) {
@@ -169,6 +176,7 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
       .map(brand => brand.slug ?? '')
       .filter(slug => /^[a-z0-9-]+$/.test(slug))
       .sort(),
+    hasSales: sales?.pagination?.total !== 0,
     fetchedAt: Date.now(),
   }
 }
@@ -222,14 +230,17 @@ export function siteOrigin() {
 }
 
 /**
- * The fixed pages, plus the article sections — a section's list only once it
- * has an article (an empty one is `noindex`).
+ * The fixed pages (`/sales` only while something is on sale), plus the
+ * article sections — a section's list only once it has an article (an empty
+ * one is `noindex`).
  */
 export function staticUrls(origin: string, data?: SitemapSnapshot): SitemapUrl[] {
   const articles = data?.articles ?? []
   const sections = [...new Set(articles.map(article => article.path.slice(0, article.path.lastIndexOf('/'))))]
   return [
-    ...STATIC_PATHS.map(path => ({ loc: `${origin}${path}` })),
+    ...STATIC_PATHS
+      .filter(path => path !== '/sales' || data?.hasSales !== false)
+      .map(path => ({ loc: `${origin}${path}` })),
     ...sections.map(path => ({ loc: `${origin}${path}` })),
     ...articles.map(article => ({ loc: `${origin}${article.path}`, lastmod: article.lastmod })),
     ...(data?.brands ?? []).map(slug => ({ loc: `${origin}/brand/${slug}` })),
