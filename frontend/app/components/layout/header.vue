@@ -64,6 +64,8 @@ const navLinks = [
   { label: 'Каталог', to: '/catalog' },
   { label: 'Акции', to: '/sales' },
   { label: 'Бренды', to: '/brand' },
+  { label: 'Справочник', to: '/spravochnik' },
+  { label: 'Статьи', to: '/stati' },
   { label: 'Организациям', to: '/organizaciyam' },
   { label: 'Доставка', to: '/delivery' },
   { label: 'Контакты', to: '/contacts' },
@@ -336,6 +338,8 @@ onBeforeUnmount(() => {
         <span class="topbar-note">Каталог инструмента от первого импортера в РБ — обновляется ежедневно</span>
         <div class="topbar-links">
           <a :href="company.phoneHref" class="phone">{{ company.phone }}</a>
+          <NuxtLink to="/spravochnik">Справочник</NuxtLink>
+          <NuxtLink to="/stati">Статьи</NuxtLink>
           <NuxtLink to="/delivery">Доставка и оплата</NuxtLink>
           <NuxtLink to="/contacts">Контакты</NuxtLink>
           <!-- The session is an HttpOnly cookie SSR never sees, so this can

@@ -66,6 +66,9 @@ for (const t of texts) {
   if (new Set(paragraphs).size !== paragraphs.length) add('descriptionFull', 'абзац повторяется');
   if (s.trim() && normalize(full).includes(normalize(s))) add('descriptionFull', 'повтор краткого описания');
   if (st && normalize(st) === normalize(c.name)) add('seoTitle', 'копия названия');
+  if (st && /gost\.by/i.test(st)) add('seoTitle', '«| Gost.by» добавляет шаблон');
+  if (st && /в\s+минске/i.test(st)) add('seoTitle', 'не сужать гео до Минска');
+  if (s && sd && normalize(s) === normalize(sd)) add('seoDescription', 'копия краткого описания');
   if (s && (s.length < 80 || s.length > 260)) add('descriptionShort', `длина ${s.length}`);
   if (full && (full.length < 750 || full.length > 2100)) add('descriptionFull', `длина ${full.length}`);   // owner, 2026-12-14
   if (st && st.length > 70) add('seoTitle', `длина ${st.length}`);

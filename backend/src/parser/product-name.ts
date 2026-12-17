@@ -252,7 +252,26 @@ export function pickProductName(
 }
 
 /**
+ * Supplier SEO-title boilerplate leaked into product names — e.g.
+ * «Торцевые головки купить в Минске, JTC …» found in sitemap-top-1 (17.12).
+ */
+const NAME_SALES_BOILERPLATE =
+  /(?:[,–—|-]\s*)?(?<!\p{L})(?:купить|заказать|приобрести)\s+(?:в\s+(?:г\.\s*)?(?:Минске|Мниске|Беларуси)|недорого)(?:\s+(?:с\s+гарантией|с\s+доставкой|недорого))?(?!\p{L})/giu;
+
+export function stripNameSalesBoilerplate(text: string): string {
+  if (!NAME_SALES_BOILERPLATE.test(text)) return text;
+  NAME_SALES_BOILERPLATE.lastIndex = 0;
+  return collapse(
+    text
+      .replace(NAME_SALES_BOILERPLATE, '')
+      .replace(/\s+([,.;:])/g, '$1')
+      .replace(/^[,.;:\s–—-]+|[,;:\s–—-]+$/gu, ''),
+  );
+}
+
+/**
  * The name as we show it:
+ * - supplier sales boilerplate («купить в Минске») is removed;
  * - a label in front of the name moves behind it, with the space the
  *   supplier's markup did not have;
  * - a name that is only a label is rebuilt from the category and the brand —
@@ -267,7 +286,9 @@ export function normalizeProductName(
   raw: string | null | undefined,
   context: ProductNameContext = {},
 ): string {
-  const name = expandAbbreviations(repairHomoglyphs(collapse(raw ?? '')));
+  const name = stripNameSalesBoilerplate(
+    expandAbbreviations(repairHomoglyphs(collapse(raw ?? ''))),
+  );
   if (!name || !name.startsWith('(')) return name;
 
   if (!isLabelOnlyName(name)) {

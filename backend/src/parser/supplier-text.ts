@@ -192,7 +192,7 @@ export function stripVarDump(text: string): string {
  * price-list abbreviations are spelled out, «в чем.» → «в чемодане»,
  * «Аккум.» → «Аккумуляторная» (`expandAbbreviations`, 2026-12-15).
  */
-export const SUPPLIER_TEXT_RULE_VERSION = 6;
+export const SUPPLIER_TEXT_RULE_VERSION = 7;
 
 /**
  * Smallest repeated block that is collapsed, in non-space characters. A

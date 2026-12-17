@@ -2,7 +2,7 @@
 slug: din-933-gost-7798-bolt-shestigrannyi
 section: REFERENCE
 title: Болт с шестигранной головкой DIN 933, ГОСТ 7798, ISO 4017
-seoTitle: Болт DIN 933 (ГОСТ 7798, ISO 4017): размеры, таблица, классы прочности
+seoTitle: "Болт DIN 933 (ГОСТ 7798, ISO 4017): размеры и классы"
 seoDescription: Болт DIN 933 с полной резьбой: таблица размеров под ключ и высоты головки М5–М30, отличия от ISO 4017 и ГОСТ 7798, классы прочности и покрытия. Болты в наличии.
 lead: DIN 933 — самый ходовой болт: шестигранная головка и резьба на всю длину. Разбираем размеры, аналоги по ISO и ГОСТ, классы прочности и то, на что смотреть при закупке.
 categories: bolt-shestigrannyi-din-933-prochnost-5-8, bolt-shestigrannyi-din-933-prochnost-8-8, bolt-shestigrannyi-din-933-a2, bolt-shestigrannyi-gost-7798-70-prochnost-10-9

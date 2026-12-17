@@ -2,7 +2,7 @@
 slug: rashodniki-dlya-shinomontazha-na-sezon
 section: GUIDE
 title: Расходники для шиномонтажа перед сезоном — список закупки в Excel
-seoTitle: Расходники для шиномонтажа — что закупить на сезон, список в Excel
+seoTitle: Расходники для шиномонтажа на сезон — список закупки
 seoDescription: Чек-лист сезонной закупки для шиномонтажа. Как посчитать грузики, вентили, монтажную пасту и ремонтные материалы, учесть остатки и округлить до целых упаковок.
 lead: Соберите заказ по артикулам и фасовкам. Для расчёта понадобятся расход прошлого сезона, остаток на полке и размер упаковки.
 categories: rashodnye-materialy-dlya-shinomontazha, balansirovochnye-gruziki, ventilya-instrument-dlya-remonta, aksessuary-dlya-shinomontazhnyh-stankov
