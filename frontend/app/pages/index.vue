@@ -198,7 +198,7 @@ function submitSearch() {
 }
 
 const description
-  = 'Gost.by: инструмент, оборудование, крепёж и расходные материалы для организаций и ИП. Счёт на оплату на сайте, безналичный расчёт, доставка по Беларуси, самовывоз в Витебске.'
+  = 'Gost.by: инструмент, оборудование, крепёж и расходники для организаций и ИП. Счёт на оплату на сайте, безналичный расчёт, доставка по Беларуси.'
 const homeUrl = absoluteUrl('/')
 
 useSeoMeta({
@@ -218,38 +218,50 @@ useHead({
       type: 'application/ld+json',
       innerHTML: serializeJsonLd({
         '@context': 'https://schema.org',
-        '@type': 'Store',
-        name: 'Gost.by',
-        // The legal entity behind the shop: what a company buyer and a search
-        // engine's business panel both look for.
-        legalName: company.name,
-        taxID: company.unp,
-        url: homeUrl,
-        // Google takes a raster logo only (PNG/WebP, ≥112×112), not SVG.
-        logo: `${homeUrl}icon-512.png`,
-        image: `${homeUrl}og-image.png`,
-        telephone: company.phone,
-        email: company.email,
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: company.storeAddress.replace(/^г\.\s*Витебск,\s*/, ''),
-          addressLocality: 'Витебск',
-          addressCountry: 'BY',
-        },
-        openingHoursSpecification: {
-          '@type': 'OpeningHoursSpecification',
-          dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-          opens: '09:00',
-          closes: '18:00',
-        },
-        areaServed: { '@type': 'Country', name: 'Беларусь' },
-        paymentAccepted: 'Безналичный расчёт по счёту',
-        currenciesAccepted: 'BYN',
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: `${homeUrl}catalog?search={search_term_string}`,
-          'query-input': 'required name=search_term_string',
-        },
+        '@graph': [
+          {
+            '@type': 'WebSite',
+            '@id': `${homeUrl}#website`,
+            name: 'Gost.by',
+            url: homeUrl,
+            inLanguage: 'ru',
+            potentialAction: {
+              '@type': 'SearchAction',
+              target: `${homeUrl}catalog?search={search_term_string}`,
+              'query-input': 'required name=search_term_string',
+            },
+          },
+          {
+            '@type': 'Store',
+            '@id': `${homeUrl}#store`,
+            name: 'Gost.by',
+            // The legal entity behind the shop: what a company buyer and a search
+            // engine's business panel both look for.
+            legalName: company.name,
+            taxID: company.unp,
+            url: homeUrl,
+            // Google takes a raster logo only (PNG/WebP, ≥112×112), not SVG.
+            logo: `${homeUrl}icon-512.png`,
+            image: `${homeUrl}og-image.png`,
+            telephone: company.phone,
+            email: company.email,
+            address: {
+              '@type': 'PostalAddress',
+              streetAddress: company.storeAddress.replace(/^г\.\s*Витебск,\s*/, ''),
+              addressLocality: 'Витебск',
+              addressCountry: 'BY',
+            },
+            openingHoursSpecification: {
+              '@type': 'OpeningHoursSpecification',
+              dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+              opens: '09:00',
+              closes: '18:00',
+            },
+            areaServed: { '@type': 'Country', name: 'Беларусь' },
+            paymentAccepted: 'Безналичный расчёт по счёту',
+            currenciesAccepted: 'BYN',
+          },
+        ],
       }),
     },
   ],

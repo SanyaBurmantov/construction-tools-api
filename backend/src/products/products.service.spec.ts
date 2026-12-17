@@ -91,6 +91,7 @@ function buildService() {
     service: new ProductService(
       prisma as unknown as PrismaService,
       { nearest: jest.fn().mockResolvedValue(null) } as never,
+      {} as never,
     ),
     prisma: prisma as unknown as PrismaService,
     productCount,

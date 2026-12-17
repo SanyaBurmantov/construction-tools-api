@@ -75,7 +75,7 @@ const heroStats = computed(() => [
   { value: sortedBrands.value.length, label: plural(sortedBrands.value.length, ...PLURALS.brand) },
 ])
 
-usePageSeo({ title: 'Бренды', description, path: '/brand' })
+usePageSeo({ title: 'Бренды инструмента и оборудования — каталог', description, path: '/brand' })
 </script>
 
 <template>

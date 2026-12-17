@@ -119,8 +119,37 @@ useSeoMeta({
   robots: () => (totalProducts.value ? undefined : 'noindex, follow'),
 })
 
-// A getter, so the canonical follows the slug when the page is reused.
-useHead(() => ({ link: [{ rel: 'canonical', href: canonical.value }] }))
+// A getter, so the canonical and CollectionPage JSON-LD follow the slug.
+useHead(() => {
+  const items = brandProducts.value
+  const script = totalProducts.value > 0 && items.length
+    ? [{
+        key: 'brand-collection-ld',
+        type: 'application/ld+json',
+        innerHTML: serializeJsonLd({
+          '@context': 'https://schema.org',
+          '@type': 'CollectionPage',
+          name: brand.value?.name || 'Бренд',
+          url: canonical.value,
+          description: description.value,
+          mainEntity: {
+            '@type': 'ItemList',
+            numberOfItems: totalProducts.value,
+            itemListElement: items.map((item, idx) => ({
+              '@type': 'ListItem',
+              position: idx + 1,
+              url: absoluteUrl(`/product/${item.slug}`),
+              name: item.name,
+            })),
+          },
+        }),
+      }]
+    : []
+  return {
+    link: [{ rel: 'canonical', href: canonical.value }],
+    script,
+  }
+})
 </script>
 
 <template>

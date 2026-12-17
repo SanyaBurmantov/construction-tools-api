@@ -130,3 +130,12 @@ export function buildFtsQuery(
     })
     .join(' & ');
 }
+
+/** Артикул/модель: опечатки по имени здесь дают тысячи посторонних товаров. */
+export function isCodeLikeTerm(term: string): boolean {
+  return term.length >= 3 && !/\s/.test(term) && /\d/.test(term);
+}
+
+export function normalizeCode(term: string): string {
+  return term.toLowerCase().replace(/[-\s/.]/g, '');
+}

@@ -5,13 +5,14 @@ const { terms } = useOrderTerms()
 const { formatPrice } = useFormatPrice()
 
 const description =
-  'Оплата и доставка в Gost.by: самовывоз в Витебске бесплатно, курьер, почта; организациям доставка бесплатно от 600 BYN. Оплата по счёту, возможна отсрочка платежа.'
+  'Оплата и доставка в Gost.by: самовывоз в Витебске бесплатно, курьер и почта по Беларуси (от 600 BYN бесплатно). Оплата по счёту, отсрочка.'
 
-usePageSeo({ title: 'Оплата и доставка', description, path: '/delivery' })
+usePageSeo({ title: 'Оплата и доставка инструмента по Беларуси', description, path: '/delivery' })
 </script>
 
 <template>
   <section class="legal-page">
+    <UiBreadcrumbs :items="[{ label: 'Главная', to: '/' }, { label: 'Оплата и доставка' }]" />
     <h1>Оплата и доставка</h1>
 
     <p>

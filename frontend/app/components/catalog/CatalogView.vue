@@ -745,7 +745,8 @@ useSeoMeta({
   )
 })
 
-// The BreadcrumbList JSON-LD comes from <UiBreadcrumbs>.
+// The BreadcrumbList JSON-LD comes from <UiBreadcrumbs>; add CollectionPage + ItemList
+// (+ AggregateOffer when price bounds exist) on indexable unfiltered listings.
 useHead(() => {
   const links: Array<{ rel: string, href: string }> = [
     { rel: 'canonical', href: canonicalUrl.value },
@@ -765,7 +766,49 @@ useHead(() => {
       })
     }
   }
-  return { link: links }
+
+  const isIndexable = !search.value
+    && category.value?.isVisible !== false
+    && category.value?.isListable !== false
+    && !(category.value && category.value.productCount === 0)
+  const items = products.value?.data ?? []
+  const total = products.value?.pagination.total ?? category.value?.productCount ?? items.length
+  const script = isIndexable && crawlablePages.value && items.length
+    ? [{
+        key: 'catalog-collection-ld',
+        type: 'application/ld+json',
+        innerHTML: serializeJsonLd({
+          '@context': 'https://schema.org',
+          '@type': 'CollectionPage',
+          name: landing.value?.h1 || category.value?.name || 'Каталог товаров',
+          url: canonicalUrl.value,
+          description: pageDescription.value,
+          ...(priceRange.value?.min && priceRange.value?.max && total > 0
+            ? {
+                offers: {
+                  '@type': 'AggregateOffer',
+                  priceCurrency: 'BYN',
+                  lowPrice: priceRange.value.min,
+                  highPrice: priceRange.value.max,
+                  offerCount: total,
+                },
+              }
+            : {}),
+          mainEntity: {
+            '@type': 'ItemList',
+            numberOfItems: total,
+            itemListElement: items.map((item, idx) => ({
+              '@type': 'ListItem',
+              position: (page.value - 1) * PAGE_SIZE + idx + 1,
+              url: absoluteUrl(`/product/${item.slug}`),
+              name: item.name,
+            })),
+          },
+        }),
+      }]
+    : []
+
+  return { link: links, script }
 })
 
 /**

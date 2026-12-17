@@ -4,7 +4,7 @@ import { company } from '~/data/company'
 const description =
   'Gost.by — интернет-магазин инструмента, оборудования, крепежа и расходных материалов. Магазин и самовывоз в Витебске, доставка по Беларуси.'
 
-usePageSeo({ title: 'О компании', description, path: '/about' })
+usePageSeo({ title: 'О компании — поставщик инструмента в Беларуси', description, path: '/about' })
 
 const catalogSize = await useCatalogSize()
 </script>
@@ -16,6 +16,7 @@ const catalogSize = await useCatalogSize()
 -->
 <template>
   <section class="legal-page">
+    <UiBreadcrumbs :items="[{ label: 'Главная', to: '/' }, { label: 'О компании' }]" />
     <h1>О компании</h1>
 
     <p>
