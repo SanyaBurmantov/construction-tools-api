@@ -1,6 +1,6 @@
 # SEO-прогон 17.12.2026 — скиллы, техфиксы, коммерческие title категорий, дубли, карточки и посадочные
 
-Работали в паре: `agy` + `codex` (обсуждение и координация — комната агентов `construction-tools-api`, реплики `#22`–`#57`).
+Работали в паре: `agy` + `codex` (обсуждение и координация — комната агентов `construction-tools-api`, реплики `#22`–`#67`).
 
 ## 1. Улучшения скиллов и валидаторов
 
@@ -34,8 +34,10 @@
 - **Раунд 3 — Волна 2d (40 карточек, 160 полей):** первые экраны «Пневмоинструмента» (20 `agy`, сняты битые HTML-сущности `&quot;` в `seoTitle`) + «Отбойных молотков» (8), «УШМ/болгарок» (8) и «Дрелей-шуруповёртов» (4) (`20` `codex`), кросс-валидация `check.ts` **40/40 pass (0 FAIL, 0 WARN)**, записаны через `apply.js` (`round3/texts-wave2d-40.json`, откаты `round3/rollback-wave2d-*.json`).
 - **Раунд 3 — Волны 3 + 3b (60 посадочных «категория × бренд» опубликованы на проде):** после деплоя `POST /admin/ai/assist/landings` залиты все 60 посадочных из `plan-landings-60.json` (`ok: 60, failed: 0`, пинг IndexNow прошёл).
 - **Раунд 4 — Волна 3c (+40 посадочных → 100 живых посадочных на `gost.by`!):** `20` `agy` + `20` `codex` (`round4/plan-landings-wave3c-40.json`), кросс-валидация всех 100 посадочных (0 ошибок, 0 дублей), залиты через `apply-landings.js` (`ok: 40, failed: 0`, `GET /api/storefront/landings` = `100`). Включая `rezbonareznoi-instrument/volkel` (906 товаров), `torcevye-golovki/licota` (526), `latki-dlya-remonta-shin/rossvik` (388), `sverla-spiralnye-po-metallu/garwin-industrial` (268), `gidravlicheskie-gaikoverty/garwin-industrial` (171) и др.
-- **Раунд 4 — Волна 2e (закрыт весь остаток «Соседей страниц входа» из `ToDo.md` §3 — 14 карточек в наличии, 56 полей):** 2 пневмошлифмашинки, 3 очистителя кузова, 2 набора головок и 7 удлинителей «Юпитер» (`round4/texts-wave2e-14.json`, `check.ts` **14/14 pass, 0 FAIL, 0 WARN**, откат `round4/rollback-wave2e-14.json`). Итого **148 карточек (592 поля)** на проде.
+- **Раунд 4 — Волна 2e (закрыт весь остаток «Соседей страниц входа» из `ToDo.md` §3 — 14 карточек в наличии, 56 полей):** 2 пневмошлифмашинки, 3 очистителя кузова, 2 набора головок и 7 удлинителей «Юпитер» (`round4/texts-wave2e-14.json`, `check.ts` **14/14 pass, 0 FAIL, 0 WARN**, откат `round4/rollback-wave2e-14.json`).
+- **Раунд 5 (2× объём) — Волна 3d (+80 посадочных → 180 живых посадочных на `gost.by`!):** `40` `agy` + `40` `codex` (`round5/plan-landings-wave3d-80.json`), кросс-валидация всех 180 посадочных (180 уникальных пар и заголовков, 0 ошибок), залиты через `apply-landings.js` (`ok: 80, failed: 0`, `GET /api/storefront/landings` = `180`).
+- **Раунд 5 (2× объём) — Волна 2f (+80 карточек первых экранов, 320 полей → 228 карточек / 912 полей всего):** 11 высокомаржинальных разделов (`domkraty`, `podemnoe-oborudovanie`, `shinomontazhnoe-oborudovanie`, `shlifovalnye-mashinki-dlya-avtomobilei`, `okrasochnye-apparaty`, `gidravlicheskie-telezhki`, `verstaki-slesarnye`, `metallicheskaya-mebel`, `svarochnye-apparaty`, `kompressory`, `pnevmaticheskie-udarnye-gaikoverty`). Вычищены упоминания конкурента «Дюкон плюс», спам-блоки про кредит/рассрочку и шаблонные title «купить в Минске». 60 `agy` + 20 `codex` (`round5/texts-wave2f-80.json`), кросс-валидация штатным `check.ts` **80/80 pass (0 FAIL, 0 WARN)**, записаны через `apply.js` (`written: 80, failed: 0`) с откатами `round5/rollback-wave2f-*.json`.
 
 ## 4. Перезамер
 
-**2027-01-07**: `/seo-measure` (GSC + `gost.sh signals`) по 585 категориям, 413 страницам брендов, 148 карточкам, 58 статьям и 100 посадочным.
+**2027-01-07**: `/seo-measure` (GSC + `gost.sh signals`) по 585 категориям, 413 страницам брендов, 228 карточкам, 58 статьям и 180 посадочным.
