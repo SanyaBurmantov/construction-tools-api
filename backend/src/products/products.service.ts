@@ -1,3 +1,4 @@
+import { LandingLinksService } from '../seo/landing-links.service';
 import { Injectable, Logger, NotFoundException } from '@nestjs/common';
 import {
   PRODUCT_PAGE_WHERE,
@@ -299,7 +300,10 @@ const DEFAULT_LISTING_ORDER: Prisma.ProductOrderByWithRelationInput[] = [
 export class ProductService {
   private readonly logger = new Logger(ProductService.name);
 
-  constructor(private prisma: PrismaService) {}
+  constructor(
+    private prisma: PrismaService,
+    private readonly landingLinks: LandingLinksService,
+  ) {}
 
   /**
    * Where an article-first address should go (legacy-product-slug.ts): the
@@ -444,6 +448,13 @@ export class ProductService {
        * used to jump from «Каталог» straight to the leaf.
        */
       categoryAncestors,
+      landing: await this.landingLinks.nearest(product.brandId, [
+        product.categoryId,
+        ...categoryAncestors
+          .slice()
+          .reverse()
+          .map((row) => row.id),
+      ]),
       /**
        * Another published product has the same name — «Головка 30мм (6гр.),
        * 1/2''» of Forsage, RockFORCE, FORCEKRAFT and JCB (37 such pairs among

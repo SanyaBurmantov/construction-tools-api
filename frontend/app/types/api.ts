@@ -141,6 +141,17 @@ export interface CatalogLanding {
   brand: { id: string, name: string, slug: string }
 }
 
+/** `GET /storefront/landings`: compact published landing row for internal links and sitemap. */
+export interface StorefrontLandingLink {
+  categorySlug: string
+  brandSlug: string
+  brandId: string
+  brandName: string
+  h1: string
+  productCount: number
+  updatedAt: string
+}
+
 export interface BrandCategoriesResponse {
   /** The SEO fields are null until someone (an AI task, an admin) wrote them. */
   brand: Brand & { description?: string | null, seoTitle?: string | null, seoDescription?: string | null }
@@ -424,6 +435,8 @@ export type ProductDetail = CatalogProduct & {
   seoDescription?: string | null
   /** The category's parents, root first (for the breadcrumbs). */
   categoryAncestors?: Array<{ id: string, name: string, slug: string }>
+  /** Nearest published «категория + бренд» landing for this product, if any. */
+  landing?: { path: string, h1: string } | null
   /** Another published product has the same name: title and H1 add brand and SKU. */
   nameShared?: boolean
   /**
@@ -577,6 +590,10 @@ export type Article = ArticleSummary & {
   seoDescription: string
   body: string
   categories: Array<{ slug: string, name: string, productCount: number }>
+  /** Other published articles in the same categories or section. */
+  related?: ArticleSummary[]
+  /** Published «категория + бренд» landings matching the article's categories. */
+  landings?: Array<{ path: string, h1: string, productCount: number }>
 }
 
 /** `GET /admin/articles/:id`. */

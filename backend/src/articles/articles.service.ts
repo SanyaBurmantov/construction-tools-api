@@ -1,3 +1,4 @@
+import { LandingLinksService } from '../seo/landing-links.service';
 import {
   BadRequestException,
   ConflictException,
@@ -46,6 +47,7 @@ export class ArticlesService {
     private readonly prisma: PrismaService,
     private readonly categories: CategoriesService,
     private readonly indexNow: IndexNowService,
+    private readonly landingLinks: LandingLinksService,
   ) {}
 
   /**
@@ -103,7 +105,38 @@ export class ArticlesService {
         productCount: node.productCount,
       }));
     const { categoryIds: _ids, ...rest } = article;
-    return { ...rest, categories };
+    const related = await this.prisma.article.findMany({
+      where: {
+        isPublished: true,
+        id: { not: article.id },
+        categoryIds: { hasSome: article.categoryIds },
+      },
+      select: LIST_SELECT,
+      orderBy: [{ publishedAt: 'desc' }, { id: 'asc' }],
+      take: 4,
+    });
+    if (related.length < 4)
+      related.push(
+        ...(await this.prisma.article.findMany({
+          where: {
+            isPublished: true,
+            section: article.section,
+            id: { notIn: [article.id, ...related.map((row) => row.id)] },
+          },
+          select: LIST_SELECT,
+          orderBy: [{ publishedAt: 'desc' }, { id: 'asc' }],
+          take: 4 - related.length,
+        })),
+      );
+    const landings = (await this.landingLinks.all())
+      .filter((row) => article.categoryIds.includes(row.categoryId))
+      .slice(0, 6)
+      .map((row) => ({
+        path: this.landingLinks.path(row),
+        h1: row.h1,
+        productCount: row.productCount,
+      }));
+    return { ...rest, categories, related, landings };
   }
 
   /** Slugs and dates for the sitemap. */

@@ -108,6 +108,28 @@ useHead(() => ({
       </ul>
     </section>
 
+    <section v-if="article.landings?.length" class="article-categories">
+      <h2>Популярные бренды по теме</h2>
+      <ul>
+        <li v-for="item in article.landings" :key="item.path">
+          <NuxtLink :to="item.path">{{ item.h1 }}</NuxtLink>
+          <span class="count">{{ item.productCount }}</span>
+        </li>
+      </ul>
+    </section>
+
+    <section v-if="article.related?.length" class="article-related" aria-labelledby="article-related-title">
+      <h2 id="article-related-title">Читайте также</h2>
+      <ul>
+        <li v-for="item in article.related" :key="item.id">
+          <NuxtLink :to="articleUrl(item.section, item.slug)" class="related-item">
+            <span class="related-kind">{{ ARTICLE_SECTIONS[item.section].label }}</span>
+            <span class="related-name">{{ item.title }}</span>
+          </NuxtLink>
+        </li>
+      </ul>
+    </section>
+
     <aside class="article-cta">
       <p>
         <strong>Нужна партия для организации?</strong>
@@ -211,6 +233,56 @@ useHead(() => ({
 .count {
   color: var(--text-subtle);
   font-size: var(--text-xs);
+}
+
+.article-related {
+  margin-top: var(--space-10);
+}
+
+.article-related h2 {
+  margin: 0 0 var(--space-3);
+  color: var(--text-strong);
+  font-size: var(--text-lg);
+}
+
+.article-related ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.related-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  height: 100%;
+  padding: var(--space-4);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--surface-card);
+  color: inherit;
+  text-decoration: none;
+}
+
+.related-item:hover {
+  border-color: var(--border-default);
+  box-shadow: var(--shadow-sm);
+}
+
+.related-kind {
+  color: var(--text-subtle);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+}
+
+.related-name {
+  color: var(--text-link);
+  font-weight: 600;
+  line-height: var(--leading-snug);
 }
 
 .article-cta {

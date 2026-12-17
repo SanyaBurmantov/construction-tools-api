@@ -99,7 +99,16 @@ function toLastmod(value?: string | null) {
   return Number.isNaN(date.getTime()) ? undefined : date.toISOString()
 }
 
-async function fetchSnapshot(): Promise<SitemapSnapshot> {
+/**
+ * Keep the previous snapshot's optional list when a background refresh hits a
+ * transient failure, instead of overwriting a valid cache with `[]` for an hour.
+ */
+export function resolveOptional<T>(fresh: T | undefined, previous: T | undefined, fallback: T): T {
+  if (fresh !== undefined) return fresh
+  return previous !== undefined ? previous : fallback
+}
+
+async function fetchSnapshot(previous?: SitemapSnapshot): Promise<SitemapSnapshot> {
   const config = useRuntimeConfig()
   const apiBase = String(config.apiBaseServer).replace(/\/$/, '')
 
@@ -107,28 +116,24 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
   const [products, categories, categoryDates, landings, articles, brands, sales] = await Promise.all([
     $fetch<ProductEntry[]>(`${apiBase}/products/sitemap`, { timeout: FETCH_TIMEOUT_MS }),
     $fetch<CategoryTreeNode[]>(`${apiBase}/categories/tree`, { timeout: FETCH_TIMEOUT_MS }),
-    // `lastmod` per category, additive like the landings below: an older API
-    // that does not serve it leaves the URLs exactly as they were listed
-    // before — present, without a date — instead of breaking the sitemap.
+    // `lastmod` per category, additive like the landings below: on a cold start
+    // an older API leaves the URLs without dates; on refresh a failure keeps the
+    // previous snapshot's dates instead of wiping them for an hour.
     $fetch<CategoryLastmod[]>(`${apiBase}/categories/sitemap`, { timeout: FETCH_TIMEOUT_MS })
-      .catch(() => []),
-    // Additive: without the landings the sitemap is still complete for what
-    // it always listed, so their failure is not an outage.
+      .catch(() => undefined),
     $fetch<Array<{ categorySlug: string, brandSlug: string, updatedAt?: string }>>(
       `${apiBase}/storefront/landings`,
       { timeout: FETCH_TIMEOUT_MS },
-    ).catch(() => []),
-    // Additive too, for the same reason.
+    ).catch(() => undefined),
     $fetch<Array<{ slug: string, section: string, updatedAt?: string }>>(
       `${apiBase}/articles/sitemap`,
       { timeout: FETCH_TIMEOUT_MS },
-    ).catch(() => []),
-    // Additive too.
+    ).catch(() => undefined),
     $fetch<Array<{ slug?: string | null, _count?: { products?: number } }>>(
       `${apiBase}/brands`,
       { timeout: FETCH_TIMEOUT_MS },
-    ).catch(() => []),
-    // Additive: unknown counts as «есть акции» — `/sales` stays listed, as before.
+    ).catch(() => undefined),
+    // Additive: unknown counts as «есть акции» (or preserves previous snapshot).
     $fetch<{ pagination?: { total?: number } }>(`${apiBase}/products`, {
       params: { onSale: true, limit: 1 },
       timeout: FETCH_TIMEOUT_MS,
@@ -146,11 +151,48 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
   })
   const bySlug = (a: ProductUrl, b: ProductUrl) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0)
   const listed = products.filter(product => product.slug)
-  const categoryLastmods = new Map(
-    (Array.isArray(categoryDates) ? categoryDates : [])
-      .filter(row => row.slug && row.lastmod)
+  const prevCategoryDates = new Map(
+    (previous?.categories ?? [])
+      .filter(row => row.lastmod)
       .map(row => [row.slug, row.lastmod as string]),
   )
+  const categoryLastmods = Array.isArray(categoryDates)
+    ? new Map(
+        categoryDates
+          .filter(row => row.slug && row.lastmod)
+          .map(row => [row.slug, row.lastmod as string]),
+      )
+    : prevCategoryDates
+
+  const freshLandings = Array.isArray(landings)
+    ? landings
+        .filter(landing => /^[a-z0-9-]+$/.test(landing.categorySlug) && /^[a-z0-9-]+$/.test(landing.brandSlug))
+        .map(landing => ({
+          path: `${landing.categorySlug}/${landing.brandSlug}`,
+          lastmod: toLastmod(landing.updatedAt),
+        }))
+    : undefined
+
+  const freshArticles = Array.isArray(articles)
+    ? articles
+        .filter(article => /^[a-z0-9-]+$/.test(article.slug) && ARTICLE_PREFIX[article.section])
+        .map(article => ({
+          path: `${ARTICLE_PREFIX[article.section]}/${article.slug}`,
+          lastmod: toLastmod(article.updatedAt),
+        }))
+    : undefined
+
+  const freshBrands = Array.isArray(brands)
+    ? brands
+        .filter(brand => (brand._count?.products ?? 0) >= BRAND_MIN_PRODUCTS)
+        .map(brand => brand.slug ?? '')
+        .filter(slug => /^[a-z0-9-]+$/.test(slug))
+        .sort()
+    : undefined
+
+  const freshHasSales = sales?.pagination?.total !== undefined
+    ? sales.pagination.total !== 0
+    : undefined
 
   return {
     top: listed.filter(product => product.top).map(toUrl).sort(bySlug),
@@ -159,30 +201,16 @@ async function fetchSnapshot(): Promise<SitemapSnapshot> {
       slug,
       lastmod: toLastmod(categoryLastmods.get(slug)),
     })),
-    landings: (Array.isArray(landings) ? landings : [])
-      .filter(landing => /^[a-z0-9-]+$/.test(landing.categorySlug) && /^[a-z0-9-]+$/.test(landing.brandSlug))
-      .map(landing => ({
-        path: `${landing.categorySlug}/${landing.brandSlug}`,
-        lastmod: toLastmod(landing.updatedAt),
-      })),
-    articles: (Array.isArray(articles) ? articles : [])
-      .filter(article => /^[a-z0-9-]+$/.test(article.slug) && ARTICLE_PREFIX[article.section])
-      .map(article => ({
-        path: `${ARTICLE_PREFIX[article.section]}/${article.slug}`,
-        lastmod: toLastmod(article.updatedAt),
-      })),
-    brands: (Array.isArray(brands) ? brands : [])
-      .filter(brand => (brand._count?.products ?? 0) >= BRAND_MIN_PRODUCTS)
-      .map(brand => brand.slug ?? '')
-      .filter(slug => /^[a-z0-9-]+$/.test(slug))
-      .sort(),
-    hasSales: sales?.pagination?.total !== 0,
+    landings: resolveOptional(freshLandings, previous?.landings, []),
+    articles: resolveOptional(freshArticles, previous?.articles, []),
+    brands: resolveOptional(freshBrands, previous?.brands, []),
+    hasSales: resolveOptional(freshHasSales, previous?.hasSales, true),
     fetchedAt: Date.now(),
   }
 }
 
 function refresh() {
-  inflight ??= fetchSnapshot()
+  inflight ??= fetchSnapshot(snapshot)
     .then((fresh) => {
       snapshot = fresh
       return fresh

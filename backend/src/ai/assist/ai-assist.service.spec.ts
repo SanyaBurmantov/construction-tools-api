@@ -79,14 +79,16 @@ function build(overrides: Record<string, unknown> = {}, answer?: unknown) {
       Promise.resolve({ id: 't1', tasks: [{ id: 't1' }] }),
     ),
   };
+  const landingLinks = { invalidate: jest.fn() };
   const service = new AiAssistService(
     prisma as never,
     client as never,
     ai as never,
     { findDuplicates: jest.fn(() => Promise.resolve([])) } as never,
     { enqueue: jest.fn(() => Promise.resolve()) } as never,
+    landingLinks as never,
   );
-  return { service, prisma, client, ai, settings, suggestions };
+  return { service, prisma, client, ai, settings, suggestions, landingLinks };
 }
 
 describe('AiAssistService.step', () => {
@@ -329,7 +331,7 @@ describe('placing an unplaced product by hand', () => {
 
 describe('AiAssistService.upsertLanding', () => {
   it('upserts a category × brand landing and pings IndexNow when published', async () => {
-    const { service, prisma } = build();
+    const { service, prisma, landingLinks } = build();
     prisma.category.findUnique.mockResolvedValue({
       id: 'c1',
       slug: 'perforatory',
@@ -364,6 +366,7 @@ describe('AiAssistService.upsertLanding', () => {
       model: 'manual',
     });
     expect(prisma.brandCategoryLanding.upsert).toHaveBeenCalledTimes(1);
+    expect(landingLinks.invalidate).toHaveBeenCalledTimes(1);
   });
 
   it('rejects markup or Gost.by inside seoTitle', async () => {

@@ -1,3 +1,4 @@
+import { LandingLinksModule } from '../seo/landing-links.module';
 import { AiDetectorModule } from '../ai-detector/ai-detector.module';
 import { AiRewriteChecksService } from './ai-rewrite-checks.service';
 import { Module } from '@nestjs/common';
@@ -22,7 +23,13 @@ import {
  * DeepSeek / OpenRouter model, on a schedule, with a per-item diff and rollback.
  */
 @Module({
-  imports: [AdminModule, SeoModule, OffersModule, AiDetectorModule],
+  imports: [
+    LandingLinksModule,
+    AdminModule,
+    SeoModule,
+    OffersModule,
+    AiDetectorModule,
+  ],
   controllers: [AiController, AiAssistController, LandingsController],
   providers: [
     AiService,

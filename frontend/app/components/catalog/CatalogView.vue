@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { reachGoal } from '~/utils/metrika'
 import { parseSpecFilters, serializeSpecFilters } from '~/utils/spec-filter'
-import type { BreadcrumbItem, CatalogProductsResponse, CategoryPage, FacetItem, SpecFacet, CatalogLanding } from '~/types/api'
+import type { BreadcrumbItem, CatalogProductsResponse, CategoryPage, FacetItem, SpecFacet, CatalogLanding, StorefrontLandingLink } from '~/types/api'
 import { toCardProduct } from '~/composables/useProductActions'
 import { CATEGORY_SEE_ALSO } from '~/utils/category-see-also'
 
@@ -223,6 +223,7 @@ const [
   { data: tree },
   { data: brands },
   { data: legacyLanding },
+  { data: categoryLandings },
 ] = await Promise.all([
   useAsyncData<CategoryPage | null>(
     () => `catalog-category:${props.categorySlug || ''}`,
@@ -287,6 +288,17 @@ const [
         }).catch(() => null)
       : Promise.resolve(null),
     { default: () => null, watch: [legacyLandingBrandId] }
+  ),
+  // Published «категория + бренд» landings for this category: rendered as
+  // crawlable links on both the category and its sibling landings.
+  useAsyncData<StorefrontLandingLink[]>(
+    () => `catalog-landings:${props.categorySlug || ''}`,
+    () => props.categorySlug
+      ? $fetch<StorefrontLandingLink[]>(`${apiBase}/storefront/landings`, {
+          params: { category: props.categorySlug },
+        }).catch(() => [])
+      : Promise.resolve([]),
+    { default: () => [] }
   ),
 ])
 
@@ -835,6 +847,23 @@ function scrollToAbout(event: MouseEvent) {
 const ABOUT_CHIPS = 8
 const aboutTotal = computed(() => products.value?.pagination.total ?? category.value?.productCount ?? 0)
 const aboutSubcategories = computed(() => categoryLinks.value.slice(0, ABOUT_CHIPS))
+const landingByBrandId = computed(() => {
+  const map = new Map<string, StorefrontLandingLink>()
+  for (const item of categoryLandings.value || []) {
+    if (item?.brandId && item?.categorySlug && item?.brandSlug) map.set(item.brandId, item)
+  }
+  return map
+})
+/** All published brand landings of this category, excluding the current landing itself. */
+const brandLandingLinks = computed(() =>
+  (categoryLandings.value || []).filter(item =>
+    item?.categorySlug && item?.brandSlug && item.brandId !== pathBrandId.value
+  )
+)
+function brandChipLink(brandId: string) {
+  const hit = landingByBrandId.value.get(brandId)
+  return hit ? `/catalog/${hit.categorySlug}/${hit.brandSlug}` : { path: categoryPath.value, query: { brands: brandId } }
+}
 const aboutBrands = computed(() => {
   // On a landing the brand is the page itself.
   if (landing.value) return []
@@ -953,6 +982,31 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
         />
       </div>
     </section>
+
+    <!-- Direct crawlable links to published «категория + бренд» landings, independent
+         of `showAbout` so categories without copy and sibling landings still pass equity. -->
+    <nav
+      v-if="page === 1 && !activeFiltersCount && (brandLandingLinks.length || landing)"
+      class="brand-landings"
+      :aria-label="landing ? 'Другие бренды в разделе' : 'Популярные бренды в разделе'"
+    >
+      <div class="brand-landings-head">
+        <span class="brand-landings-label">{{ landing ? 'Другие бренды в разделе' : 'Популярные бренды' }}</span>
+        <NuxtLink v-if="landing" :to="`/brand/${landing.brand.slug}`" class="brand-page-link">
+          Все товары {{ landing.brand.name }} →
+        </NuxtLink>
+      </div>
+      <div v-if="brandLandingLinks.length" class="facts-chips">
+        <NuxtLink
+          v-for="item in brandLandingLinks"
+          :key="`${item.categorySlug}/${item.brandSlug}`"
+          :to="`/catalog/${item.categorySlug}/${item.brandSlug}`"
+          class="facts-chip"
+        >
+          {{ item.brandName }}<span v-if="item.productCount">{{ item.productCount }}</span>
+        </NuxtLink>
+      </div>
+    </nav>
 
     <div class="layout">
       <UiDrawer v-model:open="filtersOpen" title="Фильтры">
@@ -1115,17 +1169,25 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
         <div v-if="aboutBrands.length" class="facts-group">
           <h3>Бренды</h3>
           <div class="facts-chips">
-            <!-- A filter of this category, not the brand's page: the buyer
-                 stays with the goods he came for. nofollow — the filtered
-                 address canonicalises to the category anyway. -->
+            <!-- Published landings get direct crawlable links; plain filtered
+                 views keep nofollow because they canonicalise to the category. -->
             <NuxtLink
               v-for="brand in aboutBrands"
               :key="brand.id"
-              :to="{ path: categoryPath, query: { brands: brand.id } }"
-              rel="nofollow"
+              :to="brandChipLink(brand.id)"
+              :rel="landingByBrandId.has(brand.id) ? undefined : 'nofollow'"
               class="facts-chip"
             >
               {{ brand.name }}<span>{{ brand.count }}</span>
+            </NuxtLink>
+          </div>
+        </div>
+
+        <div v-if="landing" class="facts-group">
+          <h3>Бренд</h3>
+          <div class="facts-chips">
+            <NuxtLink :to="`/brand/${landing.brand.slug}`" class="facts-chip">
+              Все разделы {{ landing.brand.name }}
             </NuxtLink>
           </div>
         </div>
@@ -1437,6 +1499,39 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
 
 .content-title {
   font-size: var(--text-lg);
+}
+
+/* ---- Brand landings strip ---- */
+.brand-landings {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.brand-landings-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+}
+
+.brand-landings-label {
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.brand-page-link {
+  color: var(--text-link);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.brand-page-link:hover {
+  text-decoration: underline;
 }
 
 /* ---- Layout ---- */

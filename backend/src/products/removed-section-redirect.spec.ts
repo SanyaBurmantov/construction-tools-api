@@ -66,7 +66,10 @@ function createService(options: {
       ),
     ),
   };
-  return new ProductService(prisma as unknown as PrismaService);
+  return new ProductService(
+    prisma as unknown as PrismaService,
+    { nearest: jest.fn().mockResolvedValue(null) } as never,
+  );
 }
 
 async function locationOf(service: ProductService) {

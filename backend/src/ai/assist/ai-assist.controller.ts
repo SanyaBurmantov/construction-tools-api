@@ -217,7 +217,10 @@ export class LandingsController {
   }
 
   @Get('landings')
-  landings() {
-    return this.assist.publicLandings();
+  landings(
+    @Query('category') category?: string,
+    @Query('brand') brand?: string,
+  ) {
+    return this.assist.publicLandings(category, brand);
   }
 }

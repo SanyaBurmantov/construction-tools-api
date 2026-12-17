@@ -744,7 +744,9 @@ integration('product recommendations (PostgreSQL)', () => {
 
   it('leaves normal listing and detail payloads free of relation data', async () => {
     const { host } = await fixture();
-    const products = new ProductService(prisma);
+    const products = new ProductService(prisma, {
+      nearest: jest.fn().mockResolvedValue(null),
+    } as never);
     const listing = await products.findAllFiltered({ categoryId });
     const detail = await products.getProductBySlug(host.slug);
     for (const row of [...listing.data, detail]) {

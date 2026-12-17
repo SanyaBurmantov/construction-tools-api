@@ -417,6 +417,9 @@ useHead(() => {
               />
               <a v-if="product.ratingCount" href="#reviews" class="meta-link" @click.prevent="openTab('reviews')">К отзывам</a>
               <span v-if="product.model" class="meta-item">Модель: {{ product.model }}</span>
+              <NuxtLink v-if="product.landing" :to="product.landing.path" class="meta-link">
+                {{ product.landing.h1 }} →
+              </NuxtLink>
             </div>
           </div>
 
