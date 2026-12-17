@@ -25,7 +25,7 @@ export type SitemapEntry = {
 };
 
 /** `listingRank` is photo 2 + description 1 (`ListingRankService`). */
-const COMPLETE_CARD_RANK = 3;
+export const COMPLETE_CARD_RANK = 3;
 
 export function isCompleteCard(row: {
   stockStatus: string | null;

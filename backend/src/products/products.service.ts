@@ -43,6 +43,7 @@ import {
 } from '../common/utils/product-images';
 import { MEDIA_SLIM_CURSOR_KEY } from '../media/media-slim.service';
 import {
+  COMPLETE_CARD_RANK,
   type FirstImageRow,
   type SitemapEntry,
   isCompleteCard,
@@ -50,6 +51,13 @@ import {
   sitemapLastmod,
   slimDoneAt,
 } from './sitemap-entry';
+
+/**
+ * Cap the product feed so both the 384 MB API and 384 MB Nitro containers build
+ * and serve `/yml.xml` & `/merchant.xml` in seconds without OOM (89k in-stock
+ * rows blew the memory ceiling on prod).
+ */
+export const FEED_MAX_ITEMS = 5_000;
 
 /**
  * How many matches the indexed search collects, in relevance order.
@@ -806,6 +814,7 @@ export class ProductService {
           status: 'PUBLISHED',
           stockStatus: 'in_stock',
           priceValue: { gt: 0 },
+          listingRank: { gte: COMPLETE_CARD_RANK },
         },
         select: {
           id: true,
@@ -872,8 +881,9 @@ export class ProductService {
             row.descriptionShort || row.descriptionFull || '',
           ),
         });
+        if (entries.length >= FEED_MAX_ITEMS) break;
       }
-      if (rows.length < 500) break;
+      if (entries.length >= FEED_MAX_ITEMS || rows.length < 500) break;
       cursor = rows[rows.length - 1].id;
     }
     return entries;
