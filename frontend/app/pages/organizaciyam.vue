@@ -11,10 +11,10 @@ import type { SellerInfo } from '~/composables/useB2b'
 const catalogSize = await useCatalogSize()
 
 const description
-  = `Снабжение организаций инструментом, оборудованием и расходниками: ${catalogSize.value ? `${catalogSize.value}, ` : ''}`
-    + 'счёт на оплату сразу на сайте, оплата по безналичному расчёту, договор поставки, доставка по Беларуси.'
+  = `Снабжение организаций инструментом и оборудованием: ${catalogSize.value ? `${catalogSize.value}, ` : ''}`
+    + 'счёт с сайта, безнал, договор поставки, доставка по РБ.'
 
-usePageSeo({ title: 'Для организаций', description, path: '/organizaciyam' })
+usePageSeo({ title: 'Для организаций — поставки инструмента по безналу', description, path: '/organizaciyam' })
 
 const { apiBase } = useSite()
 const { priceListUrl } = useB2b()

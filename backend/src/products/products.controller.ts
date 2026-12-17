@@ -55,6 +55,13 @@ export class ProductController {
     res.type('application/json').send(await this.service.getSitemapJson());
   }
 
+  @Get('feed')
+  async getFeed(@Req() request: Request, @Res() res: Response) {
+    if (!isInternalAddress(request.ip))
+      throw new NotFoundException('Product not found');
+    res.type('application/json').send(await this.service.getFeedJson());
+  }
+
   @Get('suggest')
   suggest(@Query('q') q: unknown) {
     // `?q=a&q=b` arrives as an array (Express 5's simple query parser), and

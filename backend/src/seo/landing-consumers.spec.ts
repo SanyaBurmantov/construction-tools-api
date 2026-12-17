@@ -148,7 +148,11 @@ describe('landing API consumers', () => {
         .fn()
         .mockResolvedValue([{ id: 'root' }, { id: 'parent' }]),
     };
-    const service = new ProductService(prisma as never, landingLinks as never);
+    const service = new ProductService(
+      prisma as never,
+      landingLinks as never,
+      {} as never,
+    );
     expect((await service.getProductBySlug('p')).landing).toEqual({
       path: '/catalog/parent/brand',
       h1: 'Landing',

@@ -14,6 +14,7 @@ usePageSeo({ title: 'Гарантия и сервис', description, path: '/gar
 -->
 <template>
   <section class="legal-page">
+    <UiBreadcrumbs :items="[{ label: 'Главная', to: '/' }, { label: 'Гарантия и сервис' }]" />
     <h1>Гарантия и сервис</h1>
 
     <h2>Гарантийный срок</h2>

@@ -1,3 +1,5 @@
+import { CategoriesService } from '../categories/categories.service';
+import { feedDescription, type FeedEntry } from './feed-entry';
 import { LandingLinksService } from '../seo/landing-links.service';
 import { Injectable, Logger, NotFoundException } from '@nestjs/common';
 import {
@@ -23,6 +25,8 @@ import { ProductFilterDto } from './dto/product-filter-dto';
 import { SpecSelection, parseSpecFilter } from './spec-filter';
 import { searchVariants } from '../common/utils/transliterate';
 import {
+  isCodeLikeTerm,
+  normalizeCode,
   buildFtsQuery,
   cleanSynonymGroups,
   FTS_DOCUMENT_SQL,
@@ -303,6 +307,7 @@ export class ProductService {
   constructor(
     private prisma: PrismaService,
     private readonly landingLinks: LandingLinksService,
+    private readonly categories: CategoriesService,
   ) {}
 
   /**
@@ -789,6 +794,113 @@ export class ProductService {
         ...(isCompleteCard(row) ? { top: true as const } : {}),
       };
     });
+  }
+
+  async getFeedEntries(): Promise<FeedEntry[]> {
+    const entries: FeedEntry[] = [];
+    let cursor: string | undefined;
+    // Текст читаем порциями: одновременно не держим полные описания всего каталога.
+    for (;;) {
+      const rows = await this.prisma.product.findMany({
+        where: {
+          status: 'PUBLISHED',
+          stockStatus: 'in_stock',
+          priceValue: { gt: 0 },
+        },
+        select: {
+          id: true,
+          slug: true,
+          name: true,
+          sku: true,
+          categoryId: true,
+          status: true,
+          stockStatus: true,
+          priceValue: true,
+          oldPrice: true,
+          descriptionShort: true,
+          descriptionFull: true,
+          brand: { select: { name: true } },
+          images: {
+            where: {
+              AND: PLACEHOLDER_IMAGE_MARKERS.map((marker) => ({
+                NOT: {
+                  url: { contains: marker, mode: 'insensitive' as const },
+                },
+              })),
+            },
+            orderBy: { order: 'asc' },
+            take: 1,
+            select: { url: true },
+          },
+        },
+        orderBy: { id: 'asc' },
+        take: 500,
+        ...(cursor ? { cursor: { id: cursor }, skip: 1 } : {}),
+      });
+      if (!rows.length) break;
+      const listable = await this.categories.listableByIds([
+        ...new Set(
+          rows.map((row) => row.categoryId).filter((id): id is string => !!id),
+        ),
+      ]);
+      for (const row of rows) {
+        const image = sitemapImage(
+          withoutPlaceholderImages(row.images)[0]?.url,
+        );
+        const price = Number(row.priceValue);
+        if (
+          row.status !== 'PUBLISHED' ||
+          row.stockStatus !== 'in_stock' ||
+          !(price > 0) ||
+          !row.categoryId ||
+          !listable.has(row.categoryId) ||
+          !image
+        )
+          continue;
+        const oldPrice = row.oldPrice ? Number(row.oldPrice) : 0;
+        entries.push({
+          id: row.id,
+          slug: row.slug,
+          name: row.name,
+          sku: row.sku,
+          brand: row.brand?.name ?? null,
+          categoryId: row.categoryId,
+          price,
+          oldPrice: oldPrice > price ? oldPrice : null,
+          image,
+          description: feedDescription(
+            row.descriptionShort || row.descriptionFull || '',
+          ),
+        });
+      }
+      if (rows.length < 500) break;
+      cursor = rows[rows.length - 1].id;
+    }
+    return entries;
+  }
+
+  private feedJson?: {
+    expires: number;
+    body: Promise<string>;
+    pending: boolean;
+  };
+
+  getFeedJson(): Promise<string> {
+    const now = Date.now();
+    if (this.feedJson && (this.feedJson.pending || this.feedJson.expires > now))
+      return this.feedJson.body;
+    const body = this.getFeedEntries().then((rows) => JSON.stringify(rows));
+    const entry = { expires: now + 60 * 60_000, body, pending: true };
+    this.feedJson = entry;
+    void body.then(
+      () => {
+        entry.pending = false;
+      },
+      () => {
+        if (this.feedJson === entry) this.feedJson = undefined;
+      },
+    );
+    return body;
   }
 
   private sitemapJson?: { expires: number; body: Promise<string> };
@@ -1291,6 +1403,7 @@ export class ProductService {
   private async queryRankedMatchIds(term: string): Promise<string[] | null> {
     const variants = searchVariants(term);
     if (!variants.length) return [];
+    const codeLike = isCodeLikeTerm(term);
     const synonyms = await this.extraSynonyms();
     const barcode = barcodeTerm(term);
 
@@ -1318,10 +1431,24 @@ export class ProductService {
         Prisma.sql`SELECT "id" FROM "Product" WHERE "model" ILIKE ${like}`,
         Prisma.sql`SELECT "id" FROM "Product" WHERE "brandId" IN (SELECT "id" FROM "Brand" WHERE "name" ILIKE ${like})`,
       );
-      if (variant.length >= MIN_FUZZY_LENGTH) {
+      if (!codeLike && variant.length >= MIN_FUZZY_LENGTH) {
         branches.push(
           Prisma.sql`SELECT "id" FROM "Product" WHERE ${variant} <% "name"`,
         );
+      }
+    }
+    if (codeLike) {
+      for (const variant of variants) {
+        const code = normalizeCode(variant);
+        for (const column of ['sku', 'model']) {
+          // Выражение совпадает с индексом Product_*_normalized_idx.
+          const normalized = Prisma.raw(
+            `regexp_replace(lower("${column}"), '[-[:space:]/.]', '', 'g')`,
+          );
+          branches.push(
+            Prisma.sql`SELECT "id" FROM "Product" WHERE ${normalized} = ${code}`,
+          );
+        }
       }
     }
     // Suppliers store a second code beside the main one as `A (B)`.
@@ -1340,12 +1467,14 @@ export class ProductService {
       const like = `%${escapeLike(variant)}%`;
       const prefix = `${escapeLike(variant)}%`;
       const fuzzy =
-        variant.length >= MIN_FUZZY_LENGTH
+        !codeLike && variant.length >= MIN_FUZZY_LENGTH
           ? Prisma.sql`(word_similarity(${variant}, p."name") * 50)::int`
           : Prisma.sql`0`;
       return Prisma.sql`GREATEST(
         CASE WHEN lower(p."sku") = lower(${variant}) THEN 100 ELSE 0 END,
+        CASE WHEN lower(p."model") = lower(${variant}) THEN 95 ELSE 0 END,
         CASE WHEN p."sku" ILIKE ${prefix} THEN 90 ELSE 0 END,
+        CASE WHEN p."model" ILIKE ${prefix} THEN 85 ELSE 0 END,
         CASE WHEN p."name" ILIKE ${prefix} THEN 75 ELSE 0 END,
         CASE WHEN p."name" ILIKE ${like} THEN 65 ELSE 0 END,
         CASE WHEN p."model" ILIKE ${like} THEN 60 ELSE 0 END,
@@ -1353,6 +1482,13 @@ export class ProductService {
         ${fuzzy}
       )`;
     });
+    if (codeLike) {
+      for (const variant of variants) {
+        const code = normalizeCode(variant);
+        rankClauses.push(Prisma.sql`CASE WHEN regexp_replace(lower(p."sku"), '[-[:space:]/.]', '', 'g') = ${code}
+          OR regexp_replace(lower(p."model"), '[-[:space:]/.]', '', 'g') = ${code} THEN 92 ELSE 0 END`);
+      }
+    }
     if (barcodeHit) {
       rankClauses.push(Prisma.sql`CASE WHEN ${barcodeHit} THEN 100 ELSE 0 END`);
     }

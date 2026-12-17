@@ -2,11 +2,12 @@
 const description =
   'Контакты интернет-магазина Gost.by: телефон, e-mail, адрес магазина и реквизиты продавца.'
 
-usePageSeo({ title: 'Контакты', description, path: '/contacts' })
+usePageSeo({ title: 'Контакты и реквизиты магазина', description, path: '/contacts' })
 </script>
 
 <template>
   <section class="legal-page">
+    <UiBreadcrumbs :items="[{ label: 'Главная', to: '/' }, { label: 'Контакты' }]" />
     <h1>Контакты</h1>
 
     <p>
