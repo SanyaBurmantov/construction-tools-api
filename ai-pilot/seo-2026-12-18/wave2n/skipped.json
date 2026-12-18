@@ -1,0 +1,42 @@
+[
+  {
+    "id": "702edd1b-1623-40f1-86df-21a910456aaf",
+    "slug": "manevrennyi-parogenerator-clean-vapor-junior-dlya-avtomoiki-i-sto",
+    "why": "Bieffe BF090JNFR. Для одного бойлера указаны две мощности, 2600 и 6000 Вт. Нельзя определить нагрузку на сеть для этой модели."
+  },
+  {
+    "id": "703aea6a-861e-462d-88fb-2db8be35bd9a",
+    "slug": "moika-dlya-detalei-76l-rf-trg4502-mst",
+    "why": "Мойка RockFORCE RF-TRG4502 MST. Описание называет FORSAGE и целиком совпадает с текстом F-TRG4502 MST. Для RockFORCE не подтверждены тип насоса, питание и конструкция."
+  },
+  {
+    "id": "54c30d26-f55b-40fb-be10-5b78bc168140",
+    "slug": "pistolet-pnevmaticheskii-dlya-moiki-detalei-nasadka-230mm-rab-davl-5-bar-rashod-vozduha",
+    "why": "RockFORCE RF-DG-10-EK. В названии рабочее давление 5 бар и метровый шланг для моющего средства, в описании 10–15 бар и встроенный бачок 0,6 л. Исполнение и требования к компрессору расходятся."
+  },
+  {
+    "id": "ecd427fd-173b-427d-908c-b7d97435b148",
+    "slug": "pnevmaticheskii-pistolet-dlya-moiki-detalei",
+    "why": "Partner PA-DG-10-EK. В названии пневмопистолет для мойки, в описании набор из 19 свёрл. Нет характеристик, по которым можно подобрать пистолет."
+  },
+  {
+    "id": "be8ba582-7ea2-4b7e-bd2b-093e42b5c356",
+    "slug": "moika-kuhonnaya-iz-iskusstvennogo-kamnya-benefit-oniks-730h470-mm-av-engineering-ave730470bka",
+    "why": "AV Engineering BENEFIT AVE730470BKA, оникс. В названии размер мойки 730 × 470 мм, в характеристиках 615 × 440 мм. Без точных габаритов нельзя подобрать мойку к столешнице."
+  },
+  {
+    "id": "4056a7ad-9503-4842-9632-37a17cc5a7f1",
+    "slug": "pistolet-dlya-moiki-dvigatelya-jtc-4875-l-290-mm-shlang-1040-mm-12-atm",
+    "why": "JTC-4875. В названии пистолета стоит 12 атм, в описании рабочее давление 12 бар. Единицы неравнозначны, для настройки компрессора нужно подтвердить рабочее давление."
+  },
+  {
+    "id": "cac8daa1-cace-404d-aba4-4ee6d5621cf6",
+    "slug": "datchik-suhogo-hoda-a-p-ap03a02",
+    "why": "AP03A02. Название и поле бренда относят датчик к A&P, описание называет AV Engineering. Запись резьбы «G 14» неоднозначна. Нельзя подтвердить исполнение и размер подключения."
+  },
+  {
+    "id": "255e249a-eb6f-43db-8991-d28e58d21cc4",
+    "slug": "nasos-dlya-perekachki-topliva-12v-40w-20l-min-38mm-vyhodnogo-otv-16mm-f-st33-10",
+    "why": "Forsage F-ST33-10. В кратком описании назван бензин, в полном перечислены дизельное топливо, керосин и другие жидкости без бензина. До подтверждения совместимости с бензином нельзя однозначно определить допустимое применение насоса."
+  }
+]

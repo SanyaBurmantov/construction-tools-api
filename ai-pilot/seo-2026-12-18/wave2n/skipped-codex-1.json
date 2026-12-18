@@ -1,0 +1,22 @@
+[
+  {
+    "id": "702edd1b-1623-40f1-86df-21a910456aaf",
+    "slug": "manevrennyi-parogenerator-clean-vapor-junior-dlya-avtomoiki-i-sto",
+    "why": "Bieffe BF090JNFR. Для одного бойлера указаны две мощности, 2600 и 6000 Вт. Нельзя определить нагрузку на сеть для этой модели."
+  },
+  {
+    "id": "703aea6a-861e-462d-88fb-2db8be35bd9a",
+    "slug": "moika-dlya-detalei-76l-rf-trg4502-mst",
+    "why": "Мойка RockFORCE RF-TRG4502 MST. Описание называет FORSAGE и целиком совпадает с текстом F-TRG4502 MST. Для RockFORCE не подтверждены тип насоса, питание и конструкция."
+  },
+  {
+    "id": "54c30d26-f55b-40fb-be10-5b78bc168140",
+    "slug": "pistolet-pnevmaticheskii-dlya-moiki-detalei-nasadka-230mm-rab-davl-5-bar-rashod-vozduha",
+    "why": "RockFORCE RF-DG-10-EK. В названии рабочее давление 5 бар и метровый шланг для моющего средства, в описании 10–15 бар и встроенный бачок 0,6 л. Исполнение и требования к компрессору расходятся."
+  },
+  {
+    "id": "ecd427fd-173b-427d-908c-b7d97435b148",
+    "slug": "pnevmaticheskii-pistolet-dlya-moiki-detalei",
+    "why": "Partner PA-DG-10-EK. В названии пневмопистолет для мойки, в описании набор из 19 свёрл. Нет характеристик, по которым можно подобрать пистолет."
+  }
+]
