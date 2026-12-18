@@ -1,0 +1,294 @@
+[
+  {
+    "id": "f58b10c1-14e9-4c4e-b7cb-1548d43f56b3",
+    "slug": "gaika-r22-000-02-ooo-redius-168",
+    "name": "Гайка Р22-000-02 (ООО \"РЕДИУС 168\")",
+    "brand": "РЕДИУС",
+    "category": "Резаки",
+    "root": "svarochnoe-oborudovanie-i-materialy",
+    "categoryPath": "svarochnoe-oborudovanie-i-materialy/gorelki-i-rezaki-gazovye/rezaki",
+    "sku": "Р22-000-02",
+    "supplierShort": "РЕДИУС Газовое оборудование",
+    "supplierDescription": "РЕДИУС Газовое оборудование",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Шаг резьбы,мм": "1.5",
+      "Диаметр резьбы": "М22",
+      "Страна изготовления": "Россия",
+      "Габариты ДxШxВ, см": "3 x 3 x 1.5",
+      "Вес с упаковкой, кг": "0.02"
+    },
+    "categoryTrail": "Сварочное оборудование и материалы › Горелки и резаки газовые › Резаки",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/8c/8cb9d4ff90fe2d6bbab2158a9343ac61d8a605ac/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "wave2l:rezaki"
+  },
+  {
+    "id": "18ee3445-3746-448d-8ef0-972fbbfeb68c",
+    "slug": "kolco-uplotnitelnoe-dlya-rezakov-ooo-redius-168-10309",
+    "name": "Кольцо уплотнительное для резаков (ООО \"РЕДИУС 168\")",
+    "brand": "РЕДИУС",
+    "category": "Резаки",
+    "root": "svarochnoe-oborudovanie-i-materialy",
+    "categoryPath": "svarochnoe-oborudovanie-i-materialy/gorelki-i-rezaki-gazovye/rezaki",
+    "sku": "10309",
+    "supplierShort": "Уплотнительное кольцо для резаков. Материал резина",
+    "supplierDescription": "Уплотнительное кольцо для резаков. Материал резина",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Назначение": "Для сварочных работ",
+      "Страна изготовления": "Россия",
+      "Габариты ДxШxВ, см": "1 x 1 x 0.1",
+      "Вес с упаковкой, кг": "0.001"
+    },
+    "categoryTrail": "Сварочное оборудование и материалы › Горелки и резаки газовые › Резаки",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/f4/f44ea215f4cbfd9274bfdd16c75766a4f9a42376/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "wave2l:rezaki"
+  },
+  {
+    "id": "d963299f-7ded-44fa-ad01-51344543bd05",
+    "slug": "mundshtuk-acetilenovyi-anm-0-3-10mm-ooo-redius-168-104010",
+    "name": "Мундштук ацетиленовый ANM №0 (3-10мм) (ООО \"РЕДИУС 168\")",
+    "brand": "РЕДИУС",
+    "category": "Резаки",
+    "root": "svarochnoe-oborudovanie-i-materialy",
+    "categoryPath": "svarochnoe-oborudovanie-i-materialy/gorelki-i-rezaki-gazovye/rezaki",
+    "sku": "104010",
+    "supplierShort": "РЕДИУС Газовое оборудование",
+    "supplierDescription": "РЕДИУС Газовое оборудование",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Толщина разрезаемой стали, мм": "3-10",
+      "Страна изготовления": "Китай",
+      "Применимый газ": "Ацетилен, МАФ",
+      "Габариты ДxШxВ, см": "5 x 2 x 2",
+      "Вес с упаковкой, кг": "0.08"
+    },
+    "categoryTrail": "Сварочное оборудование и материалы › Горелки и резаки газовые › Резаки",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/55/55e7ddc5fc4f29e31af418a154c04764aae96b31/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "wave2l:rezaki"
+  },
+  {
+    "id": "09e3bf4d-8879-4ff9-99f1-8906ecc1f665",
+    "slug": "mundshtuk-acetilenovyi-anm-1-10-25mm-ooo-redius-168-104011",
+    "name": "Мундштук ацетиленовый ANM №1 (10-25мм) (ООО \"РЕДИУС 168\")",
+    "brand": "РЕДИУС",
+    "category": "Резаки",
+    "root": "svarochnoe-oborudovanie-i-materialy",
+    "categoryPath": "svarochnoe-oborudovanie-i-materialy/gorelki-i-rezaki-gazovye/rezaki",
+    "sku": "104011",
+    "supplierShort": "РЕДИУС Газовое оборудование",
+    "supplierDescription": "РЕДИУС Газовое оборудование",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Толщина разрезаемой стали, мм": "10-25",
+      "Страна изготовления": "Китай",
+      "Применимый газ": "Ацетилен, МАФ",
+      "Габариты ДxШxВ, см": "5 x 2 x 2",
+      "Вес с упаковкой, кг": "0.08"
+    },
+    "categoryTrail": "Сварочное оборудование и материалы › Горелки и резаки газовые › Резаки",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/28/28d9302f3a6b5a91b6d9b03bbca6b588cebab62b/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "wave2l:rezaki"
+  },
+  {
+    "id": "41c7a0fb-6c4b-4998-a980-247ce61bb989",
+    "slug": "gorelka-svarochnaya-f180-2m-180a-flux-solaris-sl5713-1",
+    "name": "Горелка сварочная F180 (2м, 180А, FLUX) SOLARIS",
+    "brand": "SOLARIS",
+    "category": "Принадлежности для полуавтоматической сварки (MIG/MAG/FLUX)",
+    "root": "svarochnoe-oborudovanie-i-materialy",
+    "categoryPath": "svarochnoe-oborudovanie-i-materialy/prinadlezhnosti-dlya-poluavtomaticheskoi-svarki-mig-mag-flux",
+    "sku": "SL5713-1",
+    "supplierShort": "Данная горелка серии F c ручным управлением предназначена для дуговой сварки плавящейся самозащитной порошковой проволокой без использования защитного газа (FCAW/FLUX) Комплектация: + Трубка контактная 0,8 (установлена);",
+    "supplierDescription": "Данная горелка серии F c ручным управлением предназначена для дуговой сварки плавящейся самозащитной порошковой проволокой без использования защитного газа (FCAW/FLUX) Комплектация: + Трубка контактная 0,8 (установлена);",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна изготовления": "Китай",
+      "Устройство управления в рукоятке": "42 В / 1 А макс",
+      "Длина": "2 м",
+      "Диаметр клеммы": "2 pin (12 мм)",
+      "Диаметр проволоки": "0,6–1,0 мм",
+      "Оxлаждение": "Воздушное",
+      "Подключение газа": "Нет",
+      "Гарантийный срок": "12 месяцев",
+      "Продолжительность нагрузки (ПН)": "60%",
+      "Тип контактного наконечника": "M6 x 25",
+      "Макс. напряжение": "113 В",
+      "Силовой разъем подключения к аппарату": "Байонетный разъем 10–25 (d=9 мм)",
+      "Макс. cварочный ток при сварке": "180 A",
+      "Методы сварки": "FLUX",
+      "Вес с упаковкой, кг": "0.954",
+      "Габариты ДxШxВ, см": "32.5 x 30.5 x 4.3"
+    },
+    "categoryTrail": "Сварочное оборудование и материалы › Принадлежности для полуавтоматической сварки (MIG/MAG/FLUX)",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/3f/3f444f8fc40ac383d9e2e645512edfccb750e4ac/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "wave2l:prinadlezhnosti-dlya-poluavtomaticheskoi-svarki-mig-mag-flux"
+  },
+  {
+    "id": "54a863dc-30c2-4880-8a38-d3aca47bfd92",
+    "slug": "gorelka-svarochnaya-f180-2m-180a-flux-solaris-ucenennyi-0792351909-sl5713-1-u",
+    "name": "Горелка сварочная F180 (2м, 180А, FLUX) SOLARIS уцененный (0792351909)",
+    "brand": "SOLARIS",
+    "category": "Принадлежности для полуавтоматической сварки (MIG/MAG/FLUX)",
+    "root": "svarochnoe-oborudovanie-i-materialy",
+    "categoryPath": "svarochnoe-oborudovanie-i-materialy/prinadlezhnosti-dlya-poluavtomaticheskoi-svarki-mig-mag-flux",
+    "sku": "SL5713-1-у",
+    "supplierShort": "Механическое повреждение упаковки.",
+    "supplierDescription": "Механическое повреждение упаковки.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна изготовления": "Китай",
+      "Вес с упаковкой, кг": "0.954",
+      "Габариты ДxШxВ, см": "32.5 x 30.5 x 4.3"
+    },
+    "categoryTrail": "Сварочное оборудование и материалы › Принадлежности для полуавтоматической сварки (MIG/MAG/FLUX)",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/7e/7e2e6f323e0e8e4162964f2242284e22437f850c/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "wave2l:prinadlezhnosti-dlya-poluavtomaticheskoi-svarki-mig-mag-flux"
+  },
+  {
+    "id": "d8671f00-ac55-4438-9583-5f191b7e88c9",
+    "slug": "gorelka-svarochnaya-f180-2m-180a-flux-solaris-ucenennyi-0987930636-sl5713-1-u",
+    "name": "Горелка сварочная F180 (2м, 180А, FLUX) SOLARIS уцененный (0987930636)",
+    "brand": "SOLARIS",
+    "category": "Принадлежности для полуавтоматической сварки (MIG/MAG/FLUX)",
+    "root": "svarochnoe-oborudovanie-i-materialy",
+    "categoryPath": "svarochnoe-oborudovanie-i-materialy/prinadlezhnosti-dlya-poluavtomaticheskoi-svarki-mig-mag-flux",
+    "sku": "SL5713-1-у",
+    "supplierShort": "Отсутствует упаковка.",
+    "supplierDescription": "Отсутствует упаковка.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна изготовления": "Китай",
+      "Вес с упаковкой, кг": "0.954",
+      "Габариты ДxШxВ, см": "32.5 x 30.5 x 4.3"
+    },
+    "categoryTrail": "Сварочное оборудование и материалы › Принадлежности для полуавтоматической сварки (MIG/MAG/FLUX)",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/4d/4d5b93088cab06590161d5817d846ea638aa76b9/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/33/330598075215ce7fdf044fc5d4b641613dd3a507/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "wave2l:prinadlezhnosti-dlya-poluavtomaticheskoi-svarki-mig-mag-flux"
+  },
+  {
+    "id": "3ea2ae43-d8cd-4ae3-b720-915011c7451e",
+    "slug": "gorelka-svarochnaya-f180-2m-180a-flux-solaris-ucenennyi-1380543408-sl5713-1-u",
+    "name": "Горелка сварочная F180 (2м, 180А, FLUX) SOLARIS уцененный (1380543408)",
+    "brand": "SOLARIS",
+    "category": "Принадлежности для полуавтоматической сварки (MIG/MAG/FLUX)",
+    "root": "svarochnoe-oborudovanie-i-materialy",
+    "categoryPath": "svarochnoe-oborudovanie-i-materialy/prinadlezhnosti-dlya-poluavtomaticheskoi-svarki-mig-mag-flux",
+    "sku": "SL5713-1-у",
+    "supplierShort": "Механическое повреждение упаковки.",
+    "supplierDescription": "Механическое повреждение упаковки.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна изготовления": "Китай",
+      "Вес с упаковкой, кг": "0.954",
+      "Габариты ДxШxВ, см": "32.5 x 30.5 x 4.3"
+    },
+    "categoryTrail": "Сварочное оборудование и материалы › Принадлежности для полуавтоматической сварки (MIG/MAG/FLUX)",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/c4/c43434115f0eb5e4eb315d069c436419f04781c3/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/63/6392504b9b5ea642fdb89f90e32d1b4e37644950/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "wave2l:prinadlezhnosti-dlya-poluavtomaticheskoi-svarki-mig-mag-flux"
+  },
+  {
+    "id": "eb54df72-9761-40b3-ade6-86f6f321d44a",
+    "slug": "bolt-alyuminievyi-dlya-svarki-nordberg-fa016-m5-100-sht",
+    "name": "Болт алюминиевый для сварки NORDBERG FA016(M5) (100 шт.)",
+    "brand": "NORDBERG",
+    "category": "Аксессуары для сварки",
+    "root": "svarochnoe-oborudovanie-i-materialy",
+    "categoryPath": "svarochnoe-oborudovanie-i-materialy/aksessuary-dlya-svarki",
+    "sku": "FA016(M5)",
+    "supplierShort": "Комплект болтов алюминиевых M5 для сварки NORDBERG FA016 Количество в наборе 100 шт.",
+    "supplierDescription": "Комплект болтов алюминиевых M5 для сварки NORDBERG FA016 Количество в наборе 100 шт.",
+    "oldSeoTitle": "Аксессуары для сварки",
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна производителя": "Китай",
+      "Артикул": "FA016(M5)"
+    },
+    "categoryTrail": "Сварочное оборудование и материалы › Аксессуары для сварки",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/a8/a8315a602184cd9fa8668004b95d89a86c437cef/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/04/047949032c611e125938bc2920e2b239f2b57434/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "wave2l:aksessuary-dlya-svarki"
+  },
+  {
+    "id": "526a6f09-a27b-4a68-8f8c-2533b076e2c8",
+    "slug": "bolt-alyuminievyi-dlya-svarki-nordberg-fa016-m6-100-sht",
+    "name": "Болт алюминиевый для сварки NORDBERG FA016(M6) (100 шт.)",
+    "brand": "NORDBERG",
+    "category": "Аксессуары для сварки",
+    "root": "svarochnoe-oborudovanie-i-materialy",
+    "categoryPath": "svarochnoe-oborudovanie-i-materialy/aksessuary-dlya-svarki",
+    "sku": "FA016(M6)",
+    "supplierShort": "Комплект болтов алюминиевых M6 для сварки NORDBERG FA016 Количество в наборе 100 шт.",
+    "supplierDescription": "Комплект болтов алюминиевых M6 для сварки NORDBERG FA016 Количество в наборе 100 шт.",
+    "oldSeoTitle": "Аксессуары для сварки",
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна производителя": "Китай",
+      "Артикул": "FA016(M6)"
+    },
+    "categoryTrail": "Сварочное оборудование и материалы › Аксессуары для сварки",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/76/76c0ba03ec2543e4921fb54b257f6d9da66fe638/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/04/047949032c611e125938bc2920e2b239f2b57434/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "wave2l:aksessuary-dlya-svarki"
+  }
+]

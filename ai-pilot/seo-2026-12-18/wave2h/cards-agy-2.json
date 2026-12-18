@@ -1,0 +1,602 @@
+[
+  {
+    "id": "994ada06-4627-4be2-badc-b6597750ab4b",
+    "slug": "t-obraznyi-razvetvitel-elochka-12mm",
+    "name": "T-образный разветвитель''елочка''12мм",
+    "brand": "Partner",
+    "category": "Соединители, краны",
+    "root": "pnevmaticheskii-instrument",
+    "categoryPath": "pnevmaticheskii-instrument/pnevmatika-osnastka/osnastka-soediniteli-krany",
+    "sku": "PA-E102-6/4",
+    "supplierShort": null,
+    "supplierDescription": "Т-образный разветвитель \"елочка\" 12 мм для пневмоинструмента – это фитинг, используемый в пневматических системах для создания разветвления потока сжатого воздуха. Этот разветвитель имеет три отверстия, которые соединяются в форме буквы \"Т\". Через входной разъем происходит подключение к пневматической линии (например, к компрессору или пневмошлангу), а ответвление осуществляется через выходы. В качестве материала для изготовления пневматических разветвителей используется латунь.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.028",
+      "Бренд": "Partner"
+    },
+    "categoryTrail": "Пневматический инструмент › Оснастка › Соединители, краны",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/04/0469a5041dc74c22128adc00db6be74b3c4f2748/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/bc/bc96c587359764695bba4cf3ce5d7ce712e387a1/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:osnastka-soediniteli-krany"
+  },
+  {
+    "id": "0fa9c14f-0cbb-4051-a2ed-a0ebbaacd8f6",
+    "slug": "kompressor-2-h-porshnevoi-s-remennym-privodom-2-2kvt-8-bar-resiver-70l-250l-m-950-ob-min-220v-mednaya-obmotka-elektrodvigatelya",
+    "name": "Компрессор 2-х поршневой с ременным приводом Rock Force RF-265-70",
+    "brand": "RockFORCE",
+    "category": "Поршневые компрессоры",
+    "root": "kompressory",
+    "categoryPath": "kompressory/porshnevye-kompressory",
+    "sku": "RF-265-70",
+    "supplierShort": "Сервисное и гарантийное обслуживание, выгодные условия покупки.",
+    "supplierDescription": "Компрессор 2-х поршневой с ременным приводом 2,2кВт, 8 бар, ресивер 70л, 250л/м, 950 об/мин, 220В, медная обмотка электродвигателя.",
+    "oldSeoTitle": "Компрессор поршневой",
+    "oldSeoDescription": null,
+    "specs": {
+      "Количество цилиндров": "2",
+      "Гарантия": "6 месяцев",
+      "Мощность": "2.2 кВт",
+      "Привод": "Ременной",
+      "Напряжение питания": "220 В",
+      "Объём ресивера": "70 литров",
+      "Страна производителя": "Китай",
+      "Вес": "78.67",
+      "Артикул": "RF-265-70",
+      "Бренд": "RockFORCE"
+    },
+    "categoryTrail": "Компрессоры › Поршневые компрессоры",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/34/349a573e3c6872cbd728c12c3243e18e945da91d/320.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/e9/e97ef8036fb64b0e4b64d49dccdf130aa18eed07/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:porshnevye-kompressory"
+  },
+  {
+    "id": "211edef9-f19c-4b99-98b3-959c4dca7be5",
+    "slug": "kompressor-rossvik-sb4-s-100-lb30-420-l-min-10-bar-resiver-100-l-380v-2-2kvt-ral3001",
+    "name": "Компрессор ROSSVIK СБ4/С-100.LB30 (420 л/мин, 10 бар, ресивер 100 л, 380В/2,2кВт, RAL3001)",
+    "brand": "ROSSVIK",
+    "category": "Поршневые компрессоры",
+    "root": "kompressory",
+    "categoryPath": "kompressory/porshnevye-kompressory",
+    "sku": "СБ4/С-100.LB30",
+    "supplierShort": "Сервисное и гарантийное обслуживание, выгодные условия покупки.",
+    "supplierDescription": "Компрессор предназначен для выработки сжатого воздуха, используемого для питания пневматического оборудования, аппаратуры, инструмента, применяемого в промышленности и автосервисе. Компрессор в базовом исполнении не комплектуется устройством очистки сжатого воздуха от воды, масел и твердых микрочастиц. Для получения требуемого класса чистоты сжатого воздуха требуется использование соответствующих дополнительных устройств очистки. Запрещается применять компрессор в бытовых и медицинских целях. Технические характеристики Напряжение питания: 380 В Потребляемая мощность: 2,2 кВт Шумность: 80 дБ Тип ресивера: Горизонтальный. Давление: 10 бар Комплектация: Компрессор поршневой 1 шт. в коробке.",
+    "oldSeoTitle": "Компрессор поршневой",
+    "oldSeoDescription": null,
+    "specs": {
+      "Гарантия": "12 месяцев",
+      "Привод": "Ременной",
+      "Напряжение питания": "380 В",
+      "Объём ресивера": "100 литров",
+      "Страна производителя": "Россия",
+      "Артикул": "СБ4/С-100.LB30"
+    },
+    "categoryTrail": "Компрессоры › Поршневые компрессоры",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/77/77ad3189198fb078ddb0c5e3f782ba1d6cbe251c/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/e9/e97ef8036fb64b0e4b64d49dccdf130aa18eed07/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:porshnevye-kompressory"
+  },
+  {
+    "id": "fdcb61bf-d5bb-4176-ab1e-8c1c58cd78cc",
+    "slug": "kompressor-rossvik-sb4-s-100-lb30a-420-l-min-10-bar-resiver-100-l-220v-2-2-kvt-ral3001",
+    "name": "Компрессор ROSSVIK СБ4/С-100.LB30А (420 л/мин, 10 бар, ресивер 100 л, 220В/2,2 кВт, RAL3001)",
+    "brand": "ROSSVIK",
+    "category": "Поршневые компрессоры",
+    "root": "kompressory",
+    "categoryPath": "kompressory/porshnevye-kompressory",
+    "sku": "СБ4/С-100.LB30А",
+    "supplierShort": "Сервисное и гарантийное обслуживание, выгодные условия покупки.",
+    "supplierDescription": "Компрессор предназначен для выработки сжатого воздуха, используемого для питания пневматического оборудования, аппаратуры, инструмента, применяемого в промышленности и автосервисе. Компрессор в базовом исполнении не комплектуется устройством очистки сжатого воздуха от воды, масел и твердых микрочастиц. Для получения требуемого класса чистоты сжатого воздуха требуется использование соответствующих дополнительных устройств очистки. Запрещается применять компрессор в бытовых и медицинских целях. Технические характеристики Напряжение питания: 220 В Потребляемая мощность: 2,2 кВт Шумность: 80 дБ Тип ресивера: Горизонтальный. Давление: 10 бар Комплектация: Компрессор поршневой 1 шт. в коробке.",
+    "oldSeoTitle": "Компрессор поршневой",
+    "oldSeoDescription": null,
+    "specs": {
+      "Гарантия": "12 месяцев",
+      "Привод": "Ременной",
+      "Напряжение питания": "220 В",
+      "Объём ресивера": "100 литров",
+      "Страна производителя": "Россия",
+      "Артикул": "СБ4/С-100.LB30А"
+    },
+    "categoryTrail": "Компрессоры › Поршневые компрессоры",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/84/84fb693a549ac6634c44298089eb1db73da1bda9/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/e9/e97ef8036fb64b0e4b64d49dccdf130aa18eed07/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/7b/7b66c560557ba691c8d0ad59574599e0d51a9a5b/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:porshnevye-kompressory"
+  },
+  {
+    "id": "d4a8f01e-06e4-487b-9f25-ecbd2bedd04f",
+    "slug": "konduktor-dlya-sverleniya-otverstii",
+    "name": "Кондуктор для сверления отверстий",
+    "brand": "RockFORCE",
+    "category": "Сверла, фрезы наборы",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/ruchnoi-instrument-metalloobrabotka/metalloobrabotka-sverla-frezy-nabory",
+    "sku": "RF-44120( кондуктор)",
+    "supplierShort": null,
+    "supplierDescription": "Кондуктор для сверления предназначен для точного и быстрого сверления отверстий на деревянных изделиях. Универсальный комплект направляющих для сверления отверстий обеспечивает точное позиционирование сверла, легко фиксируется на деревянных поверхностях, прост в использовании. Шаблон для сверления изготоволен из высококачественного ABS пластика и нержавеющей стали и гарантирует высокую долговечность. Могут быть использованы сверла 6, 8 и 10 мм.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.242",
+      "Бренд": "RockFORCE"
+    },
+    "categoryTrail": "Ручной инструмент › Металлообработка › Сверла, фрезы наборы",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/c9/c908c8ebe11e90a87aacc4e83c1d01b327b30c2b/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/c9/c9b3b5533f0e4df2bce21fe596af140c9ac5a831/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/3e/3e20beb94a291b16d1d46d2ba8c06083aacc9de5/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:metalloobrabotka-sverla-frezy-nabory"
+  },
+  {
+    "id": "1519c3f1-7ab5-4c71-88a9-f848b077ebed",
+    "slug": "konduktor-dlya-sverleniya-otverstii-nabor-35pr",
+    "name": "Кондуктор для сверления отверстий, набор 35пр.",
+    "brand": "RockFORCE",
+    "category": "Сверла, фрезы наборы",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/ruchnoi-instrument-metalloobrabotka/metalloobrabotka-sverla-frezy-nabory",
+    "sku": "RF-44120C",
+    "supplierShort": null,
+    "supplierDescription": "Кондуктор шаблон с косым отверстием изготовлен из АБС-пластика и металлической втулкой для сверления используется при закреплении деталей под углом 90°. Возможно регулрование расстояния между отверстиями (20-80мм), подходит для диагонального сверления отверстий. Угол наклона: 15 градусов. Материал: АБС и металл. Комплектация: - кондуктор сверлильный с двумя отверстиями и регулированием расстояния между ними; - ступенчатое сверло Ø9,5 мм (⅜\"); - ограничительное кольцо; - шестигранник; - саморезы с редкой резьбой 3,8х38мм 20шт; - заглушки 10шт.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.85",
+      "Бренд": "RockFORCE"
+    },
+    "categoryTrail": "Ручной инструмент › Металлообработка › Сверла, фрезы наборы",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/21/213c33e235479d0fda65f94f63db1a2f72bde6db/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/da/da86081cab5aa434a173bbcd4e2bcf2ecd2ee8da/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/f8/f8a85b75984a338a747253a006c94fb777c397d1/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:metalloobrabotka-sverla-frezy-nabory"
+  },
+  {
+    "id": "b9494fb7-821c-44a8-bb5d-3fcc73987f5d",
+    "slug": "konduktor-dlya-sverleniya-otverstii-nabor-35pr-rf-44120b",
+    "name": "Кондуктор для сверления отверстий, набор 35пр.",
+    "brand": "RockFORCE",
+    "category": "Сверла, фрезы наборы",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/ruchnoi-instrument-metalloobrabotka/metalloobrabotka-sverla-frezy-nabory",
+    "sku": "RF-44120B",
+    "supplierShort": null,
+    "supplierDescription": "Кондуктор шаблон с косым отверстием изготовлен из АБС-пластика и металлической втулкой для сверления используется при закреплении деталей под углом 90°. Шкала четкая и может регулироваться в зависимости от толщины пластины (0,5–1,5 дюйма)(12,7-38,1 мм), подходит для диагонального сверления отверстий. Угол наклона: 15 градусов. Материал: АБС и металл. Комплектация: - кондуктор сверлильный с двумя отверстиями; - ступенчатое сверло Ø9,5 мм (⅜\"); - ограничительное кольцо; - шестигранник; - саморезы с редкой резьбой 3,8х38мм 20шт; - заглушки 10шт.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.77",
+      "Бренд": "RockFORCE"
+    },
+    "categoryTrail": "Ручной инструмент › Металлообработка › Сверла, фрезы наборы",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b971c25187b32319329e875527a830c2111c580/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/94/947e443b539a7a187e615cb616b71e08ff107d91/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/7e/7e1fb876930592d18acb4277657ae15452d03889/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:metalloobrabotka-sverla-frezy-nabory"
+  },
+  {
+    "id": "58a63c7d-e526-49b0-b000-1da032fb3f1b",
+    "slug": "konduktor-dlya-sverleniya-otverstii-nabor-4pr",
+    "name": "Кондуктор для сверления отверстий, набор 4пр.",
+    "brand": "RockFORCE",
+    "category": "Сверла, фрезы наборы",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/ruchnoi-instrument-metalloobrabotka/metalloobrabotka-sverla-frezy-nabory",
+    "sku": "RF-24091",
+    "supplierShort": null,
+    "supplierDescription": "Кондуктор шаблон с косым отверстием изготовлен из АБС-пластика и металлической втулкой для сверления используется при закреплении деталей под углом 90°. Шкала четкая и используется в зависимости от толщины пластины (0-100 мм), подходит для диагонального сверления отверстий. Угол наклона: 15 градусов. Материал: АБС и металл. Комплектация: - кондуктор сверлильный с одним отверстием; - ступенчатое сверло Ø9,5 мм (⅜\"\"); - ограничительное кольцо; - шестигранник.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.18",
+      "Бренд": "RockFORCE"
+    },
+    "categoryTrail": "Ручной инструмент › Металлообработка › Сверла, фрезы наборы",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/cd/cd2404b8f7055bca10902eedf27d204255e5a539/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/2f/2fde79028bf0c36e7f21a98fc4490102316ec236/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/66/669e05a4907b257657d6d4710739eb7ae20773c2/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:metalloobrabotka-sverla-frezy-nabory"
+  },
+  {
+    "id": "520f3392-17af-43c1-9204-ad91d394ad7e",
+    "slug": "nabor-pazovyh-frez-1-4-dyuima-6sht-bosch-2607017467",
+    "name": "Набор пазовых фрез 1/4 дюйма (6шт) BOSCH",
+    "brand": "Bosch",
+    "category": "Фрезерование",
+    "root": "osnastka-k-elektroinstrumentu",
+    "categoryPath": "osnastka-k-elektroinstrumentu/frezerovanie",
+    "sku": "2607017467",
+    "supplierShort": "Набор из 6 фрез 2607017467 предназначен для выборки и отделки пазов в дереве Набор поставляется в удобном, закрывающемся пластиковом контейнере Твердосплавные режущие кромки увеличивают срок службы в 2,5 раза Шестигранный ключ и подшипники в комплекте Высокий уровень безопасности и производительности гарантированы международным стандартом EN 847 Набор из 6 фрез 2607017467 - это универсальная подборка с наиболее используемыми типами пазовых фрез Характеристики Диаметр хвостовика 14 Тип фрез Прямая фреза с 2 зубцами Прямая фреза с 2 зубцами Прямая фреза с 2 зубцами Прямая фреза с 3 зубцами Прямая фреза с 3 зубцами Прямая фреза с 3 зубцами",
+    "supplierDescription": "Набор из 6 фрез 2607017467 предназначен для выборки и отделки пазов в дереве Набор поставляется в удобном, закрывающемся пластиковом контейнере Твердосплавные режущие кромки увеличивают срок службы в 2,5 раза Шестигранный ключ и подшипники в комплекте Высокий уровень безопасности и производительности гарантированы международным стандартом EN 847 Набор из 6 фрез 2607017467 - это универсальная подборка с наиболее используемыми типами пазовых фрез Характеристики Диаметр хвостовика 14 Тип фрез Прямая фреза с 2 зубцами Прямая фреза с 2 зубцами Прямая фреза с 2 зубцами Прямая фреза с 3 зубцами Прямая фреза с 3 зубцами Прямая фреза с 3 зубцами",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Назначение": "Для общестроительных работ",
+      "Страна изготовления": "Китай",
+      "Габариты ДxШxВ, см": "18 x 11 x 5",
+      "Вес с упаковкой, кг": "0.481"
+    },
+    "categoryTrail": "Оснастка к электроинструменту › Фрезерование",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/34/342f063ec3b4f953248c9421ae52c8c9a9932452/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:frezerovanie"
+  },
+  {
+    "id": "2133e2aa-848e-4f71-ad31-9549de88bfa3",
+    "slug": "tolsen-ruletka-izmeritelnaya-10-m-magnitnyi-kryuk",
+    "name": "TOLSEN Рулетка измерительная 10 м, магнитный крюк",
+    "brand": "TOLSEN",
+    "category": "Рулетки, мерные ленты",
+    "root": "izmeritelnyi-instrument",
+    "categoryPath": "izmeritelnyi-instrument/ruletki-mernye-lenty",
+    "sku": "TT36006",
+    "supplierShort": "ОПИСАНИЕ Предел измерений 10 метров / 33 ft Система измерений метрическая / имперская Ширина полотна 25 мм Магнитный крюк есть Клипса для ремня есть Материалы сталь, термопластичная резина, пластик, капрон Размеры 158×95×46 мм Вес 0,495…",
+    "supplierDescription": "ОПИСАНИЕ Предел измерений 10 метров / 33 ft Система измерений метрическая / имперская Ширина полотна 25 мм Магнитный крюк есть Клипса для ремня есть Материалы сталь, термопластичная резина, пластик, капрон Размеры 158×95×46 мм Вес 0,495 кг Назначение Применяется при работах, связанных с выполнением замеров деталей, комплектующих, строительных материалов, размеров и расстояний. Рулетка измерительная найдёт применение как в профессиональной сфере при выполнении строительных, слесарных и прочих работ, так и дома или на даче. Качество и гарантия Инструменты соответствуют требованиям международного стандарта качества. Мы гарантируем надёжность в течение всего срока службы инструмента. Об условиях предоставления гарантии вы можете узнать в соответствующем разделе. Область применения Станции технического обслуживания автомобилей (СТО), автосервисы, автомастерские, промышленность, производство, строительство.",
+    "oldSeoTitle": "Рулетку измерительную",
+    "oldSeoDescription": null,
+    "specs": {
+      "Гарантия": "12 месяцев",
+      "Страна изготовления": "Китай",
+      "Вес": "0.495",
+      "Габариты (ДхШхВ)": "158×95×46 мм",
+      "Артикул": "TT36006"
+    },
+    "categoryTrail": "Измерительный инструмент › Рулетки, мерные ленты",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/52/5270edaa9f481c472ed16e4354a3c863b4c99c20/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/9f/9f07ac97b7b43f5af4e1b2e08dd7b60564772429/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/40/403f6f93289d16a58b91785ac5824a21f16a84ca/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:ruletki-mernye-lenty"
+  },
+  {
+    "id": "07c9b598-87a2-4fdb-b81a-c84ca0c70e08",
+    "slug": "tolsen-ruletka-izmeritelnaya-3-m",
+    "name": "TOLSEN Рулетка измерительная 3 м",
+    "brand": "TOLSEN",
+    "category": "Рулетки, мерные ленты",
+    "root": "izmeritelnyi-instrument",
+    "categoryPath": "izmeritelnyi-instrument/ruletki-mernye-lenty",
+    "sku": "TT35991S",
+    "supplierShort": "ОПИСАНИЕ Предел измерений 3 метра Система измерений метрическая Ширина полотна 16 мм Магнитный крюк нет Клипса для ремня есть Материалы сталь, пластик Упаковка пластиковый держатель Размеры 100×65×38 мм Вес 0,105 кг Назначение Применяется…",
+    "supplierDescription": "ОПИСАНИЕ Предел измерений 3 метра Система измерений метрическая Ширина полотна 16 мм Магнитный крюк нет Клипса для ремня есть Материалы сталь, пластик Упаковка пластиковый держатель Размеры 100×65×38 мм Вес 0,105 кг Назначение Применяется при работах, связанных с выполнением замеров деталей, комплектующих, строительных материалов, размеров и расстояний. Рулетка измерительная найдёт применение как в профессиональной сфере при выполнении строительных, слесарных и прочих работ, так и дома или на даче. Качество и гарантия Инструменты соответствуют требованиям международного стандарта качества. Мы гарантируем надёжность в течение всего срока службы инструмента. Об условиях предоставления гарантии вы можете узнать в соответствующем разделе. Область применения Станции технического обслуживания автомобилей (СТО), автосервисы, автомастерские, промышленность, производство, строительство.",
+    "oldSeoTitle": "Рулетку измерительную",
+    "oldSeoDescription": null,
+    "specs": {
+      "Гарантия": "12 месяцев",
+      "Страна изготовления": "Китай",
+      "Вес": "0.105",
+      "Габариты (ДхШхВ)": "100×65×38 мм",
+      "Артикул": "TT35991S"
+    },
+    "categoryTrail": "Измерительный инструмент › Рулетки, мерные ленты",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/00/003b4b930bf891b9b5ebc4279eda835e7b28a806/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/9f/9f07ac97b7b43f5af4e1b2e08dd7b60564772429/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:ruletki-mernye-lenty"
+  },
+  {
+    "id": "92bd502c-abe8-464b-9c9f-38d18a8c922d",
+    "slug": "tolsen-ruletka-izmeritelnaya-3-m-magnitnyi-kryuk",
+    "name": "TOLSEN Рулетка измерительная 3 м, магнитный крюк",
+    "brand": "TOLSEN",
+    "category": "Рулетки, мерные ленты",
+    "root": "izmeritelnyi-instrument",
+    "categoryPath": "izmeritelnyi-instrument/ruletki-mernye-lenty",
+    "sku": "TT36002",
+    "supplierShort": "ОПИСАНИЕ Предел измерений 3 метра / 10 ft Система измерений метрическая / имперская Ширина полотна 16 мм Магнитный крюк есть Клипса для ремня есть Материалы сталь, термопластичная резина, пластик, капрон Размеры 110×68×36 мм Вес 0,131 кг…",
+    "supplierDescription": "ОПИСАНИЕ Предел измерений 3 метра / 10 ft Система измерений метрическая / имперская Ширина полотна 16 мм Магнитный крюк есть Клипса для ремня есть Материалы сталь, термопластичная резина, пластик, капрон Размеры 110×68×36 мм Вес 0,131 кг Назначение Применяется при работах, связанных с выполнением замеров деталей, комплектующих, строительных материалов, размеров и расстояний. Рулетка измерительная найдёт применение как в профессиональной сфере при выполнении строительных, слесарных и прочих работ, так и дома или на даче. Качество и гарантия Инструменты соответствуют требованиям международного стандарта качества. Мы гарантируем надёжность в течение всего срока службы инструмента. Об условиях предоставления гарантии вы можете узнать в соответствующем разделе. Область применения Станции технического обслуживания автомобилей (СТО), автосервисы, автомастерские, промышленность, производство, строительство.",
+    "oldSeoTitle": "Рулетку измерительную",
+    "oldSeoDescription": null,
+    "specs": {
+      "Гарантия": "12 месяцев",
+      "Страна изготовления": "Китай",
+      "Вес": "0.131",
+      "Габариты (ДхШхВ)": "110×68×36 мм",
+      "Артикул": "TT36002"
+    },
+    "categoryTrail": "Измерительный инструмент › Рулетки, мерные ленты",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/28/28fb7ce360f1c5b53596cc5173f12960a9784443/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/9f/9f07ac97b7b43f5af4e1b2e08dd7b60564772429/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/4a/4aa0411166313892f24fbda0c884b3c8d87228f0/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:ruletki-mernye-lenty"
+  },
+  {
+    "id": "a9259ff1-f8ba-480c-a1c1-2141ab8ca6fb",
+    "slug": "asimeto-606-54-5-uroven-ramnyi-0-05-mm-m-300-300-46-mm",
+    "name": "ASIMETO 606-54-5 Уровень рамный, 0,05 мм/м, 300*300*46 мм.",
+    "brand": "ASIMETO",
+    "category": "Уровни",
+    "root": "izmeritelnyi-instrument",
+    "categoryPath": "izmeritelnyi-instrument/urovni",
+    "sku": "606-54-5",
+    "supplierShort": "Уровень рамный применяется для контроля горизонтального или вертикального положения плоской или цилиндрической поверхности, кроме того, с его помощью можно проверять прямолинейность и плоскостность расположенной по горизонтали плоской или…",
+    "supplierDescription": "Уровень рамный применяется для контроля горизонтального или вертикального положения плоской или цилиндрической поверхности, кроме того, с его помощью можно проверять прямолинейность и плоскостность расположенной по горизонтали плоской или цилиндрической поверхности. Благодаря рамному уровню с призматической поверхностью и надежной установкой на измеряемых поверхностях, обеспечивается высокая точность измерений. Область применения – все отрасли машиностроительного производства.",
+    "oldSeoTitle": "Уровень",
+    "oldSeoDescription": null,
+    "specs": {
+      "Артикул": "606-54-5"
+    },
+    "categoryTrail": "Измерительный инструмент › Уровни",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/80/80bc953122e4d4eeef5ff6e8a6b4d91eb457fee2/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/55/55fbab545cccbb0bb1115e9a24aa25ccd4a05a4c/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/5f/5f1bc1c18c54cd7d544ea6b7a7b7fc26e7d9e47e/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:urovni"
+  },
+  {
+    "id": "930704ca-edd7-4bf4-827b-c0f9803baf01",
+    "slug": "gidrouroven-10m-volat-23050-10",
+    "name": "Гидроуровень 10м ВОЛАТ",
+    "brand": "ВОЛАТ",
+    "category": "Уровни",
+    "root": "izmeritelnyi-instrument",
+    "categoryPath": "izmeritelnyi-instrument/urovni",
+    "sku": "23050-10",
+    "supplierShort": "ВОЛАТ Ручной инструмент и оснастка",
+    "supplierDescription": "ВОЛАТ Ручной инструмент и оснастка",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Назначение": "Для общестроительных работ",
+      "Длина, м": "10.",
+      "Описание": "Комплект",
+      "Страна изготовления": "Россия",
+      "Вес с упаковкой, кг": "0.42",
+      "Габариты ДxШxВ, см": "18 x 18 x 7"
+    },
+    "categoryTrail": "Измерительный инструмент › Уровни",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/91/91d95d37b3a7129c07302579e690c42d164c1c96/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:urovni"
+  },
+  {
+    "id": "bb967563-1ee5-42c1-b848-47b9c2840f99",
+    "slug": "licota-apt-36009-perestavnye-kleshchi-240-mm",
+    "name": "Licota APT-36009 Переставные клещи 240 мм",
+    "brand": "Licota",
+    "category": "Клещи",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/sharnirno-gubcevyi-instrument/kleshchi",
+    "sku": "APT-36009",
+    "supplierShort": "Переставные клещи Licota APT-36009 — шарнирно-губцевый инструмент с удобными рукоятками и губками из закаленной стали. Инструмент применяют для фиксации заготовок, в работах с деталями круглого профиля, а также для откручивания гаек.",
+    "supplierDescription": "Переставные клещи Licota APT-36009 — шарнирно-губцевый инструмент с удобными рукоятками и губками из закаленной стали. Инструмент применяют для фиксации заготовок, в работах с деталями круглого профиля, а также для откручивания гаек.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна производителя": "ТАЙВАНЬ (КИТАЙ)",
+      "Тип клещей": "Переставные",
+      "Размеры ключей, мм": "110",
+      "Гарантия": "12 месяцев",
+      "Вес": "0.475",
+      "Артикул": "APT-36009"
+    },
+    "categoryTrail": "Ручной инструмент › Шарнирно-губцевый инструмент › Клещи",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/af/af6430f55e598ad496b8f79adea71bcce003d7ed/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/fd/fd7c0704da807b7da48e8755f341e8fe28cd53ab/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/03/03169c0026d9a8e527298204813c27b07f50bd98/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:kleshchi"
+  },
+  {
+    "id": "74dc288e-f1a1-42ca-a208-46511b11d48c",
+    "slug": "licota-apt-36013a-perestavnye-kleshchi-s-fiksatorom-180-mm",
+    "name": "Licota APT-36013A Переставные клещи с фиксатором 180 мм",
+    "brand": "Licota",
+    "category": "Клещи",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/sharnirno-gubcevyi-instrument/kleshchi",
+    "sku": "APT-36013A",
+    "supplierShort": "Переставные клещи Licota APT-APT-36013A — шарнирно-губцевый инструмент с удобными рукоятками и губками из закаленной стали. Инструмент применяют для фиксации заготовок, в работах с деталями круглого профиля, а также для откручивания гаек.…",
+    "supplierDescription": "Переставные клещи Licota APT-APT-36013A — шарнирно-губцевый инструмент с удобными рукоятками и губками из закаленной стали. Инструмент применяют для фиксации заготовок, в работах с деталями круглого профиля, а также для откручивания гаек. Предусмотрена возможность самофиксации инструмента на гайках и трубах за счет специального механизма.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна производителя": "ТАЙВАНЬ (КИТАЙ)",
+      "Тип клещей": "Переставные",
+      "Размеры ключей, мм": "110",
+      "Гарантия": "12 месяцев",
+      "Вес": "0.205",
+      "Артикул": "APT-36013A"
+    },
+    "categoryTrail": "Ручной инструмент › Шарнирно-губцевый инструмент › Клещи",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/42/42d29935b711a392973a21cbc425d421a6454476/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/db/dbed526edf5bc26bde785fa650c30fa5f6b911e8/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/f9/f9c857a25b7ce5edbb09b398db07cf1c19834a11/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:kleshchi"
+  },
+  {
+    "id": "9964968e-320d-4177-a16a-e891594bc520",
+    "slug": "licota-apt-36013c-perestavnye-kleshchi-s-fiksatorom-300-mm",
+    "name": "Licota APT-36013C Переставные клещи с фиксатором 300 мм",
+    "brand": "Licota",
+    "category": "Клещи",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/sharnirno-gubcevyi-instrument/kleshchi",
+    "sku": "APT-36013C",
+    "supplierShort": "Переставные клещи Licota APT-36013C — шарнирно-губцевый инструмент с удобными рукоятками и губками из закаленной стали. Инструмент применяют для фиксации заготовок, в работах с деталями круглого профиля, а также для откручивания гаек.…",
+    "supplierDescription": "Переставные клещи Licota APT-36013C — шарнирно-губцевый инструмент с удобными рукоятками и губками из закаленной стали. Инструмент применяют для фиксации заготовок, в работах с деталями круглого профиля, а также для откручивания гаек. Предусмотрена возможность самофиксации инструмента на гайках и трубах за счет специального механизма.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна производителя": "ТАЙВАНЬ (КИТАЙ)",
+      "Тип клещей": "Переставные",
+      "Размеры ключей, мм": "110",
+      "Гарантия": "12 месяцев",
+      "Вес": "0.585",
+      "Артикул": "APT-36013C"
+    },
+    "categoryTrail": "Ручной инструмент › Шарнирно-губцевый инструмент › Клещи",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/ae/ae952a677ff5322308d943da4d1e227be0cde859/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/71/71f2e7e8eb6c667b67cb67aa337ac043cf3bfbfe/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/05/0530d03d42e35fd05c4d1d03a698d543f5973605/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:kleshchi"
+  },
+  {
+    "id": "775d2a44-b048-4d4d-ab20-aef398d9efb2",
+    "slug": "licota-apt-36109c-perestavnye-kleshchi-groove-joint-250-mm",
+    "name": "Licota APT-36109C Переставные клещи \"groove joint\" 250 мм",
+    "brand": "Licota",
+    "category": "Клещи",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/sharnirno-gubcevyi-instrument/kleshchi",
+    "sku": "APT-36109C",
+    "supplierShort": "Переставные клещи Licota APT-36109C — шарнирно-губцевый инструмент с удобными рукоятками и губками из закаленной стали. Инструмент применяют для фиксации заготовок, в работах с деталями круглого профиля, а также для откручивания гаек.",
+    "supplierDescription": "Переставные клещи Licota APT-36109C — шарнирно-губцевый инструмент с удобными рукоятками и губками из закаленной стали. Инструмент применяют для фиксации заготовок, в работах с деталями круглого профиля, а также для откручивания гаек.",
+    "oldSeoTitle": "Licota APT-36109C Переставные клещи &quot;groove joint&quot; 250 мм",
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна производителя": "ТАЙВАНЬ (КИТАЙ)",
+      "Тип клещей": "Переставные",
+      "Размеры ключей, мм": "110",
+      "Гарантия": "12 месяцев",
+      "Вес": "0.415",
+      "Артикул": "APT-36109C"
+    },
+    "categoryTrail": "Ручной инструмент › Шарнирно-губцевый инструмент › Клещи",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/4d/4d70cc2120513262cc3920118e500a051c6decd8/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:kleshchi"
+  },
+  {
+    "id": "200e1c5b-7497-4dcb-bc01-beae8a23f881",
+    "slug": "bita-milwaukee-ph2-25mm-25sht-4932399587",
+    "name": "Бита Milwaukee PH2 25мм 25шт (4932399587)",
+    "brand": "Milwaukee",
+    "category": "Биты для шуруповерта",
+    "root": "osnastka-k-elektroinstrumentu",
+    "categoryPath": "osnastka-k-elektroinstrumentu/osnastka-dlya-drelei-shurupovertov/bity-dlya-shurupoverta",
+    "sku": "4932399587",
+    "supplierShort": "Бита Milwaukee PH2 25мм 25шт (4932399587) (60HRC, качество стали: S2, для использования с ударными шуруповертами, закаленная лазером, наконечник подвергается специальной закалке при температуре до 870°C)",
+    "supplierDescription": "Бита Milwaukee PH2 25мм 25шт (4932399587) (60HRC, качество стали: S2, для использования с ударными шуруповертами, закаленная лазером, наконечник подвергается специальной закалке при температуре до 870°C)",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Рабочий профиль": "PHILLIPS(PH)",
+      "Артикул": "4932399587"
+    },
+    "categoryTrail": "Оснастка к электроинструменту › Оснастка для дрелей, шуруповертов › Биты для шуруповерта",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/54/54f52793bdd821ff92ccde6aa1021234eb75846e/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:bity-dlya-shurupoverta"
+  },
+  {
+    "id": "3d2a5347-30f9-4bbd-9036-981bce6248bd",
+    "slug": "bita-milwaukee-ph3-25mm-25sht-4932399588-2",
+    "name": "Бита Milwaukee PH3 25мм 25шт (4932399588)",
+    "brand": "Milwaukee",
+    "category": "Биты для шуруповерта",
+    "root": "osnastka-k-elektroinstrumentu",
+    "categoryPath": "osnastka-k-elektroinstrumentu/osnastka-dlya-drelei-shurupovertov/bity-dlya-shurupoverta",
+    "sku": "4932399588",
+    "supplierShort": "Бита Milwaukee PH3 25мм 25шт (4932399588) (твердость: 60HRC, для использования с ударными шуруповертами, закаленная лазером, наконечник подвергается специальной закалке при температуре до 870°C)",
+    "supplierDescription": "Бита Milwaukee PH3 25мм 25шт (4932399588) (твердость: 60HRC, для использования с ударными шуруповертами, закаленная лазером, наконечник подвергается специальной закалке при температуре до 870°C)",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Тип": "Набор бит",
+      "Комплектация": "Набор бит, упаковка",
+      "Применение": "Универсальный",
+      "Длина, мм": "25",
+      "Страна происхождения": "ИТАЛИЯ",
+      "Особенности": "Твердость: 60HRC",
+      "Рабочий профиль": "PHILLIPS(PH)",
+      "Назначение": "Для шуруповерта",
+      "Количество, шт": "25",
+      "Артикул": "4932399588"
+    },
+    "categoryTrail": "Оснастка к электроинструменту › Оснастка для дрелей, шуруповертов › Биты для шуруповерта",
+    "photos": [
+      "https://dukon.by/upload/iblock/ea4/n8vrzfgytdm5x688pli1qcr5gt2uaidc/51ac0012-e08f-466f-aa53-17009b8ae0a7.jpg"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:bity-dlya-shurupoverta"
+  }
+]

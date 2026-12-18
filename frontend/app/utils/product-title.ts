@@ -39,12 +39,63 @@ export function searchTitleName(name: string): string {
     .replace(/\.+$/, '')
 }
 
+export type ProductTitleOffer = {
+  price?: number | null
+  currency?: string | null
+  priceFrom?: boolean
+}
+
+const BUY_WORD = /(^|[^\p{L}])купить(?![\p{L}])/iu
+const HAS_PRICE = /\d[\d\s,.]*\s*(?:byn|руб|р\.)/iu
+
+/** Компактная цена для `<title>` и сниппета: «2 185 BYN», «64,50 BYN». */
+export function formatCompactPrice(
+  value: number | null | undefined,
+  currency?: string | null,
+  priceFrom?: boolean,
+): string | null {
+  if (value == null || !Number.isFinite(value) || value <= 0) return null
+  const code = currency?.trim().toUpperCase()
+  const unit = code && /^[A-Z]{3}$/.test(code) ? code : 'BYN'
+  const hasKopecks = Math.round(value * 100) % 100 !== 0
+  const formatted = new Intl.NumberFormat('ru-BY', {
+    minimumFractionDigits: hasKopecks ? 2 : 0,
+    maximumFractionDigits: hasKopecks ? 2 : 0,
+  })
+    .format(value)
+    .replace(/\u00a0/g, ' ')
+  return `${priceFrom ? 'от ' : ''}${formatted} ${unit}`
+}
+
 /**
- * Google cuts a title at about 60 characters and puts the site name above it
- * anyway, so « | Gost.by» is added only where it still fits: on 43 % of names
- * it pushed the sizes and the article out of sight.
+ * Собирает `<title>` карточки товара для Google и Яндекса: добавляет
+ * коммерческий маркер «купить», актуальную цену (если есть и ещё не указана)
+ * и «| Gost.by» в пределах длины, которую не обрезает выдача.
  */
-export function productPageTitle(title: string): string {
-  const suffixed = `${title} | Gost.by`
-  return suffixed.length <= 70 ? suffixed : title
+export function productPageTitle(title: string, offer?: ProductTitleOffer): string {
+  const clean = title.trim()
+  if (!clean) return 'Товар | Gost.by'
+
+  const price = !HAS_PRICE.test(clean)
+    ? formatCompactPrice(offer?.price, offer?.currency, offer?.priceFrom)
+    : null
+
+  if (price) {
+    const hasBuy = BUY_WORD.test(clean)
+    const candidates = hasBuy
+      ? [`${clean} — ${price} | Gost.by`, `${clean} — ${price}`]
+      : [
+          `${clean} — купить, ${price} | Gost.by`,
+          `${clean} — ${price} | Gost.by`,
+          `${clean} — купить, ${price}`,
+          `${clean} — ${price}`,
+        ]
+    for (const candidate of candidates) {
+      const limit = candidate.endsWith('| Gost.by') ? 75 : 78
+      if (candidate.length <= limit) return candidate
+    }
+  }
+
+  const suffixed = `${clean} | Gost.by`
+  return suffixed.length <= 70 ? suffixed : clean
 }
