@@ -33,3 +33,22 @@ test('the site name only where the title still fits', () => {
   const long = 'GARWIN INDUSTRIAL 541011-2-S41 Гайковёрт гидравлический кассетный; 41 мм'
   assert.equal(productPageTitle(long), long)
 })
+
+test('title appends buy trigger and live price when they fit', () => {
+  assert.equal(
+    productPageTitle('Наковальня 30 кг JBC', { price: 245, currency: 'BYN' }),
+    'Наковальня 30 кг JBC — купить, 245 BYN | Gost.by'
+  )
+  assert.equal(
+    productPageTitle('Снегоуборщик ASILAK SBG-756, 7 л. с., 56 см', { price: 2185, currency: 'BYN' }),
+    'Снегоуборщик ASILAK SBG-756, 7 л. с., 56 см — купить, 2 185 BYN | Gost.by'
+  )
+  assert.equal(
+    productPageTitle('Верстак слесарный Верстакофф FBK 205.357-2F 2000 мм сталь 5 мм', { price: 10395.82, currency: 'BYN' }),
+    'Верстак слесарный Верстакофф FBK 205.357-2F 2000 мм сталь 5 мм — 10 395,82 BYN'
+  )
+  assert.equal(
+    productPageTitle('Трещотка Ombra 281201', { price: 64.5, currency: 'BYN', priceFrom: true }),
+    'Трещотка Ombra 281201 — купить, от 64,50 BYN | Gost.by'
+  )
+})
