@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-19",
+  "totalCards": 1660,
+  "totalFields": 6640,
+  "checkPass": "1660/1660 (0 FAIL, 0 WARN)",
+  "published": {
+    "written": 1660,
+    "skipped": 0,
+    "failed": 0,
+    "smokeFirst": 1,
+    "batchRest": 1659
+  },
+  "byWave": {
+    "wave1": 280,
+    "agy-claude-w1": 100,
+    "agy-claude-w2": 100,
+    "agy-gemini-w1": 160,
+    "claude-cli-w1": 500,
+    "claude-cli-w2": 520
+  },
+  "byTier": {
+    "tier1-gsc-top20-w5": 18,
+    "tier2-traffic": 27,
+    "tier3-first-screen": 355,
+    "tier3-page2-3": 1260
+  },
+  "medianLengths": {
+    "seoTitle": 56,
+    "seoDescription": 148,
+    "descriptionShort": 141,
+    "descriptionFull": 968
+  },
+  "remeasureDate": "2027-01-09"
+}
