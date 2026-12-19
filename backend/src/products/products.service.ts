@@ -173,21 +173,57 @@ const PUBLIC_IMAGES = {
   select: { id: true, url: true, alt: true },
 } as const;
 
-const LIST_INCLUDE = {
-  brand: true,
+/**
+ * Сколько характеристик печатает карточка: строка каталога рисует четыре
+ * (`productCatalogRow.vue`), плитка — три. `publicSpecs` сначала отсеивает
+ * бумажные и сортирует по важности, поэтому резать можно только после него,
+ * а не через `take` в запросе.
+ */
+const LIST_CARD_SPECS = 4;
+
+/**
+ * Ровно то, что рисует карточка каталога (`CatalogProduct` во
+ * `frontend/app/composables/useProductActions.ts`), и ничего сверх.
+ *
+ * Здесь был `include`, то есть все скаляры строки: описания товара
+ * (`descriptionFull` — до 6 000 знаков, `ai/ai-fields.ts`), его SEO-тексты,
+ * все колонки `Brand` вместе с её описанием и SEO, и все колонки
+ * `Specification` на каждую характеристику. Карточка не печатает ничего из
+ * этого — витрина сама оставляет от товара 20 полей, — но Postgres читал,
+ * API сериализовал, а фронт в своих 384 МБ разбирал полный каталожный текст
+ * двадцати товаров на каждую страницу листинга, включая каждую смену фильтра
+ * (Nitro такие ответы не кэширует).
+ *
+ * `_count: { sourceProducts }` здесь нет и не было намеренно: Prisma
+ * разворачивает его в LEFT JOIN на `SELECT productId, count(*) FROM
+ * SourceProduct GROUP BY productId` — все ~120k предложений группируются на
+ * каждом листинге (7.9 с на «Крепеже», 2026-11-03). Счётчик страницы даёт
+ * `offerCounts()`.
+ */
+const LIST_SELECT = {
+  id: true,
+  slug: true,
+  name: true,
+  sku: true,
+  priceValue: true,
+  oldPrice: true,
+  priceCurrency: true,
+  stockStatus: true,
+  stockQuantity: true,
+  ratingAvg: true,
+  ratingCount: true,
+  brand: { select: { id: true, name: true, slug: true } },
   category: PUBLIC_CATEGORY_SELECT,
   images: PUBLIC_IMAGES,
+  // Из характеристики нужны название и значение; остальные её колонки
+  // (`canonicalKey`, `group`, флаги фильтруемости) — служебные.
   productSpecs: {
-    include: { specification: true },
+    select: { value: true, specification: { select: { name: true } } },
   },
-  // No `_count: { sourceProducts }` here on purpose: Prisma turns it into a
-  // LEFT JOIN on `SELECT productId, count(*) FROM SourceProduct GROUP BY
-  // productId` — all ~120k offers grouped on every listing (7.9 s for
-  // «Крепеж», 2026-11-03). The page's own counts come from `offerCounts()`.
-} satisfies Prisma.ProductInclude;
+} satisfies Prisma.ProductSelect;
 
 type ListProduct = Prisma.ProductGetPayload<{
-  include: typeof LIST_INCLUDE;
+  select: typeof LIST_SELECT;
 }>;
 
 /**
@@ -265,14 +301,24 @@ export const PUBLIC_PRODUCT_FIELDS = [
  */
 const OWN_SEO_FIELDS = ['seoTitle', 'seoDescription'] as const;
 
-/** Drops the admin-only columns from a row headed for a public response. */
-function toPublicProduct<
-  T extends Partial<Record<AdminOnlyProductField, unknown>>,
->(product: T): Omit<T, AdminOnlyProductField> {
-  const rest: Record<string, unknown> = { ...product };
+/**
+ * Drops the admin-only columns from a row headed for a public response.
+ *
+ * `T extends object`, не `Partial<Record<AdminOnlyProductField, …>>`: выборка
+ * карточки (`LIST_SELECT`) этих колонок уже не просит, и требовать их в типе
+ * значило бы требовать того самого, от чего защищаемся. Проверка остаётся
+ * рантаймовой — она ловит вызывающего, который передаст сюда строку целиком.
+ */
+function toPublicProduct<T extends object>(
+  product: T,
+): Omit<T, AdminOnlyProductField> {
+  const rest = { ...product } as Record<string, unknown>;
+  const locked = product as Partial<
+    Record<'aiLockedFields' | 'lockedFields', unknown>
+  >;
   const own = new Set([
-    ...((product.aiLockedFields as string[] | undefined) ?? []),
-    ...((product.lockedFields as string[] | undefined) ?? []),
+    ...((locked.aiLockedFields as string[] | undefined) ?? []),
+    ...((locked.lockedFields as string[] | undefined) ?? []),
   ]);
   for (const field of OWN_SEO_FIELDS) {
     if (field in rest && !own.has(field)) rest[field] = null;
@@ -948,7 +994,7 @@ export class ProductService {
         status: 'PUBLISHED',
         priceValue: { not: null },
       },
-      include: LIST_INCLUDE,
+      select: LIST_SELECT,
     });
     const offers = await this.offerCounts(products.map((p) => p.id));
     const byId = new Map(products.map((product) => [product.id, product]));
@@ -1181,7 +1227,7 @@ export class ProductService {
             skip,
             take: limit,
             orderBy,
-            include: LIST_INCLUDE,
+            select: LIST_SELECT,
           }),
       this.cachedSummary(
         facetsCacheKey(filter),
@@ -1264,7 +1310,7 @@ export class ProductService {
 
     const rows = await this.prisma.product.findMany({
       where: { id: { in: pageIds } },
-      include: LIST_INCLUDE,
+      select: LIST_SELECT,
     });
     const byId = new Map(rows.map((row) => [row.id, row]));
     return pageIds
@@ -1764,15 +1810,19 @@ function compareFacetValues(a: string, b: string): number {
 /** One catalogue card as `GET /products` lists it. */
 function toListCard(product: ListProduct, offerCount: number) {
   return {
+    // Выборка карточки (`LIST_SELECT`) и так не содержит админских колонок;
+    // это второй рубеж — он ловит нового вызывающего, который передаст сюда
+    // строку целиком.
     ...toPublicProduct(product),
     images: withoutPlaceholderImages(product.images),
-    // The card shows the first three — see `publicSpecs`.
+    // Важные первыми (`publicSpecs`), и только те, что карточка печатает:
+    // в ответе ехали все ~20–40 характеристик товара, а рисуются четыре.
     productSpecs: publicSpecs(
       product.productSpecs.map((productSpec) => ({
         name: productSpec.specification.name,
         value: productSpec.value,
       })),
-    ),
+    ).slice(0, LIST_CARD_SPECS),
     /** Drives the "от X · N предложений" treatment on the card. */
     offerCount,
   };
