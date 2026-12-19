@@ -63,6 +63,63 @@ describe('TtlCache', () => {
     expect(b).toHaveBeenCalledTimes(2);
   });
 
+  /**
+   * `Map.set` существующего ключа оставляет его на прежнем месте очереди, так
+   * что пересчёт протухшего ключа не делал его «свежим» для вытеснения: при
+   * двух местах следующая вставка выбрасывала именно его.
+   */
+  it('moves a recomputed stale key to the back of the queue', async () => {
+    const cache = new TtlCache<string>({ ttlMs: 100, maxEntries: 2 });
+    const a = jest.fn(() => Promise.resolve('a'));
+    const b = jest.fn(() => Promise.resolve('b'));
+    const c = jest.fn(() => Promise.resolve('c'));
+
+    await cache.get('a', a, 0);
+    await cache.get('b', b, 0);
+    // «a» протухла и пересчитана — теперь она свежее «b».
+    await cache.get('a', a, 150);
+    expect(a).toHaveBeenCalledTimes(2);
+    // Третий ключ вытесняет «b», а не только что пересчитанную «a».
+    await cache.get('c', c, 150);
+
+    await cache.get('a', a, 200);
+    expect(a).toHaveBeenCalledTimes(2);
+    await cache.get('b', b, 200);
+    expect(b).toHaveBeenCalledTimes(2);
+  });
+
+  it('drops the stale entry even when compute throws synchronously', async () => {
+    const cache = new TtlCache<number>({ ttlMs: 100, maxEntries: 2 });
+    await cache.get('k', () => Promise.resolve(1), 0);
+
+    expect(() =>
+      cache.get(
+        'k',
+        () => {
+          throw new Error('boom');
+        },
+        150,
+      ),
+    ).toThrow('boom');
+
+    // Ключа в кэше больше нет: место занято не мусором, и следующий вызов
+    // считает заново.
+    const after = jest.fn(() => Promise.resolve(2));
+    await expect(cache.get('k', after, 151)).resolves.toBe(2);
+    expect(after).toHaveBeenCalledTimes(1);
+  });
+
+  it('keeps at least one entry whatever maxEntries says', async () => {
+    for (const maxEntries of [0, -5, 0.5]) {
+      const cache = new TtlCache<number>({ ttlMs: 1_000, maxEntries });
+      const compute = jest.fn(() => Promise.resolve(1));
+      await expect(cache.get('k', compute, 0)).resolves.toBe(1);
+      // Запись пережила вытеснение — цикл не съел её и не завис.
+      await expect(cache.get('k', compute, 1)).resolves.toBe(1);
+      expect(compute).toHaveBeenCalledTimes(1);
+    }
+  });
+
   it('forgets one key or all of them on demand', async () => {
     const cache = new TtlCache<number>({ ttlMs: 1_000, maxEntries: 2 });
     const a = jest.fn(() => Promise.resolve(1));

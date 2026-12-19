@@ -1,4 +1,4 @@
-import { ProductFeedService } from './product-feed.service';
+import { ProductFeedService, SITEMAP_CHUNK } from './product-feed.service';
 import { PrismaService } from '../prisma/prisma.service';
 
 /**
@@ -140,6 +140,68 @@ describe('ProductFeedService.getSitemapEntries', () => {
       image: mirrored('b2'),
       top: true,
     });
+  });
+
+  /**
+   * Второй и следующие проходы: курсор по `id`, свой запрос фото на порцию и
+   * запятая между порциями в готовом JSON. На фикстуре из четырёх товаров
+   * ничего этого не видно — порция кончается, не начавшись.
+   */
+  it('walks the catalogue in chunks, keyed by the last id of the previous one', async () => {
+    const total = SITEMAP_CHUNK + 2;
+    const all: ProductRow[] = Array.from({ length: total }, (_, index) => ({
+      // id отсортированы лексикографически, как их вернул бы Postgres.
+      id: `p${String(index).padStart(6, '0')}`,
+      slug: `tovar-${index}`,
+      contentUpdatedAt: new Date('2026-12-10T09:00:00.000Z'),
+      stockStatus: 'in_stock',
+      listingRank: 3,
+    }));
+    const { service, productFindMany, queryRaw } = buildService();
+    productFindMany.mockImplementation((args) => {
+      const { take, cursor, skip } = args as {
+        take: number;
+        cursor?: { id: string };
+        skip?: number;
+      };
+      const from = cursor
+        ? all.findIndex((row) => row.id === cursor.id) + (skip ?? 0)
+        : 0;
+      return Promise.resolve(all.slice(from, from + take));
+    });
+    // Фото только у последнего товара — так видно, что второй проход
+    // спрашивает свои id, а не переиспользует карту первого.
+    queryRaw.mockImplementation((...args: unknown[]) => {
+      const ids = (args[1] ?? []) as string[];
+      const last = all[all.length - 1].id;
+      return Promise.resolve(
+        ids.includes(last)
+          ? [{ productId: last, url: mirrored('c3'), storedAt: null }]
+          : [],
+      );
+    });
+
+    const entries = await service.getSitemapEntries();
+
+    expect(entries).toHaveLength(total);
+    expect(productFindMany).toHaveBeenCalledTimes(2);
+    // Вторая порция началась после последнего id первой, не с начала.
+    expect(productFindMany.mock.calls[1][0]).toMatchObject({
+      cursor: { id: all[SITEMAP_CHUNK - 1].id },
+      skip: 1,
+    });
+    expect(entries[0]).toMatchObject({ slug: 'tovar-0' });
+    expect(entries[SITEMAP_CHUNK]).toMatchObject({
+      slug: `tovar-${SITEMAP_CHUNK}`,
+    });
+    // Фото нашлось именно у товара из второй порции.
+    expect(entries[total - 1]).toMatchObject({ image: mirrored('c3') });
+    expect(queryRaw).toHaveBeenCalledTimes(2);
+
+    // И в готовом JSON порции склеены запятой, а не слиты в «}{».
+    const json = await service.getSitemapJson();
+    expect(JSON.parse(json)).toHaveLength(total);
+    expect(json).not.toContain('}{');
   });
 
   it('builds the JSON once and shares it with concurrent callers', async () => {

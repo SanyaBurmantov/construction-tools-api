@@ -4,6 +4,7 @@ import { Prisma } from '@prisma/client';
 import { CategoriesService } from '../categories/categories.service';
 import { MEDIA_SLIM_CURSOR_KEY } from '../media/media-slim.service';
 import { PrismaService } from '../prisma/prisma.service';
+import { TtlValue } from '../common/utils/ttl-cache';
 import {
   PLACEHOLDER_IMAGE_MARKERS,
   withoutPlaceholderImages,
@@ -24,12 +25,14 @@ export const FEED_MAX_ITEMS = 5_000;
 
 /** The frontend refreshes its sitemap snapshot hourly; crawlers never come here. */
 const SITEMAP_CACHE_MS = 10 * 60_000;
+/** Фид перечитывают маркетплейсы, а не посетители: часа свежести достаточно. */
+const FEED_CACHE_MS = 60 * 60_000;
 /**
  * Сколько товаров сайтмапа читается за раз. Компромисс: при 5 000 это ~26
  * пар запросов на весь каталог (раз в `SITEMAP_CACHE_MS`, то есть не на
  * каждого посетителя), и одновременно в памяти живёт порция, а не каталог.
  */
-const SITEMAP_CHUNK = 5_000;
+export const SITEMAP_CHUNK = 5_000;
 
 /**
  * Машиночитаемые выгрузки каталога: сайтмап товаров и товарные фиды
@@ -122,7 +125,10 @@ export class ProductFeedService {
       FROM "ProductImage" pi
       LEFT JOIN "ImageMirror" m
              ON m."sourceUrl" = pi."sourceUrl" AND m.status = 'STORED'
-      WHERE pi."productId" IN (${Prisma.join(ids)})
+      -- ANY(массив), а не IN (…): при порции в 5 000 товаров второе означало
+      -- 5 000 отдельных bind-параметров и SQL-строку на десятки килобайт на
+      -- каждый из ~26 проходов. Индекс тот же, ProductImage_productId_idx.
+      WHERE pi."productId" = ANY(${ids}::text[])
         AND ${Prisma.join(
           PLACEHOLDER_IMAGE_MARKERS.map(
             (marker) =>
@@ -219,31 +225,16 @@ export class ProductFeedService {
     return entries;
   }
 
-  private feedJson?: {
-    expires: number;
-    body: Promise<string>;
-    pending: boolean;
-  };
+  private readonly feedJson = new TtlValue<string>(FEED_CACHE_MS);
 
+  /** Готовый фид на час, одной сборкой на всех, кто спросил. */
   getFeedJson(): Promise<string> {
-    const now = Date.now();
-    if (this.feedJson && (this.feedJson.pending || this.feedJson.expires > now))
-      return this.feedJson.body;
-    const body = this.getFeedEntries().then((rows) => JSON.stringify(rows));
-    const entry = { expires: now + 60 * 60_000, body, pending: true };
-    this.feedJson = entry;
-    void body.then(
-      () => {
-        entry.pending = false;
-      },
-      () => {
-        if (this.feedJson === entry) this.feedJson = undefined;
-      },
+    return this.feedJson.get(async () =>
+      JSON.stringify(await this.getFeedEntries()),
     );
-    return body;
   }
 
-  private sitemapJson?: { expires: number; body: Promise<string> };
+  private readonly sitemapJson = new TtlValue<string>(SITEMAP_CACHE_MS);
 
   /**
    * The sitemap list as ready JSON (~12 MB for 126k products), built once per
@@ -254,25 +245,17 @@ export class ProductFeedService {
    * Собирается по порциям и **сериализуется на лету**: готовый массив из 126k
    * объектов нужен был только затем, чтобы `JSON.stringify` прошёл по нему
    * один раз, и держать его рядом с уже готовой строкой — вторая копия
-   * каталога в heap. Куски строки склеиваются в конце одним `join`.
+   * каталога в heap. В `parts` ложится строка на порцию, а не на товар:
+   * 26 кусков вместо 126 тысяч.
    */
   getSitemapJson(): Promise<string> {
-    const now = Date.now();
-    if (this.sitemapJson && this.sitemapJson.expires > now)
-      return this.sitemapJson.body;
-    const body = (async () => {
+    return this.sitemapJson.get(async () => {
       const parts: string[] = [];
       for await (const chunk of this.sitemapChunks()) {
-        for (const entry of chunk) parts.push(JSON.stringify(entry));
+        if (chunk.length)
+          parts.push(chunk.map((entry) => JSON.stringify(entry)).join(','));
       }
       return `[${parts.join(',')}]`;
-    })();
-    const entry = { expires: now + SITEMAP_CACHE_MS, body };
-    this.sitemapJson = entry;
-    // A failure is not cached.
-    body.catch(() => {
-      if (this.sitemapJson === entry) this.sitemapJson = undefined;
     });
-    return body;
   }
 }

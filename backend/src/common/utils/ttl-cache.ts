@@ -22,7 +22,10 @@ export class TtlCache<T> {
 
   constructor(options: { ttlMs: number; maxEntries?: number }) {
     this.ttlMs = options.ttlMs;
-    this.maxEntries = options.maxEntries ?? 1;
+    // Не меньше одной записи: при нуле или отрицательном значении цикл
+    // вытеснения ниже удалял бы и только что посчитанное, а на отрицательном
+    // крутился бы вечно (`delete(undefined)` размер уже не меняет).
+    this.maxEntries = Math.max(1, Math.floor(options.maxEntries ?? 1));
   }
 
   /**
@@ -40,6 +43,11 @@ export class TtlCache<T> {
       this.entries.set(key, hit);
       return hit.value;
     }
+    // Снимаем протухшую запись до расчёта, а не поверх неё: `Map.set`
+    // существующего ключа оставляет его **на прежнем месте** очереди, так что
+    // пересчитанный ключ вытеснялся бы первым, как самый старый — а при
+    // синхронном броске из `compute()` протухшая запись осталась бы висеть.
+    this.entries.delete(key);
     const entry = { at: now, value: compute() };
     this.entries.set(key, entry);
     // Неудачу не держим: следующий вызов считает заново, а не ждёт конца TTL.

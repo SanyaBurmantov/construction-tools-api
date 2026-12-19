@@ -13,15 +13,17 @@ import type { CatalogLanding, CatalogProductsResponse, CategoryPage } from '~/ty
  * `crawlablePages` (пагинатор рисует ссылки или кнопки).
  */
 export function useCatalogSeo(input: {
-  category: Ref<CategoryPage | null | undefined>
-  landing: Ref<CatalogLanding | null>
-  products: Ref<CatalogProductsResponse | null | undefined>
-  priceRange: Ref<{ min: number, max: number } | null>
-  page: Ref<number>
-  sort: Ref<string>
-  search: Ref<string>
+  // Только чтение: всё это приходит из `computed` компонента, и писать сюда
+  // разметке страницы нечего.
+  category: Readonly<Ref<CategoryPage | null | undefined>>
+  landing: Readonly<Ref<CatalogLanding | null>>
+  products: Readonly<Ref<CatalogProductsResponse | null | undefined>>
+  priceRange: Readonly<Ref<{ min: number, max: number } | null>>
+  page: Readonly<Ref<number>>
+  sort: Readonly<Ref<string>>
+  search: Readonly<Ref<string>>
   /** Фильтры сверх адреса: собственный бренд посадочной страницы не в счёт. */
-  extraFiltersCount: Ref<number>
+  extraFiltersCount: Readonly<Ref<number>>
   pageSize: number
 }) {
   const { absoluteUrl, siteUrl } = useSite()
