@@ -299,6 +299,25 @@ export function latestLastmod(urls: SitemapUrl[]) {
   return latest
 }
 
+/**
+ * The same date for a product chunk the index names, without building its URLs.
+ * `/sitemap.xml` reported every chunk's date through `productUrls`, so one
+ * request to the index built a `{ loc, lastmod, image }` object for all ~126k
+ * products — the whole catalogue allocated and thrown away, in a container
+ * with 384 MB — only to take the largest of their dates.
+ */
+export function latestProductLastmod(data: SitemapSnapshot, group: ProductGroup, page: number) {
+  const start = (page - 1) * PRODUCTS_PER_SITEMAP
+  const products = data[group]
+  const end = Math.min(start + PRODUCTS_PER_SITEMAP, products.length)
+  let latest: string | undefined
+  for (let i = start; i < end; i += 1) {
+    const lastmod = products[i]?.lastmod
+    if (lastmod && (!latest || lastmod > latest)) latest = lastmod
+  }
+  return latest
+}
+
 export function escapeXml(value: string) {
   return value
     .replace(/&/g, '&amp;')

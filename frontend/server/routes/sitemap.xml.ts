@@ -3,8 +3,8 @@ import {
   categoryUrls,
   getSitemapSnapshot,
   latestLastmod,
+  latestProductLastmod,
   productChunkCount,
-  productUrls,
   renderSitemapIndex,
   siteOrigin,
   staticUrls,
@@ -33,7 +33,7 @@ export default defineEventHandler(async (event) => {
     for (let page = 1; page <= chunks; page += 1) {
       sitemaps.push({
         loc: `${origin}/sitemap-${group}-${page}.xml`,
-        lastmod: latestLastmod(productUrls(origin, data, group, page)),
+        lastmod: latestProductLastmod(data, group, page),
       })
     }
   }

@@ -1,7 +1,7 @@
 // node --experimental-strip-types --test server/utils/*.test.ts (npm test)
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { categoryUrls, latestLastmod, productChunkCount, productUrls, renderSitemapIndex, renderUrlset, resolveOptional, staticUrls, type SitemapSnapshot } from './sitemap.ts'
+import { categoryUrls, latestLastmod, latestProductLastmod, productChunkCount, productUrls, renderSitemapIndex, renderUrlset, resolveOptional, staticUrls, type SitemapSnapshot } from './sitemap.ts'
 
 const PHOTO = 'https://storage-1339.s3hoster.by/gost-by-media/v/7d/7d31936cca4ce9b13180ec2a4a72bd73d4f03576/640.webp'
 
@@ -117,4 +117,21 @@ test('resolveOptional preserves previous cached entries on refresh failure', () 
   assert.deepEqual(resolveOptional(undefined, prev, []), prev)
   assert.deepEqual(resolveOptional([], prev, []), [])
   assert.deepEqual(resolveOptional(undefined, undefined, []), [])
+})
+
+test('the index dates a product file without building its URLs', () => {
+  // Та же дата, что и у прежнего пути через productUrls — но без объекта на
+  // каждый товар каталога ради одного максимума.
+  for (const group of ['top', 'products'] as const) {
+    for (let page = 1; page <= 2; page += 1) {
+      assert.equal(
+        latestProductLastmod(snapshot, group, page),
+        latestLastmod(productUrls('https://gost.by', snapshot, group, page)),
+      )
+    }
+  }
+  assert.equal(latestProductLastmod(snapshot, 'products', 1), '2026-11-28T10:00:00.000Z')
+  // Страница за пределами списка — ни одной даты.
+  assert.equal(latestProductLastmod(snapshot, 'products', 2), undefined)
+  assert.equal(latestProductLastmod(snapshot, 'top', 1), undefined)
 })

@@ -93,6 +93,12 @@ const SEARCH_CACHE_MAX_ENTRIES = 100;
 const SEARCH_CACHE_MAX_IDS = 5_000;
 /** The frontend refreshes its sitemap snapshot hourly; crawlers never come here. */
 const SITEMAP_CACHE_MS = 10 * 60_000;
+/**
+ * Сколько товаров сайтмапа читается за раз. Компромисс: при 5 000 это ~26
+ * пар запросов на весь каталог (раз в `SITEMAP_CACHE_MS`, то есть не на
+ * каждого посетителя), и одновременно в памяти живёт порция, а не каталог.
+ */
+const SITEMAP_CHUNK = 5_000;
 
 /** How many characteristics a category page offers as filters. */
 const SPEC_FACET_LIMIT = 40;
@@ -801,8 +807,30 @@ export class ProductService {
    * hourly build, one short URL per product, no text column.
    */
   async getSitemapEntries(): Promise<SitemapEntry[]> {
-    const [rows, firstImages, cursor] = await Promise.all([
-      this.prisma.product.findMany({
+    const entries: SitemapEntry[] = [];
+    for await (const chunk of this.sitemapChunks()) entries.push(...chunk);
+    return entries;
+  }
+
+  /**
+   * Порции сайтмапа, по `SITEMAP_CHUNK` товаров. Один проход читал **весь**
+   * опубликованный каталог сразу — ~126k строк, плюс `DISTINCT ON` по всему
+   * `ProductImage`, плюс собранный массив, плюс готовый JSON: четыре копии
+   * каталога живут одновременно в heap, у которого всего 512 МБ (замер на
+   * 126k товаров: пик +142 МБ). Порядок задаёт keyset по `id`, а не
+   * `contentUpdatedAt desc`: витрина всё равно пересортировывает оба списка
+   * по slug (`frontend/server/utils/sitemap.ts`, `bySlug`), чтобы товар не
+   * прыгал между файлами между снимками, так что порядок здесь ни на что не
+   * влияет — а по `id` есть курсор.
+   */
+  private async *sitemapChunks(): AsyncGenerator<SitemapEntry[]> {
+    const cursorRow = await this.prisma.siteSetting.findUnique({
+      where: { key: MEDIA_SLIM_CURSOR_KEY },
+    });
+    const slimmed = slimDoneAt(cursorRow?.value);
+    let cursor: string | undefined;
+    for (;;) {
+      const rows = await this.prisma.product.findMany({
         where: { status: 'PUBLISHED' },
         select: {
           id: true,
@@ -811,43 +839,52 @@ export class ProductService {
           stockStatus: true,
           listingRank: true,
         },
-        orderBy: { contentUpdatedAt: 'desc' },
-      }),
-      this.prisma.$queryRaw<FirstImageRow[]>`
-        SELECT DISTINCT ON (pi."productId")
-               pi."productId", pi.url, m."storedAt"
-        FROM "ProductImage" pi
-        JOIN "Product" p ON p.id = pi."productId" AND p.status = 'PUBLISHED'
-        LEFT JOIN "ImageMirror" m
-               ON m."sourceUrl" = pi."sourceUrl" AND m.status = 'STORED'
-        WHERE ${Prisma.join(
+        orderBy: { id: 'asc' },
+        take: SITEMAP_CHUNK,
+        ...(cursor ? { cursor: { id: cursor }, skip: 1 } : {}),
+      });
+      if (!rows.length) return;
+      const photos = await this.firstImages(rows.map((row) => row.id));
+      yield rows.map((row) => {
+        const photo = photos.get(row.id);
+        const image = sitemapImage(photo?.url);
+        return {
+          slug: row.slug,
+          lastmod: sitemapLastmod(
+            row.contentUpdatedAt,
+            image ? (photo?.storedAt ?? null) : null,
+            slimmed,
+          ),
+          ...(image ? { image } : {}),
+          ...(isCompleteCard(row) ? { top: true as const } : {}),
+        };
+      });
+      if (rows.length < SITEMAP_CHUNK) return;
+      cursor = rows[rows.length - 1].id;
+    }
+  }
+
+  /** Главное фото каждого из товаров порции: первое не-плейсхолдерное. */
+  private async firstImages(
+    ids: string[],
+  ): Promise<Map<string, FirstImageRow>> {
+    if (!ids.length) return new Map();
+    const rows = await this.prisma.$queryRaw<FirstImageRow[]>`
+      SELECT DISTINCT ON (pi."productId")
+             pi."productId", pi.url, m."storedAt"
+      FROM "ProductImage" pi
+      LEFT JOIN "ImageMirror" m
+             ON m."sourceUrl" = pi."sourceUrl" AND m.status = 'STORED'
+      WHERE pi."productId" IN (${Prisma.join(ids)})
+        AND ${Prisma.join(
           PLACEHOLDER_IMAGE_MARKERS.map(
             (marker) =>
               Prisma.sql`position(${marker}::text in lower(pi.url)) = 0`,
           ),
           ' AND ',
         )}
-        ORDER BY pi."productId", pi."order"`,
-      this.prisma.siteSetting.findUnique({
-        where: { key: MEDIA_SLIM_CURSOR_KEY },
-      }),
-    ]);
-    const slimmed = slimDoneAt(cursor?.value);
-    const photos = new Map(firstImages.map((row) => [row.productId, row]));
-    return rows.map((row) => {
-      const photo = photos.get(row.id);
-      const image = sitemapImage(photo?.url);
-      return {
-        slug: row.slug,
-        lastmod: sitemapLastmod(
-          row.contentUpdatedAt,
-          image ? (photo?.storedAt ?? null) : null,
-          slimmed,
-        ),
-        ...(image ? { image } : {}),
-        ...(isCompleteCard(row) ? { top: true as const } : {}),
-      };
-    });
+      ORDER BY pi."productId", pi."order"`;
+    return new Map(rows.map((row) => [row.productId, row]));
   }
 
   async getFeedEntries(): Promise<FeedEntry[]> {
@@ -962,16 +999,27 @@ export class ProductService {
   private sitemapJson?: { expires: number; body: Promise<string> };
 
   /**
-   * The sitemap list as ready JSON (~9.5 MB for 74k products), built once per
+   * The sitemap list as ready JSON (~12 MB for 126k products), built once per
    * `SITEMAP_CACHE_MS` and shared by concurrent callers. Two or three parallel
    * builds — the rows, the mapped objects and the serialised string each —
    * ran the API out of memory (audit 2026-10-30); the frontend asks hourly.
+   *
+   * Собирается по порциям и **сериализуется на лету**: готовый массив из 126k
+   * объектов нужен был только затем, чтобы `JSON.stringify` прошёл по нему
+   * один раз, и держать его рядом с уже готовой строкой — вторая копия
+   * каталога в heap. Куски строки склеиваются в конце одним `join`.
    */
   getSitemapJson(): Promise<string> {
     const now = Date.now();
     if (this.sitemapJson && this.sitemapJson.expires > now)
       return this.sitemapJson.body;
-    const body = this.getSitemapEntries().then((rows) => JSON.stringify(rows));
+    const body = (async () => {
+      const parts: string[] = [];
+      for await (const chunk of this.sitemapChunks()) {
+        for (const entry of chunk) parts.push(JSON.stringify(entry));
+      }
+      return `[${parts.join(',')}]`;
+    })();
     const entry = { expires: now + SITEMAP_CACHE_MS, body };
     this.sitemapJson = entry;
     // A failure is not cached.
