@@ -805,6 +805,62 @@ describe('public product payload', () => {
     ]);
   });
 
+  /**
+   * Предохранитель к сужению выборки листинга: карточка витрины
+   * (`frontend/app/composables/useProductActions.ts`, `CatalogProduct`) рисует
+   * ровно эти поля, и ни одно из них не должно пропасть, когда запрос перестал
+   * тянуть всю строку.
+   */
+  it('carries every field a storefront card draws', async () => {
+    const { service, productFindMany, sourceProductGroupBy } = buildService();
+    sourceProductGroupBy.mockResolvedValueOnce([
+      { productId: 'p1', _count: { _all: 3 } },
+    ]);
+    productFindMany.mockResolvedValueOnce([
+      {
+        id: 'p1',
+        slug: 'nabor-golovok',
+        name: 'Набор головок',
+        sku: 'F-4121',
+        priceValue: 148.5,
+        oldPrice: 175.9,
+        priceCurrency: 'BYN',
+        stockStatus: 'in_stock',
+        stockQuantity: 12,
+        ratingAvg: 4.7,
+        ratingCount: 18,
+        brand: { id: 'b1', name: 'Forsage', slug: 'forsage' },
+        category: { id: 'c2', name: 'Головки', slug: 'torcevye-golovki' },
+        images: [{ url: 'https://s3.gost.by/real.webp', alt: 'Набор' }],
+        productSpecs: [
+          { value: '12 шт.', specification: { name: 'Количество предметов' } },
+        ],
+      },
+    ]);
+
+    const result = await service.findAllFiltered({});
+    const [product] = result.data as Array<Record<string, unknown>>;
+
+    expect(product).toMatchObject({
+      id: 'p1',
+      slug: 'nabor-golovok',
+      name: 'Набор головок',
+      sku: 'F-4121',
+      priceValue: 148.5,
+      oldPrice: 175.9,
+      priceCurrency: 'BYN',
+      stockStatus: 'in_stock',
+      stockQuantity: 12,
+      ratingAvg: 4.7,
+      ratingCount: 18,
+      brand: { id: 'b1', name: 'Forsage', slug: 'forsage' },
+      category: { id: 'c2', name: 'Головки', slug: 'torcevye-golovki' },
+      images: [{ url: 'https://s3.gost.by/real.webp', alt: 'Набор' }],
+      productSpecs: [{ name: 'Количество предметов', value: '12 шт.' }],
+      offerCount: 3,
+    });
+  });
+
   // A photo row keeps the supplier's address in `sourceUrl` (the mirror's
   // key); a bare `images: { orderBy }` sent it to every catalogue and product
   // page — 1 185 of 1 185 sampled photos on prod, 14.12.
