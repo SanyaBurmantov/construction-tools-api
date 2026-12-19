@@ -2,6 +2,7 @@ import { CATEGORY_NO_IMAGE } from './category-image';
 import { Injectable, Logger, NotFoundException } from '@nestjs/common';
 
 import { PrismaService } from '../prisma/prisma.service';
+import { TtlValue } from '../common/utils/ttl-cache';
 import {
   isRemovedSection,
   removedSectionLocation,
@@ -340,10 +341,7 @@ export class CategoriesService {
     }
   }
 
-  private treeCache: {
-    promise: Promise<CountedTree>;
-    expiresAt: number;
-  } | null = null;
+  private readonly treeCache = new TtlValue<CountedTree>(TREE_CACHE_TTL_MS);
 
   /**
    * The counted tree, shared for a few seconds. Building it reads every
@@ -354,17 +352,7 @@ export class CategoriesService {
    * concurrent requests wait for one build instead of starting their own.
    */
   private buildCountedTree(): Promise<CountedTree> {
-    const now = Date.now();
-    if (this.treeCache && this.treeCache.expiresAt > now) {
-      return this.treeCache.promise;
-    }
-    const promise = this.buildCountedTreeUncached();
-    this.treeCache = { promise, expiresAt: now + TREE_CACHE_TTL_MS };
-    // A failed build must not be served for the whole TTL.
-    promise.catch(() => {
-      if (this.treeCache?.promise === promise) this.treeCache = null;
-    });
-    return promise;
+    return this.treeCache.get(() => this.buildCountedTreeUncached());
   }
 
   private async buildCountedTreeUncached(): Promise<CountedTree> {

@@ -2,6 +2,7 @@ import { Injectable, Logger } from '@nestjs/common';
 import { PricingRule } from '@prisma/client';
 import { pickBestOffer } from '../offers/best-offer';
 import { PrismaService } from '../prisma/prisma.service';
+import { TtlValue } from '../common/utils/ttl-cache';
 import {
   RuleContext,
   computePrice,
@@ -25,42 +26,31 @@ export type PricingDecision = {
 @Injectable()
 export class PricingService {
   private readonly logger = new Logger(PricingService.name);
-  private rulesCache: { rules: PricingRule[]; expiresAt: number } | null = null;
-  private parentsCache: {
-    parents: Map<string, string | null>;
-    expiresAt: number;
-  } | null = null;
+  private readonly rulesCache = new TtlValue<PricingRule[]>(RULES_CACHE_TTL_MS);
+  private readonly parentsCache = new TtlValue<Map<string, string | null>>(
+    PARENTS_CACHE_TTL_MS,
+  );
 
   constructor(private prisma: PrismaService) {}
 
-  async getActiveRules(): Promise<PricingRule[]> {
-    const now = Date.now();
-    if (this.rulesCache && this.rulesCache.expiresAt > now) {
-      return this.rulesCache.rules;
-    }
-    const rules = await this.prisma.pricingRule.findMany({
-      where: { isActive: true },
-    });
-    this.rulesCache = { rules, expiresAt: now + RULES_CACHE_TTL_MS };
-    return rules;
+  getActiveRules(): Promise<PricingRule[]> {
+    return this.rulesCache.get(() =>
+      this.prisma.pricingRule.findMany({ where: { isActive: true } }),
+    );
   }
 
   /** Called after any rule mutation so the next parse sees the change. */
   invalidateRulesCache() {
-    this.rulesCache = null;
+    this.rulesCache.invalidate();
   }
 
-  private async categoryParents(): Promise<Map<string, string | null>> {
-    const now = Date.now();
-    if (this.parentsCache && this.parentsCache.expiresAt > now) {
-      return this.parentsCache.parents;
-    }
-    const rows = await this.prisma.category.findMany({
-      select: { id: true, parentId: true },
+  private categoryParents(): Promise<Map<string, string | null>> {
+    return this.parentsCache.get(async () => {
+      const rows = await this.prisma.category.findMany({
+        select: { id: true, parentId: true },
+      });
+      return new Map(rows.map((row) => [row.id, row.parentId]));
     });
-    const parents = new Map(rows.map((row) => [row.id, row.parentId]));
-    this.parentsCache = { parents, expiresAt: now + PARENTS_CACHE_TTL_MS };
-    return parents;
   }
 
   /**
@@ -74,13 +64,13 @@ export class PricingService {
    */
   private async categoryChain(categoryId: string | null): Promise<string[]> {
     if (!categoryId) return [];
-    const parents = await this.categoryParents();
-    if (!parents.has(categoryId)) {
+    let map = await this.categoryParents();
+    if (!map.has(categoryId)) {
       // Created after the cache was filled.
-      this.parentsCache = null;
-      if (!(await this.categoryParents()).has(categoryId)) return [];
+      this.parentsCache.invalidate();
+      map = await this.categoryParents();
+      if (!map.has(categoryId)) return [];
     }
-    const map = this.parentsCache!.parents;
     const chain: string[] = [];
     // The visited set guards against a parentId cycle hanging the loop.
     for (

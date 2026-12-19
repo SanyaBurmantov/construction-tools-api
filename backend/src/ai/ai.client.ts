@@ -1,5 +1,6 @@
 import { Injectable, Logger, OnModuleInit } from '@nestjs/common';
 import { fetchWithTimeout } from '../common/utils/fetch-with-timeout';
+import { TtlCache } from '../common/utils/ttl-cache';
 import type { ChatMessage } from './ai-fields';
 
 const REQUEST_TIMEOUT_MS = 120_000;
@@ -99,7 +100,10 @@ export type AiQuota = {
 @Injectable()
 export class AiClient implements OnModuleInit {
   private readonly logger = new Logger(AiClient.name);
-  private modelsCache: { at: number; models: AiModel[] } | null = null;
+  private readonly modelsCache = new TtlCache<AiModel[]>({
+    ttlMs: MODELS_TTL_MS,
+    maxEntries: 2,
+  });
 
   /** Read per call, like the other env-driven settings in this module. */
   private get provider() {
@@ -260,9 +264,14 @@ export class AiClient implements OnModuleInit {
   async models(): Promise<AiModel[]> {
     const current = this.provider;
     if (!current) return [];
-    if (this.modelsCache && Date.now() - this.modelsCache.at < MODELS_TTL_MS) {
-      return this.modelsCache.models;
-    }
+    // Ключ — провайдер: списки у OpenRouter и DeepSeek разные, а один кэш на
+    // двоих отдал бы после смены ключа чужие модели.
+    return this.modelsCache.get(current.id, () => this.fetchModels(current));
+  }
+
+  private async fetchModels(
+    current: NonNullable<AiClient['provider']>,
+  ): Promise<AiModel[]> {
     const res = await fetchWithTimeout(
       `${current.api}/models`,
       current.id === 'deepseek'
@@ -296,7 +305,6 @@ export class AiClient implements OnModuleInit {
         contextLength: model.context_length ?? model.context_window ?? 0,
       }))
       .sort((a, b) => a.name.localeCompare(b.name));
-    this.modelsCache = { at: Date.now(), models };
     return models;
   }
 
