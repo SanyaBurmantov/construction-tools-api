@@ -1,4 +1,5 @@
-import { FEED_MAX_ITEMS, ProductService } from './products.service';
+import { FEED_MAX_ITEMS, ProductFeedService } from './product-feed.service';
+import { ProductService } from './products.service';
 import { COMPLETE_CARD_RANK } from './sitemap-entry';
 import { ProductController } from './products.controller';
 import { feedDescription } from './feed-entry';
@@ -10,12 +11,16 @@ function setup(rows: unknown[] = []) {
   const categories = {
     listableByIds: jest.fn().mockResolvedValue(new Map([['visible', {}]])),
   };
-  const service = new ProductService(
-    prisma as never,
-    {} as never,
-    categories as never,
-  );
+  const service = new ProductFeedService(prisma as never, categories as never);
   return { service, prisma, categories };
+}
+
+/** Поиск остался в `ProductService` — у него свой набор зависимостей. */
+function setupSearch() {
+  const prisma = { product: { findMany: jest.fn().mockResolvedValue([]) } };
+  return {
+    service: new ProductService(prisma as never, {} as never, {} as never),
+  };
 }
 const row = {
   id: 'p',
@@ -167,7 +172,12 @@ describe('product feed', () => {
   });
   it('returns 404 externally and ready JSON to internal callers', async () => {
     const getFeedJson = jest.fn().mockResolvedValue('[]');
-    const controller = new ProductController({ getFeedJson } as never);
+    const controller = new ProductController(
+      {} as never,
+      {
+        getFeedJson,
+      } as never,
+    );
     const response = { type: jest.fn().mockReturnThis(), send: jest.fn() };
     await expect(
       controller.getFeed({ ip: '8.8.8.8' } as never, response as never),
@@ -192,7 +202,7 @@ describe('code search SQL', () => {
   it.each(['4932471309', 'hw1000c', 'перфоратор'])(
     'keeps fuzzy only for words: %s',
     async (term) => {
-      const { service } = setup();
+      const { service } = setupSearch();
       // Capture Prisma SQL without a database or pg_trgm session.
       const query = jest
         .spyOn(service as never, 'withTrigramThreshold' as never)

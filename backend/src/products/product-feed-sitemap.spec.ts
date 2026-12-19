@@ -1,4 +1,4 @@
-import { ProductService } from './products.service';
+import { ProductFeedService } from './product-feed.service';
 import { PrismaService } from '../prisma/prisma.service';
 
 /**
@@ -94,13 +94,13 @@ function buildService(cursor: string | null = null) {
     $queryRaw: queryRaw,
   } as unknown as PrismaService;
   return {
-    service: new ProductService(prisma, {} as never, {} as never),
+    service: new ProductFeedService(prisma, {} as never),
     productFindMany,
     queryRaw,
   };
 }
 
-describe('ProductService.getSitemapEntries', () => {
+describe('ProductFeedService.getSitemapEntries', () => {
   it('lists every published product with its own lastmod and mirrored photo', async () => {
     const { service } = buildService();
 

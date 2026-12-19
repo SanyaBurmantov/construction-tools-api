@@ -4,6 +4,7 @@ import { Module } from '@nestjs/common';
 import { ListingRankService } from './listing-rank.service';
 import { FacetsWarmupService } from './facets-warmup.service';
 import { ProductService } from './products.service';
+import { ProductFeedService } from './product-feed.service';
 import { ProductController } from './products.controller';
 import { CompatibilityRefreshService } from './relations/compatibility-refresh.service';
 import {
@@ -16,6 +17,7 @@ import { SimilarRefreshService } from './relations/similar-refresh.service';
   imports: [CategoriesModule, LandingLinksModule],
   providers: [
     ProductService,
+    ProductFeedService,
     ListingRankService,
     FacetsWarmupService,
     CompatibilityRefreshService,
@@ -27,6 +29,6 @@ import { SimilarRefreshService } from './relations/similar-refresh.service';
     RecommendationsController,
     CartRecommendationsController,
   ],
-  exports: [ProductService],
+  exports: [ProductService, ProductFeedService],
 })
 export class ProductsModule {}
