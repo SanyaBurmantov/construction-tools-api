@@ -13,6 +13,7 @@ import { UserRole } from '@prisma/client';
 import { OptionalAuthGuard } from '../auth/optional-auth.guard';
 import type { AuthenticatedRequest } from '../auth/auth-request';
 import { ProductService } from './products.service';
+import { ProductFeedService } from './product-feed.service';
 import { ApiTags } from '@nestjs/swagger';
 import { ProductFilterDto } from './dto/product-filter-dto';
 import { isInternalAddress } from '../common/guards/internal-aware-throttler.guard';
@@ -20,7 +21,10 @@ import { isInternalAddress } from '../common/guards/internal-aware-throttler.gua
 @ApiTags('Products')
 @Controller('products')
 export class ProductController {
-  constructor(private service: ProductService) {}
+  constructor(
+    private service: ProductService,
+    private readonly feeds: ProductFeedService,
+  ) {}
 
   /**
    * `sourceCode` (which supplier carries what) is internal: it is honoured for
@@ -52,14 +56,14 @@ export class ProductController {
   async getSitemap(@Req() request: Request, @Res() res: Response) {
     if (!isInternalAddress(request.ip))
       throw new NotFoundException('Product not found');
-    res.type('application/json').send(await this.service.getSitemapJson());
+    res.type('application/json').send(await this.feeds.getSitemapJson());
   }
 
   @Get('feed')
   async getFeed(@Req() request: Request, @Res() res: Response) {
     if (!isInternalAddress(request.ip))
       throw new NotFoundException('Product not found');
-    res.type('application/json').send(await this.service.getFeedJson());
+    res.type('application/json').send(await this.feeds.getFeedJson());
   }
 
   @Get('suggest')

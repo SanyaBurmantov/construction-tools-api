@@ -103,6 +103,22 @@ function buildService() {
   };
 }
 
+/**
+ * Выборка, которой листинг читает карточки: единственный `findMany`, который
+ * просит не одни идентификаторы (ранжирование по релевантности и постраничный
+ * проход берут сначала `select: { id: true }`).
+ */
+function cardSelect(
+  productFindMany: jest.Mock<Promise<unknown[]>, [unknown]>,
+): Record<string, unknown> {
+  const call = productFindMany.mock.calls.find(([args]) => {
+    const select = (args as { select?: Record<string, unknown> }).select;
+    return select && Object.keys(select).length > 1;
+  });
+  if (!call) throw new Error('листинг не прочитал ни одной карточки');
+  return (call[0] as { select: Record<string, unknown> }).select;
+}
+
 describe('ProductService.findAllFiltered', () => {
   it('expands a category filter to the whole subtree (by slug)', async () => {
     const { service, productFindMany } = buildService();
@@ -791,18 +807,81 @@ describe('public product payload', () => {
     // What the storefront does need stays.
     expect(product.priceValue).toBe(120);
     expect(product.offerCount).toBe(2);
-    // …counted for this page only: `_count` in the include made Prisma group
+    // …counted for this page only: `_count` in the selection made Prisma group
     // every SourceProduct row on each listing (7.9 s on prod).
-    const listCall = productFindMany.mock.calls.find(
-      ([args]) => (args as { include?: object }).include,
-    );
-    expect((listCall?.[0] as { include: object }).include).not.toHaveProperty(
-      '_count',
-    );
+    const listSelect = cardSelect(productFindMany);
+    expect(listSelect).not.toHaveProperty('_count');
+    // Ни одной админской колонки в самой выборке — запрос их не просит, а не
+    // «просит и вырезает»: тексты и издержки не должны даже доезжать до API.
+    for (const field of [
+      ...ADMIN_ONLY_PRODUCT_FIELDS,
+      'descriptionShort',
+      'descriptionFull',
+      'seoTitle',
+      'seoDescription',
+    ]) {
+      expect(listSelect).not.toHaveProperty(field);
+    }
     // …and the supplier's "нет фото" asset is not passed off as the photo.
     expect(product.images).toEqual([
       { url: 'https://th-tool.by/shop/products/real.970.webp' },
     ]);
+  });
+
+  /**
+   * Предохранитель к сужению выборки листинга: карточка витрины
+   * (`frontend/app/composables/useProductActions.ts`, `CatalogProduct`) рисует
+   * ровно эти поля, и ни одно из них не должно пропасть, когда запрос перестал
+   * тянуть всю строку.
+   */
+  it('carries every field a storefront card draws', async () => {
+    const { service, productFindMany, sourceProductGroupBy } = buildService();
+    sourceProductGroupBy.mockResolvedValueOnce([
+      { productId: 'p1', _count: { _all: 3 } },
+    ]);
+    productFindMany.mockResolvedValueOnce([
+      {
+        id: 'p1',
+        slug: 'nabor-golovok',
+        name: 'Набор головок',
+        sku: 'F-4121',
+        priceValue: 148.5,
+        oldPrice: 175.9,
+        priceCurrency: 'BYN',
+        stockStatus: 'in_stock',
+        stockQuantity: 12,
+        ratingAvg: 4.7,
+        ratingCount: 18,
+        brand: { id: 'b1', name: 'Forsage', slug: 'forsage' },
+        category: { id: 'c2', name: 'Головки', slug: 'torcevye-golovki' },
+        images: [{ url: 'https://s3.gost.by/real.webp', alt: 'Набор' }],
+        productSpecs: [
+          { value: '12 шт.', specification: { name: 'Количество предметов' } },
+        ],
+      },
+    ]);
+
+    const result = await service.findAllFiltered({});
+    const [product] = result.data as Array<Record<string, unknown>>;
+
+    expect(product).toMatchObject({
+      id: 'p1',
+      slug: 'nabor-golovok',
+      name: 'Набор головок',
+      sku: 'F-4121',
+      priceValue: 148.5,
+      oldPrice: 175.9,
+      priceCurrency: 'BYN',
+      stockStatus: 'in_stock',
+      stockQuantity: 12,
+      ratingAvg: 4.7,
+      ratingCount: 18,
+      brand: { id: 'b1', name: 'Forsage', slug: 'forsage' },
+      category: { id: 'c2', name: 'Головки', slug: 'torcevye-golovki' },
+      images: [{ url: 'https://s3.gost.by/real.webp', alt: 'Набор' }],
+      productSpecs: [{ name: 'Количество предметов', value: '12 шт.' }],
+      offerCount: 3,
+    });
   });
 
   // A photo row keeps the supplier's address in `sourceUrl` (the mirror's
@@ -818,10 +897,10 @@ describe('public product payload', () => {
     const drawn = { id: true, url: true, alt: true };
 
     await service.findAllFiltered({});
-    const listArgs = productFindMany.mock.calls.find(
-      ([args]) => (args as { include?: object }).include,
-    )?.[0] as { include: { images: { select: object } } };
-    expect(listArgs.include.images.select).toEqual(drawn);
+    const listSelect = cardSelect(productFindMany) as {
+      images: { select: object };
+    };
+    expect(listSelect.images.select).toEqual(drawn);
 
     await expect(service.getProductBySlug('drel')).rejects.toThrow(
       'stop after the query',

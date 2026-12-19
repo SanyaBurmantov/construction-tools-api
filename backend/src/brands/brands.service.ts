@@ -1,5 +1,6 @@
 import { CategoriesService } from '../categories/categories.service';
 import { LandingLinksService } from '../seo/landing-links.service';
+import { TtlValue } from '../common/utils/ttl-cache';
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service';
 import { rankBrandShowcase } from './brand-showcase';
@@ -37,13 +38,11 @@ export class BrandsService {
     private readonly categories: CategoriesService,
   ) {}
 
-  private cache: { promise: Promise<PublicBrands>; expiresAt: number } | null =
-    null;
+  private readonly cache = new TtlValue<PublicBrands>(BRANDS_CACHE_TTL_MS);
 
-  private showcaseCache: {
-    promise: Promise<BrandShowcaseTile[]>;
-    expiresAt: number;
-  } | null = null;
+  private readonly showcaseCache = new TtlValue<BrandShowcaseTile[]>(
+    SHOWCASE_CACHE_TTL_MS,
+  );
 
   /**
    * The home page's «Бренды» (brand-showcase.ts), shared for
@@ -51,15 +50,7 @@ export class BrandsService {
    * category, which the home page must not pay for on each render.
    */
   showcase(now = Date.now()): Promise<BrandShowcaseTile[]> {
-    if (this.showcaseCache && this.showcaseCache.expiresAt > now) {
-      return this.showcaseCache.promise;
-    }
-    const promise = this.showcaseUncached();
-    this.showcaseCache = { promise, expiresAt: now + SHOWCASE_CACHE_TTL_MS };
-    promise.catch(() => {
-      if (this.showcaseCache?.promise === promise) this.showcaseCache = null;
-    });
-    return promise;
+    return this.showcaseCache.get(() => this.showcaseUncached(), now);
   }
 
   private async showcaseUncached(): Promise<BrandShowcaseTile[]> {
@@ -119,13 +110,7 @@ export class BrandsService {
    * failure is not kept. Callers only serialise it.
    */
   findAll(now = Date.now()): Promise<PublicBrands> {
-    if (this.cache && this.cache.expiresAt > now) return this.cache.promise;
-    const promise = this.findAllUncached();
-    this.cache = { promise, expiresAt: now + BRANDS_CACHE_TTL_MS };
-    promise.catch(() => {
-      if (this.cache?.promise === promise) this.cache = null;
-    });
-    return promise;
+    return this.cache.get(() => this.findAllUncached(), now);
   }
 
   private findAllUncached() {

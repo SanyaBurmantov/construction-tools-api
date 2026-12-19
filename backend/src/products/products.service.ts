@@ -1,5 +1,4 @@
 import { CategoriesService } from '../categories/categories.service';
-import { feedDescription, type FeedEntry } from './feed-entry';
 import { LandingLinksService } from '../seo/landing-links.service';
 import { Injectable, Logger, NotFoundException } from '@nestjs/common';
 import {
@@ -37,27 +36,7 @@ import {
 export const SEARCH_SYNONYMS_SETTING = 'search.synonyms';
 const SYNONYMS_TTL_MS = 60_000;
 import { isIdentitySpec, publicSpecs } from '../parser/spec-filterable';
-import {
-  PLACEHOLDER_IMAGE_MARKERS,
-  withoutPlaceholderImages,
-} from '../common/utils/product-images';
-import { MEDIA_SLIM_CURSOR_KEY } from '../media/media-slim.service';
-import {
-  COMPLETE_CARD_RANK,
-  type FirstImageRow,
-  type SitemapEntry,
-  isCompleteCard,
-  sitemapImage,
-  sitemapLastmod,
-  slimDoneAt,
-} from './sitemap-entry';
-
-/**
- * Cap the product feed so both the 384 MB API and 384 MB Nitro containers build
- * and serve `/yml.xml` & `/merchant.xml` in seconds without OOM (89k in-stock
- * rows blew the memory ceiling on prod).
- */
-export const FEED_MAX_ITEMS = 5_000;
+import { withoutPlaceholderImages } from '../common/utils/product-images';
 
 /**
  * How many matches the indexed search collects, in relevance order.
@@ -91,8 +70,6 @@ const SEARCH_CACHE_TTL_MS = 60_000;
 const SEARCH_CACHE_MAX_ENTRIES = 100;
 /** Only modest lists are cached — a bounded heap matters more than a hit. */
 const SEARCH_CACHE_MAX_IDS = 5_000;
-/** The frontend refreshes its sitemap snapshot hourly; crawlers never come here. */
-const SITEMAP_CACHE_MS = 10 * 60_000;
 
 /** How many characteristics a category page offers as filters. */
 const SPEC_FACET_LIMIT = 40;
@@ -173,21 +150,57 @@ const PUBLIC_IMAGES = {
   select: { id: true, url: true, alt: true },
 } as const;
 
-const LIST_INCLUDE = {
-  brand: true,
+/**
+ * Сколько характеристик печатает карточка: строка каталога рисует четыре
+ * (`productCatalogRow.vue`), плитка — три. `publicSpecs` сначала отсеивает
+ * бумажные и сортирует по важности, поэтому резать можно только после него,
+ * а не через `take` в запросе.
+ */
+const LIST_CARD_SPECS = 4;
+
+/**
+ * Ровно то, что рисует карточка каталога (`CatalogProduct` во
+ * `frontend/app/composables/useProductActions.ts`), и ничего сверх.
+ *
+ * Здесь был `include`, то есть все скаляры строки: описания товара
+ * (`descriptionFull` — до 6 000 знаков, `ai/ai-fields.ts`), его SEO-тексты,
+ * все колонки `Brand` вместе с её описанием и SEO, и все колонки
+ * `Specification` на каждую характеристику. Карточка не печатает ничего из
+ * этого — витрина сама оставляет от товара 20 полей, — но Postgres читал,
+ * API сериализовал, а фронт в своих 384 МБ разбирал полный каталожный текст
+ * двадцати товаров на каждую страницу листинга, включая каждую смену фильтра
+ * (Nitro такие ответы не кэширует).
+ *
+ * `_count: { sourceProducts }` здесь нет и не было намеренно: Prisma
+ * разворачивает его в LEFT JOIN на `SELECT productId, count(*) FROM
+ * SourceProduct GROUP BY productId` — все ~120k предложений группируются на
+ * каждом листинге (7.9 с на «Крепеже», 2026-11-03). Счётчик страницы даёт
+ * `offerCounts()`.
+ */
+const LIST_SELECT = {
+  id: true,
+  slug: true,
+  name: true,
+  sku: true,
+  priceValue: true,
+  oldPrice: true,
+  priceCurrency: true,
+  stockStatus: true,
+  stockQuantity: true,
+  ratingAvg: true,
+  ratingCount: true,
+  brand: { select: { id: true, name: true, slug: true } },
   category: PUBLIC_CATEGORY_SELECT,
   images: PUBLIC_IMAGES,
+  // Из характеристики нужны название и значение; остальные её колонки
+  // (`canonicalKey`, `group`, флаги фильтруемости) — служебные.
   productSpecs: {
-    include: { specification: true },
+    select: { value: true, specification: { select: { name: true } } },
   },
-  // No `_count: { sourceProducts }` here on purpose: Prisma turns it into a
-  // LEFT JOIN on `SELECT productId, count(*) FROM SourceProduct GROUP BY
-  // productId` — all ~120k offers grouped on every listing (7.9 s for
-  // «Крепеж», 2026-11-03). The page's own counts come from `offerCounts()`.
-} satisfies Prisma.ProductInclude;
+} satisfies Prisma.ProductSelect;
 
 type ListProduct = Prisma.ProductGetPayload<{
-  include: typeof LIST_INCLUDE;
+  select: typeof LIST_SELECT;
 }>;
 
 /**
@@ -265,14 +278,24 @@ export const PUBLIC_PRODUCT_FIELDS = [
  */
 const OWN_SEO_FIELDS = ['seoTitle', 'seoDescription'] as const;
 
-/** Drops the admin-only columns from a row headed for a public response. */
-function toPublicProduct<
-  T extends Partial<Record<AdminOnlyProductField, unknown>>,
->(product: T): Omit<T, AdminOnlyProductField> {
-  const rest: Record<string, unknown> = { ...product };
+/**
+ * Drops the admin-only columns from a row headed for a public response.
+ *
+ * `T extends object`, не `Partial<Record<AdminOnlyProductField, …>>`: выборка
+ * карточки (`LIST_SELECT`) этих колонок уже не просит, и требовать их в типе
+ * значило бы требовать того самого, от чего защищаемся. Проверка остаётся
+ * рантаймовой — она ловит вызывающего, который передаст сюда строку целиком.
+ */
+function toPublicProduct<T extends object>(
+  product: T,
+): Omit<T, AdminOnlyProductField> {
+  const rest = { ...product } as Record<string, unknown>;
+  const locked = product as Partial<
+    Record<'aiLockedFields' | 'lockedFields', unknown>
+  >;
   const own = new Set([
-    ...((product.aiLockedFields as string[] | undefined) ?? []),
-    ...((product.lockedFields as string[] | undefined) ?? []),
+    ...((locked.aiLockedFields as string[] | undefined) ?? []),
+    ...((locked.lockedFields as string[] | undefined) ?? []),
   ]);
   for (const field of OWN_SEO_FIELDS) {
     if (field in rest && !own.has(field)) rest[field] = null;
@@ -746,196 +769,6 @@ export class ProductService {
   }
 
   /**
-   * Slim list of published products for sitemap generation: the slug, when
-   * the page last changed and its main photo (`sitemap-entry.ts`).
-   * `lastmod` is the text (`contentUpdatedAt`) or the photo, never
-   * `updatedAt`: every product is re-parsed daily, and a sitemap where all
-   * 74k URLs changed "today" is one search engines stop believing.
-   * The first photo comes from one query over all published products — an
-   * hourly build, one short URL per product, no text column.
-   */
-  async getSitemapEntries(): Promise<SitemapEntry[]> {
-    const [rows, firstImages, cursor] = await Promise.all([
-      this.prisma.product.findMany({
-        where: { status: 'PUBLISHED' },
-        select: {
-          id: true,
-          slug: true,
-          contentUpdatedAt: true,
-          stockStatus: true,
-          listingRank: true,
-        },
-        orderBy: { contentUpdatedAt: 'desc' },
-      }),
-      this.prisma.$queryRaw<FirstImageRow[]>`
-        SELECT DISTINCT ON (pi."productId")
-               pi."productId", pi.url, m."storedAt"
-        FROM "ProductImage" pi
-        JOIN "Product" p ON p.id = pi."productId" AND p.status = 'PUBLISHED'
-        LEFT JOIN "ImageMirror" m
-               ON m."sourceUrl" = pi."sourceUrl" AND m.status = 'STORED'
-        WHERE ${Prisma.join(
-          PLACEHOLDER_IMAGE_MARKERS.map(
-            (marker) =>
-              Prisma.sql`position(${marker}::text in lower(pi.url)) = 0`,
-          ),
-          ' AND ',
-        )}
-        ORDER BY pi."productId", pi."order"`,
-      this.prisma.siteSetting.findUnique({
-        where: { key: MEDIA_SLIM_CURSOR_KEY },
-      }),
-    ]);
-    const slimmed = slimDoneAt(cursor?.value);
-    const photos = new Map(firstImages.map((row) => [row.productId, row]));
-    return rows.map((row) => {
-      const photo = photos.get(row.id);
-      const image = sitemapImage(photo?.url);
-      return {
-        slug: row.slug,
-        lastmod: sitemapLastmod(
-          row.contentUpdatedAt,
-          image ? (photo?.storedAt ?? null) : null,
-          slimmed,
-        ),
-        ...(image ? { image } : {}),
-        ...(isCompleteCard(row) ? { top: true as const } : {}),
-      };
-    });
-  }
-
-  async getFeedEntries(): Promise<FeedEntry[]> {
-    const entries: FeedEntry[] = [];
-    let cursor: string | undefined;
-    // Текст читаем порциями: одновременно не держим полные описания всего каталога.
-    for (;;) {
-      const rows = await this.prisma.product.findMany({
-        where: {
-          status: 'PUBLISHED',
-          stockStatus: 'in_stock',
-          priceValue: { gt: 0 },
-          listingRank: { gte: COMPLETE_CARD_RANK },
-        },
-        select: {
-          id: true,
-          slug: true,
-          name: true,
-          sku: true,
-          categoryId: true,
-          status: true,
-          stockStatus: true,
-          priceValue: true,
-          oldPrice: true,
-          descriptionShort: true,
-          descriptionFull: true,
-          brand: { select: { name: true } },
-          images: {
-            where: {
-              AND: PLACEHOLDER_IMAGE_MARKERS.map((marker) => ({
-                NOT: {
-                  url: { contains: marker, mode: 'insensitive' as const },
-                },
-              })),
-            },
-            orderBy: { order: 'asc' },
-            take: 1,
-            select: { url: true },
-          },
-        },
-        orderBy: { id: 'asc' },
-        take: 500,
-        ...(cursor ? { cursor: { id: cursor }, skip: 1 } : {}),
-      });
-      if (!rows.length) break;
-      const listable = await this.categories.listableByIds([
-        ...new Set(
-          rows.map((row) => row.categoryId).filter((id): id is string => !!id),
-        ),
-      ]);
-      for (const row of rows) {
-        const image = sitemapImage(
-          withoutPlaceholderImages(row.images)[0]?.url,
-        );
-        const price = Number(row.priceValue);
-        if (
-          row.status !== 'PUBLISHED' ||
-          row.stockStatus !== 'in_stock' ||
-          !(price > 0) ||
-          !row.categoryId ||
-          !listable.has(row.categoryId) ||
-          !image
-        )
-          continue;
-        const oldPrice = row.oldPrice ? Number(row.oldPrice) : 0;
-        entries.push({
-          id: row.id,
-          slug: row.slug,
-          name: row.name,
-          sku: row.sku,
-          brand: row.brand?.name ?? null,
-          categoryId: row.categoryId,
-          price,
-          oldPrice: oldPrice > price ? oldPrice : null,
-          image,
-          description: feedDescription(
-            row.descriptionShort || row.descriptionFull || '',
-          ),
-        });
-        if (entries.length >= FEED_MAX_ITEMS) break;
-      }
-      if (entries.length >= FEED_MAX_ITEMS || rows.length < 500) break;
-      cursor = rows[rows.length - 1].id;
-    }
-    return entries;
-  }
-
-  private feedJson?: {
-    expires: number;
-    body: Promise<string>;
-    pending: boolean;
-  };
-
-  getFeedJson(): Promise<string> {
-    const now = Date.now();
-    if (this.feedJson && (this.feedJson.pending || this.feedJson.expires > now))
-      return this.feedJson.body;
-    const body = this.getFeedEntries().then((rows) => JSON.stringify(rows));
-    const entry = { expires: now + 60 * 60_000, body, pending: true };
-    this.feedJson = entry;
-    void body.then(
-      () => {
-        entry.pending = false;
-      },
-      () => {
-        if (this.feedJson === entry) this.feedJson = undefined;
-      },
-    );
-    return body;
-  }
-
-  private sitemapJson?: { expires: number; body: Promise<string> };
-
-  /**
-   * The sitemap list as ready JSON (~9.5 MB for 74k products), built once per
-   * `SITEMAP_CACHE_MS` and shared by concurrent callers. Two or three parallel
-   * builds — the rows, the mapped objects and the serialised string each —
-   * ran the API out of memory (audit 2026-10-30); the frontend asks hourly.
-   */
-  getSitemapJson(): Promise<string> {
-    const now = Date.now();
-    if (this.sitemapJson && this.sitemapJson.expires > now)
-      return this.sitemapJson.body;
-    const body = this.getSitemapEntries().then((rows) => JSON.stringify(rows));
-    const entry = { expires: now + SITEMAP_CACHE_MS, body };
-    this.sitemapJson = entry;
-    // A failure is not cached.
-    body.catch(() => {
-      if (this.sitemapJson === entry) this.sitemapJson = undefined;
-    });
-    return body;
-  }
-
-  /**
    * Catalogue cards for a hand-picked list, in the list's order. Only what
    * is on sale makes it — published with a price — so a pick an admin made
    * last month cannot show a hidden or archived product.
@@ -948,7 +781,7 @@ export class ProductService {
         status: 'PUBLISHED',
         priceValue: { not: null },
       },
-      include: LIST_INCLUDE,
+      select: LIST_SELECT,
     });
     const offers = await this.offerCounts(products.map((p) => p.id));
     const byId = new Map(products.map((product) => [product.id, product]));
@@ -1181,7 +1014,7 @@ export class ProductService {
             skip,
             take: limit,
             orderBy,
-            include: LIST_INCLUDE,
+            select: LIST_SELECT,
           }),
       this.cachedSummary(
         facetsCacheKey(filter),
@@ -1264,7 +1097,7 @@ export class ProductService {
 
     const rows = await this.prisma.product.findMany({
       where: { id: { in: pageIds } },
-      include: LIST_INCLUDE,
+      select: LIST_SELECT,
     });
     const byId = new Map(rows.map((row) => [row.id, row]));
     return pageIds
@@ -1764,15 +1597,19 @@ function compareFacetValues(a: string, b: string): number {
 /** One catalogue card as `GET /products` lists it. */
 function toListCard(product: ListProduct, offerCount: number) {
   return {
+    // Выборка карточки (`LIST_SELECT`) и так не содержит админских колонок;
+    // это второй рубеж — он ловит нового вызывающего, который передаст сюда
+    // строку целиком.
     ...toPublicProduct(product),
     images: withoutPlaceholderImages(product.images),
-    // The card shows the first three — see `publicSpecs`.
+    // Важные первыми (`publicSpecs`), и только те, что карточка печатает:
+    // в ответе ехали все ~20–40 характеристик товара, а рисуются четыре.
     productSpecs: publicSpecs(
       product.productSpecs.map((productSpec) => ({
         name: productSpec.specification.name,
         value: productSpec.value,
       })),
-    ),
+    ).slice(0, LIST_CARD_SPECS),
     /** Drives the "от X · N предложений" treatment on the card. */
     offerCount,
   };
