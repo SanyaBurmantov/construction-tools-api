@@ -1,0 +1,1290 @@
+{
+  "site": "https://gost.by",
+  "audit_date": "2026-11-03",
+  "recorded_at_utc": "2026-11-03T07:32:13.202192+00:00",
+  "scope": "External public HTTP GET/OPTIONS and TLS, no credentials or private infrastructure access. Analytics initialization evaluated from publicly downloaded HTML with a stubbed script loader; no analytics network trace.",
+  "main_external_series_logical_http_requests": 60,
+  "supplemental_request_count_explanation": "Includes the public main JS entry download and the repeated encoded-admin HTML capture.",
+  "observations": {
+    "surface": [
+      {
+        "path": "/",
+        "status": 200,
+        "seconds": 1.125,
+        "bytes_sampled": 118533,
+        "url": "https://gost.by/",
+        "headers": {
+          "Cache-Control": "s-maxage=60, stale-while-revalidate",
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/html;charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:31 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        },
+        "public_product_paths": [
+          "/product/bumaga-nazhdachnaya-115mmh5m-v-rulone-p150-rf-sr2150a",
+          "/product/bumaga-nazhdachnaya-100mmh10m-v-rulone-p600-f-sr4600a",
+          "/product/bumaga-nazhdachnaya-100mmh10m-v-rulone-p100-f-sr4100a"
+        ],
+        "script_paths": [
+          "/_nuxt/KXnYkuW4.js",
+          "/_payload.json?_b=82f97ef0-b777-4410-b65c-c9b339ff00ac"
+        ]
+      },
+      {
+        "path": "/catalog",
+        "status": 200,
+        "seconds": 1.541,
+        "bytes_sampled": 235008,
+        "url": "https://gost.by/catalog",
+        "headers": {
+          "Cache-Control": "s-maxage=30, stale-while-revalidate",
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/html;charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:33 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "path": "/login",
+        "status": 200,
+        "seconds": 0.676,
+        "bytes_sampled": 17237,
+        "url": "https://gost.by/login",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/html;charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:34 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "path": "/admin",
+        "status": 200,
+        "seconds": 0.851,
+        "bytes_sampled": 17237,
+        "url": "https://gost.by/admin",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/html;charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:35 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "path": "/api/health",
+        "status": 200,
+        "seconds": 0.587,
+        "bytes_sampled": 15,
+        "url": "https://gost.by/api/health",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:36 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "path": "/api/health/ready",
+        "status": 200,
+        "seconds": 0.64,
+        "bytes_sampled": 18,
+        "url": "https://gost.by/api/health/ready",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:37 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "path": "/api/health/parser",
+        "status": 401,
+        "seconds": 0.548,
+        "bytes_sampled": 187,
+        "url": "https://gost.by/api/health/parser",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:38 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "error_sample": "{\"statusCode\":401,\"message\":\"Требуется авторизация администратора\",\"error\":\"Unauthorized\",\"path\":\"/health/parser\",\"timestamp\":\"2026-11-03T07:20:38.538Z\"}"
+      },
+      {
+        "path": "/api/auth/me",
+        "status": 401,
+        "seconds": 0.586,
+        "bytes_sampled": 152,
+        "url": "https://gost.by/api/auth/me",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:39 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "error_sample": "{\"statusCode\":401,\"message\":\"Требуется авторизация\",\"error\":\"Unauthorized\",\"path\":\"/auth/me\",\"timestamp\":\"2026-11-03T07:20:39.363Z\"}"
+      },
+      {
+        "path": "/api/admin/stats",
+        "status": 401,
+        "seconds": 0.711,
+        "bytes_sampled": 185,
+        "url": "https://gost.by/api/admin/stats",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:40 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "error_sample": "{\"statusCode\":401,\"message\":\"Требуется авторизация администратора\",\"error\":\"Unauthorized\",\"path\":\"/admin/stats\",\"timestamp\":\"2026-11-03T07:20:40.324Z\"}"
+      },
+      {
+        "path": "/api/admin/users",
+        "status": 401,
+        "seconds": 0.703,
+        "bytes_sampled": 185,
+        "url": "https://gost.by/api/admin/users",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:41 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "error_sample": "{\"statusCode\":401,\"message\":\"Требуется авторизация администратора\",\"error\":\"Unauthorized\",\"path\":\"/admin/users\",\"timestamp\":\"2026-11-03T07:20:41.288Z\"}"
+      },
+      {
+        "path": "/api/admin/orders",
+        "status": 401,
+        "seconds": 0.758,
+        "bytes_sampled": 186,
+        "url": "https://gost.by/api/admin/orders",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:42 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "error_sample": "{\"statusCode\":401,\"message\":\"Требуется авторизация администратора\",\"error\":\"Unauthorized\",\"path\":\"/admin/orders\",\"timestamp\":\"2026-11-03T07:20:42.287Z\"}"
+      },
+      {
+        "path": "/api/admin/seller",
+        "status": 401,
+        "seconds": 0.695,
+        "bytes_sampled": 186,
+        "url": "https://gost.by/api/admin/seller",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:43 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "error_sample": "{\"statusCode\":401,\"message\":\"Требуется авторизация администратора\",\"error\":\"Unauthorized\",\"path\":\"/admin/seller\",\"timestamp\":\"2026-11-03T07:20:43.244Z\"}"
+      },
+      {
+        "path": "/api/sources",
+        "status": 401,
+        "seconds": 0.57,
+        "bytes_sampled": 181,
+        "url": "https://gost.by/api/sources",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:44 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "error_sample": "{\"statusCode\":401,\"message\":\"Требуется авторизация администратора\",\"error\":\"Unauthorized\",\"path\":\"/sources\",\"timestamp\":\"2026-11-03T07:20:44.064Z\"}"
+      },
+      {
+        "path": "/api/account/orders",
+        "status": 401,
+        "seconds": 0.667,
+        "bytes_sampled": 159,
+        "url": "https://gost.by/api/account/orders",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:44 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "error_sample": "{\"statusCode\":401,\"message\":\"Требуется авторизация\",\"error\":\"Unauthorized\",\"path\":\"/account/orders\",\"timestamp\":\"2026-11-03T07:20:44.979Z\"}"
+      },
+      {
+        "path": "/api/cart",
+        "status": 401,
+        "seconds": 0.595,
+        "bytes_sampled": 149,
+        "url": "https://gost.by/api/cart",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:45 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "error_sample": "{\"statusCode\":401,\"message\":\"Требуется авторизация\",\"error\":\"Unauthorized\",\"path\":\"/cart\",\"timestamp\":\"2026-11-03T07:20:45.817Z\"}"
+      },
+      {
+        "path": "/api/account/purchase-lists",
+        "status": 401,
+        "seconds": 0.701,
+        "bytes_sampled": 167,
+        "url": "https://gost.by/api/account/purchase-lists",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:46 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "error_sample": "{\"statusCode\":401,\"message\":\"Требуется авторизация\",\"error\":\"Unauthorized\",\"path\":\"/account/purchase-lists\",\"timestamp\":\"2026-11-03T07:20:46.682Z\"}"
+      },
+      {
+        "path": "/.env",
+        "status": 404,
+        "seconds": 0.83,
+        "bytes_sampled": 18674,
+        "url": "https://gost.by/.env",
+        "headers": {
+          "Cache-Control": "no-cache",
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/html;charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:47 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "path": "/.env.prod",
+        "status": 404,
+        "seconds": 0.907,
+        "bytes_sampled": 18684,
+        "url": "https://gost.by/.env.prod",
+        "headers": {
+          "Cache-Control": "no-cache",
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/html;charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:48 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "path": "/.git/HEAD",
+        "status": 404,
+        "seconds": 0.633,
+        "bytes_sampled": 18694,
+        "url": "https://gost.by/.git/HEAD",
+        "headers": {
+          "Cache-Control": "no-cache",
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/html;charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:49 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "path": "/backend/.env",
+        "status": 404,
+        "seconds": 0.668,
+        "bytes_sampled": 18700,
+        "url": "https://gost.by/backend/.env",
+        "headers": {
+          "Cache-Control": "no-cache",
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/html;charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:50 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "path": "/backup.sql.gz",
+        "status": 404,
+        "seconds": 0.679,
+        "bytes_sampled": 18692,
+        "url": "https://gost.by/backup.sql.gz",
+        "headers": {
+          "Cache-Control": "no-cache",
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/html;charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:51 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "path": "/api/api-json",
+        "status": 404,
+        "seconds": 0.69,
+        "bytes_sampled": 129,
+        "url": "https://gost.by/api/api-json",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:52 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        },
+        "error_sample": "{\"statusCode\":404,\"message\":\"Cannot GET /api-json\",\"error\":\"Not Found\",\"path\":\"/api-json\",\"timestamp\":\"2026-11-03T07:20:52.673Z\"}"
+      },
+      {
+        "path": "/api/api",
+        "status": 404,
+        "seconds": 0.643,
+        "bytes_sampled": 119,
+        "url": "https://gost.by/api/api",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:53 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        },
+        "error_sample": "{\"statusCode\":404,\"message\":\"Cannot GET /api\",\"error\":\"Not Found\",\"path\":\"/api\",\"timestamp\":\"2026-11-03T07:20:53.578Z\"}"
+      },
+      {
+        "path": "/api/docs",
+        "status": 404,
+        "seconds": 0.664,
+        "bytes_sampled": 121,
+        "url": "https://gost.by/api/docs",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:54 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        },
+        "error_sample": "{\"statusCode\":404,\"message\":\"Cannot GET /docs\",\"error\":\"Not Found\",\"path\":\"/docs\",\"timestamp\":\"2026-11-03T07:20:54.493Z\"}"
+      },
+      {
+        "path": "/.well-known/security.txt",
+        "status": 200,
+        "seconds": 0.696,
+        "bytes_sampled": 90,
+        "url": "https://gost.by/.well-known/security.txt",
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/plain; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:20:55 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      }
+    ],
+    "api-validation": [
+      {
+        "path": "/api/products?limit=1",
+        "status": 200,
+        "seconds": 2.126,
+        "bytes": 29874,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:21:43 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "top_level_keys": [
+          "data",
+          "pagination",
+          "facets"
+        ],
+        "sensitive_key_paths": []
+      },
+      {
+        "path": "/api/products?page=-1&limit=1",
+        "status": 400,
+        "seconds": 0.608,
+        "bytes": 157,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:21:44 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "118",
+          "X-Ratelimit-Reset": "58"
+        },
+        "top_level_keys": [
+          "statusCode",
+          "message",
+          "error",
+          "path",
+          "timestamp"
+        ],
+        "error": {
+          "statusCode": 400,
+          "message": [
+            "page must not be less than 1"
+          ],
+          "error": "Bad Request",
+          "path": "/products?page=-1&limit=1",
+          "timestamp": "2026-11-03T07:21:44.157Z"
+        }
+      },
+      {
+        "path": "/api/products?limit=1000000",
+        "status": 400,
+        "seconds": 0.713,
+        "bytes": 161,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:21:45 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "117",
+          "X-Ratelimit-Reset": "57"
+        },
+        "top_level_keys": [
+          "statusCode",
+          "message",
+          "error",
+          "path",
+          "timestamp"
+        ],
+        "error": {
+          "statusCode": 400,
+          "message": [
+            "limit must not be greater than 100"
+          ],
+          "error": "Bad Request",
+          "path": "/products?limit=1000000",
+          "timestamp": "2026-11-03T07:21:45.149Z"
+        }
+      },
+      {
+        "path": "/api/products?limit=1&sort=audit-invalid",
+        "status": 400,
+        "seconds": 0.788,
+        "bytes": 170,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:21:46 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "116",
+          "X-Ratelimit-Reset": "56"
+        },
+        "top_level_keys": [
+          "statusCode",
+          "message",
+          "error",
+          "path",
+          "timestamp"
+        ],
+        "error": {
+          "statusCode": 400,
+          "message": [
+            "property sort should not exist"
+          ],
+          "error": "Bad Request",
+          "path": "/products?limit=1&sort=audit-invalid",
+          "timestamp": "2026-11-03T07:21:46.241Z"
+        }
+      },
+      {
+        "path": "/api/products/audit-nonexistent-product-20261103",
+        "status": 404,
+        "seconds": 0.596,
+        "bytes": 161,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:21:47 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "top_level_keys": [
+          "statusCode",
+          "message",
+          "error",
+          "path",
+          "timestamp"
+        ],
+        "error": {
+          "statusCode": 404,
+          "message": "Product not found",
+          "error": "Not Found",
+          "path": "/products/audit-nonexistent-product-20261103",
+          "timestamp": "2026-11-03T07:21:47.149Z"
+        }
+      },
+      {
+        "path": "/api/admin/%73tats",
+        "status": 404,
+        "seconds": 0.539,
+        "bytes": 139,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:21:47 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        },
+        "top_level_keys": [
+          "statusCode",
+          "message",
+          "error",
+          "path",
+          "timestamp"
+        ],
+        "error": {
+          "statusCode": 404,
+          "message": "Cannot GET /admin/%73tats",
+          "error": "Not Found",
+          "path": "/admin/%73tats",
+          "timestamp": "2026-11-03T07:21:47.988Z"
+        }
+      },
+      {
+        "path": "/api/%61dmin/stats",
+        "status": 404,
+        "seconds": 0.79,
+        "bytes": 139,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:21:48 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        },
+        "top_level_keys": [
+          "statusCode",
+          "message",
+          "error",
+          "path",
+          "timestamp"
+        ],
+        "error": {
+          "statusCode": 404,
+          "message": "Cannot GET /%61dmin/stats",
+          "error": "Not Found",
+          "path": "/%61dmin/stats",
+          "timestamp": "2026-11-03T07:21:48.995Z"
+        }
+      },
+      {
+        "path": "/api/orders/00000000-0000-4000-8000-000000000000",
+        "status": 404,
+        "seconds": 0.681,
+        "bytes": 172,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:21:50 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        },
+        "top_level_keys": [
+          "statusCode",
+          "message",
+          "error",
+          "path",
+          "timestamp"
+        ],
+        "error": {
+          "statusCode": 404,
+          "message": "Заказ не найден",
+          "error": "Not Found",
+          "path": "/orders/00000000-0000-4000-8000-000000000000",
+          "timestamp": "2026-11-03T07:21:50.058Z"
+        }
+      },
+      {
+        "path": "/api/orders/00000000-0000-4000-8000-000000000000/invoice.pdf",
+        "status": 404,
+        "seconds": 0.713,
+        "bytes": 184,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:21:51 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "30",
+          "X-Ratelimit-Remaining": "29",
+          "X-Ratelimit-Reset": "60"
+        },
+        "top_level_keys": [
+          "statusCode",
+          "message",
+          "error",
+          "path",
+          "timestamp"
+        ],
+        "error": {
+          "statusCode": 404,
+          "message": "Заказ не найден",
+          "error": "Not Found",
+          "path": "/orders/00000000-0000-4000-8000-000000000000/invoice.pdf",
+          "timestamp": "2026-11-03T07:21:51.060Z"
+        }
+      },
+      {
+        "path": "/api/products/bumaga-nazhdachnaya-115mmh5m-v-rulone-p150-rf-sr2150a",
+        "status": 200,
+        "seconds": 0.77,
+        "bytes": 3446,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:21:52 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "118",
+          "X-Ratelimit-Reset": "56"
+        },
+        "top_level_keys": [
+          "id",
+          "slug",
+          "name",
+          "brandId",
+          "categoryId",
+          "sku",
+          "barcode",
+          "listingRank",
+          "model",
+          "priceValue",
+          "priceCurrency",
+          "oldPrice",
+          "stockStatus",
+          "stockQuantity",
+          "status",
+          "descriptionShort",
+          "descriptionFull",
+          "seoTitle",
+          "seoDescription",
+          "createdAt",
+          "updatedAt",
+          "ratingAvg",
+          "ratingCount",
+          "contentUpdatedAt",
+          "variantLine",
+          "variantLabel",
+          "brand",
+          "category",
+          "images",
+          "productSpecs",
+          "offers",
+          "priceCheckedAt"
+        ],
+        "sensitive_key_paths": []
+      }
+    ],
+    "boundary-checks": [
+      {
+        "path": "/api/products?limit=1",
+        "method": "GET",
+        "request_headers": {},
+        "status": 200,
+        "bytes": 29874,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:22:51 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "119",
+          "X-Ratelimit-Reset": "60"
+        }
+      },
+      {
+        "path": "/api/products?limit=1",
+        "method": "GET",
+        "request_headers": {
+          "X-Forwarded-For": "192.0.2.123"
+        },
+        "status": 200,
+        "bytes": 29874,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:22:52 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "118",
+          "X-Ratelimit-Reset": "59"
+        }
+      },
+      {
+        "path": "/api/products?limit=1",
+        "method": "GET",
+        "request_headers": {
+          "X-Forwarded-For": "127.0.0.1",
+          "X-Real-IP": "127.0.0.1"
+        },
+        "status": 200,
+        "bytes": 29874,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:22:54 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "117",
+          "X-Ratelimit-Reset": "57"
+        }
+      },
+      {
+        "path": "/api/products?limit=1",
+        "method": "GET",
+        "request_headers": {
+          "X-Forwarded-For": "10.10.10.10"
+        },
+        "status": 200,
+        "bytes": 29874,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:22:56 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "116",
+          "X-Ratelimit-Reset": "55"
+        }
+      },
+      {
+        "path": "/api/auth/login",
+        "method": "OPTIONS",
+        "request_headers": {
+          "Origin": "https://audit-foreign.example",
+          "Access-Control-Request-Method": "POST",
+          "Access-Control-Request-Headers": "content-type,x-requested-with"
+        },
+        "status": 204,
+        "bytes": 0,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:22:57 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "path": "/api/products?limit=1",
+        "method": "GET",
+        "request_headers": {
+          "Origin": "https://audit-foreign.example"
+        },
+        "status": 200,
+        "bytes": 29874,
+        "headers": {
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json; charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:22:59 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Ratelimit-Limit": "120",
+          "X-Ratelimit-Remaining": "115",
+          "X-Ratelimit-Reset": "52"
+        }
+      },
+      {
+        "path": "/_ipx/audit_invalid/audit-nonexistent.png",
+        "method": "GET",
+        "request_headers": {},
+        "status": 400,
+        "bytes": 18269,
+        "headers": {
+          "Cache-Control": "no-store",
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/html;charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:23:00 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        },
+        "response_sample": "<!DOCTYPE html><html  lang=\"ru\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Ошибка | Gost.by</title><script type=\"importmap\">{\"imports\":{\"#entry\":\"/_nuxt/KXnYkuW4.js\"}}</script><script data-hid=\"yandex-metrika\">if(!/^\\/admin(\\/|$)/.test(loca"
+      },
+      {
+        "path": "/_ipx/s_1201x1/audit-nonexistent.png",
+        "method": "GET",
+        "request_headers": {},
+        "status": 400,
+        "bytes": 18264,
+        "headers": {
+          "Cache-Control": "no-store",
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/html;charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:23:01 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        },
+        "response_sample": "<!DOCTYPE html><html  lang=\"ru\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Ошибка | Gost.by</title><script type=\"importmap\">{\"imports\":{\"#entry\":\"/_nuxt/KXnYkuW4.js\"}}</script><script data-hid=\"yandex-metrika\">if(!/^\\/admin(\\/|$)/.test(loca"
+      },
+      {
+        "path": "/_ipx/s_1x1/https://audit.invalid/audit.png",
+        "method": "GET",
+        "request_headers": {},
+        "status": 403,
+        "bytes": 90,
+        "headers": {
+          "Cache-Control": "no-store",
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "application/json;charset=UTF-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:23:02 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        },
+        "response_sample": "{\"status\":403,\"statusText\":\"IPX_FORBIDDEN_HOST\",\"message\":\"Forbidden host: audit.invalid\"}"
+      },
+      {
+        "path": "/_IPX/audit_invalid/audit-nonexistent.png",
+        "method": "GET",
+        "request_headers": {},
+        "status": 404,
+        "bytes": 18766,
+        "headers": {
+          "Cache-Control": "no-cache",
+          "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.by wss://mc.yandex.com https://mc.webvisor.org https://mc.webvisor.com; frame-src 'self' blob: https://mc.yandex.ru https://mc.yandex.by https://mc.yandex.com; worker-src 'self' blob:; frame-ancestors 'self' https://metrika.yandex.ru https://metrika.yandex.by https://metrica.yandex.com https://*.webvisor.com; base-uri 'self'; form-action 'self'; object-src 'none'",
+          "Content-Type": "text/html;charset=utf-8",
+          "Cross-Origin-Opener-Policy": "same-origin",
+          "Date": "Tue, 03 Nov 2026 07:23:04 GMT",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      {
+        "tls_test": "TLS1.0",
+        "accepted": false,
+        "error": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1000)"
+      },
+      {
+        "tls_test": "TLS1.1",
+        "accepted": false,
+        "error": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1000)"
+      },
+      {
+        "tls_test": "TLS1.2",
+        "accepted": true,
+        "negotiated": "TLSv1.2",
+        "expires": "Jan 10 18:06:02 2027 GMT"
+      },
+      {
+        "tls_test": "TLS1.3",
+        "accepted": true,
+        "negotiated": "TLSv1.3",
+        "expires": "Jan 10 18:06:02 2027 GMT"
+      },
+      {
+        "redirect_test": "http://gost.by/",
+        "status": 308,
+        "location": "https://gost.by/"
+      },
+      {
+        "redirect_test": "https://www.gost.by/",
+        "status": 301,
+        "location": "https://gost.by/"
+      }
+    ],
+    "public-bundle-checks": [
+      {
+        "path": "/_nuxt/BaPVQRfn.js",
+        "bytes": 90396,
+        "version_literals": [
+          "3.5.44",
+          "4.6.1"
+        ],
+        "version_contexts": [
+          "),X(e,t,n))}finally{Oo(1)}}var ms=`3.5.44`;function hs(e,t={},n){for(let r i",
+          "void 0,versions:{get nuxt(){return`4.6.1`},get vue(){return n.vueApp.versio"
+        ]
+      },
+      {
+        "path": "/_nuxt/CLHrPHxm.js",
+        "bytes": 32102,
+        "version_literals": [],
+        "version_contexts": []
+      },
+      {
+        "path": "/_nuxt/CkcXy9_c.js",
+        "bytes": 10114,
+        "version_literals": [],
+        "version_contexts": []
+      },
+      {
+        "path": "/_nuxt/KXnYkuW4.js.map",
+        "status": 404
+      }
+    ],
+    "sensitive-page-analytics": [
+      {
+        "route": "/verify-email",
+        "public_chunk": "/_nuxt/DkiSLsUh.js",
+        "bytes": 1695,
+        "contexts": [
+          {
+            "term": "query",
+            "context": "e:C}=h(),w=f(),T=a(`pending`),E=a(``),D=a(``);return s(async()=>{let e=typeof w.query.token==`string`?w.query.token:``;if(!e)T.value=`failed`,D.value=`В ссылке нет кода подтверждения`;else{await x();try{E."
+          },
+          {
+            "term": "token",
+            "context": "(),w=f(),T=a(`pending`),E=a(``),D=a(``);return s(async()=>{let e=typeof w.query.token==`string`?w.query.token:``;if(!e)T.value=`failed`,D.value=`В ссылке нет кода подтверждения`;else{await x();try{E.value="
+          }
+        ]
+      },
+      {
+        "route": "/checkout/success",
+        "public_chunk": "/_nuxt/BJJKbOB5.js",
+        "bytes": 4844,
+        "contexts": [
+          {
+            "term": "query",
+            "context": "{loadSeller:K,invoiceUrl:q,isInvoiceable:J}=S(),Y=o(!1),X=g(()=>{let e=String(_.query.id||``);return/^[0-9a-f-]{36}$/i.test(e)?e:``}),Z=o(null),Q=o(!0),$=o(!1);async function ae(){if(!X.value)Q.value=!1,$."
+          },
+          {
+            "term": "orders/",
+            "context": "f(!X.value)Q.value=!1,$.value=!0;else try{Z.value=await ne(`${U.public.apiBase}/orders/${X.value}`),J(Z.value)&&(Y.value=!!(await K())?.invoiceReady)}catch{$.value=!0}finally{Q.value=!1}}return c(ae),re({tit"
+          },
+          {
+            "term": "invoice",
+            "context": "state`},D={key:1,class:`card`},O={class:`head`},k={class:`sub`},A={key:0,class:`invoice`},j={key:1},M={class:`items`},N=[`src`,`alt`],P={key:1,class:`thumb-empty`},F={class:`item-main`},I={key:0,class:`item-"
+          }
+        ]
+      },
+      {
+        "path": "/verify-email?token=external-audit-placeholder",
+        "status": 200,
+        "analytics_init_sends_full_url": true,
+        "webvisor_enabled": true,
+        "excludes_only_admin": true
+      },
+      {
+        "path": "/checkout/success?id=00000000-0000-4000-8000-000000000000",
+        "status": 200,
+        "analytics_init_sends_full_url": true,
+        "webvisor_enabled": true,
+        "excludes_only_admin": true
+      }
+    ],
+    "path-normalization": [
+      {
+        "requested_path": "/%2e/admin",
+        "status": 200,
+        "final_url": "https://gost.by/%2e/admin",
+        "bytes": 24643,
+        "looks_admin_content": true,
+        "contains_sensitive_field_names": false,
+        "csp_present": true
+      },
+      {
+        "requested_path": "/x/%2e%2e/admin",
+        "status": 200,
+        "final_url": "https://gost.by/x/%2e%2e/admin",
+        "bytes": 24643,
+        "looks_admin_content": true,
+        "contains_sensitive_field_names": false,
+        "csp_present": true
+      },
+      {
+        "requested_path": "/%61dmin",
+        "status": 200,
+        "final_url": "https://gost.by/%61dmin",
+        "bytes": 17237,
+        "looks_admin_content": true,
+        "contains_sensitive_field_names": false,
+        "csp_present": true
+      }
+    ],
+    "analytics-init-evaluation": [
+      {
+        "path": "/verify-email?token=external-audit-placeholder",
+        "analytics_init_queued": true,
+        "full_url_argument": "https://gost.by/verify-email?token=external-audit-placeholder",
+        "webvisor": true
+      },
+      {
+        "path": "/checkout/success?id=00000000-0000-4000-8000-000000000000",
+        "analytics_init_queued": true,
+        "full_url_argument": "https://gost.by/checkout/success?id=00000000-0000-4000-8000-000000000000",
+        "webvisor": true
+      }
+    ],
+    "ssr-route-bypass": [
+      {
+        "file": "admin.html",
+        "bytes": 17237,
+        "data_ssr": [
+          "false"
+        ],
+        "rendered_markup_chars": 32,
+        "has_password_input": false,
+        "has_user_private_field_names": false
+      },
+      {
+        "file": "encoded-admin.html",
+        "bytes": 24643,
+        "data_ssr": [
+          "true"
+        ],
+        "rendered_markup_chars": 603,
+        "has_password_input": false,
+        "has_user_private_field_names": false
+      }
+    ],
+    "dns": [
+      {
+        "dns_name": "gost.by",
+        "type": "A",
+        "status": 0,
+        "answer": [
+          {
+            "name": "gost.by.",
+            "type": 1,
+            "TTL": 3600,
+            "data": "87.232.67.114"
+          }
+        ]
+      },
+      {
+        "dns_name": "gost.by",
+        "type": "AAAA",
+        "status": 0,
+        "answer": [
+          {
+            "name": "gost.by.",
+            "type": 28,
+            "TTL": 3600,
+            "data": "2a0a:7d80:3:2::2a5"
+          }
+        ]
+      },
+      {
+        "dns_name": "gost.by",
+        "type": "MX",
+        "status": 0,
+        "answer": [
+          {
+            "name": "gost.by.",
+            "type": 15,
+            "TTL": 3600,
+            "data": "30 mailbe03.hoster.by."
+          }
+        ]
+      },
+      {
+        "dns_name": "gost.by",
+        "type": "CAA",
+        "status": 0,
+        "answer": []
+      },
+      {
+        "dns_name": "_dmarc.gost.by",
+        "type": "TXT",
+        "status": 3,
+        "answer": []
+      },
+      {
+        "dns_name": "gost.by",
+        "type": "TXT",
+        "status": 0,
+        "answer": [
+          {
+            "name": "gost.by.",
+            "type": 16,
+            "TTL": 3600,
+            "data": "v=spf1 +a +mx include:_spf.hoster.by ~all"
+          }
+        ]
+      }
+    ]
+  }
+}

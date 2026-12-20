@@ -1,0 +1,558 @@
+[
+  {
+    "id": "178f1afa-d12a-45f2-a2fd-b64257ed51a6",
+    "slug": "ac-tm-1-turbinnyi-schetchik-dlya-dt-i-kerosina-1-bsp-f-petropump-pp820001",
+    "name": "AC-TM-1 - турбинный счетчик для ДТ и керосина 1\" BSP (F) Petropump PP820001",
+    "brand": "Petropump",
+    "category": "Счётчики топлива",
+    "root": "oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei",
+    "categoryPath": "oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei/sistemy-kontrolya-i-ucheta-topliva/schetchiki-topliva",
+    "sku": "PP820001",
+    "supplierShort": "Электронный турбинный счетчик для учета дизельного топлива, керосина. Характеристики: Пропускная способность 20 - 100 л/мин. Погрешность счетчика составляет 0,5%. Соединение 1\" BSP (F)",
+    "supplierDescription": "Электронный турбинный счетчик для учета дизельного топлива, керосина. Характеристики: Пропускная способность 20 - 100 л/мин. Погрешность счетчика составляет 0,5%. Соединение 1\" BSP (F)",
+    "oldSeoTitle": "AC-TM-1 - турбинный счетчик для ДТ и керосина 1&quot; BSP (F) Petropump PP820001",
+    "oldSeoDescription": null,
+    "specs": {
+      "Гарантия": "12 месяцев",
+      "Страна производителя": "Китай",
+      "Вес": "1",
+      "Габариты в упаковке (Д Ш В)": "180x100x90 мм",
+      "Артикул": "PP820001"
+    },
+    "categoryTrail": "Оборудование для замены масла и технических жидкостей › Системы контроля и учёта топлива › Счётчики топлива",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/fd/fd3377742191c01ac1c6c0579fe78330ddfa4c2b/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:sistemy-kontrolya-i-ucheta-topliva"
+  },
+  {
+    "id": "17a2cbc2-7ee3-4a0e-a495-3fdfd667ea47",
+    "slug": "ac-tm1-5-elektronnyi-schetchik-dlya-benzina-i-dt-petropump-pp820003-1-1-2-bsp-f-20-200-l-min",
+    "name": "AC-TM1.5 - Электронный счетчик для бензина и ДТ, Petropump PP820003, 1 1/2\" BSP (F), 20-200 л/мин",
+    "brand": "Petropump",
+    "category": "Системы контроля и учёта топлива",
+    "root": "oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei",
+    "categoryPath": "oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei/sistemy-kontrolya-i-ucheta-topliva",
+    "sku": "PP820003",
+    "supplierShort": "Электронный счетчик для бензина и дизельного топлива, обеспечивающий точный контроль с высокой пропускной способностью 20–200 л/мин. Соединение 1 1/2\" BSP (F) и рабочее давление до 7 бар делают его прочным и долговечным инструментом для…",
+    "supplierDescription": "Электронный счетчик для бензина и дизельного топлива, обеспечивающий точный контроль с высокой пропускной способностью 20–200 л/мин. Соединение 1 1/2\" BSP (F) и рабочее давление до 7 бар делают его прочным и долговечным инструментом для промышленного использования. Погрешность счетчика ±1% гарантирует точность учета, а также исключает ошибки при интенсивном использовании. Идеально подходит для автозаправок и предприятий, работающих с большими объемами топлива. Характеристики: Вес, брутто, кг 0,36 Страна производства Китай ДxШxВ 175x93x97 мм",
+    "oldSeoTitle": "AC-TM1.5 - Электронный счетчик для бензина и ДТ, Petropump PP820003, 1 1/2&quot; BSP (F), 20-200 л/мин",
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.36",
+      "Габариты (ДхШхВ)": "175x93x97 мм",
+      "Артикул": "PP820003"
+    },
+    "categoryTrail": "Оборудование для замены масла и технических жидкостей › Системы контроля и учёта топлива",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/a8/a8f7de123ffc1c683193905a419741077cb97fe9/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/3e/3e224f2d8c7e4c8eb159074db23cc7f154bab210/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/cd/cd5c7387c78192c80f03e28a06108c0570e641d8/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:sistemy-kontrolya-i-ucheta-topliva"
+  },
+  {
+    "id": "b51b3748-4572-43e2-a819-6b109294ed38",
+    "slug": "cube-60p-24v-toplivorazdatochnaya-kolonka-c-predustanovkoi-petropump-pp310006-24-v-60-l-min",
+    "name": "CUBE-60P 24V - Топливораздаточная колонка c предустановкой Petropump PP310006, 24 В, 60 л/мин.",
+    "brand": "Petropump",
+    "category": "Топливораздаточные колонки",
+    "root": "oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei",
+    "categoryPath": "oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei/sistemy-kontrolya-i-ucheta-topliva/toplivorazdatochnye-kolonki",
+    "sku": "PP310006",
+    "supplierShort": "Топливораздаточная колонка CUBE-60P 24V c предустановкой 24В, 60 л/мин, для некоммерческого использования, предназначена для автоматической раздачи дизельного топлива. В комплект топливораздаточной колонки входят: ЖК-дисплей, клавиатура…",
+    "supplierDescription": "Топливораздаточная колонка CUBE-60P 24V c предустановкой 24В, 60 л/мин, для некоммерческого использования, предназначена для автоматической раздачи дизельного топлива. В комплект топливораздаточной колонки входят: ЖК-дисплей, клавиатура управления, самовсасывающий насос на 60 л/мин с электродвигателем 24В, высокоточный шестерёнчатый расходомер с погрешностью +/-0,5%, шланг раздачи 4м, шланг заборный 2м, автоматический топливораздаточный пистолет. Колонка выполнена в ударопрочном металлическом корпусе красного цвета. Сохранность данных при отключении электроэнергии - все важные записи (транзакции, информация о заправках) надёжно сохраняются, исключая потерю данных. Три удобных метода заправки: фиксированное количество литров - для быстрой заправки по заданному объёму; фиксированный стоимость - для заправки по заданным параметрам стоимости, свободная заправка - для различных сценариев использования. Выбирайте топливораздаточную колонку Cube 60P - надёжное оборудование для вашего бизнеса! Особенности: Возможность задать объем заправки; Корпус насоса выполнен из чугуна и покрыт антикоррозийной краской; В корпус насоса встроен перепускной клапан; Двигатель с щёточным механизмом постоянного тока, со статором на постоянных магнитах. Класс защиты двигателя - IP55. Предназначен для периодической работы с циклами по 30 минут. ТЕХНИЧЕСКИЕ ХАРАКТЕРИСТИКИ: Клапан защиты от избыточного давления Есть Принцип работы счетчика Шестеренчатый Тип пистолета Автоматический Код ТН ВЭД 8413110000 Тип счетчика Электронный Вид жидкости Дизельное топливо Диаметр соединения вход x выход 1\" BSP (FF) Мощность 550Вт Питание 24В Тип насоса Роторный, лопастной Скорость потока, л/мин 60 Длина, мм 490 Сила тока, А 10 Рабочий цикл 30 мин Скорость вращения двигателя, об/мин 2800 Высота всасывания, м 4 Напор, м 10 Длина кабеля 1,5 Создаваемое давление на выходе, бар 3 Всасывающий рукав 2 м",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Напряжение питания": "24",
+      "Мощность": "550Вт",
+      "Гарантия": "1 год",
+      "Страна производителя": "Китай",
+      "Скорость вращения": "2800",
+      "Вес": "26.5",
+      "Артикул": "PP310006"
+    },
+    "categoryTrail": "Оборудование для замены масла и технических жидкостей › Системы контроля и учёта топлива › Топливораздаточные колонки",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/e0/e05f56177e58f2ecde838c8d37905cd22ad604b7/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:sistemy-kontrolya-i-ucheta-topliva"
+  },
+  {
+    "id": "ce0eed19-1565-486c-b3a0-802261305133",
+    "slug": "fm-44-turbinnyi-schetchik-dlya-ucheta-benzina-i-dt-petropump-pp820007-1-bsp",
+    "name": "FM-44 - Турбинный счетчик для учета бензина и ДТ Petropump PP820007, 1\" BSP",
+    "brand": "Petropump",
+    "category": "Системы контроля и учёта топлива",
+    "root": "oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei",
+    "categoryPath": "oborudovanie-dlya-zameny-masla-i-tehnicheskih-zhidkostei/sistemy-kontrolya-i-ucheta-topliva",
+    "sku": "PP820007",
+    "supplierShort": "Характеристики: Страна производства Китай Вес 0,37 кг",
+    "supplierDescription": "Характеристики: Страна производства Китай Вес 0,37 кг",
+    "oldSeoTitle": "FM-44 - Турбинный счетчик для учета бензина и ДТ Petropump PP820007, 1&quot; BSP",
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.37",
+      "Артикул": "PP820007"
+    },
+    "categoryTrail": "Оборудование для замены масла и технических жидкостей › Системы контроля и учёта топлива",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/f1/f13d2298203454240256a2661a4d5a1bd9624dd4/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:sistemy-kontrolya-i-ucheta-topliva"
+  },
+  {
+    "id": "8eee660e-a66b-4ca8-a1f7-1884844e65f3",
+    "slug": "golovka-dlya-povrezhdennyh-boltov-i-gaek-udlinennaya-1-2-21mm-na-plastikovom-derzhatele",
+    "name": "Головка для поврежденных болтов и гаек удлиненная 1/2'', 21мм, на пластиковом держателе",
+    "brand": "RockFORCE",
+    "category": "Экстракторы",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/ruchnoi-instrument-metalloobrabotka/metalloobrabotka-ekstraktory",
+    "sku": "RF-912U3-21L",
+    "supplierShort": null,
+    "supplierDescription": "Головка-экстрактор для поврежденных болтов/гаек 21ммх150мм, 1/2'',на пластиковом держателе - слесарный инструмент для удаления болтов, винтов и саморезов со сломанными головками или разбитыми шлицами. Применяется для извлечения поврежденных болтов, шпилек и иных резьбовых крепежных изделий. Посадочный квадрат : 1/2\". Размер : 21 мм. Длина :150 мм. Материал изготовления хромомолибденовая сталь CR-MO.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.355 кг",
+      "Бренд": "RockFORCE"
+    },
+    "categoryTrail": "Ручной инструмент › Металлообработка › Экстракторы",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/d1/d11054f1497501c9d1df3b4a4f07f50f7ff85d35/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:metalloobrabotka-ekstraktory"
+  },
+  {
+    "id": "bfa8fe5a-cb91-471d-9d29-bf8e184c75a1",
+    "slug": "golovka-ekstraktor-5-16",
+    "name": "Головка-экстрактор 5/16''",
+    "brand": "Forsage",
+    "category": "Экстракторы",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/ruchnoi-instrument-metalloobrabotka/metalloobrabotka-ekstraktory",
+    "sku": "F-90516",
+    "supplierShort": null,
+    "supplierDescription": "Головка-экстрактор (ударная) F-90516 предназначена для извлечения болтов, шпилек и винтов с поврежденными («слизанными») гранями или отломанными головками. Инструмент используется, когда стандартные головки или ключи уже не могут зацепить крепеж из-за коррозии или механической деформации. Конструкция и применение: В отличие от стандартной шестигранной головки, рабочая поверхность данного экстрактора имеет особый рельефный профиль и обычно выполнена с левосторонней спиралью или специальными закаленными зубьями. При надевании на поврежденный болт и вращении против часовой стрелки экстрактор врезается в остатки головки крепежа, что позволяет провернуть и выкрутить его из резьбового отверстия. Ключевые особенности: Размер: 5/16\" – рассчитан на извлечение болтов и гаек соответствующего размера или шпилек диаметром около 8 мм. Универсальность: Может использоваться как с ручными трещотками, так и с ударным электро- или пневмоинструментом (в зависимости от материала изготовления). Эффективность: Специальный профиль о",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.025",
+      "Бренд": "Forsage"
+    },
+    "categoryTrail": "Ручной инструмент › Металлообработка › Экстракторы",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/b1/b160a03b253e29a6aaa4b5e01409680ca7de8f5e/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/b3/b3654aa01e8608edaaf800b7a59c212600437781/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:metalloobrabotka-ekstraktory"
+  },
+  {
+    "id": "adadf503-f5fa-4b55-b7b3-48bf13471738",
+    "slug": "golovka-ekstraktor-5pr-1-2",
+    "name": "Головка-экстрактор 5пр. 1/2''",
+    "brand": "JBC",
+    "category": "Экстракторы",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/ruchnoi-instrument-metalloobrabotka/metalloobrabotka-ekstraktory",
+    "sku": "JBC-906U2",
+    "supplierShort": null,
+    "supplierDescription": "Набор слесарного инструмента для удаления болтов, винтов и саморезов со сломанными головками или разбитыми шлицами. Применяется для извлечения поврежденных болтов, шпилек и иных резьбовых крепежных изделий. Посадочный квадрат 1/2\". Комплектация: головки-экстракторы, выколотка Размеры: головки 17, 19, 21, 22 мм; выколотка длинна 80 мм, диаметр 12 мм. В пластиковом кейсе.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.8 кг",
+      "Бренд": "JBC"
+    },
+    "categoryTrail": "Ручной инструмент › Металлообработка › Экстракторы",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/90/90e0291f9463256924aef803d7574d5912e59385/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/c2/c2fc16b8ce3c8aae233c68e6051ecb614f432047/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/2e/2e7cbf8d3761b0d3b831e4466e149b82209a64f0/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:metalloobrabotka-ekstraktory"
+  },
+  {
+    "id": "8cacd028-a8f1-41bd-b37e-ada674011b08",
+    "slug": "golovka-ekstraktor-dlya-povrezhdennyh-boltov-gaek-17mmx50mm-1-2",
+    "name": "Головка-экстрактор для поврежденных болтов/гаек 17ммx50мм, 1/2''",
+    "brand": "JBC",
+    "category": "Экстракторы",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/ruchnoi-instrument-metalloobrabotka/metalloobrabotka-ekstraktory",
+    "sku": "JBC-90617",
+    "supplierShort": null,
+    "supplierDescription": "Головка-экстрактор для поврежденных болтов/гаек 17ммх50мм, 1/2'',на пластиковом держателе.¶¶Слесарный инструмент для удаления болтов, винтов и саморезов со сломанными головками или разбитыми шлицами.¶¶Применяется для извлечения поврежденных болтов, шпилек и иных резьбовых крепежных изделий.¶¶Посадочный квадрат : 1/2\".¶¶Размер : 21 мм.¶¶Длина :50 мм.¶¶Материал изготовления хромомолибденовая сталь CR-MO.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.121 кг",
+      "Бренд": "JBC"
+    },
+    "categoryTrail": "Ручной инструмент › Металлообработка › Экстракторы",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/68/68ba53ac6a12b6caf02f62c64d5af758fc7d0e20/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/f7/f75d3b4762f5cfdf63fc6bdcb3b94028f39aa98f/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/68/68d87e9aa8d94a30a25f8668de268b8f18439697/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:metalloobrabotka-ekstraktory"
+  },
+  {
+    "id": "a41354a2-4b9e-4ea7-aac9-0f30b294049e",
+    "slug": "keis-plastikovyi-dlya-instrumenta-dlya-nabora-108-predmetov",
+    "name": "Кейс пластиковый для инструмента (для набора 108 предметов)",
+    "brand": "RockFORCE",
+    "category": "1/4\" и 1/2\"",
+    "root": "nabory-instrumentov-i-specinstrument",
+    "categoryPath": "nabory-instrumentov-i-specinstrument/nabory-instrumentov/nabory-instrumentov-1-4-i-1-2",
+    "sku": "RF-41082Case",
+    "supplierShort": null,
+    "supplierDescription": "Кейс-укладка ROCKFORCE с выдувной жёсткой конструкцией (Blow Molded Case) предназначен для удобного хранения, систематизации и безопасной транспортировки инструментального набора на 108 предметов. Прочный пластиковый корпус обеспечивает защиту инструментов от влаги, пыли и механических повреждений, а продуманная внутренняя организация позволяет компактно разместить все элементы набора и быстро находить нужные инструменты. Кейс оснащён надёжными замками и удобной ручкой для переноски, подходит для использования в автосервисах, ремонтных мастерских, на строительных объектах и в домашних условиях, помогая поддерживать порядок и сохранять инструменты в готовности к использованию.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна производства": "CHINA",
+      "Вес": "1.35",
+      "Бренд": "RockFORCE"
+    },
+    "categoryTrail": "Наборы инструментов и специнструмент › Наборы инструментов › 1/4\" и 1/2\"",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/de/dec0dfdbc9d7339d7e11fa3e29559ff1957f7bcf/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/c8/c8c290039f902db7358550f1aaefb90171b479c1/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/83/83091b5681549321c94344a5f3285519d2f115b3/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:nabory-instrumentov-1-4-i-1-2"
+  },
+  {
+    "id": "824aee44-8ca8-434d-a0c4-a441450d3286",
+    "slug": "nabor-instrumenta-303pr-1-4-1-2-6gr-4-32mm",
+    "name": "Набор инструмента 303пр. 1/4'',1/2''(6гр.)(4-32мм)",
+    "brand": "ISMA",
+    "category": "1/4\" и 1/2\"",
+    "root": "nabory-instrumentov-i-specinstrument",
+    "categoryPath": "nabory-instrumentov-i-specinstrument/nabory-instrumentov/nabory-instrumentov-1-4-i-1-2",
+    "sku": "ISMA-53034",
+    "supplierShort": null,
+    "supplierDescription": "13шт. - 1/4\" Головки: 4, 4.5, 5, 5.5, 6, 7, 8, 9, 10, 11, 12, 13, 14мм 18шт. - 1/2\" Головки: 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 27, 30, 32мм 1шт. - 1/4\" Трещотка реверсивная 1шт. - 1/4\" Т-образный вороток 2шт. - 1/4\" Удлинители: 50, 100мм 1шт. - 1/4\" Кардан шарнирный 1шт. - 1/4\" Рукоятка 150мм 1шт. - Битодержатель 1/4\"(F) x 1/4\"(F) 25мм 1шт. - 1/2\" Трещотка реверсивная 2шт. - 1/2\" Удлинители: 125, 250мм 1шт. -1/2 Адаптер с отверстием 1шт. - 1/2\" Кардан шарнирный 2шт. - 1/2\" Свечные головки: 16, 21мм 1шт. -Битодержатель 1/2''(F)x5/16''(F) 24шт. -Биты 5/16\" х 30мм: \"SL: 5.5-6.5-7-8мм PH: 3-4 PZ: 3-4 H: 5.5-6.5-7-8мм M: 5-6-8-10 T:25-27-30-35-40x2-45-50\" 1шт. - Ключ разводной 8\" 1шт. - Молоток 300гр. 1шт. - Клещи для снятия изоляции и обжимки клемм 9\" 1шт. - Комбинированные пассатижи 7\" 1шт. - Переставные пассатижи 10\" 1шт. - Нож универсальный 10шт. - Лезвия для ножа в чехле 1шт. - Рулетка 3м х 16мм \"4шт. - Отвертки: SL: 4x100, 6.5x125мм PH: 1 x 80, 2 x 100мм\" \"5шт. - Отвертки для то",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "9.5 кг",
+      "Бренд": "ISMA"
+    },
+    "categoryTrail": "Наборы инструментов и специнструмент › Наборы инструментов › 1/4\" и 1/2\"",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/0a/0a9a1c27a859ed28350de45b598f44ff337b7a6e/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/bc/bc82004b945c956517076f12e492afa2255c65cb/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/3d/3d8b777404c757c5b8bf9d43e8009a613c43da8e/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:nabory-instrumentov-1-4-i-1-2"
+  },
+  {
+    "id": "ff5887d8-6b38-4800-b30e-4c81ae716918",
+    "slug": "nabor-instrumenta-72pr-1-4-1-2-6gr",
+    "name": "Набор инструмента 72пр.1/4'',1/2''( 6гр.)",
+    "brand": "KINGTUL",
+    "category": "1/4\" и 1/2\"",
+    "root": "nabory-instrumentov-i-specinstrument",
+    "categoryPath": "nabory-instrumentov-i-specinstrument/nabory-instrumentov/nabory-instrumentov-1-4-i-1-2",
+    "sku": "KT-4722-5",
+    "supplierShort": null,
+    "supplierDescription": "Набор инструментов KINGTUL, 72 предмета, модель - 4722-5 — это профессиональный комплект для выполнения монтажных и демонтажных работ в автосервисах и производственных условиях. Инструменты изготовлены из высококачественной хромованадиевой стали, прошедшей термическую обработку для обеспечения оптимального баланса прочности и износостойкости. Полный состав набора включает: головки 6-гранные 10 штук размером 4.5, 6, 7, 8, 9, 10, 11, 12, 13 мм с посадочным квадратом 1/4\"; головки глубокие 5 штук размером 5, 6, 7, 8, 9 мм; трещотку реверсивную длиной 150 мм; шарнир карданный; удлинитель 75 мм; битодержатель 1/4\"(Sq.F)×1/4\"(Hex. F); рукоятку для головок; головки 6-гранные 15 штук размером 10, 11, 12, 13, 14, 15, 17, 19, 22, 24, 27, 30, 32 мм с посадочным квадратом 1/2\"; трещотку реверсивную длиной 250 мм; шарнир карданный; головки свечные 16 и 21 мм; удлинитель 125 мм; ключи комбинированные 8 штук размером 10, 11, 12, 13, 14, 15, 17, 19 мм; ключи 6-гранные Г-образные 3 штуки размером 1.5, 2, 3 мм; молоток 300 г; п",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "7",
+      "Бренд": "KINGTUL"
+    },
+    "categoryTrail": "Наборы инструментов и специнструмент › Наборы инструментов › 1/4\" и 1/2\"",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/88/88bb07a4f95636f641eea79bf279dc67b53f0937/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/e3/e331d744b81fe762cc61d25c53ecb5c16ff30ac5/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/9d/9d5193f841fbf33d2f1bfad5818cec448be7a9a2/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:nabory-instrumentov-1-4-i-1-2"
+  },
+  {
+    "id": "2899b8b3-6df2-473f-99bf-237281cdf161",
+    "slug": "nabor-instrumenta-82pr-1-4-1-2-6-gr-4-32mm-if-4821-5",
+    "name": "Набор инструмента 82пр.1/4''&1/2''(6-гр.)(4-32мм)",
+    "brand": "ILOforce",
+    "category": "1/4\" и 1/2\"",
+    "root": "nabory-instrumentov-i-specinstrument",
+    "categoryPath": "nabory-instrumentov-i-specinstrument/nabory-instrumentov/nabory-instrumentov-1-4-i-1-2",
+    "sku": "IF-4821-5",
+    "supplierShort": null,
+    "supplierDescription": "Посадочный квадрат: 1/2\", 1/4\". Тип головок: 6-гранные, короткие. Комплектация: головки 1/4\" короткие 25 мм: 4, 4.5, 5, 5.5, 6, 7, 8, 9, 10, 11, 12, 13, 14 мм; головки-биты 1/4\" HEX 35 мм: 3, 4, 5, 6 мм; головки-биты 1/4\" TORX 35 мм: T8, T10, T15, T20, T25, T30; головки-биты 1/4\" SL 35 мм: 4, 5.5, 7; головки-биты 1/4\" РН 35 мм: РН.1, РН.2; головки-биты 1/4\" PZ 35 мм: PZ.1, PZ.2; трещотка 1/4\"; рукоятка 1/4\" 150 мм; вороток Т-образный 1/4\" 115 мм; удлинители 1/4\": 50, 100 мм; гибкий удлинитель 1/4\" 145 мм; кардан шарнирный 1/4\"; биты 5/16\" HEX 30 мм: 8, 10, 12, 14 мм; биты 5/16\" TORX 30 мм: Т40, Т45, Т50, Т55; биты 5/16\" SL 30 мм: 8, 10, 12; биты 5/16\" PH 30 мм: PH.3, PH.4; биты 5/16\" PZ 30 мм: PZ.3, PZ.4; головки 1/2\" короткие 38 мм: 14, 15, 16, 17, 18, 19, 20, 22, 24, 27, 30, 32 мм; головки свечные 1/2\": 16, 21 мм; трещотка 1/2\"; удлинители 1/2\": 125, 250 мм; кардан шарнирный 1/2\"; адаптер с отверстием с 3/8\"(F)*1/2\"(M); адаптер-перехо",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "5.933",
+      "Бренд": "ILOforce"
+    },
+    "categoryTrail": "Наборы инструментов и специнструмент › Наборы инструментов › 1/4\" и 1/2\"",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/46/4686f58e8bed2e2af341e83bb0bd7696d59bafb7/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/8e/8ed5c02ba766e029ec73b79807a7d8f2c65bd4f3/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/d5/d573fc55d59f9fe18804ff244e95d310c0b15a6c/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:nabory-instrumentov-1-4-i-1-2"
+  },
+  {
+    "id": "d9abc04a-4025-4354-87eb-82de946aa816",
+    "slug": "62231-nabor-kolcevyh-pil-hammer-flex-224-204-dr-cr-65-kaf-kirp-4sht-33-53-67-83mm-adapter",
+    "name": "62231 Набор кольцевых пил Hammer Flex 224-204 DR CR 65 каф\\кирп, 4шт.:33,53,67,83мм+адаптер",
+    "brand": "Hammer",
+    "category": "Пилы кольцевые",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/ruchnoi-instrument-stroitelnyi/stroitelnyi-pily-kolcevye",
+    "sku": "224-204",
+    "supplierShort": null,
+    "supplierDescription": "Набор кольцевых пил Hammer Flex или коронки предназначены для сверления отверстий в керамической плитке любой твердости, керамограните и стекле. Сверление можно проводить как с охлаждением сверла и места сверления водой, так и без охлаждения. Использовать только в безударном режиме. Наилучший результат достигается при вращении 500-800 об/мин. Материал абразива- синтетический алмазы. В составе набора коронки следующих размеров: 33 мм, 53 мм, 67 мм, 73 мм, адаптер с цилиндрическим хвостовиком и центрирующее (направляющее) сверло, которое обеспечивает высокую точность сверления, предотвращая раскол материала.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.033",
+      "Бренд": "Hammer"
+    },
+    "categoryTrail": "Ручной инструмент › Строительный › Пилы кольцевые",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/66/6624e65ae48cf2cd8833dcc7ade66bec4e212ed9/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:ruchnoi-instrument-stroitelnyi"
+  },
+  {
+    "id": "c212b25b-c4d7-472f-9023-d900bbae4c75",
+    "slug": "kozly-metallicheskie-maks-nagruzka-150kg",
+    "name": "Козлы металлические (макс.нагрузка - 150кг)",
+    "brand": "Scheppach",
+    "category": "Козлы портативные",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/ruchnoi-instrument-stroitelnyi/stroitelnyi-kozly-portativnye",
+    "sku": "Sch-8110FS",
+    "supplierShort": null,
+    "supplierDescription": "Стол для торцовочной пилы: максимальная нагрузка 150 кг, складная конструкция, стальной каркас с порошковым защитным покрытием. Размеры: длина опор 410 мм, высота до базовой поверхности опор 780 мм, расстояние между опорными роликами 940-1985 мм, высота до опорных роликов 825-935 мм, расстояние между точками опоры ножек 1080x635 мм. Оснащен регулируемыми по высоте и длине боковыми роликами с быстросъемным креплением. Предназначен для использования в строительных и столярных мастерских, а также при ремонтных работах.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "9.9",
+      "Бренд": "Scheppach"
+    },
+    "categoryTrail": "Ручной инструмент › Строительный › Козлы портативные",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/5f/5f35d8b647d45e098f45885dc2a747034d2f986c/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/22/225d0a6fec298a0e315b4817e71a8a0296add953/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/4d/4df6667df16254b031a78bea70205e27f8b39124/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:ruchnoi-instrument-stroitelnyi"
+  },
+  {
+    "id": "d722b6e3-0272-4e4d-9734-3791b7f78f8a",
+    "slug": "kozly-stroitelnye-metallicheskie-maks-nagruzka-200kg-k-t-2sht-jbc-115fs",
+    "name": "Козлы металлические (макс.нагрузка - 200кг) (к-т 2шт.)",
+    "brand": "JBC",
+    "category": "Козлы портативные",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/ruchnoi-instrument-stroitelnyi/stroitelnyi-kozly-portativnye",
+    "sku": "JBC-115FS",
+    "supplierShort": null,
+    "supplierDescription": "Строительные козлы телескопические: комплект 2 шт., максимальная нагрузка 200 кг, регулировка высоты 800–1300 мм, габариты 580×580 мм, сечение ножек 25×25 мм, материал изготовления сталь. Предназначены для использования в качестве временных опор при строительных, монтажных и отделочных работах. Рекомендации по использованию: устанавливать только на твердую ровную поверхность, распределять нагрузку строго по центру верхней перекладины, не допускать бокового свеса, перед каждым использованием проверять надежность фиксации штифтов, не использовать в качестве опоры для лестниц или подъема людей, не эксплуатировать при наличии трещин, деформаций или повреждений фиксирующих элементов.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна производства": "CHINA",
+      "Вес": "9.9",
+      "Бренд": "JBC"
+    },
+    "categoryTrail": "Ручной инструмент › Строительный › Козлы портативные",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/60/60268f0cccd854aa030aaa1ec29e8b4de834db17/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:ruchnoi-instrument-stroitelnyi"
+  },
+  {
+    "id": "048687ca-4bfa-48dc-b1ee-90f5c0512250",
+    "slug": "kozly-metallicheskie-nabor-2-sht-do-125-kg-jbc-117fs",
+    "name": "Козлы металлические (набор 2 шт., до 125 кг)",
+    "brand": "JBC",
+    "category": "Козлы портативные",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/ruchnoi-instrument-stroitelnyi/stroitelnyi-kozly-portativnye",
+    "sku": "JBC-117FS",
+    "supplierShort": null,
+    "supplierDescription": "Козлы металлические, набор 2 штуки: грузоподъёмность 2×125 кг (общая 250 кг), толщина металла 1.5 мм, сечение ножек 20×20×0.9 мм, противоскользящее покрытие на опорной поверхности. Габариты в сложенном положении 995×100×65 мм, в рабочем — 995×780×480 мм. Предназначены для устойчивой опоры при работе с длинномерными материалами (пиломатериалы, гипсокартон, трубы, профили) в строительстве, столярных мастерских и быту — легкие, складные, удобные для транспортировки.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Страна производства": "CHINA",
+      "Вес": "8.4",
+      "Бренд": "JBC"
+    },
+    "categoryTrail": "Ручной инструмент › Строительный › Козлы портативные",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/72/72cd6f63a2e47a2de0de87cb83b170747204fdc1/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:ruchnoi-instrument-stroitelnyi"
+  },
+  {
+    "id": "3b10c272-402a-48b3-9b35-ccaeee8f9824",
+    "slug": "vorotok-t-obraznyi-250mm-1-2",
+    "name": "Вороток T-образный 250мм, 1/2''",
+    "brand": "FORCEKRAFT",
+    "category": "1/2\" Воротки",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/vorotki/vorotki-udliniteli-treshchotki-1-2-vorotki",
+    "sku": "FK-8034250K",
+    "supplierShort": null,
+    "supplierDescription": "Т-образный вороток предназначен для работы с торцевыми головками и другой сменной оснасткой, имеющей посадочный квадрат 1/2 дюйма. Инструмент используется для ручного закручивания и откручивания крепежа крупных размеров в условиях, где требуется максимальный крутящий момент и надежный захват. Широко применяется в профессиональном авторемонте, грузовом транспорте, промышленном оборудовании, строительстве, сельскохозяйственной и специальной технике. Ключевые особенности: Т-образная форма: Конструкция в виде буквы «Т» обеспечивает удобный и надежный захват двумя руками, позволяя развивать максимальный крутящий момент при относительно небольших физических усилиях. Увеличенная площадь контакта с рукой снижает нагрузку на кисти и обеспечивает отличный контроль над инструментом. Посадочный квадрат 1/2\": Наиболее востребованный формат для тяжелых слесарно-монтажных работ. Совместим со всеми стандартными головками, удлинителями, карданными шарнирами и адаптерами типоразмера 1/2\". Оптимальный выбор для работ с крупн",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.38",
+      "Бренд": "FORCEKRAFT"
+    },
+    "categoryTrail": "Ручной инструмент › Воротки › 1/2\" Воротки",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/7f/7f21cc624cde465a332544fbd40d359c99a24af8/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/8c/8ca531c80ade89036150806ff3c181062adcfebd/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:vorotki-udliniteli-treshchotki-1-2-vorotki"
+  },
+  {
+    "id": "e17f9106-9de6-4f01-ad98-2f551b2d14e8",
+    "slug": "vorotok-t-obraznyi-250mm-1-2-rf-8034250k",
+    "name": "Вороток T-образный 250мм, 1/2''",
+    "brand": "RockFORCE",
+    "category": "1/2\" Воротки",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/vorotki/vorotki-udliniteli-treshchotki-1-2-vorotki",
+    "sku": "RF-8034250K",
+    "supplierShort": null,
+    "supplierDescription": "Т-образный вороток предназначен для работы с торцевыми головками и другой сменной оснасткой, имеющей посадочный квадрат 1/2 дюйма. Инструмент используется для ручного закручивания и откручивания крепежа крупных размеров в условиях, где требуется максимальный крутящий момент и надежный захват. Широко применяется в профессиональном авторемонте, грузовом транспорте, промышленном оборудовании, строительстве, сельскохозяйственной и специальной технике. Ключевые особенности: Т-образная форма: Конструкция в виде буквы «Т» обеспечивает удобный и надежный захват двумя руками, позволяя развивать максимальный крутящий момент при относительно небольших физических усилиях. Увеличенная площадь контакта с рукой снижает нагрузку на кисти и обеспечивает отличный контроль над инструментом. Посадочный квадрат 1/2\": Наиболее востребованный формат для тяжелых слесарно-монтажных работ. Совместим со всеми стандартными головками, удлинителями, карданными шарнирами и адаптерами типоразмера 1/2\". Оптимальный выбор для работ с крупным",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.38",
+      "Бренд": "RockFORCE"
+    },
+    "categoryTrail": "Ручной инструмент › Воротки › 1/2\" Воротки",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/f2/f27d6a593c495c0ab3c5b729b6a369a1326d1d62/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/4d/4dffe2f004887ba851752962ea4e59368138b850/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/50/509a137c8eac1ddc72c7e05a3890c4369686070b/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:vorotki-udliniteli-treshchotki-1-2-vorotki"
+  },
+  {
+    "id": "1526441e-a0ef-4e0f-bb3f-01819fd1a874",
+    "slug": "vorotok-g-obraznyi-105grd-300mm-1-2-bm-815a4315",
+    "name": "Вороток Г-образный 105грд. 300мм 1/2''",
+    "brand": "Baum Auto",
+    "category": "1/2\" Воротки",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/vorotki/vorotki-udliniteli-treshchotki-1-2-vorotki",
+    "sku": "BM-815A4315",
+    "supplierShort": null,
+    "supplierDescription": "Вороток Г-образный - это универсальный силовой ключ рычажного типа с присоединительным квадратом под головку, позволяющий применить значительное усилие при затягивании или откручивании гаек и болтов. Данный тип воротка обладает преимуществом в виде равномерной нагрузки на рабочую часть, что позволяет уверенней откручивать крепеж не боясь за срыв граней. Вороток выполнен из высококачественой хром-ванадиевой стали Cr-V, что обеспечивает его высокую надежность и долговечность. Длина 300мм, угол 105гр., посадочный квадрат 1/2\"х1/2\".",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.51",
+      "Бренд": "Baum Auto"
+    },
+    "categoryTrail": "Ручной инструмент › Воротки › 1/2\" Воротки",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/4c/4ce0db4ec5133165eb475e6ff6b287278c7d1396/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/7a/7a2dbf587d7d57232295cd0ae88c8d5bbf5af85f/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/c1/c1c54be1b302cadb2235cfb88968d03a6d95b973/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:vorotki-udliniteli-treshchotki-1-2-vorotki"
+  },
+  {
+    "id": "c700353e-0faf-463e-9156-cfc46ce3a94e",
+    "slug": "vorotok-g-obraznyi-105grd-300mm-1-2",
+    "name": "Вороток Г-образный 105грд. 300мм 1/2''",
+    "brand": "Baum Auto",
+    "category": "1/2\" Воротки",
+    "root": "ruchnoi-instrument",
+    "categoryPath": "ruchnoi-instrument/vorotki/vorotki-udliniteli-treshchotki-1-2-vorotki",
+    "sku": "BM-815A4315W",
+    "supplierShort": null,
+    "supplierDescription": "Вороток Г-образный - это универсальный силовой ключ рычажного типа с присоединительным квадратом под головку, позволяющий применить значительное усилие при затягивании или откручивании гаек и болтов. Данный тип воротка обладает преимуществом в виде равномерной нагрузки на рабочую часть, что позволяет уверенней откручивать крепеж не боясь за срыв граней. Вороток выполнен из высококачественой хром-ванадиевой стали Cr-V, что обеспечивает его высокую надежность и долговечность. Длина 250мм, угол 105гр., посадочный квадрат 1/2\"х1/2\" с плавающей головкой.",
+    "oldSeoTitle": null,
+    "oldSeoDescription": null,
+    "specs": {
+      "Вес": "0.5",
+      "Бренд": "Baum Auto"
+    },
+    "categoryTrail": "Ручной инструмент › Воротки › 1/2\" Воротки",
+    "photos": [
+      "https://storage-1339.s3hoster.by/gost-by-media/v/39/399c1c1284533c61cca7eb99014df429dd0b404b/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/e8/e87af13fe5c6f82d36226f3393b40b4b45be304c/640.webp",
+      "https://storage-1339.s3hoster.by/gost-by-media/v/11/1108b129e438e5ec7825fd3168f59501aad19481/640.webp"
+    ],
+    "locked": [],
+    "aiFields": [],
+    "stock": "in_stock",
+    "sourceTag": "first-screen:vorotki-udliniteli-treshchotki-1-2-vorotki"
+  }
+]

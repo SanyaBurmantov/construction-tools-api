@@ -1,0 +1,12 @@
+[
+  {
+    "id": "b3ed4fcf-28a8-42e1-b0d9-d51f32afe605",
+    "slug": "pnevmaticheskaya-treshchotka-technicom-tc-rw2026c-6-3-bar-99-l-min-280-ob-min",
+    "why": "У трещотки TECHNICOM TC-RW2026C в характеристиках указан квадрат 1/2″, а в перечне преимуществ — 1/4″. От размера зависит совместимость с головками."
+  },
+  {
+    "id": "1ac38305-60fe-4c51-ac03-e6cf3cfe106a",
+    "slug": "domkrat-pnevmaticheskii-podkatnoi-s-udlinennoi-reguliruemoi-rukoyatkoi-adapter-2-2t-forsage-f-2004-9a",
+    "why": "Для Forsage F-2004-9A название и краткий текст обрываются на высоте подхвата 188, а полное описание даёт минимум 135 мм. Нельзя установить, какой размер относится к домкрату без адаптера."
+  }
+]
