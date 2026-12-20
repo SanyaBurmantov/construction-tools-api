@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ce4fa964-4c0d-4aff-9dc3-e6c7e258814b",
+    "slug": "kompressor-100-l-2-h-porshnevoi-s-remennym-privodom-3kvt-resiver-100l-250l-m-220v",
+    "why": "Forsage F-TB265-100. В названии мощность 3 кВт, в описании потребляемая мощность 2,2 кВт. Нельзя подтвердить мощность для подбора компрессора к сети."
+  },
+  {
+    "id": "0ea6be58-16b3-4f96-882b-73ff3077ec7b",
+    "slug": "ac-023-pogruzhnoi-elektronasos-24v-s-setchatym-filtrom-dlya-dt-petropump-pp220023",
+    "why": "Petropump AC-023 (PP220023). Длина кабеля 2,3 м в тексте и 1,5 м в характеристиках. Указаны 20 минут непрерывной работы и рабочий цикл 30 минут без разбивки на работу и перерыв."
+  }
+]

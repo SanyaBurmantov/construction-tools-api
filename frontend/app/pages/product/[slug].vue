@@ -5,6 +5,7 @@ import { company } from '~/data/company'
 import { copyText } from '~/utils/clipboard'
 import { jsonLdDescription, offerItemCondition, priceValidUntil } from '~/utils/product-jsonld'
 import { productPageTitle, productTitleName, searchTitleName } from '~/utils/product-title'
+import { enrichProductMetaDescription } from '~/utils/product-snippet'
 
 /** «Арт. … ⧉» beside the brand: one click puts the article on the clipboard. */
 const skuToast = useAppToast()
@@ -234,8 +235,16 @@ const metaDescription = computed(() => {
   const p = product.value
   if (!p?.name) return 'Карточка товара Gost.by'
   // Set only when we wrote it (AI task or admin): the API nulls the
-  // supplier's own SEO text.
-  if (p.seoDescription?.trim()) return p.seoDescription.trim()
+  // supplier's own SEO text. Enrich at SSR with live price and stock so
+  // rewritten cards keep strong commercial triggers in Google/Yandex snippets.
+  if (p.seoDescription?.trim()) {
+    return enrichProductMetaDescription(p.seoDescription, {
+      price: p.priceValue,
+      currency: p.priceCurrency,
+      priceFrom: hasMultipleOffers.value,
+      stockStatus: p.stockStatus,
+    })
+  }
   return buildProductMetaDescription({
     name: searchName.value,
     brand: p.brand?.name,
@@ -251,7 +260,13 @@ useSeoMeta({
   title: () => {
     const p = product.value
     const title = p?.seoTitle?.trim() || searchName.value
-    return title ? productPageTitle(title) : 'Товар | Gost.by'
+    return title
+      ? productPageTitle(title, {
+          price: p?.priceValue,
+          currency: p?.priceCurrency,
+          priceFrom: hasMultipleOffers.value,
+        })
+      : 'Товар | Gost.by'
   },
   description: () => metaDescription.value,
   ogTitle: () => product.value?.seoTitle?.trim() || searchName.value || 'Товар | Gost.by',
@@ -275,6 +290,11 @@ const productOgMeta = computed(() => {
       { key: 'product:price:amount', property: 'product:price:amount', content: String(p.priceValue) },
       { key: 'product:price:currency', property: 'product:price:currency', content: currency.value },
     )
+  }
+  if (p?.stockStatus === 'in_stock') {
+    meta.push({ key: 'product:availability', property: 'product:availability', content: 'in stock' })
+  } else if (p?.stockStatus === 'out_of_stock') {
+    meta.push({ key: 'product:availability', property: 'product:availability', content: 'available for order' })
   }
   return meta
 })
