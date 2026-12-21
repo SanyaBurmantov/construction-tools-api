@@ -32,6 +32,12 @@ export const NO_SPECS = Prisma.sql`NOT EXISTS (
   SELECT 1 FROM "ProductSpecification" ps WHERE ps."productId" = p."id"
 )`;
 
+/** Neither description: the supplier gave no text and nobody wrote one. */
+export const NO_DESCRIPTIONS = Prisma.sql`coalesce(p."descriptionShort", '') = ''
+  AND coalesce(p."descriptionFull", '') = ''`;
+
+export const IN_STOCK = Prisma.sql`p."stockStatus" = 'in_stock'`;
+
 /** Products carried by one supplier. */
 export const fromSource = (sourceId: string) => Prisma.sql`EXISTS (
   SELECT 1 FROM "SourceProduct" sp

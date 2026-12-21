@@ -34,7 +34,7 @@ import { AdminMergeBrandDto } from './dto/admin-merge-brand.dto';
 import { AdminMergeCategoryDto } from './dto/admin-merge-category.dto';
 import { AdminMergeDuplicateCategoriesDto } from './dto/admin-merge-duplicate-categories.dto';
 import { AdminCategoryOrderDto } from './dto/admin-category-order.dto';
-import { DataQualityService } from './data-quality.service';
+import { DataQualityService, GAP_KINDS, GapKind } from './data-quality.service';
 import { CategoryMergeService } from './category-merge.service';
 import { AdminImportSourceProductDto } from './dto/admin-import-source-product.dto';
 import { AdminMapSourceCategoryDto } from './dto/admin-map-source-category.dto';
@@ -132,6 +132,18 @@ export class AdminController {
   @Get('data-quality')
   getDataQuality() {
     return this.dataQualityService.getReport();
+  }
+
+  /** `?kind=images|specs|descriptions&stock=in_stock` — ids, names, slugs. */
+  @Get('data-quality/gaps')
+  getDataGaps(@Query('kind') kind: string, @Query('stock') stock?: string) {
+    if (!GAP_KINDS.includes(kind as GapKind)) {
+      throw new BadRequestException(`kind: ${GAP_KINDS.join(' | ')}`);
+    }
+    return this.dataQualityService.listGaps(
+      kind as GapKind,
+      stock === 'in_stock',
+    );
   }
 
   @Get('products')

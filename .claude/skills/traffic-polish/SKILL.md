@@ -104,7 +104,7 @@ The run adds only this:
   posted to `admin/products/<id>/images` `{url}`; the worker's mirror copies
   it into S3. Both survive the re-parse (`admin/product-gap-fill.service.ts`).
   A card where nothing official was found is written from its own data, and
-  the report says so.
+  the report says so. Whole gap lists: `gost.sh get 'admin/data-quality/gaps?kind=images|specs|descriptions&stock=in_stock'`.
 - **For which query.** `google.queries` of this URL first, then the search
   journal's queries that led to it, then the way the kind is searched (name,
   article, size, task). The first paragraph answers the main query.
