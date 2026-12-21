@@ -95,11 +95,16 @@ The run adds only this:
   unclear compatibility — find the exact article in the manufacturer's
   catalogue, manual or spec sheet (WRITING.md §1–2) and use what it confirms.
   Record each such fact in `$W/manufacturer.json` — `[{id, url, checkedAt,
-  specs: {name: value}, kit?, note?}]`. The text carries these facts now; the
-  spec **table** cannot — there is no admin route for specs and a re-parse
-  rewrites them (`parser/product-identity.service.ts`) — so the file is what a
-  later import into the table starts from. A card where nothing official was
-  found is written from its own data, and the report says so.
+  specs: {name: value}, kit?, note?, photo?}]`. Since 21.12 the facts also go
+  into the spec **table**: `gost.sh post admin/products/<id>/specifications
+  '{"specs":[{name,value}]}'` adds only the keys the card lacks (a supplier's
+  value is never overwritten), through the parser's own path, so the facets
+  see them. A card without photos gets the manufacturer's: `photo` is a direct
+  https link to the picture of **this** article on the manufacturer's site,
+  posted to `admin/products/<id>/images` `{url}`; the worker's mirror copies
+  it into S3. Both survive the re-parse (`admin/product-gap-fill.service.ts`).
+  A card where nothing official was found is written from its own data, and
+  the report says so. Whole gap lists: `gost.sh get 'admin/data-quality/gaps?kind=images|specs|descriptions&stock=in_stock'`.
 - **For which query.** `google.queries` of this URL first, then the search
   journal's queries that led to it, then the way the kind is searched (name,
   article, size, task). The first paragraph answers the main query.

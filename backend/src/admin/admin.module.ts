@@ -14,6 +14,7 @@ import { AuditModule } from '../audit/audit.module';
 import { DataQualityService } from './data-quality.service';
 import { CategoryMergeService } from './category-merge.service';
 import { SpecificationsAdminService } from './specifications-admin.service';
+import { ProductGapFillService } from './product-gap-fill.service';
 import { SeoModule } from '../seo/seo.module';
 
 @Module({
@@ -38,6 +39,7 @@ import { SeoModule } from '../seo/seo.module';
     CategoryMergeService,
     CategoryDuplicatesCron,
     SpecificationsAdminService,
+    ProductGapFillService,
   ],
   // The catalogue normalizer merges categories too, and re-implementing the
   // move of products / supplier mappings / pricing rules / children would be

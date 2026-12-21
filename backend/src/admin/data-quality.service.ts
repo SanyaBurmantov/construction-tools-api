@@ -4,6 +4,8 @@ import {
   countProducts,
   sampleProducts,
   staleOffers,
+  IN_STOCK,
+  NO_DESCRIPTIONS,
   NO_IMAGES,
   NO_SPECS,
   PUBLISHED,
@@ -12,6 +14,15 @@ import { normalizeName } from '../common/utils/normalize-name';
 import { FALLBACK_CATEGORY_SLUG } from '../common/constants/catalog';
 
 const SAMPLE_LIMIT = 20;
+/** Whole gap lists for an agent that fills them (ids and names only). */
+const GAP_LIST_LIMIT = 20_000;
+const GAPS = {
+  images: NO_IMAGES,
+  specs: NO_SPECS,
+  descriptions: NO_DESCRIPTIONS,
+} as const;
+export type GapKind = keyof typeof GAPS;
+export const GAP_KINDS = Object.keys(GAPS) as GapKind[];
 const STALE_DAYS = 7;
 
 type ProductRef = { id: string; name: string; slug: string };
@@ -24,6 +35,22 @@ export type DuplicateGroup = {
 @Injectable()
 export class DataQualityService {
   constructor(private prisma: PrismaService) {}
+
+  /**
+   * Опубликованные товары, у которых нет фото / характеристик / обоих
+   * описаний, — список целиком для заполнения от производителя (21.12).
+   * Те же анти-джойны, что у счётчиков отчёта: `{ none: {} }` здесь кладёт API.
+   */
+  async listGaps(kind: GapKind, inStock: boolean) {
+    const conditions = [PUBLISHED, GAPS[kind]];
+    if (inStock) conditions.push(IN_STOCK);
+    const data = await sampleProducts(
+      this.prisma,
+      GAP_LIST_LIMIT,
+      ...conditions,
+    );
+    return { kind, inStock, total: data.length, data };
+  }
 
   /**
    * One-stop catalog health report for the admin UI: how many published

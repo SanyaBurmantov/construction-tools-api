@@ -22,6 +22,9 @@ import { AdminCreateCategoryDto } from './dto/admin-create-category.dto';
 import { AdminCreateProductDto } from './dto/admin-create-product.dto';
 import { AdminUpdateProductDto } from './dto/admin-update-product.dto';
 import { AdminAiFieldsDto } from './dto/admin-ai-fields.dto';
+import { AdminAddProductImageDto } from './dto/admin-add-product-image.dto';
+import { AdminAddProductSpecsDto } from './dto/admin-add-product-specs.dto';
+import { ProductGapFillService } from './product-gap-fill.service';
 import { AdminProductQueryDto } from './dto/admin-product-query.dto';
 import { AdminProductSourcesDto } from './dto/admin-product-sources.dto';
 import { AdminUpdateBrandDto } from './dto/admin-update-brand.dto';
@@ -31,7 +34,7 @@ import { AdminMergeBrandDto } from './dto/admin-merge-brand.dto';
 import { AdminMergeCategoryDto } from './dto/admin-merge-category.dto';
 import { AdminMergeDuplicateCategoriesDto } from './dto/admin-merge-duplicate-categories.dto';
 import { AdminCategoryOrderDto } from './dto/admin-category-order.dto';
-import { DataQualityService } from './data-quality.service';
+import { DataQualityService, GAP_KINDS, GapKind } from './data-quality.service';
 import { CategoryMergeService } from './category-merge.service';
 import { AdminImportSourceProductDto } from './dto/admin-import-source-product.dto';
 import { AdminMapSourceCategoryDto } from './dto/admin-map-source-category.dto';
@@ -105,6 +108,7 @@ export class AdminController {
     private readonly productMergeService: ProductMergeService,
     private readonly bannersService: BannersService,
     private readonly specsAdminService: SpecificationsAdminService,
+    private readonly gapFill: ProductGapFillService,
     private readonly usersAdminService: UsersAdminService,
     private readonly adminActionLog: AdminActionLogService,
     private readonly errorLog: ErrorLogService,
@@ -128,6 +132,18 @@ export class AdminController {
   @Get('data-quality')
   getDataQuality() {
     return this.dataQualityService.getReport();
+  }
+
+  /** `?kind=images|specs|descriptions&stock=in_stock` — ids, names, slugs. */
+  @Get('data-quality/gaps')
+  getDataGaps(@Query('kind') kind: string, @Query('stock') stock?: string) {
+    if (!GAP_KINDS.includes(kind as GapKind)) {
+      throw new BadRequestException(`kind: ${GAP_KINDS.join(' | ')}`);
+    }
+    return this.dataQualityService.listGaps(
+      kind as GapKind,
+      stock === 'in_stock',
+    );
   }
 
   @Get('products')
@@ -186,6 +202,24 @@ export class AdminController {
   @Post('products/ai-fields')
   markAiFields(@Body() dto: AdminAiFieldsDto) {
     return this.adminService.markAiFields(dto);
+  }
+
+  /** Фото по ссылке (ADMIN, не SEO); в S3 его копирует зеркало в worker. */
+  @Post('products/:id/images')
+  addProductImage(
+    @Param('id') id: string,
+    @Body() dto: AdminAddProductImageDto,
+  ) {
+    return this.gapFill.addImage(id, dto);
+  }
+
+  /** Недостающие характеристики (ADMIN, не SEO); имеющиеся не переписывает. */
+  @Post('products/:id/specifications')
+  addProductSpecs(
+    @Param('id') id: string,
+    @Body() dto: AdminAddProductSpecsDto,
+  ) {
+    return this.gapFill.addSpecs(id, dto);
   }
 
   @Delete('products/:id')
