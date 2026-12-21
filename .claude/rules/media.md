@@ -90,6 +90,15 @@ a `banner` is one WebP ≤1920 px under `b/`. `<AdminImageUpload>` sits beside
 the link field in `/admin/banners` and `/admin/categories`; the field still
 takes a pasted link.
 
+- **A product without photos gets the manufacturer's** (owner, 2026-12-21):
+  `POST /admin/products/:id/images` `{url, alt?}` adds a row with
+  `url = sourceUrl`, and the mirror copies it like a supplier's photo. Only a
+  direct link on the manufacturer's own site, for this exact article. It
+  stays until a supplier brings photos of its own — parsers replace `images`
+  only when they have some. Specs the same way: `POST
+  /admin/products/:id/specifications` adds only missing keys through
+  `ProductIdentityService.saveSpecifications` (`admin/product-gap-fill.service.ts`).
+
 - **A photo URL is part of the page Google indexed — don't rename them in
   bulk.** The 27.11 slimming changed every stored photo's URL at once and
   deleted the old files; in the ten days after it Google's product-snippet
