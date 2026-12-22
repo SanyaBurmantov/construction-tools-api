@@ -4,6 +4,8 @@ import {
   ArrayMaxSize,
   ArrayMinSize,
   IsArray,
+  IsBoolean,
+  IsOptional,
   IsString,
   MaxLength,
   MinLength,
@@ -35,4 +37,12 @@ export class AdminAddProductSpecsDto {
   @ValidateNested({ each: true })
   @Type(() => SpecDto)
   specs!: SpecDto[];
+
+  @ApiProperty({
+    description: 'Заменить имеющиеся значения и закрепить их от перепарсинга',
+    required: false,
+  })
+  @IsOptional()
+  @IsBoolean()
+  replace?: boolean;
 }

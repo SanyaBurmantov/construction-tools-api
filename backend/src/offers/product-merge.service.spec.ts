@@ -1,4 +1,4 @@
-import { mergedState } from './product-merge.service';
+import { mergedState, mergedSpecs } from './product-merge.service';
 
 const side = (overrides: Partial<Parameters<typeof mergedState>[0]> = {}) => ({
   name: 'Дрель',
@@ -110,5 +110,44 @@ describe('mergedState', () => {
       side({ status: 'PUBLISHED' }),
     );
     expect(state).not.toHaveProperty('status');
+  });
+});
+
+describe('mergedSpecs', () => {
+  const spec = (id: string, key: string) => ({
+    id,
+    specificationId: `s-${key}`,
+    specification: { key },
+  });
+  const ids = (rows: Array<{ id: string }>) => rows.map((row) => row.id);
+
+  it('переносит только то, чего нет у оставшейся карточки', () => {
+    const { move, drop } = mergedSpecs(
+      { lockedFields: [], productSpecs: [spec('t1', 'ves')] },
+      {
+        lockedFields: [],
+        productSpecs: [spec('d1', 'ves'), spec('d2', 'tsvet')],
+      },
+    );
+    expect(ids(move)).toEqual(['d2']);
+    expect(drop).toEqual([]);
+  });
+
+  it('исправленная у дубля характеристика заменяет значение поставщика', () => {
+    const { move, drop } = mergedSpecs(
+      { lockedFields: [], productSpecs: [spec('t1', 'tip')] },
+      { lockedFields: ['spec:tip'], productSpecs: [spec('d1', 'tip')] },
+    );
+    expect(ids(move)).toEqual(['d1']);
+    expect(ids(drop)).toEqual(['t1']);
+  });
+
+  it('исправлена у обеих — остаётся своя', () => {
+    const { move, drop } = mergedSpecs(
+      { lockedFields: ['spec:tip'], productSpecs: [spec('t1', 'tip')] },
+      { lockedFields: ['spec:tip'], productSpecs: [spec('d1', 'tip')] },
+    );
+    expect(move).toEqual([]);
+    expect(drop).toEqual([]);
   });
 });

@@ -1,6 +1,7 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service';
 import { ProductIdentityService } from '../parser/product-identity.service';
+import { specLock } from '../parser/spec-lock';
 import { generateSlug } from '../common/utils/generate-slug';
 import { AdminAddProductImageDto } from './dto/admin-add-product-image.dto';
 import { AdminAddProductSpecsDto } from './dto/admin-add-product-specs.dto';
@@ -45,20 +46,24 @@ export class ProductGapFillService {
   }
 
   /**
-   * Только новые: значение, которое уже есть у карточки (от поставщика или
-   * админа), не переписывается — документ производителя его дополняет.
+   * По умолчанию только новые: значение, которое уже есть у карточки (от
+   * поставщика или админа), не переписывается. С `replace` — исправление
+   * ошибки поставщика: значения заменяются и закрепляются (`specLock`).
    */
   async addSpecs(id: string, dto: AdminAddProductSpecsDto) {
     const product = await this.prisma.product.findUnique({
       where: { id },
       select: {
         categoryId: true,
+        lockedFields: true,
         productSpecs: { select: { specification: { select: { key: true } } } },
       },
     });
     if (!product) throw new NotFoundException('Товар не найден');
     const have = new Set(
-      product.productSpecs.map((spec) => spec.specification.key),
+      dto.replace
+        ? []
+        : product.productSpecs.map((spec) => spec.specification.key),
     );
     const added: Array<{ name: string; value: string }> = [];
     const skipped: string[] = [];
@@ -74,7 +79,18 @@ export class ProductGapFillService {
       added.push({ name, value });
     }
     if (added.length) {
-      await this.identity.saveSpecifications(added, id, product.categoryId);
+      await this.identity.saveSpecifications(added, id, product.categoryId, {
+        overwriteLocked: dto.replace,
+      });
+    }
+    if (dto.replace && added.length) {
+      const locks = added.map((spec) => specLock(generateSlug(spec.name)));
+      await this.prisma.product.update({
+        where: { id },
+        data: {
+          lockedFields: [...new Set([...product.lockedFields, ...locks])],
+        },
+      });
     }
     return { added: added.map((spec) => spec.name), skipped };
   }

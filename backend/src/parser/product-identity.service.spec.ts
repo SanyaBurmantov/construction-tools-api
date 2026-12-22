@@ -698,3 +698,53 @@ describe('ProductIdentityService brand aliases', () => {
     expect(upsert).not.toHaveBeenCalled();
   });
 });
+
+describe('ProductIdentityService.saveSpecifications: исправленное вручную', () => {
+  const build = () => {
+    const prisma = {
+      product: {
+        findUnique: jest.fn(() =>
+          Promise.resolve({ categoryId: 'c1', lockedFields: ['spec:tip'] }),
+        ),
+      },
+      productSpecification: { upsert: jest.fn(() => Promise.resolve({})) },
+    };
+    const service = new ProductIdentityService(prisma as never, {} as never);
+    jest
+      .spyOn(
+        service as unknown as { upsertSpecification: jest.Mock },
+        'upsertSpecification',
+      )
+      .mockImplementation((_category: string, _name: string, key: string) =>
+        Promise.resolve({ id: key, canonicalUnit: null }),
+      );
+    jest
+      .spyOn(service, 'foldMovedSpecifications')
+      .mockResolvedValue({ dropped: 0, moved: 0 });
+    const written = () =>
+      (
+        prisma.productSpecification.upsert.mock.calls as unknown as Array<
+          [{ create: { specificationId: string } }]
+        >
+      ).map(([args]) => args.create.specificationId);
+    return { service, written };
+  };
+  const specs = [
+    { name: 'Тип', value: 'Замок' },
+    { name: 'Цвет', value: 'Серый' },
+  ];
+
+  it('перепарсинг не трогает закреплённую характеристику', async () => {
+    const { service, written } = build();
+    await service.saveSpecifications(specs, 'p1', 'c1');
+    expect(written()).toEqual(['cvet']);
+  });
+
+  it('админское исправление пишет и закреплённую', async () => {
+    const { service, written } = build();
+    await service.saveSpecifications(specs, 'p1', 'c1', {
+      overwriteLocked: true,
+    });
+    expect(written()).toEqual(['tip', 'cvet']);
+  });
+});

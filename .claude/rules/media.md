@@ -99,6 +99,10 @@ takes a pasted link.
   only when they have some. Specs the same way: `POST
   /admin/products/:id/specifications` adds only missing keys through
   `ProductIdentityService.saveSpecifications` (`admin/product-gap-fill.service.ts`).
+  With `replace: true` (owner, 2026-12-22: «данные ставь от производителя») it
+  also overwrites the supplier's wrong values and locks them as `spec:<key>`
+  in `Product.lockedFields` (`parser/spec-lock.ts`): the re-parse skips those
+  keys, and a merge carries the value along with the lock (`mergedSpecs`).
 
 - **A photo URL is part of the page Google indexed — don't rename them in
   bulk.** The 27.11 slimming changed every stored photo's URL at once and

@@ -213,7 +213,7 @@ export class AdminController {
     return this.gapFill.addImage(id, dto);
   }
 
-  /** Недостающие характеристики (ADMIN, не SEO); имеющиеся не переписывает. */
+  /** Характеристики производителя (ADMIN, не SEO); имеющиеся — только с `replace`. */
   @Post('products/:id/specifications')
   addProductSpecs(
     @Param('id') id: string,
