@@ -1,0 +1,679 @@
+[
+ {
+  "id": "af5dd0c9-3c68-4a0d-b4ea-618bc2659c0f",
+  "url": "https://tools.mighty-seven.com/wp-content/uploads/2023/11/NE-421-part-list.jpg",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимость с моделями": "M7 NE-421",
+   "Присоединительный квадрат инструмента": "1/2\"",
+   "Количество на инструмент, шт": "1"
+  },
+  "note": "NE-421P39 = Ratchet Yoke"
+ },
+ {
+  "id": "836aaa95-3b7b-47d0-b38e-8e9a315953af",
+  "url": "https://www.mighty-seven.com/download_file/277",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимость с моделями": "M7 NC-4233Q",
+   "Присоединительный квадрат инструмента": "1/2\""
+  },
+  "note": "NC-4233P26 = Cylinder; схема NC-4233Q (Twin Hammer), лопаток 7"
+ },
+ {
+  "id": "cb50d8a4-06a7-4a3f-ae43-0f937e8d49f4",
+  "url": "https://www.mighty-seven.com/download_file/528",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимость с моделями": "M7 QE-341, QE-343"
+  },
+  "note": "QE-343P12 = Reduction Spindle"
+ },
+ {
+  "id": "f46cf034-c780-4258-b703-dfe54562036d",
+  "url": "https://bosch-professional.com/middle-east/en/hss-g-din-338-metal-drill-bits-2868320-ocs-ac",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Диаметр, мм": "2",
+   "Рабочая длина, мм": "24",
+   "Общая длина, мм": "49",
+   "Материал": "быстрорежущая сталь HSS-G",
+   "Обрабатываемый материал": "сталь, цветные металлы, чугун, пластик, дерево"
+  }
+ },
+ {
+  "id": "1ce7e673-1112-435e-9a10-858a2479dab3",
+  "url": "https://www.bosch-professional.com/ae/en/expert-for-wood-straight-bit-with-two-flutes-solid-carbide-2868157-ocs-ac/",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Тип фрезы": "пазовая прямая, цельный твердый сплав",
+   "Количество режущих кромок": "2",
+   "Диаметр, мм": "6",
+   "Диаметр хвостовика, мм": "8",
+   "Рабочая длина, мм": "25,4",
+   "Общая длина, мм": "76,2"
+  }
+ },
+ {
+  "id": "aff7b8ee-0772-47fd-b760-8d01e98ede90",
+  "url": "https://www.kingtony.com/product_detail.php?uID=48&cID=886&Key=731",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Длина болтореза, мм": "300"
+  },
+  "note": "таблица серии 6131: 6131-12 — 300 мм"
+ },
+ {
+  "id": "0c62ab07-07e5-49c5-9afb-88694f9f4f50",
+  "url": "https://www.kingtony.com/product_detail.php?uID=48&cID=886&Key=731",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Длина болтореза, мм": "350"
+  },
+  "note": "таблица серии 6131: 6131-14 — 350 мм"
+ },
+ {
+  "id": "edd9ed9f-9b35-4495-acfa-33f6be52cec0",
+  "url": "https://www.kingtony.com/product_detail.php?uID=48&cID=886&Key=731",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Длина болтореза, мм": "900"
+  },
+  "note": "таблица серии 6131: 6131-36 — 900 мм"
+ },
+ {
+  "id": "967b4046-eb4f-4100-9341-68bc004a51ac",
+  "url": "https://www.kingtony.com/product_detail.php?uID=48&cID=886&Key=731",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Длина болтореза, мм": "1050"
+  },
+  "note": "таблица серии 6131: 6131-42 — 1050 мм"
+ },
+ {
+  "id": "148686e3-222f-440e-875a-64bf43a08041",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33481-095%2633481-096.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Состав для 33481-095": "ось стандартная (39A), кольцо уплотнительное (47), фиксатор головки (48)"
+  },
+  "note": "TK1 33411-BTK3 Standard anvil assembly (incl. 39A.47.48)"
+ },
+ {
+  "id": "e3bec2b0-ba55-4ac0-9694-bcdc24589985",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33431-050%2633431-051.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Состав комплекта": "кольца уплотнительные (5, 9, 21, 22, 27), шарики (7, 2 шт.), пружины (8, 12), фиксатор головки (26), лопасти ротора (35, 6 шт.), прокладка (41)"
+  }
+ },
+ {
+  "id": "9470ba0e-a837-49e2-9c95-9ce222b5d4eb",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33431-050%2633431-051.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Состав комплекта": "фиксатор головки (26), кольцо уплотнительное (27), ось стандартная (28)",
+   "Присоединение": "1/2\""
+  }
+ },
+ {
+  "id": "58e51c6d-7089-4f21-9c92-f8b3d27df2e8",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33431-050%2633431-051.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Количество на инструмент, шт": "2"
+  }
+ },
+ {
+  "id": "adaeb375-ffc6-4bfa-b204-95f94a2b43fb",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33411-040%2633411-041.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Присоединение": "19 BSPT"
+  }
+ },
+ {
+  "id": "bb1e3026-81f4-457a-9c9e-66969652d381",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33611-055%2633611-056.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Количество на инструмент, шт": "6"
+  }
+ },
+ {
+  "id": "aec5acc5-5ef9-470d-9b94-2a161580f549",
+  "url": "https://www.mighty-seven.com/download_file/246",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "DW-601 (3/4\"), DW-402 (1/2\")",
+   "Количество, шт": "2"
+  },
+  "note": "Parts list DW-601: 13 = DW-601T13 L R Handle Set; в DW-402 (download_file/842) тот же номер; DW-601 3/4\", DW-402 1/2\""
+ },
+ {
+  "id": "9c265f87-f69f-4496-9ce8-9332ee9f356f",
+  "url": "https://www.mighty-seven.com/download_file/329",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-8311, NC-8351",
+   "Количество, шт": "1",
+   "Присоединение инструмента": "1\""
+  },
+  "note": "38 = NC-8311P38 Axle Bushing"
+ },
+ {
+  "id": "0eac403a-284f-41b0-9cbe-7e9e7b20213c",
+  "url": "https://www.mighty-seven.com/download_file/315",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-6266, NC-6266-6",
+   "Количество, шт": "1",
+   "Присоединение инструмента": "3/4\""
+  },
+  "note": "NC-6266T43 Clutch Housing Ass'y (35.36.37)"
+ },
+ {
+  "id": "da9b68b0-3e27-475a-a4a3-67a2463f3073",
+  "url": "https://www.mighty-seven.com/download_file/329",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-8311, NC-8351",
+   "Количество, шт": "1"
+  },
+  "note": "13 = NC-8311P13 Inside Trigger"
+ },
+ {
+  "id": "5326b61a-37fd-4aa9-b5cf-af79bd362ded",
+  "url": "https://www.mighty-seven.com/download_file/334",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-8343-8",
+   "Количество, шт": "1",
+   "Присоединение инструмента": "1\"",
+   "Длина оси, дюйм": "8"
+  },
+  "note": "NC-8343-8T12 8\" Anvil (10.11.12)"
+ },
+ {
+  "id": "cdba9748-1a92-4601-9866-dc123245873c",
+  "url": "https://www.mighty-seven.com/download_file/298",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-4811",
+   "Количество, шт": "1",
+   "Присоединение инструмента": "1/2\""
+  },
+  "note": "27 = NC-4811P27 Rear Plate"
+ },
+ {
+  "id": "3051011f-9d69-4652-8bfb-1243c40d1ef4",
+  "url": "https://www.mighty-seven.com/download_file/315",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-6266, NC-6266-6",
+   "Количество, шт": "1",
+   "Присоединение инструмента": "3/4\""
+  },
+  "note": "26 = NC-6266P26 Front End Plate"
+ },
+ {
+  "id": "d2c67c81-7b79-4412-a44e-7795b6df196d",
+  "url": "https://www.mighty-seven.com/download_file/301",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-6210, NC-6220",
+   "Количество, шт": "1",
+   "Присоединение инструмента": "3/4\""
+  },
+  "note": "28 = NC-6210P28 Gasket"
+ },
+ {
+  "id": "6166fb24-26d7-4298-b94a-d8cbb0a33dfe",
+  "url": "https://www.mighty-seven.com/download_file/329",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-8311, NC-8351",
+   "Количество, шт": "1"
+  },
+  "note": "19 = NC-8311P19 Spring"
+ },
+ {
+  "id": "44c0a49d-1fd9-449b-8a2e-8f693cb16fdf",
+  "url": "https://www.mighty-seven.com/download_file/329",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-8311, NC-8351",
+   "Количество, шт": "1"
+  },
+  "note": "6 = NC-8311P06 Spring"
+ },
+ {
+  "id": "c74da5ac-dbbc-482b-b25d-c1bfccd83377",
+  "url": "https://www.mighty-seven.com/download_file/298",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-4811",
+   "Количество, шт": "1"
+  },
+  "note": "28 = NC-4811P28 Cylinder"
+ },
+ {
+  "id": "6d497197-a50e-4e16-9d98-3791611d14c8",
+  "url": "https://www.mighty-seven.com/download_file/329",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-8311, NC-8351",
+   "Количество, шт": "1"
+  },
+  "note": "18 = NC-8311P18 Steel Ball"
+ },
+ {
+  "id": "b54099b3-89c8-41e7-9c82-14344195058f",
+  "url": "https://www.mighty-seven.com/download_file/301",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-6210, NC-6220",
+   "Количество, шт": "2"
+  },
+  "note": "8 = NC-6210T08 Hammer Pin (2pcs)"
+ },
+ {
+  "id": "e82bff15-5529-41c3-a8d4-8745e95c41a7",
+  "url": "https://www.mighty-seven.com/download_file/324",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-8242, NC-8242-8",
+   "Количество, шт": "2",
+   "Присоединение инструмента": "1\""
+  },
+  "note": "13 = NC-8242T13 Hammer Pin (2PCS)"
+ },
+ {
+  "id": "16fd059c-053a-43b5-b5aa-926ce4f66522",
+  "url": "https://www.mighty-seven.com/download_file/312",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-6255Q",
+   "Количество, шт": "1",
+   "Присоединение инструмента": "3/4\""
+  },
+  "note": "22 = NC-6255P22 O-Ring"
+ },
+ {
+  "id": "bedbd149-293d-44ad-bb18-358f974dd45b",
+  "url": "https://www.mighty-seven.com/download_file/311",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-6236Q, NC-6246Q",
+   "Количество, шт": "2",
+   "Присоединение инструмента": "3/4\""
+  },
+  "note": "10 = NC-6236T10 Hammer (2pcs)"
+ },
+ {
+  "id": "dc4adcf4-e437-47fa-85e1-f57d7d85a87d",
+  "url": "https://www.mighty-seven.com/download_file/311",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NC-6236Q, NC-6246Q",
+   "Количество, шт": "1"
+  },
+  "note": "28 = NC-6236P28 Gasket (расходная часть)"
+ },
+ {
+  "id": "e253588f-6332-4711-a351-8e48ddb30a54",
+  "url": "https://www.mighty-seven.com/download_file/510",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "QC-213T",
+   "Количество, шт": "5"
+  },
+  "note": "13 = QC-213TT13 Rotor Blade (5pcs)"
+ },
+ {
+  "id": "ca95877c-65d5-4da1-866d-d4b8b2e967df",
+  "url": "https://www.mighty-seven.com/download_file/668",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "SX-2101",
+   "Количество, шт": "1",
+   "Резьба": "М6"
+  },
+  "note": "7 = SX-2101P07 Nut-M6"
+ },
+ {
+  "id": "a00f8f13-9c21-4e8a-882b-eb2332b2cf1b",
+  "url": "https://www.mighty-seven.com/download_file/593",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "RA-1232",
+   "Количество, шт": "1",
+   "Диаметр, мм": "8"
+  },
+  "note": "5 = RA-1232P05 Steel Ball 8mm; 6 = 3.175mm"
+ },
+ {
+  "id": "8e04a2f0-28b1-4920-9107-a6512d04f8cd",
+  "url": "https://www.mighty-seven.com/download_file/477",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "QB-623",
+   "Количество, шт": "5",
+   "Диаметр круга машины, дюйм": "2"
+  },
+  "note": "19 = QB-623T19 Rotor Blade (5 pcs); машина 2\""
+ },
+ {
+  "id": "644f4514-12b6-4969-b26d-e9d052bb2056",
+  "url": "https://www.mighty-seven.com/download_file/350",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимые модели": "NE-432",
+   "Количество, шт": "1",
+   "Присоединение инструмента": "1/2\""
+  },
+  "note": "32 = NE-432P32 Ratchet Yoke; машина 1/2\""
+ },
+ {
+  "id": "806fe60b-5314-47ee-acc7-aefa7b673606",
+  "url": "https://www.mighty-seven.com/download_file/356",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимость": "Mighty Seven NE-383, NE-483",
+   "Количество в комплекте, шт": "2"
+  }
+ },
+ {
+  "id": "ceea778d-ddef-4004-b232-8e63a9217d17",
+  "url": "https://www.mighty-seven.com/download_file/359",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимость": "Mighty Seven NE-4305, NE-3305",
+   "Количество, шт": "1"
+  }
+ },
+ {
+  "id": "1a46bb90-69a7-4b4b-936e-8ac5744f2303",
+  "url": "https://www.mighty-seven.com/download_file/345",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Количество в комплекте, шт": "2",
+   "Совместимость": "Mighty Seven NE-351",
+   "Присоединение инструмента": "3/8\""
+  }
+ },
+ {
+  "id": "0b15e844-a5d8-4bb1-b3ac-dd07a1efe40b",
+  "url": "https://www.mighty-seven.com/download_file/371",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимость": "Mighty Seven PA-301",
+   "Количество, шт": "1"
+  }
+ },
+ {
+  "id": "46761e8a-3103-4791-8360-a2409172b0ea",
+  "url": "https://www.mighty-seven.com/download_file/365",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимость": "Mighty Seven PA-201",
+   "Диаметр заклепок, мм": "2,4–4,0"
+  }
+ },
+ {
+  "id": "31122a10-041b-44ae-a022-d63340b5cd18",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Стандарт": "DIN 338",
+   "Материал": "Быстрорежущая сталь шлифованная, кобальт 5%",
+   "Угол заточки, °": "135",
+   "Заточка": "Крестообразная, самоцентрирующаяся",
+   "Обрабатываемые стали": "Прочностью выше 1000 Н/мм², нержавеющие",
+   "Серия": "RED COBALT"
+  },
+  "note": "стр. 54–55"
+ },
+ {
+  "id": "18dc37a4-1b0e-4268-afec-926fda98cd02",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Стандарт": "DIN 338",
+   "Материал": "Быстрорежущая сталь шлифованная, кобальт 5%",
+   "Угол заточки, °": "135",
+   "Заточка": "Крестообразная, самоцентрирующаяся",
+   "Обрабатываемые стали": "Прочностью выше 1000 Н/мм², нержавеющие",
+   "Серия": "RED COBALT"
+  },
+  "note": "стр. 54–55"
+ },
+ {
+  "id": "ee3ff1c9-9a17-48e8-bcea-aa32cfc428ca",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Стандарт": "DIN 338",
+   "Материал": "Быстрорежущая сталь шлифованная, кобальт 5%",
+   "Угол заточки, °": "135",
+   "Заточка": "Крестообразная, самоцентрирующаяся",
+   "Обрабатываемые стали": "Прочностью выше 1000 Н/мм², нержавеющие",
+   "Серия": "RED COBALT"
+  },
+  "note": "стр. 54–55"
+ },
+ {
+  "id": "79237cd3-0429-455b-a88c-b87a68851008",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Стандарт": "DIN 338",
+   "Материал": "Быстрорежущая сталь шлифованная (HSS-G)",
+   "Угол заточки, °": "135",
+   "Сердцевина": "Утолщается к хвостовику",
+   "Особенность геометрии": "Открытая канавка, крестообразная заточка, подходит для выпуклых поверхностей"
+  },
+  "note": "стр. 47–49"
+ },
+ {
+  "id": "b55ae2cc-4786-4db3-a5e1-78f519a3053f",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Стандарт": "DIN 338",
+   "Материал": "Быстрорежущая сталь шлифованная (HSS-G)",
+   "Угол заточки, °": "135",
+   "Сердцевина": "Утолщается к хвостовику",
+   "Особенность геометрии": "Открытая канавка, крестообразная заточка, подходит для выпуклых поверхностей"
+  },
+  "note": "стр. 47–49"
+ },
+ {
+  "id": "9f0a34ea-2737-4a7f-ba3c-0e704b0fbe6f",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Стандарт": "DIN 338",
+   "Материал": "Быстрорежущая сталь шлифованная (HSS-G)",
+   "Угол заточки, °": "135",
+   "Сердцевина": "Утолщается к хвостовику",
+   "Особенность геометрии": "Открытая канавка, крестообразная заточка, подходит для выпуклых поверхностей"
+  },
+  "note": "стр. 47–49"
+ },
+ {
+  "id": "8d5d61d5-f701-4fda-ad58-907c39245171",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Ампулы": "2, цельный акрил, стойкие к ударам и УФ",
+   "Измерительная поверхность": "Прецизионно фрезерованная",
+   "Торцы": "Амортизирующие накладки",
+   "Отверстие для подвешивания": "Есть"
+  },
+  "note": "стр. 172, Slim box levels"
+ },
+ {
+  "id": "22227034-c93f-46c1-bb3f-00228576d1d8",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Ампулы": "2, цельный акрил, стойкие к ударам и УФ",
+   "Измерительная поверхность": "Прецизионно фрезерованная",
+   "Торцы": "Амортизирующие накладки",
+   "Отверстие для подвешивания": "Есть"
+  },
+  "note": "стр. 172, Slim box levels"
+ },
+ {
+  "id": "dbd2ba3a-5368-44f9-b7e5-59ed2e560a10",
+  "url": "https://www.nordberg.ru/catalog/oborudovanie_dlya_kuzovnogo_remonta/stapeli/tsep_s_kryukom_l_1_2_m_1_sht_/",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Длина, м": "1,2",
+   "Максимальная нагрузка, т": "5",
+   "Вес с упаковкой, кг": "3"
+  }
+ },
+ {
+  "id": "b6f5e1fc-e46c-4003-9733-ce4ba668848d",
+  "url": "https://www.spinsrl.it/wp-content/uploads/2026/04/Catalogo-SPIN-2026-it-web.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Тип": "Комплект штуцеров для замены ATF",
+   "Марка и модель автомобиля": "Volvo XC90",
+   "Совместимость с оборудованием": "Установки SPIN для замены ATF; входит в комплект KIT ATF PROFI",
+   "Примечание производителя": "Варианты без суффикса /NEW — для установок, купленных до октября 2019 года"
+  },
+  "note": "стр. 51–52 (02.022.86/New); примечание о /NEW — https://www.spinsrl.it/wp-content/uploads/2024/05/Catalog-SPIN-2024-en-web.pdf стр. 42–43"
+ },
+ {
+  "id": "cd026e10-6e72-45fb-b12d-a222c963f6d4",
+  "url": "https://www.spinsrl.it/wp-content/uploads/2026/04/Catalogo-SPIN-2026-it-web.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Тип": "Комплект с пластиной для замены ATF",
+   "Марка автомобиля": "Toyota",
+   "Совместимость с оборудованием": "Установки SPIN для замены ATF (принадлежность по заказу)"
+  },
+  "note": "стр. 53, 02.022.140/New Kit ATF piastra Toyota; модель K313F и ISO A — из названия карточки"
+ },
+ {
+  "id": "564c621a-5054-4ff2-aaa2-102717e447cc",
+  "url": "https://www.spinsrl.it/wp-content/uploads/2026/10/Catalogo-SPIN-2026-it-web.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Входит в комплект": "Переходники ATF для установок SPIN",
+   "Жидкость": "ATF",
+   "Назначение": "Слив и долив масла в АКПП Mercedes-Benz 9G-Tronic"
+  },
+  "note": "стр. 49, 51, 54"
+ },
+ {
+  "id": "40fa1a9f-81a9-4d0f-9e78-88ffdf5c3823",
+  "url": "https://www.spinsrl.it/wp-content/uploads/2026/10/Catalogo-SPIN-2026-it-web.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Жидкость": "ATF",
+   "Количество щупов": "2",
+   "Совместимость": "Mercedes-Benz A-класса и C-класса"
+  },
+  "note": "стр. 54"
+ },
+ {
+  "id": "11cb2da1-abf6-4114-b673-83130ae955dd",
+  "url": "https://www.spinsrl.it/wp-content/uploads/2026/10/Catalogo-SPIN-2026-it-web.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Входит в комплект": "Переходники ATF для установок SPIN",
+   "Жидкость": "ATF",
+   "Совместимость": "8-ступенчатые АКПП BMW"
+  },
+  "note": "стр. 49, 50 (комплекты ATF STANDARD и PROFI)"
+ },
+ {
+  "id": "6553fdd4-f861-4941-80bf-fe5bff34427a",
+  "url": "https://www.spinsrl.it/wp-content/uploads/2026/10/Catalogo-SPIN-2026-it-web.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Входит в комплект": "Переходники ATF для установок SPIN",
+   "Жидкость": "ATF",
+   "Совместимость": "Volvo V50"
+  },
+  "note": "стр. 49, 51 (комплекты ATF STANDARD и PROFI)"
+ },
+ {
+  "id": "e5d3c408-fbae-4bcc-a3f0-32fbeeb1174e",
+  "url": "https://www.thorvik.ru/catalog/item/5843196/sdp3150-otvertka-sterjnevaya-krestovaya-ph3x150-mm-thorvik",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Шлиц": "PH3",
+   "Длина стержня, мм": "150",
+   "Общая длина, мм": "264",
+   "Материал стержня": "Хромованадиевая сталь",
+   "Наконечник": "Намагниченный",
+   "Рукоятка": "Двухкомпонентная",
+   "Стандарт": "DIN 5262"
+  }
+ },
+ {
+  "id": "9b9f83f0-7ded-4f3f-ba63-a0b91124f6f2",
+  "url": "https://www.thorvik.ru/catalog/item/121518227/tdb100-sverlo-spiralnoe-po-metallu-hss-d100-mm-thorvik",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Диаметр, мм": "10,0",
+   "Общая длина, мм": "133",
+   "Рабочая длина, мм": "87",
+   "Материал": "HSS",
+   "Стандарт": "DIN 338 тип N"
+  },
+  "note": "число штук в упаковке на странице указано противоречиво (5 и 10) — не взято"
+ },
+ {
+  "id": "28a9d1bf-b018-4722-8bba-298f3fb5f931",
+  "url": "https://www.thorvik.ru/catalog/item/976986016/bs6p80-klyuch-trubchatiyy-stupichniyy-shestigranniyy-80-mm-thorvik",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размер, мм": "80",
+   "Профиль": "Шестигранный, тонкостенный",
+   "Привод": "Вороток через отверстия в корпусе",
+   "Масса, кг": "1,00"
+  }
+ },
+ {
+  "id": "6f730407-0020-4dd4-ae7e-d1b78d86053e",
+  "url": "https://www.thorvik.ru/catalog/item/976985967/sps162116-klyuch-trubchatiyy-svechnoy-dvustoronniy-16h21-mm-160-mm-thorvik",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размеры, мм": "16х21",
+   "Длина, мм": "160",
+   "Привод": "Вороток через отверстия в корпусе"
+  }
+ },
+ {
+  "id": "6d7d7c70-a00b-4398-8ef7-e34e664ebe12",
+  "url": "https://www.thorvik.ru/catalog/item/105690/oew1922-klyuch-gaechniyy-rojkoviyy-19x22-mm-thorvik",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размер зевов, мм": "19х22",
+   "Длина, мм": "232",
+   "Материал": "Хромованадиевая сталь",
+   "Стандарт": "DIN 3110"
+  },
+  "note": "в карточке ошибочно «Тип ключей: Комбинированные»: у производителя ключ рожковый"
+ },
+ {
+  "id": "6a6e41d3-33bc-44b1-be9d-b0eef81cff4f",
+  "url": "https://rtp.ru/product/otvod-kmprs-pp-nr-25kh-3-4-d-petr-rtp/",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Диаметр трубы, мм": "25",
+   "Резьба": "Наружная 3/4\"",
+   "Угол": "90°",
+   "Материал": "Полипропилен",
+   "Рабочая температура": "До 40 °C",
+   "Область применения": "Холодное водоснабжение, трубы ПНД",
+   "Система": "GAMMA"
+  }
+ }
+]
