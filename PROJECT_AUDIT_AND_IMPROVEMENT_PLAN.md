@@ -1,5 +1,7 @@
 # Project Audit And Improvement Plan
 
+> **Исторический документ**: аудит и план на май 2026. Как устроен проект сейчас — `CLAUDE.md`.
+
 ## Purpose
 
 This audit captures weak spots in the current internet-shop/catalog project and proposes a practical improvement plan for backend, frontend, parser, data quality, admin UX, and deployment.

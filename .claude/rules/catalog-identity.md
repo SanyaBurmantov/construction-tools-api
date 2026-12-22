@@ -152,7 +152,7 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   the nightly normalizer (once per `CATEGORY_FIT_RULE_VERSION`, resumable
   cursor, ≤300 moves a night, `lockedFields: categoryId` skipped) — every
   source does re-parse (th-tool.by through its Belarusian proxy, owner
-  2026-12-05), but a full cycle is the 5–7 day queue, and a delisted offer is
+  2026-12-05), but a full lap of the queue is a week or two, and a delisted offer is
   never parsed again. It runs before `foldMovedSpecifications`, so a moved
   product's characteristics follow it the same night.
 
@@ -173,7 +173,7 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   a merge**: «Гайковерты» (1 075), «Трещотки» (184) and «Дрели» (133) under
   «Запчасти для пневмоинструмента» are spare parts for those tools, not the
   tools, and «1/2"» under «Биты» is not the «1/2"» under «Головки» — those
-  stayed apart. `taxonomyMergeProblems()` `taxonomyMergeProblems()`
+  stayed apart. `taxonomyMergeProblems()`
   refuses a list that merges a branch into its own subtree, repeats a source or
   chains two rules, and the spec runs it. `CategoryNormalizerService.mergeParallelSections()`
   applies them nightly through `CategoryMergeService.merge()`, after the root

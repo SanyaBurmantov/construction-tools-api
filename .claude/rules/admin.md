@@ -159,3 +159,12 @@ The admin shell and page skeleton, the parsing screen, source notes, feature fla
   listing closed) from the button, a drop or Ctrl+V in the form, and saved
   into `attachments` at once on an existing item. The migration seeded the
   plans as they stood on 05.11; the goals' targets are starting points.
+
+- **Lists of what the catalogue lacks** (21.12): `GET
+  /admin/data-quality/gaps?kind=images|specs|descriptions[&stock=in_stock]` —
+  id, name and slug of every published product without photos, without specs
+  or with neither description, up to 20 000 rows. Made for an agent that
+  fills the gaps from the manufacturer's site; the writing half (photos and
+  spec rows) is in `media.md`. The conditions are the raw `NOT EXISTS` of
+  `admin/product-gaps.ts`: Prisma's `{ none: {} }` turned the same question
+  into a 13-minute query and took the admin down — don't switch back.

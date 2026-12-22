@@ -17,7 +17,7 @@ Tokens and Ui* primitives (the only UI layer), shared utils, date formatting, AP
   `UiModal`, `UiTable`, `UiPrice`, `UiRating`, …). Components read tokens, never
   raw hex. **It is the only UI layer** — Vuetify, Nuxt UI and Tailwind were all
   installed and all unused (zero `<v-…>`, one `<UApp>` wrapper, no utility
-  classes) once these 24 primitives took over; removing the three cut the build
+  classes) once these primitives took over (27 today); removing the three cut the build
   from 247 s to 140 s and the client bundle from 7.5 MB to 1.3 MB. Don't add a
   component library back — add a primitive here. `app/assets/scss/main.scss` keeps aliases for the pre-token variable
   names. Toasts: `useAppToast()` + the single `<UiToaster>` in the layout.

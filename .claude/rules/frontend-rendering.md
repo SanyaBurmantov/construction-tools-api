@@ -16,16 +16,55 @@ paths:
 
 # Frontend: SSR, cache, URLs
 
-ISR route rules, the bounded page cache and its warm-up, canonical and legacy URLs, CSS/fonts, early clicks, outage vs empty screens, sitemaps.
+ISR route rules, the bounded page cache, what it does not store and its warm-up, canonical and legacy URLs, CSS/fonts, early clicks, outage vs empty screens, sitemaps, robots, product feeds, the image resizer guard.
 
 - **Frontend ISR**: `nuxt.config.ts` `routeRules` — home `swr: 60`, catalog
   `swr: 30`, product/brand `swr: 900`, `/sales` `swr: 300`, the info pages
-  (`/delivery`, `/about`, `/contacts`, `/garantiya`, `/usloviya`, `/privacy`)
-  `swr: 3600`, `/spravochnik` and `/stati` `swr: 900`, admin `ssr: false`. Note that Nitro's cache key is a
-  hash of the **full URL including the query string**, so every filter
-  combination on `/catalog` and every `?search=` on `/brand` is its own cache
-  entry. Cached HTML is served cheaply; runtime
-  is light. The build is the memory-heavy step.
+  (`/delivery`, `/about`, `/contacts`, `/garantiya`, `/usloviya`, `/privacy`,
+  `/organizaciyam`) `swr: 3600`, `/spravochnik` and `/stati` `swr: 900`, admin
+  `ssr: false`. Nitro's cache key is a hash of the **full URL including the
+  query string**, so two guards keep crawlers from minting entries:
+  - `server/middleware/page-cache-key.ts` rewrites the URL before the cache
+    sees it: tracking parameters (`utm_*`, `yclid`, `ysclid`, `gclid`,
+    `from`…) are dropped everywhere, a `/product/` page drops its whole query.
+    The attribution plugin still reads them from `window.location`.
+  - `server/utils/page-cache-skip.ts` (with the plugin of the same name):
+    `/catalog…` with `search`, `priceMin`, `priceMax`, `specs`, `source`,
+    `inStock` or `onSale`, and `/brand…?search=`, are rendered but **not
+    stored**; `?page=` and `?brands=` are (they get search clicks). A new
+    catalogue query parameter goes on that list unless it earns traffic.
+    Redirects (3xx) are not stored either (`server/storage/cacheable.ts`).
+  Cached HTML is served cheaply; runtime is light. The build is the
+  memory-heavy step.
+
+- **A listing page past the last one is a 404** (17.12): `?page=99999` used to
+  be a cached empty 200 with a self-canonical. `CatalogView` and `/sales`
+  throw. Page N of the plain listing is canonical to itself (`?page=N`);
+  a filtered or re-sorted one points at the plain listing and its pager is
+  buttons, not links; search results, hidden and empty sections are
+  `noindex, follow`. The titles, canonicals and robots of every listing are in
+  `composables/useCatalogSeo.ts`.
+
+- **Product feeds**: `/yml.xml` (Yandex) and `/merchant.xml` (Google Merchant)
+  — `server/utils/feeds.ts` over the internal `GET /products/feed`
+  (`products/product-feed.service.ts`). At most `FEED_MAX_ITEMS` (5 000)
+  complete cards: the frontend container has 384 MB, the whole catalogue does
+  not fit. One snapshot an hour, like the sitemaps: a failed refresh serves
+  the previous one, with none — 503. The sitemap list itself is read from the
+  API in chunks of `SITEMAP_CHUNK` (5 000). Google Merchant does not accept
+  Belarus as a country of sale (checked 2026-12), so that file has no
+  consumer today.
+
+- **`/robots.txt`, `/llms.txt`, `/healthz`** are server routes
+  (`server/routes/`). robots closes the private screens, `/api/`, `/search`
+  and any `?search=`, and gives Yandex a `Clean-param` list — keep it in step
+  with `TRACKING_PARAM_RE` above.
+
+- **`/_ipx` is a public resizer** (`server/middleware/ipx-guard.ts`): only the
+  modifiers our components produce are accepted (anything else is 400), at
+  most 3 resizes run at once with 40 waiting, and a photo host that stopped
+  answering is skipped for 10 min. One crafted URL took 2.5 GB and killed the
+  container (audit 30.10) — don't widen the grammar without a bound.
 
 - **A client-side navigation reads the target page's cached payload**
   (Nuxt 4.6 loads `_payload.json` for cached routes and `useAsyncData` takes

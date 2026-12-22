@@ -75,8 +75,9 @@ Category tree and browsing API, facets, curated blocks, the home page, category 
   at visibility — and the breadcrumb still names the section, while the tree,
   the menu, the facets, the search suggestions and the sitemap lose it.
   Two things to know: a hidden section does **not** come back by itself when
-  the supplier fills it (nothing watches that), and the 373 sections with 3–5
-  products were left alone on purpose — four jacks are still a department.
+  the supplier fills it (nothing watches that), and the sections with 3–5
+  products (~370) were left alone on purpose — four jacks are still a
+  department. On 2026-12-22: 3 104 sections, 243 hidden, 2 825 in the tree.
 
   **Phones (≤ 560px)**: category tiles three to a row, product cards two to
   a row (`.product-grid`, `storefront.scss`) with the spec preview hidden and
@@ -92,7 +93,7 @@ Category tree and browsing API, facets, curated blocks, the home page, category 
   order (`listingRank`, name), placeholders skipped — and a parent borrows
   its biggest part's picture (owner, 2026-11-05; the dearest product was the
   odd one out — a stand, a watermarked station). The map is cached 15 min
-  and refreshed in the background. — and
+  and refreshed in the background.
   `composables/useCategoryTree.ts` is the single tree fetch (one shared
   `useAsyncData` key for header, home and catalogue). That SSR fetch is
   **roots only** (`GET /categories/tree?depth=1`, trimmed to the fields drawn):

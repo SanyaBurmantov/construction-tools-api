@@ -20,33 +20,27 @@
 
 ### Первый запуск
 
-1. **Токен админки.** Создай файл `backend/.env` (нужен для админки и запуска парсинга):
-   ```env
-   ADMIN_TOKEN=dev-secret
-   PARSER_CRON_ENABLED=false
-   ```
+```bash
+docker compose up -d --build
+```
 
-2. **Поднять стек** (соберёт образы при первом запуске):
-   ```bash
-   docker compose up -d --build
-   ```
+Миграции контейнер `back` накатывает сам на каждом старте. Вход в админку —
+`admin` / `test-111` (создаётся на первом старте), токен для curl —
+`dev-admin-token`; свои значения — `ADMIN_PASSWORD` и `ADMIN_TOKEN` в `.env` в
+корне. Кроны парсеров по умолчанию выключены.
 
-3. **Накатить схему БД** (в dev миграции вручную — авто только в проде):
-   ```bash
-   docker compose exec back npx prisma migrate deploy
-   ```
-   > Если бэк ругается на Prisma Client:
-   > `docker compose exec back npx prisma generate && docker compose restart back`
+> Если бэк ругается на Prisma Client:
+> `docker compose exec back npx prisma generate && docker compose restart back`
 
 ### Где что
 - **Фронт:** http://localhost:3000 · админка: http://localhost:3000/admin
-- **API:** http://localhost:8000 (Swagger: поставь `SWAGGER_ENABLED=true` → http://localhost:8000/api)
+- **API:** http://localhost:8000 · Swagger: http://localhost:8000/api
 - **БД:** `localhost:2222`, `postgres` / `postgres`, база `construction_tools`
 - **Логи:** `docker compose logs -f back`
 
 ### Запустить парсинг — вручную (сразу, без ожидания)
 ```bash
-TOKEN=dev-secret
+TOKEN=dev-admin-token
 # 1) наполнить очередь ссылок (пример: dukon)
 curl -X POST http://localhost:8000/admin/queue/dukon/refresh-sitemaps -H "x-admin-token: $TOKEN"
 # 2) обработать небольшой батч
@@ -54,13 +48,15 @@ curl -X POST http://localhost:8000/admin/queue/dukon/process \
   -H "x-admin-token: $TOKEN" -H "content-type: application/json" -d '{"limit":5}'
 # 3) посмотреть статус очереди и здоровье
 curl -H "x-admin-token: $TOKEN" http://localhost:8000/admin/queue/dukon
-curl http://localhost:8000/health/parser
+curl -H "x-admin-token: $TOKEN" http://localhost:8000/health/parser
 ```
 Появившиеся товары видно на фронте и в админке `/admin/parsing`.
 
 ### Запустить парсинг — автоматически (по расписанию)
-В `backend/.env` поставь `PARSER_CRON_ENABLED=true` (для 7745 ещё `SUPPLIER_7745_CRON_ENABLED=true`) и `docker compose restart back`.
-Расписание `dukon`/`th-tools`: обработка очереди каждые 30 мин, обновление sitemap раз в день.
+Включи общий переключатель и нужных поставщиков в `/admin/parsing` — перезапуск не
+нужен. Очередь разбирается каждые 30 минут, цены и наличие перечитываются по
+спискам раз в 4–8 часов, новые товары ищутся раз в день (dukon — раз в неделю).
+b2bit.by нужен вход дилера: `B2BIT_LOGIN` / `B2BIT_PASSWORD`.
 
 ### Остановить / пересобрать
 ```bash
@@ -107,7 +103,10 @@ docker compose up -d --build   # пересобрать после измене�
 
 ## Вариант 3. Продакшен (один скрипт)
 
-Собирает прод-образы фронта и бэка, поднимает БД и Caddy (авто-HTTPS), **сам накатывает миграции** на старте бэкенда.
+Первая установка на чистый сервер: собирает образы, поднимает БД, API, воркер,
+фронт и Caddy (авто-HTTPS), накатывает миграции. **Дальше обновления идут не так**:
+merge в ветку `prod` → GitHub Actions собирает образы → сервер забирает их сам
+(`DEPLOY_PRODUCTION.md`).
 
 ```bash
 cp .env.prod.example .env.prod      # заполнить: DOMAIN, PUBLIC_ORIGIN, DB_PASSWORD, ADMIN_TOKEN
@@ -128,7 +127,7 @@ curl -X POST https://$DOMAIN/api/admin/queue/dukon/refresh-sitemaps -H "x-admin-
 curl -X POST https://$DOMAIN/api/admin/queue/dukon/process -H "x-admin-token: $ADMIN_TOKEN" \
   -H "content-type: application/json" -d '{"limit":5}'
 ```
-Авто-парсинг: `PARSER_CRON_ENABLED=true` в `.env.prod` → `sh deploy-prod.sh`.
+Авто-парсинг включается в `/admin/parsing`; `PARSER_CRON_ENABLED` в `.env.prod` — только значение до первого переключения.
 
 Подробности, требования к серверу и грабли — в **`DEPLOY_PRODUCTION.md`** и `.claude/skills/deploy-prod/SKILL.md`.
 
@@ -136,7 +135,8 @@ curl -X POST https://$DOMAIN/api/admin/queue/dukon/process -H "x-admin-token: $A
 
 ## Источники и безопасный порядок парсинга
 
-Поставщики: **`dukon`, `th-tools`, `7745`, `tools-by`**. Эндпоинты — per-source: `/admin/queue/<code>/...`.
+Поставщики: **`th-tools`, `tools-by`, `dukon`, `b2bit`**. Эндпоинты — по источнику:
+`/admin/queue/<code>/...`, у `th-tools` — без кода: `/admin/queue/...`.
 
 Перед массовым запуском нового источника/категории — **dry-run без записи в БД**:
 ```bash
@@ -144,6 +144,8 @@ curl -X POST http://localhost:8000/admin/source-products/preview \
   -H "x-admin-token: $TOKEN" -H "content-type: application/json" \
   -d '{"sourceId":"<id>","url":"<url-товара>"}'
 ```
+`sourceId` — из `GET /admin/sources`.
+
 Рекомендуемый порядок: **preview → refresh-sitemaps → process limit=5 → проверить качество → включить cron**.
 
 ---
@@ -154,7 +156,7 @@ curl -X POST http://localhost:8000/admin/source-products/preview \
 |---|---|
 | `GET /health` | процесс жив (liveness) |
 | `GET /health/ready` | БД доступна (readiness, 503 если нет) |
-| `GET /health/parser` | состояние кронов парсера (OK / STALE / ERROR / RUNNING) |
+| `GET /health/parser` | состояние парсеров и свежесть цен — только с `x-admin-token` или сессией админа |
 
 Локально — напрямую на `:8000`, в проде — через `/api` (`https://$DOMAIN/api/health/parser`).
 
@@ -170,4 +172,4 @@ curl -X POST http://localhost:8000/admin/source-products/preview \
   с каким паролем (`admin` / `test-111` по умолчанию). Если логин `admin` уже занят обычным
   пользователем, админ не создаётся — задай свободный `ADMIN_LOGIN` и перезапусти.
 - **Прод: бэк в рестарт-цикле, `P1000 Authentication failed`** → `DB_PASSWORD` не совпадает с тем, с которым Postgres инициализировал volume. Поправь пароль под существующий volume (или `down -v` на тестовом стеке — сотрёт данные).
-- **Парсинг включил, а товаров нет** → проверь `GET /health/parser` и `GET /admin/queue/<code>` (статусы `FAILED`/`SKIPPED`) и `GET /admin/queue/errors`.
+- **Парсинг включил, а товаров нет** → открой `/admin/parsing`: включён ли источник, не «блокирует» ли поставщик, что в ошибках (`GET /admin/queue/errors`).
