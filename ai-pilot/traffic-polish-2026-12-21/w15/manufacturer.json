@@ -1,0 +1,94 @@
+[
+ {
+  "id": "3496f4f2-dc28-41a2-a6d9-81b3781e69e2",
+  "url": "https://www.kingtony.com/product/Bit-HEXAGON-head-1800H",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Материал": "Сталь S2"
+  }
+ },
+ {
+  "id": "03789f1d-5fce-4231-b7b8-68213c7f721b",
+  "url": "https://www.kingtony.com/productlist/3-Hand-Socket-Set/3-PC-Offset-Extension-Bar-Set-3103PR",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Материал": "Хромованадиевая сталь"
+  }
+ },
+ {
+  "id": "fa1f30c9-3706-430e-91c7-af3bf4456c1e",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33841-180.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Присоединительный квадрат гайковёрта": "1\"",
+   "Резьба воздушного входа гайковёрта": "1/2\" BSPT",
+   "Количество на инструмент, шт": "1"
+  },
+  "note": "Схема: поз. 10, 033841-A10 Air Inlet"
+ },
+ {
+  "id": "7b28077a-adb3-4107-99b9-2f2078b27de9",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33852-250.pdf",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Присоединительный квадрат": "1\"",
+   "Длина удлинения оси": "8\"",
+   "Количество на инструмент, шт": "1"
+  },
+  "note": "Схема: 033851-B38B 8\" Extended Anvil (for 33852-250); 38A — для 33851-250"
+ },
+ {
+  "id": "3c993138-d2bb-459d-ab6e-7182fa3113b9",
+  "url": "https://www.makita.nl/artikel/makita-e-11601-ring-steeksleutel-12mm.html",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размер, мм": "12"
+  },
+  "note": "В карточке длина 45 мм одинакова для 12 и 16 мм — похоже на ошибку поставщика, в текст не взята"
+ },
+ {
+  "id": "ae901735-ad60-4c3f-a4fa-8708f6cca0aa",
+  "url": "https://www.makita.nl/artikel/makita-e-11645-ring-steeksleutel-16mm.html",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размер, мм": "16"
+  },
+  "note": "Длина 45 мм в карточке сомнительна"
+ },
+ {
+  "id": "cef758b5-721d-4a7a-a1c8-1c7d575f3562",
+  "url": "https://www.mighty-seven.com/download_file/259",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Количество в комплекте, шт": "2"
+  },
+  "note": "NC-3812T30 HAMMER (2pcs)"
+ },
+ {
+  "id": "545435bf-fa24-46ec-9f73-05b13338bfa6",
+  "url": "https://www.mighty-seven.com/download_file/259",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Типоразмер кольца": "P4",
+   "Количество на инструмент, шт": "1"
+  }
+ },
+ {
+  "id": "e4473bb2-9e1f-42b8-9a44-306311aa4582",
+  "url": "https://www.mighty-seven.com/download_file/259",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Количество на инструмент, шт": "1"
+  },
+  "note": "NC-3812P40 ANVIL"
+ },
+ {
+  "id": "d64b7c6f-43aa-49db-86a5-029954357f27",
+  "url": "https://www.mighty-seven.com/download_file/259",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Количество на инструмент, шт": "1"
+  },
+  "note": "NC-3812P24 PACKING; есть ещё PACKING P23"
+ }
+]
