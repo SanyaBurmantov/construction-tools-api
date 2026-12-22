@@ -1,0 +1,48 @@
+[
+ {
+  "id": "0ce82daf-91c1-43e4-bab9-79bdc9c3060e",
+  "url": "https://www.bosch-professional.com/gb/en/pro-sds-plus-5-core-cutter-set-3066014-ocs-ac/?sku=2608550065",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Диаметр, мм": "82",
+   "Глубина коронки, мм": "54",
+   "Количество зубьев": "6"
+  }
+ },
+ {
+  "id": "5454c6cb-0769-491d-8c80-7411fd04505b",
+  "url": "https://www.dahuasecurity.com/products/All-Products/Access-Control--Time-Attendance/Accessories/Electric-Bolt-Locks/ASF802",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Рабочее напряжение": "DC 12 В",
+   "Рабочий ток, мА": "110",
+   "Задержка запирания, с": "0/3/6/9",
+   "Рабочая температура, °C": "от -30 до +60",
+   "Ресурс, срабатываний": "1000000"
+  }
+ },
+ {
+  "id": "1780badb-7248-41ec-930e-64a6ea124b2f",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/t-head-bolt-fhs-clix/538657-fhs-clix-8-x-100",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размер": "M8x100",
+   "Способ установки": "Поворот головки на 90° в пазу шины",
+   "Диаметр резьбы, мм": "8",
+   "Размер под ключ, мм": "13",
+   "Момент затяжки, Н·м": "8",
+   "Рекомендуемая нагрузка на вырыв, кН": "1,5 (FLS 17/1.0, FLS 30/1.0); 2 (FLS 37/1.2)",
+   "Рекомендуемая нагрузка на срез, кН": "1"
+  }
+ },
+ {
+  "id": "fd4485ce-77e8-4228-b2ec-5baf3a750cfc",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/hexagonal-screw-sks/79713-sks-m8-x-30",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размер": "M8x30",
+   "Размер под ключ, мм": "13",
+   "Стандарт": "DIN EN ISO 4017"
+  }
+ }
+]
