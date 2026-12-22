@@ -44,5 +44,120 @@
    "Размер под ключ, мм": "13",
    "Стандарт": "DIN EN ISO 4017"
   }
+ },
+ {
+  "id": "c0afd3e3-c524-4c34-b4f7-f65a0d9d15ff",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/t-head-bolt-fhs-clix/538653-fhs-clix-8-x-30",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размер": "M8x30",
+   "Способ установки": "Поворот головки на 90° в пазу шины",
+   "Диаметр резьбы, мм": "8",
+   "Размер под ключ, мм": "13",
+   "Момент затяжки, Н·м": "8",
+   "Рекомендуемая нагрузка на вырыв, кН": "1,5 (FLS 17/1.0, FLS 30/1.0); 2 (FLS 37/1.2)",
+   "Рекомендуемая нагрузка на срез, кН": "1"
+  }
+ },
+ {
+  "id": "1e9cb29d-1e87-4e25-ba48-39c74b3c361a",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/t-head-bolt-fhs-clix/538655-fhs-clix-8-x-60",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размер": "M8x60",
+   "Способ установки": "Поворот головки на 90° в пазу шины",
+   "Диаметр резьбы, мм": "8",
+   "Размер под ключ, мм": "13",
+   "Момент затяжки, Н·м": "8",
+   "Рекомендуемая нагрузка на вырыв, кН": "1,5 (FLS 17/1.0, FLS 30/1.0); 2 (FLS 37/1.2)",
+   "Рекомендуемая нагрузка на срез, кН": "1"
+  }
+ },
+ {
+  "id": "5a21a5d9-b008-4384-a9e3-94ac8f0fbb1b",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/t-head-bolt-fhs-clix/538658-fhs-clix-10-x-30",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размер": "M10x30",
+   "Способ установки": "Поворот головки на 90° в пазу шины",
+   "Диаметр резьбы, мм": "10",
+   "Размер под ключ, мм": "17",
+   "Момент затяжки, Н·м": "8",
+   "Рекомендуемая нагрузка на вырыв, кН": "1,5 (FLS 17/1.0, FLS 30/1.0); 2 (FLS 37/1.2)",
+   "Рекомендуемая нагрузка на срез, кН": "1"
+  }
+ },
+ {
+  "id": "244a056b-356d-4b28-8cad-e341f634a9a3",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/t-head-bolt-fhs-clix/538660-fhs-clix-10-x-60",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размер": "M10x60",
+   "Способ установки": "Поворот головки на 90° в пазу шины",
+   "Размер под ключ, мм": "17",
+   "Момент затяжки, Н·м": "8",
+   "Рекомендуемая нагрузка на вырыв, кН": "1,5 (FLS 17/1.0, FLS 30/1.0); 2 (FLS 37/1.2)",
+   "Рекомендуемая нагрузка на срез, кН": "1"
+  }
+ },
+ {
+  "id": "16d028c6-b14c-49b7-b070-793ea6ce588d",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/t-head-bolt-fhs-clix/538661-fhs-clix-10-x-100",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размер": "M10x100",
+   "Способ установки": "Поворот головки на 90° в пазу шины",
+   "Диаметр резьбы, мм": "10",
+   "Размер под ключ, мм": "17",
+   "Момент затяжки, Н·м": "8",
+   "Рекомендуемая нагрузка на вырыв, кН": "1,5 (FLS 17/1.0, FLS 30/1.0); 2 (FLS 37/1.2)",
+   "Рекомендуемая нагрузка на срез, кН": "1"
+  }
+ },
+ {
+  "id": "2acbbe68-7266-44cc-96ed-fe037e775fbc",
+  "url": "https://www.workprotool.com/hand-tools/fastening-tools/hex-key/folding-torx-key.html",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Размеры": "T9, T10, T15, T20, T25, T27, T30, T40",
+   "Количество предметов": "8",
+   "Материал": "Хромованадиевая сталь (Cr-V)",
+   "Конструкция": "Складная"
+  }
+ },
+ {
+  "id": "ca008b63-1289-4b91-badd-32794d31312e",
+  "url": "https://www.bosch-professional.com/ae/en/expert-for-wood-slotting-cutters-with-three-flutes-2867791-ocs-ac/",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Вид фрезы": "Пазовая дисковая",
+   "Диаметр, мм": "50.8",
+   "Рабочая длина, мм": "2.5",
+   "Диаметр хвостовика, мм": "8",
+   "Количество ножей": "3",
+   "Материал режущей части": "Твердый сплав"
+  }
+ },
+ {
+  "id": "878d335c-55ce-4db7-8577-96835e598904",
+  "url": "https://decorix.ru/sr-catalog/sr-cat-emal/decorix-universal-780-matt",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Цвет": "Черный матовый",
+   "Объем, мл": "780",
+   "Основа": "Акриловые смолы",
+   "Высыхание на отлип, мин": "20-30",
+   "Полное высыхание, ч": "24",
+   "Расход на баллон, м²": "5-6",
+   "Поверхности": "Металл, дерево, пластик, бетон, кирпич, керамика, стекло, картон"
+  }
+ },
+ {
+  "id": "86df8683-4f55-4046-b83d-6027ad6ce527",
+  "url": "https://extranet.mykingtony.com/Shared/Notices/SG400C.pdf#page=25",
+  "checkedAt": "2026-12-22",
+  "specs": {
+   "Совместимость с моделями": "SG-400C"
+  }
  }
 ]
