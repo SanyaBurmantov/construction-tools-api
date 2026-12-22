@@ -9,6 +9,14 @@ One script, `scripts/prod-check.sh`, runs fixed read-only commands over SSH.
 SQL goes through `default_transaction_read_only=on` with a 2-minute statement
 timeout, so a write is refused by Postgres itself.
 
+**From Claude's sandbox SSH is closed** (port 22 goes nowhere) — do not try the
+script there, look over HTTPS instead: `S=.claude/skills/traffic-polish/scripts/gost.sh`,
+`$S get admin/parser/overview` (sources, connection, queues, freshness),
+`$S get 'admin/queue/runs?key=<job>&limit=5'`, `$S get admin/stats`, `$S get
+admin/queue/errors`, plus `/api/health/ready` through `GOST_PROXY`. Disk, memory,
+container logs and SQL have no such route: say they were not checked. The
+script is for a machine that reaches the box.
+
 The password is passed inline and never written to a file (the repo is public);
 take it from the `prod-server` memory:
 
@@ -19,7 +27,7 @@ PROD_SSH_PASS='<password>' .claude/skills/prod-check/scripts/prod-check.sh <comm
 | Command | What it answers |
 | --- | --- |
 | `status` | Which commit is deployed (`failed` = a rejected release), every container's state, memory/CPU, disk, systemd timers, backup and drill stamps, HTTP health of the home page, catalogue and API |
-| `suppliers` | Can the box reach th-tool.by / dukon.by / tools.by: ping, TCP 80/443, HTTPS code |
+| `suppliers` | Can the box reach th-tool.by / dukon.by / tools.by: ping, TCP 80/443, HTTPS code. th-tool.by «no connect» is normal — it is parsed through the proxy; b2bit.by is not in the script |
 | `parsers` | Queue rows by status per supplier, job states, the last 12 runs, how old the offers of products on sale are, products by status |
 | `logs SERVICE [N]` | Last N (200) lines of `api`, `worker`, `front`, `db`, `caddy` or `detector` |
 | `sql 'SELECT …'` | Any read-only query (or SQL on stdin) — table and column names are Prisma's, quoted: `"Product"`, `"priceValue"` |
@@ -33,9 +41,9 @@ PROD_SSH_PASS='<password>' .claude/skills/prod-check/scripts/prod-check.sh <comm
   watchdog restarts an unhealthy one after ~6 min.
 - **Disk under 2 GB free, a backup stamp older than 26 h, no drill for 8 days**
   → the watchdog alerts on these; say so in the report.
-- **`suppliers`: ping ok but TCP "no connect"** → the supplier drops our IP; a
-  batch then "finishes" with `saved: 0, failed: 150` and is still recorded as
-  `SUCCESS` — look at `result`, not at `status`.
+- **`suppliers`: ping ok but TCP "no connect"** → the supplier drops our IP; since
+  11.11 its batches are then not started at all, or go through the proxy
+  (`connection` in `admin/parser/overview`).
 - **`older_7d` close to `offers`** → that supplier's prices are stale.
 
 ## Checking a rule on the real catalogue

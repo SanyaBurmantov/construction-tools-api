@@ -60,7 +60,7 @@ file** — also when you got there by search rather than by opening a file.
 | Reviews and spam defence | `reviews.md` |
 | «Похожие», compatibility, fit by standard, size variants | `recommendations.md` |
 | Product photos in S3, admin uploads | `media.md` |
-| ISR, page cache, canonical/legacy URLs, outage screens, sitemaps | `frontend-rendering.md` |
+| ISR, page cache, canonical/legacy URLs, outage screens, sitemaps, robots, product feeds | `frontend-rendering.md` |
 | Design system, shared utils and types | `frontend-ui.md` |
 | Admin shell, parsing screen, feature flags, audit, error log, plans | `admin.md` |
 | Справочник and articles (`/spravochnik`, `/stati`), their markup and import | `articles.md` |
@@ -80,7 +80,10 @@ waves by impressions). A hook
 (`.claude/hooks/format-backend.sh`) runs prettier on every backend `.ts` file
 Claude edits. Also: `SUPPLIER_PARSER_DEVELOPMENT_GUIDE.md` (field-by-field
 normalization); `feature.md` (recommendations in depth); `detector/README.md`;
-`docs/postmortems/`.
+`docs/postmortems/`; `ToDo.md` (open debts and re-measure dates); `ai-pilot/`
+(one folder per text run: before, after, rollback). A root or `audit/` document
+that opens with «Исторический документ» is a record of its date, not a
+description of the project.
 
 **Keeping it this way.** New knowledge goes into the topic file, next to what
 it protects — not here. This file holds only what is true for every task: keep
@@ -165,9 +168,11 @@ flag keys. **Bump the version when rules change**: `SIMILAR_RULE_VERSION`,
 - Keep parser HTTP polite: real user-agent, request delay, concurrency 1. Batch
   size is per source (`cron.<code>.batchLimit`): dukon, th-tools and tools.by
   use 150 — not more (owner, 2026-11-23: th-tools goes through a paid proxy,
-  and more requests invite a ban; a price cycle is 5–7 days with it), but
-  a batch is just how long a run lasts — the 3 s delay and one request at a time
-  are what keep the rate polite.
+  and more requests invite a ban), but a batch is just how long a run lasts —
+  the delay (2–3 s per source) and one request at a time are what keep the
+  rate polite. Prices and stock do not wait for that queue: the listing sweeps
+  re-read them every 4 h (dukon 8 h); the full parse (texts, photos, specs) is
+  a lap of ~8 days, ~16 for dukon (`parsing.md`).
 - Slugs via `common/utils/generate-slug.ts`; bounded concurrency via
   `common/utils/run-with-concurrency.ts`.
 - Pure logic lives in its own module with a spec beside it; check a rule on

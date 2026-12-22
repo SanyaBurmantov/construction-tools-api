@@ -1,0 +1,65 @@
+[
+ {
+  "id": "56781a56-f6b0-4867-bd01-bd3535624f12",
+  "slug": "vorotok-milwaukee-4932479653",
+  "name": "Вороток Milwaukee 4932479653",
+  "brand": "Milwaukee",
+  "category": "Воротки",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/vorotki",
+  "sku": "4932479653",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна происхождения": "ТАЙВАНЬ"
+  },
+  "categoryTrail": "Ручной инструмент › Воротки",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/9f/9f16bf1386d4bd063b36f89bfa784e7ad8364dbd/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/bc/bc1cbe10b41c7578d66efd7ba302285d06c01604/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/8a/8a0a0927ef9ebcd60a8f1b141b0feb08a2719f23/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock",
+  "why": "нет описаний, в наличии"
+ },
+ {
+  "id": "10a82f46-f546-4105-9d8a-d8a6106927f9",
+  "slug": "elektromagnitnyi-zamok-zkteco-al-280d-led",
+  "name": "Электромагнитный замок ZKTeco AL-280D(LED)",
+  "brand": "ZKTeco",
+  "category": "Замки",
+  "root": "hoztovary",
+  "categoryPath": "hoztovary/dveri-zamki",
+  "sku": "AL-280D(LED)",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Комплектация": "Замок, упаковка",
+   "Ручка": "Нет",
+   "Высота, мм": "41",
+   "Страна происхождения": "КИТАЙ",
+   "Цвет": "Серебристый",
+   "Глубина, мм": "21",
+   "Тип": "Замок электромагнитный",
+   "Материал корпуса": "Металл",
+   "Назначение": "Для входных дверей",
+   "Запирающий механизм": "Электромагнитный",
+   "Ширина, мм": "332",
+   "Вес, г": "2150"
+  },
+  "categoryTrail": "Хозтовары › Замки",
+  "photos": [
+   "https://unknown.domain/category/no-image-available.jpg"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock",
+  "why": "нет описаний, в наличии"
+ }
+]

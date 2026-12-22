@@ -1,8 +1,12 @@
 # Production Docker Deploy
 
-## One Command
+A normal release never touches the server by hand: merge `master` into `prod`
+and push — see «GitHub `prod` deployment» below. The manual command is for the
+first install and for a rebuild when GitHub is unavailable.
 
-After filling `.env.prod`, deploy or update production with:
+## One Command (first install, manual rebuild)
+
+After filling `.env.prod`:
 
 ```bash
 sh deploy-prod.sh
@@ -34,7 +38,9 @@ cp .env.prod.example .env.prod
   creates on first boot. Defaults are `admin` / `test-111`, so sign in at
   `/admin` with those and **change the password in `/admin/users` immediately**;
   set `ADMIN_PASSWORD` here to deploy with your own from the start.
-- Keep `PARSER_CRON_ENABLED=false` for the first deploy; enable only after manual parser checks.
+- Keep `PARSER_CRON_ENABLED=false` for the first deploy; after a parser preview
+  switch the sources on in `/admin/parsing` (a value saved there wins over the
+  environment).
 
 5. Start:
 
@@ -45,26 +51,33 @@ sh deploy-prod.sh
 ## What It Runs
 
 - `db`: PostgreSQL 15 with persistent `postgres_data` volume.
-- `backend`: NestJS API on internal `backend:8000`.
+- `backend`: NestJS API on internal `backend:8000` (HTTP only).
+- `worker`: the same image, `node dist/main.worker` — every cron, the parsers, the
+  photo mirror, the AI runner. No port; its health is a heartbeat file.
 - `frontend`: Nuxt Nitro node-server on internal `frontend:3000` with ISR/SWR route rules.
 - `caddy`: public reverse proxy on ports `80` and `443`, automatic TLS for `DOMAIN`.
 
-TH-Tools and Dukon process their queues every five minutes when
-`PARSER_CRON_ENABLED=true`. Set `TH_TOOLS_CRON_BATCH_LIMIT` and
-`DUKON_CRON_BATCH_LIMIT` in `.env.prod` to control each run. The catalog page
-cache refreshes every 30 seconds, and the home page every 60 seconds.
+- `detector`: the AI-text detector, only with `COMPOSE_PROFILES=detector`.
+
+Every supplier's queue is processed every 30 minutes, prices and stock are
+re-read from listings every 4–8 hours; batch sizes, delays and switches are in
+`/admin/parsing` (`.claude/rules/parsing.md`). The catalogue page cache
+refreshes every 30 seconds, the home page every 60.
+
+Memory ceilings are `*_MEM_LIMIT` / `*_NODE_OPTIONS` in `.env.prod`; the compose
+defaults are for a 2 GB box (`.claude/rules/infra.md`).
 
 ## Backend DB Schema
 
-The backend production container runs:
-
-```bash
-npx prisma migrate deploy && node dist/main
-```
+On a release `auto-deploy.sh` applies new migrations as a separate step: a
+`predeploy` backup, then `prisma migrate deploy` in a one-off container, and only
+then the new containers. A failed migration is marked rolled back and the
+running release stays. The backend container also applies pending migrations on
+boot unless `MIGRATE_ON_BOOT=false` (set when the app runs under `DB_APP_USER`).
+Migrations are expand → contract — `.claude/rules/database.md`.
 
 The schema is managed by Prisma migrations in `backend/prisma/migrations`. The history
-starts with a squashed baseline migration (`00000000000000_init`), followed by the
-June and August 2026 changes. Older March migrations are archived in
+starts with a squashed baseline migration (`00000000000000_init`). Older March migrations are archived in
 `backend/prisma/_migrations_archive_pre_baseline` and must not be applied after the
 baseline. New schema changes must be added as migrations and committed.
 
@@ -95,16 +108,16 @@ Expected public pages should include `cache-control: s-maxage=... stale-while-re
 ## GitHub `prod` deployment
 
 The server checks the GitHub `prod` branch every two minutes with
-`construction-tools-deploy.timer`. A new commit is checked out, the backend
-tests and both application images are built, and the public site is checked
-before the new commit is recorded as deployed. A failed release is recorded in
-`/opt/construction-tools/failed.sha` and the previous commit is restored.
-GitHub Actions runs backend tests and builds both applications on pushes and
-pull requests to `main` and `prod`.
+`construction-tools-deploy.timer`. Work goes straight to `master`; a release is a
+merge of `master` into `prod`. GitHub Actions (`ci.yml`) runs lint, tests and
+both builds and, for `prod`, pushes the images to `ghcr.io`; the server waits
+for that check, pulls the images, backs up and migrates, starts the
+containers and checks the public site. CI failed → nothing is deployed and
+Telegram says so. Health checks failed → the previous images come back in
+seconds and the commit goes to `/opt/construction-tools/failed.sha`. No answer
+from CI for 30 minutes → the images are built on the server.
 
-Create `main` from the current `master` branch, then create `prod` from `main`.
-Push code changes to `main` and promote tested commits to `prod`. The server
-only deploys `prod`. Its checkout is `/opt/construction-tools/app`; secrets
+The server only deploys `prod`. Its checkout is `/opt/construction-tools/app`; secrets
 are in the untracked, root-readable `.env.prod` file there.
 
 ```bash
@@ -135,7 +148,12 @@ curl --aws-sigv4 "aws:amz:us-east-1:s3" --user "$S3_BACKUP_ACCESS_KEY:$S3_BACKUP
   -o backup.sql.gz "$S3_BACKUP_ENDPOINT/$S3_BACKUP_BUCKET/daily/<name>.sql.gz"
 ```
 
-then restore `backup.sql.gz` as above.
+then restore `backup.sql.gz` as above. (`S3_BACKUP_ENDPOINT` / `_ACCESS_KEY` /
+`_SECRET_KEY` are optional: unset, the script uses the common `S3_*` ones.)
+
+**Restores are rehearsed**: `construction-tools-backup-drill.timer` (Sundays 05:10)
+restores the newest dump into a throwaway database and checks it; the watchdog
+alerts when no drill has passed for 8 days (`.claude/rules/database.md`).
 
 Next to every dump goes `daily/config-<time>.tar.gz`: `.env.prod` and Caddy's
 `/data` volume (as `_data/`, the TLS certificates). On a new server: put
@@ -179,9 +197,11 @@ journalctl -u construction-tools-watchdog.service -n 50 --no-pager
 cat /var/lib/construction-tools/watchdog.state
 ```
 
-The units run the copies in `/usr/local/sbin`, so re-run the `install` lines
-after changing a script — auto-deploy updates the checkout, not those copies.
+The units run the copies in `/usr/local/sbin`. After a successful release
+auto-deploy refreshes those copies itself (and installs the backup-drill
+units), so the `install` lines are for the first setup only; a changed deploy,
+backup or watchdog **unit** file still has to be installed by hand.
 
-The watchdog cannot report the host itself being down (or out of network). Keep
-an external uptime check as well — e.g. UptimeRobot on `https://$DOMAIN/` and
-`https://$DOMAIN/api/health/ready`.
+The watchdog cannot report the host itself being down (or out of network):
+`.github/workflows/uptime.yml` checks the site from outside every 5 minutes, and
+`synthetic.yml` walks it as a buyer every hour.

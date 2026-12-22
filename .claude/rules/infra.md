@@ -28,8 +28,9 @@ API and worker processes, containers, memory guards, routing in prod, image buil
   A heap OOM, though, once **hung** node at 100% CPU instead of ending it
   (13 h of 502s, container "Up (unhealthy)" — Docker never restarts an
   unhealthy container). Two guards now: `common/utils/memory-guard.ts` exits
-  the API cleanly at 85% of the V8 heap (`NODE_OPTIONS=--max-old-space-size=512`,
-  `MEMORY_GUARD_MAX_HEAP_RATIO`) and logs heap/rss every 15 min, and
+  the API cleanly at 85% of the V8 heap (`BACKEND_NODE_OPTIONS`, 256 MB by
+  default under a 384 MB `BACKEND_MEM_LIMIT`; `.env.prod` on the box sets its
+  own, larger pair; `MEMORY_GUARD_MAX_HEAP_RATIO`) and logs heap/rss every 15 min, and
   `deploy/watchdog.sh` restarts a container left unhealthy for ~6 min.
   The worker is also capped at one CPU (`cpus: ${WORKER_CPUS:-1.0}`,
   `cpu_shares: 512`): background work may run slower, the storefront and
@@ -120,3 +121,8 @@ After an outage customers noticed (or one that could have lost data) write a
 blameless postmortem in `docs/postmortems/` from `TEMPLATE.md`: what was
 seen, the timeline, the chain of causes, what changed (with commits) — and
 the rule it taught goes into the matching file here in `.claude/rules/` (a project-wide one — into `CLAUDE.md`).
+
+- **One TTL cache**: `common/utils/ttl-cache.ts` (`TtlCache` by key,
+  `TtlValue` for a single value). It stores the promise, so a burst after
+  expiry runs one computation, never remembers an error and bounds the number
+  of keys. Use it instead of another hand-made «value + expiresAt».

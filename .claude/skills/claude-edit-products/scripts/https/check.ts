@@ -2,7 +2,7 @@
 //   cd backend && TS_NODE_COMPILER_OPTIONS='{"module":"commonjs","moduleResolution":"node"}' \
 //     npx ts-node --transpile-only ../.claude/skills/claude-edit-products/scripts/https/check.ts CARDS.json TEXTS.json [--brief] [--strict]
 // Hard (fail): validateAnswer on the SEO fields, markup, «поставщик»/«уточняйте», talk about the data
-// itself, stock phrases, lengths (descriptionFull 750–2100), duplicates within the file, uniqueness < 50% against the supplier text.
+// itself, stock phrases, lengths (descriptionFull 750–2100, spare parts 300–500), duplicates within the file, uniqueness < 50% against the supplier text.
 // On the descriptions validateAnswer's «number/code not in the data» is a WARN: Claude writes from
 // its own knowledge of the kind of item (owner, 2026-12-10), so each warning is read — a figure of
 // THIS card that the data lacks is removed, correct general knowledge stays. --strict makes them
@@ -70,7 +70,9 @@ for (const t of texts) {
   if (st && /в\s+минске/i.test(st)) add('seoTitle', 'не сужать гео до Минска');
   if (s && sd && normalize(s) === normalize(sd)) add('seoDescription', 'копия краткого описания');
   if (s && (s.length < 80 || s.length > 260)) add('descriptionShort', `длина ${s.length}`);
-  if (full && (full.length < 750 || full.length > 2100)) add('descriptionFull', `длина ${full.length}`);   // owner, 2026-12-14
+  // Запчасть без данных честно описывается короче (владелец, 2026-12-22): 300–500 знаков, по делу.
+  const [minFull, maxFull] = /запчаст/i.test(c.categoryTrail ?? '') ? [300, 500] : [750, 2100]; // owner, 2026-12-14
+  if (full && (full.length < minFull || full.length > maxFull)) add('descriptionFull', `длина ${full.length}`);
   if (st && st.length > 70) add('seoTitle', `длина ${st.length}`);
   if (sd && (sd.length < 120 || sd.length > 160)) add('seoDescription', `длина ${sd.length}`);
   if (sd && !PAYMENT.test(sd)) add('seoDescription', 'нет условий безналичной оплаты для организаций');

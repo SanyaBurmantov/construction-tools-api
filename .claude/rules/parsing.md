@@ -61,9 +61,15 @@ the admin UI iterates — including `host` and `queuePrefix`, which is what lets
 a new supplier has to be added there.
 
 **Throughput is the thing people mistake for a hang.** One run every 30 min
-means `batchLimit × 48` URLs a day. At the old default of 30 that is 1440/day
-against a ~39k queue — a month, and indistinguishable from "остановилось" in the
-UI. `/admin/parsing` shows the resulting ETA per source next to the switch.
+means at most `batchLimit × 48` URLs a day. At the code default of 30 that is
+1440/day against a ~39k queue — a month, and indistinguishable from
+"остановилось" in the UI. `/admin/parsing` shows the resulting ETA per source
+next to the switch. **On prod (2026-12-22)**: batch 150, b2bit.by 300; delay
+th-tool.by 2.5 s, tools.by 2 s, dukon.by and b2bit.by 3 s. Sweeps and crawls
+take slots from the batches, so the real figure is lower: URLs read in a day —
+th-tool.by ~5.4k of 41k (a lap of ~8 days), tools.by ~4.5k of 37k (~8),
+dukon.by ~3.2k of 52k (~16), b2bit.by its whole 4.9k. A big `PENDING` count is
+that lap, not a stall — prices and stock come from the sweeps below.
 
 **Category queue** (`parser/categories/category-queue.service.ts` +
 `sites/th-tools-category.crawler.ts`). `ParserCategoryQueue` holds the supplier's
@@ -78,8 +84,8 @@ disabled row — so an admin toggle stops the import, not just the crawl.
 **Prices and stock come from the listings, not only from product pages**
 (th-tool.by, 2026-12-10; owner: «нужны цены и наличие первостепенно»). The
 full parse is one product page per request — 150 per half hour behind the
-3 s delay — so a lap of ~40k products is 5–7 days and a card's price was up
-to a week old. A th-tool.by section listing carries 200 cards with price
+source's delay — so a lap of ~40k products is about a week and a card's price
+was that old. A th-tool.by section listing carries 200 cards with price
 and availability (cookie `products_per_page=200`; 1000 is ignored and falls
 back to 30), so `ThToolsPriceSweepService` (`sites/th-tools-price-sweep*.ts`
 + pure `th-tools-listing.parse.ts`) reads the whole catalogue in ~200
@@ -127,7 +133,9 @@ A row has its own `.js-markup-price` and a cell per warehouse (Брикета,
 out of stock. In stock = any warehouse has it; checked against the product
 pages' JSON-LD, 37 of 37. tools.by does show prices for items out of stock.
 A section whose `loadMore` fails cannot resume (the snapshot is gone): the
-pass is then incomplete.
+pass is then incomplete. On 2026-12-21/22 every pass (~1 326 pages, 70–75 min)
+had exactly one failed page, so tools.by never requeues its missing offers —
+the lap of the full parse finds them instead.
 **dukon.by** (2026-12-11, `sites/dukon-price-sweep.service.ts` + pure
 `dukon-listing.parse.ts`, cron :35, every 8 h): the top sections are the
 `/catalog/<one>/` links of `/catalog/` (a section's listing holds its whole
@@ -138,8 +146,10 @@ A card (`li.prod-list__item[data-detail]`): price `.prod-cost-cur`; sold out
 stock = the buy form `form.add2basketform`; neither = unknown. Fixture
 `dukon-listing.html` (cards pasted by the owner — dukon does not answer the
 sandbox). It holds the source lock like a batch: it takes the full parse's
-slots, it adds no parallel requests. Its first prod run is the real check —
-`liveSeen/liveOffers`, `stockChanged` — before trusting the 8 h default. Since it queues unknown listing URLs, dukon's
+slots, it adds no parallel requests. On prod a pass is 2 201 pages in 4.2–4.5 h
+and sees 29 897 of 29 977 live offers (2026-12-22) — more than half of the
+source's time, which is why its full lap is twice as long as the others';
+don't make it more frequent than 8 h. Since it queues unknown listing URLs, dukon's
 catalogue crawl went **weekly** the same day (was daily — 2.5–7.5 h of the
 source's lock a day; owner: new items need not appear to the second). The
 06:00 UTC slot still fires daily and runs the crawl only when
@@ -244,7 +254,11 @@ the size-stripped URL, largest kept.
 through its Belarusian proxy ever since and is up to date** (owner,
 2026-12-05; `newestSync` minutes old on prod), so "banned" never means "not
 imported": check the route in `/admin/parsing` before concluding a source is
-gone. Nothing said so: every batch
+gone. **State on 2026-12-22**: th-tool.by answers only through its proxy
+(mode `always`, direct BLOCKED), dukon.by, tools.by and b2bit.by answer
+directly; offers older than 48 h — 55 of dukon's 29 977, none elsewhere. The
+sandbox Claude works in cannot open dukon.by at all: look at its pages through
+`POST /admin/source-products/preview`. When the ban began nothing said so: every batch
 "finished" `saved: 0, failed: 150` after 90 minutes of retries and was
 recorded as SUCCESS. So **every supplier request goes through
 `SupplierConnectionService.fetch()`** (`parser/connection/`, `@Global()`):
@@ -324,7 +338,7 @@ work boots included): every source's default exclude is
 `FOOTWEAR_EXCLUDE_REGEX` — a breadcrumb *segment* «Обувь»/«Спецобувь», so
 shoe horns, shoe racks and brushes stay. New footwear is skipped at parse,
 what was imported is hidden by the nightly normalizer (no parse needed — a
-full queue cycle is 5–7 days), and the old addresses 301 to СИЗ
+full queue lap is a week or two), and the old addresses 301 to СИЗ
 (`categories/removed-sections.ts`, see `catalog-identity.md`). A filter
 saved in `/admin/parsing` **replaces** the default, footwear included —
 keep the pattern in it. A **blank env value counts as unset**
@@ -506,6 +520,12 @@ so does whatever the rule cannot decline («Аккум. УШМ», «с 2 акк�
 «акк.» inside a name — the battery). The slug does not move: it is minted
 once, at creation. A name an admin or an AI task wrote is not touched; fix
 those by hand.
+
+**«Купить в Минске» is not part of a name** (v7, 2026-12-17):
+`stripNameSalesBoilerplate` (`product-name.ts`) cuts the supplier's SEO title
+tail — «Торцевые головки купить в Минске, JTC …» — from the name;
+«купить/заказать/приобрести» only together with «в Минске / в Беларуси» or
+«недорого», so a real word is not lost.
 
 **A text repeated back to back is one text** (`collapseRepeatedText`, v2,
 2026-11-12). dukon.by renders the description once per trade offer (1 л /

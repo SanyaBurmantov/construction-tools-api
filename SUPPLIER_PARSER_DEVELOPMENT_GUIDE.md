@@ -9,23 +9,10 @@
 - `Product`: нормализованная карточка витрины в общем формате проекта.
 - `SourceProduct`: snapshot товара поставщика с исходными значениями, ссылкой, характеристиками, изображениями и метаданными.
 
-## Как Сейчас Работает Постоянный Парсинг
-
-Парсинг включается переменной окружения:
-
-```env
-PARSER_CRON_ENABLED=true
-```
-
-При включенном cron backend сам запускает jobs:
-
-- `dukon-refresh`: каждый день обновляет очередь ссылок Dukon.
-- `dukon-process`: каждые 30 минут обрабатывает pending URL Dukon.
-- `dukon-revalidate`: раз в месяц сбрасывает очередь Dukon на повторную проверку.
-- `th-tools-refresh`: обновляет sitemap th-tools.
-- `th-tools-process`: обрабатывает pending URL th-tools.
-
-Состояние cron jobs сохраняется в `ParserRuntimeStatus`, поэтому админка и `/health/parser` видят статус после рестарта backend.
+Этот файл — про **поля**: откуда их брать и как приводить к общему виду. Шаги
+подключения поставщика — `.claude/skills/add-parser/SKILL.md`, устройство очереди,
+настроек и защиты от банов — `.claude/rules/parsing.md`, правила «какая карточка
+чья» — `.claude/rules/catalog-identity.md`.
 
 ## Общая Модель Данных
 
@@ -47,13 +34,13 @@ PARSER_CRON_ENABLED=true
 
 - Всегда сохраняй supplier category path, если сайт дает breadcrumbs или дерево категорий.
 - Если у `SourceCategory.mappedCategoryId` есть ручное сопоставление, товар должен использовать эту внутреннюю категорию.
-- Если mapping нет, можно создать внутреннюю `Category` по breadcrumbs как MVP fallback.
+- Если mapping нет, ветку по breadcrumbs строит `CategoryTreeService.upsertBranch()` — только через него.
 
 ### `Product`
 
 Нормализованная карточка витрины.
 
-Заполняй максимум существующих полей:
+Заполняй максимум полей, которые даёт поставщик:
 
 - `name`
 - `slug`
@@ -62,9 +49,7 @@ PARSER_CRON_ENABLED=true
 - `model`
 - `brandId`
 - `categoryId`
-- `priceValue`
 - `priceCurrency`
-- `oldPrice`
 - `stockStatus`
 - `descriptionShort`
 - `descriptionFull`
@@ -73,7 +58,10 @@ PARSER_CRON_ENABLED=true
 - `images`
 - `productSpecs`
 
-Новые импортированные товары сейчас создаются как `PUBLISHED`, чтобы попадать на витрину. При повторном парсинге нельзя перезаписывать ручные статусы `HIDDEN` и `ARCHIVED`.
+**Не пиши** `priceValue`, `oldPrice`, `costPrice` и `status`: цену считает
+`PricingService` по предложениям, карточка создаётся `DRAFT` и публикуется сама,
+когда у неё есть цена. Поля, закреплённые админом или ИИ (`lockedFields`,
+`aiLockedFields`), `ProductIdentityService.save()` не перезапишет.
 
 ### `SourceProduct`
 
@@ -123,46 +111,13 @@ Snapshot должен хранить:
 }
 ```
 
-## Что Должен Уметь Parser Service
+## Что пишет парсер, а что — нет
 
-Для нового поставщика создай файл:
-
-```txt
-backend/src/parser/sites/<source-code>.parser.ts
-```
-
-Минимальный публичный API сервиса:
-
-```ts
-@Injectable()
-export class SupplierParserService {
-  async refreshSitemaps() {}
-  async getQueueStats() {}
-  async processSitemapsBatch(limit = 30, concurrency = 1) {}
-  async processSitemapUrl(url: string) {}
-  async previewProductUrl(url: string) {}
-  async parseProductUrl(url: string) {}
-}
-```
-
-`previewProductUrl` must parse and return supplier data without writing to the database. Use it for production dry-runs before enabling batch processing for a source/category.
-
-Если источник большой, добавь HTML discovery каталога, а не полагайся только на sitemap.
-
-## Обязательные Шаги Для Нового Поставщика
-
-1. Выбери стабильный `sourceCode`, например `my-supplier`.
-2. Добавь parser service в `backend/src/parser/sites/my-supplier.parser.ts`.
-3. Сделай `upsertSource()` с фиксированным `code`.
-4. Добавь очередь URL. Для production лучше отдельная Prisma-модель очереди со статусами `PENDING`, `DONE`, `FAILED`, `SKIPPED`, `attempts`, `lastError`, `lastTriedAt`, `visitedAt`.
-5. Реализуй `refreshSitemaps()` или HTML discovery каталога.
-6. Реализуй `parseProductUrl(url)`.
-7. В `parseProductUrl` сначала собери supplier data, затем сохрани нормализованный `Product`, затем `SourceProduct` snapshot.
-8. Добавь parser в `ParserModule` и `AdminModule`, если нужен ручной запуск из админки.
-9. Добавь cron service по примеру `dukon.cron.ts`.
-10. Добавь admin endpoints для queue stats/process/retry, если нужна ручная диагностика.
-11. Добавь fixture HTML и unit tests для selector helpers.
-12. Запусти `npm run lint`, `npm run build`, `npm test -- --runInBand` в `backend`.
+Парсер наследует `SupplierQueueParser` и даёт ему `refreshSitemaps()`,
+`parseProductUrl(url)`, `previewProductUrl(url)` (тот же разбор без записи),
+`canonicalUrl(url)` и `isSkippedError(error)`. Очередь, повторы, пачки, статусы
+и снятие с продажи по 404 — в базовом классе. Все запросы — через
+`fetchSupplier()`.
 
 ## Нормализация Полей
 
@@ -178,7 +133,7 @@ export class SupplierParserService {
 
 ### Slug
 
-Используй `generateSlug(name)`. Если есть риск дублей, добавляй к slug supplier SKU или внешний ID.
+Базовый slug — `generateSlug` от имени и артикула; занятый адрес `ProductIdentityService.save()` разводит сам. Карточку определяет **предложение поставщика** (`sourceId` + `url`), а не slug.
 
 ### Артикул / SKU
 
@@ -201,7 +156,7 @@ export class SupplierParserService {
 2. JSON-LD `brand.name` или `brand`.
 3. Видимый блок бренда.
 
-Бренд сохраняй через `Brand.upsert({ where: { slug } })`.
+Бренд сохраняй через `ProductIdentityService.upsertBrand()`: он знает варианты написания и слитые бренды.
 
 ### Категория
 
@@ -213,13 +168,13 @@ export class SupplierParserService {
 
 ### Цена
 
-Сохраняй:
+Сохраняй в предложение:
 
-- `Product.priceValue`
-- `Product.priceCurrency`
-- `Product.oldPrice`, если есть старая цена.
-- `SourceProduct.price`
-- `SourceProduct.currency`
+- `SourceProduct.price` — через `offerPrice()` (`parser/offer-price.ts`): «нет цены
+  и нет в наличии» — `null`, «цены не нашли, но в наличии» — оставить прежнюю;
+- `SourceProduct.currency`.
+
+Цену карточки после этого ставит `OffersService.onProductParsed(productId)`.
 
 Валюта должна быть ISO-кодом, например `BYN`, а не символом `руб.`.
 
@@ -246,7 +201,7 @@ export class SupplierParserService {
 - `Product.seoDescription`: meta description или fallback на описание.
 - `SourceProduct.description`: исходное описание поставщика.
 
-Чисти технический мусор HTML/CMS.
+Чистка общая — `parser/supplier-text.ts` (SEO-эхо, шапки вкладок, повторы, латиница в русских словах): новое правило — туда, с повышением `SUPPLIER_TEXT_RULE_VERSION`, а не в парсер.
 
 ### Изображения
 
@@ -259,7 +214,7 @@ export class SupplierParserService {
 - Дедуплицируй URL.
 - Порядок должен соответствовать галерее, главное изображение `order: 0`.
 
-Пока `ProductImage.url` может хранить remote URL поставщика. В production желательно позже скачивать изображения в R2/S3 и хранить CDN URL.
+В `ProductImage` пиши адрес поставщика в `url` и `sourceUrl`: воркер сам копирует фото в S3 и подменяет `url` (`.claude/rules/media.md`). Разбор без фото не стирает прежнюю галерею.
 
 ### Характеристики
 
@@ -269,25 +224,19 @@ export class SupplierParserService {
 - `ProductSpecification` с unique `[productId, specificationId]`.
 - `SourceProduct.specifications.attributes` как raw snapshot.
 
+Первые две строки делает `ProductIdentityService.saveSpecifications()`; имена и
+единицы приводит `parser/spec-canonical.ts`.
+
 Не клади артикул только в характеристики: он должен быть отдельным `sku`.
 
 ## Ошибки И Статусы Очереди
 
-Рекомендуемая логика обработки URL:
-
 - Успешный товар: `DONE`.
-- Не товарная страница: `SKIPPED`, без записи в `ParserError`.
-- Ошибка fetch/parse/save: `FAILED`, запись в `ParserError`.
-- Перед обработкой увеличивай `attempts` и ставь `lastTriedAt`.
-
-## Cron Safety
-
-Для каждого cron job:
-
-- Проверяй `PARSER_CRON_ENABLED === 'true'`.
-- Добавь in-memory overlap guard, чтобы job не запускался параллельно сам с собой.
-- Пиши runtime status через `ParserRuntimeStatusService.start/success/failure`.
-- Используй мягкие лимиты: batch `30`, concurrency `1`, delay между запросами.
+- Не товар или отфильтрованная категория: `SKIPPED`, без записи в `ParserError`;
+  прежнее предложение по этому адресу снимается с продажи.
+- 404/410: `SKIPPED`, предложение снимается.
+- Ошибка fetch/parse/save: `FAILED`, запись в `ParserError`; через
+  `PARSER_FAILED_RECHECK_DAYS` — ещё попытка.
 
 ## Минимальный Checklist Готовности Источника
 
@@ -296,9 +245,9 @@ export class SupplierParserService {
 - Queue stats видны в админке или через API.
 - `parseProductUrl()` сохраняет `Product` и `SourceProduct`.
 - SKU, бренд, категория, цена, наличие, описание, изображения и характеристики сохраняются.
-- Повторный парсинг обновляет supplier data, но не публикует вручную скрытые/архивные товары.
+- Повторный парсинг обновляет данные, но не трогает статус, поставленный админом.
 - Не-товарные URL получают `SKIPPED`.
 - Ошибки видны в `/admin/queue/errors`.
-- Cron пишет статус в `/health/parser`.
+- Источник виден в `/admin/parsing` и в `/health/parser`, включается там же.
 - Есть fixture test для selectors.
-- `npm run lint`, `npm run build`, `npm test -- --runInBand` проходят.
+- `npm run lint`, `npm run build` и весь `npm test` проходят.

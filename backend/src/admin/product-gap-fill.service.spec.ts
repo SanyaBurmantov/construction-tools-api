@@ -8,7 +8,10 @@ import { ProductGapFillService } from './product-gap-fill.service';
  */
 function build(product: Record<string, unknown> | null) {
   const prisma = {
-    product: { findUnique: jest.fn(() => Promise.resolve(product)) },
+    product: {
+      findUnique: jest.fn(() => Promise.resolve(product)),
+      update: jest.fn(() => Promise.resolve({})),
+    },
     productImage: { create: jest.fn(() => Promise.resolve({})) },
   };
   const identity = { saveSpecifications: jest.fn(() => Promise.resolve()) };
@@ -56,7 +59,7 @@ describe('ProductGapFillService.addImage', () => {
 
 describe('ProductGapFillService.addSpecs', () => {
   it('пишет только новые ключи, имеющиеся и повторы пропускает', async () => {
-    const { service, identity } = build({
+    const { service, prisma, identity } = build({
       categoryId: 'c1',
       productSpecs: [{ specification: { key: 'ves' } }],
     });
@@ -71,7 +74,9 @@ describe('ProductGapFillService.addSpecs', () => {
       [{ name: 'Присоединение', value: '1/2"' }],
       'p1',
       'c1',
+      { overwriteLocked: undefined },
     );
+    expect(prisma.product.update).not.toHaveBeenCalled();
     expect(result).toEqual({
       added: ['Присоединение'],
       skipped: ['Вес', 'присоединение'],
@@ -85,5 +90,27 @@ describe('ProductGapFillService.addSpecs', () => {
     });
     await service.addSpecs('p1', { specs: [{ name: 'Вес', value: '1' }] });
     expect(identity.saveSpecifications).not.toHaveBeenCalled();
+  });
+
+  it('replace: заменяет имеющееся и закрепляет от перепарсинга', async () => {
+    const { service, prisma, identity } = build({
+      categoryId: 'c1',
+      lockedFields: ['name'],
+      productSpecs: [{ specification: { key: 'ves' } }],
+    });
+    await service.addSpecs('p1', {
+      specs: [{ name: 'Вес', value: '2 кг' }],
+      replace: true,
+    });
+    expect(identity.saveSpecifications).toHaveBeenCalledWith(
+      [{ name: 'Вес', value: '2 кг' }],
+      'p1',
+      'c1',
+      { overwriteLocked: true },
+    );
+    expect(prisma.product.update).toHaveBeenCalledWith({
+      where: { id: 'p1' },
+      data: { lockedFields: ['name', 'spec:ves'] },
+    });
   });
 });

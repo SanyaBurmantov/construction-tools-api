@@ -25,6 +25,15 @@ Russian full-text search beside trigrams, synonyms, the search journal.
   a group when /admin/search shows people missing one. Only letters and
   digits reach `to_tsquery`, so a term is never a syntax error.
 
+- **An article typed with other separators is found** (17.12): for a
+  code-like term `normalizeCode()` drops spaces, `-`, `/` and `.`, and the
+  query compares it with the same expression over `sku` and `model` —
+  «HR 2470», «HR-2470» and «HR2470» are one code. Rank 92: under an exact
+  article (100) and model (95), above every prefix. The expression in
+  `products.service.ts` must stay identical to the one in the indexes
+  `Product_sku_normalized_idx` / `Product_model_normalized_idx` (migration
+  `20261217195000_product_normalized_codes`), or each search is a full scan.
+
 - **Search journal** (`search-log/`, `SearchEvent`, `/admin/search` «Поиск»).
   The browser reports each search it showed (`POST /search/events`,
   `useSearchLog()`: the catalogue's first page with its result count) and each

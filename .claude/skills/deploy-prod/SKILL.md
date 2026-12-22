@@ -5,11 +5,18 @@ description: Build and deploy the construction-tools-api production stack (db + 
 
 # Deploy to production
 
-Stack (`docker-compose.prod.yml`): `db` (Postgres 15) + `backend` (NestJS) +
-`frontend` (Nuxt Nitro) + `caddy` (reverse proxy, auto-TLS). Only Caddy is exposed
+Stack (`docker-compose.prod.yml`): `db` (Postgres 15) + `backend` (NestJS API) +
+`worker` (the same image, `dist/main.worker`: every cron, the parsers, the AI
+runner) + `frontend` (Nuxt Nitro) + `caddy` (reverse proxy, auto-TLS); `detector`
+only with its compose profile. Only Caddy is exposed
 (`:80`/`:443`); the rest live on the internal `app-network`.
 
-## One-time / each deploy
+A normal release is a merge into `prod` — see «How a release reaches the
+server». It needs the owner's «да» every time (memory `deploy-rules`). SSH to
+the box is closed from Claude's sandbox: check a release over HTTPS (`/prod-check`,
+`gost.sh`); the server commands here are for the owner.
+
+## First install (or a manual rebuild on the server)
 ```bash
 cp .env.prod.example .env.prod      # first time only
 # fill: DB_PASSWORD, ADMIN_TOKEN (required), DOMAIN, PUBLIC_ORIGIN
@@ -23,7 +30,9 @@ notifications (both required; unset = silently disabled). Confirm with
 Keep `*_CRON_ENABLED=false` on the first deploy; enable parsers after a preview dry-run.
 
 ## What happens on start
-- Backend Dockerfile CMD runs `npx prisma migrate deploy && node dist/main`.
+- Migrations run in auto-deploy as their own step, after a `predeploy` backup and
+  before any container is replaced. The backend image also applies pending ones
+  on boot (unless `MIGRATE_ON_BOOT=false`), which is what a first install uses.
   Migrations live in `backend/prisma/migrations` (baseline `00000000000000_init`).
 - Frontend serves prebuilt `.output` (built with `NUXT_PUBLIC_API_BASE=/api`).
 - Caddy obtains a cert for `DOMAIN` and proxies `/api/*`→backend, `/*`→frontend.
@@ -52,7 +61,6 @@ State files in `/opt/construction-tools/`: `deployed.sha`, `failed.sha`,
 Nuxt build is the memory bottleneck there.
 - Comfortable: **2 vCPU / 4 GB / 40 GB SSD** (parsers off).
 - Minimum: 2 vCPU / 2 GB **+ 4 GB swap** (build OOMs otherwise); build services one at a time.
-- With Playwright parsers active: 8 GB.
 - 10–20 GB disk works if you `docker system prune` after deploys (build cache is the eater).
 
 ## Verify (smoke test)
@@ -78,8 +86,10 @@ install -m 644 deploy/construction-tools-watchdog.{service,timer} /etc/systemd/s
 systemctl daemon-reload && systemctl enable --now construction-tools-watchdog.timer
 journalctl -u construction-tools-watchdog.service -n 50 --no-pager
 ```
-It can't alert if the host itself is down — keep an external uptime check
-(e.g. UptimeRobot on `/` and `/api/health/ready`) too.
+It can't alert if the host itself is down — that is `.github/workflows/uptime.yml`
+(every 5 min) and `synthetic.yml` (a robot buyer, hourly), both to the same
+Telegram topic. Auto-deploy refreshes the script copies in `/usr/local/sbin`
+itself; only the first install is by hand.
 Intermittent 502s: check `docker inspect -f '{{.RestartCount}} {{.State.OOMKilled}}' construction-tools-front`.
 
 ## Gotchas (seen in practice)

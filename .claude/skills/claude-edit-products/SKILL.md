@@ -42,7 +42,8 @@ step is read-only. Within a run the owner does not want a card-by-card review (2
 ## Two ways to reach prod
 
 - **SSH** (`scripts/cep.sh`: export / check / apply / mark / dequeue / cleanup, via `prod.sh`; an SSH
-  key or `PROD_SSH_PASS` from the user's settings env). The box bans our address often.
+  key or `PROD_SSH_PASS` from the user's settings env). Closed from Claude's sandbox since
+  December 2026 — for a run from the owner's machine only.
 - **HTTPS** (`scripts/https/`, admin API with `GOST_ADMIN_LOGIN` / `GOST_ADMIN_PASS` from the user's
   settings env; token cached in `$TMPDIR`) — what every run of 09–10.12.2026 used:
   - `export.js sections|core|gsc|list …` — the card shape of `export.sql` plus `categoryTrail`,

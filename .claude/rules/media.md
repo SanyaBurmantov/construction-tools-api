@@ -20,7 +20,8 @@ at the first one over budget and the next tick resumes there). th-tool.by's
 88k photos (2026-11-23) can only come through its paid proxy
 (`parser.proxyImages`); at 40 a tick that is 120 requests a minute — a bill,
 and a ban of the proxy would stop th-tool parsing as well. ~3.5 days at this
-pace. Before switching `proxyImages` on, check S3 room (see «Two sizes» below).
+pace. `proxyImages` has been on since 2026-11-23 and that backlog is done
+(2026-12-22: 322 k photos stored, 7.2 GB, 418 failed).
 Every photo used to be hot-linked from the supplier and re-fetched by IPX on
 each browser-cache miss, so a supplier blocking our server (th-tool.by,
 2026-11-01), deleting a delisted product's photo or being slow emptied or
@@ -69,7 +70,7 @@ is not a photo), placeholders are never copied (so the placeholder checks on
 days, a host that does not answer is skipped for 30 min, candidates are walked
 in `sourceUrl` order from an in-memory cursor over `ProductImage_sourceUrl_idx`
 (~30 ms a tick; the first version grouped all ~244k image rows every 20 s —
-3.3 s each), a pass with nothing to do rests 10 min, and `S3_MEDIA_MAX_GB` (30 of the 50 GB plan) stops it — it counts our
+3.3 s each), a pass with nothing to do rests 10 min, and `S3_MEDIA_MAX_GB` (30; the plan is 65 GB since 2026-11-26) stops it — it counts our
 bytes from `ImageMirror`, not the hoster's: on 2026-11-15 the storage said
 full (507 `XMinioStorageFull`) at ~22 GB of 50, so a 507 also pauses copying
 for 30 min with its own alert, instead of downloading photos to throw away. The worker
@@ -98,6 +99,10 @@ takes a pasted link.
   only when they have some. Specs the same way: `POST
   /admin/products/:id/specifications` adds only missing keys through
   `ProductIdentityService.saveSpecifications` (`admin/product-gap-fill.service.ts`).
+  With `replace: true` (owner, 2026-12-22: «данные ставь от производителя») it
+  also overwrites the supplier's wrong values and locks them as `spec:<key>`
+  in `Product.lockedFields` (`parser/spec-lock.ts`): the re-parse skips those
+  keys, and a merge carries the value along with the lock (`mergedSpecs`).
 
 - **A photo URL is part of the page Google indexed — don't rename them in
   bulk.** The 27.11 slimming changed every stored photo's URL at once and

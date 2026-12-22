@@ -5,6 +5,7 @@ import {
   NotFoundException,
 } from '@nestjs/common';
 import { Prisma, Product } from '@prisma/client';
+import { specLock } from '../parser/spec-lock';
 import { PrismaService } from '../prisma/prisma.service';
 import { buildMatchKeys } from './product-matching';
 import { repointLines, storedLines } from '../b2b/purchase-lists.service';
@@ -131,6 +132,43 @@ export function mergedState(
   };
 }
 
+type MergeSpec = { specificationId: string; specification: { key: string } };
+type SpecSide<T> = { lockedFields: string[]; productSpecs: T[] };
+
+/**
+ * Which spec rows change hands. The survivor's own value wins, except where
+ * only the duplicate's was corrected by hand (`specLock`): `mergedState`
+ * carries that lock over, so its value has to come with it.
+ */
+export function mergedSpecs<T extends MergeSpec>(
+  target: SpecSide<T>,
+  duplicate: SpecSide<T>,
+): { move: T[]; drop: T[] } {
+  const corrected = new Set(
+    duplicate.productSpecs
+      .map((spec) => spec.specification.key)
+      .filter(
+        (key) =>
+          duplicate.lockedFields.includes(specLock(key)) &&
+          !target.lockedFields.includes(specLock(key)),
+      ),
+  );
+  const drop = target.productSpecs.filter((spec) =>
+    corrected.has(spec.specification.key),
+  );
+  const kept = new Set(
+    target.productSpecs
+      .filter((spec) => !drop.includes(spec))
+      .map((spec) => spec.specificationId),
+  );
+  // `@@unique([productId, specificationId])` means moving a spec the target
+  // already has would throw, so overlaps stay behind instead.
+  const move = duplicate.productSpecs.filter(
+    (spec) => !kept.has(spec.specificationId),
+  );
+  return { move, drop };
+}
+
 @Injectable()
 export class ProductMergeService {
   private readonly logger = new Logger(ProductMergeService.name);
@@ -159,11 +197,21 @@ export class ProductMergeService {
       const [target, duplicate] = await Promise.all([
         tx.product.findUnique({
           where: { id: targetId },
-          include: { images: true, productSpecs: true },
+          include: {
+            images: true,
+            productSpecs: {
+              include: { specification: { select: { key: true } } },
+            },
+          },
         }),
         tx.product.findUnique({
           where: { id: duplicateId },
-          include: { images: true, productSpecs: true },
+          include: {
+            images: true,
+            productSpecs: {
+              include: { specification: { select: { key: true } } },
+            },
+          },
         }),
       ]);
 
@@ -171,9 +219,6 @@ export class ProductMergeService {
       if (!duplicate) throw new NotFoundException('Дубль не найден');
 
       const targetImageUrls = new Set(target.images.map((image) => image.url));
-      const targetSpecIds = new Set(
-        target.productSpecs.map((spec) => spec.specificationId),
-      );
 
       // Images the target doesn't already have, appended after its own.
       const imagesToMove = duplicate.images.filter(
@@ -181,11 +226,7 @@ export class ProductMergeService {
       );
       let nextOrder = target.images.length;
 
-      // Specs the target lacks. `@@unique([productId, specificationId])` means
-      // moving a duplicate spec would throw, so overlaps are dropped instead.
-      const specsToMove = duplicate.productSpecs.filter(
-        (spec) => !targetSpecIds.has(spec.specificationId),
-      );
+      const specs = mergedSpecs(target, duplicate);
 
       // Offers: the whole point of the merge.
       await tx.sourceProduct.updateMany({
@@ -263,7 +304,10 @@ export class ProductMergeService {
       }
       await tx.productImage.deleteMany({ where: { productId: duplicateId } });
 
-      for (const spec of specsToMove) {
+      await tx.productSpecification.deleteMany({
+        where: { id: { in: specs.drop.map((spec) => spec.id) } },
+      });
+      for (const spec of specs.move) {
         await tx.productSpecification.update({
           where: { id: spec.id },
           data: { productId: targetId },

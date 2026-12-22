@@ -3,6 +3,7 @@ import { Prisma } from '@prisma/client';
 import { randomUUID } from 'node:crypto';
 import { PrismaService } from '../prisma/prisma.service';
 import { isUniqueViolation } from '../common/utils/upsert-tolerantly';
+import { specLock } from './spec-lock';
 import { generateSlug } from '../common/utils/generate-slug';
 import { shouldBeFilterable } from './spec-filterable';
 import { canonicalSpec, normalizeSpecValue } from './spec-canonical';
@@ -577,6 +578,7 @@ export class ProductIdentityService {
     specs: Array<{ name: string; value: string }>,
     productId: string,
     supplierCategoryId: string,
+    { overwriteLocked = false } = {},
   ) {
     // Under the category the product is *in*, not the one this supplier's
     // breadcrumbs point at: an admin's move (a locked `categoryId`) or another
@@ -584,12 +586,13 @@ export class ProductIdentityService {
     // the other category drop out of the filters of this one.
     const product = await this.prisma.product.findUnique({
       where: { id: productId },
-      select: { categoryId: true },
+      select: { categoryId: true, lockedFields: true },
     });
     const categoryId = product?.categoryId ?? supplierCategoryId;
+    const locked = new Set(overwriteLocked ? [] : product?.lockedFields);
     for (const spec of specs) {
       const key = generateSlug(spec.name);
-      if (!key) continue;
+      if (!key || locked.has(specLock(key))) continue;
 
       const specification = await this.upsertSpecification(
         categoryId,

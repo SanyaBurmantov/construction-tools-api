@@ -1,0 +1,56 @@
+[
+ {
+  "id": "0ce82daf-91c1-43e4-bab9-79bdc9c3060e",
+  "slug": "koronka-bosch-sds-plus-82-75-60-polaya-v-sbore-2-608-550-065",
+  "url": "https://www.bosch-professional.com/gb/en/pro-sds-plus-5-core-cutter-set-3066014-ocs-ac/?sku=2608550065",
+  "before": {
+   "Комплектация": "Коронка, упаковка"
+  },
+  "specs": {
+   "Комплектация": "Коронка 82 мм, центрирующее сверло, переходник SDS-plus/M16"
+  }
+ },
+ {
+  "id": "5454c6cb-0769-491d-8c80-7411fd04505b",
+  "slug": "elektromagnitnyi-zamok-dahua-dhi-asf802",
+  "url": "https://www.dahuasecurity.com/products/All-Products/Access-Control--Time-Attendance/Accessories/Electric-Bolt-Locks/ASF802",
+  "before": {
+   "Тип": "Замок электромеханический",
+   "Запирающий механизм": "Электромагнитный",
+   "Комплектация": "Электрический замок, упаковка",
+   "Назначение": "Общего применения; для входных дверей"
+  },
+  "specs": {
+   "Тип": "Электроригель",
+   "Запирающий механизм": "Электрический ригель",
+   "Комплектация": "Электроригель, упаковка",
+   "Назначение": "Для деревянных, металлических и противопожарных дверей"
+  }
+ },
+ {
+  "id": "1780badb-7248-41ec-930e-64a6ea124b2f",
+  "slug": "bolt-fischer-fhs-clix-50sht-538657",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/t-head-bolt-fhs-clix/538657-fhs-clix-8-x-100",
+  "before": {
+   "Форма головки": "Цилиндрическая",
+   "Область применения": "Универсальная"
+  },
+  "specs": {
+   "Форма головки": "Т-образная",
+   "Область применения": "Крепление трубных хомутов к монтажной шине FLS"
+  }
+ },
+ {
+  "id": "fd4485ce-77e8-4228-b2ec-5baf3a750cfc",
+  "slug": "bolt-fischer-sks-100sht-79713",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/hexagonal-screw-sks/79713-sks-m8-x-30",
+  "before": {
+   "Форма головки": "Круглая/полукруглая",
+   "Материал": "Сталь"
+  },
+  "specs": {
+   "Форма головки": "Шестигранная",
+   "Материал": "Оцинкованная сталь"
+  }
+ }
+]
