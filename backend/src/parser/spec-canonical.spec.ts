@@ -241,6 +241,14 @@ describe('normalizeSpecValue', () => {
     expect(normalizeSpecValue('0', 'мм').facet).toBeNull();
   });
 
+  it('treats an impossible term as no data', () => {
+    // «Гарантия: 2000 лет» у King Tony и МАСТАК с dukon.by.
+    expect(normalizeSpecValue('2000 лет').facet).toBeNull();
+    expect(normalizeSpecValue('200 лет', 'лет').facet).toBeNull();
+    expect(normalizeSpecValue('100 лет').facet).toBe('100 лет');
+    expect(normalizeSpecValue('10 лет').facet).toBe('10 лет');
+  });
+
   it('keeps a legitimate zero where zero means something', () => {
     expect(normalizeSpecValue('0', undefined).facet).toBe('0');
     expect(normalizeSpecValue('0', 'шт').facet).toBeNull();

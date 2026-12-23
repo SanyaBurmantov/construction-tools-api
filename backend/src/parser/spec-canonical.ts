@@ -463,6 +463,12 @@ const EMPTY_VALUES = new Set([
   '!!пусто!!',
 ]);
 
+/**
+ * «Гарантия: 2000 лет» — заглушка dukon.by у King Tony, МАСТАК и AFFIX, а не
+ * срок. От 200 лет: «срок службы 100 лет» у труб бывает на самом деле.
+ */
+const IMPOSSIBLE_YEARS = /^(?:[2-9]\d{2}|\d{4,})лет$/;
+
 /** Spellings of yes/no that suppliers mix freely, including case-only pairs. */
 const BOOLEAN_VALUES: Record<string, string> = {
   да: 'Да',
@@ -552,8 +558,9 @@ export type NormalizedValue = {
  *    thing in 98 specifications);
  *  - drops the unit when it merely repeats the specification's own unit, so
  *    `0.5 кг` and `0.5` are one option;
- *  - recognises "no data" and impossible zeros — `Вес = "0 кг"` was the single
- *    most common value of the weight filter, on 6188 products.
+ *  - recognises "no data", impossible terms and impossible zeros —
+ *    `Вес = "0 кг"` was the single most common value of the weight filter, on
+ *    6188 products.
  */
 export function normalizeSpecValue(
   rawValue: string,
@@ -562,7 +569,9 @@ export function normalizeSpecValue(
   const display = cleanValue(rawValue);
   const probe = display.toLocaleLowerCase('ru').replace(/\s+/g, '');
 
-  if (EMPTY_VALUES.has(probe)) return { display, facet: null };
+  if (EMPTY_VALUES.has(probe) || IMPOSSIBLE_YEARS.test(probe)) {
+    return { display, facet: null };
+  }
 
   const boolean = BOOLEAN_VALUES[probe];
   if (boolean) return { display: boolean, facet: boolean };

@@ -527,6 +527,12 @@ tail — «Торцевые головки купить в Минске, JTC …
 «купить/заказать/приобрести» only together with «в Минске / в Беларуси» or
 «недорого», so a real word is not lost.
 
+**An impossible term is no data** (`IMPOSSIBLE_YEARS`, `spec-canonical.ts`,
+2026-12-23): dukon.by fills «Гарантия: 2000 лет» for King Tony, МАСТАК and
+AFFIX (61 cards in our exports alone). `normalizeSpecValue` drops «N лет» from
+200 up — «100 лет» stays, pipes really promise it; the nightly normalizer
+(03:45) removes the rows already stored.
+
 **A text repeated back to back is one text** (`collapseRepeatedText`, v2,
 2026-11-12). dukon.by renders the description once per trade offer (1 л /
 5 л / 20 кг, all but the shown one `display:none`) and the parser read the
