@@ -382,6 +382,20 @@ describe('SpecNormalizerService', () => {
     expect(preview.valuesNormalized).toBe(real.valuesNormalized);
   });
 
+  it('drops a placeholder of its characteristic, not of the others', async () => {
+    const prisma = new FakePrisma(
+      [
+        spec('s1', 'cat-1', 'Размеры ключей, мм'),
+        spec('s2', 'cat-1', 'Длина, мм'),
+      ],
+      [value('v1', 'p1', 's1', '110 мм'), value('v2', 'p1', 's2', '110 мм')],
+    );
+
+    await service(prisma).normalize();
+
+    expect(prisma.values.map((row) => row.id)).toEqual(['v2']);
+  });
+
   it('drops "0 кг" and folds the spellings of one characteristic', async () => {
     const prisma = catalogue();
     const report = await service(prisma).normalize();

@@ -249,6 +249,15 @@ describe('normalizeSpecValue', () => {
     expect(normalizeSpecValue('10 лет').facet).toBe('10 лет');
   });
 
+  it('drops the placeholder of one characteristic only', () => {
+    // dukon.by: «Размеры ключей, мм: 110» у прессов, фонарей, домкратов.
+    const { key, unit } = canonicalSpec('Размеры ключей, мм')!;
+    expect(normalizeSpecValue('110 мм', unit, key).facet).toBeNull();
+    expect(normalizeSpecValue('110', unit, key).facet).toBeNull();
+    expect(normalizeSpecValue('19', unit, key).facet).toBe('19');
+    expect(normalizeSpecValue('110 мм', 'мм', 'dlina').facet).toBe('110');
+  });
+
   it('keeps a legitimate zero where zero means something', () => {
     expect(normalizeSpecValue('0', undefined).facet).toBe('0');
     expect(normalizeSpecValue('0', 'шт').facet).toBeNull();

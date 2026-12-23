@@ -531,7 +531,9 @@ tail — «Торцевые головки купить в Минске, JTC …
 2026-12-23): dukon.by fills «Гарантия: 2000 лет» for King Tony, МАСТАК and
 AFFIX (61 cards in our exports alone). `normalizeSpecValue` drops «N лет» from
 200 up — «100 лет» stays, pipes really promise it; the nightly normalizer
-(03:45) removes the rows already stored.
+(03:45) removes the rows already stored. The same for a placeholder of one
+characteristic (`PLACEHOLDER_VALUES`, by canonical key): dukon's «Размеры
+ключей, мм: 110» on presses, lamps and jacks — 486 of 515 cards that had it.
 
 **A text repeated back to back is one text** (`collapseRepeatedText`, v2,
 2026-11-12). dukon.by renders the description once per trade offer (1 л /

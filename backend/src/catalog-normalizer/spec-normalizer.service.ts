@@ -318,8 +318,12 @@ export class SpecNormalizerService {
       const drop: string[] = [];
 
       for (const row of page) {
-        const unit = identity.get(row.specificationId)?.unit ?? undefined;
-        const { display, facet } = normalizeSpecValue(row.value, unit);
+        const spec = identity.get(row.specificationId);
+        const { display, facet } = normalizeSpecValue(
+          row.value,
+          spec?.unit ?? undefined,
+          spec?.key,
+        );
 
         if (facet === null) {
           drop.push(row.id);
