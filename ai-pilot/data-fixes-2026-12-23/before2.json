@@ -1,0 +1,132 @@
+[
+ {
+  "id": "037cdd69-bcb8-4228-a78b-f998f83ac272",
+  "slug": "ankernyi-bolt-fischer-fbn-ii-8-10-hdg-50sht-40664",
+  "name": "Анкерный болт Fischer FBN II 8/10 HDG 50шт (40664)",
+  "categoryId": "af1f5cd0-1df4-4887-ae6f-273b6fd86f35",
+  "specs": {
+   "Покрытие": "Оцинкованное"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "91615651-36e0-4d3e-be12-aad3eb9bd42c",
+  "slug": "bolt-fischer-sks-100sht-79714",
+  "name": "Болт Fischer SKS 100шт (79714)",
+  "categoryId": "a3dd7532-c6a4-4a76-aa17-9161c076b2a8",
+  "specs": {
+   "Форма головки": "Круглая/полукруглая"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "21005a63-a14e-4a01-8a6e-6d286027199f",
+  "slug": "vetrovik-148-renault-espeace-5dv-2003g-4pr",
+  "name": "Ветровик (148) RENAULT ESPEACE 5дв. 2003г. -> (4пр)",
+  "categoryId": "6d20c2b7-09f0-4515-b6d0-78b6bc4e981b",
+  "specs": {},
+  "descriptionShort": null,
+  "descriptionFull": "",
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "5073577a-c7ae-4a71-9ea2-963c9af4bf52",
+  "slug": "dyubel-fasadnyi-fischer-sxrl-10x230-t-e-50sht-522706",
+  "name": "Дюбель фасадный Fischer SXRL 10x230 T E 50шт (522706)",
+  "categoryId": "af1f5cd0-1df4-4887-ae6f-273b6fd86f35",
+  "specs": {
+   "Конструкция анкера": "С внутренней резьбой"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "0715468d-3365-4715-bcc9-f15f3fdcd7cd",
+  "slug": "bur-milwaukee-sds-mx4-32x450-4932399336",
+  "name": "Бур Milwaukee SDS+ MX4 32x450 (4932399336)",
+  "categoryId": "07703977-8357-4659-94b5-e3cdb8af21fa",
+  "specs": {
+   "Назначение": "Для дрели"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "55e243fb-d1fc-463c-b463-7ea50f0d8891",
+  "slug": "samovrezayushchayasya-nasadka-milwaukee-switchblade-38mm-4932479498",
+  "name": "Самоврезающаяся насадка Milwaukee Switchblade 38мм (4932479498)",
+  "categoryId": "e464d953-33fd-40d0-98a7-153e69b4c92f",
+  "specs": {
+   "Длина, мм": "38",
+   "Диаметр, мм": null
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "5cb614be-e3b5-4401-8494-d9df70b117e2",
+  "slug": "nabor-klyuchei-maxpiler-mxt-8-set",
+  "name": "Набор ключей Maxpiler MXT-8-SET",
+  "categoryId": "5b37055e-a430-4eac-bc35-52018c427d57",
+  "specs": {
+   "Длина, мм": "19"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "69cdf73c-d7d2-479c-9090-ebe1f49b76bb",
+  "slug": "truborez-milwaukee-m12-pcss-202c-4933479242",
+  "name": "Труборез Milwaukee M12 PCSS-202C (4933479242)",
+  "categoryId": "7defefc0-9703-4fb8-8870-c7846961abfe",
+  "specs": {
+   "Комплектация": "Труборез, кейс/чемодан"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "762e5259-fc5f-4f68-95de-2812b38af007",
+  "slug": "elektrorubanok-milwaukee-m12blp-0x-4933492850",
+  "name": "Электрорубанок Milwaukee M12BLP-0X (4933492850)",
+  "categoryId": "6033172a-bb55-487c-8d3e-9b012b6b8ab7",
+  "specs": {
+   "Рабочая ширина, мм": "56",
+   "Частота вращения вала, об/м": "14500"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "c5337f4f-92ef-4d3c-a333-eb6307434554",
+  "slug": "plenka-zashchitnaya-s-bumazhnoi-kleikoi-lentoi-150smh15m-startul-profi-st9025-150",
+  "name": "Пленка защитная с бумажной клейкой лентой 150смх15м STARTUL PROFI (ST9025-150)",
+  "categoryId": "461a3aa9-190a-406a-8598-5a77cfcd4573",
+  "specs": {
+   "Толщина клейкой ленты, мкм": "1555"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ }
+]

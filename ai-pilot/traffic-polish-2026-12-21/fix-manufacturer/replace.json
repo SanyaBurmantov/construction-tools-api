@@ -52,5 +52,98 @@
    "Форма головки": "Шестигранная",
    "Материал": "Оцинкованная сталь"
   }
+ },
+ {
+  "id": "c0afd3e3-c524-4c34-b4f7-f65a0d9d15ff",
+  "slug": "bolt-fischer-fhs-clix-100sht-538653",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/t-head-bolt-fhs-clix/538653-fhs-clix-8-x-30",
+  "before": {
+   "Форма головки": "Цилиндрическая",
+   "Область применения": "Универсальная"
+  },
+  "specs": {
+   "Форма головки": "Т-образная",
+   "Область применения": "Крепление трубных хомутов к монтажной шине FLS"
+  }
+ },
+ {
+  "id": "1e9cb29d-1e87-4e25-ba48-39c74b3c361a",
+  "slug": "bolt-fischer-fhs-clix-100sht-538655",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/t-head-bolt-fhs-clix/538655-fhs-clix-8-x-60",
+  "before": {
+   "Форма головки": "Цилиндрическая",
+   "Область применения": "Универсальная"
+  },
+  "specs": {
+   "Форма головки": "Т-образная",
+   "Область применения": "Крепление трубных хомутов к монтажной шине FLS"
+  }
+ },
+ {
+  "id": "5a21a5d9-b008-4384-a9e3-94ac8f0fbb1b",
+  "slug": "bolt-fischer-fhs-clix-100sht-538658",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/t-head-bolt-fhs-clix/538658-fhs-clix-10-x-30",
+  "before": {
+   "Форма головки": "Цилиндрическая",
+   "Область применения": "Универсальная"
+  },
+  "specs": {
+   "Форма головки": "Т-образная",
+   "Область применения": "Крепление трубных хомутов к монтажной шине FLS"
+  }
+ },
+ {
+  "id": "244a056b-356d-4b28-8cad-e341f634a9a3",
+  "slug": "bolt-fischer-fhs-clix-50sht-538660",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/t-head-bolt-fhs-clix/538660-fhs-clix-10-x-60",
+  "before": {
+   "Форма головки": "Цилиндрическая",
+   "Область применения": "Универсальная"
+  },
+  "specs": {
+   "Форма головки": "Т-образная",
+   "Область применения": "Крепление трубных хомутов к монтажной шине FLS"
+  }
+ },
+ {
+  "id": "16d028c6-b14c-49b7-b070-793ea6ce588d",
+  "slug": "bolt-fischer-fhs-clix-50sht-538661",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/t-head-bolt-fhs-clix/538661-fhs-clix-10-x-100",
+  "before": {
+   "Форма головки": "Цилиндрическая",
+   "Область применения": "Универсальная"
+  },
+  "specs": {
+   "Форма головки": "Т-образная",
+   "Область применения": "Крепление трубных хомутов к монтажной шине FLS"
+  }
+ },
+ {
+  "id": "2acbbe68-7266-44cc-96ed-fe037e775fbc",
+  "slug": "nabor-klyuchei-workpro-wp222030",
+  "url": "https://www.workprotool.com/hand-tools/fastening-tools/hex-key/folding-torx-key.html",
+  "before": {
+   "Вид ключа": "Шестигранный",
+   "Профиль": "Шестигранный",
+   "Комплектация": "Набор ключей"
+  },
+  "specs": {
+   "Вид ключа": "Torx",
+   "Профиль": "Torx",
+   "Комплектация": "8 ключей Torx в складной рукоятке"
+  }
+ },
+ {
+  "id": "ca008b63-1289-4b91-badd-32794d31312e",
+  "slug": "freza-bosch-expert-d50-8-l2-5-g-8-0mm-2-608-629-388",
+  "url": "https://www.bosch-professional.com/ae/en/expert-for-wood-slotting-cutters-with-three-flutes-2867791-ocs-ac/",
+  "before": {
+   "Применение": "Для дерева; для кирпича/камня",
+   "Длина, мм": "8"
+  },
+  "specs": {
+   "Применение": "Для дерева",
+   "Длина, мм": "2.5"
+  }
  }
 ]

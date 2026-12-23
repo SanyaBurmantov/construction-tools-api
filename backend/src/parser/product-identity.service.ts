@@ -605,6 +605,7 @@ export class ProductIdentityService {
       const { display, facet } = normalizeSpecValue(
         spec.value,
         specification.canonicalUnit ?? undefined,
+        specification.canonicalKey ?? undefined,
       );
 
       const identity = {

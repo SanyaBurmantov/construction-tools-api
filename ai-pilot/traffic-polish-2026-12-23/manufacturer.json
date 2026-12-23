@@ -1,0 +1,812 @@
+[
+ {
+  "id": "0e7d3bcd-52a8-44ec-95bf-7d860341d47e",
+  "url": "https://fischer-international.com/en/products/installation-systems/channel-system/channel-system-universal-fus/construction-elements/bracket-pfaf/533736-pfaf-3",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Материал": "сталь DD11 (1.0332) по DIN EN 10111",
+   "Покрытие": "электролитическое цинкование",
+   "Рекомендуемая нагрузка на сдвиг": "3,5 кН",
+   "Применение": "сухие помещения, каналы FUS",
+   "Количество в упаковке, шт": "25"
+  }
+ },
+ {
+  "id": "53b1c1b3-7a70-4bbf-8190-7d2f454137a9",
+  "url": "https://fischer-international.com/en/products/installation-systems/sliding-elements/pendulum-hanger-pdh-pdh-k/68269-pdh-k-m10",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Резьба": "M10",
+   "Длина, мм": "54",
+   "Максимальный угол качания": "12°",
+   "Рекомендуемая статическая нагрузка на растяжение": "3 кН",
+   "Материал": "сталь DD11 (1.0332) по DIN EN 10111",
+   "Покрытие": "электролитическое цинкование, не менее 5 мкм",
+   "Количество в упаковке, шт": "50"
+  },
+  "note": "страница даёт и 3 кН в таблице, и до 3,5 кН в описании: взято 3 кН"
+ },
+ {
+  "id": "95b69d74-42bc-4426-8f2b-5321d78ea671",
+  "url": "https://www.fischer-international.com/en/products/frame-fixings/frame-fixing-sxrl/frame-fixing-sxrl-with-countersunk-head-screw/546477-sxrl-10-x-60-t",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр сверла, мм": "10",
+   "Длина дюбеля, мм": "60",
+   "Привод": "TX40",
+   "Минимальная глубина отверстия для сквозного монтажа, мм": "70",
+   "Количество в упаковке, шт": "50"
+  }
+ },
+ {
+  "id": "1c38d4a1-d2c3-43da-b503-a6ef869224b0",
+  "url": "https://uk.milwaukeetool.eu/en-gb/1shockwave-impact-duty-sets/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Привод": "1\"",
+   "Исполнение": "стандартные (STD)",
+   "Количество, шт": "5"
+  },
+  "note": "Страница серии: «1″ Socket Set STD - 5 pc»; размеры и состав на странице не раскрыты"
+ },
+ {
+  "id": "c759ebf3-2897-42a8-b07f-51f8f018712e",
+  "url": "https://www.milwaukeetool.eu/en-eu/18-meter-controller-extension-cord/controller-extension-cord/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Назначение": "Удлинитель кабеля контроллера гидравлического насоса M18 FORCE LOGIC",
+   "Длина, см": "180",
+   "Степень защиты": "IP67",
+   "Разъёмы": "папа-мама, наращивание до 7,3 м общей длины"
+  },
+  "note": "Артикул 49122775"
+ },
+ {
+  "id": "c9dfc829-eed3-4d4f-b2c8-62c3602d82bc",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/double-connector-plate-dpp-dpf/24648-dpf-60-105",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Резьба": "M8",
+   "Материал": "сталь DC01 (1.0330) по DIN EN 10130",
+   "Покрытие": "электролитический цинк, для сухих помещений",
+   "Рекомендуемая статическая нагрузка, кН": "0,5",
+   "Количество в упаковке, шт": "50"
+  },
+  "note": "Карточка поставщика говорит о влагостойкости и цинке 5 мкм; у производителя только «для сухих помещений», толщина покрытия не указана"
+ },
+ {
+  "id": "e516908e-fc51-4557-a8e1-f91171af13c7",
+  "url": "https://fischer-international.com/en/products/installation-systems/channel-system/channel-system-universal-fus/cantilever/bracing-elements-psae/535270-psae-500",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Материал": "сталь P235TR2 (1.0255) по EN 10216-1",
+   "Покрытие": "электролитический цинк, для сухих помещений",
+   "Длина, мм": "500",
+   "Количество в упаковке, шт": "10",
+   "Совместимость": "каналы FUS, консольные рычаги FCA; соединители PFCN, гайка FCN Clix P plus"
+  },
+  "note": "Ширину и высоту страница не даёт"
+ },
+ {
+  "id": "aa8f7d71-b723-4382-bf8b-c3b90e8abb00",
+  "url": "https://fischer-international.com/en/products/installation-systems/channel-system/channel-system-universal-fus/construction-elements/angle-bracket-wk/63559-wk-100-100",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Материал": "сталь DD11 (1.0332) по DIN EN 10111",
+   "Покрытие": "электролитический цинк, для сухих помещений",
+   "Рекомендуемая статическая нагрузка, кН": "4 (случай нагрузки 2)",
+   "Совместимость": "все профили FUS; винт и гайка FCN Clix P",
+   "Количество в упаковке, шт": "5"
+  },
+  "note": "Размеры страница не даёт"
+ },
+ {
+  "id": "8d5c661f-f184-4bb6-ac3e-7a150aa9944c",
+  "url": "https://www.thorvik.ru/catalog/item/008001004001/121518287/tdb010ntb-sverlo-spiralnoe-po-metallu-hss-tin-v-blistere-d10-mm-2-sht-thorvik",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "1.0",
+   "Общая длина, мм": "34",
+   "Длина рабочей части, мм": "12",
+   "Стандарт": "DIN 338, тип N",
+   "Материал": "HSS, покрытие TiN"
+  },
+  "note": "В названии каталога блистер 2 шт — в тексте количество не указано."
+ },
+ {
+  "id": "6989fc3a-70b6-4d70-9a22-6bae0e1f644b",
+  "url": "https://www.milwaukeetool.eu/en-eu/m18-fuel-super-sawzall/m18-fsx/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Ход, мм": "32",
+   "Скорости, ходов/мин": "1500–3000, 5 ступеней"
+  },
+  "note": "артикул 4933464724 на странице не назван; страница модели M18 FSX"
+ },
+ {
+  "id": "484a7384-14ad-43e6-abb2-e6477ee71630",
+  "url": "https://russkiy-master.com/catalog/oborudovanie-instrument/ruchnoj-instrument/shlifovalnye-bloki/rm-384127/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр подошвы, мм": "150",
+   "Крепление шлифлиста": "липучка"
+  }
+ },
+ {
+  "id": "973be539-a302-43b9-8d97-01df51c2fb90",
+  "url": "https://www.fischer-international.com/en/products/screws/chipboard-screw-powerfast-ii/chipboard-screws-with-countersunk-head-tx-drive/powerfast-fpf-ii-ctf-bc/670006-fpf-ii-ctf-3-0-x-20-bc-200",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "3",
+   "Длина, мм": "20",
+   "Шлиц": "TX10"
+  },
+  "note": "у Fischer покрытие 670006 — синее пассивирование цинка, в названии карточки «белый цинк»: цвет и покрытие в тексте не названы"
+ },
+ {
+  "id": "69d1c52b-ed2e-41b4-8d02-e58929020828",
+  "url": "https://www.fischer-international.com/en/products/screws/chipboard-screw-powerfast-ii/chipboard-screw-with-countersunk-head-tx-star-recess-drive/powerfast-fpf-ii-ctp-bc/670368-fpf-ii-ctp-5-0-x-120-bc-100",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "5",
+   "Длина, мм": "120",
+   "Длина резьбы, мм": "70",
+   "Шлиц": "TX20",
+   "Покрытие": "синий пассивированный цинк, воск",
+   "Количество в упаковке, шт": "100"
+  },
+  "note": "Цвет в карточке «серый» спорит с синим пассивированным цинком у Fischer: цвет в тексте не указан."
+ },
+ {
+  "id": "2fb56c73-8c57-4eae-8bb6-a0cad5d647af",
+  "url": "https://www.thorvik.ru/catalog/item/001004001/9164951/whh100-molotok-slesarniyy-s-derevyannoy-rukoyatkoy-100-gr-thorvik",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Масса бойка, г": "100",
+   "Общая длина, мм": "260",
+   "Твёрдость бойка, HRc": "55–58",
+   "Твёрдость носка, HRc": "44–46",
+   "Стандарт": "DIN 1041"
+  }
+ },
+ {
+  "id": "fe399aac-2fdc-41fa-8f27-1d77f35ee41a",
+  "url": "https://www.bosch-professional.com/ma/en/pro-wood-brad-point-drill-bit-3089819-ocs-ac/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип": "Центровое сверло по дереву",
+   "Диаметр, мм": "14",
+   "Рабочая длина, мм": "340",
+   "Длина, мм": "400",
+   "Диаметр хвостовика, мм": "10",
+   "Применение": "Для мягкой и твердой древесины"
+  }
+ },
+ {
+  "id": "455491fb-c386-494e-8a6d-ab06332db084",
+  "url": "https://www.fischer.de/de-de/produkte/schrauben/spanplattenschrauben-powerfast-ii/spanplattenschrauben-mit-senkkopf-innenstern-tx/powerfast-fpf-ii-ctp-bc/powerfast-fpf-ii-ctp-bc-spanplattenschraube/670483-fpf-ii-ctp-6-0-x-70-bc-100",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "6",
+   "Длина, мм": "70",
+   "Длина резьбы, мм": "42",
+   "Диаметр головки, мм": "11,8",
+   "Тип шлица": "TX30 (Torx)",
+   "Покрытие": "гальванический цинк, синяя пассивация",
+   "Материал": "закалённая сталь",
+   "Количество в упаковке, шт": "100"
+  },
+  "note": "PowerFast FPF II CTP 6,0x70 BC; ETA-19/0175"
+ },
+ {
+  "id": "3a7e4a9a-c394-4e1b-9802-e0ef3e9356da",
+  "url": "https://www.bosch-professional.com/cz/cs/nylonovy-hrncovy-kartac-pro-multi-material-clean-pro-rotacni-a-priklepove-vrtacky-sroubovaky-valcova-stopka-3090815-ocs-ac/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр щётки, мм": "50",
+   "Зернистость": "80",
+   "Крепление": "Прямой цилиндрический хвостовик, трёхкулачковый патрон дрели",
+   "Максимальная частота вращения, об/мин": "4500",
+   "Материалы обработки": "Сталь, цветные металлы, окрашенная древесина, пластик",
+   "Количество в упаковке, шт": "1"
+  },
+  "note": "Проверена строка 2608622052. На странице расходятся обозначения абразива: корунд в тексте и SiC в таблице; состав абразивного зерна в текст не включён. Диаметр хвостовика не подтверждён."
+ },
+ {
+  "id": "19487fa4-a692-4fa7-a9c9-817f37419a62",
+  "url": "https://extranet.mykingtony.com/Shared/Notices/NC4255Q.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость": "NC-4255Q"
+  },
+  "note": "Строка NC-4255P33 Cylinder (FCD); 1 шт. Материал по сокращению не расшифровывался."
+ },
+ {
+  "id": "035d8470-d193-46b7-8ac4-0de4a5c4d09b",
+  "url": "https://extranet.mykingtony.com/Shared/Notices/NC4610.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость": "NC-4610"
+  },
+  "note": "Страница PDF 39: NC-4610P14 Gasket. На этой же схеме отдельная прокладка NC-4610P17."
+ },
+ {
+  "id": "8abf0cf3-1c7c-4fbd-b8be-9645007f9dcc",
+  "url": "https://extranet.mykingtony.com/Shared/Notices/NC4610.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость": "NC-4610"
+  },
+  "note": "Страница PDF 39: NC-4610T11 Standard Anvil Ass’y (11, 29, 40), 1 set. Название «ось стандартная» упрощено, текст раскрывает сборку."
+ },
+ {
+  "id": "1017c487-1596-4610-8706-3f80efd8eb5f",
+  "url": "https://www.fischer-international.com/en/products/chemical-fixings/anchor-sleeves/injection-anchor-sleeve-fis-h-k/41900-fis-h-12-x-50-k",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр сверления, мм": "12",
+   "Минимальная глубина отверстия, мм": "55",
+   "Совместимость": "FIS A M6–M8",
+   "Конструкция": "Центрирующие элементы, зацепы"
+  },
+  "note": "Применение в обычном бетоне не подтверждено этой страницей: исключено из текста. Цвет не использован. Комплектность подтверждена только для 50 гильз."
+ },
+ {
+  "id": "e93abb31-6d47-4179-8cbb-0e3b42532835",
+  "url": "https://www.thorvik.ru/catalog/item/004/822227831/twbdm1270350rk-remontniyy-komplekt-dlya-klyucha-dinamometricheskogo-twbdm1270350-thorvik",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость": "Динамометрический ключ TWBDM1270350"
+  },
+  "note": "Подтверждена модель ключа. Поэлементный состав не раскрыт."
+ },
+ {
+  "id": "066f66d8-d9e0-4576-8358-8f8396db67bb",
+  "url": "https://www.thorvik.ru/catalog/list/001007/otvertki-i-naboriy-iz-nih",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Рабочий профиль": "PH1",
+   "Длина стержня, мм": "80"
+  },
+  "note": "В открытом каталоге есть отдельная позиция SDPI180; использованы только её обозначения."
+ },
+ {
+  "id": "c2e9b8ef-a0f3-4915-a666-98ce8f944f91",
+  "url": "https://www.milwaukeetool.eu/en-eu/hss-g-combi-drill-tap/?variant=1050948",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип оснастки": "Комбинированное сверло-метчик HSS-G: сверление, нарезание резьбы, снятие заусенцев",
+   "Резьба": "M8, метрическая ISO DIN 13",
+   "Хвостовик": "1/4 HEX E6.3",
+   "Материалы": "Пластик, листовая сталь, нелегированные материалы до 800 Н/мм²"
+  },
+  "note": "Артикул 4932498265 и длина 57 мм прочитаны в Product JSON-LD скачанной официальной страницы. Область применения и масло — общие свойства этой серии на странице."
+ },
+ {
+  "id": "cc76c869-0ed9-4742-ba15-47b65cab7843",
+  "url": "https://www.thorvik.ru/catalog/list/001/ruchnoy-instrument",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип профиля": "Восьмигранный ступичный трубчатый ключ"
+  },
+  "note": "На официальной странице BS8P80 — 80 мм. В исходных specs одновременно 110 и 80 мм; спорный размер в тексты не включён. PDF не разобран."
+ },
+ {
+  "id": "7f8b1548-373b-4b96-9eb3-3ecca08b4721",
+  "url": "https://pittools.ru/catalog/bity_udarnye/bita_udarnaya_magnitnaya_p_i_t_pz3x50_mm_mgr_impact_torsionnaya_zona_2_sht_asdr02_50pz3_/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Материал": "Сталь S2",
+   "Профиль": "PZ3",
+   "Хвостовик": "1/4 (6.35 мм)",
+   "Торсионная зона": "Да",
+   "Наконечник": "Магнитный MGR, ребристый",
+   "Покрытие": "Марганцевое фосфатирование",
+   "Совместимый инструмент": "Ударные винтоверты IMPACT, дрели-шуруповерты, ручные держатели бит"
+  }
+ },
+ {
+  "id": "cd180905-c34a-48d7-8b06-eb05cf8d7eef",
+  "url": "https://www.jonnesway.ru/public/files/jonnesway/jw_2024_web2.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип": "Шток резьбовой",
+   "Размер резьбы": "М3",
+   "Совместимость": "JAT-1035"
+  },
+  "note": "Страница PDF 63, строка JAT-1035-1A. Категория карточки «Инструмент для пайки» не соответствует товару."
+ },
+ {
+  "id": "bd6a47d0-2f83-46dd-9197-701a713fba59",
+  "url": "https://www.ombratools.ru/catalog/item/002/93574/omp11212ra-privod-dlya-gaykoverta-pnevmaticheskogo-omr11212-ombra",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип": "Привод для гайковерта пневматического",
+   "Совместимость": "OMP11212"
+  }
+ },
+ {
+  "id": "2693efcc-d33b-4be1-9742-f867c79673d6",
+  "url": "https://www.bosch-professional.com/gb/en/pro-sds-plus-5x-hammer-drill-bit-3077736-ocs-ac/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "25",
+   "Рабочая длина, мм": "200",
+   "Общая длина, мм": "250",
+   "Хвостовик": "SDS-plus"
+  },
+  "note": "Строка 2608836649, один бур в упаковке."
+ },
+ {
+  "id": "9b6fe360-945c-4f30-bae3-8f1580423d2d",
+  "url": "https://www.pittools.com/products/sds-plus-masonry-drill-bit-amas01/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "10",
+   "Хвостовик": "SDS-plus",
+   "Материал": "40Cr+YG8"
+  },
+  "note": "Открыта строка AMAS01-1045 без суффикса: 10*450mm, SDS-PLUS, 40Cr+YG8."
+ },
+ {
+  "id": "460bc2bd-4482-441b-a152-e66bace0b133",
+  "url": "https://s3.eu-west-2.amazonaws.com/milwaukee-germany/Miwaukee_Zubehoer_Handwerkzeuge_Aufbewahrung_2026_Deutschland_Einzelseiten.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Форма": "Дельта",
+   "Размер листа, мм": "93 x 93",
+   "Зернистость": "120",
+   "Количество, шт": "10"
+  },
+  "note": "Страница 192, таблица стандартных листов, строка 4932492272."
+ },
+ {
+  "id": "7a5bce75-2692-428a-95d5-099ae049d3fc",
+  "url": "https://www.jonnesway.ru/product/9423/r1206n-r-remontniyy-komplekt-dlya-rukoyatki-treschotochnoy-r1206n-34dr-60-zubtsov/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость": "R1206N, 3/4 дюйма, 60 зубцов"
+  },
+  "note": "Точный артикул подтверждён; состав внутренних деталей не раскрыт."
+ },
+ {
+  "id": "dbe078cd-ade6-46b5-a1a4-711ad8631f8d",
+  "url": "https://www.mighty-seven.com/download_file/311",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость": "NC-6236Q"
+  },
+  "note": "Прочитана официальная схема NC-6236Q / NC-6246Q, строка NC-6236T25; 1 комплект из 6 лопастей."
+ },
+ {
+  "id": "51692561-8214-4413-909e-051916d426de",
+  "url": "https://www.mighty-seven.com/download_file/312",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость": "NC-6255Q"
+  },
+  "note": "Схема NC-6255Q: NC-6255T31 Spring (7 pcs), 1 SET."
+ },
+ {
+  "id": "ddd1d498-1f04-4f44-8574-1bd25505f9b5",
+  "url": "https://www.mighty-seven.com/download_file/315",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость": "NC-6266"
+  },
+  "note": "Схема NC-6266 / NC-6266-6: NC-6266P15 O-Ring, количество 1; кольцо возле задней крышки и рычага реверса."
+ },
+ {
+  "id": "c720325a-a806-4ac4-8312-466b4b55f71d",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/04_Milw_Accessories_Cat_2016-17_UK_Screen_11-1.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "18",
+   "Хвостовик": "Weldon 19 мм",
+   "Материал": "HSS",
+   "Количество в упаковке": "1"
+  },
+  "note": "Страница 59 (PDF 58), строка 4932343274. В каталоге столбец Total length A; глубину сверления не утверждаем. Рекламный прирост 30% из карточки не использован."
+ },
+ {
+  "id": "65daa4cf-ed9c-4d08-941f-c39f2e88cdfc",
+  "url": "https://makita.com.sg/product/pilot-drill-and-adapter-for-tct-pilot-drill/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Исполнение": "Адаптер с направляющим сверлом"
+  },
+  "note": "Строка D-51253. Длина 70 мм не использована: эта страница её не подтверждает."
+ },
+ {
+  "id": "b89f9a8f-48da-4b85-9786-bc5f63e03e49",
+  "url": "https://www.kingtony.com/product/Stainless-Fine-Point-Tweezers-6AF11-125",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Материал": "Нержавеющая сталь",
+   "Форма": "Прямые тонкие острые концы",
+   "Применение": "Пайка микросхем, установка и замена компонентов"
+  },
+  "note": "Страница прочитана через curl, tmp/king.html. Каталог https://www.kingtony.com/upload/file/pdf/2021/423.pdf: длина 124 мм против 125 мм в названии; спорный размер исключён."
+ },
+ {
+  "id": "8dc4c64d-323a-4400-88f4-e458e27cdc5f",
+  "url": "https://www.mighty-seven.com/download_file/329",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Исполнение": "NC-8311P04 — Throttle Valve Plunger (For Inside Trigger), шток для внутреннего курка"
+  }
+ },
+ {
+  "id": "4ea71ecf-117e-47ce-84c9-9274b4893e8e",
+  "url": "https://extranet.mykingtony.com/Shared/Notices/PA201.pdf#page=59",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость": "PA-301V"
+  },
+  "note": "Страница 59, перечень деталей PA-301V."
+ },
+ {
+  "id": "ba88db33-13bf-4e33-96c1-d2c42695a002",
+  "url": "https://www.kingtony.com/e_catalog/files/basic-html/page433.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Длина, мм": "110",
+   "Рабочий профиль": "PH2",
+   "Хвостовик": "1/4 дюйма, шестигранный"
+  },
+  "note": "Прочитана строка 131102P в каталоге; фасовка каталога не перенесена на товар."
+ },
+ {
+  "id": "61597baa-8710-4a4d-ac37-157ad10dd815",
+  "url": "https://www.workprotool.com/productlist-2",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Держатель": "Магнитный, 1/4 дюйма",
+   "Материал стержня": "Хромованадиевая сталь",
+   "Покрытие": "Хромированное"
+  },
+  "note": "Строка WP221068: Magnetic Bit Holding Screwdriver Handle; Chrome-vanadium blade; chrome plated; H6(1/4)."
+ },
+ {
+  "id": "637226d4-4a0a-495e-abb6-c5665005be90",
+  "url": "https://www.bosch-professional.com/mz/en/impact-control-sockets-for-hex-screws-2868504-ocs-ac/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Размер под ключ, мм": "11",
+   "Длина, мм": "25",
+   "Посадка": "1/4 дюйма, hex shank"
+  },
+  "note": "Прочитан блок Part number 1608551007. Текстовая таблица называет hex shank; квадратную посадку не заявляем. Alt изображения содержит 14 mm — он противоречит таблице, в текст не перенесён."
+ },
+ {
+  "id": "263d1e97-6cbf-4f94-879f-797a690043ff",
+  "url": "https://masterwax.ru/catalog/konservatsionnye_materialy/pushechnoe_salo/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Фасовка": "Аэрозоль 1000 мл, MW021007",
+   "Применение": "Консервация металлических изделий и механизмов, защита чёрных и цветных металлов от коррозии",
+   "Свойства": "Водостойкость; удерживается на наклонных и вертикальных поверхностях"
+  },
+  "note": "Подтверждена фасовка точного артикула. Инструкции по разогреву баночного состава не относятся к аэрозольному баллону."
+ },
+ {
+  "id": "1b982aa2-5e89-4405-9b5a-cc8d900e3ac6",
+  "url": "https://www.workprotool.com/hand-tools/fastening-tools/hex-key/folding-hex-key-sae.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Исполнение": "Складные шестигранные ключи SAE",
+   "Количество ключей": "9",
+   "Размеры": "5/64″, 3/32″, 7/64″, 1/8″, 9/64″, 5/32″, 3/16″, 7/32″, 1/4″",
+   "Материал": "Закалённая хромованадиевая сталь Cr-V с чёрной отделкой",
+   "Рукоятка": "Резиновые боковые вставки"
+  },
+  "note": "Полный размерный ряд прочитан в Specification для WP222029."
+ },
+ {
+  "id": "c219fb5d-889f-4747-90e9-ebb7b5c6e7f7",
+  "url": "https://dk.milwaukeetool.eu/da-dk/die-holder-extension/die-holder-extension/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип принадлежности": "Удлинитель держателя матрицы (Die Holder Extension)",
+   "Совместимость": "M12 FNB16"
+  },
+  "note": "Модель и артикул совпадают; размеры удлинителя не подтверждены."
+ },
+ {
+  "id": "0e5ea97f-5bd6-4d05-9ca5-e0d2a5568e8e",
+  "url": "https://www.dewalt.de/de-de/produkt/dcf620nt-xj/18-volt-akku-schnellbauschrauber-burstenlos",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Назначение": "Монтаж гипсокартона",
+   "Система питания": "DeWalt XR 18 В"
+  },
+  "note": "Реверс не проверен: исходное «Нет» не использовано."
+ },
+ {
+  "id": "6ea9c528-4709-4705-9339-d602ac51aaa9",
+  "url": "https://www.fischer.de/de-de/produkte/installationssysteme/montagezubehoer/gewindeanbindung/unterlegscheibe-u/u-gvz-unterlegscheibe/91478-u-10-x-21",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Наружный диаметр, мм": "21",
+   "Применение": "Сухие внутренние помещения",
+   "Материал": "Сталь с гальваническим цинкованием",
+   "Внутренний диаметр, мм": "10.5",
+   "Толщина, мм": "2",
+   "Количество, шт": "100"
+  }
+ },
+ {
+  "id": "5819d8c2-bcd5-4962-a1d5-f362afceccde",
+  "url": "https://services.milwaukeetool.eu/ch-de/getMaterial?matident=4932480503&serident=4932480503",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Размер": "9/L",
+   "Уровень защиты от порезов": "D"
+  },
+  "note": "Сервисная страница подтверждает полный артикул, размер и Cut Level D. Техлист PDF не удалось прочитать; состав и нормы взяты из исходной карточки. Температурный диапазон -5°C -35°C неоднозначен, исключён."
+ },
+ {
+  "id": "cead118a-9dcb-42ab-9170-a49395cf0c78",
+  "url": "https://services.milwaukeetool.eu/de-de/getMaterial?matident=49560213&serident=49560213",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Материал": "Биметалл",
+   "Диаметр, мм": "102"
+  },
+  "note": "Подтверждены тип и диаметр точного артикула; PDF каталога не открылся. Посадка не подтверждена."
+ },
+ {
+  "id": "0891a51d-1251-41e1-b75a-58a764c08f96",
+  "url": "https://www.milwaukeetool.com.au/accessories/cutting-blades/circular-saw-blades/4932471298.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "184",
+   "Посадочное отверстие, мм": "30",
+   "Число зубьев": "40",
+   "Ширина пропила, мм": "2.1",
+   "Максимальные обороты, об/мин": "10000",
+   "Материалы обработки": "мягкая и твёрдая древесина, фанера, OSB, MDF"
+  },
+  "note": "На странице противоречие о переходных кольцах: в Features включены, в Specifications Not Included. Кольца в тексте не упомянуты. Исходное поле Длина 184 не использовано как длина."
+ },
+ {
+  "id": "2672b973-d69c-4b9c-a5fe-49a37fd9a447",
+  "url": "https://www.hcb-autotools.com/component/page,shop.product_details/category_id,8/flypage,shop.flypage/product_id,795/option,com_virtuemart/Itemid,69/vmcchk,1/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Применение": "Mercedes-Benz AMG M156, ГРМ"
+  },
+  "note": "Прочитан перечень двух элементов; комплект не расширялся по фотографии."
+ },
+ {
+  "id": "15c0dd79-b16f-400b-a4ae-37b36885d318",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Milw_Acc_HT_Catalogue_2024_UK_WEB-%281%29.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Размер ленты": "75 × 533 мм",
+   "Зернистость": "40"
+  },
+  "note": "Стр. 169, отдельная строка 4932312475; исходные размеры и количество подтверждены."
+ },
+ {
+  "id": "5e8d320d-c2a3-4dde-a548-a0405758bd61",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Milw_Acc_HT_Catalogue_2024_UK_WEB-%281%29.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость": "Milwaukee BS 100 S; Milwaukee BS 100 LE",
+   "Тип": "Сменный пылесборный мешок"
+  },
+  "note": "Раздел Belt sanders, строка 4932336597."
+ },
+ {
+  "id": "7e86efe2-c4d1-4b0c-b793-df5f69dd67aa",
+  "url": "https://bchp.ru/catalog/soputstvuyushchie_tovary/44250/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Назначение": "Подготовка поврежденной поверхности шины, удаление загрязнений",
+   "Конструкция": "Инструмент с рукоятью"
+  },
+  "note": "Точное обозначение ПЗП - 1 совпадает. На сайте внутренний артикул 84382, в выгрузке модель используется как артикул; внутренний номер в тексты не переносился."
+ },
+ {
+  "id": "aef74f76-1826-46e6-80e9-2b89e7281407",
+  "url": "https://uk.milwaukeetool.eu/en-gb/m18-fuel-deep-cut-band-saw-gen-2/m18-fbs127/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Максимальное сечение, мм": "127 × 127"
+  },
+  "note": "Подтверждён артикул 4933498309. Скорость 168 в выгрузке ошибочно названа оборотами шпинделя; в тексте не используется. Полный состав исполнения -0 на странице не раскрыт; отсутствие АКБ взято из выгрузки."
+ },
+ {
+  "id": "5330956e-254f-43cb-b1b1-9a2c07f639d6",
+  "url": "https://www.milwaukeetool.eu/en-eu/sds-max-flat-chisels/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Размер, мм": "280 × 25"
+  }
+ },
+ {
+  "id": "c130824e-a197-460b-8025-70f5573ee3a1",
+  "url": "https://www.milwaukeetool.eu/en-eu/shockwave-impact-duty-locking-bit-holder/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Посадка": "1/4 Hex, DIN 3126 E 6.3",
+   "Длина, мм": "73"
+  }
+ },
+ {
+  "id": "9f10722f-d064-4947-9737-79aa45584981",
+  "url": "https://static.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Milw_Acc_HT_Catalogue_2024_UK_WEB-%281%29.pdf#page=123",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Профиль": "PZ3, Pozidriv (Pozidrive в каталоге)",
+   "Длина стержня, мм": "150"
+  },
+  "note": "Точная строка 4932471794, PZ3 x 150; исполнение Wrench ready. Комплектация по исходной карточке."
+ },
+ {
+  "id": "7a58e43a-d52e-48fd-957b-25e79facb219",
+  "url": "https://uk.milwaukeetool.eu/en-gb/packout-tool-tray/packout-tool-tray/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Грузоподъёмность, кг": "11",
+   "Перегородки": "Quick-Adjust-Dividers, входят в комплект"
+  },
+  "note": "На странице выбран артикул 4932480625. Размеры из исходника в текст не включены: порядок измерений не подтверждён."
+ },
+ {
+  "id": "472dd68e-dc78-444c-8581-9be59f633412",
+  "url": "https://static.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/M_Dealer_2025_CZ_DPS.pdf?v=1748937289000#page=18",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Максимальная нагрузка, кг": "180",
+   "Сложенная длина, м": "1,08"
+  },
+  "note": "Раздел MSL 1000 содержит артикул 4933428970. Конкретные модели пил и полный состав креплений не подтверждались."
+ },
+ {
+  "id": "372f3d9b-35e4-4030-993e-449f49544d33",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/01_Milw_ACC_Catalogue_2025-UK_final.pdf#page=21",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр сверления, мм": "65",
+   "Количество в упаковке": "1"
+  },
+  "note": "Строка 4932479551 таблицы SWITCHBLADE replacement blades. Расхождение с исходником: 65 мм — диаметр, не длина. Спорная длина не использована."
+ },
+ {
+  "id": "50920fdb-ed5f-4479-99cc-3709f702e81c",
+  "url": "https://makita.com.sg/wp-content/uploads/2020/09/M0600G_Manual.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Общая длина, мм": "230",
+   "Регулирование скорости": "Нажатием на пусковую кнопку",
+   "Затяжка патрона": "Ключом"
+  },
+  "note": "Инструкция именно M0600. Подтверждены также сверление стали 10 мм, дерева 20 мм, скорость 0–3000 об/мин, масса 1,2 кг. Комплектация не переносилась."
+ },
+ {
+  "id": "faadcee9-2eb7-4c10-bbbd-063885d036de",
+  "url": "https://www.mutlusan.com.tr/Urunler/859/kirmizi",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Исполнение": "RITA, красная двойная горизонтальная рамка"
+  },
+  "note": "В таблице открытой страницы: 2220 800 1204 — RİTA İKİLİ YATAY ÇERÇEVE, раздел Kırmızı. Размеры взяты из исходной карточки."
+ },
+ {
+  "id": "c0f37aba-b094-4069-a939-a066da16cc35",
+  "url": "https://shop.pittools.ru/osnastka/nasadki-dlya-renovatorov/polotno-p-i-t-dlya-renovatora-po-derevu-68-mm-actw08-068wt",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Ширина, мм": "68",
+   "Материал": "Хромованадиевый сплав",
+   "Обрабатываемые материалы": "Дерево, фанера, гипсокартон, пластик",
+   "Крепление": "Быстросъёмное, замена без дополнительных инструментов"
+  }
+ },
+ {
+  "id": "409c99f6-7ab8-406d-9023-a93383711197",
+  "url": "https://se.milwaukeetool.eu/NetC.MilwaukeeTools/media/Swedish-media-library/Milw_HT-STORAGE_Catalogue_2025-SWEDEN_SCREEN.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип резака": "Храповой резак PVC класса 60 мм",
+   "Количество в упаковке": "1"
+  },
+  "note": "Таблица стр. 31 PDF: 48224216 — сменное лезвие PVC 60 мм. Число 60 относится к классу резака, не к длине лезвия; совместимость с конкретной моделью в тексте не заявляется."
+ },
+ {
+  "id": "8d458f07-2f38-486e-87a9-5a8b34dd8b35",
+  "url": "https://www.bosch-professional.com/media/professional/service/downloads/catalogs/rmi/ac_smi_catalogue_2020.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип фрезы": "Прямая, две режущие кромки, Expert for Wood",
+   "Материал режущей части": "Твёрдый сплав",
+   "Хвостовик, мм": "8",
+   "Диаметр резания, мм": "10",
+   "Рабочая длина, мм": "25.4",
+   "Общая длина, мм": "62.4",
+   "Материалы обработки": "Мягкая и твёрдая массивная древесина, плитные древесные материалы, ламинированные заготовки"
+  },
+  "note": "Раздел Straight bits, two flutes, tungsten carbide, строка 2 608 629 392."
+ },
+ {
+  "id": "724e4d7c-fc8c-4c8f-9e02-b9a7ddf92658",
+  "url": "https://it.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Competition/HDN_Q1_Trasporto_2026_HQ_aff.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Посадка": "3/4 F на 1/2 M — внутренний квадрат 3/4, наружный квадрат 1/2 дюйма"
+  },
+  "note": "Стр. 4 PDF. Поле исходной карточки «Для дрели» не использовано: это переходник квадратов для головок."
+ },
+ {
+  "id": "7f29f96a-9d92-46d9-9a33-7888d7933963",
+  "url": "https://pittools.ru/catalog/pilnye/nasadka_pilnaya_dlya_renovatorov_mfi_po_derevu_p_i_t_68mm_actw08_068w/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Ширина, мм": "68",
+   "Длина общая, мм": "87",
+   "Длина рабочая, мм": "32.5",
+   "Тип соединения": "OQIS",
+   "Материал корпуса": "Хромованадиевый сплав",
+   "Материалы обработки": "Дерево, фанера, гипсокартон, пластик"
+  }
+ },
+ {
+  "id": "67edca48-cca3-43a0-8238-0772cdece300",
+  "url": "https://pittools.ru/catalog/nabory_bit/nabor_bit_dlya_tochnykh_rabot_s_rukoyatkoy_p_i_t_advance_hsdr04_0050_50sht_rukoyatka_udlinitel_keys_/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Количество бит, шт": "48",
+   "Размеры бит, мм": "4x28",
+   "Адаптер-удлинитель, мм": "150x4",
+   "Материал бит": "Закалённая хромованадиевая сталь, гальваническое покрытие",
+   "Материал рукоятки": "Полипропилен, термопластичная резина",
+   "Кейс": "Пластиковый, с прозрачной крышкой"
+  }
+ },
+ {
+  "id": "9a477b15-59ed-4196-ab13-cf8f4c54e21b",
+  "url": "https://pittools.ru/upload/iblock/6df/2dpw0okhftatm5zpooit5w5bpf5qm3k3/11597061-79c0-11ec-80db-000c29ab357b_98938d4e-d0df-11ec-80db-000c29ab357b.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диапазон зажима патрона, мм": "0.8–10",
+   "Скорость, об/мин": "0–450/1450",
+   "Количество батарей, шт": "2"
+  },
+  "note": "Страница 12: точная модель PSR18-D4. В исходной характеристике патрона сохранена лишь нижняя граница 0.8 мм; текст использует полный диапазон из инструкции. Комплект из инструкции согласован с дополнительным аккумулятором, двумя свёрлами и битами из карточки; кейс и ёмкость — по карточке. Промо-комплект с одной батареей не использован."
+ },
+ {
+  "id": "f9a1f91a-652b-47c3-946d-92a9c525a363",
+  "url": "https://www.cutoptools.com/cutop-russia/cutop-special-125x0-8x22-2mm-super-thin-sharp.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Материал обработки": "Металл, нержавеющая сталь, тонкий металл",
+   "Максимальная частота вращения, об/мин": "12250",
+   "Диаметр, мм": "125",
+   "Толщина, мм": "0.8",
+   "Посадка, мм": "22.2",
+   "Исполнение": "T41"
+  },
+  "note": "Производитель указывает транспортные упаковки; количество для заказа оставлено по карточке — 1 диск."
+ },
+ {
+  "id": "0ffa15c2-6958-4ae5-adcb-979928ed7c8e",
+  "url": "https://www.milwaukeetool.eu/en-eu/30-mm-hex-pointed-chisel/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Профиль": "Пикообразное долото, хвостовик Hex 30 мм",
+   "Длина общая": "400 мм"
+  }
+ },
+ {
+  "id": "99761d08-a945-4594-9d54-1adbb9d0dded",
+  "url": "https://dk.milwaukeetool.eu/da-dk/m18-fuel-excenter-polermaskine-velcro-bagskive/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость": "Milwaukee M18 FROP15, M18 FROP21",
+   "Крепление губки": "Липучка"
+  },
+  "note": "125 мм — диаметр подошвы; исходное поле «Посадочный диаметр: 125» не использовано как размер крепления к машине."
+ }
+]
