@@ -1,0 +1,189 @@
+[
+ {
+  "id": "b7716e0c-9ac9-496d-8585-a2818f078aa8",
+  "slug": "pistolet-obduvochnyi-l-sopla-160mm-v-blistere-f-dk-5c",
+  "kind": "name",
+  "field": "name",
+  "was": "L сопла-160мм",
+  "now": null,
+  "url": "",
+  "proof": "Название: 160 мм; описание поставщика: «Длина сопла составляет 137мм».",
+  "sure": false
+ },
+ {
+  "id": "88b50ed0-34d4-44ba-a0db-83645be5e00f",
+  "slug": "provoloka-svarochnaya-flux-e308lt0-3-f0-8mm-nerzh-bez-gaza-0-5kg-solaris-wm-e308lt03-08005",
+  "kind": "spec",
+  "field": "Посадочное отверстие",
+  "was": "52 мм",
+  "now": null,
+  "url": "",
+  "proof": "В той же карточке катушка D100; 52 мм обычно у катушек D200. Производителем не проверено.",
+  "sure": false
+ },
+ {
+  "id": "fc973b37-11e3-43f1-939e-0e4b9e27d283",
+  "slug": "klyuch-g-obraznyi-torx-t25",
+  "kind": "spec",
+  "field": "supplierDescription / name",
+  "was": "в описании поставщика TORX T20",
+  "now": "в названии TORX T25",
+  "url": "",
+  "proof": "название и прежнее описание одной карточки расходятся; сайт производителя не открыт",
+  "sure": false
+ },
+ {
+  "id": "a1b5c3f2-7251-40e6-af5b-4299fce3ae10",
+  "slug": "nabor-instrumentov-dlya-zameny-stupichnyh-podshipnikov-ford-mondeo-galaxy-s-max-land-rover-freelander-2-volvo-s80-v70-xc60-xc70-82mm-v-keise",
+  "kind": "spec",
+  "field": "supplierDescription / name",
+  "was": "в описании поставщика 78 мм",
+  "now": "в названии Ø82 мм",
+  "url": "",
+  "proof": "название и прежнее описание одной карточки расходятся",
+  "sure": false
+ },
+ {
+  "id": "9337d3ab-387f-485d-b0c9-70c1907ca4dc",
+  "slug": "disk-pilnyi-185h30-20-mm-24-zub-po-derevu-makita-d-51437",
+  "kind": "category",
+  "field": "category",
+  "was": "Оснастка к электроинструменту › Пилы и пилки › Пильные диски для циркулярных пил › Пильные диски для циркулярных пил ф160-165мм",
+  "now": "подраздел пильных дисков под 185–190 мм",
+  "url": null,
+  "proof": "Название: «Диск пильный 185х30/20 мм», а раздел — «ф160-165мм»",
+  "sure": true
+ },
+ {
+  "id": "dcfc3235-4cce-4a3e-a49b-25605ab7ae17",
+  "slug": "aromatizator-salona-avtomobilya-k2-vento-8-ml-bubble-gum",
+  "kind": "category",
+  "field": "category",
+  "was": "Неразобранные товары поставщиков",
+  "now": null,
+  "url": null,
+  "proof": "Ароматизатор салона лежит в «Неразобранных товарах поставщиков»",
+  "sure": true
+ },
+ {
+  "id": "0348a73b-a72b-4b2a-876c-1ae9e4444e1d",
+  "slug": "blok-upravleniya-centralnym-zamkom-s-pultami-w-20",
+  "kind": "category",
+  "field": "category",
+  "was": "Аксессуары › Запчасти, крепёж › Запчасти",
+  "now": null,
+  "url": null,
+  "proof": "Комплект блока центрального замка с пультами лежит в «Запчастях», а не в разделе электроники/сигнализаций",
+  "sure": false
+ },
+ {
+  "id": "1c14c97b-2c7a-4af8-b59d-1fd4e3f8832b",
+  "slug": "nabor-ustanovochnyi-dlya-grm-jtc-jw0565-alfa-romeo-145-146-155-156-1-4-1-6-1-8-2-0",
+  "kind": "name",
+  "field": "name",
+  "was": "Набор установочный для ГРМ JTC-JW0565 (ALFA ROMEO 145,146,155,156 1.4/1.6/1.8/2.0)",
+  "now": null,
+  "url": null,
+  "proof": "В названии 1.4/1.6/1.8/2.0, в описании поставщика двигатели только 1.4L и 1.6L",
+  "sure": false
+ },
+ {
+  "id": "fc785c57-6a85-47d9-9861-72a6d8dfa328",
+  "slug": "klyuch-nakidnoi-otognutyi-na-75grd-16h18-mm",
+  "kind": "name",
+  "field": "supplierDescription",
+  "was": "16х17 мм",
+  "now": "16х18 мм",
+  "url": null,
+  "proof": "Название и артикул P-7591618 — 16х18, в описании поставщика 16х17",
+  "sure": false
+ },
+ {
+  "id": "73682973-dbfa-42b2-a2f0-d979ca68c2fa",
+  "slug": "akkum-termovozduhoduvka-makita-lxt-18v-v-keise-dhg181rt1j",
+  "kind": "name",
+  "field": "supplierDescription",
+  "was": "DHG181ZK",
+  "now": "DHG181RT1J",
+  "url": null,
+  "proof": "DHG181ZK — без аккумулятора и зарядки, а карточка DHG181RT1J с комплектом",
+  "sure": false
+ },
+ {
+  "id": "94290a16-39f8-4dd3-9f24-5c3b5cbb864c",
+  "slug": "klyuch-torks-t-obraznyi-t10",
+  "kind": "name",
+  "field": "brand",
+  "was": "Forsage",
+  "now": null,
+  "url": null,
+  "proof": "На фото ключа маркировка FORCE 76610T; в описании поставщика «Г-образный», в названии «Т-образный»",
+  "sure": false
+ },
+ {
+  "id": "03be8e0b-0658-420f-bd52-53ea6feda01a",
+  "slug": "pasta-dlya-ruk-250-gr",
+  "kind": "name",
+  "field": "name",
+  "was": "Паста для рук 250 гр.",
+  "now": null,
+  "url": null,
+  "proof": "На фото тюбик REMA TIP TOP Hand Cleaner Fluid 250 ml (Art.Nr. 593 2150): жидкий очиститель, мл, а не паста, г",
+  "sure": false
+ },
+ {
+  "id": "727340c9-e752-4668-aa2f-aab3312cc742",
+  "slug": "struna-kvadratnaya-dlya-srezki-stekol-russkii-master-rm-388453-2-m-ekonom",
+  "kind": "name",
+  "field": "photo",
+  "was": "фото",
+  "now": null,
+  "url": null,
+  "proof": "На фото четыре оранжевые присоски на тросике, а карточка — квадратная струна 2 м",
+  "sure": false
+ },
+ {
+  "id": "780882f8-0d3b-46da-af1f-20234d7c8804",
+  "slug": "tiski-trubnye-25-100mm",
+  "kind": "name",
+  "field": "supplierDescription",
+  "was": "трубные (цепные), нижний винтовой механизм",
+  "now": null,
+  "url": null,
+  "proof": "На фото шарнирные трубные тиски с верхним винтом, без цепи",
+  "sure": false
+ },
+ {
+  "id": "178d5228-32e3-43c3-8bae-20f3c02c235c",
+  "slug": "porshnevoi-kompressor-remeza-sb4-s-100-lb50",
+  "kind": "spec",
+  "field": "Вес",
+  "was": "130 кг",
+  "now": "127 кг",
+  "url": "https://www.remeza.com/catalog/compressors/piston/oil_filled/belt_driven/",
+  "proof": "Таблица завода «Ремеза» для СБ4/С-100.LB50",
+  "sure": true
+ },
+ {
+  "id": "09f6856f-adbd-4820-9520-7df750df957b",
+  "slug": "nabor-dlya-ustanovki-faz-grm-opel-3-predmeta-mastak-103-21135",
+  "kind": "name",
+  "field": "supplierDescription",
+  "was": "фиксатор натяжителя цепи",
+  "now": "фиксатор натяжителя",
+  "url": null,
+  "proof": "У двигателей Z16XER/Z18XER привод ГРМ ременный",
+  "sure": false
+ },
+ {
+  "id": "55dea6d1-0594-4047-91f0-54c38fbc02f3",
+  "slug": "prisposoblenie-dlya-sborki-rasborki-amortizatorov-benz-w220",
+  "kind": "spec",
+  "field": "Вес",
+  "was": "0.022",
+  "now": null,
+  "url": null,
+  "proof": "22 г неправдоподобно мало для приспособления",
+  "sure": false
+ }
+]
