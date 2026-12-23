@@ -1,0 +1,28 @@
+[
+ {
+  "id": "b43e107b-cddd-4c23-a38c-e41e81f5b512",
+  "slug": "ugolnik-stroitelnyi-workpro-wp264002",
+  "name": "Угольник строительный WorkPro WP264002",
+  "categoryId": "033674eb-1188-4850-9c34-bf2648fe36e2",
+  "specs": {
+   "Материал полотна": "Алюминий"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "69cdf73c-d7d2-479c-9090-ebe1f49b76bb",
+  "slug": "truborez-milwaukee-m12-pcss-202c-4933479242",
+  "name": "Труборез Milwaukee M12 PCSS-202C (4933479242)",
+  "categoryId": "7defefc0-9703-4fb8-8870-c7846961abfe",
+  "specs": {
+   "Особенности": "Позволяет резать 28 мм нержавеющей стали менее чем за 30 секунд"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ }
+]
