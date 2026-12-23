@@ -1,0 +1,541 @@
+[
+ {
+  "id": "31789467-3f96-48b2-82bc-d2496be5c1ad",
+  "url": "https://www.kingtony.com/e_catalog/files/basic-html/page420.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Общая длина, мм": "36",
+   "Вес, г": "11",
+   "Материал": "сталь S2"
+  }
+ },
+ {
+  "id": "2959f963-eed0-4808-b3c8-7b3676d3a48c",
+  "url": "https://www.kingtony.com/es/e_catalog/files/basic-html/page419.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Размер": "H4",
+   "Общая длина, мм": "36",
+   "Вес, г": "11",
+   "Материал": "сталь S2"
+  }
+ },
+ {
+  "id": "32eb8492-dab3-41c7-8aac-5601c126b1ec",
+  "url": "https://www.kingtony.com/es/e_catalog/files/basic-html/page419.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Размер": "H7",
+   "Общая длина, мм": "36",
+   "Вес, г": "14",
+   "Материал": "сталь S2"
+  }
+ },
+ {
+  "id": "4cfe6d03-fa70-43aa-b39d-4ab40969e703",
+  "url": "https://www.kingtony.com/es/e_catalog/files/basic-html/page419.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Размер": "H10",
+   "Общая длина, мм": "36",
+   "Вес, г": "19",
+   "Материал": "сталь S2"
+  }
+ },
+ {
+  "id": "e896a2e2-c2e4-450a-8ebf-9047ad5dbd2a",
+  "url": "https://www.kingtony.com/e_catalog/files/basic-html/page420.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Размер": "PZ4",
+   "Общая длина, мм": "36",
+   "Вес, г": "13",
+   "Материал": "сталь S2"
+  }
+ },
+ {
+  "id": "a2e18e8c-8929-489e-8feb-5052693f8d76",
+  "url": "https://www.kingtony.com/e_catalog/files/basic-html/page218.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Размер": "M18",
+   "Общая длина, мм": "60",
+   "Вес, г": "195"
+  }
+ },
+ {
+  "id": "d3ee9ee2-1a8f-4843-a515-4ba4a90f079c",
+  "url": "https://www.kingtony.com/e_catalog/files/basic-html/page175.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Ширина жала, мм": "6.5",
+   "Толщина жала, мм": "1.2",
+   "Общая длина, мм": "37",
+   "Вес, г": "15",
+   "Стандарт": "DIN ISO 8764-1"
+  }
+ },
+ {
+  "id": "691a5270-a73c-40b5-b580-d71f62ee4b4a",
+  "url": "https://www.thorvik.ru/catalog/item/008001004001/1501188058/tdb120ntb-sverlo-spiralnoe-po-metallu-hss-tin-v-blistere-d120-mm-thorvik",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "12",
+   "Общая длина, мм": "151",
+   "Рабочая часть, мм": "101",
+   "Стандарт": "DIN 338 тип N, ГОСТ 10902-77",
+   "Материал": "HSS с покрытием TiN",
+   "Применение": "чугун, углеродистые, конструкционные, нержавеющие и жаропрочные стали",
+   "Упаковка": "блистер"
+  }
+ },
+ {
+  "id": "08090aa7-a6dc-478a-9374-575439b27887",
+  "url": "https://www.thorvik.ru/catalog/item/008001004001/1501188040/tdb080ntb-sverlo-spiralnoe-po-metallu-hss-tin-v-blistere-d80-mm-thorvik",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "8",
+   "Общая длина, мм": "117",
+   "Рабочая часть, мм": "75",
+   "Стандарт": "DIN 338 тип N, ГОСТ 10902-77",
+   "Материал": "HSS с покрытием TiN",
+   "Упаковка": "блистер"
+  }
+ },
+ {
+  "id": "29342ef1-64ee-4150-8994-f1cd753c5cf1",
+  "url": "https://www.thorvik.ru/catalog/item/008001002002003/342059756/dh205-vorotok-derjatel-dlya-plashek-krugliyh-ruchniyh-f20h5-mm-thorvik",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Длина, мм": "175",
+   "Размер плашки, мм": "20x5",
+   "Вес, кг": "0.09"
+  }
+ },
+ {
+  "id": "0b648459-328c-4617-bece-37504d1226d0",
+  "url": "https://thorvik.ru/catalog/item/001011/9165023/bjp0300-kleschi-perestavniye-s-korobchatiym-zahvatom-i-pvh-rukoyatkami-300-mm-0-44-mm-thorvik",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Раскрытие губок, мм": "0-44",
+   "Длина, мм": "300",
+   "Тип соединения": "коробчатое",
+   "Рукоятки": "ПВХ",
+   "Материал": "легированная сталь, закалённые рабочие поверхности",
+   "Вес, кг": "0.59"
+  },
+  "note": "Страна на странице производителя — Индия"
+ },
+ {
+  "id": "c02e512c-bc0b-4f1f-b783-1a439b62f0e8",
+  "url": "https://www.ponyjorgensen.com/product/e-z-hold-aluminum-expandable-bar-clamp/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Максимальное раскрытие": "12 дюймов (305 мм)",
+   "Вылет": "3 1/8 дюйма (79 мм)",
+   "Усилие зажима": "400 фунтов (181 кг)",
+   "Особенности": "соединение двух струбцин в одну, переделка в распорку, индикатор усилия, накладки на губках, быстрый сброс",
+   "Корпус": "алюминий"
+  }
+ },
+ {
+  "id": "0c9ae10e-6d46-4e6d-bb79-6ac4fc3846c2",
+  "url": "https://www.ponyjorgensen.com/product/jorgensen-steel-bar-clamp/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Максимальное раскрытие": "30 дюймов (750 мм)",
+   "Вылет": "3 дюйма (75 мм)",
+   "Усилие зажима": "1000 фунтов (450 кг)",
+   "Сечение штанги": "1 x 5/16 дюйма (25 x 8 мм)",
+   "Конструкция": "чугунные губки, штанга из высокоуглеродистой стали, поворотная пятка, многодисковый фрикцион, трапецеидальный винт"
+  }
+ },
+ {
+  "id": "d736f255-1b8c-47f3-8a00-364462d0971a",
+  "url": "https://www.arrowtoolgroup.com/pony-13025-light-duty-clamp-on-vise-3-in/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Ширина губок": "3 дюйма (76 мм)",
+   "Раскрытие": "2 1/2 дюйма (63 мм)",
+   "Глубина зева": "1 1/2 дюйма (37 мм)",
+   "Крепление": "струбцина к столешнице толщиной до 2 дюймов (50 мм), без сверления",
+   "Нагрузка": "лёгкие работы"
+  }
+ },
+ {
+  "id": "02b13a8a-d520-449f-984d-4abd53080da3",
+  "url": "https://www.milwaukeetool.eu/2400-w-angle-grinder/ag-24-eu",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Комплект": "быстросъёмный защитный кожух, боковая рукоятка, фланцевая гайка, ключ, кабель 4 м"
+  }
+ },
+ {
+  "id": "e4202e80-6ebe-41d2-84a8-b55bd62e892b",
+  "url": "https://www.milwaukeetool.eu/1200-w-angle-grinder-with-dust-management/agv-12-deg-eu",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Комплект": "быстросъёмный защитный кожух, скобообразная рукоятка, пылезащитный кожух для шлифования, алмазная чашка 125 мм, фланец, фланцевая гайка, ключ, кабель 4 м, кейс HD Box",
+   "Особенности": "защита от повторного пуска после отключения питания, заменяемые щётки, подключение к пылесосам класса M"
+  },
+  "note": "На странице артикул назван AGV 12-125 X DSG-SET"
+ },
+ {
+  "id": "cebcca8f-6556-47f5-a332-b842178f6691",
+  "url": "https://milwaukeetool.eu/en-eu/m18-fuel-one-key-305-mm-mitre-saw/m18-fms305",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Комплект": "пила M18 FMS305-0, аккумулятор M18 FB12 12 А·ч, зарядное устройство M12-18 FC, диск, зажим, ключ, боковые рукоятки, пылесборный мешок",
+   "Особенности": "ONE-KEY, LED-подсветка, ограничитель глубины пропила, упорная пластина с фиксированными углами, ручка для переноски"
+  }
+ },
+ {
+  "id": "9b3198c5-de6e-4207-b944-56aa9f6ab183",
+  "url": "https://ae.milwaukeetool.eu/ar-ae/industrial-keyless-chucks-for-corded-percussion-drills",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Зажим, мм": "1.0-13",
+   "Посадка": "1/2\" x 20",
+   "Назначение": "ударные дрели, быстрозажимной патрон"
+  }
+ },
+ {
+  "id": "f0fc1fc3-e220-4b25-9672-7234ea73bdc3",
+  "url": "https://www.fischer.co.uk/en-gb/products/screws/chipboard-screw-powerfast-ii/chipboard-screws-with-countersunk-head-tx-drive/powerfast-fpf-ii-ctp-bc/670380-fpf-ii-ctp-5-0-x-70-bc-100",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Серия": "PowerFast II",
+   "Модель": "FPF II CTP 5,0 x 70 BC 100",
+   "Диаметр, мм": "5",
+   "Длина, мм": "70",
+   "Длина резьбы, мм": "42",
+   "Шлиц": "TX20",
+   "Покрытие": "синее пассивированное цинкование",
+   "Оценка": "ETA-19/0175"
+  }
+ },
+ {
+  "id": "a7e8db5b-8b26-4ede-8cc4-1fbeca4627cb",
+  "url": "https://www.fischer-international.com/en/products/steel-fixings/nail-anchor/nail-anchor-fna-ii/nail-anchor-fna-ii/44119-fna-ii-6-x-30-100",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Длина анкера, мм": "137,5",
+   "Диаметр сверла, мм": "6",
+   "Глубина отверстия при сквозном монтаже, мм": "140",
+   "Макс. толщина закрепляемой детали, мм": "100",
+   "Диаметр головки, мм": "13",
+   "Допуск": "ETA-06/0175, бетон C12/15–C50/60 с трещинами, многоточечное ненесущее крепление",
+   "Подходит также": "полнотелый силикатный кирпич, плотный природный камень, предварительно напряжённые пустотные плиты",
+   "Монтаж": "сквозной, забивается молотком"
+  }
+ },
+ {
+  "id": "2bf19a12-d61e-457e-97f4-51669e36a298",
+  "url": "https://www.fischer-international.com/en/products/frame-fixings/hammerfix-n/hammerfix-n-f/513704-n-8-x-120-80-f-100",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр сверла, мм": "8",
+   "Глубина анкеровки, мм": "40",
+   "Глубина отверстия при сквозном монтаже, мм": "135",
+   "Макс. толщина закрепляемой детали, мм": "80",
+   "Шлиц": "PZ3",
+   "Головка": "плоская, для металлоконструкций",
+   "Основания": "бетон, силикатный и керамический кирпич, природный камень, лёгкий бетон, газобетон, гипсовые плиты",
+   "Монтаж": "сквозной, гвоздь-шуруп можно вывернуть"
+  }
+ },
+ {
+  "id": "a5b08dab-e770-4e0e-85fe-53ae536ea814",
+  "url": "https://www.fischer-international.com/en/products/frame-fixings/frame-fixing-sxrl/frame-fixing-sxrl-with-countersunk-head-screw/522698-sxrl-10-x-80-t",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр сверла, мм": "10",
+   "Глубина отверстия, мм": "90",
+   "Толщина закрепляемой детали, мм": "30 при анкеровке 50 мм; 10 при 70 мм",
+   "Шлиц": "TX40",
+   "Головка": "потайная",
+   "Допуск": "ETA-07/0121, многоточечное ненесущее крепление",
+   "Основания": "бетон от C12/15, полнотелый и щелевой кирпич, газобетон, пустотные блоки"
+  }
+ },
+ {
+  "id": "2f1d1c34-9a64-450b-8d23-29148246d5cc",
+  "url": "https://www.thorvik.ru/catalog/item/001007004/5843147/sdl5038-otvertka-sterjnevaya-shlitsevaya-sl5h38-mm-thorvik",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Материал стержня": "хромованадиевая сталь",
+   "Жало": "ширина 5 мм, толщина 1,2 мм, намагниченное",
+   "Общая длина, мм": "98",
+   "Рукоятка": "двухкомпонентная",
+   "Масса, кг": "0,04",
+   "Стандарты": "DIN 5262, ГОСТ 17199-88"
+  }
+ },
+ {
+  "id": "b116fd0c-bd66-4738-90f8-1691fe2ceb4c",
+  "url": "https://www.thorvik.ru/catalog/item/001007002/1501188921/sdp2125-otvertka-sterjnevaya-krestovaya-ph2x125-mm-thorvik",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Материал стержня": "хромованадиевая сталь",
+   "Жало": "намагниченное, PH2",
+   "Общая длина, мм": "231",
+   "Рукоятка": "двухкомпонентная",
+   "Масса, кг": "0,09",
+   "Стандарты": "DIN 5262, ГОСТ 17199-88"
+  }
+ },
+ {
+  "id": "2ee762e6-63ce-4767-9f90-08e047cf365c",
+  "url": "https://www.milwaukeetool.eu/en-eu/hook-pick-sets/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Название производителя": "Pick Set - 8 pc",
+   "Лоток": "в комплекте",
+   "Конструкция": "цельнометаллическая сердцевина, хромированные стержни, рукоятка с накаткой",
+   "Формы жал в серии": "прямое, крючок, изгиб 45° и 90°"
+  },
+  "note": "формы и конструкция указаны для серии"
+ },
+ {
+  "id": "0941e154-433b-4166-a505-b2e8fbccc775",
+  "url": "https://www.thorvik.ru/catalog/item/001003002002/1251950446/s23s2132-golovka-tortsevaya-udarnaya-glubokaya-12dr-32-mm-thorvik",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Общая длина, мм": "78",
+   "Материал": "хромомолибденовая сталь Cr-Mo, фосфатное покрытие",
+   "Профиль": "6 граней",
+   "Крепление": "отверстие под стопорный штифт и канавка под кольцо"
+  }
+ },
+ {
+  "id": "eeed1ffd-03fb-4b5b-85fd-ccd4c484985f",
+  "url": "https://www.milwaukeetool.eu/en-eu/circlip-pliers/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Размер": "средний",
+   "Угол губок": "90°",
+   "Переключение": "для внутренних и наружных колец поворотным диском",
+   "Рукоятки": "с двойным покрытием против скольжения"
+  },
+  "note": "переключение и рукоятки указаны для серии"
+ },
+ {
+  "id": "38b4e3d8-f521-4b65-bcc9-c6649026be02",
+  "url": "https://www.thorvik.ru/catalog/item/001008002/60997803/mfts200-napilnik-lichneviyy-trehgranniyy-200-mm-thorvik",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Длина рабочей части, мм": "200",
+   "Общая длина, мм": "300",
+   "Насечка": "двойная",
+   "Твёрдость": "до 62 HRC",
+   "Рукоятка": "двухкомпонентная с отверстием для подвеса",
+   "Масса, кг": "0,15",
+   "Стандарт": "ТУ/ГОСТ 1465-80"
+  }
+ },
+ {
+  "id": "b04a33b0-30fa-4b01-be97-71aed6e3eea6",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "20",
+   "Общая длина, мм": "600",
+   "Рабочая длина, мм": "530",
+   "Хвостовик": "шестигранный 11 мм",
+   "Конструкция": "винтовая канавка Lewis"
+  },
+  "note": "строка каталога 4932363701"
+ },
+ {
+  "id": "17c6aa0f-a132-409b-8f3f-98cfc794a6ce",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "28",
+   "Общая длина, мм": "400",
+   "Тип": "перовое (плоское) по дереву",
+   "Хвостовик": "1/4\" Hex (DIN E 6.3)",
+   "Удлинитель отдельно": "4932363148, 305 мм"
+  },
+  "note": "раздел перовых свёрл, строка 4932352500"
+ },
+ {
+  "id": "9039b17c-9a2c-41ba-8e5a-8819a7943a18",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "22",
+   "Общая длина, мм": "230",
+   "Рабочая длина, мм": "155",
+   "Хвостовик": "шестигранный 11 мм"
+  },
+  "note": "строка каталога 4932373363"
+ },
+ {
+  "id": "a8c7c5ab-8aef-4e62-99fe-2a9a77564e5d",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "26",
+   "Общая длина, мм": "230",
+   "Рабочая длина, мм": "155",
+   "Хвостовик": "шестигранный 11 мм"
+  },
+  "note": "строка каталога 4932373365"
+ },
+ {
+  "id": "382a6e6b-6cea-4df9-89b7-f3d4d5f1fff2",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Состав": "выталкивающая пружина и установочный винт",
+   "Для коронок": "SHOCKWAVE Impact Duty, толщина стенки 0.6 мм, сталь и алюминий до 2 мм, нержавейка до 1.5 мм"
+  },
+  "note": "строка «Ejection spring and grub screw 4932430466»"
+ },
+ {
+  "id": "4440240e-f3d8-4ef7-82cf-777eecc22425",
+  "url": "https://www.milwaukeetool.com/products/details/1-4-x-25-dh-cable-w-drum/48-53-2584",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр": "1/4\" (6 мм)",
+   "Длина": "25 футов (7.6 м)",
+   "Наконечник": "Drop Head (опускающийся)",
+   "Барабан": "сменный внутренний, для M12 Drain Snake 2571-20"
+  },
+  "note": "SKU 48-53-2584; диапазон труб в США шире, чем в карточке"
+ },
+ {
+  "id": "0d1c88ec-d912-48a4-a9f1-1ea7c0f71585",
+  "url": "https://uk.milwaukeetool.eu/en-gb/guide-rail-bag/psa-4/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Модель": "PSA-4",
+   "Шины": "GR 800 и GR 1400"
+  }
+ },
+ {
+  "id": "3409c88c-c702-4475-ae2a-597615c8aa7d",
+  "url": "https://uk.milwaukeetool.eu/en-gb/hi-dex-cut-c-gloves/hi-dex-cut-c-gloves/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Вязка": "18 класс",
+   "Покрытие ладони": "полиуретан",
+   "Сенсорные экраны": "пальцы SmartSwipe",
+   "Условия": "сухая среда",
+   "Стирка": "40 °C"
+  },
+  "note": "страница серии Cut C, размеры 7-11"
+ },
+ {
+  "id": "71549156-269c-4a21-8df5-e71ccb01af65",
+  "url": "https://uk.milwaukeetool.eu/en-gb/cut-d-gloves/cut-d-gloves/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Покрытие": "нитрил, усиление между большим и указательным пальцами",
+   "Сенсорные экраны": "ладонь и пальцы SmartSwipe",
+   "EN388": "4X43D"
+  },
+  "note": "страница серии Cut D, размеры 7-11"
+ },
+ {
+  "id": "54a719c6-e019-41df-9b43-b9c48654faa9",
+  "url": "https://uk.milwaukeetool.eu/en-gb/hi-dex-cut-d-gloves/hi-dex-cut-d-gloves/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Вязка": "18 класс",
+   "Покрытие ладони": "полиуретан, усиление нитрилом между большим и указательным",
+   "Сенсорные экраны": "пальцы SmartSwipe",
+   "Стирка": "40 °C, не более 5 раз",
+   "EN388": "3X42D"
+  },
+  "note": "страница серии Hi-Dex Cut D, размеры 7-11"
+ },
+ {
+  "id": "9ffd5ce7-38a8-4763-a26e-62c16b9be1c2",
+  "url": "https://www.kingtony.com/catalogs4/Body-Series/Auto-Body-Repair-Tool-Set",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип": "молоток рихтовочный с изогнутым носком и гладильным бойком (Curved Pein & Finishing Hammer)"
+  }
+ },
+ {
+  "id": "bc43e9b8-2219-49b6-a2ee-159084b52e42",
+  "url": "https://www.kingtony.com/product/10-PC-Screwdriver-Set-for-Trolley-EVA-FOAM-9-31110MRV",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Набор": "10 отвёрток",
+   "Крестовые": "PH1x80, PH2x100, PH3x150, PH2x38",
+   "Шлицевые": "3x75, 4x100, 5.5x125, 6.5x38, 6.5x150, 8x175",
+   "Размер ложемента": "375x280 мм"
+  },
+  "note": "данные набора 9-31110MRV"
+ },
+ {
+  "id": "4821a8e4-2c78-47e9-87ca-090910d9ee92",
+  "url": "https://www.kingtony.com/productlist/4-Hand-Socket-Set/24-PC-6-Point-Socket-Wrench-Set-4325MR",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Набор": "24 предмета, 1/2\", 6-гранные головки"
+  },
+  "note": "набор 4325MR"
+ },
+ {
+  "id": "232ccbae-3a93-466d-a738-c22708c77018",
+  "url": "https://www.kingtony.com/product_detail.php?uID=2&cID=152&Key=968",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Набор": "4128PR: 8 насадок SPLINE 1/2\": M5, M6, M8, M10, M12, M16"
+  }
+ },
+ {
+  "id": "720bdc53-fef6-40a6-bc1b-98421f38f71b",
+  "url": "https://www.kingtony.com/product_detail.php?uID=3&cID=119&Key=461",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "4457MP": "7 ударных насадок-шестигранников H4, H5, H6, H8, H10, H12, H14, длина 100 мм",
+   "4467PP": "7 насадок Torx T25, T30, T40, T45, T50, T55, T60, длина 100 мм"
+  },
+  "note": "второй набор: Key=460"
+ },
+ {
+  "id": "a782b526-9e72-4ec9-b95d-d8a98e341442",
+  "url": "https://www.kingtony.com/product/10-PC-Impact-Driver-Set-for-Tool-Chest-Trolley-9-4128FR",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Набор": "10 предметов, ударная отвёртка 1/2\"",
+   "Размер ложемента": "265x185 мм",
+   "Биты": "крестовые PH2 и PH3, шлицевые 8, 9, 10, 11"
+  }
+ },
+ {
+  "id": "2f049566-f106-47ff-b8ce-f0e1871890f7",
+  "url": "https://www.milwaukeetool.eu/en-eu/m18-nrg-pack/m18-nrg-202/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Состав": "2 × M18 B2 (2.0 А·ч), зарядное M12-18C"
+  }
+ },
+ {
+  "id": "db71ba55-95f6-4436-a3ca-f7b780f627fb",
+  "url": "https://www.milwaukeetool.eu/en-eu/mx-fuel-forge-batteries-and-charger-kit/mxf-forgenrg-122/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Состав": "зарядное MXF SC, 2 × MXF HD812 12.0 А·ч",
+   "Время заряда": "около 65 минут"
+  },
+  "note": "4933493549 — версия 220-240 В"
+ },
+ {
+  "id": "bad4876f-f820-4049-8cc0-0ff771fb28fc",
+  "url": "https://uk.milwaukeetool.eu/en-gb/m18-heat-gun/m18-bhg/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Выход на рабочую температуру": "около 6 секунд",
+   "Защита": "REDLINK от перегрузки",
+   "Крюк": "для подвешивания на лестницу",
+   "Аккумуляторы": "все M18"
+  },
+  "note": "страница набора BHG-502C с тем же инструментом BHG-0"
+ }
+]

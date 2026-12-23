@@ -1,0 +1,53 @@
+[
+ {
+  "id": "ecfc6bbc-8d18-4a00-a676-8addc75473c2",
+  "slug": "futorka-3-4-nar-h-1-2-vn-ld-ld-65-507-20h15",
+  "name": "Футорка 3/4\" нар. х 1/2\" вн., LD",
+  "categoryId": "84bf80a3-07b2-46fa-8b23-e8c55e29db95",
+  "specs": {
+   "Диаметр резьбы": "34x12"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "a7e8db5b-8b26-4ede-8cc4-1fbeca4627cb",
+  "slug": "anker-gvozd-fischer-fna-ii-6x30-100-50sht-44119",
+  "name": "Анкер-гвоздь Fischer FNA II 6X30/100 50шт (44119)",
+  "categoryId": "af1f5cd0-1df4-4887-ae6f-273b6fd86f35",
+  "specs": {
+   "Длина, мм": "30",
+   "Конструкция анкера": "С гайкой"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "7e65ab0a-0ea9-402c-8381-97509a2dbffa",
+  "slug": "podnos-universalnyi-bolshoi-33h49-sm-idea-m1111",
+  "name": "Поднос универсальный большой 33х49 см. IDEA",
+  "categoryId": "da99d7c2-0728-43c8-93b6-fc38e0e83a14",
+  "specs": {
+   "Габариты ДxШxВ, см": "10.5 x 4 x 15"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "3d1ce902-d1d9-4cff-a7fe-554adcc49da1",
+  "slug": "avtovizitka-parkovachnaya",
+  "name": "Автовизитка парковачная",
+  "categoryId": "fe6f34a9-c16f-4489-931b-0b4833a61cdf",
+  "specs": {},
+  "descriptionShort": null,
+  "descriptionFull": "",
+  "seoTitle": null,
+  "seoDescription": null
+ }
+]

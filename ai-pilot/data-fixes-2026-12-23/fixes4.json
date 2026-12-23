@@ -1,0 +1,33 @@
+[
+ {
+  "slug": "futorka-3-4-nar-h-1-2-vn-ld-ld-65-507-20h15",
+  "specs": {
+   "Диаметр резьбы": "3/4\"x1/2\""
+  },
+  "url": null,
+  "why": "в названии карточки 3/4\" нар. х 1/2\" вн."
+ },
+ {
+  "slug": "anker-gvozd-fischer-fna-ii-6x30-100-50sht-44119",
+  "specs": {
+   "Длина, мм": "137,5",
+   "Конструкция анкера": "С гвоздевой головкой"
+  },
+  "url": "https://www.fischer-international.com/en/products/steel-fixings/nail-anchor/nail-anchor-fna-ii/nail-anchor-fna-ii/44119-fna-ii-6-x-30-100"
+ },
+ {
+  "slug": "podnos-universalnyi-bolshoi-33h49-sm-idea-m1111",
+  "specs": {
+   "Габариты ДxШxВ, см": "33 x 49 x 3"
+  },
+  "url": null,
+  "why": "название и поле «Габариты» 330x490x30 мм"
+ },
+ {
+  "slug": "avtovizitka-parkovachnaya",
+  "specs": {},
+  "name": "Автовизитка парковочная",
+  "url": null,
+  "why": "опечатка в названии"
+ }
+]
