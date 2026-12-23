@@ -1,0 +1,721 @@
+[
+ {
+  "id": "d2a150a0-eb2d-4fe5-bd14-6aa02d7fbcab",
+  "url": "https://catalog.kingtony.eu/gb/1561",
+  "specs": {
+   "Покрытие": "хром",
+   "Стандарт": "DIN 3120"
+  }
+ },
+ {
+  "id": "47760298-086c-4f43-ac74-6986b982510d",
+  "url": "https://catalog.kingtony.eu/gb/1553",
+  "specs": {
+   "Материал": "сталь S2",
+   "Стандарт": "DIN 7422/3120"
+  }
+ },
+ {
+  "id": "0ee15215-9683-4aeb-88d1-71723bf70f3f",
+  "url": "https://catalog.kingtony.eu/gb/1553",
+  "specs": {
+   "Материал": "сталь S2",
+   "Стандарт": "DIN 7422/3120"
+  }
+ },
+ {
+  "id": "f832987a-5c17-4143-b8ba-4fea22c8123a",
+  "url": "https://www.kingtony.com/product_detail.php?uID=2&cID=134&Key=202",
+  "specs": {
+   "Шлиц": "8 x 1,2 мм",
+   "Стандарт": "DIN 5264/3120"
+  }
+ },
+ {
+  "id": "11c4dddb-a8de-482f-860b-b4e6bd5dea3c",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/pipe-clamps/u-bolt-pipe-hanger/u-bolt-etr/24425-etr-70-82",
+  "specs": {
+   "Покрытие": "электроцинк"
+  }
+ },
+ {
+  "id": "8ba4a2a7-c90d-401c-8fbd-2b5faeff3507",
+  "url": "https://uk.milwaukeetool.eu/en-gb/1-2-shockwave-impact-duty-automotive-impact-sockets/",
+  "specs": {
+   "Материал": "легированная сталь"
+  }
+ },
+ {
+  "id": "45f38dc8-4a78-4535-98a0-acdc5051301a",
+  "url": "https://www.thorvik.ru/catalog/item/001011002/5843304/lp00200-passatiji-s-dvuhkomponentniymi-rukoyatkami-200-mm-thorvik",
+  "specs": {
+   "Материал": "легированная сталь, рабочие поверхности закалены"
+  }
+ },
+ {
+  "id": "e0587ed8-277e-4cf6-a2d2-e0a5ef9216ec",
+  "url": "https://www.kingtony.com/product/Spot-Weld-Drill-Bit-7E511",
+  "specs": {
+   "Материал": "HSS M35"
+  }
+ },
+ {
+  "id": "27ae5a5f-9518-4a14-9aab-45a63fb0e6c1",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "2.3",
+   "Общая длина, мм": "53",
+   "Рабочая длина, мм": "27",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-G"
+  }
+ },
+ {
+  "id": "5c38e6c8-3110-4d0c-8453-89d4a53df16e",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "3.3",
+   "Общая длина, мм": "65",
+   "Рабочая длина, мм": "36",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-G"
+  }
+ },
+ {
+  "id": "863f22ae-c5cf-4c44-b8c5-1a663f35cb67",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "6.7",
+   "Общая длина, мм": "101",
+   "Рабочая длина, мм": "63",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-G"
+  }
+ },
+ {
+  "id": "4c5e59c2-8509-48d6-a9d1-5c1a781a441f",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "1.4",
+   "Общая длина, мм": "40",
+   "Рабочая длина, мм": "18",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-G"
+  }
+ },
+ {
+  "id": "321caae6-0873-4290-a833-18948a60c588",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "1.7",
+   "Общая длина, мм": "43",
+   "Рабочая длина, мм": "20",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-G"
+  }
+ },
+ {
+  "id": "c25a0c1f-e280-49db-8e6c-e4d99edb682b",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "4.4",
+   "Общая длина, мм": "80",
+   "Рабочая длина, мм": "47",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-G"
+  }
+ },
+ {
+  "id": "ab7d8b4c-862e-4fc3-959f-f1424cf93bf3",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "1.5",
+   "Общая длина, мм": "40",
+   "Рабочая длина, мм": "18",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-R, катаные, оксидированные"
+  }
+ },
+ {
+  "id": "0142cad3-ffa4-411e-a7dd-f2a9d0416a5b",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "1.1",
+   "Общая длина, мм": "36",
+   "Рабочая длина, мм": "14",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-G"
+  }
+ },
+ {
+  "id": "1e92a2a8-bddb-4c5b-af2a-b68d2dac92b8",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "1.5",
+   "Общая длина, мм": "40",
+   "Рабочая длина, мм": "18",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-G"
+  }
+ },
+ {
+  "id": "0e72aca4-4ca1-4e71-8580-227b2ab42bfc",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "2.2",
+   "Общая длина, мм": "53",
+   "Рабочая длина, мм": "27",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-G"
+  }
+ },
+ {
+  "id": "228f5994-d2a5-438e-937d-e71adaea5f78",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "5.0",
+   "Общая длина, мм": "86",
+   "Рабочая длина, мм": "52",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-R, катаные, оксидированные"
+  }
+ },
+ {
+  "id": "f9769485-9d76-43ac-bb2b-e0522697f32d",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "1.2",
+   "Общая длина, мм": "38",
+   "Рабочая длина, мм": "16",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-G"
+  }
+ },
+ {
+  "id": "5424513f-693a-4be4-9278-ce8b1145b78f",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "5.5",
+   "Общая длина, мм": "93",
+   "Рабочая длина, мм": "57",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-G"
+  }
+ },
+ {
+  "id": "a9694e00-1316-4cea-978b-5d160069688a",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "4.9",
+   "Общая длина, мм": "86",
+   "Рабочая длина, мм": "52",
+   "Стандарт": "DIN 338",
+   "Материал": "HSS-G"
+  }
+ },
+ {
+  "id": "17407688-c424-4ee0-ab22-3d158821cf20",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "12.0",
+   "Общая длина, мм": "151",
+   "Рабочая длина, мм": "101",
+   "Стандарт": "DIN 338",
+   "Хвостовик": "3 грани (от 5 мм)"
+  }
+ },
+ {
+  "id": "012711b4-8eb7-428c-9092-d469fee64d29",
+  "url": "https://pittools.ru/catalog/bury_sds_plus/bur_po_betonu_sds_plus_4power_p_i_t_amas01_1231p_12x310_mm_4_rezh_kromki_4_kh_zakhodnaya_spiral_/",
+  "specs": {
+   "Диаметр, мм": "12",
+   "Хвостовик": "SDS-Plus"
+  }
+ },
+ {
+  "id": "f268c3db-760b-40d0-9c4b-6036da9deaef",
+  "url": "https://pittools.ru/catalog/po_metallu_1/sverlo_po_metallu_samotsentriruyushcheesya_p_i_t_drua_amed16_0006a_hss_6_5mm_101kh63mm_sharkstep_/",
+  "specs": {
+   "Диаметр, мм": "6.5",
+   "Материал": "HSS DIN338",
+   "Хвостовик": "трёхгранный"
+  }
+ },
+ {
+  "id": "87679f07-28e4-4b4c-ae9c-6465585b56d7",
+  "url": "https://pittools.ru/catalog/po_metallu_1/sverlo_po_metallu_stupenchatoe_p_i_t_4_30mm_14_stupeney_s_shagom_2mm_hss_amed09_0430_/",
+  "specs": {
+   "Диаметр, мм": "4-30",
+   "Материал": "HSS M2",
+   "Хвостовик": "шестигранный"
+  }
+ },
+ {
+  "id": "864c7fe3-6400-4e63-8641-21298b2ec177",
+  "url": "https://pittools.ru/catalog/nabory_sverl/nabor_sverl_po_betonu_p_i_t_10_sht_3_0_12_0mm_keys_aset02_010a_/",
+  "specs": {
+   "Хвостовик": "круглый"
+  }
+ },
+ {
+  "id": "9955d394-0d16-4169-b944-7ecc3cabf6b4",
+  "url": "https://pittools.ru/catalog/po_metallu_1/sverlo_po_metallu_stupenchatoe_p_i_t_advance_4_20mm_shag_9kh2mm_4_spirali_hex1_4_amed17_0420_/",
+  "specs": {
+   "Диаметр, мм": "4-20",
+   "Покрытие": "TiAlN",
+   "Хвостовик": "HEX 1/4\" (6,35 мм)",
+   "Материал": "M2"
+  }
+ },
+ {
+  "id": "eb982c13-01fc-4ba0-95d8-46c0969faa65",
+  "url": "https://pittools.ru/catalog/bury_sds_plus/bur_po_betonu_sds_plus_p_i_t_6x160_mm_2_rezhushchie_kromki_4_kh_zakhodnaya_spiral_amas01_0616_/",
+  "specs": {
+   "Диаметр, мм": "6",
+   "Хвостовик": "SDS-Plus"
+  }
+ },
+ {
+  "id": "6e1d3b94-2bb4-4027-9de6-7bb77a409ac8",
+  "url": "https://pittools.ru/catalog/bury_sds_plus/bur_po_betonu_sds_plus_p_i_t_12x450_mm_2_rezhushchie_kromki_4_kh_zakhodnaya_spiral_amas01_1245_/",
+  "specs": {
+   "Диаметр, мм": "12",
+   "Хвостовик": "SDS-Plus"
+  }
+ },
+ {
+  "id": "6ac9a3a5-292e-4132-9bd3-d216d0e46673",
+  "url": "https://pittools.ru/catalog/bury_sds_plus/bur_po_betonu_sds_plus_p_i_t_10x210_mm_2_rezhushchie_kromki_4_kh_zakhodnaya_spiral_amas01_1021_/",
+  "specs": {
+   "Диаметр, мм": "10",
+   "Хвостовик": "SDS-Plus"
+  }
+ },
+ {
+  "id": "0cd95b24-09b7-4ed3-965d-c5cd14ff036d",
+  "url": "https://pittools.ru/catalog/bury_sds_plus/bur_po_betonu_sds_plus_p_i_t_6x110_mm_2_rezhushchie_kromki_4_kh_zakhodnaya_spiral_amas01_0611_/",
+  "specs": {
+   "Диаметр, мм": "6",
+   "Хвостовик": "SDS-Plus"
+  }
+ },
+ {
+  "id": "c257b5b3-ab1d-4e51-a8f9-6fca632070e9",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/hexagonal-connector-vm",
+  "specs": {
+   "Длина, мм": "40",
+   "Резьба": "М12",
+   "Покрытие": "электроцинк"
+  }
+ },
+ {
+  "id": "c54cff2b-93f1-481e-966b-b811972bf677",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/channel-system-universal-fus/connectors/channel-nut-fcn-clix-m/559762-fcn-clix-m-8",
+  "specs": {
+   "Толщина, мм": "6",
+   "Материал": "сталь S235JR, PA6"
+  }
+ },
+ {
+  "id": "70f998ac-aa2d-4662-a980-6d39a8c4bb21",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/hexagonal-connector-vm",
+  "specs": {
+   "Длина, мм": "25",
+   "Резьба": "М6",
+   "Покрытие": "электроцинк"
+  }
+ },
+ {
+  "id": "33345e72-c0c3-4c84-8633-37c3cc77df88",
+  "url": "https://www.thorvik.ru/catalog/item/001007003/5843091/sdl3075-otvertka-sterjnevaya-shlitsevaya-sl3h75-mm-thorvik",
+  "specs": {
+   "Толщина жала, мм": "0.5",
+   "Общая длина, мм": "157",
+   "Вес, кг": "0.03",
+   "Стандарт": "DIN 5262, ГОСТ 17199-88"
+  }
+ },
+ {
+  "id": "a1f762f1-1d3b-4584-92c6-cf888d81818d",
+  "url": "https://www.thorvik.ru/catalog/item/001007002/5843204/sdp2038-otvertka-sterjnevaya-krestovaya-ph2x38-mm-thorvik",
+  "specs": {
+   "Общая длина, мм": "98",
+   "Стандарт": "DIN 5262"
+  }
+ },
+ {
+  "id": "4b23adb5-1322-4a29-84e7-9a2c82c8bdb2",
+  "url": "https://pittools.ru/catalog/stalnye_1/nabor_sharoshek_stalnykh_po_derevu_plastiku_montazhnoy_pene_p_i_t_10sht_khvostovik_6_mm_apls13_10pc_/",
+  "specs": {
+   "Хвостовик": "цилиндрический 6 мм"
+  }
+ },
+ {
+  "id": "2d8b273f-f8d3-498d-a586-4996fb07af69",
+  "url": "https://www.dewalt.co.uk/en-gb/product/dcs369nt-xj/18v-xr-brushless-compact-reciprocating-saw-tool-only",
+  "specs": {
+   "Напряжение, В": "18"
+  }
+ },
+ {
+  "id": "da0a47e0-63ad-432b-ab7f-7db7d68e7c11",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "26",
+   "Рабочая длина, мм": "50",
+   "Хвостовик": "Weldon 19 мм",
+   "Материал": "HSS, толстостенная"
+  }
+ },
+ {
+  "id": "05f10d9d-b430-4fe8-a598-3a97054b7fd5",
+  "url": "https://pittools.ru/catalog/akkumulyatory_1/akkumulyator_onepower_p_i_t_ph20_8_0_20v_8ach_144_vt_ch_li_ion_21700_inr_ind_zaryada_cell_control_/",
+  "specs": {
+   "Напряжение, В": "20"
+  }
+ },
+ {
+  "id": "0e1b15e2-f2f2-48da-bb17-292a71c8452b",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Общая длина, мм": "90",
+   "Рабочая длина, мм": "50",
+   "Хвостовик": "круглый 8 мм",
+   "Стандарт": "DIN 74836"
+  }
+ },
+ {
+  "id": "0bb8595a-be06-46d0-bf29-59cf9cc2eccc",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "30",
+   "Общая длина, мм": "152",
+   "Хвостовик": "1/4 дюйма шестигранный (DIN E 6.3)"
+  }
+ },
+ {
+  "id": "5efb9796-4431-4436-a616-1fd4aa385e4b",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "26",
+   "Общая длина, мм": "152",
+   "Хвостовик": "1/4 дюйма шестигранный (DIN E 6.3)"
+  }
+ },
+ {
+  "id": "4f1d5ca0-52e8-4d19-9581-db49ef3f8a9f",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "32",
+   "Общая длина, мм": "152",
+   "Хвостовик": "1/4 дюйма шестигранный (DIN E 6.3)"
+  }
+ },
+ {
+  "id": "82577006-d3bb-4258-a06e-4d9e5151157a",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "20",
+   "Общая длина, мм": "400",
+   "Хвостовик": "1/4 дюйма шестигранный (DIN E 6.3)"
+  }
+ },
+ {
+  "id": "7400e404-08b9-4238-8279-f99f3461eb61",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Рабочая длина, мм": "385",
+   "Хвостовик": "шестигранник 11 мм"
+  }
+ },
+ {
+  "id": "3d9b7907-2241-40bf-9c25-5630d8540091",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Рабочая длина, мм": "155",
+   "Хвостовик": "шестигранник 11 мм"
+  }
+ },
+ {
+  "id": "1c367384-1767-4926-b34f-ce76cf249ca3",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Рабочая длина, мм": "400"
+  }
+ },
+ {
+  "id": "c045cf86-ca82-4409-b417-cbc91f6e1512",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Рабочая длина, мм": "950"
+  }
+ },
+ {
+  "id": "86479f5a-0d89-49ee-a807-8019a20f5f79",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Рабочая длина, мм": "950"
+  }
+ },
+ {
+  "id": "454d8629-ae75-40cc-9fe4-b6d025056ee7",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Рабочая длина, мм": "400"
+  }
+ },
+ {
+  "id": "97a12f02-c362-4101-b70b-c775ce28f707",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Рабочая длина, мм": "100"
+  }
+ },
+ {
+  "id": "e3969c67-b680-4633-a7fc-58cfaa90a41a",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Рабочая длина, мм": "250"
+  }
+ },
+ {
+  "id": "ba48d0db-7c69-4447-a718-71ceb00ba618",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Рабочая длина, мм": "200"
+  }
+ },
+ {
+  "id": "ff80e72b-2e98-4cff-8109-993d18f8235b",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Рабочая длина, мм": "50"
+  }
+ },
+ {
+  "id": "1090c99b-9294-407e-8d1a-43f81844f663",
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf",
+  "specs": {
+   "Диаметр, мм": "17"
+  }
+ },
+ {
+  "id": "13bf688b-11bd-4947-a7c2-4035ab1f7896",
+  "url": "https://www.workprotool.com/hand-tools/cutting-tools/knife/auto-loading-snap-off-knife.html",
+  "specs": {
+   "Длина, мм": "175"
+  }
+ },
+ {
+  "id": "8129e8af-2d7c-41c0-929a-156f2037d9ec",
+  "url": "https://es.workprotool.com/hand-tools/cutting-tools/snap-off-knives-blades/autoload-snap-off-knife.html",
+  "specs": {
+   "Длина, мм": "135",
+   "Вес, г": "49"
+  }
+ },
+ {
+  "id": "7344cb26-05f7-40ee-90b7-e6f19752582d",
+  "url": "https://uk.milwaukeetool.eu/en-gb/17pc-tap-and-die-metric-set/",
+  "specs": {
+   "Покрытие": "чёрное оксидирование"
+  }
+ },
+ {
+  "id": "c3600b70-abf7-412f-b8d7-c2e4668a39a4",
+  "url": "https://fr.milwaukeetool.eu/fr-fr/accessoires-scies-cloches-hole-dozer/",
+  "specs": {
+   "Хвостовик": "SDS-plus"
+  }
+ },
+ {
+  "id": "bce4ff2a-b6b9-4d06-b572-1df506cd323c",
+  "url": "https://www.milwaukeetool.com/48-22-7112",
+  "specs": {
+   "Материал": "сталь, закалённые губки"
+  }
+ },
+ {
+  "id": "093a7e67-368f-4456-b55d-89ff35be62f6",
+  "url": "https://www.thorvik.ru/catalog/item/008001004001/121518074/tdb025-sverlo-spiralnoe-po-metallu-hss-d25-mm-thorvik",
+  "specs": {
+   "Стандарт": "DIN 338 тип N, ГОСТ 10902-77",
+   "Материал": "HSS"
+  }
+ },
+ {
+  "id": "eff70a02-3f05-402f-b592-3a223ad93cfa",
+  "url": "https://www.bosch-professional.com/ch/de/sds-plus-5-hammerbohrer-2869024-ocs-ac/",
+  "specs": {
+   "Диаметр, мм": "8",
+   "Рабочая длина, мм": "250",
+   "Общая длина, мм": "315",
+   "Хвостовик": "SDS-plus"
+  }
+ },
+ {
+  "id": "d34fe786-a826-4d53-9014-083644f41cbd",
+  "url": "https://www.bosch-professional.com/ch/de/sds-plus-5-hammerbohrer-2869024-ocs-ac/",
+  "specs": {
+   "Диаметр, мм": "14",
+   "Рабочая длина, мм": "400",
+   "Хвостовик": "SDS-plus"
+  }
+ },
+ {
+  "id": "0ddc254a-7bcc-4c4f-88ba-1490083069f7",
+  "url": "https://www.bosch-professional.com/bo/es/brocas-helicoidales-de-hss-pointteq-con-vastago-cilindrico-2868253-ocs-ac/",
+  "specs": {
+   "Диаметр, мм": "3,2",
+   "Хвостовик": "Цилиндрический",
+   "Рабочая длина, мм": "36",
+   "Общая длина, мм": "65",
+   "Материал": "HSS"
+  }
+ },
+ {
+  "id": "49af061d-fe5c-4b62-a67d-3b0c194e9747",
+  "url": "https://www.bosch-professional.com/gb/media/service_relaunch/downloads/kataloge/2024_ac/20231115_1133_rc_gb_en-web.pdf#page=31",
+  "specs": {
+   "Диаметр, мм": "6",
+   "Рабочая длина, мм": "57",
+   "Общая длина, мм": "93",
+   "Материал": "HSS-Co, 5% кобальта",
+   "Стандарт": "DIN 338"
+  }
+ },
+ {
+  "id": "28fbc09e-d12f-4875-9a49-624d9024ab56",
+  "url": "https://www.bosch-professional.com/gb/en/pro-stainless-steel-hss-co-twist-drill-bit-3089844-ocs-ac/",
+  "specs": {
+   "Диаметр, мм": "4,2",
+   "Рабочая длина, мм": "43",
+   "Общая длина, мм": "75",
+   "Материал": "HSS-Co"
+  }
+ },
+ {
+  "id": "dcb18697-878e-44fe-aa91-1ef8033350dc",
+  "url": "https://www.cutoptools.com/cutop-russia/cutop-profi-150x2-0x22-2mm-clear-the-groove.html",
+  "specs": {
+   "Толщина, мм": "2,0"
+  }
+ },
+ {
+  "id": "75f6e2ce-ea1d-41cf-9152-94160bd62bf2",
+  "url": "https://www.cutoptools.com/cutop-russia/cutop-profi-180x2-5x22-2mm-durable-and-long.html",
+  "specs": {
+   "Толщина, мм": "2,5"
+  }
+ },
+ {
+  "id": "84d74f92-90b2-41b4-b9e4-e1f60d9e9351",
+  "url": "https://www.fischer.de/-/media/fixing-systems/rebrush/fide/service/informationsmaterial/documents/kataloge/katalog-installationssysteme.pdf#page=130",
+  "specs": {
+   "Резьба": "М10",
+   "Класс прочности": "8.8",
+   "Покрытие": "Гальваническое цинкование"
+  }
+ },
+ {
+  "id": "f25bce16-bc2c-4343-a6d2-f17fe2b709a9",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/hexagonal-screw-sks/537681-sks-m10-x-25-hdg",
+  "specs": {
+   "Резьба": "М10",
+   "Размер под ключ, мм": "17",
+   "Покрытие": "Горячее цинкование",
+   "Класс прочности": "8.8",
+   "Стандарт": "DIN EN ISO 4017"
+  }
+ },
+ {
+  "id": "16d013f8-a3f5-48ca-960d-2cf20696ca8e",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/reduction-piece-rd/504399-rd-m16-m12",
+  "specs": {
+   "Размер под ключ, мм": "24",
+   "Покрытие": "Гальваническое цинкование"
+  }
+ },
+ {
+  "id": "4f5cd12c-1b0d-4fa4-8051-e0ae6c90444d",
+  "url": "https://www.fischer.co.uk/en-gb/products/installation-systems/channel-system/channel-system-universal-fus/construction-elements/angle-fitting-pfaf/535267-pfaf-4",
+  "specs": {
+   "Покрытие": "Гальваническое цинкование"
+  }
+ },
+ {
+  "id": "2acded5a-c2c0-4a96-ab1a-48f75431e609",
+  "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/01238-25-11-catalogue-samontec-bd-2026.pdf#page=105",
+  "specs": {
+   "Покрытие": "Гальваническое цинкование"
+  }
+ },
+ {
+  "id": "43b9a2b6-0eb8-4e75-95a1-5740ceb22471",
+  "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/01238-25-11-catalogue-samontec-bd-2026.pdf#page=105",
+  "specs": {
+   "Покрытие": "Гальваническое цинкование"
+  }
+ },
+ {
+  "id": "4079f5a9-6663-4ebd-a832-dcf43aab709d",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/pipe-clamps/u-bolt-pipe-hanger/u-bolt-etr/24416-etr-12-17",
+  "specs": {
+   "Резьба": "M6, М6",
+   "Покрытие": "Гальваническая оцинковка"
+  }
+ },
+ {
+  "id": "083e8384-ff8f-4108-a079-7577f284b42e",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/pipe-clamps/u-bolt-pipe-hanger/u-bolt-etr/24424-etr-66-76",
+  "specs": {
+   "Резьба": "M10, М10",
+   "Покрытие": "Гальваническая оцинковка"
+  }
+ },
+ {
+  "id": "21b2dc2f-fac6-4cda-a92a-2b10e65242cb",
+  "url": "https://www.fischer.de/de-de/produkte/installationssysteme/gleitelemente/pendelhaenger-pdh-pdh-k/pdh-k-gvz-pendelhaenger/68267-pdh-k-m8",
+  "specs": {
+   "Покрытие": "Гальваническая оцинковка, от 5 мкм"
+  }
+ },
+ {
+  "id": "6318c80f-344e-459e-9b8e-acea9f02da33",
+  "url": "https://www.fischer.co.uk/en-gb/products/installation-systems/pipe-clamps/single-screw-pipe-clamps/hinged-pipe-clamp-fgrs/537212-fgrs-8-11",
+  "specs": {
+   "Покрытие": "Гальваническая оцинковка"
+  }
+ },
+ {
+  "id": "c7638359-916d-4e3c-9964-0b5166c09613",
+  "url": "https://www.kingtony.com/upload/file/pdf/2021/new_21.pdf",
+  "specs": {
+   "Длина, мм": "260"
+  }
+ },
+ {
+  "id": "8a8cf397-c1d9-4bf6-af8e-3fa27401f3c4",
+  "url": "https://www.thorvik.ru/catalog/item/001007002/1501188913/sdp0100-otvertka-sterjnevaya-krestovaya-ph0x100-mm-thorvik",
+  "specs": {
+   "Общая длина, мм": "182",
+   "Материал стержня": "хромованадиевая сталь",
+   "Вес, кг": "0.03"
+  }
+ },
+ {
+  "id": "658558de-40e1-4051-9d20-767f556baa3c",
+  "url": "https://daewoo-power.ru/catalog/sadovaya_tehnika/snegouborshiki/akkumulyatornye/21v_li_ion/",
+  "specs": {
+   "Напряжение, В": "21",
+   "Вес, кг": "4.7"
+  }
+ },
+ {
+  "id": "6a5ec438-39e0-4e1a-9437-1a7f99e0f371",
+  "url": "https://pittools.ru/catalog/diski_otreznye_turbo/",
+  "specs": {
+   "Диаметр, мм": "125"
+  }
+ }
+]
