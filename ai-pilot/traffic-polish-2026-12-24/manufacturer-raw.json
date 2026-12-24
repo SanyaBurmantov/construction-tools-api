@@ -1,0 +1,816 @@
+[
+ {
+  "id": "68205822-749c-49a3-909e-78de122e1137",
+  "url": "https://decorix.ru/catalog/gruntovki/decorix-akrilprimer-780",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Объём, мл": "780",
+   "Время высыхания на отлип, мин": "20-30",
+   "Время полного высыхания, ч": "24",
+   "Расход, м²": "4-6"
+  },
+  "note": "Акриловая матовая грунтовка; 0154-10 DX серая, -24 белая, -02 чёрная. Металл, керамика, бетон, кирпич, камень, штукатурка, пластик, древесина, стекло, картон."
+ },
+ {
+  "id": "6ab50597-ab68-4113-9dfa-99e3e747bffe",
+  "url": "https://decorix.ru/catalog/emali/decorix-universal-780-gloss",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Объём, мл": "780",
+   "Время высыхания на отлип, мин": "20-30",
+   "Время полного высыхания, ч": "24",
+   "Расход, м²": "5-6",
+   "Цвет по RAL": "9003"
+  },
+  "note": "0118-21 DX белый глянцевый, акриловые смолы, стойкость к выцветанию."
+ },
+ {
+  "id": "872d0365-4bfa-44c7-92ac-cf41cc205671",
+  "url": "https://decorix.ru/catalog/avtoemali/mc-emal-dlya-supportov-termostojkaya",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Объём, мл": "520",
+   "Термостойкость, °C": "300",
+   "Время высыхания на отлип, мин": "10-15",
+   "Время полного высыхания, ч": "не менее 1",
+   "Расход, м²": "2-3",
+   "Марка по производителю": "MobiCAR"
+  },
+  "note": "0510-01 MC красный глянцевый, термостойкие силиконовые смолы; для суппортов и барабанов. Бренд на сайте пишется MobiCAR."
+ },
+ {
+  "id": "353bf651-45f4-4a8b-9ad0-8e8f593fae49",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33861-200.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "28"
+  },
+  "note": "Bearing 033631-C27; та же позиция в схеме 33671-160"
+ },
+ {
+  "id": "1d0cb6ad-25f1-48c9-ae94-a9dd6bfb4fd8",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33861-200.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "2"
+  },
+  "note": "Inside Trigger 033861-A02; в 33671-160 — Trigger"
+ },
+ {
+  "id": "b8f554e5-0911-4a1f-9f40-caa120010521",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33812-150.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "1"
+  },
+  "note": "Backhead Assembly (incl. 2A)"
+ },
+ {
+  "id": "49ef17c5-6eee-4c3c-881d-a960e971705a",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33832-180.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "TK-05"
+  },
+  "note": "Hammer Case Assembly (incl. 41.43.47)"
+ },
+ {
+  "id": "23fb2354-5bc1-4e46-9ff6-6bb929f3ef81",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33832-180.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "37",
+   "Количество на гайковерт, шт": "2"
+  },
+  "note": "Hammer"
+ },
+ {
+  "id": "c1e3b94f-b834-4fcc-8e71-308e4778b477",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33832-180.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "36"
+  },
+  "note": "Hammer Frame; молоты 37, пальцы 35 отдельно"
+ },
+ {
+  "id": "14cb9bce-1e35-4b6d-8313-7364d3dd0767",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33812-150.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "27"
+  },
+  "note": "Rotor; лопатки 26 — 6 шт"
+ },
+ {
+  "id": "9e26f7ca-b66d-41eb-817f-2fa3d4a5ddcc",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33812-150.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "28"
+  },
+  "note": "Cylinder"
+ },
+ {
+  "id": "61e6f46e-52e2-4281-9a50-a6222ac26dfd",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33812-150.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "31"
+  },
+  "note": "Bearing, входит в End Plate Assembly 30"
+ },
+ {
+  "id": "715f0a9a-0b80-40b0-9330-251b08cebd1c",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33861-200.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "41"
+  },
+  "note": "Hammer Case Assembly"
+ },
+ {
+  "id": "c2523864-5b52-4bf5-822b-4d237d965eba",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33861-200.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "33"
+  },
+  "note": "Hammer Frame; молотки 38 ×2, пальцы 34 ×2"
+ },
+ {
+  "id": "a18034cb-5fd0-4c89-b251-2eb6353271a1",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33861-200.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "23"
+  },
+  "note": "Rotor; лопатки 24 — 6 шт"
+ },
+ {
+  "id": "925bff05-b54f-4b60-902a-04987c699e84",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33861-200.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "1"
+  },
+  "note": "Backhead Assembly"
+ },
+ {
+  "id": "a27ee31b-3df0-45f9-9882-9bdb48bd31a9",
+  "url": "https://www.kingtony.com/upload/file/member/User-guide/Pneumatic/33812-150.pdf",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "3"
+  },
+  "note": "Throttle Valve Stem; та же в 33832-180"
+ },
+ {
+  "id": "2eacaeaa-a5ee-4d3c-b746-e1328ba29cfc",
+  "url": "https://www.mighty-seven.com/download_file/843",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "28"
+  },
+  "note": "Gasket, схема NC-4236/NC-4246"
+ },
+ {
+  "id": "7e19754c-c3f3-4aa6-aac0-ebecc05c1ad0",
+  "url": "https://www.mighty-seven.com/download_file/329",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция по схеме": "47"
+  },
+  "note": "O-Ring, схема NC-8311/NC-8351"
+ },
+ {
+  "id": "1b003e64-b524-49d6-888c-890d817e722f",
+  "url": "https://www.kingtony.com/cn/e_catalog/files/basic-html/page69.html",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Ширина рулона, мм": "280",
+   "Серия тележки": "SQUAD"
+  },
+  "note": "Стр. 69: фото под 87SQ3-51 — держатель рулона, под 87SQ3-42 — бак, а подписи под ними переставлены; «For paper roll within 280mm wide» относится к Paper holder. 87SQ3-51 = Paper holder и на https://www.kingtony.com/promote/SQUAD-Series-Model-D-7-Drawers-Bumper-Type-Tool-Trolley-87SQ31-7B-BK."
+ },
+ {
+  "id": "60dbc7bc-6666-4557-9de9-8e2f119854fa",
+  "url": "https://www.kingtony.com/e_catalog/files/basic-html/page344.html",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Передаточное отношение усилителя 34688": "5:1",
+   "Входной квадрат усилителя, дюймы": "3/4",
+   "Выходной квадрат усилителя, дюймы": "1",
+   "Макс. входной момент, Нм": "540",
+   "Макс. выходной момент, Нм": "2700",
+   "Точность усилителя, %": "±5"
+  },
+  "note": "34688-P03 — адаптер в составе 34688, с функцией ограничения момента; числа относятся к усилителю."
+ },
+ {
+  "id": "3c6586e8-ef8f-48dd-be24-1198023fd1de",
+  "url": "https://www.kingtony.com/e_catalog/files/basic-html/page476.html",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Мощность паяльника, Вт": "60",
+   "Диаметр, мм": "6",
+   "Вес, г": "16"
+  },
+  "note": "Все жала залужены. Форму -3 не берём: заголовок «Conical Type» общий на три артикула, а на фото у -3 конец срезан гранями."
+ },
+ {
+  "id": "73d7aa5b-3c18-4ad3-ac5b-98c663db9eb2",
+  "url": "https://www.milwaukeetool.eu/en-eu/circular-saw-blade-wood/",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Диаметр, мм": "190",
+   "Посадочный диаметр, мм": "30",
+   "Ширина пропила, мм": "1.8",
+   "Число зубьев": "24",
+   "Форма зуба": "ATB"
+  },
+  "note": "CSB P W 190 x 30 x 1.8 x 24ATB"
+ },
+ {
+  "id": "b0636ce1-a437-4141-b817-6099fa5a7cce",
+  "url": "https://za.milwaukeetool.eu/en-za/system-attachmens-diamond-cores/",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Резьба коронок": "1 1/4\" UNC"
+  },
+  "note": "Core Lifter, carrying handle for heavy and large diamond core drill tubes with 1 1/4\" UNC external thread. Внутренняя резьба на странице искажена, не использована."
+ },
+ {
+  "id": "8769f639-dab9-45fd-8953-742ccb5f92ae",
+  "url": "https://www.mighty-seven.com/download_file/280",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Rear Plate"
+  }
+ },
+ {
+  "id": "74870d10-a5f8-453e-a962-3b01a86266ee",
+  "url": "https://www.mighty-seven.com/download_file/282",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Motor Housing"
+  }
+ },
+ {
+  "id": "7cba73aa-f5c5-4f22-945b-9e2896f8cf3b",
+  "url": "https://www.mighty-seven.com/download_file/282",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Hammer (2pcs)"
+  }
+ },
+ {
+  "id": "135953c9-3e2d-4554-a423-a6f76af73ec5",
+  "url": "https://www.mighty-seven.com/download_file/269",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Лопастей в роторе NC-4226": "6"
+  }
+ },
+ {
+  "id": "70969e36-bbe0-497e-a981-75fe88fbe862",
+  "url": "https://www.mighty-seven.com/download_file/468",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Инструмент": "QB-311, ленточная шлифмашинка",
+   "Деталь по деталировке": "Spring Pin (M2.5x10), QB-311P43"
+  }
+ },
+ {
+  "id": "d4898c26-c7de-474f-92b6-9590aa42bc1c",
+  "url": "https://www.mighty-seven.com/download_file/280",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Hammer Pin (2pcs)",
+   "Соседние позиции": "Hammer Cage P09, Hammer Dog T10"
+  }
+ },
+ {
+  "id": "94fd6a85-9dc5-4fc2-af81-135cee456bfe",
+  "url": "https://www.mighty-seven.com/download_file/547",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Punch",
+   "Матрица": "QG-103P40",
+   "Привод": "редуктор, Crank Shaft P32, Cam P33"
+  }
+ },
+ {
+  "id": "aa071457-35df-46c1-847d-8105fc80fd26",
+  "url": "https://www.mighty-seven.com/download_file/388",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Stroke Set Adaptor M4",
+   "Резьбовой стержень М4": "PB-2402P01B"
+  }
+ },
+ {
+  "id": "52e97418-4601-45d4-998c-b5f5cc9bc829",
+  "url": "https://www.mighty-seven.com/download_file/388",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Back Up Ring",
+   "Кольца узла": "PB-2402T12"
+  }
+ },
+ {
+  "id": "8bd54510-c3e3-4aef-a920-44c25dbf308d",
+  "url": "https://www.mighty-seven.com/download_file/388",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Back Up Ring",
+   "Кольца узла": "PB-2402T32"
+  }
+ },
+ {
+  "id": "52a07329-0da8-4623-966a-044b2267ef53",
+  "url": "https://www.mighty-seven.com/download_file/367",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Piston Rod Guide"
+  }
+ },
+ {
+  "id": "112631a1-2022-4890-b25d-3f5c880f0d92",
+  "url": "https://www.mighty-seven.com/download_file/373",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "PU Hose",
+   "Штуцеры": "PA-301VT77"
+  }
+ },
+ {
+  "id": "bdaa3891-4e0a-4384-b043-74175b1b402e",
+  "url": "https://www.mighty-seven.com/download_file/418",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Puncher Guide",
+   "Боёк": "QA-511P12",
+   "Кольцо": "QA-511P13"
+  }
+ },
+ {
+  "id": "e7a92751-1c26-40ab-8c30-4edfbcd58be9",
+  "url": "https://www.mighty-seven.com/download_file/521",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Bush (10x10) (2PCS)",
+   "Задняя втулка": "QD-291P18"
+  }
+ },
+ {
+  "id": "cc5944a1-e9da-4449-83b4-e575aa8cf74b",
+  "url": "https://www.mighty-seven.com/download_file/521",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Valve Case",
+   "Соседние позиции": "Valve Sleeve QD-291P20, Actuate Valve QD-291P21"
+  }
+ },
+ {
+  "id": "18b52aba-2ba7-4c6f-92df-bbd4c763c783",
+  "url": "https://www.mighty-seven.com/download_file/546",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Spacer (2 pcs)"
+  }
+ },
+ {
+  "id": "d33c736b-1049-42da-aad0-e08cca57276e",
+  "url": "https://www.mighty-seven.com/download_file/548",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Throttle Bushing",
+   "Кольца": "QG-202T09"
+  }
+ },
+ {
+  "id": "a5ee9528-defe-461e-8d0a-bc6afa6c3127",
+  "url": "https://www.mighty-seven.com/download_file/668",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Инструмент": "SX-2101, Twister Gun",
+   "Деталь по деталировке": "Gasket (крышка бачка)"
+  }
+ },
+ {
+  "id": "6ad99acb-a49e-409b-aadf-70bd1b773b58",
+  "url": "https://www.mighty-seven.com/download_file/349",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Инструмент": "NE-421, трещотка 1/2\"",
+   "Деталь по деталировке": "позиция 15 — Ratchet Anvil",
+   "Коленчатый вал": "NE-421P30"
+  }
+ },
+ {
+  "id": "851f7f43-1340-4ef1-8aa7-eaa5bfb3138c",
+  "url": "https://www.mighty-seven.com/download_file/528",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Rotor",
+   "Лопатки": "QE-343T17, 5 шт"
+  }
+ },
+ {
+  "id": "089d6bf9-7891-4316-8503-7bcb9016a9a9",
+  "url": "https://www.thorvik.ru/catalog/item/976985775/tbs1213-klyuch-trubchatiyy-12x13-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Габарит рабочей части, мм": "19х20,5",
+   "Диаметр отверстия под вороток, мм": "8,5",
+   "Длина, мм": "140",
+   "Вес, кг": "0,084"
+  },
+  "note": "Таблица размеров семьи TBS, строка этого артикула."
+ },
+ {
+  "id": "850efd55-733c-415a-8fa0-ccd404739c4e",
+  "url": "https://www.thorvik.ru/catalog/item/976985812/tbs1415-klyuch-trubchatiyy-14x15-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Габарит рабочей части, мм": "21,5х22,5",
+   "Диаметр отверстия под вороток, мм": "8,5",
+   "Длина, мм": "140",
+   "Вес, кг": "0,09"
+  },
+  "note": "Таблица размеров семьи TBS, строка этого артикула."
+ },
+ {
+  "id": "f8fc77d9-2099-44b4-8216-3f170e8b5fb8",
+  "url": "https://www.thorvik.ru/catalog/item/976985828/tbs1617-klyuch-trubchatiyy-16x17-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Габарит рабочей части, мм": "24х26",
+   "Диаметр отверстия под вороток, мм": "10,5",
+   "Длина, мм": "150",
+   "Вес, кг": "0,118"
+  },
+  "note": "Таблица размеров семьи TBS, строка этого артикула."
+ },
+ {
+  "id": "c9cb32a7-a5ab-4fa7-875e-505f9fd08992",
+  "url": "https://www.thorvik.ru/catalog/item/976985834/tbs1719-klyuch-trubchatiyy-17x19-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Габарит рабочей части, мм": "26х28,5",
+   "Диаметр отверстия под вороток, мм": "12,5",
+   "Длина, мм": "160",
+   "Вес, кг": "0,166"
+  },
+  "note": "Таблица размеров семьи TBS, строка этого артикула."
+ },
+ {
+  "id": "de7ef235-1b92-4708-b79e-61dd7770a7a4",
+  "url": "https://www.thorvik.ru/catalog/item/976985875/tbs1819-klyuch-trubchatiyy-18x19-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Вес, кг": "0.17"
+  }
+ },
+ {
+  "id": "ca85a8b6-4251-484a-a367-50e494e8a6d0",
+  "url": "https://www.thorvik.ru/catalog/item/976985893/tbs2022-klyuch-trubchatiyy-20x22-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Вес, кг": "0.23"
+  }
+ },
+ {
+  "id": "0eb9b1a4-c1c0-4c82-8929-5fef2e2435c7",
+  "url": "https://www.thorvik.ru/catalog/item/976986124/wnw242740-klyuch-ballonniyy-dvustoronniy-dlya-gruzoviyh-am-24h27-mm-400-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Диаметр стержня, мм": "25",
+   "Вес, кг": "1.91"
+  }
+ },
+ {
+  "id": "72c32ec6-31f0-4691-a652-d11e9a967f2d",
+  "url": "https://www.thorvik.ru/catalog/item/105698/oews006-nabor-klyuchey-gaechniyh-rojkoviyh-na-derjatele-6-22-mm-6-predmetov-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Материал": "хромованадиевая сталь",
+   "Стандарт": "DIN 3110; ГОСТ 2838-80, ГОСТ 10112-2001 по размерному ряду",
+   "Тип ключей": "рожковые"
+  }
+ },
+ {
+  "id": "2b3e23d1-88cb-42e8-a21a-4b4e9712aed9",
+  "url": "https://www.thorvik.ru/catalog/item/5843256/sdpg220-otvertka-sterjnevaya-udarnaya-krestovaya-ph2x200-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Длина стержня, мм": "200",
+   "Общая длина, мм": "306",
+   "Материал стержня": "хромованадиевая сталь",
+   "Стандарт": "DIN 5262",
+   "Наконечник": "намагниченный"
+  }
+ },
+ {
+  "id": "ef4042eb-6db9-497e-94cd-4ffdc5bd428e",
+  "url": "https://www.thorvik.ru/catalog/item/342061069/dh259-vorotok-derjatel-dlya-plashek-krugliyh-ruchniyh-f25x9-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Длина, мм": "210",
+   "Размер плашки, мм": "25х9"
+  }
+ },
+ {
+  "id": "b85b57a3-661a-498e-8ebd-3b0a14b848cc",
+  "url": "https://www.thorvik.ru/catalog/item/342063456/dh3810-vorotok-derjatel-dlya-plashek-krugliyh-ruchniyh-f38x10-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Длина, мм": "310",
+   "Размер плашки, мм": "38х10"
+  }
+ },
+ {
+  "id": "ef895934-1345-4d80-9d1f-4438fcc1d083",
+  "url": "https://www.thorvik.ru/catalog/item/342063422/dh3814-vorotok-derjatel-dlya-plashek-krugliyh-ruchniyh-f38x14-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Длина, мм": "310",
+   "Размер плашки, мм": "38х14"
+  }
+ },
+ {
+  "id": "4320ef74-a61c-4c87-9840-12fe77813604",
+  "url": "https://www.thorvik.ru/catalog/item/342009000/mtg8125sp-metchik-mashinno-ruchnoy-t-drive-so-spiralnoy-podtochkoy-dlya-skvozniyh-otverstiy-s-napravlyayusche",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Резьба": "М8х1.25",
+   "Диаметр хвостовика, мм": "6",
+   "Квадрат, мм": "4,9",
+   "Длина рабочей части, мм": "22",
+   "Общая длина, мм": "63",
+   "Отверстие под резьбу, мм": "6,8",
+   "Материал": "HSS (аналог Р6М5)"
+  }
+ },
+ {
+  "id": "ea1c7fcc-b246-4018-9042-2523705abe81",
+  "url": "https://www.thorvik.ru/catalog/item/342059055/th3-vorotok-derjatel-dlya-metchikov-ruchniyh-m5-20-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Длина, мм": "375",
+   "Метчики": "М5-20 (7/32-3/4)"
+  }
+ },
+ {
+  "id": "a5ba3094-9fe5-424b-b867-ec90e29886ee",
+  "url": "https://www.thorvik.ru/catalog/item/342067426/rth20-vorotok-derjatel-treschotochniyy-udlinenniyy-dlya-metchikov-ruchniyh-m5-12-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Длина, мм": "300",
+   "Метчики": "М5-12"
+  }
+ },
+ {
+  "id": "f37de3ce-4a85-4ffc-bfda-6ea17b3b4d49",
+  "url": "https://www.thorvik.ru/catalog/item/9164955/whh200-molotok-slesarniyy-s-derevyannoy-rukoyatkoy-200-gr-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Вес бойка, г": "200",
+   "Длина, мм": "280",
+   "Общий вес, кг": "0.22",
+   "Стандарт": "DIN 1041, ГОСТ 2310-77",
+   "Твердость бойка, HRC": "55-58",
+   "Твердость носка, HRC": "44-46"
+  }
+ },
+ {
+  "id": "77a0b293-ef43-4129-b347-01d1cef196f2",
+  "url": "https://www.thorvik.ru/catalog/item/5843308/cp00150-bokoreziy-s-dvuhkomponentniymi-rukoyatkami-160-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Длина, мм": "160",
+   "Вес, кг": "0.22",
+   "Материал": "легированная сталь"
+  }
+ },
+ {
+  "id": "694e24cc-ce42-4e80-850e-b53a10b6824b",
+  "url": "https://www.thorvik.ru/catalog/item/5843312/cp00180-bokoreziy-s-dvuhkomponentniymi-rukoyatkami-180-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Длина, мм": "180",
+   "Вес, кг": "0.28",
+   "Материал": "легированная сталь"
+  }
+ },
+ {
+  "id": "6fcf30a1-a6c5-4a8c-a149-c24acfa8b250",
+  "url": "https://www.thorvik.ru/catalog/item/5843296/lp00150-passatiji-s-dvuhkomponentniymi-rukoyatkami-160-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Длина, мм": "160",
+   "Вес, кг": "0.23",
+   "Материал": "легированная сталь"
+  }
+ },
+ {
+  "id": "95ad47c7-7edc-46c2-a54e-bc146f9672ab",
+  "url": "https://www.thorvik.ru/catalog/item/5843300/lp00180-passatiji-s-dvuhkomponentniymi-rukoyatkami-180-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Длина, мм": "180",
+   "Вес, кг": "0.28",
+   "Материал": "легированная сталь"
+  }
+ },
+ {
+  "id": "7b0b5ab3-2290-4208-ab72-c4dc2ded784b",
+  "url": "https://www.ombratools.ru/catalog/item/2815405/514327-vstavka-bita-14dr-torx-t27-25-mm-ombra",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Вес, кг": "0.01"
+  }
+ },
+ {
+  "id": "a4af5634-e0bd-4430-98a6-0a13f375523b",
+  "url": "https://www.ombratools.ru/catalog/item/2815577/531360-vstavka-bita-10-mm-dr-torx-t60-30-mm-ombra",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Вес, кг": "0.02"
+  }
+ },
+ {
+  "id": "320a1016-8cad-46eb-be59-f575ac9f54df",
+  "url": "https://www.ombratools.ru/catalog/item/2815609/571204-vstavka-bita-10-mm-dr-shestigrannaya-h4-75-mm-ombra",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Вес, кг": "0.07"
+  }
+ },
+ {
+  "id": "28a8bc1a-13c3-4cfb-b7e2-fd7829cda860",
+  "url": "https://www.ombratools.ru/catalog/item/2815665/571345-vstavka-bita-10-mm-dr-torx-t45-75-mm-ombra",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Вес, кг": "0.07"
+  }
+ },
+ {
+  "id": "8334cf1f-56dd-4c87-a520-c333bb5f94cc",
+  "url": "https://www.ombratools.ru/catalog/item/2815673/571355-vstavka-bita-10-mm-dr-torx-t55-75-mm-ombra",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Вес, кг": "0.07"
+  }
+ },
+ {
+  "id": "caf74c26-7483-4df4-8d17-e8b5cf813b04",
+  "url": "https://www.ombratools.ru/catalog/item/2815689/571708-vstavka-bita-10-mm-dr-spline-m8-75-mm-ombra",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Вес, кг": "0.07"
+  }
+ },
+ {
+  "id": "5befc86f-e821-4f4c-b018-a1099a1f7585",
+  "url": "https://www.mighty-seven.com/download_file/651",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Диаметр игл, мм": "2",
+   "Комплект игл 2 мм": "SN-2110T18B, 29 шт., 2х180 мм",
+   "Комплект игл 3 мм": "SN-2110T18A, 19 шт., 3х180 мм"
+  },
+  "note": "Parts List SN-2110 (страница https://www.mighty-seven.com/product/436)."
+ },
+ {
+  "id": "bea0ac78-f49d-4b29-bb77-3fa89a133b82",
+  "url": "https://www.mighty-seven.com/download_file/548",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Позиция": "QG-202P35 Fixed Blade (Left); QG-202P36 Moving Blade; QG-202P38 Fixed Blade (Right)",
+   "Толщина реза алюминий, мм": "1.5",
+   "Толщина реза сталь, мм": "1.2",
+   "Толщина реза нержавеющая сталь, мм": "1.0"
+  },
+  "note": "Parts List QG-202; толщины реза — https://www.mighty-seven.com/product/300"
+ },
+ {
+  "id": "7a29dd75-b303-44fc-8351-b94dbc5a1ff2",
+  "url": "https://www.bosch-diy.com/my/en/p/grass-box-ahm-38-c-0600886160",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Размеры, мм": "490 х 440 х 265"
+  }
+ },
+ {
+  "id": "06c25dab-7cb7-4734-ac40-fb76c4291afb",
+  "url": "https://de.milwaukeetool.eu/de-de/packout-haken-gro%C3%9F/packout-large-hook/",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Грузоподъемность, кг": "11",
+   "Размеры, мм": "203 х 152 х 229",
+   "Материал": "высокопрочная сталь"
+  }
+ },
+ {
+  "id": "66b951bf-2f25-4f1c-ae7d-d0d75be35182",
+  "url": "https://gtv.com.pl/en/produkt/LD-KNG42060-NB",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Мощность, Вт": "42",
+   "Световой поток, лм": "3200",
+   "Напряжение, В": "220-240",
+   "Индекс цветопередачи": "80",
+   "Коэффициент мощности": "0.9",
+   "Класс защиты": "II",
+   "Степень защиты": "IP54",
+   "Размеры, мм": "595 х 595 х 10",
+   "Угол рассеивания, град": "120",
+   "Диммирование": "нет",
+   "Ресурс, ч": "40000"
+  }
+ },
+ {
+  "id": "475f4081-36a7-48fd-9dd7-bf0ec7421333",
+  "url": "https://www.thorvik.ru/catalog/item/976985745/tbs0708-klyuch-trubchatiyy-7x8-mm-thorvik",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Вес, кг": "0.04"
+  },
+  "note": "В таблице размеров семьи строки TBS0708 нет — длина и отверстие не взяты."
+ },
+ {
+  "id": "a724ba23-54cb-44f4-97e9-f34ed59c5f8d",
+  "url": "https://www.mighty-seven.com/download_file/340",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Rear End Plate",
+   "Штифт": "NE-251P16"
+  }
+ },
+ {
+  "id": "535b46e2-3761-49fa-a67b-920da774a489",
+  "url": "https://www.mighty-seven.com/download_file/349",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "позиция 21 — Rear End Plate",
+   "Штифт": "NE-421P22"
+  }
+ },
+ {
+  "id": "386b4fe8-9723-4603-a52c-f8c4bdd0feaf",
+  "url": "https://www.mighty-seven.com/download_file/349",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "позиция 13 — Reverse Button",
+   "Узел": "NE-421T05"
+  }
+ },
+ {
+  "id": "22400b10-cca6-47e9-8deb-7e8413d1d2ad",
+  "url": "https://www.mighty-seven.com/download_file/349",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "позиция 41 — Idler Spindle",
+   "Узел": "NE-421T03",
+   "Задняя пластина": "NE-421P21"
+  }
+ },
+ {
+  "id": "0f104069-6a0c-4148-a7a1-e76a1fa3788b",
+  "url": "https://www.mighty-seven.com/download_file/340",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Crank Shaft",
+   "Соседние позиции": "NE-251P27, NE-251P29, NE-251P31"
+  }
+ },
+ {
+  "id": "6ccec90e-8f3d-4623-a360-c30b0554f6ec",
+  "url": "https://www.mighty-seven.com/download_file/340",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Ratchet Yoke",
+   "Соседние позиции": "NE-251P28, NE-251P35"
+  }
+ },
+ {
+  "id": "a20914fa-37b4-436e-a383-4cd359dec83c",
+  "url": "https://www.mighty-seven.com/download_file/432",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Rear End Plate",
+   "Корпус": "QB-53P11"
+  }
+ },
+ {
+  "id": "d79e76db-6a50-4e05-bda7-a10cd3a0b276",
+  "url": "https://www.mighty-seven.com/download_file/432",
+  "checkedAt": "2026-12-24",
+  "specs": {
+   "Деталь по деталировке": "Motor Housing",
+   "Крышка корпуса": "QB-53P03"
+  }
+ }
+]

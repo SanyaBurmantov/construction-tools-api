@@ -31,5 +31,3 @@ categories: koronki-burovye-dlya-perforatorov-sds-plus, almaznye-koronki-dlya-bu
 У некоторых коронок корпус поставляется отдельно. Проверьте резьбу или хвостовик, наличие адаптера и центрирующего элемента, рабочую глубину и способ пылеудаления. Для перфоратора сверяйте [тип патрона SDS](/stati/sds-plus-i-sds-max-otlichiya). Перед сверлением проверьте скрытые коммуникации и допустимость работ в стене.
 
 В подборку для закупки включите коронку, совместимый держатель и расходные части, которых нет в комплекте. Модели удобно сравнить в [каталоге коронок](/catalog/osnastka-k-elektroinstrumentu-koronki).
-
-Примеры диаметров и назначения есть в [каталоге Diamal](https://diamal.by/catalog/almaznye-koronki-i-sverla/almaznye-koronki-dlya-podrozetnikov) и [руководстве Tool-Impex по выбору диаметра](https://tool-impex.ru/blog/kakoy-diametr-koronki-dlya-podrozetnikov-vybrat-68-72-ili-82-mm/).
