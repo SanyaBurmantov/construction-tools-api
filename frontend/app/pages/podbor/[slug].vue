@@ -96,6 +96,8 @@ const message = computed(() => `Здравствуйте! Нужны: ${data.val
       <UiButton to="/zayavka">Заявка списком или Excel</UiButton>
       <StorefrontWriteManager :text="message" />
     </section>
+
+    <CatalogArticles v-if="page === 1" :category-slug="data.categorySlug" />
   </div>
 </template>
 
