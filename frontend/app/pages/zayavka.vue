@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { useCartStore } from '~/stores/cart'
 import { parsePurchaseRows, parsePurchaseText, type RequestLine } from '~/utils/purchase-list'
+import { packRequest, requestCsv, unpackRequest } from '~/utils/request-link'
+import { copyText } from '~/utils/clipboard'
 import { readXlsxRows } from '~/utils/xlsx-rows'
 
 /**
@@ -165,6 +167,40 @@ async function toCart() {
   await navigateTo('/cart')
 }
 
+/** Строки с уже выбранными товарами: по артикулу страница найдёт их сразу. */
+const listText = () =>
+  ['Артикул\tНаименование\tКол-во', ...rows.value.map((row) => {
+    const product = selectedProduct(row)
+    return [product?.sku ?? row.code ?? '', product?.name ?? row.name, row.quantity].join('\t')
+  })].join('\n')
+
+async function copyLink() {
+  const link = `${location.origin}/zayavka${await packRequest(listText())}`
+  if (await copyText(link)) toast.success('Ссылка скопирована — сохраните её или отправьте коллеге')
+  else toast.error('Не удалось скопировать ссылку')
+}
+
+function downloadTable() {
+  const csv = requestCsv(rows.value.map((row) => {
+    const product = selectedProduct(row)
+    return product
+      ? { name: product.name, sku: product.sku, quantity: row.quantity, price: product.price }
+      : { name: row.name, sku: row.code ?? null, quantity: row.quantity, price: null, note: 'подобрать' }
+  }))
+  const link = document.createElement('a')
+  link.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }))
+  link.download = 'zayavka-gost-by.csv'
+  link.click()
+  URL.revokeObjectURL(link.href)
+}
+
+onMounted(async () => {
+  const saved = await unpackRequest(location.hash)
+  if (!saved) return
+  text.value = saved
+  await search()
+})
+
 const quoteLoading = ref(false)
 async function quote() {
   quoteLoading.value = true
@@ -259,6 +295,15 @@ async function quote() {
           <strong>Итого: {{ formatPrice(total, 'BYN') }}</strong>
           <UiButton @click="toCart">Добавить в корзину</UiButton>
           <UiButton variant="secondary" :loading="quoteLoading" @click="quote">Скачать КП (PDF)</UiButton>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Сохранить заявку</h2>
+        <p class="hint">По ссылке список откроется снова с сегодняшними ценами и остатками — удобно повторять закупку или передать коллеге.</p>
+        <div class="form-actions">
+          <UiButton variant="secondary" @click="copyLink">Скопировать ссылку</UiButton>
+          <UiButton variant="secondary" @click="downloadTable">Скачать таблицу для Excel</UiButton>
         </div>
       </section>
 

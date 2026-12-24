@@ -13,6 +13,7 @@ import {
 /**
  * The child sitemaps listed by `/sitemap.xml`:
  * `/sitemap-static.xml`, `/sitemap-categories.xml`, `/sitemap-top-N.xml`,
+ * `/sitemap-metalworking-N.xml`,
  * `/sitemap-products-N.xml`.
  *
  * A middleware rather than a route file because the router matches whole path
@@ -24,7 +25,7 @@ import {
  * in-process snapshot, which is the part worth caching and what keeps the
  * index and the children in agreement.
  */
-const PART_RE = /^\/sitemap-(static|categories|(top|products)-(\d{1,4}))\.xml$/
+const PART_RE = /^\/sitemap-(static|categories|(top|metalworking|products)-(\d{1,4}))\.xml$/
 
 export default defineEventHandler(async (event) => {
   if (event.method !== 'GET' && event.method !== 'HEAD') return

@@ -14,6 +14,7 @@ type ProductRow = {
   contentUpdatedAt: Date | null;
   stockStatus: string | null;
   listingRank: number;
+  sourceProducts: { id: string }[];
 };
 
 type ImageRow = { productId: string; url: string; storedAt: Date | null };
@@ -32,6 +33,7 @@ const products: ProductRow[] = [
     contentUpdatedAt: new Date('2026-12-10T09:00:00.000Z'),
     stockStatus: 'in_stock',
     listingRank: 3,
+    sourceProducts: [],
   },
   {
     id: 'p2',
@@ -39,6 +41,7 @@ const products: ProductRow[] = [
     contentUpdatedAt: new Date('2026-12-09T08:00:00.000Z'),
     stockStatus: 'in_stock',
     listingRank: 1,
+    sourceProducts: [],
   },
   {
     id: 'p3',
@@ -46,6 +49,7 @@ const products: ProductRow[] = [
     contentUpdatedAt: new Date('2026-12-08T07:00:00.000Z'),
     stockStatus: 'out_of_stock',
     listingRank: 3,
+    sourceProducts: [],
   },
   {
     id: 'p4',
@@ -53,6 +57,7 @@ const products: ProductRow[] = [
     contentUpdatedAt: null,
     stockStatus: 'in_stock',
     listingRank: 3,
+    sourceProducts: [],
   },
 ];
 
@@ -156,6 +161,7 @@ describe('ProductFeedService.getSitemapEntries', () => {
       contentUpdatedAt: new Date('2026-12-10T09:00:00.000Z'),
       stockStatus: 'in_stock',
       listingRank: 3,
+      sourceProducts: [],
     }));
     const { service, productFindMany, queryRaw } = buildService();
     productFindMany.mockImplementation((args) => {

@@ -215,6 +215,8 @@ export default defineNuxtConfig({
     '/organizaciyam': { swr: 3600 },
     '/zayavka': { swr: 3600 },
     '/snabzhenie-predpriyatii': { swr: 3600 },
+    '/podbor': { swr: 900 },
+    '/podbor/**': { swr: 900 },
     '/about': { swr: 3600 },
     '/contacts': { swr: 3600 },
     '/garantiya': { swr: 3600 },

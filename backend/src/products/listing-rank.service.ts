@@ -13,7 +13,7 @@ import { runsBackgroundJobs } from '../common/utils/process-role';
 const BOOT_DELAY_MS = 120_000;
 
 /**
- * Keeps `Product.listingRank` (photo 2 + description 1) in step with the
+ * Keeps `Product.listingRank` (photo 2 + description, or bare specs, 1) in step with the
  * catalogue, so the default order shows cards a buyer can judge first and
  * the 3k without a photo or the 7k without a description at the end — also
  * what a search engine's crawler sees first on a category page.
@@ -50,6 +50,14 @@ export class ListingRankService
       ),
       ' AND ',
     );
+    // Без фото и текста характеристики — всё, что есть у карточки прайса:
+    // она идёт выше голых (державка — выше винтов к ней). С фото не считаем,
+    // иначе карточка стала бы «полной» (ранг 3) и ушла в sitemap-top.
+    const specsOnly = Prisma.sql`WHEN NOT EXISTS (
+        SELECT 1 FROM "ProductImage" i WHERE i."productId" = p2."id"
+      ) AND EXISTS (
+        SELECT 1 FROM "ProductSpecification" s WHERE s."productId" = p2."id"
+      ) THEN 1`;
     try {
       const changed = await this.prisma.$executeRaw`
         UPDATE "Product" p SET "listingRank" = r.rank
@@ -61,7 +69,7 @@ export class ListingRankService
              ) THEN 2 ELSE 0 END)
             + (CASE WHEN coalesce(p2."descriptionFull", '') <> ''
                       OR coalesce(p2."descriptionShort", '') <> ''
-                    THEN 1 ELSE 0 END) AS rank
+                    THEN 1 ${specsOnly} ELSE 0 END) AS rank
           FROM "Product" p2
         ) r
         WHERE p."id" = r."id" AND p."listingRank" <> r.rank`;

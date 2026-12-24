@@ -7,6 +7,7 @@ import { withoutPlaceholderImages } from '../../common/utils/product-images';
 import { fitmentTitles, type FitmentRole } from './fitment';
 import { packOptions, parsePack } from './packs';
 import { fitsHolder, holderNeed, insertRank, matchHolder } from './holder-pick';
+import { type ToolPair, toolPairs } from './tool-pairs';
 import { MAX_FAMILY, productFamily, variantOptions } from './variants';
 import { productKindStem, similarityScore } from './similarity';
 import { nameSimilarity } from '../../offers/product-matching';
@@ -27,7 +28,7 @@ const CANDIDATE_LIMIT = 48;
  * «Похожие» computed ahead (ProductSimilar). Bump the version whenever the
  * similarity rules change — every stored row is then recomputed.
  */
-export const SIMILAR_RULE_VERSION = 2;
+export const SIMILAR_RULE_VERSION = 3;
 export const SIMILAR_TTL_MS = 3 * 24 * 60 * 60 * 1000;
 /** More than a row, so products going off sale still leave a full one. */
 const SIMILAR_STORED = 24;
@@ -229,6 +230,7 @@ export class RecommendationsService {
       packs,
       variants,
       cutterReplacement,
+      pairs,
     ] = await Promise.all([
       family.then((row) => this.similar(product, row.familyKey)),
       this.compatible(product.id, 'accessories', query.accessoriesPage),
@@ -238,15 +240,20 @@ export class RecommendationsService {
       family.then((row) => this.packs(product, row.keyName)),
       family.then((row) => this.variants(product, row)),
       this.cutterReplacement(product.name),
+      Promise.all(
+        toolPairs(product.name).map((pair) => this.pairGroup(pair, 1)),
+      ),
     ]);
+    const withPairs = (role: FitmentRole, standard: typeof consumables) =>
+      [...pairs.filter((group) => group.role === role), ...standard].filter(
+        (group) => group.pagination.total,
+      );
     return {
       similar,
       accessories,
       fits,
-      consumables: consumables.filter((group) => group.pagination.total),
-      compatibleTools: compatibleTools.filter(
-        (group) => group.pagination.total,
-      ),
+      consumables: withPairs('PART', consumables),
+      compatibleTools: withPairs('TOOL', compatibleTools),
       packs,
       variants,
       cutterReplacement,
@@ -274,6 +281,33 @@ export class RecommendationsService {
       ...family,
       manual: Boolean(own?.variantLine?.trim()) && Boolean(family.familyKey),
       label: own?.variantLabel ?? null,
+    };
+  }
+
+  /**
+   * Пары станочного инструмента (tool-pairs.ts) в виде тех же полок, что и
+   * подборки по стандарту. Цены у них «по запросу», поэтому порядок — остаток.
+   */
+  private async pairGroup(pair: ToolPair, requestedPage: number) {
+    const found = Prisma.sql`FROM "Product"
+      WHERE "name" LIKE ${`${pair.prefix}%`} AND "name" ~ ${pair.pattern}
+        AND "status" = 'PUBLISHED' AND "stockStatus" = 'in_stock'`;
+    const [{ total }] = await this.prisma.$queryRaw<Array<{ total: number }>>`
+      SELECT count(*)::int AS total ${found}`;
+    const pages = Math.ceil(total / PAGE_SIZE);
+    const page = Math.min(Math.max(1, requestedPage), Math.max(1, pages));
+    const ids = total
+      ? await this.prisma.$queryRaw<Array<{ id: string }>>`
+          SELECT "id" ${found}
+          ORDER BY "stockQuantity" DESC NULLS LAST, "id"
+          LIMIT ${PAGE_SIZE} OFFSET ${(page - 1) * PAGE_SIZE}`
+      : [];
+    return {
+      key: pair.key,
+      role: pair.role,
+      title: pair.title,
+      data: await this.cards(ids.map((row) => row.id)),
+      pagination: { page, pages, total, limit: PAGE_SIZE },
     };
   }
 
@@ -373,6 +407,8 @@ export class RecommendationsService {
       select: { id: true, brandId: true, name: true },
     });
     if (!product) throw new NotFoundException('Товар не найден');
+    const pair = toolPairs(product.name).find((own) => own.key === key);
+    if (pair) return this.pairGroup(pair, page);
     // Only a group the product actually has: no catalogue browsing by key.
     const own = await this.prisma.productFitment.findFirst({
       where: {
@@ -685,11 +721,16 @@ export class RecommendationsService {
           SELECT 1 FROM "ProductFamily" pf
           WHERE pf."productId" = "Product"."id" AND pf."familyKey" = ${familyKey})`
       : Prisma.empty;
+    // Товар «по запросу» сравнивают с такими же: требование цены оставляло
+    // весь станочный прайс (6 471 карточка) без «Похожих».
+    const priced = product.priceValue
+      ? Prisma.sql`AND "priceValue" > 0`
+      : Prisma.empty;
     const load = async (where: Prisma.Sql) => {
       const ids = await this.prisma.$queryRaw<Array<{ id: string }>>`
         SELECT "id" FROM "Product"
         WHERE "status" = 'PUBLISHED' AND "id" <> ${product.id}
-          AND "priceValue" > 0 ${otherLine} AND ${where}
+          ${priced} ${otherLine} AND ${where}
         ORDER BY similarity("name", ${product.name}) DESC, "listingRank" DESC, "id"
         LIMIT ${CANDIDATE_LIMIT}`;
       if (!ids.length) return [];
@@ -762,7 +803,7 @@ export class RecommendationsService {
       where: {
         id: { in: entries.map((entry) => entry.id) },
         status: 'PUBLISHED',
-        priceValue: { gt: 0 },
+        ...(product.priceValue ? { priceValue: { gt: 0 } } : {}),
       },
       select: RECOMMENDATION_CARD_SELECT,
     });

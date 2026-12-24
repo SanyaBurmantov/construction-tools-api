@@ -171,8 +171,9 @@ ISR route rules, the bounded page cache, what it does not store and its warm-up,
   signal to search engines to drop the pages), `/brand/:slug`, plus `/sales`
   and `/brand`, which degraded to an empty page. `/sitemap.xml` is a
   **sitemap index** (one file was 55k URLs, over the protocol's 50k) pointing
-  at `/sitemap-static.xml`, `/sitemap-categories.xml`, `/sitemap-top-N.xml`
-  and `/sitemap-products-N.xml` (10k each; **top** = complete cards on sale —
+  at `/sitemap-static.xml`, `/sitemap-categories.xml`, `/sitemap-top-N.xml`,
+  `/sitemap-metalworking-N.xml` (24.12: cards of the Excel price lists, never in
+  top — no photo) and `/sitemap-products-N.xml` (10k each; **top** = complete cards on sale —
   in stock, photo and description, the backend's `isCompleteCard` — and
   **products** = the rest, since 14.12, so Search Console's indexing report
   filtered by sitemap compares the two groups; half the products were unknown

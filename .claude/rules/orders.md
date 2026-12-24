@@ -180,7 +180,14 @@ Checkout and terms of sale, organisations-only mode, cart re-pricing and server 
   uploaded. Only an exact article is picked by itself; anything similar is the
   buyer's choice, and what is not found goes to the manager. A product sold in
   packs says so (`parsePack`): «200 шт» of a five-piece pack is 40 packs, and
-  the quantity changes only when the buyer presses the button.
+  the quantity changes only when the buyer presses the button. A code that
+  stands in the product's name («MCLNR2525M12») counts as exact when one
+  product has it. «Сохранить заявку» (24.12): the whole list travels in the
+  link itself (`/zayavka#s=…`, compressed, `utils/request-link.ts`) — a repeat
+  purchase without an account, and nothing is stored on the server; the table
+  is a CSV with formula cells defused. «Отправить заявку с сайта» posts the
+  list as the message of `POST /leads` (≤ 20 000 characters; Telegram gets
+  the first 800, the mail and /admin/leads all of it).
 
 ## Accounts and companies
 

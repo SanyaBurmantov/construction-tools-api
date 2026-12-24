@@ -22,15 +22,18 @@ describe('buildFtsQuery', () => {
       '(уровни:* | уровн:* | уровен:*) & лазерные:*',
     );
     expect(buildFtsQuery('диски 125')).toBe(
-      '(диски:* | диск:* | круг:*) & 125:*',
+      "(диски:* | диск:* | круг:*) & (125:* | '-125')",
     );
   });
 
   it('lets only letters and digits through, so it is never a tsquery syntax error', () => {
     expect(buildFtsQuery("Бита PH2 1/4'' & | ! (x) :*")).toBe(
-      'бита:* & ph2:* & 1:* & 4:*',
+      "бита:* & ph2:* & (1:* | '-1') & (4:* | '-4')",
     );
     expect(buildFtsQuery('Ёлка')).toBe('елка:*');
+    expect(buildFtsQuery('сверло 8,5')).toBe(
+      'сверло:* & (8.5:* | (8 <-> 5:*))',
+    );
     expect(buildFtsQuery('— ! ?')).toBeNull();
     expect(buildFtsQuery('м')).toBeNull();
   });

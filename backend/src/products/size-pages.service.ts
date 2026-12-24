@@ -1,0 +1,103 @@
+import { Injectable, NotFoundException } from '@nestjs/common';
+import { TtlValue } from '../common/utils/ttl-cache';
+import { PrismaService } from '../prisma/prisma.service';
+import { recommendationCard } from './relations/recommendations.service';
+import { RECOMMENDATION_CARD_SELECT } from './relations/relation-select';
+import {
+  buildSizePages,
+  SIZE_FAMILIES,
+  SIZE_PREFIXES,
+  type SizeFamily,
+  type SizePage,
+} from './size-pages';
+
+const PAGE_SIZE = 24;
+const PAIR_LIMIT = 8;
+/** Остатки прайса меняются раз в две недели: десяти минут свежести хватает. */
+const CACHE_MS = 10 * 60_000;
+
+@Injectable()
+export class SizePagesService {
+  constructor(private readonly prisma: PrismaService) {}
+
+  private readonly pages = new TtlValue<SizePage[]>(CACHE_MS);
+
+  private all() {
+    return this.pages.get(async () => {
+      const rows = await this.prisma.product.findMany({
+        where: {
+          status: 'PUBLISHED',
+          stockStatus: 'in_stock',
+          OR: SIZE_PREFIXES.map((prefix) => ({ name: { startsWith: prefix } })),
+        },
+        select: { id: true, name: true, stockQuantity: true },
+      });
+      return buildSizePages(
+        rows.map((row) => ({ ...row, stockQuantity: row.stockQuantity ?? 0 })),
+      );
+    });
+  }
+
+  /** Все страницы по семействам; `category` — только для этого раздела. */
+  async list(category?: string) {
+    const pages = await this.all();
+    return (Object.keys(SIZE_FAMILIES) as SizeFamily[])
+      .filter(
+        (family) =>
+          !category || SIZE_FAMILIES[family].categories.includes(category),
+      )
+      .map((family) => ({
+        family,
+        title: SIZE_FAMILIES[family].title,
+        pages: pages
+          .filter((page) => page.family === family)
+          .map(({ slug, h1, ids }) => ({ slug, h1, count: ids.length })),
+      }))
+      .filter((group) => group.pages.length);
+  }
+
+  async get(slug: string, page: number) {
+    const found = (await this.all()).find((row) => row.slug === slug);
+    const total = found?.ids.length ?? 0;
+    const pages = Math.ceil(total / PAGE_SIZE);
+    if (!found || page > pages) throw new NotFoundException('Нет страницы');
+    const { ids, pair, ...facts } = found;
+    const [products, pairIds] = await Promise.all([
+      this.cards(ids.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)),
+      pair
+        ? this.prisma.$queryRaw<Array<{ id: string }>>`
+            SELECT "id" FROM "Product"
+            WHERE "name" LIKE ${`${pair.prefix}%`} AND "name" ~ ${pair.pattern}
+              AND "status" = 'PUBLISHED' AND "stockStatus" = 'in_stock'
+            ORDER BY "stockQuantity" DESC NULLS LAST, "id"
+            LIMIT ${PAIR_LIMIT}`
+        : [],
+    ]);
+    return {
+      ...facts,
+      familyTitle: SIZE_FAMILIES[facts.family].title,
+      categorySlug: SIZE_FAMILIES[facts.family].categories[0],
+      pair:
+        pair && pairIds.length
+          ? {
+              title: pair.title,
+              products: await this.cards(pairIds.map((row) => row.id)),
+            }
+          : null,
+      data: products,
+      pagination: { page, pages, total, limit: PAGE_SIZE },
+    };
+  }
+
+  private async cards(ids: string[]) {
+    const cards = await this.prisma.product.findMany({
+      where: { id: { in: ids }, status: 'PUBLISHED' },
+      select: RECOMMENDATION_CARD_SELECT,
+    });
+    const byId = new Map(cards.map((card) => [card.id, card]));
+    return ids.flatMap((id) => {
+      const card = byId.get(id);
+      return card ? [recommendationCard(card)] : [];
+    });
+  }
+}

@@ -22,6 +22,7 @@ const text = computed(() =>
     <h2>Отправить список менеджеру</h2>
     <p>Готовое сообщение с товарами и количеством — без регистрации и оформления.</p>
     <StorefrontWriteManager :text="text" />
+    <ProductAskManager :list="text" />
   </section>
 </template>
 

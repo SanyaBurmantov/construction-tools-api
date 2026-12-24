@@ -62,6 +62,7 @@ const stripHasMore = computed(() =>
 
 const navLinks = [
   { label: 'Каталог', to: '/catalog' },
+  { label: 'Заявка списком', to: '/zayavka' },
   { label: 'Акции', to: '/sales' },
   { label: 'Бренды', to: '/brand' },
   { label: 'Справочник', to: '/spravochnik' },
@@ -338,6 +339,7 @@ onBeforeUnmount(() => {
         <span class="topbar-note">Каталог инструмента от первого импортера в РБ — обновляется ежедневно</span>
         <div class="topbar-links">
           <a :href="company.phoneHref" class="phone">{{ company.phone }}</a>
+          <NuxtLink to="/zayavka">Заявка списком</NuxtLink>
           <NuxtLink to="/spravochnik">Справочник</NuxtLink>
           <NuxtLink to="/stati">Статьи</NuxtLink>
           <NuxtLink to="/delivery">Доставка и оплата</NuxtLink>

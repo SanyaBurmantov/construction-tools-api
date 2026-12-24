@@ -170,7 +170,8 @@ the sum of the root counts from `/categories/tree`, rounded down to thousands
 («95 000+ позиций»); unknown → the sentence goes without a number.
 
 **Default catalogue order: complete cards first.** `Product.listingRank`
-(real photo 2 + description 1) is recomputed hourly by `ListingRankService`;
+(real photo 2 + description 1; a card with neither but with characteristics
+also gets 1, so a tool holder precedes the screws for it) is recomputed hourly by `ListingRankService`;
 the default sort and search ties order by it before the name, so the cards
 without a photo or text sink to the end. An explicit sort ignores it.
 Supplier tab labels in front of a description («Файлы BULL Электроинструмент

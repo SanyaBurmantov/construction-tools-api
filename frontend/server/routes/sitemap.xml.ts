@@ -28,7 +28,7 @@ export default defineEventHandler(async (event) => {
     { loc: `${origin}/sitemap-static.xml`, lastmod: latestLastmod(staticUrls(origin, data)) },
     ...(categories.length ? [{ loc: `${origin}/sitemap-categories.xml`, lastmod: latestLastmod(categories) }] : []),
   ]
-  for (const group of ['top', 'products'] as const) {
+  for (const group of ['top', 'metalworking', 'products'] as const) {
     const chunks = productChunkCount(data, group)
     for (let page = 1; page <= chunks; page += 1) {
       sitemaps.push({

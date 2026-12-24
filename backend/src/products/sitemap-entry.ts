@@ -22,6 +22,11 @@ export type SitemapEntry = {
    * own, so Search Console reports their indexing apart from the rest.
    */
   top?: true;
+  /**
+   * Станочный инструмент из прайсов (без фото, поэтому в `top` не бывает):
+   * свой файл карты, чтобы Search Console показывал его индексацию отдельно.
+   */
+  metal?: true;
 };
 
 /** `listingRank` is photo 2 + description 1 (`ListingRankService`). */
