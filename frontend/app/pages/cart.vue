@@ -95,7 +95,7 @@ useHead({
             <li v-for="item in cart.items" :key="item.productId" class="item">
               <NuxtLink :to="`/product/${item.slug}`" class="item-image">
                 <img v-if="item.image" :src="mediaSrc(item.image, 120, 2)" :alt="item.name" loading="lazy">
-                <img v-else-if="productScheme(item.name)" :src="productScheme(item.name)!" :alt="item.name" loading="lazy">
+                <ProductScheme v-else-if="productScheme(item.name)" :name="item.name" width="72" height="72" />
                 <span v-else class="image-empty" aria-hidden="true" />
               </NuxtLink>
 
@@ -256,7 +256,8 @@ useHead({
   grid-area: image;
 }
 
-.item-image img {
+.item-image img,
+.item-image svg {
   width: 100%;
   height: 100%;
   object-fit: contain;

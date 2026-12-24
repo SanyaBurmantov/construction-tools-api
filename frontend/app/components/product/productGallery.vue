@@ -14,7 +14,7 @@
   const hasImage = computed(
     () => selectedImage.value && !failedImages.value.has(selectedImage.value.url)
   )
-  const scheme = computed(() => productScheme(props.name))
+  const hasScheme = computed(() => Boolean(productScheme(props.name)))
   const multiple = computed(() => props.images.length > 1)
   const counter = computed(() => `${activeIndex.value + 1} / ${props.images.length}`)
 
@@ -130,8 +130,8 @@
           <UiIcon name="expand" :size="18" :stroke-width="1.8" />
         </span>
       </button>
-      <figure v-else-if="scheme" class="gallery-empty is-scheme">
-        <img :src="scheme" :alt="`Схема: ${name}`" width="480" height="460">
+      <figure v-else-if="hasScheme" class="gallery-empty is-scheme">
+        <ProductScheme :name="name" width="480" height="460" />
         <figcaption>Схема инструмента, фото пока нет</figcaption>
       </figure>
       <div v-else class="gallery-empty" role="img" :aria-label="`Нет фотографии: ${name}`">
@@ -272,12 +272,11 @@
     font-size: var(--text-sm);
   }
 
-  .is-scheme img {
+  .is-scheme svg {
     display: block;
     width: 100%;
     min-height: 0;
     flex: 1;
-    object-fit: contain;
   }
 
   .zoom-hint {

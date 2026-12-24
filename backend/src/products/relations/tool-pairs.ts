@@ -27,10 +27,14 @@ const decimal = (value: number) => {
   return part ? `${whole}[.,]${part}0?` : `${whole}([.,]0)?`;
 };
 
-/** Диаметр сверла под метрическую резьбу; у шага 1,75 таблица округляет вниз. */
+/**
+ * Диаметр сверла под метрическую резьбу. У шагов 0,75 и 1,75 таблица округляет
+ * вниз, у 0,35 и 0,45 сотые остаются: под М2,5 сверлят 2,05.
+ */
 export function tapDrill(size: number, pitch: number): number {
   const exact = Math.round((size - pitch) * 1000) / 100;
-  return (pitch === 1.75 ? Math.floor(exact) : Math.round(exact)) / 10;
+  if (pitch === 0.35 || pitch === 0.45) return exact / 10;
+  return (pitch % 1 === 0.75 ? Math.floor(exact) : Math.round(exact)) / 10;
 }
 
 type Rule = [start: RegExp, read: (name: string) => ToolPair[]];

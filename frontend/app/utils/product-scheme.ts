@@ -1,3 +1,6 @@
+import { SCHEME_DIMS, type SchemeDim } from './scheme-dims.ts'
+import { schemeSizes } from './scheme-sizes.ts'
+
 /**
  * Схема вместо фото: у прайсов завода и импортёра снимков нет, а карточка с
  * пустым квадратом не говорит, что это за инструмент (владелец, 24.12.2026).
@@ -32,9 +35,11 @@ const SCHEMES: Array<[RegExp, string]> = [
   [/^пластины (?:для св[её]рел|фрезерные)$/, 'plastina-s'],
 
   [/^держав\S+ (?:токарн\S+ )?[sace]\d\d[a-z]-/, 'derzhavka-rastochnaya'],
+  // SNR0020 — круглый стержень для внутренней резьбы.
+  [/^держав\S+ токарн\S+ sn[lr]00/, 'derzhavka-rastochnaya'],
   [/^державки для внутреннего/, 'derzhavka-rastochnaya'],
   [/^держав\S+ (?:токарн\S+ )?(?:канав|отрезн|mgeh|tt[ef]|ktkf)/, 'derzhavka-otreznaya'],
-  [/^держав\S+ (?:токарн\S+ )?(?:резьбов|se[lr]\d|sn[lr]\d)/, 'derzhavka-rezbovaya'],
+  [/^держав\S+ (?:токарн\S+ )?(?:резьбов|se[lr]\d)/, 'derzhavka-rezbovaya'],
   [/^(?:державка токарная (?!cgb)|державки для наружного|токарные державки)/, 'derzhavka'],
 
   [/^сверл\S+ корпусн/, 'sverlo-korpusnoe'],
@@ -81,9 +86,23 @@ const SCHEMES: Array<[RegExp, string]> = [
   [/^линейка металлическ/, 'lineika'],
 ]
 
-/** Адрес схемы для товара или раздела; null — схемы для такого вида нет. */
-export function productScheme(name: string | null | undefined): string | null {
-  const text = (name ?? '').trim().toLowerCase()
-  const file = SCHEMES.find(([start]) => start.test(text))?.[1]
-  return file ? `/schemes/${file}.svg` : null
+export type ToolScheme = {
+  src: string
+  /** Размеры этого товара и места под них; размера нет в названии — нет и линии. */
+  marks: Array<SchemeDim & { text: string }>
+}
+
+/** Схема для товара или раздела; null — схемы для такого вида нет. */
+export function productScheme(name: string | null | undefined): ToolScheme | null {
+  const text = (name ?? '').trim()
+  const file = SCHEMES.find(([start]) => start.test(text.toLowerCase()))?.[1]
+  if (!file) return null
+  const sizes = schemeSizes(file, text)
+  return {
+    src: `/schemes/${file}.svg`,
+    marks: SCHEME_DIMS[file]!.flatMap((dim) => {
+      const value = sizes[dim.key]
+      return value ? [{ ...dim, text: value }] : []
+    }),
+  }
 }
