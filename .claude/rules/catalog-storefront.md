@@ -11,6 +11,7 @@ paths:
   - "frontend/app/components/ui/UiCategoryCard.vue"
   - "frontend/app/composables/useCategory*.ts"
   - "frontend/app/pages/index.vue"
+  - "frontend/app/pages/snabzhenie-predpriyatii.vue"
   - "frontend/app/pages/catalog/**"
   - "frontend/app/pages/brand/**"
   - "frontend/app/pages/product/**"
@@ -228,3 +229,9 @@ echo is cleared the same way** (2026-12-06), by `repeatsCard` in
 `supplier-text.ts` — see `parsing.md`: the page already ignored it
 (`OWN_SEO_FIELDS` passes on only a text we wrote), the admin and the AI tasks'
 «пустое поле» filter did not.
+
+- **`/snabzhenie-predpriyatii`** (24.12) lists existing categories by the
+  workplace (цех, ОТК, склад, автосервис), because the industrial branches lie
+  deep and Google hardly showed them. The slugs are in the page; one that is
+  renamed, merged or empty silently drops out — after a category merge check
+  the list. A failed tree request is a 503, not an empty cached page.

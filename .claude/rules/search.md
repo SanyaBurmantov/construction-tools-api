@@ -44,6 +44,10 @@ Russian full-text search beside trigrams, synonyms, the search journal.
   is the one published in `content/articles/sootvetstvie-gost-din-iso-krepezh.md`:
   change both together.
 
+- **A forgotten keyboard layout is retried** (`common/utils/keyboard-layout.ts`,
+  24.12): «jndthnrf» → «отвертка». Only after the term itself found nothing, so
+  a Latin brand or model is never reinterpreted.
+
 - **Search journal** (`search-log/`, `SearchEvent`, `/admin/search` «Поиск»).
   The browser reports each search it showed (`POST /search/events`,
   `useSearchLog()`: the catalogue's first page with its result count) and each

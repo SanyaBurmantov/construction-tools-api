@@ -339,6 +339,7 @@ useHead({
         <h3>Организациям</h3>
         <p>Счёт на оплату из корзины — без регистрации. Безналичный расчёт, договор поставки, прайс-лист в Excel.</p>
         <NuxtLink to="/organizaciyam">Как работаем с организациями →</NuxtLink>
+        <NuxtLink to="/snabzhenie-predpriyatii">Разделы для заводов и СТО →</NuxtLink>
       </article>
       <article>
         <h3>Наличие</h3>
