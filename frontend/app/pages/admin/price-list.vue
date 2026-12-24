@@ -129,7 +129,7 @@ function markAsBrand(word: string) {
   <div class="admin-page">
     <AdminPageHead
       title="Прайс Excel"
-      description="Станочный инструмент — цена по запросу, без производителя. Резцы и ножи — цена прайса плюс наценка. Какой это прайс, сайт поймёт сам"
+      description="Станочный инструмент — цена по запросу, без производителя. Резцы и ножи — цена прайса плюс НДС и наценка. Какой это прайс, сайт поймёт сам"
     >
       <input ref="input" type="file" accept=".xlsx,.xls" hidden @change="onPick">
       <UiButton
@@ -196,7 +196,7 @@ function markAsBrand(word: string) {
           </dl>
 
           <UiAlert v-if="current.kind === 'cutters'">
-            Цена на сайте — цена прайса плюс наценка из правила «Резцы» на странице
+            Цена на сайте — цена прайса плюс НДС 20 % (в файле цены без НДС) и наценка из правила «Резцы» на странице
             <NuxtLink to="/admin/pricing">«Цены»</NuxtLink>. Позиции с нулевым количеством на сайт не идут.
           </UiAlert>
           <UiAlert v-if="older" tone="warning">

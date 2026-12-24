@@ -4,6 +4,9 @@ import { catalogBranch } from './price-list-sections';
 import { cutterFrom } from './price-list-cutters';
 import type { PriceListKind, PriceListRow } from './price-list-workbook';
 
+/** Завод пишет цены без НДС, на сайте цена с НДС (владелец, 2026-12-24). */
+const VAT = 1.2;
+
 /** Строка прайса, готовая для сайта. */
 export type PriceListItem = {
   /** Ключ предложения: `SourceProduct.url`, наружу не выходит. */
@@ -12,7 +15,7 @@ export type PriceListItem = {
   name: string;
   branch: string[];
   quantity: number;
-  /** Цена закупки, от которой считается цена на сайте; null — по запросу. */
+  /** Цена закупки с НДС, от которой считается цена на сайте; null — по запросу. */
   cost: number | null;
   /** Условие цены, видно покупателю (`Product.orderNote`). */
   note: string | null;
@@ -62,7 +65,7 @@ function cutterItem(row: PriceListRow, clean: (text: string) => string) {
     // Артикула в этом прайсе нет — строку узнаём по полному названию.
     url: `price-list-cutters:${cutter.name.toLowerCase()}`,
     name: clean(cutter.name),
-    cost: row.dealerPrice,
+    cost: row.dealerPrice && Math.round(row.dealerPrice * VAT * 100) / 100,
   };
 }
 
