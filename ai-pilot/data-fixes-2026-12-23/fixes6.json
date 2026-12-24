@@ -1,0 +1,112 @@
+[
+ {
+  "slug": "bur-milwaukee-sds-mx4-10x215-4932352027",
+  "specs": {
+   "Длина, мм": "215"
+  },
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/UK-Asset-Lirbary/Catalogues%202026/Milwaukee_Accessories_Catalogue_2026_UK.pdf#page=3"
+ },
+ {
+  "slug": "bur-milwaukee-sds-mx4-12x450-4932352035",
+  "specs": {
+   "Назначение": "Для перфоратора"
+  },
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/UK-Asset-Lirbary/Catalogues%202026/Milwaukee_Accessories_Catalogue_2026_UK.pdf#page=4"
+ },
+ {
+  "slug": "bur-milwaukee-sds-mx4-12x310-4932352034",
+  "specs": {
+   "Назначение": "Для перфоратора"
+  },
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/UK-Asset-Lirbary/Catalogues%202026/Milwaukee_Accessories_Catalogue_2026_UK.pdf#page=4"
+ },
+ {
+  "slug": "bur-milwaukee-sds-4c-10x160-10sht-4932498887",
+  "specs": {
+   "Комплектация": "Бур - 10 шт., упаковка"
+  },
+  "url": null
+ },
+ {
+  "slug": "rezinovaya-kryshka-milwaukee-4932352678",
+  "specs": {
+   "Тип": "Уплотнительное кольцо водосборника"
+  },
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/Milwaukee_Accessories_Catalogue_2019_UK_SCREEN.pdf"
+ },
+ {
+  "slug": "drel-almaznogo-sverleniya-milwaukee-dcd350-kit-122-4933493143",
+  "specs": {
+   "Патрон": "1 1/4\" UNC"
+  },
+  "url": "https://www.milwaukeetool.eu/en-eu/mx-fuel-350-mm-diamond-core-drill/mxf-dcd350/"
+ },
+ {
+  "slug": "perforator-milwaukee-haco850-4933498603",
+  "specs": {
+   "Режимы работы": "Сверление с ударом; долбление"
+  },
+  "url": "https://www.milwaukeetool.eu/en-eu/8-kg-class-sds-max-drilling-and-breaking-hammer/haco850/"
+ },
+ {
+  "slug": "perforator-milwaukee-m18-fhacod32-0c-4933492140",
+  "specs": {
+   "Режимы работы": "Сверление; сверление с ударом; долбление",
+   "Ограничитель глубины сверления": "Да"
+  },
+  "url": "https://milwaukeetool.eu/en-eu/m18-fuel-32-mm-sds-plus-d-handle-hammer-with-one-key/m18-fhacod32"
+ },
+ {
+  "slug": "nabor-klyuchei-milwaukee-4932492703",
+  "specs": {
+   "Профиль": "Torx",
+   "Вид ключа": "L-образный"
+  },
+  "url": "https://www.milwaukeetool.eu/en-eu/compact-l-form-torx-key-set/"
+ },
+ {
+  "slug": "lopost-k-pnevmoshlifmashinke-orbitalnoi-qb-53902",
+  "specs": {},
+  "url": null,
+  "name": "Лопасть к пневмошлифмашинке орбитальной QB-53902"
+ },
+ {
+  "slug": "lopost-k-pnevmobormashinke-qa-432",
+  "specs": {},
+  "url": null,
+  "name": "Лопасть к пневмобормашинке QA-432"
+ },
+ {
+  "slug": "nasadka-raspyleniya-raspyleniya-wagner-brilliant-600ml",
+  "specs": {},
+  "url": null,
+  "name": "Насадка распыления Wagner Brilliant 600мл"
+ },
+ {
+  "slug": "nabor-adapterov-dlya-podklyucheniya-akpp-porche-cayenne-vw-touareg-audi-q7",
+  "specs": {},
+  "url": null,
+  "name": "Набор адаптеров для подключения АКПП Porsche Cayenne / VW Touareg / Audi Q7"
+ },
+ {
+  "slug": "puanson-k-k-pnevmoproboiniku-st-6652-6652-40",
+  "specs": {},
+  "url": null,
+  "name": "Пуансон к пневмопробойнику ST-6652"
+ },
+ {
+  "slug": "sverlo-milwaukee-thunderweb-hss-g-6-4h101-10sht-4932430571",
+  "specs": {
+   "Особенности": "Диаметр 6,4 мм, рабочая длина 63 мм"
+  },
+  "url": "https://uk.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Downloads/04_Milw_Accessories_Cat_2016-17_UK_Screen_11-1.pdf"
+ },
+ {
+  "slug": "sverlo-milwaukee-thunderweb-hss-g-4-7h80-10sht-4932459851",
+  "specs": {
+   "Особенности": "Диаметр 4,7 мм, рабочая длина 47 мм",
+   "Совместимость с моделями": "Со всеми дрелями и шуруповёртами с трёхкулачковым патроном (стандартный цилиндрический хвостовик)"
+  },
+  "url": null
+ }
+]

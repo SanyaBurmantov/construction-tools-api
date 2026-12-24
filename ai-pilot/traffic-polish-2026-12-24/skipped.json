@@ -1,0 +1,437 @@
+[
+ {
+  "id": "b9e3d562-3ee3-4162-8d9c-ff7898b5129b",
+  "slug": "lampochka-svetodiodnaya-t8-5-5050-1smd-12v-ice-blue",
+  "why": "неизвестен тип цоколя T8.5 — главный параметр выбора"
+ },
+ {
+  "id": "719d4e89-074b-44ff-84ed-7355af58d7ba",
+  "slug": "antikorrozionnyi-sostav-109-aerozol-650-ml",
+  "why": "«Состав 109»: по названию не понять назначение и зоны нанесения, сайт производителя не открылся"
+ },
+ {
+  "id": "b2554271-a86a-44d4-97df-4be5aba7cc9d",
+  "slug": "antennyi-perehodnik-brt-778-12",
+  "why": "не понять, между какими разъёмами переходник"
+ },
+ {
+  "id": "b8bc19ba-9fbf-4336-8b6f-43e0dc61b9a3",
+  "slug": "bryzgovik-universalnyi-king-1-2sht",
+  "why": "«универсальный», нет размеров; чем KING-1 отличается от KING-2, неясно"
+ },
+ {
+  "id": "ee7ffb4f-46e8-4253-be9e-f29e81927f56",
+  "slug": "bryzgovik-universalnyi-king-2-2sht",
+  "why": "«универсальный», нет размеров; чем KING-2 отличается от KING-1, неясно"
+ },
+ {
+  "id": "811bba89-2933-40e8-a234-c271adf6cfb9",
+  "slug": "zashchita-kapota-02097-mercedes-sprinter-kleyushchayasya",
+  "why": "не указано поколение/годы Sprinter"
+ },
+ {
+  "id": "3bfe0916-b4b5-415b-8cdd-41e1f8c24493",
+  "slug": "nakleika-3ds08008-081050-16x45cm",
+  "why": "неизвестно, что изображено на наклейке"
+ },
+ {
+  "id": "1803c5bd-4df7-4b4f-ba93-2f356808b0da",
+  "slug": "nakleika-zashchitnaya-na-bamper-kbs-33-m51-honda",
+  "why": "не указаны размер и модель Honda"
+ },
+ {
+  "id": "747947bd-4ccd-4580-97cd-6af1f992aef6",
+  "slug": "nakleika-poloska-sb008-hrom",
+  "why": "нет ширины и длины полоски"
+ },
+ {
+  "id": "8bea3e04-df34-42dc-9285-f7f6dce7efcb",
+  "slug": "nakleika-poloska-sb008-belaya",
+  "why": "нет ширины и длины полоски"
+ },
+ {
+  "id": "e2e6689e-bc98-4ed5-b536-e5106d45c21e",
+  "slug": "nasadka-na-glushitel-blt046",
+  "why": "нет ни одного размера насадки"
+ },
+ {
+  "id": "d20a3023-a313-4ab1-b192-82248b6012e3",
+  "slug": "nasadka-na-glushitel-hj8975",
+  "why": "нет ни одного размера насадки"
+ },
+ {
+  "id": "a1760f0c-3166-4b66-a1b6-b057c06a48c6",
+  "slug": "derzhatel-telefona-ve-042",
+  "why": "не указан способ крепления держателя"
+ },
+ {
+  "id": "cd039c22-22ee-413f-8b4e-66f83513a6cf",
+  "slug": "podlokotnik-kozha-av009-grey",
+  "why": "не указано, для какой машины и как крепится подлокотник"
+ },
+ {
+  "id": "d99b052a-0fd3-498a-8af6-ac130f2e3b06",
+  "slug": "razvetvitel-prikurivatelya-usb-fy-212-1-usb-1a",
+  "why": "неясно, есть ли гнёзда прикуривателя и сколько"
+ },
+ {
+  "id": "e35ada05-4b58-4415-832e-987f96988c58",
+  "slug": "adapter-dlya-krepleniya-ruchki-kpp-fcxn-f08-peugeot-citroen",
+  "why": "адаптер без моделей и совместимости с ручками"
+ },
+ {
+  "id": "74d16b1c-2c68-43ca-8818-bc77a60ba8a4",
+  "slug": "ruchka-na-kpp-fcxn-w04-lada-black",
+  "why": "LADA без модели и числа передач"
+ },
+ {
+  "id": "6a961c13-c767-47be-8f8d-b0cb976c36d0",
+  "slug": "ruchka-na-kpp-fcxn-w04-lada-blue",
+  "why": "LADA без модели и числа передач"
+ },
+ {
+  "id": "6c1c2ef1-6d69-483a-ba3e-3d578402a775",
+  "slug": "ruchka-na-kpp-fr-6139-krasnaya",
+  "why": "ручка без модели, посадки и признака универсальности"
+ },
+ {
+  "id": "2cdf0f8f-933f-4614-8807-907734597ff1",
+  "slug": "ruchka-na-kpp-fr-6139-sinyaya",
+  "why": "ручка без модели, посадки и признака универсальности"
+ },
+ {
+  "id": "efd2bed8-942b-42d7-84e6-66c9e03ed115",
+  "slug": "ruchka-na-kpp-fr-6156-red-blk-chr",
+  "why": "ручка без модели, посадки и признака универсальности"
+ },
+ {
+  "id": "1049fb13-e851-455c-bbd0-dd125937a544",
+  "slug": "ruchka-na-kpp-k-00007-wood",
+  "why": "ручка без модели, посадки и признака универсальности"
+ },
+ {
+  "id": "d0cece23-a1c0-4c35-8b90-2a487931a2c7",
+  "slug": "chehol-kulisy-kozhzam-chernaya-strochka",
+  "why": "чехол без модели и размеров"
+ },
+ {
+  "id": "99c3ad37-83f1-4f4a-b07a-56ec13ea1f45",
+  "slug": "chehol-na-podgolovnik-black-bmw-2sht",
+  "why": "только цвет, эмблема и количество: ни материала, ни посадки; на 750 знаков фактов нет"
+ },
+ {
+  "id": "a91bb964-152b-41bd-a64f-54bc57da8c77",
+  "slug": "chehol-na-podgolovnik-white-bmw-2sht",
+  "why": "только цвет, эмблема и количество: ни материала, ни посадки; на 750 знаков фактов нет"
+ },
+ {
+  "id": "6749011c-3de4-4237-84b0-1a1815ebd8bb",
+  "slug": "chehol-na-podgolovnik-white-mitsubishi-2sht",
+  "why": "только цвет, эмблема и количество: ни материала, ни посадки; на 750 знаков фактов нет"
+ },
+ {
+  "id": "2c952350-c383-42b9-9b34-a0c25567b358",
+  "slug": "svetodiod-csl-2014-3-dioda-blue",
+  "why": "непонятно изделие (светодиод/модуль, 3 диода): нет питания, размеров, назначения"
+ },
+ {
+  "id": "36315f93-eb83-46f5-908d-155bc4e57106",
+  "slug": "podsvetka-dnevnye-ogni-ttx-8019",
+  "why": "«Дневные огни» без питания, размеров и комплектации"
+ },
+ {
+  "id": "d159e9e9-6b6e-4885-ad5e-3b23b5951131",
+  "slug": "podsvetka-dekorativnaya-hj-lp002-yellow",
+  "why": "декоративная подсветка: непонятно что за изделие, нет питания и размеров"
+ },
+ {
+  "id": "63232dd2-1cde-4ef0-b6f5-e446a501e507",
+  "slug": "podsvetka-diodnaya-4001red-g-25",
+  "why": "диодная подсветка без длины, питания и формы; смысл «G-25» неизвестен"
+ },
+ {
+  "id": "ec6eaba8-e020-4a35-b44e-d945990a914f",
+  "slug": "podsvetka-diodnaya-4001red-g-40",
+  "why": "то же для 4001Red-G-40: смысл «40» неизвестен"
+ },
+ {
+  "id": "1124ca3e-0d95-4d21-bb3f-0691ffea335c",
+  "slug": "podsvetka-diodnaya-csl-2062-sinyaya-12-30cm",
+  "why": "известны только цвет и длина 30 см: нет формы, питания, назначения"
+ },
+ {
+  "id": "fe42c937-be92-413e-bccc-a372abdde0f3",
+  "slug": "podsvetka-dekorativnaya-csl-4411w",
+  "why": "«подсветка декоративная» CSL-4411W: непонятно, что за вещь"
+ },
+ {
+  "id": "c4f4b6ed-16e6-4668-af06-966e595d5ab2",
+  "slug": "podsvetka-dekorativnaya-csl-4412w",
+  "why": "«подсветка декоративная» CSL-4412W: непонятно, что за вещь"
+ },
+ {
+  "id": "2827bc61-1d24-4c84-904c-dea257943db3",
+  "slug": "podsvetka-logotip-renault-2sht",
+  "why": "«подсветка логотип» RENAULT: неясно, проектор это или эмблема"
+ },
+ {
+  "id": "f599b026-0558-4320-b4ea-7e48d503b164",
+  "slug": "podsvetka-logotip-na-batareikah-audi-2sht",
+  "why": "то же для AUDI на батарейках"
+ },
+ {
+  "id": "4e1a2d1a-8eb2-40a0-b602-60d5996623bc",
+  "slug": "podsvetka-logotip-na-batareikah-mercedes-2sht",
+  "why": "то же для MERCEDES на батарейках"
+ },
+ {
+  "id": "e161430e-901a-4dca-9e0c-a3fb63be5104",
+  "slug": "adapter-dlya-stekloochistitelya-kwa-0138-renault",
+  "why": "адаптер к щётке KWA-0138 Renault: тип крепления неизвестен, на 750 знаков фактов нет"
+ },
+ {
+  "id": "73439da4-2495-486d-a108-cc2b57e94a2d",
+  "slug": "shtyr-podsedelnyi-alyuminievyi-300mm-serebro",
+  "why": "нет диаметра подседельного штыря — главного размера выбора"
+ },
+ {
+  "id": "3cb5766d-c1f6-4f7e-9bbb-65d8b79d2bbe",
+  "slug": "diagnosticheskii-adapter-gaz-12",
+  "why": "FCAR GAZ-12: только название; разъём и совместимость неизвестны, у производителя не найдено"
+ },
+ {
+  "id": "a2920ac2-bbac-4d32-83bc-64f91930227c",
+  "slug": "korobka-nabor-n10-chernyi",
+  "why": "«коробка набор» N10: непонятно содержимое и назначение"
+ },
+ {
+  "id": "e122cd0e-93fc-4859-b14a-573b2bb470ab",
+  "slug": "korobka-nabor-n14-bezhevyi",
+  "why": "«коробка набор» : непонятно содержимое и назначение"
+ },
+ {
+  "id": "8d3d6d28-5d3f-46bd-a474-a74d7cb2211b",
+  "slug": "korobka-nabor-n14-chernyi",
+  "why": "«коробка набор» : непонятно содержимое и назначение"
+ },
+ {
+  "id": "d11b155f-9643-44b8-b99d-399fb735856b",
+  "slug": "korobka-nabor-n15-bezhevyi",
+  "why": "«коробка набор» : непонятно содержимое и назначение"
+ },
+ {
+  "id": "143ba788-3f6f-4952-88cf-607c5e2ead84",
+  "slug": "korobka-nabor-n16-bezhevyi",
+  "why": "«коробка набор» : непонятно содержимое и назначение"
+ },
+ {
+  "id": "c18a2291-09ac-47a0-bc7e-093455904ee7",
+  "slug": "tuba-dlya-gelya-dlya-brovei-s-kolpachkom-srednei-fiksacii",
+  "why": "неясно, пустая туба или гель для бровей"
+ },
+ {
+  "id": "735adf9e-6c4f-40e1-9cfa-800231e1c64b",
+  "slug": "krem-universalnyi-uvlazhnyayushchii",
+  "why": "Крем: в данных нет состава, объёма и назначения — на 750 знаков честных фактов не хватает."
+ },
+ {
+  "id": "77195b7e-cf5a-46eb-9cb8-b98fe352f7bc",
+  "slug": "salfetka-v-assortimente",
+  "why": "«Салфетка в ассортименте»: непонятно, что за вещь (материал, размер, расцветка неизвестны)."
+ },
+ {
+  "id": "dec82976-dd07-42d2-84e8-75f3ee2c4e7d",
+  "slug": "stul-pt-2",
+  "why": "Стул ПТ-2: кроме названия и категории ничего нет, у производителя не найден; нечем описать конструкцию на 750 знаков."
+ },
+ {
+  "id": "291f8530-0867-4efa-a8de-ff4a19904d89",
+  "slug": "perfopanel-qtp-7-602",
+  "why": "Перфопанель QTP (7.602): нет размеров — главного параметра выбора; у производителя не найдена."
+ },
+ {
+  "id": "72f5dff4-4967-4a8e-bfbc-e52758acf97c",
+  "slug": "bft-tester-tormoznoi-zhidkosti",
+  "why": "Тестер тормозной жидкости BFT: неизвестен принцип измерения и поддерживаемые жидкости; страница производителя не найдена."
+ },
+ {
+  "id": "2e41de90-02f6-47d9-9836-3256db0b366d",
+  "slug": "gaika",
+  "why": "«Гайка» 11113001: непонятно, к чему и какого размера."
+ },
+ {
+  "id": "a43b435a-a4c1-4b50-9960-835a5cf6bf3e",
+  "slug": "nabor-instrumentov-411pr-mt-5124mp-wmc-1048-p012k-p013k-p018k-wmc-1033-423090",
+  "why": "Набор 411 пр. WMC-7: только коды входящих наборов, состав неизвестен."
+ },
+ {
+  "id": "f510278c-1c07-47a8-9ae6-22d3f94b2b4d",
+  "slug": "korpus-k-pnevmoshpricu-dlya-smazki-400ml-s-metallicheskoi-trubkoi-sg-400",
+  "why": "Корпус SG-400CP02: нет данных, название не отличается от SG-400P02; на 750 знаков фактов нет."
+ },
+ {
+  "id": "732b2def-d06c-4223-afd6-37b1a13778c7",
+  "slug": "korpus-k-pnevmoshpricu-dlya-smazki-400ml-s-metallicheskoi-trubkoi-sg-400-sg-400p02",
+  "why": "Корпус SG-400P02: нет данных, название не отличается от SG-400CP02; на 750 знаков фактов нет."
+ },
+ {
+  "id": "d3e9aef7-6bc5-4408-baa6-c83a99f9d5b8",
+  "slug": "ruchka-gaikoverta",
+  "why": "«Ручка гайковерта» RP795: модель инструмента не названа, непонятно, к чему деталь (RP795 — артикул или модель)"
+ },
+ {
+  "id": "8bf2d72a-9beb-4421-994a-62a19e4f9826",
+  "slug": "molotki",
+  "why": "«молотки» 82546-243-00201.1: в названии нет ни модели инструмента, ни описания, сколько и каких молотков"
+ },
+ {
+  "id": "1754c300-ff06-449f-80a9-55c59bf1bd1e",
+  "slug": "nakonechnik-vala",
+  "why": "«Наконечник вала» без модели инструмента в названии: непонятно, что за деталь и куда ставится"
+ },
+ {
+  "id": "1fe9467d-1a85-46c7-acd0-3660172ad466",
+  "slug": "lezvie-podvizhnoe-dlya-nozha-pnevmaticheskogo-qg-101-mighty-seven-qg-102p40",
+  "why": "Название: для ножа QG-101, а QG-102P40 по Parts List производителя — подвижное лезвие ножниц QG-102"
+ },
+ {
+  "id": "e4cb854b-0731-4c31-a4be-3e9437439ac4",
+  "slug": "vorotok-milwaukee-4932479646",
+  "why": "Название «Вороток», а 4932479646 у Milwaukee — компактная трещотка 1/4\" 76 мм"
+ },
+ {
+  "id": "fa631b72-3f77-4b9a-bf35-641d5a0bb812",
+  "slug": "tiski-stanochnye-s-dopolnitelnymi-vintovymi-mehanizmami-dlya-regulirovki-napravleniya-125mm",
+  "why": "Тиски: известны только 125 мм и 19 кг, конструкция («винтовые механизмы регулировки направления») непонятна, производителя нет"
+ },
+ {
+  "id": "2ff82268-0fb3-41de-9dd2-42d350df3c1a",
+  "slug": "cep-150mm-k-pile-akkumulyatornoi",
+  "why": "Цепь 150 мм: нет шага, паза, числа звеньев и модели пилы — подобрать нельзя"
+ },
+ {
+  "id": "f23dfc38-95d4-468b-ae34-f9c02341243d",
+  "slug": "gks-271-lh-polotno-dlya-gks-270-lh-gks-271-lh",
+  "why": "Полотно для пилы GKS-270-LH: нет ни шага зуба, ни других параметров; честных фактов на минимальную длину не хватает"
+ },
+ {
+  "id": "efe525af-53b7-4653-b3af-bb70a676726d",
+  "slug": "s-241-sh-polotno-dlya-js-240-lh-s-241-sh",
+  "why": "Полотно для пилы JS-240-LH: нет параметров; честных фактов на минимальную длину не хватает"
+ },
+ {
+  "id": "c68a24e6-c9c8-4b3a-9b28-1fe06a8b546c",
+  "slug": "pasta-uplotnitelnaya-universalnaya-70-ml-v-tube-grafit-sanfix-40715",
+  "why": "Паста уплотнительная: нет среды применения, температуры и состава сверх «графит»; не хватает фактов"
+ },
+ {
+  "id": "9092b3e4-b36e-443d-a66b-bda7bf1e25dc",
+  "slug": "kryshka-dlya-emkosti-2-3-l-jetapro-5866030",
+  "why": "Крышка для ёмкости 2,3 л: кроме объёма и габаритов упаковки фактов нет"
+ },
+ {
+  "id": "5ba0a6fc-7632-4856-bf85-136557df06c1",
+  "slug": "krepezhnyi-ugol-zkteco-cm-280dbl",
+  "why": "Крепёжный угол CM-280DBL: нет размеров и подходящих замков на странице производителя; не хватает фактов"
+ },
+ {
+  "id": "2cfc535c-6161-430c-8298-b3cbc8010574",
+  "slug": "dovodchik-zkteco-dc4065l",
+  "why": "Доводчик DC4065L: нет массы/ширины створки (в specs «толщина полотна 950 мм»), страницу производителя найти не удалось"
+ },
+ {
+  "id": "fe6670d1-ad51-4f4b-acc1-607d2cb20b5c",
+  "slug": "elektromehanicheskii-zamok-zkteco-al-134no",
+  "why": "AL-134NO: в названии «электромеханический», в specs «замок электромагнитный» и «защёлка» — непонятно, что за устройство"
+ },
+ {
+  "id": "98b313a1-3013-4349-a4f5-8aeea219416e",
+  "slug": "skotch-dvuhstoronnii-zelenyi-10mm-5m",
+  "why": "Скотч: известны только цвет и размеры, основа и клей неизвестны; не хватает фактов"
+ },
+ {
+  "id": "e2d87ce7-2d95-4072-b4b3-8b33f7fb517b",
+  "slug": "skotch-dvuhstoronnii-zelenyi-20mm-2m",
+  "why": "Скотч 20мм*2м: основа и клей неизвестны; не хватает фактов"
+ },
+ {
+  "id": "2987ef37-1f34-4635-80e1-ea7487223d21",
+  "slug": "skotch-dvuhstoronnii-zelenyi-20mm-5m",
+  "why": "Скотч 20мм*5м: основа и клей неизвестны; не хватает фактов"
+ },
+ {
+  "id": "e4484a46-c92e-4375-b2d2-7fdc8e2e2f5d",
+  "slug": "zubchataya-peredacha-dlya-gaikoverta-ruchnogo-s-reduktorom-34114102",
+  "why": "Зубчатая передача 34114102: раздел не «Запчасти» (нужно 750+ знаков), фактов кроме модели и веса нет"
+ },
+ {
+  "id": "595e20f6-7181-4fd7-ab03-81ad5ee68ae5",
+  "slug": "smennyi-h-b-meshok-dlya-ulavlivatelya-othodov-rdc-100b",
+  "why": "Мешок х/б RDC-100B: кроме модели и веса фактов нет; не хватает на минимальную длину"
+ },
+ {
+  "id": "a56cad87-c3a6-474b-b398-d5944a934b86",
+  "slug": "brelok-kozha-korichnevyi-audi",
+  "why": "брелок: кроме марки, цвета и слова «кожа» данных нет, 750 знаков набираются только водой (подарок, автопарк, выдуманные размер и свойства кожи)"
+ },
+ {
+  "id": "8231b97f-c55d-42fb-a3c7-f699e480ee09",
+  "slug": "brelok-kozha-korichnevyi-citroen",
+  "why": "брелок: данных нет, больше половины текста — вода про сувениры и парк машин"
+ },
+ {
+  "id": "e3ef3e49-3da6-4804-bd10-278380e98fc6",
+  "slug": "brelok-kozha-chernyi-lada",
+  "why": "брелок: данных нет, надпись и свойства додуманы, без воды до 750 не дотянуть"
+ },
+ {
+  "id": "eedb537f-e359-4dfa-9be4-26487085d728",
+  "slug": "brelok-kozha-chernyi-toyota",
+  "why": "брелок: данных нет, без воды до 750 не дотянуть"
+ },
+ {
+  "id": "b3c4e79c-cd5a-4e97-820a-888728182169",
+  "slug": "ruchka-na-kpp-dz13-q7-t1-s-chehlom-fiat-punto",
+  "why": "ручка Fiat Punto без поколения и числа передач — нет главных параметров выбора"
+ },
+ {
+  "id": "25545162-9bc4-4d50-bc47-41e05d47548c",
+  "slug": "ruchka-na-kpp-kfx-239-opel-astra",
+  "why": "ручка Opel Astra без поколения и числа передач — нет главных параметров выбора"
+ },
+ {
+  "id": "eaba906e-d019-4cef-85ac-efd6156c9500",
+  "slug": "chehol-na-kpp-fcxn-l03-chevrolet-chevy-cruze-08-12",
+  "why": "чехол КПП: только модель и годы, материал и крепление неизвестны; без выдумок до 750 не дотянуть"
+ },
+ {
+  "id": "5701b83c-cfc9-4361-8405-3aa891a9db50",
+  "slug": "elektronnyi-uroven-uglomer-s-lazernymi-napravlyayushchimi-technicom-tc-la905",
+  "why": "без фактов производителя (руководство есть только копией у магазина) на 750 знаков без выдумок не набрать"
+ },
+ {
+  "id": "6ef3ed44-56cc-44bd-9110-a82add58ec67",
+  "slug": "remkomplekt-dlya-gaikovertov-33411-33621-sedlo-vozdushnogo-klapana-king-tony-33411-a02",
+  "why": "название спорит со схемой: 33411-A02 нет на схеме 33621, схема 33411 не найдена"
+ },
+ {
+  "id": "b2ff122b-0cbb-4e05-a58d-3d0a23224c33",
+  "slug": "remkomplekt-dlya-gaikovertov-nc-8216-nc-8226-os-udlinennaya-v-sbore-mighty-seven-nc-8216t03",
+  "why": "название спорит со схемой: NC-8216T03 по схеме M7 для NC-8226, в названии и NC-8216"
+ },
+ {
+  "id": "ea05e4e4-86e4-4ac2-bde2-81bab02bcca7",
+  "slug": "cylinder-assembly-31-32-33-35-36",
+  "why": "название «Cylinder Assembly», а QA-611T04 в деталировке M7 — Spindle Assembly (31,32,33,35,36): шпиндель в сборе, не цилиндр"
+ },
+ {
+  "id": "7976d3d2-34b1-49ec-8051-3922ae11902e",
+  "slug": "vtulka-k-pnevmonozhnicam-pryamym-qg-102",
+  "why": "название «Втулка», а QG-102P25 в деталировке M7 — Washer (шайба)"
+ },
+ {
+  "id": "a3ed72e7-5a57-4494-ab4f-9f519a1adc3b",
+  "slug": "vtulka-k-pnevmonozhnicam-uglovym-qg-202",
+  "why": "название «Втулка», а QG-202P21 в деталировке M7 — Washer (шайба)"
+ }
+]

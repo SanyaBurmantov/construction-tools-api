@@ -213,6 +213,7 @@ export default defineNuxtConfig({
     // catalogue, so an hour of cache costs nothing.
     '/delivery': { swr: 3600 },
     '/organizaciyam': { swr: 3600 },
+    '/zayavka': { swr: 3600 },
     '/about': { swr: 3600 },
     '/contacts': { swr: 3600 },
     '/garantiya': { swr: 3600 },

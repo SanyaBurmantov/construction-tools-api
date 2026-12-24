@@ -1,0 +1,442 @@
+[
+ {
+  "id": "ab6243ed-c620-46d5-830d-b3128151a2c2",
+  "slug": "antenna-dp-410b-kn-0064-2m",
+  "why": "антенна: кроме «2м» и артикула нет данных о приёме и креплении"
+ },
+ {
+  "id": "ab236e6e-2372-44fa-aa81-8bf871f563a1",
+  "slug": "antenna-brt-36319-kn-0249-v-kryshu",
+  "why": "антенна в крышу: только артикул"
+ },
+ {
+  "id": "5be6b714-54b0-43ec-bf53-478247b558a8",
+  "slug": "antenna-dlya-televizora-xb-810",
+  "why": "ТВ-антенна: только артикул XB-810"
+ },
+ {
+  "id": "a70ba6a8-6e3f-4014-8f8f-30a34091eea2",
+  "slug": "brelok-dlya-klyuchei-universalnyi-metall-n-286-black",
+  "why": "брелок: только артикул, металл и цвет"
+ },
+ {
+  "id": "91c99562-448b-441e-b270-a27334667384",
+  "slug": "brelok-kozha-korichnevyi-hyundai",
+  "why": "брелок: только цвет кожи и марка"
+ },
+ {
+  "id": "78204d93-930a-4b5f-b284-51ae1025465d",
+  "slug": "brelok-kozha-chernyi-peugeot",
+  "why": "брелок: только цвет кожи и марка"
+ },
+ {
+  "id": "85862740-d597-4031-83b2-b23afca1adc4",
+  "slug": "nakladka-na-dver-sa-25",
+  "why": "накладка на дверь SA-25: ни размера, ни вида, ни числа штук"
+ },
+ {
+  "id": "86df8d04-00ef-43e6-a6bb-467f1dd38d2e",
+  "slug": "nakleika-zashchitnaya-na-bamper-kbs-16-m53-pilot",
+  "why": "наклейка на бампер: только артикул и PILOT"
+ },
+ {
+  "id": "5d40d206-0471-4c3a-b5a0-ded96a9ec06f",
+  "slug": "nakleika-zashchitnaya-na-bamper-kbs-33-m51-tuning",
+  "why": "наклейка на бампер: только артикул и TUNING"
+ },
+ {
+  "id": "2bb4b24f-1267-451b-bedc-23ad7b5c1b4c",
+  "slug": "setka-dekorativnaya-100-25sm-chernaya",
+  "why": "сетка декоративная: кроме размера и цвета ничего, материал и крепление неизвестны"
+ },
+ {
+  "id": "24dbc81a-2f87-45f4-a1b0-e71b35b64e48",
+  "slug": "nakleika-na-kolpak-fiat-60mm",
+  "why": "наклейка на колпак: только марка и диаметр, число штук и материал неизвестны"
+ },
+ {
+  "id": "23bcbc7c-c124-4e6c-9797-a94b6de85826",
+  "slug": "nakleika-na-kolpak-ford-55mm",
+  "why": "наклейка на колпак: только марка и диаметр, число штук и материал неизвестны"
+ },
+ {
+  "id": "a7b609db-17f4-4bc4-ba01-92011ecacb09",
+  "slug": "nakleika-na-kolpak-opel-70mm",
+  "why": "наклейка на колпак: только марка и диаметр, число штук и материал неизвестны"
+ },
+ {
+  "id": "65b3f46a-d120-48be-be33-b91a7eecaee0",
+  "slug": "nakleika-na-kolpak-opel-90mm",
+  "why": "наклейка на колпак: только марка и диаметр, число штук и материал неизвестны"
+ },
+ {
+  "id": "52b2f298-a01d-42b9-8ada-17571d948a1a",
+  "slug": "nakleika-na-kolpak-peugeot-55mm",
+  "why": "наклейка на колпак: только марка и диаметр, число штук и материал неизвестны"
+ },
+ {
+  "id": "400bbfc5-f542-4041-87b4-1ab9e35bac8d",
+  "slug": "nakleika-na-kolpak-renault-70mm",
+  "why": "наклейка на колпак: только марка и диаметр, число штук и материал неизвестны"
+ },
+ {
+  "id": "0ab3b0a5-fd26-4632-a88a-6f6524fdd029",
+  "slug": "nakleika-na-kolpak-seat-60mm",
+  "why": "наклейка на колпак: только марка и диаметр, число штук и материал неизвестны"
+ },
+ {
+  "id": "d9efbb45-9299-4771-bbcd-5c58dc13c35c",
+  "slug": "nasadka-na-glushitel-a1402-155mmx76mm",
+  "why": "насадка на глушитель: неизвестен посадочный диаметр, по которому выбирают"
+ },
+ {
+  "id": "19b96c01-7170-4643-9089-c86a23bdfe94",
+  "slug": "nasadka-na-glushitel-a2x-140mmx51mm",
+  "why": "насадка на глушитель: неизвестен посадочный диаметр"
+ },
+ {
+  "id": "05f986df-b2d2-421b-afe2-8bc2d21b05b4",
+  "slug": "nasadka-na-glushitel-a44",
+  "why": "насадка на глушитель: нет ни одного размера"
+ },
+ {
+  "id": "0d853fc4-352b-4b97-a89d-27a424a7f369",
+  "slug": "nasadka-na-glushitel-pg-4055",
+  "why": "насадка на глушитель: нет ни одного размера"
+ },
+ {
+  "id": "aeca1119-332a-4892-81fa-3a4628695441",
+  "slug": "ramka-nomera-s-chernoi-plankoi-bmw",
+  "why": "рамка номера: только надпись и чёрная планка, на 750 знаков фактов нет"
+ },
+ {
+  "id": "ebb7d5d3-f24d-459d-9cb5-5f8b3565f376",
+  "slug": "ramka-nomera-s-chernoi-plankoi-eurosport",
+  "why": "рамка номера: только надпись и чёрная планка, на 750 знаков фактов нет"
+ },
+ {
+  "id": "c772f4ac-c524-4d90-bb82-559ee6a1678f",
+  "slug": "ramka-nomera-s-chernoi-plankoi-gmc",
+  "why": "рамка номера: только надпись и чёрная планка, на 750 знаков фактов нет"
+ },
+ {
+  "id": "df936d50-27ac-4f7e-8898-c0cc4d356a76",
+  "slug": "ramka-nomera-s-chernoi-plankoi-nissan",
+  "why": "рамка номера: только надпись и чёрная планка, на 750 знаков фактов нет"
+ },
+ {
+  "id": "14083a99-9f3a-494f-956f-8c1727aa9367",
+  "slug": "ramka-nomera-s-chernoi-plankoi-skoda",
+  "why": "рамка номера: только надпись и чёрная планка, на 750 знаков фактов нет"
+ },
+ {
+  "id": "fa8445c5-9f95-44b5-82c7-9175c43f3e61",
+  "slug": "ramka-nomera-s-chernoi-plankoi-volvo",
+  "why": "рамка номера: только надпись и чёрная планка, на 750 знаков фактов нет"
+ },
+ {
+  "id": "14fa7cca-5126-4c52-a109-b91554262bfd",
+  "slug": "nakladki-na-pedali-k-052s-3sht-k-t",
+  "why": "накладки на педали: нет размеров, материала и крепления"
+ },
+ {
+  "id": "56110394-5a44-4b55-a188-0950540d4973",
+  "slug": "nakladki-na-pedali-k-052m-3sht-k-t",
+  "why": "накладки на педали: нет размеров, материала и крепления"
+ },
+ {
+  "id": "6a8e9868-f481-4ae1-a00c-cac07305efd6",
+  "slug": "nakladki-na-porogi-dekorativnye-4sht-k-t",
+  "why": "накладки на пороги: только число штук"
+ },
+ {
+  "id": "166d8ea2-e015-4440-90a7-86fa4b49e725",
+  "slug": "derzhatel-telefona-sh09",
+  "why": "держатель SH09: неизвестны тип и место крепления"
+ },
+ {
+  "id": "1d009425-ac49-4ff7-af80-f87f79a2110a",
+  "slug": "zerkalo-mertvoi-zony-km-068-chrome",
+  "why": "зеркало мёртвой зоны: только цвет, размера нет"
+ },
+ {
+  "id": "0fa98829-1f28-4dfc-b29f-ad3859ec0484",
+  "slug": "zerkalo-mertvoi-zony-km-118-blue",
+  "why": "зеркало мёртвой зоны: только цвет, размера нет"
+ },
+ {
+  "id": "5f65f0e0-9694-4198-b5e0-e4a20fae2664",
+  "slug": "ruchka-na-kpp-ax-j2288-red-black",
+  "why": "ручка КПП: только артикул и цвет"
+ },
+ {
+  "id": "8e9daa8e-e09b-4a7e-99d8-eebf74428960",
+  "slug": "ruchka-na-kpp-fr-6156-black-blk-chr",
+  "why": "ручка КПП: только артикул и цвет"
+ },
+ {
+  "id": "76d02d45-1f29-4785-9112-f48d6512c3ea",
+  "slug": "ruchka-na-kpp-kfx-143-audi-a3-8l-s3-2000-2003",
+  "why": "ручка КПП: только модель и годы, без числа передач и комплекта — на 750 знаков нет фактов"
+ },
+ {
+  "id": "b0c45262-35a3-424f-af4c-da55400ce9f3",
+  "slug": "chehol-na-podgolovnik-black-volvo-2sht",
+  "why": "чехол на подголовник: только цвет и марка"
+ },
+ {
+  "id": "2b52e85f-939e-4f96-8138-6f2385a71ad4",
+  "slug": "chehol-na-podgolovnik-white-skoda-2sht",
+  "why": "чехол на подголовник: только цвет и марка"
+ },
+ {
+  "id": "d7b77d86-c5b5-4820-bcfd-bd3f0488c417",
+  "slug": "chehol-rulya-kozha-k11nr730-bg-l",
+  "why": "чехол руля: диаметр не дан, только буква размера"
+ },
+ {
+  "id": "2c26d301-9fb4-4d9c-8753-a7156ef06864",
+  "slug": "chehol-rulya-kozha-k11nr730-bg-m",
+  "why": "чехол руля: диаметр не дан, только буква размера"
+ },
+ {
+  "id": "8ae9c9d7-0998-4f79-835d-257faa5e6df0",
+  "slug": "chehol-rulya-kozha-k11nr730-bg-xxl",
+  "why": "чехол руля: диаметр не дан, только буква размера"
+ },
+ {
+  "id": "87a65f5e-9e7e-48eb-b918-f31c79961e42",
+  "slug": "chehol-rulya-kozha-ts-3137a-0413-black-m",
+  "why": "чехол руля: диаметр не дан, только буква размера"
+ },
+ {
+  "id": "c7ad333e-d365-459f-9ecc-43f15ea1c3cb",
+  "slug": "chehol-rulya-kwc-2492-black-brown",
+  "why": "чехол руля KWC-2492: нет размера"
+ },
+ {
+  "id": "758864f3-f4b7-40b2-8f94-fb4eb9750626",
+  "slug": "podsvetka-salonnaya-no-4007-krasnaya",
+  "why": "подсветка NO 4007: только цвет"
+ },
+ {
+  "id": "6d6a9dbd-120d-4645-b717-e3a2b0dbe6f1",
+  "slug": "diagnosticheskii-adapter-denso-12",
+  "why": "только артикул и страна; на fcar.ru страница товара без описания, на 750 знаков фактов нет"
+ },
+ {
+  "id": "9527495e-fa11-492a-a0fc-dedb850ae55f",
+  "slug": "diagnosticheskii-adapter-wit-3",
+  "why": "только артикул и страна; на fcar.ru страница товара без описания, на 750 знаков фактов нет"
+ },
+ {
+  "id": "8f73516f-db6a-4301-b9ba-95200bd16973",
+  "slug": "sumka-organaizer",
+  "why": "только «прозрачная» и вес, ни размеров, ни материала"
+ },
+ {
+  "id": "8f669bda-7208-4806-b412-91120b5405f1",
+  "slug": "tuba-dlya-tushi-s-kolpachkom-ultra",
+  "why": "нет ни размеров, ни объёма, ни материала"
+ },
+ {
+  "id": "f5fe4248-4e31-4e80-a3f2-113da17de5d4",
+  "slug": "nabor-pedov-dlya-lica-lt-3192-lt-3217-lt-3200",
+  "why": "неизвестны тип, состав и число пэдов; описывать применение косметики наугад нельзя"
+ },
+ {
+  "id": "9f664c28-6a1b-4f96-9236-40496f8fa5f2",
+  "slug": "povyazka-na-lipuchke-v-assortimente",
+  "why": "«в ассортименте», ни размеров, ни материала, ни цвета"
+ },
+ {
+  "id": "c5e7505a-bf6a-4cce-8471-af414c359b69",
+  "slug": "paket-bumazhnyi-upakovochnyi-chernyi-27-32-9-5cm",
+  "why": "только размер, цвет и вес пакета — на 750 знаков вышла бы вода"
+ },
+ {
+  "id": "aff2991b-52bc-4088-91dd-d7240ec45d00",
+  "slug": "paket-iz-kombinirovannyh-materialov-tip-5-200-250-lt-beaute-zoloto-serebro",
+  "why": "только размер 200×250, цвета и «тип 5» — на 750 знаков вышла бы вода"
+ },
+ {
+  "id": "e0f780f2-eb6a-448a-85d2-d591685c0e96",
+  "slug": "upakovka-dlya-parfyumerno-kosmeticheskoi-produkcii-27h35h8sm-k-naboru-l7",
+  "why": "только размер коробки и номер набора — на 750 знаков вышла бы вода"
+ },
+ {
+  "id": "308f87d8-11f0-45e9-9788-2b4df0337f55",
+  "slug": "upakovka-dlya-parfyumerno-kosmeticheskoi-produkcii-31h35h8sm-k-naboru-l1",
+  "why": "только размер коробки и номер набора"
+ },
+ {
+  "id": "9edd22f9-25b4-495a-a321-85abacef2082",
+  "slug": "upakovka-dlya-parfyumerno-kosmeticheskoi-produkcii-31h35h8sm-k-naboru-lt-3",
+  "why": "только размер коробки и номер набора"
+ },
+ {
+  "id": "9aa5c334-f7e3-4a84-acca-41519767dc13",
+  "slug": "upakovka-kartonnaya-dlya-gelya-dlya-brovei-vysokoi-fiksacii",
+  "why": "нет ни размеров, ни материала кроме «картонная»"
+ },
+ {
+  "id": "299936f9-0856-4bbb-8c26-e51da49f2e0e",
+  "slug": "upakovka-kartonnaya-dlya-tushi-ultra",
+  "why": "нет ни размеров, ни материала кроме «картонная»"
+ },
+ {
+  "id": "232671ec-51d5-40df-a67a-1e5b1edee1f4",
+  "slug": "komplekt-nakonechnikov-dlya-propanovoi-gorelki-3-150mm",
+  "why": "неизвестны состав комплекта и смысл «3–150 мм», производитель не найден"
+ },
+ {
+  "id": "f90d0d7e-cdc5-4534-973b-1175a0cb445f",
+  "slug": "prisposoblenie-dlya-diagnostiki-hodovoi-chasti-force-9t0305",
+  "why": "только название и вес, что входит и как работает — неизвестно (Force не найден)"
+ },
+ {
+  "id": "310c5835-d4f1-40e9-a789-85847f458cdd",
+  "slug": "nabor-alyuminievyh-klyuchei-dlya-toplivnyh-sistem-8pr",
+  "why": "неизвестны размеры 8 ключей (главный параметр подбора), Force не найден"
+ },
+ {
+  "id": "8aa0fb63-2602-4093-8dd3-7520eab16b1e",
+  "slug": "korpus-k-prisposobleniyu-dlya-zameny-pylnika-shrusa-pnevmaticheskomu-qm-1125",
+  "why": "не «Запчасти» по разделу (нужно 750 знаков), о корпусе известна только позиция в схеме M7 QM-1125"
+ },
+ {
+  "id": "1d6ac58e-235c-4416-9da3-f95fc7f8376f",
+  "slug": "porshen-k-prisposobleniyu-dlya-zameny-pylnika-shrusa-pnevmaticheskomu-qm-1125",
+  "why": "не «Запчасти» по разделу (нужно 750 знаков), о поршне известна только позиция в схеме M7 QM-1125"
+ },
+ {
+  "id": "8b11a6b5-9552-4765-ada5-678a4d263c4f",
+  "slug": "bystrosemnyi-adapter-m5x0-45vnutr-rezba-1-8-naruzhn-rezba",
+  "why": "только резьбы, назначение адаптера неизвестно; M5×0,45 выглядит сомнительно"
+ },
+ {
+  "id": "a58e26d5-945b-4a24-a0e2-5425b923c4a7",
+  "slug": "podshipnik",
+  "why": "«Подшипник» без размеров и инструмента"
+ },
+ {
+  "id": "e8e019c2-3650-4bf6-98a3-800b8d45221c",
+  "slug": "soplo-dlya-razmetochnoi-mashiny-schtaer-2108",
+  "why": "неизвестны тип и размер сопла («2108» не расшифрован)"
+ },
+ {
+  "id": "117ba601-0579-422b-893b-487bc883a66d",
+  "slug": "vtulka-klapana-c501-07",
+  "why": "«Втулка клапана» без модели инструмента; sku C501-07 не читается как модель"
+ },
+ {
+  "id": "ae264167-4317-4c9b-bd6a-ff5bd6c411b7",
+  "slug": "vtulka-klapana-k-pnevmogaikovertu-nc-8382",
+  "why": "на деталировке NC-8382 (download_file/337) позиция P54 — Valve Stem, а название «втулка клапана»"
+ },
+ {
+  "id": "56b96f34-3655-4438-97f4-ffeed0b54163",
+  "slug": "zhalo-k-pnevmogaikovertu-33621",
+  "why": "«Жало к пневмогайковерту» — непонятно, что за деталь"
+ },
+ {
+  "id": "e045a419-5545-473a-b979-547eaea0f46e",
+  "slug": "vnutrennii-mehanizm-k-pnevmodreli-qe-343",
+  "why": "на деталировке QE-343 (download_file/528) T09 — Internal Gear, 2 шт, а не «внутренний механизм»"
+ },
+ {
+  "id": "20ee3997-11b9-485d-b6c8-3a4075cc8273",
+  "slug": "rasparka-k-pnevmodreli-sm-709r",
+  "why": "«Распарка» — непонятно, что за деталь (распорка?)"
+ },
+ {
+  "id": "0cd474ff-d7dc-4ce2-b0e3-58ae5521cdf5",
+  "slug": "rychag-klapana-k-pnevmolobziku-qd-291",
+  "why": "Название «рычаг клапана», а по деталировке QD-291 позиция 20 (QD-291P20) — Valve Sleeve, гильза клапана."
+ },
+ {
+  "id": "4f147898-895e-4f05-8846-3a62fd4a593f",
+  "slug": "shteker-k-pnevmorubanku-sg-0430",
+  "why": "«Штекер» рубанка без производителя: непонятно, что за деталь (штуцер, заглушка или штифт)."
+ },
+ {
+  "id": "c41afb87-b217-4703-9eae-1a211ac17370",
+  "slug": "vnutrennii-mehanizm-k-pnevmotreshchotke-ne-421",
+  "why": "NE-421P45 по заводской деталировке — коронная шестерня (Internal Gear), а не «внутренний механизм»; название спорит со схемой"
+ },
+ {
+  "id": "e01e493b-dc81-4783-9579-16763c4a0b5c",
+  "slug": "nabor-klyuchei-workpro-wp222021",
+  "why": "нет состава и размеров ключей, на сайте WORKPRO артикул не найден; профиль (шестигранник/TORX) не подтверждён"
+ },
+ {
+  "id": "e9383e8e-edc2-4a96-9c63-42a496cbfadf",
+  "slug": "polotno-dlya-nozhovki-po-metallu-10sht-msb-55-st",
+  "why": "нет длины полотна и шага зубьев"
+ },
+ {
+  "id": "d88929df-bd52-4f45-9adc-080a49b88472",
+  "slug": "komplekt-krepezha-dlya-nabora-36a3-sigma-036c3",
+  "why": "непонятно, что входит в комплект крепежа 036C3 для набора 36A3"
+ },
+ {
+  "id": "2d7ab7cd-7330-47bd-bf28-0c191048b5ce",
+  "slug": "perenosnaya-lampa-jl310b-prikurivatel",
+  "why": "по переносной лампе нет ни одного параметра, кроме питания от прикуривателя"
+ },
+ {
+  "id": "c9321eac-a906-4e4d-bdb6-b151a4062ef8",
+  "slug": "gcm-301-mh-polotno-dlya-gcm-300-mh-gcm-301-mh",
+  "why": "нет длины полотна и шага зубьев, производитель не найден"
+ },
+ {
+  "id": "9dc02cc4-1b02-426f-9056-7911b6bef3b6",
+  "slug": "gsm-211-mh-polotno-dlya-gsm-210-mh-gsm-211-mh",
+  "why": "нет длины полотна и шага зубьев, производитель не найден"
+ },
+ {
+  "id": "08d03e9e-21ea-4913-a211-7c273d3021e6",
+  "slug": "lotok-plastmassovyi-dlya-hraneniya-butylok-2-otdeleniya",
+  "why": "нет размеров лотка и для каких бутылок; на 750 знаков фактов нет"
+ },
+ {
+  "id": "bec3d05e-d0c4-4e45-b394-d6bf82b18c0f",
+  "slug": "lotok-plastmassovyi-dlya-hraneniya-butylok-3-otdeleniya",
+  "why": "нет размеров лотка и для каких бутылок; на 750 знаков фактов нет"
+ },
+ {
+  "id": "731aee97-7599-443f-948e-96614ae6c87f",
+  "slug": "val-6008563-b-p-03-06",
+  "why": "деталь «Вал» без модели оборудования"
+ },
+ {
+  "id": "7cb8f7b3-7e8b-4324-ab98-1a84c8af76e7",
+  "slug": "klyuch-st-609-19mm-balonnyi",
+  "why": "известен только размер 19 мм, форма и длина ключа неизвестны"
+ },
+ {
+  "id": "e90f43a0-0d0f-4b5e-95a8-916c48573657",
+  "slug": "ruchka-na-kpp-dz20-q1-hyundai-tucson-kia-sportage-5-speed",
+  "why": "ручка КПП: кроме двух моделей и числа передач фактов нет; без выдуманного устройства и крепления 750 знаков не набрать"
+ },
+ {
+  "id": "80705cee-eb89-4838-a1e5-d0e63ca01c91",
+  "slug": "remkomplekt-dlya-gaikoverta-nc-4255-nc-4233-lopasti-rotora-7-sht-mighty-seven-nc-4255t32",
+  "why": "название заявляет NC-4255 и NC-4233, а по деталировке M7 у NC-4233Q другие лопатки (NC-4233T25); NC-4255T32 подтверждён только для NC-4255Q/4265Q"
+ },
+ {
+  "id": "bb43f1d6-9197-4d77-a387-be93c5122e39",
+  "slug": "panel-perednyaya-k-gaikovertu-pnevmaticheskomu-udarnomu-nc-4230q",
+  "why": "«Панель передняя» с номером поставщика NC-4230Q-27: непонятно, наружная накладка или торцевая пластина двигателя; текст угадывал роль"
+ },
+ {
+  "id": "aa9c83cf-5577-4ef5-b7c0-7f3c521cc328",
+  "slug": "ruchka-k-pnevmogaikovertu-rt-5562",
+  "why": "«Ручка» RT-5562-05: непонятно, рукоятка это или переключатель реверса; текст угадывал рукоятку"
+ },
+ {
+  "id": "2de96b26-c8b7-4f18-a16b-be7f4966596c",
+  "slug": "igly-k-pnevmootboiniku-rzhavchiny-sn-1288",
+  "why": "размеры 3×125 и число игл взяты с набора SN-1288T16; SN-1288P16 на схеме нет, без этих данных текста на 750 знаков нет"
+ }
+]

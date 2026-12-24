@@ -13,6 +13,8 @@ const { terms } = useOrderTerms()
 /** Organisations and ИП only (2026-11-06): their minimum is the only one. */
 const belowMinimum = computed(() => !cart.isEmpty && cart.totalPrice < terms.minCompany)
 
+/** The main way to buy: an invoice without an account (owner, 2026-12-24). */
+const invoiceOpen = ref(false)
 const goingToCheckout = ref(false)
 
 /**
@@ -75,7 +77,8 @@ useHead({
         description="Добавьте товары из каталога — сохранённое здесь не пропадёт при перезагрузке."
       >
         <UiButton to="/catalog">Перейти в каталог</UiButton>
-        <UiButton variant="secondary" to="/favorites">Открыть избранное</UiButton>
+        <UiButton variant="secondary" to="/zayavka">Собрать списком или из Excel</UiButton>
+        <UiButton variant="ghost" to="/favorites">Открыть избранное</UiButton>
       </UiEmpty>
 
       <div v-else class="layout">
@@ -121,6 +124,7 @@ useHead({
           </ul>
         </section>
 
+        <StorefrontSendList :items="cart.items" />
         <CartB2bPanel class="b2b" />
         </div>
 
@@ -136,8 +140,9 @@ useHead({
             от {{ formatPrice(terms.freeDeliveryCompanyFrom, 'BYN') }} — бесплатно.
           </p>
 
-          <UiButton size="lg" block :loading="goingToCheckout" @click="goToCheckout">
-            Оформить заказ
+          <UiButton size="lg" block @click="invoiceOpen = true">Получить счёт на организацию</UiButton>
+          <UiButton variant="secondary" block :loading="goingToCheckout" @click="goToCheckout">
+            Оформить через кабинет
           </UiButton>
           <StorefrontRetailNote />
           <p class="note auth-note">
@@ -145,7 +150,7 @@ useHead({
               Корзина сохранена в аккаунте — она откроется и на другом устройстве.
             </template>
             <template v-else>
-              Для оформления заказа понадобится вход — товары в корзине сохранятся.
+              Счёт — без регистрации, по УНП. Вход нужен только для оформления через кабинет.
             </template>
           </p>
           <UiButton variant="ghost" block to="/catalog">Продолжить покупки</UiButton>
@@ -153,6 +158,7 @@ useHead({
         </div>
       </div>
 
+      <CartInvoiceRequest v-model:open="invoiceOpen" />
       <CartSuggestions v-if="!cart.isEmpty" />
     </ClientOnly>
   </div>

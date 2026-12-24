@@ -1,0 +1,65 @@
+/**
+ * Тексты, которые покупатель отправляет менеджеру в Viber или Telegram: товар,
+ * список, поиск. Без импортов — тесты гоняются на голом Node.
+ */
+export type MessageItem = {
+  name: string
+  sku?: string | null
+  quantity?: number
+  url?: string
+}
+
+/** Длиннее ссылка с черновиком не открывается в части приложений. */
+const MAX_DRAFT = 1200
+
+/** «(5 шт в зип-локе)», «(20 кг)» в названии: продаётся упаковкой. */
+const PACK = /\(\s*\d+(?:[.,]\d+)?\s*(?:шт|кг)(?![а-яё])/iu
+
+function itemLine(item: MessageItem): string {
+  const sku = item.sku?.trim()
+  const parts = [
+    item.name.trim(),
+    sku && !item.name.toLowerCase().includes(sku.toLowerCase()) ? `, арт. ${sku}` : '',
+    item.quantity ? ` — ${item.quantity} ${PACK.test(item.name) ? 'уп.' : 'шт.'}` : '',
+  ]
+  return parts.join('')
+}
+
+export function productMessage(item: MessageItem): string {
+  return ['Здравствуйте! Интересует товар:', itemLine(item), item.url].filter(Boolean).join('\n')
+}
+
+/** `missing` — строки заявки, которых в каталоге не нашлось: менеджер подберёт. */
+export function listMessage(items: MessageItem[], missing: string[] = []): string {
+  const lines = ['Здравствуйте! Прошу посчитать список:']
+  items.forEach((item, i) => {
+    lines.push(`${i + 1}. ${itemLine(item)}`)
+    // Без артикула менеджер найдёт товар только по ссылке.
+    if (!item.sku && item.url) lines.push(item.url)
+  })
+  if (missing.length) {
+    lines.push('', 'Не нашёл на сайте, подберите, пожалуйста:')
+    missing.forEach(line => lines.push(`— ${line}`))
+  }
+  return lines.join('\n')
+}
+
+export function searchMessage(term: string): string {
+  return term
+    ? `Здравствуйте! Ищу и не могу найти на сайте: «${term}». Сможете подобрать?`
+    : 'Здравствуйте! Помогите подобрать товар:'
+}
+
+/**
+ * Ссылки с готовым черновиком. Длинный список в адрес не помещается — тогда в
+ * чат уходит короткая фраза, а сам список кнопка кладёт в буфер обмена.
+ */
+export function messengerLinks(text: string, viberHref: string, telegramHref: string) {
+  const fits = text.length <= MAX_DRAFT
+  const draft = encodeURIComponent(fits ? text : 'Здравствуйте! Прошу посчитать список:')
+  return {
+    fits,
+    viber: `${viberHref}&draft=${draft}`,
+    telegram: `${telegramHref}?text=${draft}`,
+  }
+}

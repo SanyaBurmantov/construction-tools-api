@@ -1,0 +1,64 @@
+[
+ {
+  "id": "7060a30e-5588-4f1b-99fd-dd6641f69b91",
+  "url": "https://www.4akb.ru/p/vypryamitel-zaryadnyy-vza/",
+  "specs": {
+   "Максимальный ток заряда, А": "200",
+   "Максимальное выходное напряжение, В": "220",
+   "Напряжение питания, В": "380"
+  }
+ },
+ {
+  "id": "80766b2c-5367-4704-8d00-42870506044b",
+  "url": "https://www.kingtony.com/product/Reversible-Speed-Wrench-373AM",
+  "specs": {
+   "Длина, мм": "208"
+  }
+ },
+ {
+  "id": "186cf5bb-6d49-4310-84df-1b8d45985589",
+  "url": "https://shop.rosomz.ru/catalog/zashchita_glaz_i_litsa_1/ochki_zashchitnye_zakrytye_1/2644/",
+  "specs": {
+   "Материал стекла": "Поликарбонат"
+  }
+ },
+ {
+  "id": "b1c3d150-bb75-4089-a3ef-82f030c85d55",
+  "url": "https://www.mirka.com/ru/p/8295192111/",
+  "specs": {
+   "Резьба": "5/16\""
+  }
+ },
+ {
+  "id": "4b605de4-a9ca-4a53-961b-4dc22d628a94",
+  "url": "https://www.jonnesway.ru/product/5062/mfm06s-nabor-nadfiley-100-mm-6-predmetov/",
+  "specs": {
+   "Длина, мм": "100",
+   "Количество предметов, шт": "6"
+  }
+ },
+ {
+  "id": "dcfc3235-4cce-4a3e-a49b-25605ab7ae17",
+  "url": "https://k2.com.pl/produkty/k2-vento-bubble-gum-8-ml",
+  "specs": {
+   "Объем, мл": "8"
+  },
+  "photo": "https://k2.com.pl/wp-content/plugins/sscatalog/cache/images/822x822/bcfc1c59222eb2f65b5f7b1fcee687c3.jpg"
+ },
+ {
+  "id": "bb626b62-7c7b-405f-9d82-47d49dfce583",
+  "url": "https://rtp.ru/search/?q=10922",
+  "specs": {
+   "Материал": "PP-R",
+   "Диаметр, мм": "20",
+   "Номинальное давление": "PN25"
+  }
+ },
+ {
+  "id": "178d5228-32e3-43c3-8bae-20f3c02c235c",
+  "url": "https://www.remeza.com/catalog/compressors/piston/oil_filled/belt_driven/",
+  "specs": {
+   "Производительность, л/мин": "690"
+  }
+ }
+]

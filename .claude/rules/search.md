@@ -1,6 +1,7 @@
 ---
 paths:
   - "backend/src/products/search*"
+  - "backend/src/products/gost-din*"
   - "backend/src/search-log/**"
   - "frontend/app/composables/useSearchLog.ts"
   - "frontend/app/pages/search.vue"
@@ -33,6 +34,15 @@ Russian full-text search beside trigrams, synonyms, the search journal.
   `products.service.ts` must stay identical to the one in the indexes
   `Product_sku_normalized_idx` / `Product_model_normalized_idx` (migration
   `20261217195000_product_normalized_codes`), or each search is a full scan.
+
+- **ГОСТ на крепёж ищется как DIN** (`products/gost-din.ts`, 24.12). The
+  suppliers name fasteners by DIN, buyers type ГОСТ: «шайба гост 11371-78»
+  gave 0, «гост 5915» 300 strangers through the fuzzy branch. `gostToDinTerms`
+  adds the DIN wording as extra full-text queries (7798 → 933 and 931) and
+  reads the old designation («С.12.38» → М12); for such a term the fuzzy
+  branch is off — a neighbouring standard number is a different part. The map
+  is the one published in `content/articles/sootvetstvie-gost-din-iso-krepezh.md`:
+  change both together.
 
 - **Search journal** (`search-log/`, `SearchEvent`, `/admin/search` «Поиск»).
   The browser reports each search it showed (`POST /search/events`,

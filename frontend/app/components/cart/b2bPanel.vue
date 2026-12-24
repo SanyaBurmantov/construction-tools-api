@@ -2,16 +2,15 @@
 import { useCartStore } from '~/stores/cart'
 
 /**
- * The cart's corner for organisations: an invoice without registering, a
- * commercial offer as PDF, and — for an account — saving the cart as a
- * purchase list for next month.
+ * The cart's corner for organisations: a commercial offer as PDF, more lines
+ * from a list, and — for an account — saving the cart as a purchase list for
+ * next month. The invoice is the cart's main button (pages/cart.vue).
  */
 const cart = useCartStore()
 const toast = useAppToast()
 const { isAuthenticated, authFetch, errorMessage } = useAuth()
 const { downloadQuote } = useB2b()
 
-const invoiceOpen = ref(false)
 const quoteLoading = ref(false)
 
 const lines = () => cart.items.map(item => ({ productId: item.productId, quantity: item.quantity }))
@@ -59,18 +58,14 @@ async function saveList() {
 <template>
   <section class="b2b-panel">
     <h2>Для организаций</h2>
-    <p>Счёт на оплату и коммерческое предложение — сразу, без регистрации.</p>
-    <UiButton variant="secondary" block @click="invoiceOpen = true">
-      Получить счёт на организацию
-    </UiButton>
-    <UiButton variant="ghost" block :loading="quoteLoading" @click="quote">
+    <p>Коммерческое предложение — сразу, без регистрации. Остальное из заявки можно добавить списком.</p>
+    <UiButton variant="secondary" block :loading="quoteLoading" @click="quote">
       Скачать КП (PDF)
     </UiButton>
+    <UiButton variant="ghost" block to="/zayavka">Добавить товары списком или из Excel</UiButton>
     <UiButton v-if="isAuthenticated" variant="ghost" block @click="openSaveList">
       Сохранить как список закупок
     </UiButton>
-
-    <CartInvoiceRequest v-model:open="invoiceOpen" />
 
     <UiModal v-model:open="listOpen" title="Список закупок" size="sm">
       <form novalidate @submit.prevent="saveList">

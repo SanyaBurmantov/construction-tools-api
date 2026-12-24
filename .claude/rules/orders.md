@@ -10,6 +10,11 @@ paths:
   - "backend/src/attribution/**"
   - "frontend/app/stores/**"
   - "frontend/app/pages/cart.vue"
+  - "frontend/app/pages/zayavka.vue"
+  - "frontend/app/utils/purchase-list.ts"
+  - "frontend/app/utils/xlsx-rows.ts"
+  - "frontend/app/utils/manager-message.ts"
+  - "frontend/app/components/storefront/writeManager.vue"
   - "frontend/app/pages/checkout/**"
   - "frontend/app/pages/account.vue"
   - "frontend/app/pages/organizaciyam.vue"
@@ -156,6 +161,26 @@ Checkout and terms of sale, organisations-only mode, cart re-pricing and server 
   `plugins/lists-sync.client.ts`. Merging a **full** comparison keeps the four
   already stored rather than the newly arrived ones — signing in must not
   reshuffle the table someone is looking at. `LIST_TTL_DAYS` (365) bounds it.
+
+- **Buyers call and write; the site helps them do it** (owner, 24.12).
+  `StorefrontWriteManager` opens Viber / Telegram with a ready text
+  (`utils/manager-message.ts`): on the product card, under every catalogue
+  list («Не нашли нужное?»), in the cart, favourites and `/zayavka`. The
+  `viber://` draft is undocumented, so each click also copies the text. A
+  long list does not fit a link: the draft is a phrase, the list is in the
+  clipboard. On phones «Связаться» took the account's place in the bottom
+  bar; the account is in the burger menu.
+
+- **The cart's main button is «Получить счёт на организацию»** (no account
+  needed); checkout through the account is the second one (owner, 24.12).
+
+- **«Заявка списком»** (`/zayavka`): pasted lines, Excel cells or an
+  `.xlsx`/`.csv` → `POST /cart/match-list` (public, 10 lines a request,
+  throttled). The file is read in the browser (`utils/xlsx-rows.ts`) and never
+  uploaded. Only an exact article is picked by itself; anything similar is the
+  buyer's choice, and what is not found goes to the manager. A product sold in
+  packs says so (`parsePack`): «200 шт» of a five-piece pack is 40 packs, and
+  the quantity changes only when the buyer presses the button.
 
 ## Accounts and companies
 

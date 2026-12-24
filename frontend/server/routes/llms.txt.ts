@@ -37,6 +37,7 @@ export default defineEventHandler(async (event) => {
 ## Покупателям
 
 - [Организациям](${siteUrl}/organizaciyam): покупка юрлицом, счёт на оплату, коммерческое предложение, подбор аналогов
+- [Заявка списком](${siteUrl}/zayavka): подбор товаров по списку артикулов или файлу Excel, корзина и КП
 - [Доставка и оплата](${siteUrl}/delivery)
 - [Гарантия и сервис](${siteUrl}/garantiya)
 - [Контакты](${siteUrl}/contacts)

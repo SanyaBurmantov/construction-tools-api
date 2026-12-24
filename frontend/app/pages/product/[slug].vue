@@ -3,6 +3,7 @@ import type { CatalogProduct } from '~/composables/useProductActions'
 import type { BreadcrumbItem, ProductDetail, ProductRecommendations } from '~/types/api'
 import { company } from '~/data/company'
 import { copyText } from '~/utils/clipboard'
+import { productMessage } from '~/utils/manager-message'
 import { jsonLdDescription, offerItemCondition, priceValidUntil } from '~/utils/product-jsonld'
 import { productPageTitle, productTitleName, searchTitleName } from '~/utils/product-title'
 import { enrichProductMetaDescription } from '~/utils/product-snippet'
@@ -100,6 +101,17 @@ watch(() => product.value?.id, () => {
 
 /* ---- Buy box ----------------------------------------------------------- */
 const quantity = ref(1)
+
+/** Черновик для менеджера: одна штука — это ещё не выбранное количество. */
+const contact = useContactSheet()
+const managerText = computed(() => product.value
+  ? productMessage({
+      name: product.value.name,
+      sku: product.value.sku,
+      quantity: quantity.value > 1 ? quantity.value : undefined,
+      url: absoluteUrl(`/product/${product.value.slug}`),
+    })
+  : '')
 
 const savings = computed(() => {
   if (!hasDiscount.value || !product.value) return 0
@@ -490,6 +502,7 @@ useHead(() => {
                 prominent
               />
             </ClientOnly>
+            <StorefrontWriteManager :text="managerText" />
             <a href="#similar" class="unavailable-similar">Похожие товары в наличии ↓</a>
             <div class="secondary-actions">
               <button
@@ -535,10 +548,15 @@ useHead(() => {
                 {{ inCart ? 'Добавить ещё' : 'В корзину' }}
               </UiButton>
             </div>
-            <StorefrontRetailNote v-if="canBuy" />
             <UiAlert v-else tone="warning">
               Цена уточняется — свяжитесь с нами, чтобы оформить заказ.
             </UiAlert>
+
+            <div class="write-box">
+              <p>Написать менеджеру — название и артикул уже в сообщении</p>
+              <StorefrontWriteManager :text="managerText" />
+            </div>
+            <StorefrontRetailNote v-if="canBuy" />
 
             <ProductBundle v-if="canBuy && recommendations" :product="product" :recommendations="recommendations" />
 
@@ -638,7 +656,7 @@ useHead(() => {
 
       <!-- Sticky buy bar: on a phone the buy box scrolls away long before the
            customer has finished reading, so price and action follow them. -->
-      <div v-if="canBuy" class="mobile-buy">
+      <div v-if="!product.unavailable" class="mobile-buy">
         <div class="mobile-buy-price">
           <UiPrice
             :value="product.priceValue"
@@ -650,7 +668,22 @@ useHead(() => {
           />
           <span :class="{ 'is-in-stock': inStock }">{{ availabilityLabel }}</span>
         </div>
-        <UiButton size="lg" data-early-click="buy-sticky" @click="addToCart(quantity)">В корзину</UiButton>
+        <div class="mobile-buy-actions">
+          <UiButton
+            v-if="canBuy"
+            icon-only
+            variant="secondary"
+            aria-label="В корзину"
+            data-early-click="buy-sticky"
+            @click="addToCart(quantity)"
+          >
+            <UiIcon name="cart" :size="20" />
+          </UiButton>
+          <UiButton icon-only variant="secondary" aria-label="Позвонить" :href="company.phoneHref">
+            <UiIcon name="phone" :size="20" />
+          </UiButton>
+          <UiButton data-early-click="write-sticky" @click="contact.show(managerText)">Написать</UiButton>
+        </div>
       </div>
 
     </template>
@@ -1018,6 +1051,18 @@ useHead(() => {
   font-weight: 600;
 }
 
+.write-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.write-box p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
 /* ---- Sticky mobile buy bar ---- */
 .mobile-buy {
   position: fixed;
@@ -1041,6 +1086,12 @@ useHead(() => {
   display: flex;
   min-width: 0;
   flex-direction: column;
+}
+
+.mobile-buy-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--space-2);
 }
 
 .mobile-buy-price span {

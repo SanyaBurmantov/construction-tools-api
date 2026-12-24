@@ -1,0 +1,178 @@
+[
+ {
+  "id": "df8529aa-d73e-49b3-b407-2f3944f7f683",
+  "slug": "zhalo-dlya-payalnika-4-mm-smennoe-king-tony-6bc23-1",
+  "kind": "spec",
+  "field": "Гарантия",
+  "was": "2000 лет",
+  "now": null,
+  "url": null,
+  "proof": "значение нелепо и видно из самой карточки",
+  "sure": true
+ },
+ {
+  "id": "5cb5aef8-79d3-4710-8f82-a7cccc3d4b75",
+  "slug": "pilnyi-disk-milwaukee-4932499702",
+  "kind": "spec",
+  "field": "Совместимость с моделями",
+  "was": "Milwaukee M18FRBCO032",
+  "now": "Milwaukee M18 FRBCO32",
+  "url": "https://uk.milwaukeetool.eu/en-gb/m18-fuel-rebar-cutter/m18-frbco32/",
+  "proof": "M18 FRBCO32-0X ... blade CSB P M 137x28x1.6x30, 4932499702",
+  "sure": true
+ },
+ {
+  "id": "a529a59d-4ba3-4415-a1ec-14f4f78ceb69",
+  "slug": "bur-milwaukee-sds-mx4-8x165-4932352022",
+  "kind": "spec",
+  "field": "Назначение",
+  "was": "Для дрели",
+  "now": "Для перфоратора",
+  "url": "https://efobasen.efo.no/mime_root/1147/SDS_Plus_MX4_8_x_165___1_pc%20(1).pdf",
+  "proof": "SDS-Plus MX4 drill bits - 4 cut, Article Number 4932352022",
+  "sure": true
+ },
+ {
+  "id": "1d219e01-e50e-473b-a967-6f254fa67505",
+  "slug": "skladnoi-metr-milwaukee-4932459301",
+  "kind": "spec",
+  "field": "Ширина полотна, мм",
+  "was": "16",
+  "now": "15",
+  "url": "https://www.milwaukeetool.eu/en-eu/composite-folding-rule",
+  "proof": "Blade width: 15 x 3.20 mm",
+  "sure": false
+ },
+ {
+  "id": "151e5249-7de5-4c70-8ca7-07d0568df945",
+  "slug": "sverlo-po-metallu-c-h-8-0h75h117-mm-hss-pointteq-bosch-2608577248",
+  "kind": "name",
+  "field": "упаковка",
+  "was": "одно сверло (в названии не сказано)",
+  "now": "по странице Bosch — 10 шт; вес карточки 0.032 кг похож на штуку",
+  "url": "https://www.bosch-professional.com/eg/en/hss-pointteq-twist-drill-bits-with-cylindrical-shank-2868253-ocs-ac/",
+  "proof": "2 608 577 248, 8.00 mm, 117/75, pack 10 pcs",
+  "sure": false
+ },
+ {
+  "id": "e575b16d-fa8d-4ec6-aa37-1c1c8a1976af",
+  "slug": "pikovoe-zubilo-sds-max-600mm-bosch-eco-2608690236",
+  "kind": "name",
+  "field": "упаковка",
+  "was": "одно зубило (вес с упаковкой 0.512 кг)",
+  "now": "по Bosch 2608690236 — набор 10 шт",
+  "url": "https://www.bosch-professional.com/ae/en/pointed-chisels-with-sds-max-shank-for-concrete-and-brick-2869040-ocs-ac/",
+  "proof": "из выдачи поиска: SDS max Pointed 600mm 10pcs set; на открытой странице строки артикула нет",
+  "sure": false
+ },
+ {
+  "id": "396e83a6-e622-4ce1-a05a-00826bf2d2db",
+  "slug": "vilka-tc-20-1300011-dlya-zazhimnyh-kulachkov-nordberg-46trk",
+  "kind": "name",
+  "field": "название",
+  "was": "Вилка TC-20-1300011",
+  "now": "артикул карточки TC-10-1420002 — коды расходятся",
+  "url": null,
+  "proof": "видно из самой карточки",
+  "sure": false
+ },
+ {
+  "id": "2b3789b6-4a91-4d6c-8dea-0bfc56bb396f",
+  "slug": "shlifovalnyi-krug-p-i-t-apls01-12580",
+  "kind": "name",
+  "field": "название",
+  "was": "Шлифовальный круг",
+  "now": "Круг лепестковый",
+  "url": "https://storage-1339.s3hoster.by/gost-by-media/v/06/065311986ebed4ae5ae10f973f11829fd2451a45/640.webp",
+  "proof": "на этикетке: FLAP DISC Aluminum Oxide",
+  "sure": false
+ },
+ {
+  "id": "10276a3b-2560-461a-b540-98b0f86c5415",
+  "slug": "antennyi-usilitel-tr-au302-12v-triada-s-regulirovkoi",
+  "kind": "name",
+  "field": "name",
+  "was": "Авточехол «Накидка1» (с закрытым низом)",
+  "now": null,
+  "url": null,
+  "proof": "slug «antennyi-usilitel-tr-au302-12v-triada-s-regulirovkoi» и артикул TR-AU302 не соответствуют названию «Авточехол»",
+  "sure": false
+ },
+ {
+  "id": "21b2aa05-06d5-4142-b33a-46ce05c9b390",
+  "slug": "akkumulyatornyi-zaklepochnik-p-i-t-prg20h-5a",
+  "kind": "spec",
+  "field": "Вид",
+  "was": "Механический",
+  "now": null,
+  "url": null,
+  "proof": "название: «Аккумуляторный заклепочник», в характеристиках «Вид: Механический» (и категория «Механические степлеры, заклепочники»)",
+  "sure": true
+ },
+ {
+  "id": "1aec971b-91d9-44eb-890a-9ffe083cf8a9",
+  "slug": "kran-sharovyi-uglovoi-vn-vn-babochka-ld-ld-47-202-15",
+  "kind": "spec",
+  "field": "Тип резьбы",
+  "was": "Внутренняя/Наружная",
+  "now": null,
+  "url": null,
+  "proof": "название: «вн.-вн.», характеристика: «Внутренняя/Наружная»; что верно, неизвестно",
+  "sure": false
+ },
+ {
+  "id": "23041715-0b93-4648-9c6d-bccf56b001b5",
+  "slug": "akkumulyator-k-pile-li-ion-20v-2ah",
+  "kind": "spec",
+  "field": "Вес",
+  "was": "4.949",
+  "now": null,
+  "url": null,
+  "proof": "4,949 кг для аккумулятора 20 В 2 А·ч неправдоподобно",
+  "sure": false
+ },
+ {
+  "id": "ecf1272c-fefd-4b73-a3b2-8141b7d3f0ab",
+  "slug": "thorvik-bs8p5062-klyuch-trubchatyi-stupichnyi-vosmigrannyi-dvustoronnii-50h62-mm-130-mm",
+  "kind": "spec",
+  "field": "Размеры ключей, мм",
+  "was": "110",
+  "now": "50х62",
+  "url": null,
+  "proof": "в названии карточки размеры 50х62 мм и длина 130 мм",
+  "sure": true
+ },
+ {
+  "id": "4156b11e-1bcd-4399-a181-b5ad2e933e27",
+  "slug": "zhalo-dlya-payalnika-6-mm-smennoe-king-tony-6bc26-1",
+  "kind": "spec",
+  "field": "Гарантия",
+  "was": "2000 лет",
+  "now": null,
+  "url": null,
+  "proof": "значение невозможное, видно из самой карточки",
+  "sure": true
+ },
+ {
+  "id": "195bd896-a6f1-4268-80c7-a1a4dc26c7e4",
+  "slug": "polotno-dlya-sabelnoi-pily-milwaukee-sawzall-100x14-5-sht-48475194",
+  "kind": "name",
+  "field": "name",
+  "was": "100x14",
+  "now": null,
+  "url": null,
+  "proof": "в характеристиках той же карточки длина 300 мм, шаг зуба 2.5/1.8 мм",
+  "sure": false
+ },
+ {
+  "id": "25886ab2-3f41-4157-a725-3ff41c6a42f0",
+  "slug": "shliflist-bosch-2-608-621-160",
+  "kind": "spec",
+  "field": "Комплектация",
+  "was": "Штучный",
+  "now": null,
+  "url": null,
+  "proof": "в той же карточке «Количество, шт: 50»",
+  "sure": false
+ }
+]

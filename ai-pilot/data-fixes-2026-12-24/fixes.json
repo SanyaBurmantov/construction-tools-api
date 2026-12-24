@@ -1,0 +1,89 @@
+[
+ {
+  "slug": "pilnyi-disk-milwaukee-4932498976",
+  "id": "73d7aa5b-3c18-4ad3-ac5b-98c663db9eb2",
+  "specs": {
+   "Назначение": "Для дисковой (циркулярной) пилы"
+  },
+  "url": "https://www.milwaukeetool.eu/en-eu/circular-saw-blade-wood/"
+ },
+ {
+  "slug": "prokladka-poronit-k-pnevmogaikovertu-st-55881-7-47-407335",
+  "id": "2f019b98-2e04-4180-94e7-95374da36395",
+  "specs": {},
+  "url": null,
+  "name": "Прокладка(паронит) к пневмогайковерту ST-55881-7"
+ },
+ {
+  "slug": "lopost-6sht-nab-k-pnevmogaikovertu-st-55414",
+  "id": "40348c8f-c723-4f0e-852d-cfdf30e250f2",
+  "specs": {},
+  "url": null,
+  "name": "Лопасть (6шт/наб) к пневмогайковерту ST-55414"
+ },
+ {
+  "slug": "korpus-k-pnevmogaigovertu-nc-4250qa",
+  "id": "74870d10-a5f8-453e-a962-3b01a86266ee",
+  "specs": {},
+  "url": null,
+  "name": "Корпус к пневмогайковерту NC-4250QA"
+ },
+ {
+  "slug": "molotok-2sht-k-pnevmogaigovertu-nc-4250qa",
+  "id": "7cba73aa-f5c5-4f22-945b-9e2896f8cf3b",
+  "specs": {},
+  "url": null,
+  "name": "Молоток (2шт) к пневмогайковерту NC-4250QA"
+ },
+ {
+  "slug": "cylinder-assembly-31-32-33-35-36",
+  "id": "ea05e4e4-86e4-4ac2-bde2-81bab02bcca7",
+  "specs": {},
+  "url": "https://www.mighty-seven.com/download_file/420",
+  "name": "Шпиндель в сборе QA-611T04 (31.32.33.35.36)"
+ },
+ {
+  "slug": "vtulka-k-pnevmonozhnicam-pryamym-qg-102",
+  "id": "7976d3d2-34b1-49ec-8051-3922ae11902e",
+  "specs": {},
+  "url": "https://www.mighty-seven.com/download_file/546",
+  "name": "Шайба к пневмоножницам прямым QG-102"
+ },
+ {
+  "slug": "vtulka-k-pnevmonozhnicam-uglovym-qg-202",
+  "id": "a3ed72e7-5a57-4494-ab4f-9f519a1adc3b",
+  "specs": {},
+  "url": "https://www.mighty-seven.com/download_file/548",
+  "name": "Шайба к пневмоножницам угловым QG-202"
+ },
+ {
+  "slug": "514327-vstavka-bita-1-4-dr-torx-t27-25-mm",
+  "id": "7b0b5ab3-2290-4208-ab72-c4dc2ded784b",
+  "specs": {
+   "Размер": "T27"
+  },
+  "url": "https://www.ombratools.ru/catalog/item/2815405/514327-vstavka-bita-14dr-torx-t27-25-mm-ombra"
+ },
+ {
+  "slug": "nabor-klyuchei-rozhkovyh-na-plastikovom-derzhatele-thorvik-oews006-6-22-mm-6-predmetov",
+  "id": "72c32ec6-31f0-4691-a652-d11e9a967f2d",
+  "specs": {
+   "Тип ключей": "Рожковые"
+  },
+  "url": "https://www.thorvik.ru/catalog/item/105698/oews006-nabor-klyuchey-gaechniyh-rojkoviyh-na-derjatele-6-22-mm-6-predmetov-thorvik"
+ },
+ {
+  "slug": "vorotok-milwaukee-4932479646",
+  "id": "e4cb854b-0731-4c31-a4be-3e9437439ac4",
+  "specs": {},
+  "url": "https://de.milwaukeetool.eu/de-de/1-4-ratsche/",
+  "name": "Трещотка компактная 1/4\" Milwaukee 4932479646"
+ },
+ {
+  "slug": "lezvie-podvizhnoe-dlya-nozha-pnevmaticheskogo-qg-101-mighty-seven-qg-102p40",
+  "id": "1fe9467d-1a85-46c7-acd0-3660172ad466",
+  "specs": {},
+  "url": "https://www.mighty-seven.com/download_file/546",
+  "name": "Лезвие подвижное для ножа пневматического QG-102 MIGHTY SEVEN QG-102P40"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "66c79776-45cb-496a-bfc8-bcdb3b3e8b93",
+  "slug": "pruzhina-82565-08-705-01",
+  "why": "Безымянная «пружина»: в названии не сказано, к какой модели и какому узлу"
+ },
+ {
+  "id": "ae136dcc-f1a5-45e8-810f-20af8f6edb48",
+  "slug": "pruzhina-66154-21",
+  "why": "Безымянная «пружина»: не названы модель заклёпочника и узел"
+ },
+ {
+  "id": "9757f282-9a8a-408d-93bd-1fabb0c2eb39",
+  "slug": "nabor-yashchikov-dlya-instrumentov-workpro-wp283024",
+  "why": "Набор ящиков без характеристик и состава — нечего писать без выдумки"
+ },
+ {
+  "id": "e1a52b43-cce4-4a07-a824-4d0d2bb11857",
+  "slug": "adapter-k-rame-dlya-snyatiya-dvigatelya",
+  "why": "Адаптер к раме: не названы рама и размеры, нечего писать без выдумки"
+ },
+ {
+  "id": "930c5792-e707-43ee-ae09-a1911b21fa30",
+  "slug": "pruzhina-m1002-21",
+  "why": "только «Пружина», без модели и инструмента — непонятно, что за вещь"
+ },
+ {
+  "id": "9182d7fc-73bd-4c46-aed5-1eb5291c8601",
+  "slug": "naushniki-besprovodnye-el-impods12-belye",
+  "why": "наушники без модели и характеристик"
+ },
+ {
+  "id": "f8343e95-1102-48a1-a689-053c87f3ad47",
+  "slug": "nabor-klyuchei-workpro-wp222034",
+  "why": "набор ключей без размеров и числа предметов — нечего сообщить для выбора"
+ },
+ {
+  "id": "9eb7bb3c-df00-4388-bf42-cd8f27ffac61",
+  "slug": "upakovka-kartonnaya-dlya-parfyumerno-kosmeticheskoi-produkcii-bw11box",
+  "why": "картонная упаковка без размеров и формы"
+ },
+ {
+  "id": "ff421836-d39b-478c-8c5d-5bb339bee17f",
+  "slug": "nakladka-na-kuzov-j-3209-af-015-black",
+  "why": "накладка на кузов без автомобиля и места установки"
+ },
+ {
+  "id": "8d5d7689-9a56-477f-99f1-4ad06ebc803e",
+  "slug": "podsvetka-salonnaya-3011-sinyaya",
+  "why": "подсветка салона без питания, размеров и типа"
+ },
+ {
+  "id": "1656d16d-b1c4-41b5-bcb8-c927e38716db",
+  "slug": "derzhatel-telefona-ve-086",
+  "why": "держатель телефона без типа крепления"
+ },
+ {
+  "id": "4cb5de6f-a6d9-42fa-ad34-22f87a3c0b6f",
+  "slug": "massazher-gold-massage-stick-belaya-up",
+  "why": "«Gold massage stick»: в данных только вес и белая упаковка — непонятно, что за устройство (питание, принцип), на 750 знаков без выдумки не набрать"
+ },
+ {
+  "id": "4bf26c62-c4e9-4d43-a679-bfc35afb7127",
+  "slug": "polotno-dlya-pily-bosch-s-713aw-2-608-635-521",
+  "why": "назначение полотна S 713 AW (изоляция) взято не из данных: страница производителя не открылась (404), без него до 750 знаков без выдумок не дотянуть"
+ },
+ {
+  "id": "9b2f781c-4f02-4ed8-b4aa-69d13a6179f8",
+  "slug": "diskovaya-cirkulyarnaya-pila-milwaukee-fuel-m18-fmcs-502x-1akb-sumka-4933459193",
+  "why": "комплект в карточке спорит с производителем"
+ }
+]

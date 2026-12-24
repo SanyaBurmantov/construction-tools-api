@@ -1,0 +1,1071 @@
+[
+ {
+  "id": "2aaac712-2a29-43f4-9eb9-f83f10082dd0",
+  "url": "https://aiplabro.com/wp-content/uploads/2020/10/Automotive-Brochure-single-page.pdf#page=3",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Объём": "354 мл",
+   "Удаляемые загрязнения": "Ржавчина, шлам, накипь и налёт"
+  },
+  "note": "Строка AIPL ABRO RF-505. На сайте abro.com фасовка того же объёма имеет другой артикул AB-505, сведения оттуда не переносились."
+ },
+ {
+  "id": "f49e7394-75b3-4208-9209-51e21aa0f0aa",
+  "url": "https://www.asimeto.com/product-Universal-Micrometers-Series-146-Digital-a.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Точность": "±0,002 мм",
+   "Шаг цифрового отсчёта": "0,001 мм",
+   "Степень защиты": "IP65",
+   "Сменные наконечники": "7 пар",
+   "Измерительные режимы": "Абсолютный и относительный"
+  },
+  "note": "Точность взята из строки 146-02-0 действующей страницы продукта. В более раннем каталоге ASIMETO 17–18 для этого артикула указано ±0,004 мм."
+ },
+ {
+  "id": "cc11cc65-3c7d-4ba5-aa0e-1f596a02e6a2",
+  "url": "https://274418.selcdn.ru/cv08300-33250f0d-0664-43fc-9dbf-9d89738d114e/uploads/207902/1305c8ed-b04b-4c5b-af4c-c8e929724c54.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Размер": "230 × 1,8 мм",
+   "Посадочный диаметр": "22,2 мм",
+   "Форма круга": "Плоская, T41"
+  },
+  "note": "Таблица отрезных дисков Batyr в каталоге Yangzhou New Start, строка 27, BCD23018M."
+ },
+ {
+  "id": "ef3f0e8b-6761-4200-ad0a-d3b3752c2646",
+  "url": "https://www.bosch-pt.com/PT_AC/za/media/en/ac_professional/files_4/09_DiamantSystem_GB.pdf#page=6",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр": "79 мм",
+   "Крепление": "Power Change",
+   "Кромка": "Тонкая, с алмазным покрытием",
+   "Извлечение керна": "Через боковые отверстия",
+   "Охлаждение": "Водяное",
+   "Инструмент для сверления плитки": "Аккумуляторный",
+   "Количество коронок в продажной упаковке": "1"
+  },
+  "note": "Строка 2 608 580 320 в таблице Diamond holesaws for Hard Ceramics. Длина изделия и глубина сверления в этой строке отсутствуют."
+ },
+ {
+  "id": "acf8eee3-6b7f-46b9-9aa4-94f036423408",
+  "url": "https://www.bosch-professional.com/gb/en/pro-x571-flap-disc-for-small-angle-grinders-straight-version-x-lock-3065167-ocs-ac/?sku=2608619211",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр": "125 мм",
+   "Посадочный диаметр": "22,23 мм",
+   "Зернистость": "G80",
+   "Форма круга": "Плоская",
+   "Крепление": "X-LOCK",
+   "Абразив": "Циркониевое зерно",
+   "Основа лепестков": "Ткань",
+   "Количество, шт": "1"
+  },
+  "note": "22,2 мм в названии округлено. На странице Bosch то же исполнение называется PRO X571."
+ },
+ {
+  "id": "9d3ba897-3cce-4846-9e29-d92f19f6a2a1",
+  "url": "https://www.bosch-professional.com/media/professional/service/downloads/catalogs/rmi/ac_smi_catalogue_2020.pdf#page=356",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Общая длина, мм": "92",
+   "Шаг зубьев, мм": "2",
+   "Тип хвостовика": "Т-образный",
+   "Толщина листового металла": "2,5–6 мм",
+   "Зубья": "Фрезерованные, волнистая разводка",
+   "Материал полотна": "Биметалл (BIM)",
+   "Количество, шт": "5"
+  },
+  "note": "Строка 2 608 636 702 в разделе T 121 BF, Jigsaw blades — Speed for Metal."
+ },
+ {
+  "id": "eff70a02-3f05-402f-b592-3a223ad93cfa",
+  "url": "https://www.bosch-professional.com/ch/de/sds-plus-5-hammerbohrer-2869024-ocs-ac/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "8",
+   "Рабочая длина, мм": "250",
+   "Общая длина, мм": "315",
+   "Хвостовик": "SDS-plus",
+   "Серия": "SDS-plus-5",
+   "Количество в заводской упаковке": "1 шт."
+  }
+ },
+ {
+  "id": "d34fe786-a826-4d53-9014-083644f41cbd",
+  "url": "https://www.bosch-professional.com/ch/de/sds-plus-5-hammerbohrer-2869024-ocs-ac/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "14",
+   "Рабочая длина, мм": "400",
+   "Хвостовик": "SDS-plus",
+   "Серия": "SDS-plus-5",
+   "Количество в заводской упаковке": "1 шт."
+  },
+  "note": "Подробная страница Bosch указывает общую длину 465 мм, как в карточке. В списке акции Bosch для Австралии приведено 460 мм. Общая длина исключена из текста."
+ },
+ {
+  "id": "0ddc254a-7bcc-4c4f-88ba-1490083069f7",
+  "url": "https://www.bosch-professional.com/bo/es/brocas-helicoidales-de-hss-pointteq-con-vastago-cilindrico-2868253-ocs-ac/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "3,2",
+   "Диаметр хвостовика, мм": "3,2",
+   "Хвостовик": "Цилиндрический",
+   "Рабочая длина, мм": "36",
+   "Общая длина, мм": "65",
+   "Материал": "HSS",
+   "Острие": "Самоцентрирующееся PointTeQ",
+   "Количество в заводской упаковке": "10 шт."
+  },
+  "note": "Bosch указывает заводскую фасовку 10 шт. Количество в продаваемой единице по исходной карточке не подтверждено."
+ },
+ {
+  "id": "49af061d-fe5c-4b62-a67d-3b0c194e9747",
+  "url": "https://www.bosch-professional.com/gb/media/service_relaunch/downloads/kataloge/2024_ac/20231115_1133_rc_gb_en-web.pdf#page=31",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "6",
+   "Рабочая длина, мм": "57",
+   "Общая длина, мм": "93",
+   "Материал": "HSS-Co, 5% кобальта",
+   "Стандарт": "DIN 338",
+   "Применение": "Нержавеющая сталь",
+   "Количество в заводской упаковке": "1 шт."
+  }
+ },
+ {
+  "id": "28fbc09e-d12f-4875-9a49-624d9024ab56",
+  "url": "https://www.bosch-professional.com/gb/en/pro-stainless-steel-hss-co-twist-drill-bit-3089844-ocs-ac/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "4,2",
+   "Рабочая длина, мм": "43",
+   "Общая длина, мм": "75",
+   "Материал": "HSS-Co",
+   "Применение": "Нержавеющая сталь",
+   "Количество в заводской упаковке": "10 шт."
+  },
+  "note": "Количество относится к заводской упаковке Bosch. Количество в продаваемой единице по исходной карточке не подтверждено."
+ },
+ {
+  "id": "c81d365d-aa50-4f03-b106-eb1ea064dd77",
+  "url": "https://www.bosch-professional.com/kz/ru/shlifoval-naya-lenta-pro-y580-dlya-shhetochnyx-shlifoval-nyx-mashin-3053983-ocs-ac/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Размер, мм": "100 × 285",
+   "Диаметр барабана, мм": "90",
+   "Зернистость по Bosch": "G120",
+   "Серия": "PRO Y580",
+   "Абразив": "Циркониевое зерно",
+   "Применение по Bosch": "Нержавеющая сталь",
+   "Тип инструмента": "Щёточная шлифовальная машина",
+   "Количество в заводской упаковке": "5 шт."
+  }
+ },
+ {
+  "id": "dcb18697-878e-44fe-aa91-1ef8033350dc",
+  "url": "https://www.cutoptools.com/cutop-russia/cutop-profi-150x2-0x22-2mm-clear-the-groove.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Серия": "Profi",
+   "Наружный диаметр, мм": "150",
+   "Толщина, мм": "2,0",
+   "Посадочный диаметр, мм": "22,2",
+   "Форма": "T41",
+   "Максимальная частота вращения, об/мин": "10200",
+   "Применение по Cutop": "Металл и нержавеющая сталь"
+  },
+  "note": "Производитель указывает транспортную фасовку от 10 шт. Карточка описывает продажу одного круга."
+ },
+ {
+  "id": "75f6e2ce-ea1d-41cf-9152-94160bd62bf2",
+  "url": "https://www.cutoptools.com/cutop-russia/cutop-profi-180x2-5x22-2mm-durable-and-long.html",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Серия": "Profi",
+   "Наружный диаметр, мм": "180",
+   "Толщина, мм": "2,5",
+   "Посадочный диаметр, мм": "22,2",
+   "Форма": "T41",
+   "Максимальная частота вращения, об/мин": "8500",
+   "Применение по Cutop": "Металл и нержавеющая сталь"
+  },
+  "note": "Производитель указывает транспортную фасовку от 10 шт. Карточка описывает продажу одного круга."
+ },
+ {
+  "id": "125de798-c5da-4afd-a6cc-449c92cd5c52",
+  "url": "https://www.dewalt.fr/fr-fr/produit/dcf921p2t-qw/cle-chocs-12-xr-18v-5-ah-li-ion-brushless-jonc-de-securite",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Момент затяжки, Н·м": "406",
+   "Момент отворачивания, Н·м": "610",
+   "Длина корпуса, мм": "125",
+   "Фиксация головки": "Стопорное кольцо",
+   "Принадлежности по перечню DeWalt": "2 аккумулятора DCB184 XR 18 В 5 А·ч, поясная клипса, кейс TSTAK",
+   "Режимы работы": "4"
+  },
+  "note": "Зарядное устройство перечислено в исходной карточке, но не названо в разделе Inclus на французской странице."
+ },
+ {
+  "id": "9b17e447-f663-49ab-85d4-62c24095d9f3",
+  "url": "https://www.dewalt.de/de-de/produkt/dcg406nt-xj/18-volt-akku-winkelschleifer-125mm-burstenlos-mit-paddelschalter",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Выключатель": "Клавиша без фиксации, при отпускании инструмент отключается",
+   "Электронный тормоз": "Да",
+   "Электронная муфта": "Отключает привод при блокировке круга",
+   "Регулировка кожуха": "Без инструмента",
+   "Принадлежности по перечню DeWalt": "Виброгасящая боковая рукоятка, быстрозажимная гайка, кожух для шлифования, кейс TSTAK II"
+  },
+  "note": "Официальная комплектация на немецкой странице включает УШМ, рукоятку, гайку, кожух и кейс. Ключ и фланцы отдельно не перечислены."
+ },
+ {
+  "id": "ac0e4329-6fcf-4c4c-94cb-c34c0dfde101",
+  "url": "https://www.dewalt.co.uk/en-gb/product/dwst83345-1/tstak-ii-shallow-storage-box-foam-insert",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Степень защиты": "IP54",
+   "Вкладыш": "Подгоняемый пенный вкладыш для электроинструмента и батарей",
+   "Ручки переноски": "Спереди и сверху",
+   "Соединение с модулями TSTAK": "Боковые защёлки с металлическими штифтами",
+   "Навесной замок в комплекте": "Нет"
+  },
+  "note": "На официальной британской странице объём не приведён. Размеры взяты из исходной карточки."
+ },
+ {
+  "id": "2fb0cf68-38b5-4ef4-b89e-2057792e440f",
+  "url": "https://www.dewalt.fr/fr-fr/produit/dcf887p2-qw/visseuse-chocs-xr-18v-5-ah-li-ion-brushless-3-vitesses-2-batteries",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Длина корпуса, мм": "135",
+   "Подсветка по DeWalt": "Кольцо из 3 светодиодов",
+   "Режим точного завинчивания": "PrecisionDrive",
+   "Число скоростей": "3",
+   "Комплект по DeWalt": "2 аккумулятора XR 18 В 5 А·ч, зарядное устройство, кейс TSTAK, магнитный держатель бит, поясная клипса"
+  },
+  "note": "Две батареи подтверждены заголовком и перечнем комплектации. Общее поле типа на странице противоречит её заголовку и описанию, по которым это ударный винтовёрт."
+ },
+ {
+  "id": "ce77d111-1eeb-41c3-b7be-b3346e298bd7",
+  "url": "https://www.dewalt.de/de-de/produkt/dws773-qs/1300-watt-paneelsage-216-mm",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Протяжка": "Внутренние направляющие",
+   "Пылеудаление": "Совместимость с AirLock",
+   "Комплект по DeWalt": "Пила, твердосплавный диск 24 зуба, прижим заготовки, монтажный инструмент"
+  },
+  "note": "Французская страница дополнительно перечисляет крепёж и ключ, уточняет блокировку протяжки: https://www.dewalt.fr/fr-fr/produit/dws773-qs/scie-onglets-radiale-1300-w-216-mm"
+ },
+ {
+  "id": "ce77d111-1eeb-41c3-b7be-b3346e298bd7",
+  "url": "https://www.dewalt.fr/fr-fr/produit/dws773-qs/scie-onglets-radiale-1300-w-216-mm",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Блокировка протяжки": "Да",
+   "Комплект по DeWalt France": "Твердосплавный диск, прижим заготовки, ключ, 2 крепёжных болта"
+  },
+  "note": "Подсветка и пылесборник в описании комплектации не подтверждены."
+ },
+ {
+  "id": "02d6d46e-b253-4809-b0d0-65a452bef698",
+  "url": "https://www.dewalt.de/de-de/produkt/dcp580nt-xj/18-volt-akku-hobel-82mm-burstenlos",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Максимальный съём за проход, мм": "2",
+   "Шаг регулировки глубины, мм": "0,1",
+   "Двигатель": "Бесщёточный",
+   "Парковочная опора": "Встроенная",
+   "Комплект по DeWalt": "Рубанок, комплект твердосплавных реверсивных ножей, приспособление для выставления ножей, параллельный упор, TSTAK VI"
+  },
+  "note": "Пылесборный мешок и шестигранный ключ не перечислены."
+ },
+ {
+  "id": "02d6d46e-b253-4809-b0d0-65a452bef698",
+  "url": "https://www.dewalt.fr/fr-fr/produit/dcp580nt-xj/rabot-xr-18v-sans-batterie-ni-chargeur-coffret-tstak",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Аккумуляторная платформа": "DeWalt XR 18 В",
+   "Пылеудаление": "AirLock",
+   "Принадлежности по DeWalt France": "Адаптер пылеудаления, реверсивные твердосплавные ножи, параллельный упор, ключ Torx, приспособление для выставления ножей, TSTAK VI"
+  },
+  "note": "Заголовок подтверждает поставку без батареи и зарядного устройства."
+ },
+ {
+  "id": "58ad5ed6-5e99-4910-9769-b4439f2ae19b",
+  "url": "https://www.fcarusa.com/sites/default/files/TechSupport/manuals/F3-English%20Manual%2020150324.pdf#page=68",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимый сканер": "FCAR F3-D",
+   "Диагностическое гнездо": "14 контактов",
+   "Применение": "Benz и SsangYong с 14-контактным диагностическим гнездом"
+  },
+  "note": "Совместимость относится к разделу руководства F3-D. В разделе F3-W этот же код указан для гнезда SsangYong."
+ },
+ {
+  "id": "85ed733e-336f-49b6-9bf6-50c60c50d08f",
+  "url": "https://www.fcarusa.com/sites/default/files/TechSupport/manuals/F3-English%20Manual%2020150324.pdf#page=68",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимый сканер": "FCAR F3-D",
+   "Диагностическое гнездо": "Isuzu, 20 контактов",
+   "Применение": "Автомобили с двигателем Isuzu или 20-контактным диагностическим гнездом Isuzu"
+  }
+ },
+ {
+  "id": "bf4f326c-5183-4eb0-8434-842755b8595a",
+  "url": "https://www.fcarusa.com/sites/default/files/TechSupport/manuals/F3-English%20Manual%2020150324.pdf#page=68",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимый сканер": "FCAR F3-D",
+   "Диагностическое гнездо": "Volvo, 8 контактов",
+   "Применение": "Автомобили с двигателем Volvo или 8-контактным диагностическим гнездом Volvo"
+  }
+ },
+ {
+  "id": "3cb95b67-bb53-4ae9-8b26-c33ce7f4274b",
+  "url": "https://www.fischer.de/-/media/fixing-systems/rebrush/fide/service/informationsmaterial/documents/preisliste/preisliste2024.pdf#page=137",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Обозначение производителя": "TS 8 W, 060536",
+   "Цвет": "Белый",
+   "Диаметр сверления, мм": "8",
+   "Минимальная глубина отверстия, мм": "50",
+   "Количество в упаковке, шт": "10"
+  },
+  "note": "Ноль в начале артикула используется в немецком каталоге Fischer. Глубина отверстия и длина изделия обозначают разные размеры."
+ },
+ {
+  "id": "84d74f92-90b2-41b4-b9e4-e1f60d9e9351",
+  "url": "https://www.fischer.de/-/media/fixing-systems/rebrush/fide/service/informationsmaterial/documents/kataloge/katalog-installationssysteme.pdf#page=130",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Обозначение производителя": "FHS CLIX S 10 x 60, 020919",
+   "Резьба": "М10",
+   "Длина L1, мм": "67",
+   "Длина L2, мм": "60",
+   "Форма головки": "Т-образная",
+   "Класс прочности": "8.8",
+   "Система монтажных шин": "FUS",
+   "Угол разворота при установке": "90°",
+   "Покрытие": "Гальваническое цинкование",
+   "Количество в упаковке": "50"
+  },
+  "note": "Исходные 47 и 40 мм соответствуют соседнему артикулу 020918. В тексте размеры L1 и L2 опущены. Совместимость с MS не подтверждена каталогом."
+ },
+ {
+  "id": "f25bce16-bc2c-4343-a6d2-f17fe2b709a9",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/hexagonal-screw-sks/537681-sks-m10-x-25-hdg",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Обозначение производителя": "SKS M10 x 25 hdg",
+   "Резьба": "М10",
+   "Номинальная длина под головкой, мм": "25",
+   "Размер под ключ, мм": "17",
+   "Форма головки": "Шестигранная",
+   "Покрытие": "Горячее цинкование",
+   "Класс прочности": "8.8",
+   "Стандарт": "DIN EN ISO 4017",
+   "Условия применения": "Внутри и снаружи помещений",
+   "Количество в упаковке": "100"
+  },
+  "note": "Длина 25 мм относится к размеру l. Для поля «Длина изделия, мм» в исходной выгрузке способ измерения не указан."
+ },
+ {
+  "id": "577b2d02-18ad-45e0-bb31-24b284e9c356",
+  "url": "https://www.fischer-international.com/-/media/fixing-systems/rebrush/fiint/service/informationmaterial/documents/catalogues/installation-systems.pdf#page=156",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Обозначение производителя": "SKS M10 x 65",
+   "Резьба": "М10",
+   "Длина под головкой, мм": "65",
+   "Размер под ключ, мм": "17",
+   "Форма головки": "Шестигранная",
+   "Покрытие": "Гальваническое цинкование",
+   "Класс прочности": "8.8",
+   "Условия применения": "Сухие внутренние помещения",
+   "Количество в упаковке": "50"
+  }
+ },
+ {
+  "id": "38afa87d-af38-41cb-9d46-2d0eb69262f4",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/hexagonal-screw-sks/535539-sks-m12-x-65",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Метрический размер и длина": "M12 x 65",
+   "Размер ключа, мм": "19",
+   "Форма головки по Fischer": "Шестигранная",
+   "Материал и покрытие по Fischer": "Сталь 8.8, гальваническое цинкование",
+   "Стандарт": "DIN EN ISO 4017",
+   "Применение по Fischer": "Сухие внутренние помещения",
+   "Комплект по Fischer": "50 болтов в коробке"
+  }
+ },
+ {
+  "id": "13b1bd7f-ac9e-4516-8e55-2cd40ca36fa2",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/hexagonal-screw-sks/79711-sks-m6-x-20",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Метрический размер и длина": "M6 x 20",
+   "Размер ключа, мм": "10",
+   "Форма головки по Fischer": "Шестигранная",
+   "Материал и покрытие по Fischer": "Сталь 8.8, гальваническое цинкование",
+   "Стандарт": "DIN EN ISO 4017",
+   "Применение по Fischer": "Сухие внутренние помещения",
+   "Комплект по Fischer": "100 болтов в коробке"
+  }
+ },
+ {
+  "id": "277aa8b1-32dc-4bb0-9821-0c1495e94b0d",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/hexagonal-screw-sks/79721-sks-m10-x-55",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Метрический размер и длина": "M10 x 55",
+   "Размер ключа, мм": "17",
+   "Форма головки по Fischer": "Шестигранная",
+   "Материал и покрытие по Fischer": "Сталь 8.8, гальваническое цинкование",
+   "Стандарт": "DIN EN ISO 4017",
+   "Применение по Fischer": "Сухие внутренние помещения",
+   "Комплект по Fischer": "100 болтов в коробке"
+  }
+ },
+ {
+  "id": "b31ad3b0-d7a5-4ed4-b6f1-650ce3cdd9e4",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/hexagonal-nut-mu/79734-mu-m8",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Класс прочности по Fischer": "8",
+   "Материал и покрытие по Fischer": "Сталь, гальваническое цинкование",
+   "Применение по Fischer": "Для винтов и резьбовых шпилек, сухие внутренние помещения",
+   "Комплект по Fischer": "100 гаек в коробке"
+  },
+  "note": "Указанный в карточке класс прочности 9 расходится с документацией. Класс в текст не включён."
+ },
+ {
+  "id": "6be29096-2e63-4df4-8cd3-0e2d804feb9a",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/channel-system-universal-fus/connectors/push-through-connector-pfcn/533739-pfcn-41",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип по Fischer": "Сквозной соединитель PFCN 41",
+   "Совместимость по Fischer": "Профили FUS и конструктивные элементы с фасонным отверстием для сквозного монтажа",
+   "Монтаж": "Поворот на 90°, пружинный прижим, зубцы на гайке",
+   "Состав соединителя": "Винт с шестигранной головкой M10x28, DIN 933, класс 8.8, крышка, пазовая гайка, детали из полипропилена",
+   "Покрытие стальных деталей": "Гальваническое цинкование",
+   "Применение по Fischer": "Сухие внутренние помещения",
+   "Комплект по Fischer": "50 соединителей в коробке"
+  }
+ },
+ {
+  "id": "70d24934-e279-43ff-b700-0a126f221a1b",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/connectors/sliding-channel-nut-fsm-clix-m/538652-fsm-clix-m-10",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость по Fischer": "Профиль FLS, резьбовая шпилька M10 для крепления трубного хомута",
+   "Монтаж": "Поворот на 90°, пружинный язычок и зубцы",
+   "Покрытие стальных деталей": "Гальваническое цинкование",
+   "Применение по Fischer": "Сухие внутренние помещения",
+   "Комплект по Fischer": "50 гаек в коробке"
+  },
+  "note": "Момент 8 Н·м подтверждён каталогом Fischer: https://www.fischer-international.com/-/media/fixing-systems/rebrush/fiint/service/informationmaterial/documents/catalogues/installation-systems.pdf#page=52"
+ },
+ {
+  "id": "97be95b9-0884-4189-aeb3-1161fa6874dd",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/washer-u/544595-u-6-x-12",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Наружный диаметр, мм": "12",
+   "Внутренний диаметр по Fischer, мм": "6,4",
+   "Применение по Fischer": "Сухие внутренние помещения",
+   "Комплект по Fischer": "100 шайб в коробке"
+  }
+ },
+ {
+  "id": "4acb08c7-18d3-4758-b7b0-159327a60f0a",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/washer-u/79730-u-10-x-40",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Наружный диаметр, мм": "40",
+   "Внутренний диаметр по Fischer, мм": "10,5",
+   "Применение по Fischer": "Сухие внутренние помещения",
+   "Комплект по Fischer": "100 шайб в коробке"
+  }
+ },
+ {
+  "id": "16d013f8-a3f5-48ca-960d-2cf20696ca8e",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/accessories/threaded-connection/reduction-piece-rd/504399-rd-m16-m12",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Внутренняя резьба": "M16",
+   "Наружная резьба": "M12",
+   "Длина L1, мм": "10",
+   "Длина L2, мм": "32",
+   "Размер под ключ, мм": "24",
+   "Покрытие": "Гальваническое цинкование",
+   "Условия применения": "Сухие помещения",
+   "Единица продажи": "50 шт."
+  },
+  "note": "Производитель относит RD к деталям резьбового крепления монтажной системы."
+ },
+ {
+  "id": "221acd68-b7fc-47c2-b185-a9e41849df2b",
+  "url": "https://www.fischer.co.uk/en-gb/products/renovation-strengthening/rebar-connections/stocker/1253-sds-max-stocker-45-240",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Габариты": "45 × 240 мм",
+   "Ширина рабочей части, мм": "45",
+   "Патрон": "SDS-max",
+   "Применение по документации Fischer": "Придание шероховатости бетону перед сверлением под арматурные выпуски",
+   "Положение при работе": "Вертикально к обрабатываемой поверхности",
+   "Единица продажи": "1 шт."
+  },
+  "note": "На британской странице производителя артикул указан без ведущих нулей, как в исходной карточке."
+ },
+ {
+  "id": "2c28009a-66dc-4e56-bf73-d20a4e1210e3",
+  "url": "https://www.fischer.de/de-de/produkte/installationssysteme/schienensystem/schienensystem-leicht-fls/schienen/abdeckkappe-ak/ak-abdeckkappe/538746-ak-17",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Полимер": "Полипропилен (PP)",
+   "Подходящий профиль": "FLS 17/1,0",
+   "Установка": "На открытом торце профиля",
+   "Единица продажи": "100 шт."
+  },
+  "note": "Совместимость по строке «Für Profil» конкретного артикула, отдельно от общего описания серии AK."
+ },
+ {
+  "id": "4f5cd12c-1b0d-4fa4-8051-e0ae6c90444d",
+  "url": "https://www.fischer.co.uk/en-gb/products/installation-systems/channel-system/channel-system-universal-fus/construction-elements/angle-fitting-pfaf/535267-pfaf-4",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Система шин": "FUS",
+   "Соединитель сквозного монтажа": "PFCN 41",
+   "Покрытие": "Гальваническое цинкование",
+   "Полки уголка": "110 × 110 мм",
+   "Условия применения": "Сухие помещения",
+   "Единица продажи": "25 шт."
+  },
+  "note": "Размеры полок из чертежа PFAF 4 в каталоге Fischer с точным артикулом в таблице: https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/01238-25-11-catalogue-samontec-bd-2026.pdf#page=103"
+ },
+ {
+  "id": "2acded5a-c2c0-4a96-ab1a-48f75431e609",
+  "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/01238-25-11-catalogue-samontec-bd-2026.pdf#page=105",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Система шин": "FUS",
+   "Соединитель сквозного монтажа": "PFCN",
+   "Покрытие": "Гальваническое цинкование",
+   "Габариты": "172 × 153 × 149 мм",
+   "Применение по документации Fischer": "Пространственные узлы каркасов из шин FUS",
+   "Условия применения": "Внутри зданий",
+   "Единица продажи": "10 шт."
+  },
+  "note": "Чертёж PFUF 4D и строка 535275. Применение в зданиях подтверждает также страница точного артикула https://www.fischer.ph/en-ph/products/installation-systems/channel-system/channel-system-universal-fus/construction-elements/multidimensional-angles-pfuf-d/535275-pfuf-4d"
+ },
+ {
+  "id": "43b9a2b6-0eb8-4e75-95a1-5740ceb22471",
+  "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/01238-25-11-catalogue-samontec-bd-2026.pdf#page=105",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Система шин": "FUS",
+   "Соединитель сквозного монтажа": "PFCN",
+   "Покрытие": "Гальваническое цинкование",
+   "Исполнение": "Левое (PFUF 3DL)",
+   "Зеркальное исполнение": "PFUF 3DR",
+   "Размеры по чертежу": "109, 149 и 42 мм; толщина 4 мм",
+   "Единица продажи": "10 шт."
+  },
+  "note": "Чертёж и строка 535273. На том же листе приведено зеркальное исполнение 3DR."
+ },
+ {
+  "id": "e60c64cb-32da-4022-83eb-d87f0a2e675f",
+  "url": "https://www.fischer.fr/fr-fr/produits/techniques-de-supportage/systeme-de-rails/systeme-de-rails-fus/elements-de-construction/pied-de-rail-reglable-pvb/534960-pvb",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Система шин": "FUS",
+   "Соединитель сквозного монтажа": "PFCN",
+   "Угол установки": "0°–180°",
+   "Крепление пластины": "Стена, потолок или монтажная шина",
+   "Покрытие": "Гальваническое цинкование",
+   "Единица продажи": "5 шт."
+  },
+  "note": "Для PVB бирка относится к регулируемой опоре шины. Габариты из исходной карточки требуют сопоставления с чертежом https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/01238-25-11-catalogue-samontec-bd-2026.pdf#page=101."
+ },
+ {
+  "id": "eff7e410-db4e-487b-82e6-cad4c56406d0",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/cantilever/cantilever-arm-alk/538743-alk-37-300",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Модель производителя": "ALK 37-300",
+   "Профиль": "FLS 37/1,2",
+   "Длина профиля": "300 мм",
+   "Разметка профиля": "Шкала с обеих сторон",
+   "Опорная пластина": "Продолговатые прорези под углом 90° друг к другу",
+   "Монтаж": "Одиночные трубы и трубные трассы вдоль стены в сухих помещениях",
+   "Количество консолей": "10 шт."
+  },
+  "note": "Размеры сечения профиля приведены на чертеже ALK 37: https://www.fischer-international.com/-/media/fixing-systems/rebrush/fide/service/infos-und-updates/informationsmaterial/documents/kataloge/katalog-elektro.pdf#page=98"
+ },
+ {
+  "id": "6c61beee-a148-4b30-a3ae-957dce629c0e",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/channel-system-universal-fus/cantilever/cantilever-arm-fca/77363-fca-41-2-5-600",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Модель производителя": "FCA 41/2.5 - 600 (FCA 41/2,5)",
+   "Профиль": "FUS 41/2,5, длина 600 мм",
+   "Марка стали": "S235JR",
+   "Покрытие": "Гальваническая оцинковка",
+   "Опорная пластина": "Напрямую крепится к основанию через два перпендикулярных продолговатых отверстия",
+   "Монтаж": "Трассы вдоль стены в сухих помещениях",
+   "Количество консолей": "1 шт."
+  }
+ },
+ {
+  "id": "4079f5a9-6663-4ebd-a832-dcf43aab709d",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/pipe-clamps/u-bolt-pipe-hanger/u-bolt-etr/24416-etr-12-17",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Форма": "U-образная скоба ETR 12–17",
+   "Номинальный размер трубы": "3/8″",
+   "Резьба": "M6, М6",
+   "Ширина скобы": "24 мм",
+   "Общая длина скобы": "35 мм",
+   "Покрытие": "Гальваническая оцинковка",
+   "Монтаж": "Трубы на профилях или консолях, в том числе подвешенные, в сухих помещениях",
+   "Количество скоб": "10 шт."
+  },
+  "note": "Резьба M6 приведена в строке 024416 официального каталога: https://www.fischer-international.com/-/media/fixing-systems/rebrush/fide/myfischer/anwendungen/shkl/sprinkler/532626_brochure-sprinkler-de-screen.pdf#page=11"
+ },
+ {
+  "id": "083e8384-ff8f-4108-a079-7577f284b42e",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/pipe-clamps/u-bolt-pipe-hanger/u-bolt-etr/24424-etr-66-76",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Форма": "U-образная скоба ETR 66–76",
+   "Номинальный размер трубы": "2 1/2″ (2½″)",
+   "Резьба": "M10, М10",
+   "Ширина скобы": "88 мм",
+   "Общая длина скобы": "110 мм",
+   "Покрытие": "Гальваническая оцинковка",
+   "Монтаж": "На профилях или консолях в сухих помещениях, включая подвешенные трассы",
+   "Количество скоб": "10 шт."
+  },
+  "note": "Резьба M10 приведена в строке 024424 официального каталога: https://www.fischer-international.com/-/media/fixing-systems/rebrush/fide/myfischer/anwendungen/shkl/sprinkler/532626_brochure-sprinkler-de-screen.pdf#page=11"
+ },
+ {
+  "id": "21b2dc2f-fac6-4cda-a92a-2b10e65242cb",
+  "url": "https://www.fischer.de/de-de/produkte/installationssysteme/gleitelemente/pendelhaenger-pdh-pdh-k/pdh-k-gvz-pendelhaenger/68267-pdh-k-m8",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Исполнение": "Короткий маятниковый подвес PDH K M8",
+   "Резьба присоединения": "M8",
+   "Размер L": "50 мм",
+   "Максимальный угол отклонения": "12°",
+   "Марка стали": "DD11",
+   "Покрытие": "Гальваническая оцинковка, от 5 мкм",
+   "Монтаж": "Для подвижных труб парная установка, резьбовая шпилька фиксируется контргайкой",
+   "Регулировка высоты": "Резьбовой втулкой",
+   "Количество подвесов": "50 шт."
+  }
+ },
+ {
+  "id": "6318c80f-344e-459e-9b8e-acea9f02da33",
+  "url": "https://www.fischer.co.uk/en-gb/products/installation-systems/pipe-clamps/single-screw-pipe-clamps/hinged-pipe-clamp-fgrs/537212-fgrs-8-11",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Модель производителя": "FGRS 8-11",
+   "Диапазон зажима": "8–11 мм",
+   "Материал звукоизоляционной вставки": "EPDM",
+   "Соединительная гайка": "Приварена, M8, для резьбовых шпилек или шпилек-шурупов",
+   "Винт замка": "M5, защищён от выпадения",
+   "Ширина хомута": "45 мм",
+   "Ширина ленты": "20 мм",
+   "Максимальная рекомендуемая статическая нагрузка при центральном растяжении": "0,8 кН",
+   "Покрытие": "Гальваническая оцинковка",
+   "Монтаж": "В сухих помещениях",
+   "Количество хомутов": "100 шт."
+  }
+ },
+ {
+  "id": "cecdb068-1b51-4dfc-a81b-79ca036d0a44",
+  "url": "https://www.fischer-international.com/en/products/chemical-fixings/accessories/cleaning-and-fastening-kit/567202-cleaning-and-fastening-kit-fis-cc",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Фактический состав комплекта": "Ручной дозатор FIS DM S Pro, насос AB G, держатель SDS M8, удлинитель FIS для щёток, щётки BS для отверстий 10, 12, 14 и 16/18 мм, жёсткий кейс",
+   "Объёмы картриджей": "150, 300, 360 и 390 мл",
+   "Обработка щётками": "Ручная или с помощью дрели либо шуруповёрта"
+  }
+ },
+ {
+  "id": "bfa7a896-8ce6-4ae2-9ae7-1cf942aca92a",
+  "url": "https://www.fischer-international.com/en/products/chemical-fixings/accessories/injection-adapter/1499-injection-adapter-o-9-for-drill-o-16-mm",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Артикул в каталоге": "001499",
+   "Диаметр отверстия": "16 мм",
+   "Диаметр удлинительной трубки": "9 мм",
+   "Способ установки": "Адаптер надевают на удлинительную трубку и вместе с ней вводят в отверстие",
+   "Применение по каталогу": "Подача инъекционного раствора при устройстве арматурных соединений в бетоне",
+   "Фасовка": "10 шт. в пакете"
+  },
+  "note": "Артикул 1499 на странице и 001499 в таблице производителя соответствуют одному GTIN 4000657014999."
+ },
+ {
+  "id": "3bae9e20-156b-4605-aa98-9d30b2e64860",
+  "url": "https://www.fischer-international.com/en/products/chemical-fixings/accessories/brushes-for-concrete-and-masonry/78179-bs-o12",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Модель": "BS",
+   "Диаметр сверления, мм": "12",
+   "Диаметр щётки, мм": "14",
+   "Длина L1, мм": "150",
+   "Длина L2, мм": "80",
+   "Материал щетины": "Нержавеющая сталь",
+   "Рукоятка": "Съёмная металлическая",
+   "Режим очистки": "Ручной или механический",
+   "Применение": "Очистка отверстий в бетоне и кладке перед установкой анкеров"
+  },
+  "note": "В таблице отдельно указаны диаметр щётки и диаметр сверления. Ширина из исходной карточки не идентифицирована как диаметр щётки. Фасовка: одна щётка."
+ },
+ {
+  "id": "4f7c29b3-1e45-4058-aec7-20b1d176734f",
+  "url": "https://www.fischer.de/de-de/produkte/schrauben/spanplattenschrauben-powerfast-ii/spanplattenschrauben-mit-senkkopf-kreuzschlitz-pz/powerfast-fpf-ii-czf-bc/powerfast-fpf-ii-czf-bc-spanplattenschraube/670297-fpf-ii-czf-4-5-x-35-bc-100",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Обозначение производителя": "PowerFast FPF II CZF 4,5 x 35 BC 100",
+   "Тип головки по документации": "Потайная",
+   "Бита": "PZ2",
+   "Резьба": "Полная",
+   "Материал": "Закалённая сталь",
+   "Покрытие": "Гальваническая оцинковка с голубым пассивированием",
+   "Фрезерующие рёбра под головкой": "Да",
+   "Материалы основания": "Древесина и ДСП"
+  }
+ },
+ {
+  "id": "87305d6d-a941-4003-9987-63f25a18d0fa",
+  "url": "https://www.fischer-international.com/en/products/screws/chipboard-screw-powerfast-ii/chipboard-screws-with-countersunk-head-tx-drive/powerfast-fpf-ii-ctp-bc/670018-fpf-ii-ctp-3-0-x-40-bc-200",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип головки по документации": "Потайная",
+   "Шлиц по документации": "Внутренняя звёздочка TX10",
+   "Резьба": "Частичная",
+   "Покрытие": "Гальваническая оцинковка с голубым пассивированием",
+   "Материалы основания": "Древесина и ДСП",
+   "Фасовка": "Картонная коробка, 200 шт."
+  }
+ },
+ {
+  "id": "37d4fd5e-511f-444e-8430-c675d517e9f6",
+  "url": "https://www.fischer.de/de-de/produkte/schrauben/spanplattenschrauben-powerfast-ii/spanplattenschrauben-mit-senkkopf-innenstern-tx/powerfast-fpf-ii-ctp-bc/powerfast-fpf-ii-ctp-bc-spanplattenschraube/670479-fpf-ii-ctp-6-0-x-50-bc-200",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип головки по документации": "Потайная",
+   "Шлиц по документации": "Внутренняя звёздочка TX30",
+   "Резьба": "Частичная",
+   "Материал": "Закалённая сталь",
+   "Покрытие": "Гальваническая оцинковка с голубым пассивированием",
+   "Материалы основания": "Древесина и ДСП",
+   "Фасовка": "Картонная коробка, 200 шт."
+  }
+ },
+ {
+  "id": "09b0cead-96c5-4811-b282-c14c44db3e24",
+  "url": "https://www.fischer-international.com/-/media/fixing-systems/rebrush/fiint/service/informationmaterial/documents/catalogues/wood-screws.pdf#page=42",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип головки по документации": "Потайная",
+   "Бита": "PZ3",
+   "Резьба": "Частичная",
+   "Материал": "Сталь",
+   "Покрытие": "Цинковое с голубым пассивированием",
+   "Диаметр головки, мм": "12"
+  }
+ },
+ {
+  "id": "bb866cd6-53c4-42d5-8c75-98cde6e6d4b5",
+  "url": "https://hanskonner.sturmtools.ru/catalog/akkumulyatory/hbp2004_akkumulyator_hanskonner_platinum_18_v_1batterysystem_4_0_ach_usb_type_c_korobka/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Совместимость": "Аккумуляторный инструмент Hanskonner 1BatterySystem 18 В",
+   "Конструкция": "Слайдер",
+   "Разъём для питания гаджетов": "USB",
+   "Защита": "От перегрева, перегрузки и глубокого разряда",
+   "Зарядное устройство в комплекте": "Нет"
+  },
+  "note": "Страница упоминает обновление Ver 2.1 и расходится сама с собой по виду упаковки. Взяты общие свойства без уточнения вида USB-разъёма и упаковки. В официальном каталоге на стр. 15 в поставке указана одна батарея 4 А·ч."
+ },
+ {
+  "id": "b36936cb-fc5c-4d1f-82cc-f01dcc4342c1",
+  "url": "https://katalog.sturmtools.ru/catalog/udarnye_dreli/drel_udarnaya_dvukhskorostnaya_hanskonner_hid21100ds/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Обороты на холостом ходу по скоростям": "0–1100 и 0–3000 об/мин",
+   "Тип зажима патрона": "Ключевой"
+  }
+ },
+ {
+  "id": "c63cc9f9-a0fd-4a92-bd03-3b29b6b5bd9d",
+  "url": "https://katalog.sturmtools.ru/catalog/sverlilnye_stanki/sverlilnyy_stanok_almaznyy_hanskonner_hbd395_platinum/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Тип сверления": "Мокрое алмазное сверление",
+   "Максимальный диаметр сверления": "260 мм",
+   "Посадка коронки": "1 1/4 дюйма, наружная резьба",
+   "Подтверждённые принадлежности": "Стальная стойка с кареткой и инструкция по эксплуатации",
+   "Материалы": "Бетон, железобетон, искусственный и натуральный камень, кирпич",
+   "Контроль и защита": "Дисплей показывает обороты и нагрузку, защитная муфта срабатывает при заклинивании коронки"
+  },
+  "note": "Наружная резьба также прямо указана в каталоге https://hanskonner.sturmtools.ru/about/katalog-pdf/#page=33."
+ },
+ {
+  "id": "dfd0e433-82f9-4563-ab5e-082028f197b2",
+  "url": "https://hanskonner.sturmtools.ru/about/katalog-pdf/#page=18",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Режимы сверления": "Сверление с ударом и без удара; ударный режим для кирпича по странице модели",
+   "Обороты по скоростям": "0–450 и 0–2000 об/мин",
+   "Принадлежности по каталогу": "2 аккумулятора по 2,4 А·ч, зарядное устройство, двусторонняя бита, дополнительная рукоятка, пластиковый кейс"
+  },
+  "note": "Ударный режим и применение по кирпичу описаны также на https://hanskonner.ru/product/hcd1865bli. Поясная скоба в выгрузке продублирована, в перечне каталога её нет."
+ },
+ {
+  "id": "86a79919-fa87-4c44-8db9-4c66d9a8211c",
+  "url": "https://www.jonnesway.ru/product/10438/ja-lvlp-25g-n14-dyuza-smennaya-14-mm-dlya-pistoleta-pokrasochnogo-kraskopult-ja-lvlp-25g/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр отверстия": "1,4 мм",
+   "Совместимый краскопульт": "JA-LVLP-25G",
+   "Каталожный код": "46539"
+  }
+ },
+ {
+  "id": "90457b3d-39d0-4924-b363-d35161b7ddc5",
+  "url": "https://www.jonnesway.ru/product/10441/ja-507s-n15-dyuza-smennaya-15-mm-dlya-pistoleta-pokrasochnogo-kraskopult-ja-507s/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр отверстия": "1,5 мм",
+   "Совместимый краскопульт": "JA-507S",
+   "Каталожный код": "46517"
+  }
+ },
+ {
+  "id": "6ae5b5fd-5301-4cbc-ba9c-7b49961d6687",
+  "url": "https://www.jonnesway.ru/product/9874/r6602-rukoyatka-treschotochnaya-rotatsionnaya-so-skvozniym-privodom-14dr-60-zubtsov-180-mm/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Каталожный код": "46297",
+   "Привод": "Сквозной 1/4″ DR",
+   "Механизм": "Ротационный, 60 зубцов"
+  },
+  "note": "Длина различается у источников одного артикула и кода: 170 мм на странице товара и 180 мм в каталоге https://jonnesway.ru/public/files/jonnesway/JW_2023_rus_web.pdf#page=15. В тексте опущена."
+ },
+ {
+  "id": "d11f27ff-be64-45b1-b0f3-b147256002eb",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/channels/channel-fls/572540-fls-17-1-0-3-m",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Сечение": "С-образное",
+   "Толщина стенки": "1 мм",
+   "Кромки": "зубчатые",
+   "Отверстия": "продолговатые",
+   "Разметка": "для раскроя",
+   "Сталь": "S250GD+Z275",
+   "Монтаж": "горизонтальный и вертикальный, сухие помещения"
+  }
+ },
+ {
+  "id": "ce96fa30-d8d0-440f-9202-5fe95dfdd39f",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/channel-system-universal-fus/construction-elements/angle-bracket-wk/79570-wk-200-200",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Система шин": "FUS",
+   "Винт и гайка": "FCN Clix P",
+   "Марка стали": "DD11",
+   "Расчётные схемы": "две, 4 кН и 1,8 кН"
+  }
+ },
+ {
+  "id": "10b4d535-2b79-44ce-b2f1-0ba65702474c",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/light-channel-system-fls/construction-elements/angle-bracket-mwu/538667-mwu-90",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Система шин": "FLS",
+   "Диаметр отверстия": "8,5 мм",
+   "Гайка": "FSM Clix P",
+   "Паз": "продолговатый на плоской полке"
+  }
+ },
+ {
+  "id": "995d1072-6082-4ab6-a0c9-b7b4ccf952f3",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/channel-system-universal-fus/construction-elements/universal-angle-uws/49479-uws",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Система шин": "FUS",
+   "Гайка": "FCN Clix P",
+   "Установка": "рекомендуется попарно",
+   "Фасовка": "10 шт."
+  }
+ },
+ {
+  "id": "599d3c72-5a86-42e6-a54f-f765f565d1d5",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/channel-system-universal-fus/construction-elements/flange-fzf-fuf/504377-fuf-41",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Профиль": "FUS 41",
+   "Гайка": "FCN Clix P",
+   "Марка стали": "S235JR",
+   "Фасовка": "25 шт."
+  }
+ },
+ {
+  "id": "1729e8e2-934c-4e84-aa0d-6c9a6ae54e68",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/channel-system-universal-fus/construction-elements/flange-fzf-fuf/504375-fzf-21",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Профиль": "FUS 21",
+   "Гайка": "FCN Clix P",
+   "Форма": "Z-профиль",
+   "Марка стали": "S235JR"
+  }
+ },
+ {
+  "id": "0f4b99ad-6f45-4b27-ad2f-f6a774934ee4",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/channel-system-universal-fus/construction-elements/saddle-flange-sf-l/504355-sf-l-41",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Система шин": "FUS",
+   "Профили": "21, 41, 21D, 62",
+   "Сталь пластины": "DC01",
+   "Сталь седла": "S235 JR"
+  }
+ },
+ {
+  "id": "021e8a47-f486-4c90-98eb-553afab577b3",
+  "url": "https://www.fischer-international.com/en/products/installation-systems/channel-system/channel-system-universal-fus/construction-elements/channel-connector-fuf-oc-and-pfuf-oc/533743-pfuf-oc",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Длина": "194 мм",
+   "Марка стали": "DD11",
+   "Соединитель": "PFCN 41",
+   "Фасовка": "6 шт."
+  }
+ },
+ {
+  "id": "d98f9dc0-3c1c-4b37-b343-44ea104e8f81",
+  "url": "https://de.milwaukeetool.eu/de-de/m12-fuel-1-2-akku-schlagschrauber/m12-fciwf12g3/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Момент затяжки, Н·м": "542",
+   "Момент срыва, Н·м": "745",
+   "Максимальная скорость, об/мин": "3000",
+   "Режимы DRIVE CONTROL": "4",
+   "Комплект": "M12 FCIWF12G3-0, 2 аккумулятора M12 HB5 5,0 А·ч, зарядное C12 C, HD Box, поясной клип",
+   "Длина, мм": "122",
+   "Масса без аккумулятора": "около 1 кг"
+  }
+ },
+ {
+  "id": "b712f66b-fd42-462d-ac08-9fd85551446f",
+  "url": "https://www.milwaukeetool.eu/en-eu/m12-fuel-3-8-compact-impact-wrench-with-friction-ring/m12-fciwf38g3/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Момент затяжки, Н·м": "542",
+   "Момент срыва, Н·м": "745",
+   "Максимальная скорость, об/мин": "3000",
+   "Режимы DRIVE CONTROL": "4",
+   "Комплект": "M12 FCIWF38G3-0, 2 аккумулятора M12 HB5 5,0 А·ч, зарядное C12 C, HD Box, поясной крюк"
+  }
+ },
+ {
+  "id": "8936adcf-bd52-444f-b83e-3cabfb9037eb",
+  "url": "https://www.milwaukeetool.eu/en-eu/m12-cross-line-laser-with-4-points/m12-cll4p/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Комплект": "нивелир, аккумулятор M12 B3 3,0 А·ч, зарядное C12 C, кейс, мишень, крепление-зажим",
+   "Дальность, м": "38, с приёмником до 100",
+   "Самовыравнивание": "4°",
+   "Класс защиты": "IP54",
+   "Падение": "до 1 м",
+   "Время работы": "более 9 часов с M12 B3"
+  }
+ },
+ {
+  "id": "3fc8c9ef-aaa0-4321-adb2-4412f3c01c3c",
+  "url": "https://www.milwaukeetool.eu/en-eu/m18-fuel-needle-concrete-vibrator/m18-fcvn/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Наконечник, мм": "25",
+   "Частота, вибраций/мин": "12500",
+   "Длина вала, м": "2,4",
+   "Регулировка скорости": "курком",
+   "Крюк для подвешивания": "есть",
+   "Исполнение с аккумулятором": "M18 FCVN24-551, артикул 4933479600: M18 HB5.5 и M12-18 FC",
+   "Артикул M18 FCVN24-0": "4933479599"
+  },
+  "note": "Артикул 4933479599 = M18FCVN24-0 — список товаров Milwaukee https://bg.milwaukeetool.eu/NetC.MilwaukeeTools/media/MediaLibrary/Promotions/Attachment-Products-BG.pdf"
+ },
+ {
+  "id": "bd409b8b-cff1-432c-84a9-621d7e8cc77b",
+  "url": "https://www.milwaukeetool.com/48-40-4075",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Материал резания": "алюминий, латунь, медь",
+   "Зубьев": "50",
+   "Посадка, мм": "20"
+  }
+ },
+ {
+  "id": "837cbfc1-bf2b-471e-8881-5b95e282eba5",
+  "url": "https://www.kingtony.com/product/4-PC-Hook-Pick-Set-30914AY",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Состав": "шило изогнутое 45°, крючок, шило изогнутое 90°, шило прямое"
+  }
+ },
+ {
+  "id": "c7638359-916d-4e3c-9964-0b5166c09613",
+  "url": "https://www.kingtony.com/upload/file/pdf/2021/new_21.pdf",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Длина, мм": "260",
+   "Ворс": "изогнутая латунная проволока",
+   "Рукоять": "пластмассовая"
+  }
+ },
+ {
+  "id": "8a8cf397-c1d9-4bf6-af8e-3fa27401f3c4",
+  "url": "https://www.thorvik.ru/catalog/item/001007002/1501188913/sdp0100-otvertka-sterjnevaya-krestovaya-ph0x100-mm-thorvik",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Общая длина, мм": "182",
+   "Материал стержня": "хромованадиевая сталь",
+   "Наконечник": "намагниченный",
+   "Рукоятка": "двухкомпонентная",
+   "Стандарты": "DIN 5262, ГОСТ 17199-88",
+   "Вес, кг": "0.03"
+  }
+ },
+ {
+  "id": "658558de-40e1-4051-9d20-767f556baa3c",
+  "url": "https://daewoo-power.ru/catalog/sadovaya_tehnika/snegouborshiki/akkumulyatornye/21v_li_ion/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Напряжение, В": "21",
+   "Двигатель": "бесщёточный",
+   "Ширина уборки, мм": "330",
+   "Вес, кг": "4.7"
+  }
+ },
+ {
+  "id": "6a5ec438-39e0-4e1a-9437-1a7f99e0f371",
+  "url": "https://pittools.ru/catalog/diski_otreznye_turbo/",
+  "checkedAt": "2026-12-23",
+  "specs": {
+   "Диаметр, мм": "125",
+   "Посадка, мм": "22,2",
+   "Тип кромки": "турбо"
+  },
+  "note": "Страница каталога P.I.T. (pittools.ru): диаметр и посадка из названия и адреса позиции; толщина противоречива, не использована"
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "id": "5cb5aef8-79d3-4710-8f82-a7cccc3d4b75",
+  "slug": "pilnyi-disk-milwaukee-4932499702",
+  "name": "Пильный диск Milwaukee 4932499702",
+  "categoryId": "db777037-f220-49b5-ba3a-6f9e7fc1ec2b",
+  "specs": {
+   "Совместимость с моделями": "Milwaukee M18FRBCO032"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ },
+ {
+  "id": "a529a59d-4ba3-4415-a1ec-14f4f78ceb69",
+  "slug": "bur-milwaukee-sds-mx4-8x165-4932352022",
+  "name": "Бур Milwaukee SDS+ MX4 8x165 (4932352022)",
+  "categoryId": "07703977-8357-4659-94b5-e3cdb8af21fa",
+  "specs": {
+   "Назначение": "Для дрели"
+  },
+  "descriptionShort": null,
+  "descriptionFull": null,
+  "seoTitle": null,
+  "seoDescription": null
+ }
+]
