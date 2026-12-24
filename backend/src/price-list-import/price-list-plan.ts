@@ -69,6 +69,27 @@ function cutterItem(row: PriceListRow, clean: (text: string) => string) {
   };
 }
 
+function ownItem(row: PriceListRow) {
+  return {
+    url: `own-import:${row.sku.toLowerCase()}`,
+    sku: row.sku,
+    name: row.name,
+    branch: row.path,
+    cost: row.retailPrice,
+    note: null,
+    specs: [],
+  };
+}
+
+function itemOf(
+  kind: PriceListKind,
+  row: PriceListRow,
+  clean: (text: string) => string,
+) {
+  if (kind === 'own') return ownItem(row);
+  return kind === 'tools' ? toolFrom(row, clean) : cutterItem(row, clean);
+}
+
 export function toItems(
   kind: PriceListKind,
   rows: PriceListRow[],
@@ -79,7 +100,7 @@ export function toItems(
     .filter((row) => row.quantity > 0)
     .map((row) => {
       const item = {
-        ...(kind === 'tools' ? toolFrom(row, clean) : cutterItem(row, clean)),
+        ...itemOf(kind, row, clean),
         quantity: row.quantity,
         original: {
           name: row.name,

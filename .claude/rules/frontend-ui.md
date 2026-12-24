@@ -47,3 +47,7 @@ Tokens and Ui* primitives (the only UI layer), shared utils, date formatting, AP
   and missing one was invisible to the linter and the build. Add the field
   here; pages import it. `CatalogProduct` and `CategoryNode` stay in their
   composables on purpose: they live next to the logic that consumes them.
+
+## Схема вместо фото
+
+У прайсов завода и импортёра фото нет, чужие снимки не берём. `utils/product-scheme.ts` по началу названия выбирает `public/schemes/*.svg` (рисует `scripts/draw-schemes.py`; SVG руками не править). Фото всегда важнее схемы. Не узнали вид — остаётся заглушка: чужая схема хуже пустого места. Шаблоны проверять на всём прайсе, а не на трёх названиях.

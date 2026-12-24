@@ -29,6 +29,9 @@ const boxHeight = computed(() => props.height ?? props.width)
 
 const { stage, imageElement, onLoad, onError } = useResilientImage(() => props.src)
 
+/** Фото нет или не открылось — схема этого вида инструмента. */
+const scheme = computed(() => productScheme(props.alt))
+
 const stored = computed(() => isStoredVariant(props.src))
 const storedSrc = computed(() => (stored.value ? mediaSrc(props.src!, props.width) : null))
 const storedSrcset = computed(() => (stored.value ? mediaSrcset(props.src!, props.width) : undefined))
@@ -92,6 +95,16 @@ useHead(() => (props.priority && storedSrc.value
     :loading="priority ? 'eager' : 'lazy'"
     decoding="async"
     @error="onError"
+  >
+  <img
+    v-else-if="scheme"
+    class="thumb"
+    :src="scheme"
+    :alt="`Схема: ${alt}`"
+    :width="width"
+    :height="boxHeight"
+    :loading="priority ? 'eager' : 'lazy'"
+    decoding="async"
   >
   <span v-else class="placeholder" aria-hidden="true">
     <UiIcon name="box" :stroke-width="1.2" />

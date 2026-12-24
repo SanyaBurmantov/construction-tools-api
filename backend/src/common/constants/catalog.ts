@@ -20,8 +20,16 @@ export const FALLBACK_CATEGORY_SLUG = 'unmapped-supplier-products';
 export const PRICE_LIST_SOURCE_CODE = 'price-list';
 /** Прайс завода на резцы: цена на сайте есть (закупка + наценка). */
 export const CUTTERS_SOURCE_CODE = 'price-list-cutters';
+/** Свой импорт по шаблону: цена на сайте — как в файле, пустая — по запросу. */
+export const OWN_IMPORT_SOURCE_CODE = 'own-import';
+/** Источники, чей товар продаётся и без цены — «по запросу». */
+export const ON_REQUEST_SOURCE_CODES = [
+  PRICE_LIST_SOURCE_CODE,
+  OWN_IMPORT_SOURCE_CODE,
+];
 /** Источники, которые обновляет человек файлом, а не парсер. */
 export const UPLOADED_SOURCE_CODES = [
   PRICE_LIST_SOURCE_CODE,
   CUTTERS_SOURCE_CODE,
+  OWN_IMPORT_SOURCE_CODE,
 ];

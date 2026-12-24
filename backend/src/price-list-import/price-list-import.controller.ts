@@ -7,6 +7,7 @@ import {
   ParseUUIDPipe,
   Post,
   Put,
+  StreamableFile,
   UploadedFile,
   UseGuards,
   UseInterceptors,
@@ -38,6 +39,14 @@ export class PriceListImportController {
   @Get()
   overview() {
     return this.imports.overview();
+  }
+
+  @Get('template')
+  async template() {
+    return new StreamableFile(await this.imports.template(), {
+      type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+      disposition: 'attachment; filename="shablon-import.xlsx"',
+    });
   }
 
   @Post()

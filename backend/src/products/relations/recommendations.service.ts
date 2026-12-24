@@ -6,6 +6,7 @@ import { LoadSheddingException } from '../../common/http/load-shedding.exception
 import { withoutPlaceholderImages } from '../../common/utils/product-images';
 import { fitmentTitles, type FitmentRole } from './fitment';
 import { packOptions, parsePack } from './packs';
+import { fitsHolder, holderNeed, insertRank, matchHolder } from './holder-pick';
 import { MAX_FAMILY, productFamily, variantOptions } from './variants';
 import { productKindStem, similarityScore } from './similarity';
 import { nameSimilarity } from '../../offers/product-matching';
@@ -113,6 +114,9 @@ export function shelfOrder(
   }
   return none;
 }
+const REPLACEMENT_HOLDERS = 3;
+const REPLACEMENT_INSERTS = 6;
+
 type Card = Prisma.ProductGetPayload<{
   select: typeof RECOMMENDATION_CARD_SELECT;
 }>;
@@ -132,6 +136,7 @@ export function recommendationCard(product: Card) {
     priceCurrency: product.priceCurrency,
     stockStatus: product.stockStatus,
     stockQuantity: product.stockQuantity,
+    orderNote: product.orderNote,
     ratingAvg: product.ratingAvg,
     ratingCount: product.ratingCount,
     brand: product.brand,
@@ -223,6 +228,7 @@ export class RecommendationsService {
       compatibleTools,
       packs,
       variants,
+      cutterReplacement,
     ] = await Promise.all([
       family.then((row) => this.similar(product, row.familyKey)),
       this.compatible(product.id, 'accessories', query.accessoriesPage),
@@ -231,6 +237,7 @@ export class RecommendationsService {
       groups('TOOL'),
       family.then((row) => this.packs(product, row.keyName)),
       family.then((row) => this.variants(product, row)),
+      this.cutterReplacement(product.name),
     ]);
     return {
       similar,
@@ -242,6 +249,7 @@ export class RecommendationsService {
       ),
       packs,
       variants,
+      cutterReplacement,
     };
   }
 
@@ -266,6 +274,48 @@ export class RecommendationsService {
       ...family,
       manual: Boolean(own?.variantLine?.trim()) && Boolean(family.familyKey),
       label: own?.variantLabel ?? null,
+    };
+  }
+
+  /** Державки и пластины вместо напайного резца (holder-pick.ts). */
+  private async cutterReplacement(name: string) {
+    const need = holderNeed(name);
+    if (!need) return null;
+    const inStock = (prefix: string) =>
+      this.prisma.product.findMany({
+        where: {
+          name: { startsWith: prefix },
+          status: 'PUBLISHED',
+          stockStatus: 'in_stock',
+        },
+        select: { id: true, name: true },
+        orderBy: [{ stockQuantity: 'desc' }, { id: 'asc' }],
+      });
+    const holders = (await inStock('Державка токарная'))
+      .flatMap((row) => {
+        const holder = matchHolder(need, row.name);
+        return holder ? [{ ...row, ...holder }] : [];
+      })
+      .sort((a, b) => a.rank - b.rank)
+      .slice(0, REPLACEMENT_HOLDERS);
+    if (!holders.length) return null;
+    // Пластины — к каждой державке по очереди: покупатель выбирает одну.
+    const shelf = await inStock('Пластина твердосплавная');
+    const ranked = holders.map(({ insert }) =>
+      insert
+        ? shelf
+            .filter((row) => fitsHolder(insert, row.name))
+            .sort((a, b) => insertRank(need, a.name) - insertRank(need, b.name))
+        : [],
+    );
+    const inserts = new Set<string>();
+    for (let turn = 0; turn < REPLACEMENT_INSERTS; turn++)
+      for (const list of ranked)
+        if (list[turn] && inserts.size < REPLACEMENT_INSERTS)
+          inserts.add(list[turn].id);
+    return {
+      holders: await this.cards(holders.map((row) => row.id)),
+      inserts: await this.cards([...inserts]),
     };
   }
 

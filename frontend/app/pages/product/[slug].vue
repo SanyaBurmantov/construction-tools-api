@@ -561,7 +561,11 @@ useHead(() => {
               <p>Написать менеджеру — название и артикул уже в сообщении</p>
               <StorefrontWriteManager :text="managerText" />
             </div>
-            <ProductCutterAdvice v-if="product.orderNote" :product="product" />
+            <ProductCutterAdvice
+              v-if="product.orderNote"
+              :product="product"
+              :replacement="recommendations?.cutterReplacement"
+            />
             <StorefrontRetailNote v-if="canBuy" />
 
             <ProductBundle v-if="canBuy && recommendations" :product="product" :recommendations="recommendations" />
