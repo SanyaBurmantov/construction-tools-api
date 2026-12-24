@@ -49,8 +49,8 @@ export class PriceListImportController {
     if (!file?.buffer) throw new BadRequestException('Файл не передан');
     // multer читает имя файла как latin1.
     const name = Buffer.from(file.originalname, 'latin1').toString('utf8');
-    if (!/\.xlsx$/i.test(name))
-      throw new BadRequestException('Нужен файл Excel в формате .xlsx');
+    if (!/\.xlsx?$/i.test(name))
+      throw new BadRequestException('Нужен файл Excel: .xlsx или .xls');
     return this.imports.upload(name, file.buffer);
   }
 

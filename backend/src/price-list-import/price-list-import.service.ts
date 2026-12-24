@@ -7,7 +7,10 @@ import {
 } from '@nestjs/common';
 import { Cron, Interval } from '@nestjs/schedule';
 import type { Prisma } from '@prisma/client';
-import { PRICE_LIST_SOURCE_CODE } from '../common/constants/catalog';
+import {
+  CUTTERS_SOURCE_CODE,
+  PRICE_LIST_SOURCE_CODE,
+} from '../common/constants/catalog';
 import { generateSlug } from '../common/utils/generate-slug';
 import { runsBackgroundJobs } from '../common/utils/process-role';
 import { mapWithConcurrency } from '../common/utils/run-with-concurrency';
@@ -16,6 +19,7 @@ import { OffersService } from '../offers/offers.service';
 import { CategoryTreeService } from '../parser/categories/category-tree.service';
 import { ProductIdentityService } from '../parser/product-identity.service';
 import { readWorkerHeartbeat } from '../parser/worker-heartbeat';
+import { PricingService } from '../pricing/pricing.service';
 import { PrismaService } from '../prisma/prisma.service';
 import {
   planImport,
@@ -24,13 +28,20 @@ import {
   summarize,
   toItems,
 } from './price-list-plan';
-import { readPriceList } from './price-list-workbook';
+import { type PriceListKind, readPriceList } from './price-list-workbook';
 
 const BRANDS_KEY = 'priceList.brands';
 const POLL_EVERY_MS = 5_000;
 const CONCURRENCY = 3;
-/** Сколько последних файлов хранить. */
-const KEEP_IMPORTS = 5;
+/** Сколько последних файлов каждого прайса хранить. */
+const KEEP_IMPORTS = 3;
+
+const KINDS: Record<PriceListKind, { source: string; title: string }> = {
+  tools: { source: PRICE_LIST_SOURCE_CODE, title: 'Станочный инструмент' },
+  cutters: { source: CUTTERS_SOURCE_CODE, title: 'Резцы и ножи' },
+};
+/** Владелец, 2026-12-24: резцы — закупка плюс 30 %. Дальше правится в «Ценах». */
+const CUTTERS_MARKUP_PERCENT = 30;
 /** Владелец, 2026-12-24: обновлять раз в две недели как минимум. */
 const STALE_AFTER_DAYS = 14;
 const DAY_MS = 24 * 3_600_000;
@@ -38,6 +49,7 @@ const DAY_MS = 24 * 3_600_000;
 const LIST_FIELDS = {
   id: true,
   fileName: true,
+  kind: true,
   status: true,
   priceDate: true,
   summary: true,
@@ -65,6 +77,7 @@ export class PriceListImportService implements OnApplicationBootstrap {
     private readonly identity: ProductIdentityService,
     private readonly categories: CategoryTreeService,
     private readonly offers: OffersService,
+    private readonly pricing: PricingService,
     private readonly telegram: TelegramService,
   ) {}
 
@@ -74,7 +87,7 @@ export class PriceListImportService implements OnApplicationBootstrap {
     const [imports, brands, worker] = await Promise.all([
       this.prisma.priceListImport.findMany({
         orderBy: { createdAt: 'desc' },
-        take: KEEP_IMPORTS,
+        take: KEEP_IMPORTS * Object.keys(KINDS).length,
         select: LIST_FIELDS,
       }),
       this.extraBrands(),
@@ -90,9 +103,8 @@ export class PriceListImportService implements OnApplicationBootstrap {
 
   async upload(fileName: string, file: Buffer) {
     await this.assertIdle();
-    // Непроведённые прайсы новый заменяет: решать по ним больше нечего.
     await this.prisma.priceListImport.deleteMany({
-      where: { status: { in: ['UPLOADED', 'READY', 'FAILED'] } },
+      where: { status: 'FAILED' },
     });
     return this.prisma.priceListImport.create({
       data: { fileName, file },
@@ -126,7 +138,8 @@ export class PriceListImportService implements OnApplicationBootstrap {
       create: { key: BRANDS_KEY, value },
     });
     const last = await this.prisma.priceListImport.findFirst({
-      where: { status: { in: ['READY', 'DONE'] } },
+      // Бренды есть только в прайсе станочного инструмента.
+      where: { kind: 'tools', status: { in: ['READY', 'DONE'] } },
       orderBy: { createdAt: 'desc' },
       select: { id: true, status: true },
     });
@@ -187,8 +200,13 @@ export class PriceListImportService implements OnApplicationBootstrap {
   /** По понедельникам: прайс старше двух недель — напомнить, раз в неделю. */
   @Cron('0 15 9 * * 1')
   async remindStale() {
+    for (const kind of Object.keys(KINDS) as PriceListKind[])
+      await this.remindStaleKind(kind);
+  }
+
+  private async remindStaleKind(kind: PriceListKind) {
     const last = await this.prisma.priceListImport.findFirst({
-      where: { status: 'DONE' },
+      where: { kind, status: 'DONE' },
       orderBy: { createdAt: 'desc' },
       select: { priceDate: true, createdAt: true },
     });
@@ -197,6 +215,7 @@ export class PriceListImportService implements OnApplicationBootstrap {
     const days = Math.floor((Date.now() - date.getTime()) / DAY_MS);
     if (days > STALE_AFTER_DAYS)
       await this.telegram.notifyPriceListStale(
+        KINDS[kind].title,
         date.toLocaleDateString('ru-RU', { timeZone: 'UTC' }),
         days,
       );
@@ -208,9 +227,9 @@ export class PriceListImportService implements OnApplicationBootstrap {
         where: { id },
         select: { file: true },
       });
-      const list = await readPriceList(Buffer.from(row.file));
-      const items = toItems(list.rows, await this.extraBrands());
-      const source = await this.source();
+      const list = readPriceList(Buffer.from(row.file));
+      const items = toItems(list.kind, list.rows, await this.extraBrands());
+      const source = await this.source(list.kind);
       const stored = await this.storedOffers(source.id);
       const plan = planImport(items, stored);
 
@@ -220,10 +239,15 @@ export class PriceListImportService implements OnApplicationBootstrap {
           where: { id, status: 'UPLOADED' },
           data: {
             status: 'READY',
+            kind: list.kind,
             priceDate: list.date,
             summary: summarize(items, plan, stored),
             error: null,
           },
+        });
+        // Непроведённый прайс того же вида новый заменяет.
+        await this.prisma.priceListImport.deleteMany({
+          where: { id: { not: id }, kind: list.kind, status: 'READY' },
         });
         return;
       }
@@ -252,7 +276,7 @@ export class PriceListImportService implements OnApplicationBootstrap {
           },
         },
       });
-      await this.prune();
+      await this.prune(list.kind);
       this.logger.log(
         `Price list published: ${plan.create.length} new, ${plan.update.length} changed, ${plan.withdraw.length} withdrawn, ${failed.length} failed`,
       );
@@ -319,21 +343,25 @@ export class PriceListImportService implements OnApplicationBootstrap {
       priceCurrency: 'BYN',
       stockStatus: 'in_stock',
       stockQuantity: item.quantity,
+      orderNote: item.note,
     };
     // Артикул в адресе: без бренда названия двух производителей совпадают.
-    const slug = generateSlug(`${item.name} ${item.sku}`);
+    const base = generateSlug(item.name);
+    const suffix = generateSlug(item.sku);
+    const slug = base.includes(suffix) ? base : `${base}-${suffix}`;
     const product = await this.identity.save({
       sourceId,
       url: item.url,
       baseSlug: slug,
       data: { update: fields, create: { ...fields, slug } },
     });
+    await this.identity.saveSpecifications(item.specs, product.id, categoryId);
     const offer = {
       name: item.name,
       sku: item.sku,
-      // Цена не публикуется, поэтому и не попадает туда, откуда её возьмёт
+      // Цена «по запросу» не попадает туда, откуда её возьмёт
       // PricingService; для менеджера она в `specifications`.
-      price: null,
+      price: item.cost,
       currency: 'BYN',
       stock: true,
       specifications: { ...item.original, hash: item.hash },
@@ -348,16 +376,31 @@ export class PriceListImportService implements OnApplicationBootstrap {
     await this.offers.onProductParsed(product.id);
   }
 
-  private source() {
-    return this.prisma.source.upsert({
-      where: { code: PRICE_LIST_SOURCE_CODE },
+  private async source(kind: PriceListKind) {
+    const { source: code, title } = KINDS[kind];
+    const source = await this.prisma.source.upsert({
+      where: { code },
       update: {},
-      create: {
-        code: PRICE_LIST_SOURCE_CODE,
-        name: 'Прайс Excel',
-        url: PRICE_LIST_SOURCE_CODE,
+      create: { code, name: `Прайс: ${title}`, url: code },
+    });
+    if (kind === 'cutters') await this.ensureMarkup(source.id);
+    return source;
+  }
+
+  /** Наценка — обычное правило цен: его видно и можно менять в админке. */
+  private async ensureMarkup(sourceId: string) {
+    const rules = await this.prisma.pricingRule.count({ where: { sourceId } });
+    if (rules) return;
+    await this.prisma.pricingRule.create({
+      data: {
+        name: `Резцы: закупка +${CUTTERS_MARKUP_PERCENT} %`,
+        scope: 'SOURCE',
+        sourceId,
+        markupPercent: CUTTERS_MARKUP_PERCENT,
+        rounding: 'NONE',
       },
     });
+    this.pricing.invalidateRulesCache();
   }
 
   private async storedOffers(sourceId: string): Promise<StoredOffer[]> {
@@ -371,8 +414,9 @@ export class PriceListImportService implements OnApplicationBootstrap {
     }));
   }
 
-  private async prune() {
+  private async prune(kind: PriceListKind) {
     const old = await this.prisma.priceListImport.findMany({
+      where: { kind, status: 'DONE' },
       orderBy: { createdAt: 'desc' },
       skip: KEEP_IMPORTS,
       select: { id: true },

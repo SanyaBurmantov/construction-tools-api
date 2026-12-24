@@ -292,10 +292,14 @@ export class TelegramService implements OnModuleInit {
   }
 
   /** The Excel price list is older than the two weeks the owner set for it. */
-  async notifyPriceListStale(date: string, days: number): Promise<boolean> {
+  async notifyPriceListStale(
+    title: string,
+    date: string,
+    days: number,
+  ): Promise<boolean> {
     const lines = [
       '📄 <b>Пора обновить прайс</b>',
-      `На сайте остатки из прайса от ${this.escape(date)} — ему ${days} дн.`,
+      `${this.escape(title)}: на сайте остатки из прайса от ${this.escape(date)} — ему ${days} дн.`,
     ];
     const origin = process.env.PUBLIC_ORIGIN?.replace(/\/$/, '');
     if (origin) lines.push(`${origin}/admin/price-list`);

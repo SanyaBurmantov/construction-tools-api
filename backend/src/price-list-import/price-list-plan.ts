@@ -1,7 +1,8 @@
 import { createHash } from 'node:crypto';
 import { brandRemover, unknownWords } from './price-list-brand';
 import { catalogBranch } from './price-list-sections';
-import type { PriceListRow } from './price-list-workbook';
+import { cutterFrom } from './price-list-cutters';
+import type { PriceListKind, PriceListRow } from './price-list-workbook';
 
 /** Строка прайса, готовая для сайта. */
 export type PriceListItem = {
@@ -11,6 +12,11 @@ export type PriceListItem = {
   name: string;
   branch: string[];
   quantity: number;
+  /** Цена закупки, от которой считается цена на сайте; null — по запросу. */
+  cost: number | null;
+  /** Условие цены, видно покупателю (`Product.orderNote`). */
+  note: string | null;
+  specs: Array<{ name: string; value: string }>;
   /** Как в файле, с брендом и ценами — только для админки. */
   original: {
     name: string;
@@ -37,7 +43,31 @@ export type PriceListPlan = {
   unchanged: number;
 };
 
+function toolFrom(row: PriceListRow, clean: (text: string) => string) {
+  return {
+    url: `price-list:${row.sku.toLowerCase()}`,
+    sku: row.sku,
+    name: clean(row.name),
+    branch: catalogBranch(row.path.map(clean)),
+    cost: null,
+    note: null,
+    specs: [],
+  };
+}
+
+function cutterItem(row: PriceListRow, clean: (text: string) => string) {
+  const cutter = cutterFrom(row.path[0], row.name);
+  return {
+    ...cutter,
+    // Артикула в этом прайсе нет — строку узнаём по полному названию.
+    url: `price-list-cutters:${cutter.name.toLowerCase()}`,
+    name: clean(cutter.name),
+    cost: row.dealerPrice,
+  };
+}
+
 export function toItems(
+  kind: PriceListKind,
   rows: PriceListRow[],
   extraBrands: string[],
 ): PriceListItem[] {
@@ -46,10 +76,7 @@ export function toItems(
     .filter((row) => row.quantity > 0)
     .map((row) => {
       const item = {
-        url: `price-list:${row.sku.toLowerCase()}`,
-        sku: row.sku,
-        name: clean(row.name),
-        branch: catalogBranch(row.path.map(clean)),
+        ...(kind === 'tools' ? toolFrom(row, clean) : cutterItem(row, clean)),
         quantity: row.quantity,
         original: {
           name: row.name,

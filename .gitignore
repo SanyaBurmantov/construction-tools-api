@@ -28,4 +28,4 @@ frontend-new/
 .agents/
 
 # Прайсы поставщика: в них цены закупки
-excel-price/Прайс-лист*
+excel-price/*.xls*

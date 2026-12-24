@@ -21,6 +21,8 @@ export interface CatalogProduct {
   images?: Array<{ url: string, alt?: string | null }>
   productSpecs?: Array<{ name: string, value: string }>
   stockQuantity?: number | null
+  /** Условие цены: «при общем объёме резцов от 100 штук любых». */
+  orderNote?: string | null
   /** Offer count as the product *list* returns it. */
   offerCount?: number
   /** Offer summary as the product *detail* endpoint returns it. */
@@ -48,7 +50,7 @@ export function toListEntry(product: CatalogProduct) {
  * cart (and POST /orders) never takes an unpriced item.
  */
 export function toCartLine(
-  product: Pick<CatalogProduct, 'id' | 'slug' | 'name' | 'sku' | 'priceValue' | 'priceCurrency' | 'images'>
+  product: Pick<CatalogProduct, 'id' | 'slug' | 'name' | 'sku' | 'priceValue' | 'priceCurrency' | 'images' | 'orderNote'>
 ): Omit<CartItem, 'quantity'> | null {
   if (product.priceValue == null || product.priceValue <= 0) return null
   return {
@@ -58,6 +60,7 @@ export function toCartLine(
     sku: product.sku ?? null,
     image: product.images?.[0]?.url ?? null,
     price: product.priceValue,
+    note: product.orderNote ?? null,
     currency: normalizeCurrency(product.priceCurrency),
   }
 }
@@ -204,6 +207,7 @@ export function toCardProduct(product: CatalogProduct): CatalogProduct {
     priceCurrency: product.priceCurrency ?? null,
     stockStatus: product.stockStatus ?? null,
     stockQuantity: product.stockQuantity ?? null,
+    orderNote: product.orderNote ?? null,
     ratingAvg: product.ratingAvg ?? null,
     ratingCount: product.ratingCount ?? null,
     brand: relation(product.brand),

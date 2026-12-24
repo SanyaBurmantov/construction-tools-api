@@ -79,6 +79,7 @@ const link = computed(() => `/product/${props.product.slug}`)
         :show-badge="false"
       />
 
+      <span v-if="product.orderNote" class="offers">{{ product.orderNote }}</span>
       <span v-if="hasMultipleOffers" class="offers">
         {{ pluralize(offerCount, 'offer') }}
       </span>

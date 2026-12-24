@@ -3,7 +3,10 @@ import { IndexNowService, productPath } from '../seo/indexnow.service';
 import { Prisma } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { PricingService } from '../pricing/pricing.service';
-import { PRICE_LIST_SOURCE_CODE } from '../common/constants/catalog';
+import {
+  PRICE_LIST_SOURCE_CODE,
+  UPLOADED_SOURCE_CODES,
+} from '../common/constants/catalog';
 import { pickBestOffer } from './best-offer';
 import { ProductMergeService } from './product-merge.service';
 import { planAutoMerge } from './auto-merge-plan';
@@ -267,7 +270,7 @@ export class OffersService {
     const priceLists = await this.prisma.sourceProduct.findMany({
       where: {
         productId: { in: productIds },
-        source: { code: PRICE_LIST_SOURCE_CODE },
+        source: { code: { in: UPLOADED_SOURCE_CODES } },
       },
       select: { url: true, specifications: true },
     });

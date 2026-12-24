@@ -41,7 +41,7 @@ const LINES: Line[] = [
 
 describe('прайс Excel', () => {
   it('читает дату, разделы, остатки и цены', async () => {
-    const { date, rows } = await readPriceList(await workbook(LINES));
+    const { date, rows } = readPriceList(await workbook(LINES));
     expect(date?.toISOString().slice(0, 10)).toBe('2026-12-21');
     expect(rows).toHaveLength(3);
     expect(rows[0]).toEqual({
@@ -57,20 +57,18 @@ describe('прайс Excel', () => {
   });
 
   it('объясняет, что не так с файлом', async () => {
-    await expect(readPriceList(Buffer.from('нет'))).rejects.toThrow(
+    const noHeader = await workbook(LINES, false);
+    const noSections = await workbook([[0, 'a1', 'Фреза', 1, 1, 1]]);
+    expect(() => readPriceList(Buffer.from('нет'))).toThrow(
       PriceListFormatError,
     );
-    await expect(readPriceList(await workbook(LINES, false))).rejects.toThrow(
-      /шапка/,
-    );
-    await expect(
-      readPriceList(await workbook([[0, 'a1', 'Фреза', 1, 1, 1]])),
-    ).rejects.toThrow(/разделы/);
+    expect(() => readPriceList(noHeader)).toThrow(/шапка/);
+    expect(() => readPriceList(noSections)).toThrow(/разделы/);
   });
 
   it('повторная загрузка пишет только разницу и снимает исчезнувшее', async () => {
-    const { rows } = await readPriceList(await workbook(LINES));
-    const items = toItems(rows, []);
+    const { rows } = readPriceList(await workbook(LINES));
+    const items = toItems('tools', rows, []);
     expect(items[0].name).toBe('Фреза 6мм');
     expect(items[0].branch.at(-1)).toBe('Фрезы концевые');
 
@@ -87,7 +85,7 @@ describe('прайс Excel', () => {
       unchanged: 3,
     });
 
-    const next = toItems([{ ...rows[0], quantity: 11 }, rows[1]], []);
+    const next = toItems('tools', [{ ...rows[0], quantity: 11 }, rows[1]], []);
     const plan = planImport(next, [
       stored[0],
       // Снятый раньше товар вернулся в прайс.
@@ -99,13 +97,14 @@ describe('прайс Excel', () => {
   });
 
   it('товар с нулевым остатком на сайт не идёт', async () => {
-    const { rows } = await readPriceList(await workbook(LINES));
-    expect(toItems([{ ...rows[0], quantity: 0 }], [])).toEqual([]);
+    const { rows } = readPriceList(await workbook(LINES));
+    expect(toItems('tools', [{ ...rows[0], quantity: 0 }], [])).toEqual([]);
   });
 
   it('ищет незнакомые бренды и в названиях разделов', async () => {
-    const { rows } = await readPriceList(await workbook(LINES));
+    const { rows } = readPriceList(await workbook(LINES));
     const items = toItems(
+      'tools',
       [
         {
           ...rows[0],

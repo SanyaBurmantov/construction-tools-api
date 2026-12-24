@@ -18,3 +18,10 @@ export const FALLBACK_CATEGORY_SLUG = 'unmapped-supplier-products';
  * предложение без цены, но с остатком считается живым (`OffersService`).
  */
 export const PRICE_LIST_SOURCE_CODE = 'price-list';
+/** Прайс завода на резцы: цена на сайте есть (закупка + наценка). */
+export const CUTTERS_SOURCE_CODE = 'price-list-cutters';
+/** Источники, которые обновляет человек файлом, а не парсер. */
+export const UPLOADED_SOURCE_CODES = [
+  PRICE_LIST_SOURCE_CODE,
+  CUTTERS_SOURCE_CODE,
+];

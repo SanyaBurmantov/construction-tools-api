@@ -132,6 +132,8 @@ function openSpecs() {
         </dl>
       </div>
 
+      <p v-if="product.orderNote" class="order-note">{{ product.orderNote }}</p>
+
       <div class="footer">
         <div class="price-block">
           <UiPrice
@@ -453,6 +455,12 @@ function openSpecs() {
 .availability.is-in-stock {
   color: var(--success);
   font-weight: 600;
+}
+
+.order-note {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-xs);
 }
 
 .offers {

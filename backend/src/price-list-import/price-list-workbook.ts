@@ -1,102 +1,125 @@
-import ExcelJS from 'exceljs';
+import * as XLSX from 'xlsx';
+
+/**
+ * Прайсы, которые понимает загрузка; какой именно файл — видно по шапке.
+ * `tools` — металлорежущий инструмент и оснастка, цена по запросу;
+ * `cutters` — резцы и ножи завода, цена на сайте с наценкой.
+ */
+export type PriceListKind = 'tools' | 'cutters';
 
 /** Строка прайса как в файле — с брендом и ценами поставщика. */
 export type PriceListRow = {
+  /** У резцов артикула нет — пустая строка. */
   sku: string;
   name: string;
-  /** Разделы от корня; уровень — группировка строк Excel. */
+  /** Разделы от корня. */
   path: string[];
   quantity: number;
   dealerPrice: number | null;
   retailPrice: number | null;
 };
 
-export type PriceList = { date: Date | null; rows: PriceListRow[] };
+export type PriceList = {
+  kind: PriceListKind;
+  date: Date | null;
+  rows: PriceListRow[];
+};
 
 /** Ошибка в самом файле — текст показывается в админке как есть. */
 export class PriceListFormatError extends Error {}
 
-const COLUMNS = {
+const TOOL_COLUMNS = {
   sku: 'артикул',
   name: 'полное наименование',
   quantity: 'свободный остаток',
   dealerPrice: 'дилерская цена',
   retailPrice: 'розничная цена',
 };
-type Columns = Record<keyof typeof COLUMNS, number>;
+const CUTTER_COLUMNS = {
+  name: 'наименование',
+  price: 'цена бел.руб',
+  quantity: 'количество',
+};
 
 /** Шапка — в первых строках листа. */
 const HEADER_ROWS = 20;
 
-const textOf = (cell: ExcelJS.Cell) => cell.text.trim();
+type SheetRow = { level: number; cells: unknown[] };
 
-function numberOf(cell: ExcelJS.Cell): number | null {
-  const text = textOf(cell)
-    .replace(/[\s\u00a0]/g, '')
-    .replace(',', '.');
-  const value = text ? Number(text) : NaN;
-  return Number.isFinite(value) ? value : null;
+const textOf = (value: unknown) =>
+  typeof value === 'string' || typeof value === 'number'
+    ? String(value).trim()
+    : '';
+
+function numberOf(value: unknown): number | null {
+  const text = textOf(value).replace(/\s/g, '').replace(',', '.');
+  const number = text ? Number(text) : NaN;
+  return Number.isFinite(number) ? number : null;
 }
 
-function findColumns(row: ExcelJS.Row): Columns | null {
-  const found: Partial<Columns> = {};
-  row.eachCell((cell, index) => {
-    const title = textOf(cell).toLowerCase();
-    for (const key of Object.keys(COLUMNS) as Array<keyof Columns>)
-      // Шапка объединяет ячейки — нужна первая колонка каждой пары.
-      if (title === COLUMNS[key]) found[key] ??= index;
-  });
-  return Object.keys(COLUMNS).every((key) => key in found)
-    ? (found as Columns)
+/** Номера колонок по названиям; шапка объединяет ячейки — берётся первая. */
+function findColumns<K extends string>(
+  titles: Record<K, string>,
+  cells: unknown[],
+): Record<K, number> | null {
+  const header = Array.from(cells, (cell) => textOf(cell).toLowerCase());
+  const entries = Object.entries<string>(titles).map(
+    ([key, title]) => [key, header.indexOf(title)] as const,
+  );
+  return entries.every(([, index]) => index >= 0)
+    ? (Object.fromEntries(entries) as Record<K, number>)
     : null;
 }
 
-function findDate(text: string): Date | null {
-  const match = /от\s+(\d{2})\.(\d{2})\.(\d{4})/i.exec(text);
-  return match ? new Date(Date.UTC(+match[3], +match[2] - 1, +match[1])) : null;
+function findDate(rows: SheetRow[]): Date | null {
+  for (const { cells } of rows)
+    for (const cell of cells) {
+      const match = /от\s+(\d{2})\.(\d{2})\.(\d{4})/i.exec(textOf(cell));
+      if (match) return new Date(Date.UTC(+match[3], +match[2] - 1, +match[1]));
+    }
+  return null;
+}
+
+function readSheet(file: Buffer): SheetRow[] {
+  // SheetJS читает как таблицу любой текст, поэтому вид файла — по сигнатуре:
+  // «PK» у .xlsx, D0CF у старого .xls.
+  const signature = file.subarray(0, 2).toString('hex');
+  if (signature !== '504b' && signature !== 'd0cf')
+    throw new PriceListFormatError('Это не файл Excel (.xlsx или .xls)');
+  let sheet: XLSX.WorkSheet;
+  try {
+    // cellStyles — вместе со стилями читаются уровни группировки строк.
+    const book = XLSX.read(file, { cellStyles: true, sheets: 0 });
+    sheet = book.Sheets[book.SheetNames[0]];
+  } catch {
+    throw new PriceListFormatError(
+      'Файл Excel не открывается: он повреждён или защищён паролем',
+    );
+  }
+  const first = sheet['!ref'] ? XLSX.utils.decode_range(sheet['!ref']).s.r : 0;
+  return XLSX.utils
+    .sheet_to_json<unknown[]>(sheet, { header: 1, blankrows: true })
+    .map((cells, index) => ({
+      cells,
+      level: sheet['!rows']?.[first + index]?.level ?? 0,
+    }));
 }
 
 /**
- * Читает выгрузку «Прайс-лист от ДД.ММ.ГГГГ». Раздел — строка, где заполнена
- * только колонка артикула; вложенность — уровень группировки строки.
+ * Раздел — строка, где заполнена только колонка артикула; вложенность —
+ * уровень группировки строки.
  */
-export async function readPriceList(file: Buffer): Promise<PriceList> {
-  const workbook = new ExcelJS.Workbook();
-  try {
-    await workbook.xlsx.load(file as unknown as ExcelJS.Buffer);
-  } catch {
-    throw new PriceListFormatError(
-      'Файл не открывается как Excel (.xlsx). Если это старый .xls — пересохраните его в .xlsx',
-    );
-  }
-  const sheet = workbook.worksheets[0];
-  if (!sheet) throw new PriceListFormatError('В файле нет листов');
-
-  let date: Date | null = null;
-  let columns: Columns | null = null;
-  let headerRow = 0;
-  for (let i = 1; i <= HEADER_ROWS && !columns; i++) {
-    const row = sheet.getRow(i);
-    row.eachCell((cell) => {
-      date ??= findDate(textOf(cell));
-    });
-    columns = findColumns(row);
-    headerRow = i;
-  }
-  if (!columns)
-    throw new PriceListFormatError(
-      `Не найдена шапка таблицы. Нужны колонки: ${Object.values(COLUMNS).join(', ')}`,
-    );
-
-  const rows: PriceListRow[] = [];
+function readTools(
+  rows: SheetRow[],
+  columns: Record<keyof typeof TOOL_COLUMNS, number>,
+): PriceListRow[] {
+  const result: PriceListRow[] = [];
   const seen = new Set<string>();
   const path: string[] = [];
-  for (let i = headerRow + 1; i <= sheet.rowCount; i++) {
-    const row = sheet.getRow(i);
-    const sku = textOf(row.getCell(columns.sku));
+  for (const { level, cells } of rows) {
+    const sku = textOf(cells[columns.sku]);
     if (!sku) continue;
-    const name = textOf(row.getCell(columns.name));
-    const level = row.outlineLevel ?? 0;
+    const name = textOf(cells[columns.name]);
     if (!name) {
       path.length = level;
       path[level] = sku;
@@ -104,19 +127,73 @@ export async function readPriceList(file: Buffer): Promise<PriceList> {
     }
     if (seen.has(sku)) continue;
     seen.add(sku);
-    rows.push({
+    result.push({
       sku,
       name,
       path: path.slice(0, level).filter(Boolean),
-      quantity: Math.floor(numberOf(row.getCell(columns.quantity)) ?? 0),
-      dealerPrice: numberOf(row.getCell(columns.dealerPrice)),
-      retailPrice: numberOf(row.getCell(columns.retailPrice)),
+      quantity: Math.floor(numberOf(cells[columns.quantity]) ?? 0),
+      dealerPrice: numberOf(cells[columns.dealerPrice]),
+      retailPrice: numberOf(cells[columns.retailPrice]),
     });
   }
-  if (!rows.length) throw new PriceListFormatError('В прайсе нет товаров');
-  if (rows.some((row) => !row.path.length))
+  if (result.some((row) => !row.path.length))
     throw new PriceListFormatError(
       'В файле пропали разделы: часть товаров стоит вне разделов. Выгрузите прайс заново, не меняя группировку строк',
     );
-  return { date, rows };
+  return result;
+}
+
+/**
+ * Раздел — строка без цены и количества («Резец отрезной ГОСТ 18884»). Под
+ * таблицей завод пишет о себе такими же строками — товаров под ними нет.
+ */
+function readCutters(
+  rows: SheetRow[],
+  columns: Record<keyof typeof CUTTER_COLUMNS, number>,
+): PriceListRow[] {
+  const result: PriceListRow[] = [];
+  const seen = new Set<string>();
+  let section = '';
+  for (const { cells } of rows) {
+    const name = textOf(cells[columns.name]);
+    if (!name) continue;
+    const price = numberOf(cells[columns.price]);
+    if (price === null) {
+      section = name;
+      continue;
+    }
+    const key = `${section} ${name}`;
+    if (!section || price <= 0 || seen.has(key)) continue;
+    seen.add(key);
+    result.push({
+      sku: '',
+      name,
+      path: [section],
+      quantity: Math.floor(numberOf(cells[columns.quantity]) ?? 0),
+      dealerPrice: price,
+      retailPrice: null,
+    });
+  }
+  return result;
+}
+
+export function readPriceList(file: Buffer): PriceList {
+  const sheet = readSheet(file);
+  for (let i = 0; i < Math.min(HEADER_ROWS, sheet.length); i++) {
+    const tools = findColumns(TOOL_COLUMNS, sheet[i].cells);
+    const cutters = findColumns(CUTTER_COLUMNS, sheet[i].cells);
+    if (!tools && !cutters) continue;
+    const body = sheet.slice(i + 1);
+    const rows = tools ? readTools(body, tools) : readCutters(body, cutters!);
+    if (!rows.length) throw new PriceListFormatError('В прайсе нет товаров');
+    return {
+      kind: tools ? 'tools' : 'cutters',
+      date: findDate(sheet.slice(0, i)),
+      rows,
+    };
+  }
+  const titles = (columns: object) => Object.values(columns).join(', ');
+  throw new PriceListFormatError(
+    `Не найдена шапка таблицы. Нужны колонки: ${titles(TOOL_COLUMNS)} — или, для резцов: ${titles(CUTTER_COLUMNS)}`,
+  );
 }

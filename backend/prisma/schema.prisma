@@ -187,6 +187,9 @@ model Product {
   priceHistory          PriceHistory[]
   stockStatus           String?
   stockQuantity         Int?
+  /// A condition of the price shown beside it: the cutters' price holds from
+  /// 100 pieces in total. Written by the price list import.
+  orderNote             String?
   status                ProductStatus          @default(PUBLISHED)
   statusSource          StatusSource           @default(SYSTEM)
   descriptionShort      String?
@@ -1349,6 +1352,8 @@ model PriceListImport {
   id         String                @id @default(uuid())
   fileName   String
   file       Bytes
+  /// `tools` or `cutters`; the worker tells by the header, null until then.
+  kind       String?
   status     PriceListImportStatus @default(UPLOADED)
   priceDate  DateTime?             @db.Date
   summary    Json?

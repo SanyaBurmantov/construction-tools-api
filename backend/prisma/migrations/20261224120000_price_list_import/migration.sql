@@ -5,6 +5,7 @@ CREATE TABLE "PriceListImport" (
     "id" TEXT NOT NULL,
     "fileName" TEXT NOT NULL,
     "file" BYTEA NOT NULL,
+    "kind" TEXT,
     "status" "PriceListImportStatus" NOT NULL DEFAULT 'UPLOADED',
     "priceDate" DATE,
     "summary" JSONB,
@@ -17,3 +18,6 @@ CREATE TABLE "PriceListImport" (
 );
 
 CREATE INDEX "PriceListImport_status_createdAt_idx" ON "PriceListImport"("status", "createdAt");
+
+-- Условие цены рядом с ней: «от 100 штук любых» у резцов.
+ALTER TABLE "Product" ADD COLUMN "orderNote" TEXT;

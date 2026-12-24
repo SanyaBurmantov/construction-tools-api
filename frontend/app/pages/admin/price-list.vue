@@ -20,8 +20,10 @@ type Result = {
   failed: number
   failures: Array<{ sku: string, error: string }>
 }
+type Kind = 'tools' | 'cutters'
 type PriceListImport = {
   id: string
+  kind: Kind | null
   fileName: string
   status: 'UPLOADED' | 'READY' | 'APPROVED' | 'RUNNING' | 'DONE' | 'FAILED'
   priceDate: string | null
@@ -38,6 +40,7 @@ type Overview = {
   staleAfterDays: number
 }
 
+const KINDS: Record<Kind, string> = { tools: 'Станочный инструмент', cutters: 'Резцы и ножи' }
 const POLL_MS = 3000
 const DAY_MS = 24 * 3_600_000
 /** Обрезанная выгрузка сняла бы с сайта полкаталога — предупредить заранее. */
@@ -54,13 +57,19 @@ const input = ref<HTMLInputElement | null>(null)
 const current = computed(() => data.value?.imports[0] ?? null)
 const waiting = computed(() => ['UPLOADED', 'APPROVED', 'RUNNING'].includes(current.value?.status ?? ''))
 const summary = computed(() => (current.value?.status === 'READY' ? current.value.summary : null))
-const published = computed(() => data.value?.imports.find(item => item.status === 'DONE') ?? null)
+const lastPublished = (kind: Kind) =>
+  data.value?.imports.find(item => item.kind === kind && item.status === 'DONE')
+/** Прайс того же вида, что сейчас на сайте, — с ним сравнивается новый. */
+const published = computed(() => (current.value?.kind ? lastPublished(current.value.kind) : undefined))
 
 const formatDate = (iso: string) =>
   new Intl.DateTimeFormat('ru-BY', { timeZone: 'Europe/Minsk', day: '2-digit', month: '2-digit', year: 'numeric' }).format(new Date(iso))
-const publishedDate = computed(() => published.value && (published.value.priceDate ?? published.value.createdAt))
-const publishedAge = computed(() =>
-  publishedDate.value ? Math.floor((Date.now() - new Date(publishedDate.value).getTime()) / DAY_MS) : 0)
+const onSite = computed(() => (Object.keys(KINDS) as Kind[]).map((kind) => {
+  const last = lastPublished(kind)
+  const date = last && (last.priceDate ?? last.createdAt)
+  const age = date ? Math.floor((Date.now() - new Date(date).getTime()) / DAY_MS) : 0
+  return { kind, title: KINDS[kind], date, age, stale: age > (data.value?.staleAfterDays ?? 0) }
+}))
 
 const older = computed(() =>
   Boolean(summary.value && current.value?.priceDate && published.value?.priceDate
@@ -120,9 +129,9 @@ function markAsBrand(word: string) {
   <div class="admin-page">
     <AdminPageHead
       title="Прайс Excel"
-      description="Станочный инструмент: на сайте — остаток и «цена по запросу», без производителя"
+      description="Станочный инструмент — цена по запросу, без производителя. Резцы и ножи — цена прайса плюс наценка. Какой это прайс, сайт поймёт сам"
     >
-      <input ref="input" type="file" accept=".xlsx" hidden @change="onPick">
+      <input ref="input" type="file" accept=".xlsx,.xls" hidden @change="onPick">
       <UiButton
         :loading="busy === 'upload'"
         :disabled="Boolean(busy) || current?.status === 'APPROVED' || current?.status === 'RUNNING'"
@@ -141,18 +150,20 @@ function markAsBrand(word: string) {
         Фоновый процесс сайта не отвечает — файл будет обработан, когда он поднимется.
       </UiAlert>
 
-      <UiAlert v-if="publishedDate" :tone="publishedAge > data.staleAfterDays ? 'warning' : 'success'">
-        На сайте прайс от {{ formatDate(publishedDate) }}.
-        <template v-if="publishedAge > data.staleAfterDays">
-          Ему {{ publishedAge }} дн. — пора загрузить новый: остатки обновляем не реже раза в две недели.
+      <UiAlert v-for="item in onSite" :key="item.kind" :tone="!item.date ? 'info' : item.stale ? 'warning' : 'success'">
+        {{ item.title }}:
+        <template v-if="!item.date">прайс ещё не загружали.</template>
+        <template v-else>на сайте прайс от {{ formatDate(item.date) }}.</template>
+        <template v-if="item.date && item.stale">
+          Ему {{ item.age }} дн. — пора загрузить новый: остатки обновляем не реже раза в две недели.
         </template>
       </UiAlert>
 
       <UiEmpty
         v-if="!current"
         icon="upload"
-        title="Прайс ещё не загружали"
-        description="Выберите файл .xlsx. Сначала покажем, что изменится, на сайт он попадёт после вашего подтверждения."
+        title="Загрузите первый прайс"
+        description="Выберите файл .xlsx или .xls. Сначала покажем, что изменится, на сайт он попадёт после вашего подтверждения."
       />
 
       <UiAlert v-else-if="current.status === 'UPLOADED'">Читаем файл «{{ current.fileName }}»…</UiAlert>
@@ -175,7 +186,7 @@ function markAsBrand(word: string) {
       </UiAlert>
 
       <template v-if="summary && current">
-        <UiCard :title="`Проверьте перед публикацией: ${current.fileName}`">
+        <UiCard :title="`Проверьте перед публикацией: ${current.kind ? KINDS[current.kind] : ''}, ${current.fileName}`">
           <dl class="figures">
             <div><dt>Всего в прайсе</dt><dd>{{ summary.total }}</dd></div>
             <div><dt>Новых</dt><dd>{{ summary.created }}</dd></div>
@@ -184,6 +195,10 @@ function markAsBrand(word: string) {
             <div><dt>Снимем с сайта</dt><dd>{{ summary.withdrawn }}</dd></div>
           </dl>
 
+          <UiAlert v-if="current.kind === 'cutters'">
+            Цена на сайте — цена прайса плюс наценка из правила «Резцы» на странице
+            <NuxtLink to="/admin/pricing">«Цены»</NuxtLink>. Позиции с нулевым количеством на сайт не идут.
+          </UiAlert>
           <UiAlert v-if="older" tone="warning">
             Этот прайс старше того, что уже на сайте.
           </UiAlert>

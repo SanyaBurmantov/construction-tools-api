@@ -13,7 +13,7 @@ import {
 import { normalizeName } from '../common/utils/normalize-name';
 import {
   FALLBACK_CATEGORY_SLUG,
-  PRICE_LIST_SOURCE_CODE,
+  UPLOADED_SOURCE_CODES,
 } from '../common/constants/catalog';
 
 const SAMPLE_LIMIT = 20;
@@ -66,11 +66,13 @@ export class DataQualityService {
     const published = { status: 'PUBLISHED' as const };
 
     const sample = { select: { id: true, name: true, slug: true } };
-    // «Цена по запросу» and no brand are how the Excel price list is sold.
+    // «Цена по запросу» and no brand are how the uploaded price lists are sold.
     const parsed = {
       ...published,
       NOT: {
-        sourceProducts: { some: { source: { code: PRICE_LIST_SOURCE_CODE } } },
+        sourceProducts: {
+          some: { source: { code: { in: UPLOADED_SOURCE_CODES } } },
+        },
       },
     };
     const noPrice = {
