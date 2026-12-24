@@ -20,7 +20,7 @@ type Result = {
   failed: number
   failures: Array<{ sku: string, error: string }>
 }
-type Kind = 'tools' | 'cutters'
+type Kind = 'tools' | 'cutters' | 'own'
 type PriceListImport = {
   id: string
   kind: Kind | null
@@ -40,7 +40,7 @@ type Overview = {
   staleAfterDays: number
 }
 
-const KINDS: Record<Kind, string> = { tools: 'Станочный инструмент', cutters: 'Резцы и ножи' }
+const KINDS: Record<Kind, string> = { tools: 'Станочный инструмент', cutters: 'Резцы и ножи', own: 'Свой импорт' }
 const POLL_MS = 3000
 const DAY_MS = 24 * 3_600_000
 /** Обрезанная выгрузка сняла бы с сайта полкаталога — предупредить заранее. */
@@ -108,6 +108,18 @@ async function onPick(event: Event) {
   })
 }
 
+const downloadTemplate = () => run(
+  async () => {
+    const file = await adminFetch<Blob>('/price-list/template', { responseType: 'blob' })
+    const link = document.createElement('a')
+    link.href = URL.createObjectURL(file)
+    link.download = 'shablon-import.xlsx'
+    link.click()
+    URL.revokeObjectURL(link.href)
+  },
+  { key: 'template', error: 'Не удалось скачать шаблон' },
+)
+
 const publish = () => run(
   () => adminFetch(`/price-list/${current.value!.id}/approve`, { method: 'POST', body: {} }),
   { key: 'publish', error: 'Не удалось запустить загрузку', after: load },
@@ -129,7 +141,7 @@ function markAsBrand(word: string) {
   <div class="admin-page">
     <AdminPageHead
       title="Прайс Excel"
-      description="Станочный инструмент — цена по запросу, без производителя. Резцы и ножи — цена прайса плюс НДС и наценка. Какой это прайс, сайт поймёт сам"
+      description="Станочный инструмент — цена по запросу, без производителя. Резцы и ножи — цена прайса плюс НДС и наценка. Свой импорт — по шаблону. Какой это прайс, сайт поймёт сам"
     >
       <input ref="input" type="file" accept=".xlsx,.xls" hidden @change="onPick">
       <UiButton
@@ -139,6 +151,9 @@ function markAsBrand(word: string) {
       >
         <template #leading><UiIcon name="upload" :size="16" /></template>
         Загрузить прайс
+      </UiButton>
+      <UiButton variant="secondary" :loading="busy === 'template'" :disabled="Boolean(busy)" @click="downloadTemplate">
+        Скачать шаблон для своего импорта
       </UiButton>
     </AdminPageHead>
 
@@ -207,7 +222,10 @@ function markAsBrand(word: string) {
             Проверьте, что файл выгружен целиком.
           </UiAlert>
 
-          <div v-if="summary.suspicious.length" class="block">
+          <UiAlert v-if="current.kind === 'own'">
+            Цена на сайте — ровно как в файле. Пустая цена — «Цена по запросу».
+          </UiAlert>
+          <div v-else-if="summary.suspicious.length" class="block">
             <h3>Это не бренды?</h3>
             <p class="admin-muted">
               Незнакомые слова. Если среди них есть производитель, нажмите «Это бренд» — уберём его из названий.

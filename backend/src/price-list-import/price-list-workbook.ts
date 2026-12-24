@@ -3,9 +3,10 @@ import * as XLSX from 'xlsx';
 /**
  * Прайсы, которые понимает загрузка; какой именно файл — видно по шапке.
  * `tools` — металлорежущий инструмент и оснастка, цена по запросу;
- * `cutters` — резцы и ножи завода, цена на сайте с наценкой.
+ * `cutters` — резцы и ножи завода, цена на сайте с наценкой;
+ * `own` — свой импорт по нашему шаблону (`price-list-template.ts`).
  */
-export type PriceListKind = 'tools' | 'cutters';
+export type PriceListKind = 'tools' | 'cutters' | 'own';
 
 /** Строка прайса как в файле — с брендом и ценами поставщика. */
 export type PriceListRow = {
@@ -40,6 +41,17 @@ const CUTTER_COLUMNS = {
   price: 'цена бел.руб',
   quantity: 'количество',
 };
+
+export const OWN_COLUMNS = {
+  sku: 'артикул',
+  name: 'наименование',
+  section: 'раздел',
+  price: 'цена с ндс',
+  quantity: 'количество',
+};
+
+/** Разделитель разделов в шаблоне. */
+export const PATH_SEPARATOR = ' > ';
 
 /** Шапка — в первых строках листа. */
 const HEADER_ROWS = 20;
@@ -177,23 +189,65 @@ function readCutters(
   return result;
 }
 
+/** Наш шаблон: одна строка — один товар, раздел записан путём. */
+function readOwn(
+  rows: SheetRow[],
+  columns: Record<keyof typeof OWN_COLUMNS, number>,
+): PriceListRow[] {
+  const result: PriceListRow[] = [];
+  const seen = new Set<string>();
+  for (const { cells } of rows) {
+    const name = textOf(cells[columns.name]);
+    if (!name) continue;
+    const sku = textOf(cells[columns.sku]);
+    const section = textOf(cells[columns.section]);
+    if (!sku || !section)
+      throw new PriceListFormatError(
+        `У товара «${name}» не заполнен ${sku ? 'раздел' : 'артикул'}`,
+      );
+    if (seen.has(sku.toLowerCase()))
+      throw new PriceListFormatError(`Артикул ${sku} повторяется`);
+    seen.add(sku.toLowerCase());
+    const priceText = textOf(cells[columns.price]);
+    const price = numberOf(cells[columns.price]);
+    if (priceText && !(price && price > 0))
+      throw new PriceListFormatError(
+        `Цена товара «${name}» не похожа на число: ${priceText}`,
+      );
+    result.push({
+      sku,
+      name,
+      path: section.split('>').map((part) => part.trim()),
+      quantity: Math.floor(numberOf(cells[columns.quantity]) ?? 0),
+      dealerPrice: null,
+      retailPrice: price,
+    });
+  }
+  return result;
+}
+
 export function readPriceList(file: Buffer): PriceList {
   const sheet = readSheet(file);
   for (let i = 0; i < Math.min(HEADER_ROWS, sheet.length); i++) {
     const tools = findColumns(TOOL_COLUMNS, sheet[i].cells);
     const cutters = findColumns(CUTTER_COLUMNS, sheet[i].cells);
-    if (!tools && !cutters) continue;
+    const own = findColumns(OWN_COLUMNS, sheet[i].cells);
+    if (!tools && !cutters && !own) continue;
     const body = sheet.slice(i + 1);
-    const rows = tools ? readTools(body, tools) : readCutters(body, cutters!);
+    const rows = tools
+      ? readTools(body, tools)
+      : cutters
+        ? readCutters(body, cutters)
+        : readOwn(body, own!);
     if (!rows.length) throw new PriceListFormatError('В прайсе нет товаров');
     return {
-      kind: tools ? 'tools' : 'cutters',
+      kind: tools ? 'tools' : cutters ? 'cutters' : 'own',
       date: findDate(sheet.slice(0, i)),
       rows,
     };
   }
   const titles = (columns: object) => Object.values(columns).join(', ');
   throw new PriceListFormatError(
-    `Не найдена шапка таблицы. Нужны колонки: ${titles(TOOL_COLUMNS)} — или, для резцов: ${titles(CUTTER_COLUMNS)}`,
+    `Не найдена шапка таблицы. Нужны колонки: ${titles(TOOL_COLUMNS)} — или, для резцов: ${titles(CUTTER_COLUMNS)} — или наш шаблон: ${titles(OWN_COLUMNS)}`,
   );
 }

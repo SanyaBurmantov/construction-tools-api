@@ -79,3 +79,7 @@ paths:
   re-reads products whose `contentUpdatedAt` moved, 200 / 30 s). The list of
   one card's neighbours, with what each is still missing, is
   `gost.sh neighbours <slug>` in the `traffic-polish` skill.
+
+## Державка и пластины вместо напайного резца
+
+`relations/holder-pick.ts` читает название резца (вид, сечение, сторона, сплав) и коды ISO державок и пластин; в ответе рекомендаций — `cutterReplacement` (до 3 державок, до 6 пластин к ним), только из наличия. Замены нет — `null`: у чистовых широких и трапецеидальных её не бывает. Державка квадратная и бывает шире резца, поэтому на карточке просим проверить паз.

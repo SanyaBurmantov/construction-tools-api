@@ -63,7 +63,7 @@ const imageSize = computed(() =>
       <!-- Resized through IPX: supplier originals are 1200x900 for a box this
            size (see ProductThumb for the fallback chain). -->
       <ProductThumb
-        v-if="image"
+        v-if="image || productScheme(name)"
         :src="image"
         :alt="name"
         :width="imageSize.width"

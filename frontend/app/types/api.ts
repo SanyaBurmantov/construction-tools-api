@@ -81,6 +81,8 @@ export interface ProductRecommendations {
   packs: PackOption[]
   /** Other sizes of the same line, the current one marked. */
   variants: VariantOption[]
+  /** Державки и пластины вместо напайного резца; null — замены в наличии нет. */
+  cutterReplacement: { holders: CatalogProduct[], inserts: CatalogProduct[] } | null
 }
 
 export interface CartSuggestion {

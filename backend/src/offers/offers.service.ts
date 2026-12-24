@@ -4,7 +4,7 @@ import { Prisma } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { PricingService } from '../pricing/pricing.service';
 import {
-  PRICE_LIST_SOURCE_CODE,
+  ON_REQUEST_SOURCE_CODES,
   UPLOADED_SOURCE_CODES,
 } from '../common/constants/catalog';
 import { pickBestOffer } from './best-offer';
@@ -40,11 +40,11 @@ export type DuplicateGroup = {
   }>;
 };
 
-/** A live offer of the Excel price list: in stock, its price not published. */
+/** A live offer of an uploaded price list: in stock, its price not published. */
 const ON_REQUEST_OFFER = {
   price: null,
   stock: true,
-  source: { code: PRICE_LIST_SOURCE_CODE },
+  source: { code: { in: ON_REQUEST_SOURCE_CODES } },
 } satisfies Prisma.SourceProductWhereInput;
 
 @Injectable()
@@ -189,7 +189,7 @@ export class OffersService {
     // of SKIPPED rows lands here again): nothing to do.
     const live =
       offer?.price != null ||
-      (offer?.stock && offer.source.code === PRICE_LIST_SOURCE_CODE);
+      (offer?.stock && ON_REQUEST_SOURCE_CODES.includes(offer.source.code));
     if (!offer || !live) {
       return { delisted: false, productHidden: false };
     }

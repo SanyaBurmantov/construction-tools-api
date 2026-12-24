@@ -9,6 +9,7 @@ import { Cron, Interval } from '@nestjs/schedule';
 import type { Prisma } from '@prisma/client';
 import {
   CUTTERS_SOURCE_CODE,
+  OWN_IMPORT_SOURCE_CODE,
   PRICE_LIST_SOURCE_CODE,
 } from '../common/constants/catalog';
 import { generateSlug } from '../common/utils/generate-slug';
@@ -28,7 +29,16 @@ import {
   summarize,
   toItems,
 } from './price-list-plan';
-import { type PriceListKind, readPriceList } from './price-list-workbook';
+import {
+  buildTemplate,
+  sectionPaths,
+  unknownSections,
+} from './price-list-template';
+import {
+  PriceListFormatError,
+  type PriceListKind,
+  readPriceList,
+} from './price-list-workbook';
 
 const BRANDS_KEY = 'priceList.brands';
 const POLL_EVERY_MS = 5_000;
@@ -39,6 +49,7 @@ const KEEP_IMPORTS = 3;
 const KINDS: Record<PriceListKind, { source: string; title: string }> = {
   tools: { source: PRICE_LIST_SOURCE_CODE, title: 'Станочный инструмент' },
   cutters: { source: CUTTERS_SOURCE_CODE, title: 'Резцы и ножи' },
+  own: { source: OWN_IMPORT_SOURCE_CODE, title: 'Свой импорт' },
 };
 /** Владелец, 2026-12-24: резцы — закупка плюс 30 %. Дальше правится в «Ценах». */
 const CUTTERS_MARKUP_PERCENT = 30;
@@ -99,6 +110,19 @@ export class PriceListImportService implements OnApplicationBootstrap {
       workerAlive: worker.alive,
       staleAfterDays: STALE_AFTER_DAYS,
     };
+  }
+
+  /** Шаблон своего импорта с актуальным списком разделов. */
+  async template() {
+    return buildTemplate(await this.sections());
+  }
+
+  private async sections() {
+    return sectionPaths(
+      await this.prisma.category.findMany({
+        select: { id: true, name: true, parentId: true },
+      }),
+    );
   }
 
   async upload(fileName: string, file: Buffer) {
@@ -229,6 +253,14 @@ export class PriceListImportService implements OnApplicationBootstrap {
       });
       const list = readPriceList(Buffer.from(row.file));
       const items = toItems(list.kind, list.rows, await this.extraBrands());
+      if (list.kind === 'own') {
+        // Опечатка в разделе завела бы на сайте второй такой же раздел.
+        const unknown = unknownSections(items, await this.sections());
+        if (unknown.length)
+          throw new PriceListFormatError(
+            `Нет таких разделов: ${unknown.join('; ')}. Скопируйте раздел с листа «Разделы» шаблона`,
+          );
+      }
       const source = await this.source(list.kind);
       const stored = await this.storedOffers(source.id);
       const plan = planImport(items, stored);
