@@ -1,0 +1,1401 @@
+[
+ {
+  "batch": "b001",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Цанги (35)"
+  ]
+ },
+ {
+  "batch": "b002",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Державки для наружного точения (35)"
+  ]
+ },
+ {
+  "batch": "b003",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Державки для наружного точения (35)"
+  ]
+ },
+ {
+  "batch": "b004",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Цанги (34)",
+   "Патроны цанговые MT (1)"
+  ]
+ },
+ {
+  "batch": "b005",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Токарные державки (23)",
+   "Державки для наружного точения (12)"
+  ]
+ },
+ {
+  "batch": "b006",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Токарные державки (35)"
+  ]
+ },
+ {
+  "batch": "b007",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Патроны цанговые MT (26)",
+   "Патроны цанговые SK (9)"
+  ]
+ },
+ {
+  "batch": "b008",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Токарные державки (20)",
+   "Державки для внутреннего точения (15)"
+  ]
+ },
+ {
+  "batch": "b009",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Державки для внутреннего точения (25)",
+   "Запасные части к державкам (10)"
+  ]
+ },
+ {
+  "batch": "b010",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Патроны с термозажимом (8)",
+   "Патроны цанговые BT (7)",
+   "Патроны цанговые SK (6)"
+  ]
+ },
+ {
+  "batch": "b011",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Резцы расточные (24)",
+   "Запасные части к державкам (5)",
+   "Державки отрезные и канавочные (4)"
+  ]
+ },
+ {
+  "batch": "b012",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Резцы проходные упорные (29)",
+   "Резцы расточные (6)"
+  ]
+ },
+ {
+  "batch": "b013",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Оправки для сверл, фрез Weldon (33)",
+   "Патроны резьбонарезные (2)"
+  ]
+ },
+ {
+  "batch": "b014",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Резцы проходные (26)",
+   "Резцы резьбовые (9)"
+  ]
+ },
+ {
+  "batch": "b015",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Резцы отрезные (15)",
+   "Резцы резьбовые (11)",
+   "Резцы подрезные (9)"
+  ]
+ },
+ {
+  "batch": "b016",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Оправки для сверл, фрез Weldon (35)"
+  ]
+ },
+ {
+  "batch": "b017",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины для свёрел (28)",
+   "Резцы чистовые (5)",
+   "Резцы подрезные (2)"
+  ]
+ },
+ {
+  "batch": "b018",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины для свёрел (35)"
+  ]
+ },
+ {
+  "batch": "b019",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Оправки для сверл, фрез Weldon (35)"
+  ]
+ },
+ {
+  "batch": "b020",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (18)",
+   "Пластины для свёрел (17)"
+  ]
+ },
+ {
+  "batch": "b021",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b022",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Оправки для торцевых, насадных фрез (29)",
+   "Оправки для сверл, фрез Weldon (6)"
+  ]
+ },
+ {
+  "batch": "b023",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b024",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b025",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Оправки для торцевых, насадных фрез (35)"
+  ]
+ },
+ {
+  "batch": "b026",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b027",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b028",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Оправки для торцевых, насадных фрез (19)",
+   "Оправки для расточных головок (16)"
+  ]
+ },
+ {
+  "batch": "b029",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b030",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b031",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Оправки для расточных головок (35)"
+  ]
+ },
+ {
+  "batch": "b032",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b033",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b034",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Оправки для расточных головок (20)",
+   "Оправки для сверл, фрез (15)"
+  ]
+ },
+ {
+  "batch": "b035",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b036",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b037",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Оправки для сверл, фрез (35)"
+  ]
+ },
+ {
+  "batch": "b038",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b039",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b040",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Оправки для сверлильного патрона (24)",
+   "Оправки для сверл, фрез (11)"
+  ]
+ },
+ {
+  "batch": "b041",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b042",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b043",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Кулачки к патронам токарным (20)",
+   "Патроны 3-х кулачковые (10)",
+   "Оправки для сверлильного патрона (5)"
+  ]
+ },
+ {
+  "batch": "b044",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b045",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b046",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Держатели для токарной обработки (13)",
+   "Кулачки к патронам токарным (11)",
+   "Тиски (11)"
+  ]
+ },
+ {
+  "batch": "b047",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b048",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Пластины тс. резьбовые (16)",
+   "Пластины токарные, по ISO (11)",
+   "Пластины твердосплавные (8)"
+  ]
+ },
+ {
+  "batch": "b049",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Тиски (21)",
+   "Столы поворотные (8)",
+   "Универсальные делительные головки (УДГ) (4)"
+  ]
+ },
+ {
+  "batch": "b050",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Фрезы концевые твердосплавные (18)",
+   "Пластины отрезные и канавочные (9)",
+   "Пластины для растачивания (6)"
+  ]
+ },
+ {
+  "batch": "b051",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Фрезы концевые твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b052",
+  "root_tag": "osnastka",
+  "count": 35,
+  "top_categories": [
+   "Центры станочные (21)",
+   "Втулки КМ-КМ (9)",
+   "Втулки цилиндр-цилиндр (5)"
+  ]
+ },
+ {
+  "batch": "b053",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Фрезы концевые твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b054",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Фрезы концевые твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b055",
+  "root_tag": "osnastka",
+  "count": 27,
+  "top_categories": [
+   "Станки заточные (11)",
+   "Патроны сверлильные (10)",
+   "Втулки цилиндр-цилиндр (4)"
+  ]
+ },
+ {
+  "batch": "b056",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Фрезы концевые твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b057",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Борфрезы (27)",
+   "Фрезы концевые твердосплавные (8)"
+  ]
+ },
+ {
+  "batch": "b058",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Борфрезы (35)"
+  ]
+ },
+ {
+  "batch": "b059",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Борфрезы (35)"
+  ]
+ },
+ {
+  "batch": "b060",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Борфрезы (35)"
+  ]
+ },
+ {
+  "batch": "b061",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Борфрезы (35)"
+  ]
+ },
+ {
+  "batch": "b062",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Борфрезы (19)",
+   "Сверла твердосплавные (16)"
+  ]
+ },
+ {
+  "batch": "b063",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b064",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b065",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b066",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b067",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b068",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла твердосплавные (35)"
+  ]
+ },
+ {
+  "batch": "b069",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (19)",
+   "Сверла твердосплавные (16)"
+  ]
+ },
+ {
+  "batch": "b070",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b071",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b072",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b073",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b074",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b075",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b076",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b077",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b078",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b079",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b080",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b081",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b082",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b083",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b084",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b085",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b086",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b087",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b088",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корпусные (35)"
+  ]
+ },
+ {
+  "batch": "b089",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Развертки ручные (28)",
+   "Сверла корпусные (7)"
+  ]
+ },
+ {
+  "batch": "b090",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Развертки ручные (20)",
+   "Развертки машинные (15)"
+  ]
+ },
+ {
+  "batch": "b091",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Зенковки с цилиндрическим хвостовиком (14)",
+   "Развертки машинные (11)",
+   "Развертки винтовые (10)"
+  ]
+ },
+ {
+  "batch": "b092",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Коронки ВК8 (20)",
+   "Зенковки с цилиндрическим хвостовиком (15)"
+  ]
+ },
+ {
+  "batch": "b093",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корончатые (21)",
+   "Коронки ВК8 (11)",
+   "Коронки М42 (3)"
+  ]
+ },
+ {
+  "batch": "b094",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла корончатые (35)"
+  ]
+ },
+ {
+  "batch": "b095",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические винтовые (29)",
+   "Сверла корончатые (6)"
+  ]
+ },
+ {
+  "batch": "b096",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические винтовые (35)"
+  ]
+ },
+ {
+  "batch": "b097",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические винтовые (35)"
+  ]
+ },
+ {
+  "batch": "b098",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические винтовые (35)"
+  ]
+ },
+ {
+  "batch": "b099",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические винтовые (20)",
+   "Метчики метрические прямая канавка с подточкой (15)"
+  ]
+ },
+ {
+  "batch": "b100",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические прямая канавка с подточкой (35)"
+  ]
+ },
+ {
+  "batch": "b101",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические прямая канавка с подточкой (35)"
+  ]
+ },
+ {
+  "batch": "b102",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические прямая канавка с подточкой (35)"
+  ]
+ },
+ {
+  "batch": "b103",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические комплекты (28)",
+   "Метчики метрические прямая канавка с подточкой (7)"
+  ]
+ },
+ {
+  "batch": "b104",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические комплекты (35)"
+  ]
+ },
+ {
+  "batch": "b105",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические комплекты (35)"
+  ]
+ },
+ {
+  "batch": "b106",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические комплекты (27)",
+   "Метчики метрические однопроходные (8)"
+  ]
+ },
+ {
+  "batch": "b107",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические однопроходные (35)"
+  ]
+ },
+ {
+  "batch": "b108",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические однопроходные (35)"
+  ]
+ },
+ {
+  "batch": "b109",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические однопроходные (35)"
+  ]
+ },
+ {
+  "batch": "b110",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические однопроходные (35)"
+  ]
+ },
+ {
+  "batch": "b111",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические однопроходные (35)"
+  ]
+ },
+ {
+  "batch": "b112",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические однопроходные (35)"
+  ]
+ },
+ {
+  "batch": "b113",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические однопроходные (35)"
+  ]
+ },
+ {
+  "batch": "b114",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические однопроходные (35)"
+  ]
+ },
+ {
+  "batch": "b115",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики метрические левые (Lh) (34)",
+   "Метчики метрические однопроходные (1)"
+  ]
+ },
+ {
+  "batch": "b116",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики для трапецеидальной резьбы (27)",
+   "Метчики метрические левые (Lh) (8)"
+  ]
+ },
+ {
+  "batch": "b117",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики трубные G (BSP) (24)",
+   "Метчики для трапецеидальной резьбы (9)",
+   "Метчики дюймовые UNC/UNF (2)"
+  ]
+ },
+ {
+  "batch": "b118",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики гаечные (19)",
+   "Метчики дюймовые UNC/UNF (16)"
+  ]
+ },
+ {
+  "batch": "b119",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики гаечные (35)"
+  ]
+ },
+ {
+  "batch": "b120",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики гаечные (29)",
+   "Метчики ручные (6)"
+  ]
+ },
+ {
+  "batch": "b121",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики ручные (35)"
+  ]
+ },
+ {
+  "batch": "b122",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики ручные (35)"
+  ]
+ },
+ {
+  "batch": "b123",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики ручные (20)",
+   "Плашки метрические Р6М5К5 (15)"
+  ]
+ },
+ {
+  "batch": "b124",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Плашки метрические Р6М5 (19)",
+   "Плашки метрические Р6М5К5 (16)"
+  ]
+ },
+ {
+  "batch": "b125",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Плашки метрические Р6М5 (21)",
+   "Плашки трубные G, конические K, R (14)"
+  ]
+ },
+ {
+  "batch": "b126",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Плашки дюймовые UNC/UNF (24)",
+   "Плашки трубные G, конические K, R (11)"
+  ]
+ },
+ {
+  "batch": "b127",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Плашки дюймовые UNC/UNF (32)",
+   "Плашки метрические 9ХС (3)"
+  ]
+ },
+ {
+  "batch": "b128",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Плашки метрические 9ХС (35)"
+  ]
+ },
+ {
+  "batch": "b129",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Плашки метрические 9ХС (35)"
+  ]
+ },
+ {
+  "batch": "b130",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Плашки метрические 9ХС (24)",
+   "Сверла с коническим хвостовиком (11)"
+  ]
+ },
+ {
+  "batch": "b131",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с коническим хвостовиком (35)"
+  ]
+ },
+ {
+  "batch": "b132",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с коническим хвостовиком (35)"
+  ]
+ },
+ {
+  "batch": "b133",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с коническим хвостовиком (35)"
+  ]
+ },
+ {
+  "batch": "b134",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с коническим хвостовиком (35)"
+  ]
+ },
+ {
+  "batch": "b135",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с коническим хвостовиком (35)"
+  ]
+ },
+ {
+  "batch": "b136",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с коническим хвостовиком (35)"
+  ]
+ },
+ {
+  "batch": "b137",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с коническим хвостовиком (35)"
+  ]
+ },
+ {
+  "batch": "b138",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с коническим хвостовиком (35)"
+  ]
+ },
+ {
+  "batch": "b139",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с коническим хвостовиком (20)",
+   "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ (15)"
+  ]
+ },
+ {
+  "batch": "b140",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ (35)"
+  ]
+ },
+ {
+  "batch": "b141",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ (35)"
+  ]
+ },
+ {
+  "batch": "b142",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ (35)"
+  ]
+ },
+ {
+  "batch": "b143",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ (35)"
+  ]
+ },
+ {
+  "batch": "b144",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ (35)"
+  ]
+ },
+ {
+  "batch": "b145",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ (35)"
+  ]
+ },
+ {
+  "batch": "b146",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ (35)"
+  ]
+ },
+ {
+  "batch": "b147",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 Р6М5 (32)",
+   "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ (3)"
+  ]
+ },
+ {
+  "batch": "b148",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 Р6М5 (35)"
+  ]
+ },
+ {
+  "batch": "b149",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 Р6М5 (35)"
+  ]
+ },
+ {
+  "batch": "b150",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 Р6М5 (35)"
+  ]
+ },
+ {
+  "batch": "b151",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 Р6М5 (35)"
+  ]
+ },
+ {
+  "batch": "b152",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 Р6М5 (35)"
+  ]
+ },
+ {
+  "batch": "b153",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 Р6М5 (35)"
+  ]
+ },
+ {
+  "batch": "b154",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс А1 Р6М5 (23)",
+   "Сверла с цилиндрическим хвостовиком класс В (12)"
+  ]
+ },
+ {
+  "batch": "b155",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс В (35)"
+  ]
+ },
+ {
+  "batch": "b156",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком класс В (35)"
+  ]
+ },
+ {
+  "batch": "b157",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77 (27)",
+   "Сверла с цилиндрическим хвостовиком класс В (8)"
+  ]
+ },
+ {
+  "batch": "b158",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком твердосплавные (28)",
+   "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77 (7)"
+  ]
+ },
+ {
+  "batch": "b159",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Сверла с цилиндрическим хвостовиком короткие класс А1 ГОСТ 4010-77 (23)",
+   "Сверла перовые сборные (12)"
+  ]
+ },
+ {
+  "batch": "b160",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Метчики бесстружечные (17)",
+   "Ножи для торцовых фрез (12)",
+   "Сверла перовые сборные (6)"
+  ]
+ },
+ {
+  "batch": "b161",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Фрезы отрезные (17)",
+   "Держатели пластин для расточных головок (13)",
+   "Ножи для торцовых фрез (5)"
+  ]
+ },
+ {
+  "batch": "b162",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Плашки метрические левые Lh (15)",
+   "Сверла центровочные (12)",
+   "Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные (5)"
+  ]
+ },
+ {
+  "batch": "b163",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Расточные головки чистовые (11)",
+   "Расточные головки черновые (10)",
+   "Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные (7)"
+  ]
+ },
+ {
+  "batch": "b164",
+  "root_tag": "metal",
+  "count": 35,
+  "top_categories": [
+   "Борштанги расточные (8)",
+   "Метчики конические Rc (BSPT) (7)",
+   "Метчики шахматный шаг (7)"
+  ]
+ },
+ {
+  "batch": "b165",
+  "root_tag": "metal",
+  "count": 26,
+  "top_categories": [
+   "Метчики комбинированные (5)",
+   "Сверла двухсторонние (4)",
+   "Сверла с цилиндрическим хвостовиком класс А1 левые (Lh) (4)"
+  ]
+ }
+]
