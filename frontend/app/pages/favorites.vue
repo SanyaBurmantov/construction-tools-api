@@ -105,6 +105,8 @@ useHead({
         </div>
       </li>
     </ul>
+
+    <StorefrontSendList v-if="!wishlist.isEmpty" :items="wishlist.items" />
   </div>
 </template>
 

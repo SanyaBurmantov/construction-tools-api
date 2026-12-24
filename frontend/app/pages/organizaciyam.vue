@@ -115,6 +115,7 @@ const tools = [
       </p>
       <div class="hero-actions">
         <UiButton to="/catalog" size="lg">Перейти в каталог</UiButton>
+        <UiButton to="/zayavka" variant="secondary" size="lg">Заявка списком</UiButton>
         <UiButton :href="priceListUrl()" variant="secondary" size="lg" rel="nofollow" download @click="reachGoal('price_list')">
           Скачать прайс-лист (Excel)
         </UiButton>

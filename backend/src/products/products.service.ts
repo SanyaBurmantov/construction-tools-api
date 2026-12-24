@@ -23,6 +23,7 @@ import { PrismaService } from '../prisma/prisma.service';
 import { ProductFilterDto } from './dto/product-filter-dto';
 import { SpecSelection, parseSpecFilter } from './spec-filter';
 import { searchVariants } from '../common/utils/transliterate';
+import { gostToDinTerms } from './gost-din';
 import {
   isCodeLikeTerm,
   normalizeCode,
@@ -1249,6 +1250,11 @@ export class ProductService {
     const codeLike = isCodeLikeTerm(term);
     const synonyms = await this.extraSynonyms();
     const barcode = barcodeTerm(term);
+    // «шайба ГОСТ 11371-78» is «DIN 125» in the catalogue. The standard is an
+    // exact demand, so the typo-tolerant match (other standards' numbers look
+    // alike) is off for such a term.
+    const dinTerms = gostToDinTerms(term);
+    const fuzzyAllowed = !codeLike && !dinTerms.length;
 
     const branches: Prisma.Sql[] = [];
     // Russian full text (search-fts.ts): every word in some form, any order.
@@ -1256,7 +1262,7 @@ export class ProductService {
     // unqualified FTS_DOCUMENT_SQL; ranking reads the same document off `p`.
     const ftsQueries = [
       ...new Set(
-        variants
+        [...variants, ...dinTerms]
           .map((variant) => buildFtsQuery(variant, synonyms))
           .filter((q): q is string => q !== null),
       ),
@@ -1274,7 +1280,7 @@ export class ProductService {
         Prisma.sql`SELECT "id" FROM "Product" WHERE "model" ILIKE ${like}`,
         Prisma.sql`SELECT "id" FROM "Product" WHERE "brandId" IN (SELECT "id" FROM "Brand" WHERE "name" ILIKE ${like})`,
       );
-      if (!codeLike && variant.length >= MIN_FUZZY_LENGTH) {
+      if (fuzzyAllowed && variant.length >= MIN_FUZZY_LENGTH) {
         branches.push(
           Prisma.sql`SELECT "id" FROM "Product" WHERE ${variant} <% "name"`,
         );
@@ -1310,7 +1316,7 @@ export class ProductService {
       const like = `%${escapeLike(variant)}%`;
       const prefix = `${escapeLike(variant)}%`;
       const fuzzy =
-        !codeLike && variant.length >= MIN_FUZZY_LENGTH
+        fuzzyAllowed && variant.length >= MIN_FUZZY_LENGTH
           ? Prisma.sql`(word_similarity(${variant}, p."name") * 50)::int`
           : Prisma.sql`0`;
       return Prisma.sql`GREATEST(

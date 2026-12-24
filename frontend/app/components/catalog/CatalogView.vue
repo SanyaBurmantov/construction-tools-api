@@ -1043,6 +1043,8 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
           :href-for="crawlablePages ? pageHref : undefined"
           @change="setPage"
         />
+
+        <StorefrontNotFoundHelp v-if="!pending" :term="search" />
       </div>
     </div>
 

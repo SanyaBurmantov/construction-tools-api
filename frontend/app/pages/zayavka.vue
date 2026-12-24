@@ -1,0 +1,433 @@
+<script setup lang="ts">
+import { useCartStore } from '~/stores/cart'
+import { parsePurchaseRows, parsePurchaseText, type RequestLine } from '~/utils/purchase-list'
+import { readXlsxRows } from '~/utils/xlsx-rows'
+
+/**
+ * «Заявка списком»: снабженец вставляет артикулы или прикладывает Excel, сайт
+ * находит товары — дальше корзина, КП или сообщение менеджеру. Файл читается
+ * в браузере, на сервер уходят только строки.
+ */
+usePageSeo({
+  title: 'Заявка списком — подбор инструмента по артикулам и Excel',
+  description: 'Вставьте список артикулов или загрузите Excel: сайт найдёт товары, покажет цены и наличие, соберёт корзину и коммерческое предложение.',
+  path: '/zayavka',
+})
+
+type MatchedProduct = {
+  id: string
+  slug: string
+  name: string
+  sku: string | null
+  price: number | null
+  currency: string
+  inStock: boolean
+  image: string | null
+  /** «(5 шт в зип-локе)», «(20 кг)»: цена и количество — за упаковку. */
+  pack: { quantity: number, unit: 'шт' | 'кг' } | null
+}
+type MatchedLine = { status: 'exact' | 'choose' | 'none', products: MatchedProduct[] }
+/** `inPacks` — товар, для которого количество уже пересчитано в упаковки. */
+type ResultRow = RequestLine & MatchedLine & { selected: string | null, inPacks?: string | null }
+
+/** Как `MATCH_LIST_MAX_LINES` на бэкенде. */
+const CHUNK = 10
+const MAX_FILE_BYTES = 5 * 1024 * 1024
+/** Значение списка выбора «ни один не подходит». */
+const NOTHING = ''
+
+const { apiBase } = useSite()
+const cart = useCartStore()
+const toast = useAppToast()
+const { errorMessage } = useAuth()
+const { downloadQuote } = useB2b()
+const { formatPrice } = useFormatPrice()
+
+const text = ref('')
+const rows = ref<ResultRow[]>([])
+const busy = ref(false)
+const progress = ref('')
+const error = ref('')
+
+/** Русский Excel сохраняет .csv в windows-1251. */
+async function readTextFile(file: File): Promise<string> {
+  const bytes = await file.arrayBuffer()
+  try {
+    return new TextDecoder('utf-8', { fatal: true }).decode(bytes)
+  } catch {
+    return new TextDecoder('windows-1251').decode(bytes)
+  }
+}
+
+async function onFile(event: Event) {
+  const input = event.target as HTMLInputElement
+  const file = input.files?.[0]
+  input.value = ''
+  if (!file) return
+  error.value = ''
+  if (file.size > MAX_FILE_BYTES) {
+    error.value = 'Файл больше 5 МБ — оставьте в нём только список или вставьте строки в поле.'
+    return
+  }
+  try {
+    const lines = /\.xlsx$/i.test(file.name)
+      ? parsePurchaseRows(await readXlsxRows(await file.arrayBuffer()))
+      : /\.(?:csv|txt)$/i.test(file.name)
+        ? parsePurchaseText((await readTextFile(file)).replaceAll(';', '\t'))
+        : null
+    if (!lines) {
+      error.value = 'Подходят файлы .xlsx, .csv и .txt. Старый .xls сохраните как .xlsx или скопируйте строки в поле.'
+    } else if (!lines.length) {
+      error.value = 'В файле не нашлось строк со списком. Проверьте, что он на первом листе.'
+    } else {
+      // Список виден и правится в поле до поиска.
+      text.value = lines.map(line => [line.code ?? '', line.name, line.quantity].join('\t')).join('\n')
+      if (lines.some(line => line.code)) text.value = `Артикул\tНаименование\tКол-во\n${text.value}`
+      else text.value = lines.map(line => `${line.name} — ${line.quantity} шт`).join('\n')
+      await search()
+    }
+  } catch {
+    error.value = 'Не удалось прочитать файл. Скопируйте строки из Excel и вставьте в поле.'
+  }
+}
+
+async function search() {
+  const lines = parsePurchaseText(text.value)
+  error.value = lines.length ? '' : 'Вставьте список: по одному товару в строке.'
+  if (error.value || busy.value) return
+  busy.value = true
+  rows.value = []
+  try {
+    for (let at = 0; at < lines.length; at += CHUNK) {
+      progress.value = `Ищем: ${at} из ${lines.length}`
+      const part = lines.slice(at, at + CHUNK)
+      const matched = await $fetch<MatchedLine[]>(`${apiBase}/cart/match-list`, {
+        method: 'POST',
+        body: { lines: part.map(({ code, name }) => ({ code, name })) },
+      })
+      rows.value.push(...part.map((line, i) => {
+        const match = matched[i]!
+        // Сам выбирается только товар с тем же артикулом: похожее решает человек.
+        return { ...line, ...match, selected: match.status === 'exact' ? match.products[0]!.id : null }
+      }))
+    }
+  } catch (err) {
+    error.value = errorMessage(err, 'Не удалось проверить список до конца. Попробуйте ещё раз или отправьте его менеджеру.')
+    // Непроверенный хвост не теряется: он уйдёт менеджеру вместе с остальным.
+    rows.value.push(...lines.slice(rows.value.length).map(line => ({
+      ...line, status: 'none' as const, products: [], selected: null,
+    })))
+  } finally {
+    busy.value = false
+    progress.value = ''
+  }
+}
+
+const selectedProduct = (row: ResultRow) => row.products.find(product => product.id === row.selected)
+
+/** «200 шт» в заявке — штуки, а продаётся упаковка: решает покупатель, кнопкой. */
+function packsNeeded(row: ResultRow): number | null {
+  const pack = selectedProduct(row)?.pack
+  return pack?.unit === 'шт' && pack.quantity > 1 ? Math.ceil(row.quantity / pack.quantity) : null
+}
+
+function toPacks(row: ResultRow) {
+  row.quantity = packsNeeded(row) ?? row.quantity
+  row.inPacks = row.selected
+}
+
+const chosen = computed(() =>
+  rows.value.flatMap((row) => {
+    const product = selectedProduct(row)
+    return product ? [{ ...product, quantity: row.quantity }] : []
+  })
+)
+const missing = computed(() =>
+  rows.value
+    .filter(row => !selectedProduct(row))
+    .map(row => `${[row.code, row.name].filter(Boolean).join(' ')} — ${row.quantity} шт.`)
+)
+const buyable = computed(() => chosen.value.filter(item => item.price != null && item.price > 0))
+const total = computed(() => buyable.value.reduce((sum, item) => sum + item.price! * item.quantity, 0))
+
+const options = (row: ResultRow) => [
+  ...row.products.map(product => ({
+    value: product.id,
+    label: `${product.name}${product.sku ? ` · ${product.sku}` : ''}${product.price ? ` · ${formatPrice(product.price, product.currency)}` : ''}`,
+  })),
+  { value: NOTHING, label: 'Ничего не подходит — спросить менеджера' },
+]
+
+async function toCart() {
+  for (const { id, slug, name, sku, image, price, currency, quantity } of buyable.value) {
+    cart.add({ productId: id, slug, name, sku, image, price: price!, currency }, quantity)
+  }
+  await navigateTo('/cart')
+}
+
+const quoteLoading = ref(false)
+async function quote() {
+  quoteLoading.value = true
+  try {
+    await downloadQuote(buyable.value.map(item => ({ productId: item.id, quantity: item.quantity })))
+    toast.success('Коммерческое предложение скачано')
+  } catch (err) {
+    toast.error(errorMessage(err, 'Не удалось сформировать предложение'))
+  } finally {
+    quoteLoading.value = false
+  }
+}
+</script>
+
+<template>
+  <div class="request-page">
+    <UiBreadcrumbs :items="[{ label: 'Главная', to: '/' }, { label: 'Заявка списком' }]" />
+
+    <header class="head">
+      <h1>Заявка списком</h1>
+      <p>
+        Вставьте артикулы или названия, скопируйте ячейки из Excel или загрузите файл. Найдём товары,
+        покажем цены, соберём корзину и КП. Чего нет на сайте — подберёт менеджер.
+      </p>
+    </header>
+
+    <form class="card" novalidate @submit.prevent="search">
+      <UiField label="Список" hint="Один товар в строке, количество — в конце. Крепёж можно по ГОСТ или DIN." for="request-text">
+        <UiTextarea
+          id="request-text"
+          v-model="text"
+          :rows="8"
+          placeholder="571207 — 10 шт&#10;Шайба М12 ГОСТ 11371-78 — 200 шт&#10;Круг отрезной 125х1,0 — 50 шт"
+        />
+      </UiField>
+      <UiAlert v-if="error" tone="danger">{{ error }}</UiAlert>
+      <div class="form-actions">
+        <UiButton type="submit" size="lg" :loading="busy">Найти товары</UiButton>
+        <label class="file">
+          <UiIcon name="upload" :size="18" />
+          Загрузить Excel
+          <input type="file" accept=".xlsx,.csv,.txt" :disabled="busy" @change="onFile">
+        </label>
+        <span v-if="progress" class="progress" aria-live="polite">{{ progress }}</span>
+      </div>
+    </form>
+
+    <template v-if="rows.length">
+      <section class="card">
+        <h2>Найдено {{ chosen.length }} из {{ rows.length }}</h2>
+        <p v-if="rows.some(row => row.status === 'choose' && row.selected === null)" class="hint">
+          Где артикул не совпал точно, выберите подходящий товар из списка.
+        </p>
+        <ul class="rows">
+          <li v-for="(row, index) in rows" :key="index" :class="{ 'is-missing': !selectedProduct(row) }">
+            <div class="asked">
+              <span>{{ [row.code, row.name].filter(Boolean).join(' · ') }}</span>
+              <button type="button" aria-label="Убрать строку" @click="rows.splice(index, 1)">
+                <UiIcon name="trash" :size="16" />
+              </button>
+            </div>
+            <div class="answer">
+              <NuxtLink v-if="row.status === 'exact'" :to="`/product/${row.products[0]!.slug}`" target="_blank" class="product">
+                {{ row.products[0]!.name }}
+              </NuxtLink>
+              <UiSelect
+                v-else-if="row.products.length"
+                v-model="row.selected"
+                size="sm"
+                :options="options(row)"
+                placeholder="Выберите товар"
+                :aria-label="`Товар для строки «${row.name}»`"
+              />
+              <span v-else class="none">На сайте нет — уйдёт менеджеру на подбор</span>
+              <UiQuantity v-model="row.quantity" size="sm" />
+              <strong v-if="selectedProduct(row)" class="sum">
+                {{ selectedProduct(row)!.price
+                  ? formatPrice(selectedProduct(row)!.price! * row.quantity, selectedProduct(row)!.currency)
+                  : 'цена по запросу' }}
+              </strong>
+              <span v-else class="sum">—</span>
+            </div>
+            <p v-if="selectedProduct(row)?.pack" class="pack">
+              Продаётся упаковкой по {{ selectedProduct(row)!.pack!.quantity }} {{ selectedProduct(row)!.pack!.unit }}, количество — в упаковках.
+              <button v-if="packsNeeded(row) && row.inPacks !== row.selected" type="button" @click="toPacks(row)">
+                Нужно {{ row.quantity }} шт — поставить {{ packsNeeded(row) }} уп.
+              </button>
+            </p>
+          </li>
+        </ul>
+        <div v-if="buyable.length" class="result-actions">
+          <strong>Итого: {{ formatPrice(total, 'BYN') }}</strong>
+          <UiButton @click="toCart">Добавить в корзину</UiButton>
+          <UiButton variant="secondary" :loading="quoteLoading" @click="quote">Скачать КП (PDF)</UiButton>
+        </div>
+      </section>
+
+      <StorefrontSendList :items="chosen" :missing="missing" />
+    </template>
+  </div>
+</template>
+
+<style scoped>
+.request-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.head p,
+.hint {
+  max-width: 760px;
+  margin: var(--space-2) 0 0;
+  color: var(--text-muted);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-5);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--surface-card);
+  gap: var(--space-4);
+}
+
+.card h2 {
+  margin: 0;
+  font-size: var(--text-lg);
+}
+
+.form-actions,
+.result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.file {
+  position: relative;
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  padding: 0 var(--space-5);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  color: var(--text-strong);
+  cursor: pointer;
+  font-weight: 600;
+  gap: var(--space-2);
+}
+
+.file:hover {
+  background: var(--surface-hover);
+}
+
+.file:focus-within {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* Не display: none — иначе до поля не дойти с клавиатуры. */
+.file input {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  inset: 0;
+  opacity: 0;
+}
+
+.progress {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.rows li {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--border-subtle);
+  gap: var(--space-2);
+}
+
+.asked {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  gap: var(--space-3);
+  overflow-wrap: anywhere;
+}
+
+.asked button {
+  flex-shrink: 0;
+  padding: var(--space-1);
+  color: var(--text-subtle);
+}
+
+.asked button:hover {
+  color: var(--danger);
+}
+
+.answer {
+  display: grid;
+  align-items: center;
+  gap: var(--space-3);
+  grid-template-columns: minmax(0, 1fr) auto 130px;
+}
+
+.product {
+  color: var(--text-strong);
+  font-weight: 600;
+}
+
+.product:hover {
+  color: var(--text-link);
+}
+
+.pack {
+  margin: 0;
+  color: var(--warning);
+  font-size: var(--text-sm);
+}
+
+.pack button {
+  color: var(--text-link);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.none {
+  color: var(--text-muted);
+}
+
+.sum {
+  text-align: right;
+}
+
+.result-actions strong {
+  margin-right: auto;
+}
+
+@media (max-width: 640px) {
+  .answer {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .answer > :first-child {
+    grid-column: 1 / -1;
+  }
+
+  .result-actions strong {
+    width: 100%;
+  }
+}
+</style>

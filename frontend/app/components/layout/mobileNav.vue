@@ -41,16 +41,15 @@ const items = computed(() => [
     active: route.path === '/cart',
     count: cart.count,
   },
-  {
-    // Always /account, never a session-dependent target: the session is
-    // client-side, so branching here would differ between the server render
-    // and hydration. /account sends a guest to the login screen itself.
-    to: '/account',
-    label: 'Кабинет',
-    icon: 'user' as const,
-    active: route.path === '/account',
-  },
 ])
+
+/**
+ * The fifth place is «Связаться», not the account: buyers call and write
+ * rather than register (owner, 2026-12-24). The account is in the burger menu.
+ */
+const { siteUrl } = useSite()
+const contact = useContactSheet()
+const contactText = () => `Здравствуйте! Пишу с сайта: ${siteUrl}${route.path}`
 </script>
 
 <template>
@@ -69,6 +68,10 @@ const items = computed(() => [
       </span>
       <span class="label">{{ item.label }}</span>
     </NuxtLink>
+    <button type="button" class="item" @click="contact.show(contactText())">
+      <span class="icon-wrap"><UiIcon name="phone" :size="22" :stroke-width="1.7" /></span>
+      <span class="label">Связаться</span>
+    </button>
   </nav>
 </template>
 

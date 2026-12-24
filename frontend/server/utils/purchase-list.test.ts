@@ -1,0 +1,54 @@
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { MAX_REQUEST_LINES, parsePurchaseRows, parsePurchaseText } from '../../app/utils/purchase-list.ts'
+
+const one = (text: string) => {
+  const [line] = parsePurchaseText(text)
+  return [line?.name, line?.quantity]
+}
+
+test('количество в конце строки', () => {
+  assert.deepEqual(one('Бита Ombra 571207 — 10 шт.'), ['Бита Ombra 571207', 10])
+  assert.deepEqual(one('Круг отрезной 125 мм 50шт'), ['Круг отрезной 125 мм', 50])
+  assert.deepEqual(one('Перчатки х/б, 20 пар'), ['Перчатки х/б', 20])
+  assert.deepEqual(one('571207 - 4'), ['571207', 4])
+  assert.deepEqual(one('571207 4'), ['571207', 4])
+  assert.deepEqual(one('HR2470; 2'), ['HR2470', 2])
+})
+
+test('размер — не количество', () => {
+  assert.deepEqual(one('Болт М12х60'), ['Болт М12х60', 1])
+  assert.deepEqual(one('Сверло к/х 28'), ['Сверло к/х 28', 1])
+  assert.deepEqual(one('Шайба С.12.38.М3 ГОСТ 11371-78'), ['Шайба С.12.38.М3 ГОСТ 11371-78', 1])
+  assert.deepEqual(one('SMZ1-44217-10'), ['SMZ1-44217-10', 1])
+})
+
+test('нумерация убирается, повторы складываются', () => {
+  assert.deepEqual(
+    parsePurchaseText('1. Шайба М12 - 5 шт\n2) Гайка М12 - 3 шт\n\n3. шайба М12 - 2 шт').map(l => [l.name, l.quantity]),
+    [['Шайба М12', 7], ['Гайка М12', 3]],
+  )
+})
+
+test('ячейки из Excel с заголовком', () => {
+  assert.deepEqual(parsePurchaseText('№\tАртикул\tНаименование\tЕд.\tКол-во\n1\t571207\tБита H7\tшт\t10\nИтого\t\t\t\t10'), [
+    { code: '571207', name: 'Бита H7', quantity: 10 },
+  ])
+})
+
+test('таблица без заголовка: номер строки и цена не становятся количеством', () => {
+  assert.deepEqual(parsePurchaseRows([['1', 'Резец проходной Т15К6', '25'], ['2', 'HR-2470', 'Перфоратор Makita', '2', '350,50']]), [
+    { code: undefined, name: 'Резец проходной Т15К6', quantity: 25 },
+    { code: 'HR-2470', name: 'Перфоратор Makita', quantity: 2 },
+  ])
+})
+
+test('шапка письма над таблицей пропускается', () => {
+  const rows = [['Заявка на инструмент'], [], ['Наименование', 'Количество'], ['Диск 125', '3 шт']]
+  assert.deepEqual(parsePurchaseRows(rows), [{ code: undefined, name: 'Диск 125', quantity: 3 }])
+})
+
+test('не больше лимита строк', () => {
+  const text = Array.from({ length: 400 }, (_, i) => `товар-${i}`).join('\n')
+  assert.equal(parsePurchaseText(text).length, MAX_REQUEST_LINES)
+})

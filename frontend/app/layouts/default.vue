@@ -10,6 +10,7 @@
     <LayoutCompareBar />
     <LayoutMobileNav />
     <LayoutFooter />
+    <LayoutContactSheet />
     <LayoutCookieConsent />
     <UiToaster />
   </div>

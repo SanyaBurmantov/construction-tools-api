@@ -1,0 +1,125 @@
+import { Injectable } from '@nestjs/common';
+import { Prisma } from '@prisma/client';
+import { PrismaService } from '../prisma/prisma.service';
+import { ProductService } from '../products/products.service';
+import { type Pack, parsePack } from '../products/relations/packs';
+import { withoutPlaceholderImages } from '../common/utils/product-images';
+import { mapWithConcurrency } from '../common/utils/run-with-concurrency';
+import type { MatchListDto } from './dto/match-list.dto';
+import { listCodes } from './list-codes';
+
+/** Сколько вариантов показать, когда артикул не дал один товар. */
+const CANDIDATES = 5;
+
+export type MatchedProduct = {
+  id: string;
+  slug: string;
+  name: string;
+  sku: string | null;
+  price: number | null;
+  currency: string;
+  inStock: boolean;
+  image: string | null;
+  /** Цена и количество — за упаковку, а в заявке обычно штуки. */
+  pack: Pick<Pack, 'quantity' | 'unit'> | null;
+};
+
+export type MatchedLine = {
+  /** exact — нашёлся ровно один товар с этим артикулом; choose — выбирает человек. */
+  status: 'exact' | 'choose' | 'none';
+  products: MatchedProduct[];
+};
+
+function packOf(name: string): MatchedProduct['pack'] {
+  const pack = parsePack(name);
+  if (!pack || (pack.unit === 'шт' && pack.quantity <= 1)) return null;
+  return { quantity: pack.quantity, unit: pack.unit };
+}
+
+/** «Заявка списком»: строки снабженца → товары каталога. Ничего не пишет. */
+@Injectable()
+export class ListMatchService {
+  constructor(
+    private prisma: PrismaService,
+    private products: ProductService,
+  ) {}
+
+  async match(dto: MatchListDto): Promise<MatchedLine[]> {
+    const lines = dto.lines.map((line) => ({
+      term: (line.name.trim() || line.code?.trim() || '').slice(0, 200),
+      codes: listCodes(line.code, line.name),
+    }));
+    const byCode = await this.idsByCode(lines.flatMap((line) => line.codes));
+
+    // Поиск по каталогу — самый дорогой запрос сайта: не больше двух разом.
+    const found = await mapWithConcurrency(lines, 2, async (line) => {
+      const ids = [
+        ...new Set(line.codes.flatMap((code) => byCode.get(code) ?? [])),
+      ];
+      if (ids.length) return { ids, exact: ids.length === 1 };
+      if (line.term.length < 2) return { ids: [], exact: false };
+      const ranked = await this.products.rankedMatchIds(line.term);
+      return { ids: (ranked ?? []).slice(0, CANDIDATES), exact: false };
+    });
+
+    const cards = await this.cards(found.flatMap((line) => line.ids));
+    return found.map(({ ids, exact }) => {
+      const products = ids
+        .map((id) => cards.get(id))
+        .filter((card): card is MatchedProduct => Boolean(card))
+        .slice(0, CANDIDATES);
+      if (!products.length) return { status: 'none', products };
+      return { status: exact ? 'exact' : 'choose', products };
+    });
+  }
+
+  /** Выражение совпадает с индексом Product_sku_normalized_idx (search.md). */
+  private async idsByCode(codes: string[]): Promise<Map<string, string[]>> {
+    const unique = [...new Set(codes.filter(Boolean))];
+    const byCode = new Map<string, string[]>();
+    if (!unique.length) return byCode;
+    const rows = await this.prisma.$queryRaw<{ id: string; code: string }[]>`
+      SELECT "id", regexp_replace(lower("sku"), '[-[:space:]/.]', '', 'g') AS code
+      FROM "Product"
+      WHERE regexp_replace(lower("sku"), '[-[:space:]/.]', '', 'g') IN (${Prisma.join(unique)})
+        AND "status" = 'PUBLISHED'
+      ORDER BY "listingRank" DESC
+    `;
+    for (const { id, code } of rows) {
+      byCode.set(code, [...(byCode.get(code) ?? []), id]);
+    }
+    return byCode;
+  }
+
+  private async cards(ids: string[]): Promise<Map<string, MatchedProduct>> {
+    const rows = await this.prisma.product.findMany({
+      where: { id: { in: [...new Set(ids)] }, status: 'PUBLISHED' },
+      select: {
+        id: true,
+        slug: true,
+        name: true,
+        sku: true,
+        priceValue: true,
+        priceCurrency: true,
+        stockStatus: true,
+        images: { orderBy: { order: 'asc' }, select: { url: true } },
+      },
+    });
+    return new Map(
+      rows.map((row) => [
+        row.id,
+        {
+          id: row.id,
+          slug: row.slug,
+          name: row.name,
+          sku: row.sku,
+          price: row.priceValue,
+          currency: row.priceCurrency ?? 'BYN',
+          inStock: row.stockStatus === 'in_stock',
+          image: withoutPlaceholderImages(row.images)[0]?.url ?? null,
+          pack: packOf(row.name),
+        },
+      ]),
+    );
+  }
+}

@@ -1518,8 +1518,8 @@ onBeforeUnmount(() => {
   }
 }
 
-/* The bottom navigation carries «Кабинет» on these widths; without the
-   duplicate the actions fit beside the logo instead of taking a row. */
+/* On these widths the account is in the burger menu: without it here the
+   actions fit beside the logo instead of taking a row. */
 @media (max-width: 860px) {
   .is-account-action {
     display: none;

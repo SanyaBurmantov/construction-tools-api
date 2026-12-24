@@ -9,10 +9,13 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
+import { Throttle } from '@nestjs/throttler';
 import { CartService } from './cart.service';
+import { ListMatchService } from './list-match.service';
 import { ServerCartService } from './server-cart.service';
 import { ValidateCartDto } from './dto/validate-cart.dto';
 import { CartItemsDto } from './dto/server-cart.dto';
+import { MatchListDto } from './dto/match-list.dto';
 import { AuthGuard } from '../auth/auth.guard';
 import { CurrentUser } from '../auth/current-user.decorator';
 import type { AuthenticatedUser } from '../auth/auth.service';
@@ -23,6 +26,7 @@ export class CartController {
   constructor(
     private service: CartService,
     private serverCart: ServerCartService,
+    private listMatch: ListMatchService,
   ) {}
 
   /**
@@ -34,6 +38,17 @@ export class CartController {
   @HttpCode(200)
   validate(@Body() dto: ValidateCartDto) {
     return this.service.validate(dto);
+  }
+
+  /**
+   * «Заявка списком»: a purchaser's lines → catalogue products. Read-only and
+   * public like `validate`. A 300-line list is 30 requests of 10 lines.
+   */
+  @Throttle({ default: { limit: 60, ttl: 10 * 60 * 1000 } })
+  @Post('match-list')
+  @HttpCode(200)
+  matchList(@Body() dto: MatchListDto) {
+    return this.listMatch.match(dto);
   }
 
   /* ---- The signed-in account's stored cart ----------------------------- */

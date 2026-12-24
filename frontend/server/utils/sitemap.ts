@@ -60,7 +60,7 @@ const ARTICLE_PREFIX: Record<string, string> = { REFERENCE: '/spravochnik', GUID
  */
 const BRAND_MIN_PRODUCTS = 10
 
-const STATIC_PATHS = ['/', '/catalog', '/sales', '/brand', '/delivery', '/organizaciyam', '/contacts', '/about', '/garantiya', '/usloviya', '/privacy']
+const STATIC_PATHS = ['/', '/catalog', '/sales', '/brand', '/delivery', '/organizaciyam', '/zayavka', '/contacts', '/about', '/garantiya', '/usloviya', '/privacy']
 
 export type SitemapSnapshot = {
   /**
