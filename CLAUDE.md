@@ -51,6 +51,7 @@ file** — also when you got there by search rather than by opening a file.
 | Migrations (expand → contract), backups, restore drills, DB role | `database.md` |
 | Accounts, session cookie, CSRF, TOTP, SEO role, `AdminGuard`, what is public | `auth.md` |
 | Parsers: queue, reliability, runtime settings, bans and the proxy, each supplier, text cleanup | `parsing.md` |
+| Excel price lists uploaded in the admin: tools («цена по запросу», no brand shown) and cutters (+30 %) | `price-list.md` |
 | Product / category identity, supplier offers, merges and splits | `catalog-identity.md` |
 | Category tree, facets, curated blocks, home page, default order, SEO bits | `catalog-storefront.md` |
 | Search (Russian FTS, synonyms, search journal) | `search.md` |

@@ -189,6 +189,7 @@ const LIST_SELECT = {
   priceCurrency: true,
   stockStatus: true,
   stockQuantity: true,
+  orderNote: true,
   ratingAvg: true,
   ratingCount: true,
   brand: { select: { id: true, name: true, slug: true } },
@@ -257,6 +258,7 @@ export const PUBLIC_PRODUCT_FIELDS = [
   'oldPrice',
   'stockStatus',
   'stockQuantity',
+  'orderNote',
   'status',
   'descriptionShort',
   'descriptionFull',
@@ -843,6 +845,10 @@ export class ProductService {
       const and: Prisma.ProductWhereInput[] = [];
       if (searchWhere) and.push(searchWhere);
       if (nonCore?.length) and.push({ categoryId: { notIn: nonCore } });
+      // Only cards with a real photo (`listingRank`: photo 2 + text 1): 6 600
+      // bare cards of the Excel price lists arrive in one go and would be the
+      // whole «Новинки» row.
+      if (filter.core) and.push({ listingRank: { gte: 2 } });
       if (filter.inStock) where.stockStatus = 'in_stock';
       // A product counts as discounted only when oldPrice really exceeds the
       // current price — parsers sometimes leave a stale oldPrice behind.

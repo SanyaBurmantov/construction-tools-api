@@ -11,7 +11,10 @@ import {
   PUBLISHED,
 } from './product-gaps';
 import { normalizeName } from '../common/utils/normalize-name';
-import { FALLBACK_CATEGORY_SLUG } from '../common/constants/catalog';
+import {
+  FALLBACK_CATEGORY_SLUG,
+  UPLOADED_SOURCE_CODES,
+} from '../common/constants/catalog';
 
 const SAMPLE_LIMIT = 20;
 /** Whole gap lists for an agent that fills them (ids and names only). */
@@ -63,11 +66,20 @@ export class DataQualityService {
     const published = { status: 'PUBLISHED' as const };
 
     const sample = { select: { id: true, name: true, slug: true } };
-    const noPrice = {
+    // «Цена по запросу» and no brand are how the uploaded price lists are sold.
+    const parsed = {
       ...published,
+      NOT: {
+        sourceProducts: {
+          some: { source: { code: { in: UPLOADED_SOURCE_CODES } } },
+        },
+      },
+    };
+    const noPrice = {
+      ...parsed,
       OR: [{ priceValue: null }, { priceValue: { lte: 0 } }],
     };
-    const noBrand = { ...published, brandId: null };
+    const noBrand = { ...parsed, brandId: null };
     // "Published products with no images / no specifications / no recent
     // supplier sync" are asked as SQL anti-joins — see ./product-gaps for why
     // Prisma's `{ none: {} }` cannot be used here.

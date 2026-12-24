@@ -535,8 +535,10 @@ useHead(() => {
             <p class="availability" :class="{ 'is-in-stock': inStock }">
               <span class="dot" aria-hidden="true" />
               {{ availabilityLabel }}
-              <span v-if="priceCheckedLabel" class="price-checked">· цена обновлена {{ priceCheckedLabel }}</span>
+              <span v-if="priceCheckedLabel" class="price-checked">· {{ canBuy ? 'цена обновлена' : 'остаток на' }} {{ priceCheckedLabel }}</span>
             </p>
+
+            <p v-if="product.orderNote" class="order-note">{{ product.orderNote }}</p>
 
             <ProductVariants v-if="recommendations?.variants?.length" :variants="recommendations.variants" />
 
@@ -548,6 +550,9 @@ useHead(() => {
                 {{ inCart ? 'Добавить ещё' : 'В корзину' }}
               </UiButton>
             </div>
+            <UiAlert v-else-if="inStock">
+              Напишите или позвоните — назовём цену и договоримся о доставке.
+            </UiAlert>
             <UiAlert v-else tone="warning">
               Цена уточняется — свяжитесь с нами, чтобы оформить заказ.
             </UiAlert>
@@ -556,6 +561,7 @@ useHead(() => {
               <p>Написать менеджеру — название и артикул уже в сообщении</p>
               <StorefrontWriteManager :text="managerText" />
             </div>
+            <ProductCutterAdvice v-if="product.orderNote" :product="product" />
             <StorefrontRetailNote v-if="canBuy" />
 
             <ProductBundle v-if="canBuy && recommendations" :product="product" :recommendations="recommendations" />
@@ -597,7 +603,8 @@ useHead(() => {
             <dl class="terms">
               <div>
                 <dt>Доставка</dt>
-                <dd>
+                <dd v-if="!canBuy || product.orderNote">обсуждается индивидуально</dd>
+                <dd v-else>
                   курьер {{ formatPrice(courierCost, 'BYN') }} ·
                   почта {{ formatPrice(postCost, 'BYN') }} ·
                   самовывоз бесплатно · организациям бесплатно от
@@ -691,6 +698,12 @@ useHead(() => {
 </template>
 
 <style scoped>
+.order-note {
+  margin: 0;
+  color: var(--text-strong);
+  font-weight: 600;
+}
+
 .product-page {
   display: flex;
   flex-direction: column;

@@ -102,6 +102,7 @@ useHead({
                 <NuxtLink :to="`/product/${item.slug}`" class="item-name">{{ item.name }}</NuxtLink>
                 <span v-if="item.sku" class="item-sku">Арт. {{ item.sku }}</span>
                 <span class="item-unit">{{ formatPrice(item.price, item.currency) }} / шт.</span>
+                <span v-if="item.note" class="item-unit">{{ item.note }}</span>
               </div>
 
               <UiQuantity

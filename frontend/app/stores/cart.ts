@@ -9,6 +9,8 @@ export interface CartItem {
   sku?: string | null
   image: string | null
   price: number
+  /** Условие, при котором цена действует (`orderNote` товара). */
+  note?: string | null
   currency: string
   quantity: number
   /**
@@ -67,6 +69,7 @@ export const useCartStore = defineStore('cart', {
       if (existing) {
         existing.quantity = Math.min(existing.quantity + quantity, MAX_QTY)
         existing.upsellSource ??= item.upsellSource
+        existing.note = item.note
       } else {
         this.items.push({ ...item, quantity: Math.min(quantity, MAX_QTY) })
       }

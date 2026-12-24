@@ -1,3 +1,4 @@
+import { UPLOADED_SOURCE_CODES } from '../common/constants/catalog';
 import { Prisma } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 
@@ -44,9 +45,14 @@ export const fromSource = (sourceId: string) => Prisma.sql`EXISTS (
   WHERE sp."productId" = p."id" AND sp."sourceId" = ${sourceId}
 )`;
 
-/** Has supplier links, but none of them synced since `cutoff`. */
+/**
+ * Has supplier links, but none of them synced since `cutoff`. The Excel price
+ * lists are refreshed by hand every two weeks and remind about themselves.
+ */
 export const staleOffers = (cutoff: Date) => Prisma.sql`EXISTS (
-  SELECT 1 FROM "SourceProduct" sp WHERE sp."productId" = p."id"
+  SELECT 1 FROM "SourceProduct" sp
+  JOIN "Source" s ON s."id" = sp."sourceId"
+  WHERE sp."productId" = p."id" AND s."code" NOT IN (${Prisma.join(UPLOADED_SOURCE_CODES)})
 ) AND NOT EXISTS (
   SELECT 1 FROM "SourceProduct" sp
   WHERE sp."productId" = p."id" AND sp."lastSync" >= ${cutoff}

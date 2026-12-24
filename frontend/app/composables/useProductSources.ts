@@ -7,6 +7,8 @@ export type ProductSource = {
   currency: string | null
   stock: boolean
   lastSync: string
+  /** Цены из прайса Excel: на сайте «по запросу», менеджеру нужны. */
+  priceList?: { name: string, dealerPrice: number | null, retailPrice: number | null }
 }
 
 /** A supplier and every page of theirs that feeds this product. */

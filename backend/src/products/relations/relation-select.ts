@@ -23,6 +23,7 @@ export const RECOMMENDATION_CARD_SELECT = {
   priceCurrency: true,
   stockStatus: true,
   stockQuantity: true,
+  orderNote: true,
   ratingAvg: true,
   ratingCount: true,
   brand: { select: { id: true, name: true, slug: true } },

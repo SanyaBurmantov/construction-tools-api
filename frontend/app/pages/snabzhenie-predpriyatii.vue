@@ -12,7 +12,7 @@ const groups: Array<{ title: string, text: string, slugs: string[] }> = [
   {
     title: 'Механический участок',
     text: 'Резьба, отверстия, снятие металла — инструмент по размерам и стандартам DIN.',
-    slugs: ['rezbonareznoi-instrument', 'sverla-spiralnye-po-metallu', 'metalloobrabotka-sverla-frezy-nabory', 'metalloobrabotka-razvertki', 'borfrezy', 'osnastka-dlya-uglovyh-shlifmashin'],
+    slugs: ['metallorezhushchii-instrument', 'stanochnaya-osnastka-i-prisposobleniya', 'rezbonareznoi-instrument', 'sverla-spiralnye-po-metallu', 'metalloobrabotka-sverla-frezy-nabory', 'metalloobrabotka-razvertki', 'borfrezy', 'osnastka-dlya-uglovyh-shlifmashin'],
   },
   {
     title: 'ОТК и измерения',
