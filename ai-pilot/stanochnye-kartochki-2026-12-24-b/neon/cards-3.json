@@ -1,0 +1,1027 @@
+[
+ {
+  "id": "4fd062bc-405d-475b-b31e-219d1577dd6c",
+  "slug": "vinty-dvuhstoronnie-520-ht02147",
+  "name": "Винты двухсторонние 520",
+  "sku": "ht02147",
+  "section": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "category": "Запасные части к державкам",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "stock": 75,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a4a48ecd-7c57-4fc0-8571-549c285d37af",
+  "slug": "vinty-dvuhstoronnie-830-ht02104",
+  "name": "Винты двухсторонние 830",
+  "sku": "ht02104",
+  "section": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "category": "Запасные части к державкам",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "stock": 65,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7b639f17-2808-4c57-ac12-aaf870908ef1",
+  "slug": "borfreza-g122506-sferokonicheskaya-s-zaostrennym-koncom-dvoinaya-nasechka-vk8-cu00344",
+  "name": "Борфреза G122506, сфероконическая с заостренным концом, двойная насечка ВК8",
+  "sku": "cu00344",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 2224,
+  "specs": {
+   "Форма": "Сфероконическая заостренная",
+   "Диаметр головки": "12 мм",
+   "Длина головки": "25 мм",
+   "Хвостовик": "6 мм",
+   "Насечка": "Двойная"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f43b9d01-1f55-4dc0-aa93-c3a9971f1335",
+  "slug": "borfreza-a162506-cilindricheskaya-dvoinaya-nasechka-vk8-cu00304",
+  "name": "Борфреза A162506, цилиндрическая, двойная насечка ВК8",
+  "sku": "cu00304",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 1378,
+  "specs": {
+   "Форма": "Цилиндрическая",
+   "Диаметр головки": "16 мм",
+   "Длина головки": "25 мм",
+   "Хвостовик": "6 мм",
+   "Насечка": "Двойная"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d2072a36-f16a-4af2-ab23-90c10e4d2dcb",
+  "slug": "borfreza-b122506-cilindricheskaya-s-torc-zubyami-dvoinaya-nasechka-vk8-cu00309",
+  "name": "Борфреза B122506, цилиндрическая с торц.зубьями, двойная насечка ВК8",
+  "sku": "cu00309",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 1195,
+  "specs": {
+   "Форма": "Цилиндрическая с торцевыми зубьями",
+   "Диаметр головки": "12 мм",
+   "Длина головки": "25 мм",
+   "Хвостовик": "6 мм",
+   "Насечка": "Двойная"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3ee7a58c-5f99-4622-a27b-6801da22ae69",
+  "slug": "borfreza-f122506-sferokonicheskaya-dvoinaya-nasechka-vk8-cu00337",
+  "name": "Борфреза F122506, сфероконическая, двойная насечка ВК8",
+  "sku": "cu00337",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 1174,
+  "specs": {
+   "Форма": "Сфероконическая",
+   "Диаметр головки": "12 мм",
+   "Длина головки": "25 мм",
+   "Хвостовик": "6 мм",
+   "Насечка": "Двойная"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cb7ef08b-e2a0-4df7-9c38-0c32c3bc15d0",
+  "slug": "freza-s-perem-spiralyu-12-12-25-75-r0-5-hrc60-c-h-k44-celnaya-mf71205",
+  "name": "Фреза с перем.спиралью 12*12*25*75*R0.5 HRC60 ц/х, К44 цельная",
+  "sku": "mf71205",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "category": "Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "stock": 20,
+  "specs": {
+   "Диаметр": "12 мм",
+   "Вид": "Радиусная",
+   "Твердость детали": "до HRC60",
+   "Рабочая длина": "25 мм",
+   "Общая длина": "75 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К44"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "99732b07-451d-400e-a049-064b1e01d8c5",
+  "slug": "freza-s-perem-spiralyu-6-6-12-50-z4-hrc60-c-h-k44-celnaya-mf60604",
+  "name": "Фреза с перем.спиралью 6*6*12*50 Z4 HRC60 ц/х, К44 цельная",
+  "sku": "mf60604",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "category": "Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "stock": 17,
+  "specs": {
+   "Диаметр": "6 мм",
+   "Число зубьев": "4",
+   "Вид": "Концевая",
+   "Твердость детали": "до HRC60",
+   "Рабочая длина": "12 мм",
+   "Общая длина": "50 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К44"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7af7b1b3-b9d0-4f99-81c6-402f45b63388",
+  "slug": "freza-s-perem-spiralyu-8-8-16-60-r0-3-hrc55-c-h-k44-celnaya-mf81824",
+  "name": "Фреза с перем.спиралью 8*8*16*60*R0.3 HRC55 ц/х, К44 цельная",
+  "sku": "mf81824",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "category": "Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "stock": 16,
+  "specs": {
+   "Диаметр": "8 мм",
+   "Вид": "Радиусная",
+   "Твердость детали": "до HRC55",
+   "Рабочая длина": "16 мм",
+   "Общая длина": "60 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К44"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "433f439b-491c-4dcc-a4fb-eff28189160d",
+  "slug": "freza-s-perem-spiralyu-8-8-16-60-r0-3-hrc60-c-h-k44-celnaya-mf70803",
+  "name": "Фреза с перем.спиралью 8*8*16*60*R0.3 HRC60 ц/х, К44 цельная",
+  "sku": "mf70803",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "category": "Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "stock": 14,
+  "specs": {
+   "Диаметр": "8 мм",
+   "Вид": "Радиусная",
+   "Твердость детали": "до HRC60",
+   "Рабочая длина": "16 мм",
+   "Общая длина": "60 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К44"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a95e4b4d-a78f-4d13-91d3-545c986cf8f3",
+  "slug": "korpusnaya-freza-ajx09-c25-25-150-2t-mb00031",
+  "name": "Корпусная фреза AJX09 C25-25-150-2T",
+  "sku": "mb00031",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "category": "Фрезы корпусные (со сменными пластинами)",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "stock": 9,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "81afca78-8636-48b2-b4a2-86ddcc16f3ee",
+  "slug": "korpusnaya-freza-tap-bap-400r-200-60-10t-mb00027",
+  "name": "Корпусная фреза (TAP)BAP 400R 200-60-10T",
+  "sku": "mb00027",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "category": "Фрезы корпусные (со сменными пластинами)",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "stock": 1,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5b3760d3-ad64-406c-a0e2-592409e9c4db",
+  "slug": "korpusnaya-freza-ajx12-80-27-5t-mb00051",
+  "name": "Корпусная фреза AJX12 80-27-5T",
+  "sku": "mb00051",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "category": "Фрезы корпусные (со сменными пластинами)",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "stock": 1,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "beba07d0-5162-4d69-951d-21d1e994d32e",
+  "slug": "korpusnaya-freza-ajx14-50-22-3t-mb00052",
+  "name": "Корпусная фреза AJX14 50-22-3T",
+  "sku": "mb00052",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "category": "Фрезы корпусные (со сменными пластинами)",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "stock": 1,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "89eeb1b9-81c5-4273-94da-66ec12f531b4",
+  "slug": "freza-otreznaya-50h2-5h13-tip-1-z-64-r6m5-m2-cm40057",
+  "name": "Фреза отрезная 50х2.5х13 тип 1 Z=64 Р6М5/M2",
+  "sku": "cm40057",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы отрезные",
+  "category": "Фрезы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы отрезные",
+  "stock": 54,
+  "specs": {
+   "Диаметр": "50 мм",
+   "Ширина": "2.5 мм",
+   "Посадочное отверстие": "13 мм",
+   "Число зубьев": "64",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6e2b775c-674b-43e7-9228-e095dbdae1bd",
+  "slug": "freza-otreznaya-50h1-6h13-tip-2-z-32-r6m5-m2-cm40081",
+  "name": "Фреза отрезная 50х1.6х13 тип 2 Z=32 Р6М5/M2",
+  "sku": "cm40081",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы отрезные",
+  "category": "Фрезы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы отрезные",
+  "stock": 35,
+  "specs": {
+   "Диаметр": "50 мм",
+   "Ширина": "1.6 мм",
+   "Посадочное отверстие": "13 мм",
+   "Число зубьев": "32",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dd82b2e0-503b-4743-9a10-9bbbb8814c8b",
+  "slug": "freza-otreznaya-25h0-25h8-tip-1-z-80-r6m5-m2-cm40014",
+  "name": "Фреза отрезная 25х0.25х8 тип 1 Z=80 Р6М5/M2",
+  "sku": "cm40014",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы отрезные",
+  "category": "Фрезы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы отрезные",
+  "stock": 31,
+  "specs": {
+   "Диаметр": "25 мм",
+   "Ширина": "0.25 мм",
+   "Посадочное отверстие": "8 мм",
+   "Число зубьев": "80",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "83af497c-cd20-494f-8ee6-9c39847673ea",
+  "slug": "freza-otreznaya-50h3-0h13-tip-2-z-24-r6m5-m2-cm40084",
+  "name": "Фреза отрезная 50х3.0х13 тип 2 Z=24 Р6М5/M2",
+  "sku": "cm40084",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы отрезные",
+  "category": "Фрезы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы отрезные",
+  "stock": 25,
+  "specs": {
+   "Диаметр": "50 мм",
+   "Ширина": "3 мм",
+   "Посадочное отверстие": "13 мм",
+   "Число зубьев": "24",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "926557c5-bdb9-4bc2-a570-110fc7f9846b",
+  "slug": "freza-koncevaya-8-8-20-60-3f-hrc45-po-alyum-c-h-k40-celnaya-mf32005",
+  "name": "Фреза концевая 8*8*20*60 3F HRC45 по алюм. ц/х, К40 цельная",
+  "sku": "mf32005",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы по алюминию К40 (ВК10ОМ)",
+  "category": "Фрезы по алюминию К40 (ВК10ОМ)",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы по алюминию К40 (ВК10ОМ)",
+  "stock": 3,
+  "specs": {
+   "Диаметр": "8 мм",
+   "Число зубьев": "3",
+   "Вид": "Концевая",
+   "Обрабатываемый материал": "Алюминий",
+   "Твердость детали": "до HRC45",
+   "Рабочая длина": "20 мм",
+   "Общая длина": "60 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8b84241e-3ac6-4ca8-b21b-efe194857e10",
+  "slug": "freza-rezbovaya-m18h2-5-k44-alsitin-mc31825",
+  "name": "Фреза резьбовая М18х2,5 K44 ALSiTiN",
+  "sku": "mc31825",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы резьбовые твердосплавные",
+  "category": "Фрезы резьбовые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы резьбовые твердосплавные",
+  "stock": 3,
+  "specs": {
+   "Вид": "Резьбовая",
+   "Марка стали": "Твердый сплав К44",
+   "Покрытие": "TiN"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7c5cc15f-0c58-4ee6-b206-d66fcdfc868f",
+  "slug": "freza-rezbovaya-m20h2-5-k44-alsitin-mc32025",
+  "name": "Фреза резьбовая М20х2,5 K44 ALSiTiN",
+  "sku": "mc32025",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы резьбовые твердосплавные",
+  "category": "Фрезы резьбовые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы резьбовые твердосплавные",
+  "stock": 1,
+  "specs": {
+   "Вид": "Резьбовая",
+   "Марка стали": "Твердый сплав К44",
+   "Покрытие": "TiN"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6a81238f-6067-4109-aa27-6e96316290d2",
+  "slug": "freza-sfericheskaya-12-12-30-75-4f-hrc45-altin-c-h-k40-celnaya-mf41204",
+  "name": "Фреза сферическая 12*12*30*75 4F HRC45 AlTiN ц/х, К40 цельная",
+  "sku": "mf41204",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "category": "Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "stock": 12,
+  "specs": {
+   "Диаметр": "12 мм",
+   "Число зубьев": "4",
+   "Вид": "Сферическая",
+   "Твердость детали": "до HRC45",
+   "Рабочая длина": "30 мм",
+   "Общая длина": "75 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40",
+   "Покрытие": "AlTiN"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "92a8f0eb-277c-4fcd-98e5-a4f878b1405c",
+  "slug": "freza-sfericheskaya-1-5-4-4-50-4f-hrc45-altin-c-h-k40-celnaya-mf40154",
+  "name": "Фреза сферическая 1.5*4*4*50 4F HRC45 AlTiN ц/х, К40 цельная",
+  "sku": "mf40154",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "category": "Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "stock": 6,
+  "specs": {
+   "Диаметр": "1.5 мм",
+   "Число зубьев": "4",
+   "Вид": "Сферическая",
+   "Твердость детали": "до HRC45",
+   "Рабочая длина": "4 мм",
+   "Общая длина": "50 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40",
+   "Покрытие": "AlTiN"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "10ac0b4e-c23c-486e-82d6-83479fa5b97b",
+  "slug": "freza-sfericheskaya-16-16-40-100-2f-hrc45-altin-c-h-k40-celnaya-mf41602",
+  "name": "Фреза сферическая 16*16*40*100 2F HRC45 AlTiN ц/х, К40 цельная",
+  "sku": "mf41602",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "category": "Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "stock": 5,
+  "specs": {
+   "Диаметр": "16 мм",
+   "Число зубьев": "2",
+   "Вид": "Сферическая",
+   "Твердость детали": "до HRC45",
+   "Рабочая длина": "40 мм",
+   "Общая длина": "100 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40",
+   "Покрытие": "AlTiN"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d814e009-876a-4010-b693-f77c4f305dc7",
+  "slug": "freza-sfericheskaya-14-14-30-100-2f-hrc45-altin-c-h-k40-celnaya-mf41402",
+  "name": "Фреза сферическая 14*14*30*100 2F HRC45 AlTiN ц/х, К40 цельная",
+  "sku": "mf41402",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "category": "Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "stock": 3,
+  "specs": {
+   "Диаметр": "14 мм",
+   "Число зубьев": "2",
+   "Вид": "Сферическая",
+   "Твердость детали": "до HRC45",
+   "Рабочая длина": "30 мм",
+   "Общая длина": "100 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40",
+   "Покрытие": "AlTiN"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f3b0dc64-9761-4987-ad58-1009ba2624fe",
+  "slug": "vtulka-perehodnaya-sk40-sk40-100-0-005-g6-3-20crmnti-bt01017",
+  "name": "Втулка переходная SK40-SK40-100 0.005 G6.3 20CrMnTi",
+  "sku": "бт01017",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки SK-SK",
+  "category": "Втулки SK-SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки SK-SK",
+  "stock": 4,
+  "specs": {
+   "Конус": "SK40",
+   "Вылет": "100 мм",
+   "Балансировка": "G6.3"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dc8b8d48-4c6f-48c1-ba2c-ca3735280a17",
+  "slug": "vtulka-perehodnaya-sk50-sk40-70-0-005-g6-3-20crmnti-bt01018",
+  "name": "Втулка переходная SK50-SK40-70 0.005 G6.3 20CrMnTi",
+  "sku": "бт01018",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки SK-SK",
+  "category": "Втулки SK-SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки SK-SK",
+  "stock": 3,
+  "specs": {
+   "Конус": "SK50",
+   "Вылет": "70 мм",
+   "Балансировка": "G6.3"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "98c73ebf-4f4a-4008-bd94-5747abe18302",
+  "slug": "vtulka-perehodnaya-3-2-s-lapkoi-as10032",
+  "name": "Втулка переходная 3/2 с лапкой",
+  "sku": "as10032",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 1489,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "861cf925-afb1-4362-afe6-26d3f3e8ea00",
+  "slug": "vtulka-perehodnaya-4-2-s-lapkoi-as10042",
+  "name": "Втулка переходная 4/2 с лапкой",
+  "sku": "as10042",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 1175,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "17439f1b-5400-4dfa-b14e-23ffe143ad59",
+  "slug": "vtulka-perehodnaya-4-3-s-lapkoi-as10043",
+  "name": "Втулка переходная 4/3 с лапкой",
+  "sku": "as10043",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 1109,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "761d1a85-1e4f-4baa-a396-ab46f0f3ecd8",
+  "slug": "vtulka-perehodnaya-5-3-dlya-koncevyh-frez-as20053",
+  "name": "Втулка переходная 5/3 для концевых фрез",
+  "sku": "as20053",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 458,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d14fd4b7-5b0c-4f02-a13a-04b541738685",
+  "slug": "vtulka-perehodnaya-32-06-pogreshnost-0-02-as30004",
+  "name": "Втулка переходная 32-06 (погрешность 0.02）",
+  "sku": "as30004",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "category": "Втулки цилиндр-цилиндр",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "stock": 241,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1dd74b3d-efc2-4237-8f38-ffd066dac1f8",
+  "slug": "vtulka-perehodnaya-32-08-pogreshnost-0-02-as30005",
+  "name": "Втулка переходная 32-08 (погрешность 0.02）",
+  "sku": "as30005",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "category": "Втулки цилиндр-цилиндр",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "stock": 196,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "98c92c50-3eac-4304-a342-13a3ff553877",
+  "slug": "vtulka-perehodnaya-32-12-pogreshnost-0-02-as30006",
+  "name": "Втулка переходная 32-12 (погрешность 0.02）",
+  "sku": "as30006",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "category": "Втулки цилиндр-цилиндр",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "stock": 179,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a81293cc-006e-4100-95dd-f6c750ebf821",
+  "slug": "vtulka-perehodnaya-25-12-pogreshnost-0-02-as30003",
+  "name": "Втулка переходная 25-12 (погрешность 0.02）",
+  "sku": "as30003",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "category": "Втулки цилиндр-цилиндр",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "stock": 154,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ff63d862-8b56-4211-bd1c-1890671c6dcd",
+  "slug": "tokarnyi-blok-dlya-sverla-dk-sbha-25-25-ho00005",
+  "name": "Токарный блок для сверла DK (SBHA) 25-25",
+  "sku": "ho00005",
+  "section": "Станочная оснастка и приспособления > Держатели для токарной обработки",
+  "category": "Держатели для токарной обработки",
+  "categoryTrail": "Станочная оснастка и приспособления > Держатели для токарной обработки",
+  "stock": 29,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4fa55542-ae6e-4d0f-b5a7-80e54557682f",
+  "slug": "tokarnyi-blok-dlya-sverla-dk-sbha-20-32-ho00002",
+  "name": "Токарный блок для сверла DK (SBHA) 20-32",
+  "sku": "ho00002",
+  "section": "Станочная оснастка и приспособления > Держатели для токарной обработки",
+  "category": "Держатели для токарной обработки",
+  "categoryTrail": "Станочная оснастка и приспособления > Держатели для токарной обработки",
+  "stock": 27,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "59641d1e-5306-4b6f-b891-96bce4afbb62",
+  "slug": "tokarnyi-blok-dlya-sverla-dk-sbha-20-20-ho00001",
+  "name": "Токарный блок для сверла DK (SBHA) 20-20",
+  "sku": "ho00001",
+  "section": "Станочная оснастка и приспособления > Держатели для токарной обработки",
+  "category": "Держатели для токарной обработки",
+  "categoryTrail": "Станочная оснастка и приспособления > Держатели для токарной обработки",
+  "stock": 22,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ab6cb924-6068-4440-879b-beebd0a3d7a2",
+  "slug": "tokarnyi-blok-dlya-sverla-dk-sbha-25-40-ho00003",
+  "name": "Токарный блок для сверла DK (SBHA) 25-40",
+  "sku": "ho00003",
+  "section": "Станочная оснастка и приспособления > Держатели для токарной обработки",
+  "category": "Держатели для токарной обработки",
+  "categoryTrail": "Станочная оснастка и приспособления > Держатели для токарной обработки",
+  "stock": 21,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "051127b7-b980-497b-958f-6e8e6b85fb83",
+  "slug": "opravka-dlya-koncevyh-frez-din2080-nt40-mtb3-75-pogreshnost-0-005-sh00080",
+  "name": "Оправка для концевых фрез DIN2080 NT40-MTB3-75 (погрешность 0.005）",
+  "sku": "sh00080",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 36,
+  "specs": {
+   "Конус": "NT40",
+   "Вылет": "75 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3ef48f6d-d41d-460b-9035-37890b9cf36c",
+  "slug": "opravka-dlya-koncevyh-frez-din2080-nt40-mtb2-45-pogreshnost-0-005-sh00079",
+  "name": "Оправка для концевых фрез DIN2080 NT40-MTB2-45 (погрешность 0.005）",
+  "sku": "sh00079",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 35,
+  "specs": {
+   "Конус": "NT40",
+   "Вылет": "45 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "11442142-8d0b-4801-9538-5bdb0e725289",
+  "slug": "opravka-dlya-koncevyh-frez-bt40-mtb1-45-pogreshnost-0-005-sh00051",
+  "name": "Оправка для концевых фрез BT40-MTB1-45 (погрешность 0.005）",
+  "sku": "sh00051",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 25,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "45 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6c1a7519-c7c9-4689-ab3d-e821ab8b5dad",
+  "slug": "opravka-dlya-sverl-din2080-nt40-mta1-45-pogreshnost-0-005-sh00074",
+  "name": "Оправка для сверл DIN2080 NT40-MTA1-45 (погрешность 0.005）",
+  "sku": "sh00074",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 24,
+  "specs": {
+   "Конус": "NT40",
+   "Вылет": "45 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2f120d57-b1b4-476b-a9e2-ec8c3801055e",
+  "slug": "patron-gidravlicheskii-hsk100a-hy08-75-bt07173",
+  "name": "Патрон гидравлический HSK100A-HY08-75",
+  "sku": "бт07173",
+  "section": "Станочная оснастка и приспособления > Патроны гидравлические",
+  "category": "Патроны гидравлические",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны гидравлические",
+  "stock": 1,
+  "specs": {
+   "Конус": "HSK100A",
+   "Хвостовик инструмента": "8 мм",
+   "Вылет": "75 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "64b03a40-bc8e-44c6-b86a-de53d7a5776c",
+  "slug": "patron-gidravlicheskii-mod80-hy16-80-bt07205",
+  "name": "Патрон гидравлический MOD80-HY16-80",
+  "sku": "бт07205",
+  "section": "Станочная оснастка и приспособления > Патроны гидравлические",
+  "category": "Патроны гидравлические",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны гидравлические",
+  "stock": 1,
+  "specs": {
+   "Хвостовик инструмента": "16 мм",
+   "Вылет": "80 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3c245cdb-c098-40a2-bc95-a35a8cec1837",
+  "slug": "nabor-cang-er25g-m3-m10-6sht-pogreshnost-0-015-cb30057",
+  "name": "Набор цанг ER25G-М3-М10 - 6шт. (погрешность 0.015)",
+  "sku": "cb30057",
+  "section": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "category": "Патроны резьбонарезные",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "stock": 9,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5bf45113-4f75-441b-8d1b-f6889f823975",
+  "slug": "patron-rezbonareznoi-mtb4-ter32-120-pogreshnost-0-02-cc00108",
+  "name": "Патрон резьбонарезной MTB4-TER32-120 (погрешность 0.02）",
+  "sku": "cc00108",
+  "section": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "category": "Патроны резьбонарезные",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "stock": 7,
+  "specs": {
+   "Конус": "Морзе КМ4",
+   "Крепление конуса": "Шомпол",
+   "Цанга": "ER32",
+   "Вылет": "120 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "058c081f-1032-4367-bff3-7815d623bd9e",
+  "slug": "nabor-cang-er16g-m3-m8-5sht-pogreshnost-0-015-cb30056",
+  "name": "Набор цанг ER16G-М3-М8 - 5шт. (погрешность 0.015)",
+  "sku": "cb30056",
+  "section": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "category": "Патроны резьбонарезные",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "stock": 6,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0d047f79-2db4-4767-a5e0-53fa4b0ded85",
+  "slug": "patron-rezbonareznoi-nt40-ter25-120-pogreshnost-0-02-cc00105",
+  "name": "Патрон резьбонарезной NT40-TER25-120 (погрешность 0.02）",
+  "sku": "cc00105",
+  "section": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "category": "Патроны резьбонарезные",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "stock": 5,
+  "specs": {
+   "Конус": "NT40",
+   "Цанга": "ER25",
+   "Вылет": "120 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9a260599-2dc6-4187-a69b-feb8d98f7995",
+  "slug": "patron-ps-16-v16-3-16mm-tochnost-0-35-s-klyuchom-cd01616",
+  "name": "Патрон ПС-16 В16 (3-16мм) точность 0.35, с ключом",
+  "sku": "cd01616",
+  "section": "Станочная оснастка и приспособления > Патроны сверлильные",
+  "category": "Патроны сверлильные",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны сверлильные",
+  "stock": 621,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

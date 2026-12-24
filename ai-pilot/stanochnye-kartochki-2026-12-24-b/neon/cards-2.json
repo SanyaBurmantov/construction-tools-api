@@ -1,0 +1,1034 @@
+[
+ {
+  "id": "5af641ff-d342-45bd-93b3-2d8c773eb4b5",
+  "slug": "plashka-metricheskaya-m8-0h1-25-r6m5-6g-gost-9740-71-pl00103",
+  "name": "Плашка метрическая М8,0х1,25 Р6М5 6g ГОСТ 9740-71",
+  "sku": "пл00103",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические Р6М5",
+  "category": "Плашки метрические Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические Р6М5",
+  "stock": 1030,
+  "specs": {
+   "Резьба": "М8х1.25",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 9740-71"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "769e8cb0-2c52-4da6-86ad-91cdec2a41f0",
+  "slug": "plashka-metricheskaya-m10h1-25-r6m5-6g-gost-9740-71-pl00112",
+  "name": "Плашка метрическая М10х1,25 Р6М5 6g ГОСТ 9740-71",
+  "sku": "пл00112",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические Р6М5",
+  "category": "Плашки метрические Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические Р6М5",
+  "stock": 1006,
+  "specs": {
+   "Резьба": "М10х1.25",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 9740-71"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a800e734-ee74-4f87-a0e9-cb135d38319f",
+  "slug": "plashka-metricheskaya-m10h1-5-r6m5-6g-gost-9740-71-pl00116",
+  "name": "Плашка метрическая М10х1,5 Р6М5 6g ГОСТ 9740-71",
+  "sku": "пл00116",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические Р6М5",
+  "category": "Плашки метрические Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические Р6М5",
+  "stock": 979,
+  "specs": {
+   "Резьба": "М10х1.5",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 9740-71"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1e51654b-2637-44e8-b5c2-413c7b63e63f",
+  "slug": "razvertka-12h7-5-mashinnaya-k-h-r6m5-m2-re10025",
+  "name": "Развертка 12H7 5° машинная к/х Р6М5/М2",
+  "sku": "re10025",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 93,
+  "specs": {
+   "Диаметр": "12 мм",
+   "Поле допуска": "Н7",
+   "Вид": "Машинная",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6f0dc336-34f2-4ecb-997e-185dd3d748c4",
+  "slug": "razvertka-8h7-5-mashinnaya-c-h-r6m5-m2-re10006",
+  "name": "Развертка 8H7 5° машинная ц/х Р6М5/М2",
+  "sku": "re10006",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 78,
+  "specs": {
+   "Диаметр": "8 мм",
+   "Поле допуска": "Н7",
+   "Вид": "Машинная",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a87611c7-13ce-434c-aefa-8754c864a2f0",
+  "slug": "razvertka-10h7-5-mashinnaya-k-h-r6m5-m2-re10023",
+  "name": "Развертка 10H7 5° машинная к/х Р6М5/М2",
+  "sku": "re10023",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 76,
+  "specs": {
+   "Диаметр": "10 мм",
+   "Поле допуска": "Н7",
+   "Вид": "Машинная",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b9508d91-594a-4849-8931-e7f7d064ecea",
+  "slug": "razvertka-13h7-5-mashinnaya-c-h-r6m5-m2-re10014",
+  "name": "Развертка 13H7 5° машинная ц/х Р6М5/М2",
+  "sku": "re10014",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 56,
+  "specs": {
+   "Диаметр": "13 мм",
+   "Поле допуска": "Н7",
+   "Вид": "Машинная",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "efa50680-6d42-4862-99a9-2fa85a9bd45c",
+  "slug": "nabor-rastochnoi-sistemy-ckb6-ewb08203-50-bh00020",
+  "name": "Набор расточной системы CKB6-EWB08203-50",
+  "sku": "bh00020",
+  "section": "Металлорежущий инструмент > Расточные системы > Наборы расточных систем",
+  "category": "Наборы расточных систем",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Наборы расточных систем",
+  "stock": 64,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0909aa5e-c937-4ed9-8e80-4203a73a385e",
+  "slug": "nabor-rastochnoi-sistemy-ckb6-ewb0850-65-bh00005",
+  "name": "Набор расточной системы CKB6-EWB0850-65",
+  "sku": "bh00005",
+  "section": "Металлорежущий инструмент > Расточные системы > Наборы расточных систем",
+  "category": "Наборы расточных систем",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Наборы расточных систем",
+  "stock": 26,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7815d7a2-852a-4256-8a8e-1ace3b67e63f",
+  "slug": "rastochnaya-golovka-ckb6-ewb0850-65-bh00004",
+  "name": "Расточная головка CKB6-EWB0850-65",
+  "sku": "bh00004",
+  "section": "Металлорежущий инструмент > Расточные системы > Расточные головки высокоточные (чист)",
+  "category": "Расточные головки высокоточные (чист)",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Расточные головки высокоточные (чист)",
+  "stock": 8,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fc69e940-0906-4120-a78b-908021452f70",
+  "slug": "rastochnaya-golovka-ckb6-ewb08203-52-bh00013",
+  "name": "Расточная головка CKB6-EWB08203-52",
+  "sku": "bh00013",
+  "section": "Металлорежущий инструмент > Расточные системы > Расточные головки высокоточные (чист)",
+  "category": "Расточные головки высокоточные (чист)",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Расточные головки высокоточные (чист)",
+  "stock": 5,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "67265d91-4249-4154-af03-29454ac6925c",
+  "slug": "nabor-sverl-4-8mm-9sht-metall-beton-derevo-4-6-8mm-hb9-c3-se00017",
+  "name": "Набор сверл 4-8мм (9шт. металл/бетон/дерево 4; 6; 8мм) HB9-C3",
+  "sku": "se00017",
+  "section": "Металлорежущий инструмент > Сверла > Сверла в наборе",
+  "category": "Сверла в наборе",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла в наборе",
+  "stock": 128,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ce690edb-c840-4d74-958e-8ea705580900",
+  "slug": "nabor-sverl-r6m5k5-kobaltovyh-17sht-2-10mm-shag-0-5-po-metallu-se00020",
+  "name": "Набор сверл Р6М5К5 кобальтовых 17шт. 2-10мм, шаг 0,5 по металлу",
+  "sku": "se00020",
+  "section": "Металлорежущий инструмент > Сверла > Сверла в наборе",
+  "category": "Сверла в наборе",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла в наборе",
+  "stock": 64,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c01567c6-bfb1-4e4d-9f0f-1d862cc553a9",
+  "slug": "nabor-sverl-1-9-5mm-10sht-1-0-1-5-2-5-3-5-4-5-5-5-6-5-7-5-8-5-9-5mm-po-metallu-hss-hc17-se00008",
+  "name": "Набор сверл 1-9,5мм (10шт. 1,0; 1,5; 2,5; 3,5; 4,5; 5,5; 6,5; 7,5; 8,5; 9,5мм) по металлу HSS HC17",
+  "sku": "se00008",
+  "section": "Металлорежущий инструмент > Сверла > Сверла в наборе",
+  "category": "Сверла в наборе",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла в наборе",
+  "stock": 23,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0fbf3b4f-af0d-42b3-8cd7-a31860173788",
+  "slug": "nabor-sverl-r6m5k5-kobaltovyh-18sht-1-5-10mm-shag-0-5-po-metallu-se00021",
+  "name": "Набор сверл Р6М5К5 кобальтовых 18шт. 1,5-10мм, шаг 0,5 по металлу",
+  "sku": "se00021",
+  "section": "Металлорежущий инструмент > Сверла > Сверла в наборе",
+  "category": "Сверла в наборе",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла в наборе",
+  "stock": 19,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2df15e27-9ee7-4940-b4c4-4a1f482c0d79",
+  "slug": "sverlo-4-0mm-ch-dvuhstoronnee-klass-a1-r6m5-m2-dj00040",
+  "name": "Сверло 4.0мм цх двухстороннее Класс А1 Р6М5/M2",
+  "sku": "dj00040",
+  "section": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "category": "Сверла двухсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "stock": 211,
+  "specs": {
+   "Диаметр": "4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "38512586-944f-4af3-82b5-0d9192502109",
+  "slug": "sverlo-4-5mm-ch-dvuhstoronnee-klass-a1-r6m5-m2-upakovka-10sht-dc00550",
+  "name": "Сверло 4.5мм цх двухстороннее Класс А1 Р6М5/М2 (упаковка 10шт)",
+  "sku": "dc00550",
+  "section": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "category": "Сверла двухсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "stock": 33,
+  "specs": {
+   "Диаметр": "4.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c859eeae-198f-4d0e-87f2-0b91f0e78044",
+  "slug": "sverlo-4-2mm-ch-dvuhstoronnee-klass-a1-r6m5-m2-dj00042",
+  "name": "Сверло 4.2мм цх двухстороннее Класс А1 Р6М5/M2",
+  "sku": "dj00042",
+  "section": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "category": "Сверла двухсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "stock": 9,
+  "specs": {
+   "Диаметр": "4.2 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "965099ee-ec37-49ec-91d8-93d718531880",
+  "slug": "sverlo-koronchatoe-po-metallu-13h55mm-r6m5-m2-hv-weldon-19mm-cw00079",
+  "name": "Сверло корончатое по металлу 13х55мм Р6М5/М2 хв.Weldon 19mm",
+  "sku": "cw00079",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 159,
+  "specs": {
+   "Диаметр": "13 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ae09f54d-e075-4ff2-a844-4012453eda3d",
+  "slug": "sverlo-koronchatoe-po-metallu-17h55mm-r6m5-m2-hv-weldon-19mm-cw00083",
+  "name": "Сверло корончатое по металлу 17х55мм Р6М5/М2 хв.Weldon 19mm",
+  "sku": "cw00083",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 154,
+  "specs": {
+   "Диаметр": "17 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7bb523b0-5578-41cf-b58f-b17b0eed19b5",
+  "slug": "sverlo-koronchatoe-po-metallu-50h55mm-r6m5-m2-hv-weldon-19mm-cw00098",
+  "name": "Сверло корончатое по металлу 50х55мм Р6М5/М2 хв.Weldon 19mm",
+  "sku": "cw00098",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 124,
+  "specs": {
+   "Диаметр": "50 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d22bc01e-1184-4921-b7f1-b06d6f0b0eb8",
+  "slug": "sverlo-koronchatoe-po-metallu-40h55mm-r6m5-m2-hv-weldon-19mm-cw00097",
+  "name": "Сверло корончатое по металлу 40х55мм Р6М5/М2 хв.Weldon 19mm",
+  "sku": "cw00097",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 118,
+  "specs": {
+   "Диаметр": "40 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7720ccac-d698-42a2-953f-c7f839c78b02",
+  "slug": "plastina-dlya-sverla-perovogo-sbornogo-120mm-r6m5-gost-25526-82-mi00337",
+  "name": "Пластина для сверла перового сборного 120мм Р6М5 ГОСТ 25526-82",
+  "sku": "mi00337",
+  "section": "Металлорежущий инструмент > Сверла > Сверла перовые сборные",
+  "category": "Сверла перовые сборные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла перовые сборные",
+  "stock": 86,
+  "specs": {
+   "Стандарт": "ГОСТ 25526-82"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "121ee420-bba0-4f27-8833-53c631dcf163",
+  "slug": "plastina-dlya-sverla-perovogo-sbornogo-75mm-r6m5-gost-25526-82-mi00326",
+  "name": "Пластина для сверла перового сборного 75мм Р6М5 ГОСТ 25526-82",
+  "sku": "mi00326",
+  "section": "Металлорежущий инструмент > Сверла > Сверла перовые сборные",
+  "category": "Сверла перовые сборные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла перовые сборные",
+  "stock": 73,
+  "specs": {
+   "Стандарт": "ГОСТ 25526-82"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ed4e311f-f603-4cd2-89bc-f887324ecba8",
+  "slug": "plastina-dlya-sverla-perovogo-sbornogo-60mm-r6m5-gost-25526-82-mi00322",
+  "name": "Пластина для сверла перового сборного 60мм Р6М5 ГОСТ 25526-82",
+  "sku": "mi00322",
+  "section": "Металлорежущий инструмент > Сверла > Сверла перовые сборные",
+  "category": "Сверла перовые сборные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла перовые сборные",
+  "stock": 70,
+  "specs": {
+   "Стандарт": "ГОСТ 25526-82"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8d8f944b-8453-4da4-9d1f-aa4cc88e6874",
+  "slug": "plastina-dlya-sverla-perovogo-sbornogo-70mm-r6m5-gost-25526-82-mi00324",
+  "name": "Пластина для сверла перового сборного 70мм Р6М5 ГОСТ 25526-82",
+  "sku": "mi00324",
+  "section": "Металлорежущий инструмент > Сверла > Сверла перовые сборные",
+  "category": "Сверла перовые сборные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла перовые сборные",
+  "stock": 68,
+  "specs": {
+   "Стандарт": "ГОСТ 25526-82"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b1f92c8f-bc1c-403b-ab0f-f2a8b48615b8",
+  "slug": "sverlo-18-0mm-kh-r6m5-ds20180",
+  "name": "Сверло 18.0мм кх Р6М5",
+  "sku": "ds20180",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 1439,
+  "specs": {
+   "Диаметр": "18 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fabe29e8-9e0f-45a4-b584-92e4aaaba969",
+  "slug": "sverlo-20-0mm-kh-r6m5-ds20200",
+  "name": "Сверло 20.0мм кх Р6М5",
+  "sku": "ds20200",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 1437,
+  "specs": {
+   "Диаметр": "20 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "118c7a19-b621-4d2a-8ae8-339c1c4bc422",
+  "slug": "sverlo-21-0mm-kh-r6m5-ds20210",
+  "name": "Сверло 21.0мм кх Р6М5",
+  "sku": "ds20210",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 1165,
+  "specs": {
+   "Диаметр": "21 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a1dcf8c9-65f7-4016-8be3-0249658147fa",
+  "slug": "sverlo-16-0mm-kh-r6m5-ds20160",
+  "name": "Сверло 16.0мм кх Р6М5",
+  "sku": "ds20160",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 1144,
+  "specs": {
+   "Диаметр": "16 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4fbed050-9d2c-4a56-9ab7-118773dd10ff",
+  "slug": "sverlo-18-0mm-ch-dlinnoe-vyshlifovannoe-klass-a1-r6m5-m2-dk00180",
+  "name": "Сверло 18.0мм цх длинное вышлифованное Класс А1 Р6М5/M2",
+  "sku": "dk00180",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "category": "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "stock": 164,
+  "specs": {
+   "Диаметр": "18 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "463d9307-4abe-4df2-aea1-22e182d3381e",
+  "slug": "sverlo-14-0mm-ch-dlinnoe-vyshlifovannoe-klass-a1-r6m5-dk10140",
+  "name": "Сверло 14.0мм цх длинное вышлифованное Класс А1 Р6М5",
+  "sku": "dk10140",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "category": "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "stock": 134,
+  "specs": {
+   "Диаметр": "14 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c04ad526-4375-408e-b016-a366a35f24c3",
+  "slug": "sverlo-3-0mm-ch-dlinnoe-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-10sht-dc00716",
+  "name": "Сверло 3.0мм цх длинное вышлифованное Класс А1 Р6М5/М2 (упаковка 10шт)",
+  "sku": "dc00716",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "category": "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "stock": 96,
+  "specs": {
+   "Диаметр": "3 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cf69f73a-236d-4812-9214-7d1f0c95720b",
+  "slug": "sverlo-9-5mm-ch-dlinnoe-vyshlifovannoe-klass-a1-r6m5-dk10095",
+  "name": "Сверло 9.5мм цх длинное вышлифованное Класс А1 Р6М5",
+  "sku": "dk10095",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "category": "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "stock": 94,
+  "specs": {
+   "Диаметр": "9.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9e82c5e9-f810-43eb-aa06-f33f5b252e04",
+  "slug": "sverlo-3-6mm-ch-klass-v-r6m5-hss-dn00036",
+  "name": "Сверло 3.6мм цх Класс В Р6М5/HSS",
+  "sku": "dn00036",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс В",
+  "category": "Сверла с цилиндрическим хвостовиком класс В",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс В",
+  "stock": 3099,
+  "specs": {
+   "Диаметр": "3.6 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "В"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "650637d5-a8bc-4146-9f56-c799eb9e0ae1",
+  "slug": "sverlo-4-0mm-ch-klass-v-r6m5-hss-upakovka-10sht-dn00236",
+  "name": "Сверло 4.0мм цх Класс В Р6М5/HSS (упаковка 10шт)",
+  "sku": "dn00236",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс В",
+  "category": "Сверла с цилиндрическим хвостовиком класс В",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс В",
+  "stock": 1210,
+  "specs": {
+   "Диаметр": "4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "В"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "747a4238-8fa6-4870-9ace-cf2d4932bead",
+  "slug": "sverlo-7-4mm-ch-klass-v-r6m5-hss-dn00074",
+  "name": "Сверло 7.4мм цх Класс В Р6М5/HSS",
+  "sku": "dn00074",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс В",
+  "category": "Сверла с цилиндрическим хвостовиком класс В",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс В",
+  "stock": 1012,
+  "specs": {
+   "Диаметр": "7.4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "В"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6f81847e-f743-4cb8-aca1-20a049cc7574",
+  "slug": "sverlo-5-4mm-ch-klass-v-r6m5-hss-dn00054",
+  "name": "Сверло 5.4мм цх Класс В Р6М5/HSS",
+  "sku": "dn00054",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс В",
+  "category": "Сверла с цилиндрическим хвостовиком класс В",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс В",
+  "stock": 848,
+  "specs": {
+   "Диаметр": "5.4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "В"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "96220f22-51e4-4c94-b031-77662aa164b9",
+  "slug": "sverlo-3-2mm-tverdosplavnoe-3d-bez-podvoda-sozh-sp-x800030320-vhm-po-stali-chugunu-nerzh-i-zharoproch-stali-ah00003",
+  "name": "Сверло 3.2мм твердосплавное 3D без подвода СОЖ. SP-X800030320 VHM по стали, чугуну, нерж. и жаропроч.стали",
+  "sku": "ah00003",
+  "section": "Металлорежущий инструмент > Сверла > Сверла твердосплавные",
+  "category": "Сверла твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла твердосплавные",
+  "stock": 39,
+  "specs": {
+   "Диаметр": "3.2 мм",
+   "Марка стали": "Твердый сплав",
+   "Глубина сверления": "3D",
+   "Подвод СОЖ": "Наружный",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, жаропрочная сталь, чугун"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5a1b8f72-abef-492c-8a2e-02a58bcec65d",
+  "slug": "sverlo-3-0mm-tverdosplavnoe-3d-bez-podvoda-sozh-sp-x800030300-vhm-po-stali-chugunu-nerzh-i-zharoproch-stali-ah00001",
+  "name": "Сверло 3.0мм твердосплавное 3D без подвода СОЖ. SP-X800030300 VHM по стали, чугуну, нерж. и жаропроч.стали",
+  "sku": "ah00001",
+  "section": "Металлорежущий инструмент > Сверла > Сверла твердосплавные",
+  "category": "Сверла твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла твердосплавные",
+  "stock": 34,
+  "specs": {
+   "Диаметр": "3 мм",
+   "Марка стали": "Твердый сплав",
+   "Глубина сверления": "3D",
+   "Подвод СОЖ": "Наружный",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, жаропрочная сталь, чугун"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "feb9a3cc-87c1-4774-b656-9e7aee3f7340",
+  "slug": "sverlo-3-0mm-tverdosplavnoe-5d-bez-podvoda-sozh-sp-x800050300-vhm-po-stali-chugunu-nerzh-i-zharoproch-stali-ah00343",
+  "name": "Сверло 3.0мм твердосплавное 5D без подвода СОЖ. SP-X800050300 VHM по стали, чугуну, нерж. и жаропроч.стали",
+  "sku": "ah00343",
+  "section": "Металлорежущий инструмент > Сверла > Сверла твердосплавные",
+  "category": "Сверла твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла твердосплавные",
+  "stock": 33,
+  "specs": {
+   "Диаметр": "3 мм",
+   "Марка стали": "Твердый сплав",
+   "Глубина сверления": "5D",
+   "Подвод СОЖ": "Наружный",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, жаропрочная сталь, чугун"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b69cc14b-0424-4566-b528-e0967bb56722",
+  "slug": "sverlo-4-2mm-tverdosplavnoe-3d-bez-podvoda-sozh-sp-x800030420-vhm-po-stali-chugunu-nerzh-i-zharoproch-stali-ah00013",
+  "name": "Сверло 4.2мм твердосплавное 3D без подвода СОЖ. SP-X800030420 VHM по стали, чугуну, нерж. и жаропроч.стали",
+  "sku": "ah00013",
+  "section": "Металлорежущий инструмент > Сверла > Сверла твердосплавные",
+  "category": "Сверла твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла твердосплавные",
+  "stock": 33,
+  "specs": {
+   "Диаметр": "4.2 мм",
+   "Марка стали": "Твердый сплав",
+   "Глубина сверления": "3D",
+   "Подвод СОЖ": "Наружный",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, жаропрочная сталь, чугун"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b3b1e916-933d-4fca-abe1-7c0841f55552",
+  "slug": "derzhavka-tokarnaya-mcbnl3232p16-ht00409",
+  "name": "Державка токарная MCBNL3232P16",
+  "sku": "ht00409",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 17,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Сечение державки": "32х32 мм",
+   "Исполнение": "Левая",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "16"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8f3346ef-227d-4b74-bcc7-1a1d9dc7347d",
+  "slug": "derzhavka-tokarnaya-mcbnr3232p16-ht00387",
+  "name": "Державка токарная MCBNR3232P16",
+  "sku": "ht00387",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 12,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Сечение державки": "32х32 мм",
+   "Исполнение": "Правая",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "16"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f515b1d6-7996-4ca7-bd3d-74ca2b009d08",
+  "slug": "derzhavka-tokarnaya-mcmnn3232p16-ht00431",
+  "name": "Державка токарная MCMNN3232P16",
+  "sku": "ht00431",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 12,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Сечение державки": "32х32 мм",
+   "Исполнение": "Нейтральная",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "16"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5a74a11f-efe5-4da7-81cc-06301476c5da",
+  "slug": "derzhavka-tokarnaya-mcbnl3232p12-ht00408",
+  "name": "Державка токарная MCBNL3232P12",
+  "sku": "ht00408",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 11,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Сечение державки": "32х32 мм",
+   "Исполнение": "Левая",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "12"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bb001e57-0d5f-4705-b75e-eb267e498b45",
+  "slug": "derzhavka-rezbofrezernaya-sr0017h14-ht00175",
+  "name": "Державка резьбофрезерная SR0017H14",
+  "sku": "ht00175",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки резьбовые",
+  "category": "Державки резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки резьбовые",
+  "stock": 10,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "432b4d05-9b7f-4caf-b4db-7211d5bd534f",
+  "slug": "derzhavka-rezbofrezernaya-smt18-20k16-ht00179",
+  "name": "Державка резьбофрезерная SMT18-20K16",
+  "sku": "ht00179",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки резьбовые",
+  "category": "Державки резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки резьбовые",
+  "stock": 2,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d93d4335-2244-4612-a7a1-dd122310afcc",
+  "slug": "klyuch-shestigrannyi-l5-ht02153",
+  "name": "Ключ шестигранный L5",
+  "sku": "ht02153",
+  "section": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "category": "Запасные части к державкам",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "stock": 82,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "98e82664-d1da-406f-a08c-15b586b6e345",
+  "slug": "shpilki-pod-derzhavki-510-ht02145",
+  "name": "Шпильки под державки 510",
+  "sku": "ht02145",
+  "section": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "category": "Запасные части к державкам",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "stock": 76,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]
