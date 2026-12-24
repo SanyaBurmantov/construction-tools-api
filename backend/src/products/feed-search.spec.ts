@@ -222,4 +222,17 @@ describe('code search SQL', () => {
       } else expect(sql).not.toContain('regexp_replace');
     },
   );
+
+  it('ничего не нашлось — повтор в русской раскладке', async () => {
+    const { service } = setupSearch();
+    const query = jest
+      .spyOn(service as never, 'withTrigramThreshold' as never)
+      .mockResolvedValueOnce([] as never)
+      .mockResolvedValueOnce([{ id: 'a' }] as never);
+    expect(await service.rankedMatchIds('jndthnrf')).toEqual(['a']);
+    const { values } = (
+      query.mock.calls[1] as unknown as [{ values: unknown[] }]
+    )[0];
+    expect(values).toContain('%отвертка%');
+  });
 });

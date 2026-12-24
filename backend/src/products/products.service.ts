@@ -22,6 +22,7 @@ import { Prisma } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { ProductFilterDto } from './dto/product-filter-dto';
 import { SpecSelection, parseSpecFilter } from './spec-filter';
+import { fromLatinLayout } from '../common/utils/keyboard-layout';
 import { searchVariants } from '../common/utils/transliterate';
 import { gostToDinTerms } from './gost-din';
 import {
@@ -1197,7 +1198,7 @@ export class ProductService {
       this.searchCache.set(key, hit);
       return hit.ids;
     }
-    const ids = this.queryRankedMatchIds(key);
+    const ids = this.matchOrRetype(key);
     const entry = { at: now, ids };
     this.searchCache.set(key, entry);
     // Keep only modest lists, and drop a failed query so the next call retries.
@@ -1216,6 +1217,14 @@ export class ProductService {
       this.searchCache.delete(oldest);
     }
     return ids;
+  }
+
+  /** Nothing found: perhaps a Russian word typed in the Latin layout. */
+  private async matchOrRetype(term: string): Promise<string[] | null> {
+    const ids = await this.queryRankedMatchIds(term);
+    if (ids === null || ids.length) return ids;
+    const retyped = fromLatinLayout(term);
+    return retyped ? this.queryRankedMatchIds(retyped) : ids;
   }
 
   /**
