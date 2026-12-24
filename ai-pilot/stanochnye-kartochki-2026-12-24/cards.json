@@ -1,0 +1,1901 @@
+[
+ {
+  "id": "94c905ce-67fb-4a10-8167-f9ad0ffefa19",
+  "slug": "sverlo-korpusnoe-14-0mm-c25-3d14-45sp05-db03272",
+  "name": "Сверло корпусное 14.0мм C25-3D14-45SP05",
+  "sku": "db03272",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 85,
+  "specs": {
+   "Пластины": "SP05",
+   "Диаметр": "14 мм",
+   "Хвостовик": "25 мм",
+   "Глубина сверления": "3D"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "074d6457-5e2d-436b-babb-929c4e14870b",
+  "slug": "sverlo-10-2mm-kh-r6m5-ds20102",
+  "name": "Сверло 10.2мм кх Р6М5",
+  "sku": "ds20102",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 1644,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "10.2 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5ff48058-c07a-436c-97c0-afb50ee8a635",
+  "slug": "metchik-m-r-m10h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00070",
+  "name": "Метчик м/р М10х1,5 Р6М5(4341) ГОСТ 3266-81 для скв. с прох. хв.",
+  "sku": "мт00070",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 3278,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5",
+   "Резьба": "М10х1.5",
+   "Направление резьбы": "Правая",
+   "Стандарт": "ГОСТ 3266-81",
+   "Вид": "Машинно-ручной"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e730db7d-bdf9-4754-b269-62b2819c21d4",
+  "slug": "sverlo-1-15mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-da00262",
+  "name": "Сверло 1.15мм цх вышлифованное Класс А1 Р6М5/М2",
+  "sku": "da00262",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 2049,
+  "specs": {
+   "Класс точности": "А1",
+   "Марка стали": "Р6М5",
+   "Диаметр": "1.15 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7b9ab114-3771-4078-9dc8-f20599df0ef1",
+  "slug": "sverlo-0-5mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00005",
+  "name": "Сверло 0.5мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "sku": "dc00005",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 9104,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1",
+   "Диаметр": "0.5 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "882957a4-c603-4519-a14d-a8c28bc1d9cb",
+  "slug": "sverlo-10-5mm-tverdosplavnoe-3d-bez-podvoda-sozh-sp-x800031050-vhm-po-stali-chugunu-nerzh-i-zharoproch-stali-ah00076",
+  "name": "Сверло 10.5мм твердосплавное 3D без подвода СОЖ. SP-X800031050 VHM по стали, чугуну, нерж. и жаропроч.стали",
+  "sku": "ah00076",
+  "section": "Металлорежущий инструмент > Сверла > Сверла твердосплавные",
+  "stock": 39,
+  "specs": {
+   "Марка стали": "Твердый сплав",
+   "Глубина сверления": "3D",
+   "Подвод СОЖ": "Наружный",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, жаропрочная сталь, чугун",
+   "Диаметр": "10.5 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "94e4ceb2-fad3-49bb-974a-524f1ffca546",
+  "slug": "borfreza-d121006-sfericheskaya-dvoinaya-nasechka-vk8-cu00323",
+  "name": "Борфреза D121006, сферическая, двойная насечка ВК8",
+  "sku": "cu00323",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 1430,
+  "specs": {
+   "Насечка": "Двойная",
+   "Длина головки": "10 мм",
+   "Хвостовик": "6 мм",
+   "Диаметр головки": "12 мм",
+   "Форма": "Сферическая"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "02d7918b-9df8-4f65-86bb-bb260ea62984",
+  "slug": "freza-tverdosplavnaya-2-5mm-l-50-l-7-hv-4-z3-45-po-alyuminiyu-i-cvet-metallam-bral-3e-d2-5-ah02587",
+  "name": "Фреза твердосплавная 2.5мм (L=50, l=7, хв=4) Z3 45° по алюминию и цвет.металлам BRAL-3E-D2.5",
+  "sku": "ah02587",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 200,
+  "specs": {
+   "Рабочая длина": "7 мм",
+   "Марка стали": "Твердый сплав",
+   "Общая длина": "50 мм",
+   "Диаметр": "2.5 мм",
+   "Число зубьев": "3",
+   "Обрабатываемый материал": "Алюминий",
+   "Вид": "Концевая",
+   "Хвостовик": "4 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "010959aa-66da-4264-93c5-59bcdac68ca6",
+  "slug": "metchik-m-r-m12h1-75-r6m5k5-hss-e-din376-ticn-s-vintovoi-kanavkoi-tn40095",
+  "name": "Метчик м/р М12х1,75 Р6М5К5/HSS-E DIN376 TiCN, с винтовой канавкой",
+  "sku": "tn40095",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 780,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Отверстие": "Глухое",
+   "Покрытие": "TiCN",
+   "Резьба": "М12х1.75",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2e1d3c02-3816-4d61-97ca-87bc90ad1173",
+  "slug": "metchik-m-r-m10h1-5-r6m5k5-hss-e-din371-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40085",
+  "name": "Метчик м/р М10х1,5 Р6М5К5/HSS-E DIN371 TiCN, с прямой канавкой, с подточкой",
+  "sku": "tn40085",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 537,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Направление резьбы": "Правая",
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5К5",
+   "Резьба": "М10х1.5",
+   "Покрытие": "TiCN"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "65f01393-204e-4a7e-b20f-2671eb338574",
+  "slug": "metchik-m-r-m10h1-5-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00181",
+  "name": "Метчик м/р М10х1,5 Р6М5(4341) ГОСТ 3266-81 к-т 2 шт. с прох. хв.",
+  "sku": "мт00181",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические комплекты",
+  "stock": 2324,
+  "specs": {
+   "Стандарт": "ГОСТ 3266-81",
+   "Вид": "Машинно-ручной",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5",
+   "Резьба": "М10х1.5",
+   "Комплект": "2 шт."
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d0cce1eb-8818-4226-8599-32b1123feddb",
+  "slug": "derzhavka-dlya-sverla-c50-d40-165-db03395",
+  "name": "Державка для сверла C50-D40-165",
+  "sku": "db03395",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 7,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ec2ce71c-043f-4c37-80e1-9493691a9a15",
+  "slug": "plashka-metricheskaya-m16h2-0-f45-9hs-gost-9740-pl00155",
+  "name": "Плашка метрическая М16х2,0 (Ф45) 9ХС Гост 9740",
+  "sku": "пл00155",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 5070,
+  "specs": {
+   "Стандарт": "ГОСТ 9740",
+   "Марка стали": "9ХС",
+   "Направление резьбы": "Правая",
+   "Резьба": "М16х2"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "17be39a0-ab05-4174-a3a8-5ad7dbe95228",
+  "slug": "metchik-ruchn-m10h1-5-9hs-k-t-2-sht-s-proh-hv-mt00543",
+  "name": "Метчик ручн. М10х1,5 9ХС к-т 2 шт. с прох. хв.",
+  "sku": "мт00543",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 6211,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Комплект": "2 шт.",
+   "Резьба": "М10х1.5",
+   "Марка стали": "9ХС",
+   "Вид": "Ручной"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a7a447c0-bc2b-425f-9c02-45bf6bf56fca",
+  "slug": "sverlo-2-0mm-ch-klass-v-r6m5-hss-dn00020",
+  "name": "Сверло 2.0мм цх Класс В Р6М5/HSS",
+  "sku": "dn00020",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс В",
+  "stock": 1682,
+  "specs": {
+   "Класс точности": "В",
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "2 мм",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d93be8fb-295f-4fc6-ba67-f6cee99e93f4",
+  "slug": "metchik-gaechnyi-m10h1-5-r6m5-gost-1604-71-mt00625",
+  "name": "Метчик гаечный М10х1,5 Р6М5 ГОСТ 1604-71",
+  "sku": "мт00625",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 916,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М10х1.5",
+   "Стандарт": "ГОСТ 1604-71",
+   "Марка стали": "Р6М5",
+   "Вид": "Гаечный"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d9e1cf47-d624-4812-86ac-9bfd7615bd62",
+  "slug": "opravka-dlya-torcevyh-frez-din69871-sk40-fmb16-45-pogreshnost-0-005-fx10014",
+  "name": "Оправка для торцевых фрез DIN69871 SK40-FMB16-45 (погрешность 0.005）",
+  "sku": "fx10014",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 29,
+  "specs": {
+   "Вылет": "45 мм",
+   "Конус": "SK40",
+   "Посадка фрезы": "16 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6c05be90-7518-4a19-9657-0888f0d0e789",
+  "slug": "derzhavka-tokarnaya-msbnl3232p12-ht00480",
+  "name": "Державка токарная MSBNL3232P12",
+  "sku": "ht00480",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 18,
+  "specs": {
+   "Размер пластины": "12",
+   "Назначение": "Наружное точение",
+   "Форма пластины": "Квадрат",
+   "Сечение державки": "32х32 мм",
+   "Исполнение": "Левая"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c60caa3c-945c-493f-b125-5b1f6554448b",
+  "slug": "plastina-tverdosplavnaya-spgt060204-dg-at9030-mi01090",
+  "name": "Пластина твердосплавная SPGT060204 DG, AT9030",
+  "sku": "mi01090",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 1063,
+  "specs": {
+   "Форма пластины": "Квадрат",
+   "Тип пластины": "SPGT",
+   "Радиус при вершине": "0.4 мм",
+   "Размер пластины": "602"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "581148a3-e68f-429a-a80b-4676152288c6",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt30-ckb3-80-sh00090",
+  "name": "Оправка для расточных головок BT30-CKB3-80",
+  "sku": "sh00090",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 28,
+  "specs": {
+   "Вылет": "80 мм",
+   "Соединение": "CKB3",
+   "Конус": "BT30"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0b8d866a-a807-4288-9f3a-58e0e41ab2d7",
+  "slug": "nabor-cang-er40-4-26mm-23pcs-plastik-keis-cb20008",
+  "name": "Набор цанг ER40 (4-26mm) -23pcs пластик.кейс",
+  "sku": "cb20008",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 241,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1c748dc7-e646-4079-a15f-6102d351b547",
+  "slug": "sverlo-koronchatoe-po-metallu-21h55mm-r6m5-m2-hv-weldon-19mm-cw00145",
+  "name": "Сверло корончатое по металлу 21х55мм Р6М5/М2 хв.Weldon 19mm",
+  "sku": "cw00145",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 181,
+  "specs": {
+   "Диаметр": "21 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c2ee1a1a-5ba6-4eca-ac6b-bdd617ef0dc8",
+  "slug": "opravka-dlya-koncevyh-frez-din2080-nt40-mtb4-90-pogreshnost-0-005-sh00081",
+  "name": "Оправка для концевых фрез DIN2080 NT40-MTB4-90 (погрешность 0.005）",
+  "sku": "sh00081",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 40,
+  "specs": {
+   "Вылет": "90 мм",
+   "Конус": "NT40"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "151069c4-a8cf-4499-b115-2ab7a4644338",
+  "slug": "plashka-dyuimovaya-1-4-28-unf-60-9xc-du14028",
+  "name": "Плашка дюймовая 1/4-28 UNF 60° 9XC",
+  "sku": "du14028",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 1313,
+  "specs": {
+   "Резьба": "1/4-28 UNF",
+   "Марка стали": "9ХС"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c2cb3216-1e10-4018-8dfe-08451bc54cb7",
+  "slug": "razvertka-10n7-ruchnaya-cilindricheskaya-9hs-re01007",
+  "name": "Развертка 10Н7 ручная цилиндрическая 9ХС",
+  "sku": "re01007",
+  "section": "Металлорежущий инструмент > Развертки > Развертки ручные",
+  "stock": 2031,
+  "specs": {
+   "Поле допуска": "Н7",
+   "Марка стали": "9ХС",
+   "Диаметр": "10 мм",
+   "Вид": "Ручная"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8fc410ca-85e3-4d1e-9010-9baeb6caa9b9",
+  "slug": "metchik-m-r-m10h1-5-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00237",
+  "name": "Метчик м/р М10х1,5 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "sku": "мт00237",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 297,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное",
+   "Резьба": "М10х1.5",
+   "Стандарт": "ГОСТ 3266-81"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4160bd3a-b1b7-4968-833a-c42b0306bc85",
+  "slug": "plashka-metricheskaya-m16h2-0-f45-r6m5-6g-gost-9740-71-pl00156",
+  "name": "Плашка метрическая М16х2,0 (Ф45) Р6М5 6g ГОСТ 9740-71",
+  "sku": "пл00156",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические Р6М5",
+  "stock": 1510,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 9740-71",
+   "Резьба": "М16х2",
+   "Направление резьбы": "Правая"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "34b8f8ac-7a4f-4ce2-b9d8-0c45717cc410",
+  "slug": "derzhavka-tokarnaya-s06m-stubr06-12-ht02163",
+  "name": "Державка токарная S06M-STUBR06-12",
+  "sku": "ht02163",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 24,
+  "specs": {
+   "Исполнение": "Правая",
+   "Диаметр державки": "6 мм",
+   "Назначение": "Растачивание",
+   "Размер пластины": "6",
+   "Форма пластины": "Треугольник"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cbd9a24e-6ca0-4cbd-963e-91e8c18c1324",
+  "slug": "metchik-m-r-tr12x4-r6m5-4341-s-proh-hv-mt00641",
+  "name": "Метчик м/р Tr12x4 Р6М5(4341) с прох. хв.",
+  "sku": "мт00641",
+  "section": "Металлорежущий инструмент > Метчики > Метчики для трапецеидальной резьбы",
+  "stock": 48,
+  "specs": {
+   "Резьба": "Tr12х4",
+   "Марка стали": "Р6М5",
+   "Вид": "Машинно-ручной",
+   "Направление резьбы": "Правая"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d5a30e5b-9be5-4388-b6f2-6d9f47146f56",
+  "slug": "sverlo-3-2mm-ch-dlinnoe-vyshlifovannoe-klass-a1-r6m5-m2-dk00032",
+  "name": "Сверло 3.2мм цх длинное вышлифованное Класс А1 Р6М5/M2",
+  "sku": "dk00032",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "stock": 210,
+  "specs": {
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "3.2 мм",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ebf09b66-d663-48e9-919e-4144fcf0dde4",
+  "slug": "tiski-stanochnye-136mm-s-otkr-vintom-povorotnye-qb136-mv10140",
+  "name": "Тиски станочные 136мм с откр.винтом поворотные QB136",
+  "sku": "mv10140",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "stock": 208,
+  "specs": {
+   "Ширина губок": "136 мм",
+   "Вид": "Поворотные"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a70d89d5-c466-4b73-8a65-f1f8933a926b",
+  "slug": "plashka-s-kobaltom-m8-0h1-25-r6m5k5-m35-gost-9740-71-pl00285",
+  "name": "Плашка с кобальтом М8,0х1,25 Р6М5К5/M35 ГОСТ 9740-71",
+  "sku": "пл00285",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические Р6М5К5",
+  "stock": 1023,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Стандарт": "ГОСТ 9740-71",
+   "Направление резьбы": "Правая",
+   "Резьба": "М8х1.25"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "52c9b81c-4972-4f72-a3b8-ef28b6e60956",
+  "slug": "koronka-tverdosplavnaya-po-metallu-33mm-s-plastinami-vk8-cw00020",
+  "name": "Коронка твердосплавная по металлу 33мм с пластинами ВК8",
+  "sku": "cw00020",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 861,
+  "specs": {
+   "Режущая часть": "ВК8",
+   "Диаметр": "33 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2bedc873-d6df-46bb-b5c2-3d460ab89895",
+  "slug": "kulachki-pryamye-250mm-gost-celnye-kalenye-s-10mm-s-28mm-ce00049",
+  "name": "Кулачки прямые 250мм ГОСТ цельные, каленые, S-10мм, С-28мм",
+  "sku": "ce00049",
+  "section": "Станочная оснастка и приспособления > Патроны токарные > Кулачки к патронам токарным",
+  "stock": 480,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5d4c2bb0-ce02-4257-865e-340970a65dc5",
+  "slug": "zenkovka-90-20-0mm-r6m5-z-6-c-h-zn00013",
+  "name": "Зенковка 90°, 20.0мм, Р6М5, z-6, ц/х",
+  "sku": "зн00013",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 2397,
+  "specs": {
+   "Диаметр": "20 мм",
+   "Число зубьев": "6",
+   "Марка стали": "Р6М5",
+   "Угол": "90°",
+   "Хвостовик": "Цилиндрический"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1ee4e234-d004-455a-a124-b418065d5de8",
+  "slug": "opravka-km3-b18-dlya-sverlilnogo-patrona-gost-2682-86-fx00318",
+  "name": "Оправка KM3 B18 для сверлильного патрона ГОСТ 2682-86",
+  "sku": "fx00318",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 1488,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2afef8da-4a74-4cb9-8946-e298f06e99d6",
+  "slug": "sverlo-4-5h32h65mm-c-h-k40-celnoe-df10045",
+  "name": "Сверло 4.5х32х65мм ц/х, К40 цельное",
+  "sku": "df10045",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 55,
+  "specs": {
+   "Марка стали": "Твердый сплав К40",
+   "Диаметр": "4.5 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "80504b1e-353a-4b48-beb0-8b794542f2d9",
+  "slug": "patron-cangovyi-mtb5-er32-70-0-003-cc00169",
+  "name": "Патрон цанговый MTB5 ER32-70 (0.003)",
+  "sku": "cc00169",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 38,
+  "specs": {
+   "Вылет": "70 мм",
+   "Цанга": "ER32",
+   "Крепление конуса": "Шомпол",
+   "Конус": "Морзе КМ5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7607c17a-cba1-4d33-a9ce-9bf3c590c5c7",
+  "slug": "razvertka-3h7-5-mashinnaya-c-h-r6m5-m2-re10001",
+  "name": "Развертка 3H7 5° машинная ц/х Р6М5/М2",
+  "sku": "re10001",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 96,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "3 мм",
+   "Вид": "Машинная",
+   "Поле допуска": "Н7",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "40edc111-8e31-480c-a410-510fb6b54b25",
+  "slug": "plashka-trubnaya-g-1-2-9hs-gost-9740-71-pl00317",
+  "name": "Плашка трубная G 1/2 9ХС Гост 9740-71",
+  "sku": "пл00317",
+  "section": "Металлорежущий инструмент > Плашки > Плашки трубные G, конические K, R",
+  "stock": 1831,
+  "specs": {
+   "Резьба": "G 1/2 9",
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740-71"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b84c1285-d29a-41e8-a49a-b6d0b18cb278",
+  "slug": "metchik-trubnyi-m-r-g3-8-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00294",
+  "name": "Метчик трубный м/р G3/8 Р6М5(4341) ГОСТ 3266-81 для скв. с прох. хв.",
+  "sku": "мт00294",
+  "section": "Металлорежущий инструмент > Метчики > Метчики трубные G (BSP)",
+  "stock": 439,
+  "specs": {
+   "Резьба": "G3/8",
+   "Отверстие": "Сквозное",
+   "Стандарт": "ГОСТ 3266-81",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b3703ceb-b9dd-40e8-bfa0-ccb528b888d5",
+  "slug": "sverlo-12-5x51x102mm-ch-korotkoe-vyshlifovannoe-a1-gost-4010-77-r6m5-upakovka-5sht-dc00574",
+  "name": "Сверло 12.5x51x102мм цх короткое вышлифованное А1 ГОСТ 4010-77 Р6М5 (упаковка 5шт)",
+  "sku": "dc00574",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком короткие класс А1 ГОСТ 4010-77",
+  "stock": 77,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Цилиндрический",
+   "Стандарт": "ГОСТ 4010-77",
+   "Диаметр": "12.5 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c0c2b4a7-9039-4307-aa0d-5119b63a9888",
+  "slug": "centr-vrashchayushchiisya-a-1-5-h-d80mm-gost-8742-75-cr00005",
+  "name": "Центр вращающийся A-1-5-H D80мм ГОСТ 8742-75",
+  "sku": "cr00005",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 913,
+  "specs": {
+   "Вид": "Вращающийся",
+   "Конус Морзе": "КМ5",
+   "Стандарт": "ГОСТ 8742-75"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "494fd964-585a-4a7f-8bab-c9971515cc2d",
+  "slug": "plastina-dlya-sverla-perovogo-sbornogo-130mm-r6m5-gost-25526-82-mi00339",
+  "name": "Пластина для сверла перового сборного 130мм Р6М5 ГОСТ 25526-82",
+  "sku": "mi00339",
+  "section": "Металлорежущий инструмент > Сверла > Сверла перовые сборные",
+  "stock": 94,
+  "specs": {
+   "Стандарт": "ГОСТ 25526-82"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8df071db-c9b5-4039-b95a-1148f092a7bf",
+  "slug": "metchik-dyuimovyi-m-r-unc-1-2-13-r6m5-4341-dlya-skv-s-proh-hv-mt00318",
+  "name": "Метчик дюймовый м/р UNC 1/2-13 Р6М5(4341) для скв. с прох. хв.",
+  "sku": "мт00318",
+  "section": "Металлорежущий инструмент > Метчики > Метчики дюймовые UNC/UNF",
+  "stock": 675,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Резьба": "UNC 1/2-13",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4bf85170-a624-4025-b090-0fdb2c7f63d2",
+  "slug": "metchik-m-r-m6-0h1-0-r6m5k5-tin-besstruzhechnyi-tn40235",
+  "name": "Метчик м/р М6,0х1,0 Р6М5К5 TiN, бесстружечный",
+  "sku": "tn40235",
+  "section": "Металлорежущий инструмент > Метчики > Метчики бесстружечные",
+  "stock": 890,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5К5",
+   "Резьба": "М6х1",
+   "Вид": "Бесстружечный",
+   "Покрытие": "TiN"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3aaa73e8-ac80-4edf-8399-b357993dec86",
+  "slug": "freza-otreznaya-50h2-5h13-tip-2-z-32-r6m5-m2-cm40083",
+  "name": "Фреза отрезная 50х2.5х13 тип 2 Z=32 Р6М5/M2",
+  "sku": "cm40083",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы отрезные",
+  "stock": 71,
+  "specs": {
+   "Диаметр": "50 мм",
+   "Ширина": "2.5 мм",
+   "Число зубьев": "32",
+   "Посадочное отверстие": "13 мм",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e79afc66-7827-4005-bc26-ba78cd487292",
+  "slug": "plastina-tverdosplavnaya-16nr1-50iso-dm215-mi00057",
+  "name": "Пластина твердосплавная 16NR1.50ISO, DM215",
+  "sku": "mi00057",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины тс. резьбовые",
+  "stock": 178,
+  "specs": {
+   "Шаг резьбы": "1.5 мм",
+   "Назначение": "Внутренняя резьба",
+   "Размер пластины": "16"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "daa1ac63-7fcb-492e-9243-aaa53bd154c4",
+  "slug": "derzhatel-plastiny-enh6-1-tp1103-hp00021",
+  "name": "Держатель пластины ENH6-1 TP1103",
+  "sku": "hp00021",
+  "section": "Металлорежущий инструмент > Расточные системы > Держатели пластин для расточных головок",
+  "stock": 67,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6a90c2be-5cf1-4b33-9273-2ab27d9f26d2",
+  "slug": "plashka-metricheskaya-m5-0h0-8-lh-9hs-gost-9740-dl05080",
+  "name": "Плашка метрическая М5,0х0,8 Lh 9ХС Гост 9740",
+  "sku": "dl05080",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические левые Lh",
+  "stock": 1528,
+  "specs": {
+   "Направление резьбы": "Левая",
+   "Стандарт": "ГОСТ 9740",
+   "Марка стали": "9ХС",
+   "Резьба": "М5х0.8"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ba586ade-00a7-4cc2-81f7-d1d5451c06e3",
+  "slug": "patron-cangovyi-sk40-er32-100-0-003-g2-5-20crmnti-bt00634",
+  "name": "Патрон цанговый SK40-ER32-100 0.003 G2.5 20CrMnTi",
+  "sku": "бт00634",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 28,
+  "specs": {
+   "Вылет": "100 мм",
+   "Цанга": "ER32",
+   "Балансировка": "G2.5",
+   "Конус": "SK40"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "da2bd9f4-6fef-4b0f-bb15-1ff3766d36af",
+  "slug": "sverlo-centrovochnoe-3-15mm-d-8-0mm-r6m5-tip-a-de00031",
+  "name": "Сверло центровочное 3.15мм (D-8.0мм) Р6М5 тип А",
+  "sku": "de00031",
+  "section": "Металлорежущий инструмент > Сверла > Сверла центровочные",
+  "stock": 7752,
+  "specs": {
+   "Тип": "А",
+   "Диаметр хвостовика": "8 мм",
+   "Диаметр": "3.15 мм",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2fa19fcb-438c-43b3-8ff8-3f8468d663f5",
+  "slug": "freza-s-perem-spiralyu-6-6-12-50-r0-3-hrc60-c-h-k44-celnaya-mf70603",
+  "name": "Фреза с перем.спиралью 6*6*12*50*R0.3 HRC60 ц/х, К44 цельная",
+  "sku": "mf70603",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые, K44 (ВК10ХОМ), высокопроизводительные",
+  "stock": 21,
+  "specs": {
+   "Твердость детали": "До HRC60",
+   "Вид": "Радиусная",
+   "Хвостовик": "Цилиндрический",
+   "Общая длина": "50 мм",
+   "Диаметр": "6 мм",
+   "Рабочая длина": "12 мм",
+   "Марка стали": "Твердый сплав К44"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9934a71d-a950-4bcb-998d-78381fb7ad3d",
+  "slug": "tokarnyi-blok-dlya-sverla-dk-sbha-20-25-ho00004",
+  "name": "Токарный блок для сверла DK (SBHA) 20-25",
+  "sku": "ho00004",
+  "section": "Станочная оснастка и приспособления > Держатели для токарной обработки",
+  "stock": 38,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2ac5373c-be4d-4989-83e7-1820c4618e4a",
+  "slug": "plastina-tverdosplavnaya-ccgx09t304-nl-pok434-mi00205",
+  "name": "Пластина твердосплавная CCGX09T304-NL, POK434",
+  "sku": "mi00205",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины токарные, по ISO",
+  "stock": 1135,
+  "specs": {
+   "Форма пластины": "Ромб 80°",
+   "Тип пластины": "CCGX",
+   "Радиус при вершине": "0.4 мм",
+   "Размер пластины": "09T3"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cef0586c-7154-4375-82ce-8a6770a73ca9",
+  "slug": "rastochnaya-golovka-ckb3-ewn3260-40-bh00008",
+  "name": "Расточная головка CKB3-EWN3260-40",
+  "sku": "bh00008",
+  "section": "Металлорежущий инструмент > Расточные системы > Расточные головки чистовые",
+  "stock": 97,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6d5a63ca-68f5-4396-93f9-4c4af4b6039a",
+  "slug": "klyuch-shestigrannyi-l4-ht02105",
+  "name": "Ключ шестигранный L4",
+  "sku": "ht02105",
+  "section": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "stock": 83,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6fcaff9c-c9d5-4d22-88d3-5a71c97563a8",
+  "slug": "razvertka-5h7-ch-s-vintovoi-kanavkoi-r6m5-m2-re10068",
+  "name": "Развертка 5H7 цх с винтовой канавкой Р6М5/M2",
+  "sku": "re10068",
+  "section": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "stock": 429,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Вид": "С винтовой канавкой",
+   "Поле допуска": "Н7",
+   "Марка стали": "Р6М5",
+   "Диаметр": "5 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a2ca7e11-b266-4215-8910-04ae912ee41f",
+  "slug": "rastochnaya-golovka-ckb4-twn4154-50-bh00015",
+  "name": "Расточная головка CKB4-TWN4154-50",
+  "sku": "bh00015",
+  "section": "Металлорежущий инструмент > Расточные системы > Расточные головки черновые",
+  "stock": 139,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d688d11d-09d5-4ff1-ac19-0d5c3f597baf",
+  "slug": "patron-tokarnyi-250mm-7100-0035p-gost-2675-80-pryam-i-obr-kulachki-ch25350",
+  "name": "Патрон токарный 250мм 7100-0035П ГОСТ 2675-80 прям.и обр. кулачки",
+  "sku": "ch25350",
+  "section": "Станочная оснастка и приспособления > Патроны токарные > Патроны 3-х кулачковые",
+  "stock": 295,
+  "specs": {
+   "Диаметр": "250 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3f3fe8c6-7119-4240-86c9-c0f8eedec96f",
+  "slug": "patron-psr-10-1-2-20unf-s-klyuchom-cd01020",
+  "name": "Патрон ПСР-10 1/2-20UNF с ключом",
+  "sku": "cd01020",
+  "section": "Станочная оснастка и приспособления > Патроны сверлильные",
+  "stock": 627,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "45bebd79-61d4-4288-905f-ccd6e1c8cd0f",
+  "slug": "nozh-13-13-3-45mm-dlya-r300-gm00046",
+  "name": "Нож 13*13*3.45мм для R300",
+  "sku": "gm00046",
+  "section": "Станочная оснастка и приспособления > Станки заточные",
+  "stock": 50,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9b2cdb0e-8349-4280-b6bf-939c458a627c",
+  "slug": "plastina-tverdosplavnaya-tdc4-pm310-mi00022",
+  "name": "Пластина твердосплавная TDC4, PM310",
+  "sku": "mi00022",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины отрезные и канавочные",
+  "stock": 147,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "07558875-f80c-462a-82b6-79ac08db516d",
+  "slug": "vtulka-perehodnaya-2-1-s-lapkoi-as10021",
+  "name": "Втулка переходная 2/1 с лапкой",
+  "sku": "as10021",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 1834,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "89b1c5bc-bffc-4f92-a57a-6d566fe9d236",
+  "slug": "vtulka-perehodnaya-25-06-pogreshnost-0-02-as30001",
+  "name": "Втулка переходная 25-06 (погрешность 0.02）",
+  "sku": "as30001",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "stock": 249,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c311630d-7817-4752-a31b-00cdca73be46",
+  "slug": "metchik-konicheskii-m-r-k1-4-r6m5-4341-gost-6227-80-dlya-skv-s-proh-hv-mt00349",
+  "name": "Метчик конический м/р K1/4 Р6М5(4341) ГОСТ 6227-80 для скв. с прох. хв.",
+  "sku": "мт00349",
+  "section": "Металлорежущий инструмент > Метчики > Метчики конические K (NPT)",
+  "stock": 468,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 6227-80",
+   "Отверстие": "Сквозное",
+   "Резьба": "K1/4"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "228ea4c9-bf5f-4e01-b4ed-ebc971da5b33",
+  "slug": "konus-termousadochnogo-patrona-bt40-tsf12-45-bt04909",
+  "name": "Конус термоусадочного патрона BT40-TSF12-45",
+  "sku": "бт04909",
+  "section": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "stock": 1,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f86d4624-cfc1-4ce3-ab73-ef5cd44701ab",
+  "slug": "stol-povorotnyi-gorizontalno-vertikalnyi-tsl-320-d320-rt00016",
+  "name": "Стол поворотный горизонтально-вертикальный TSL 320 D320",
+  "sku": "rt00016",
+  "section": "Станочная оснастка и приспособления > Столы поворотные",
+  "stock": 14,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "37db0877-328a-4eca-946c-7c8fc1486340",
+  "slug": "metchik-konicheskii-m-r-rc1-2-r6m5-4341-gost-6227-80-dlya-skv-s-proh-hv-mt00352",
+  "name": "Метчик конический м/р Rc1/2 Р6М5(4341) ГОСТ 6227-80 для скв. с прох. хв.",
+  "sku": "мт00352",
+  "section": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "stock": 130,
+  "specs": {
+   "Стандарт": "ГОСТ 6227-80",
+   "Резьба": "Rc1/2",
+   "Марка стали": "Р6М5",
+   "Отверстие": "Сквозное"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e3d788d2-7a04-4f19-9a24-8750d9e8208a",
+  "slug": "metchik-m-r-m6-0h1-0-r6m5k5-tin-shahmatnyi-tn40224",
+  "name": "Метчик м/р М6,0х1,0 Р6М5К5 TiN, шахматный",
+  "sku": "tn40224",
+  "section": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "stock": 591,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М6х1",
+   "Направление резьбы": "Правая",
+   "Покрытие": "TiN"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "79232190-5c29-4f16-8019-472bb0b14b26",
+  "slug": "freza-diskovaya-3-h-storonnyaya-80h27h16-z18-r6m5-s-pryamym-zubom-ma00017",
+  "name": "Фреза дисковая 3-х сторонняя 80х27х16 Z18 Р6М5 с прямым зубом",
+  "sku": "ma00017",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "stock": 31,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Число зубьев": "18",
+   "Диаметр": "80 мм",
+   "Посадочное отверстие": "27 мм",
+   "Ширина": "16 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "57382900-1969-4ac1-815c-de4810c9e763",
+  "slug": "patron-cangovyi-bt40-er32-160-0-003-g2-5-20crmnti-bt00023",
+  "name": "Патрон цанговый BT40-ER32-160 0.003 G2.5 20CrMnTi",
+  "sku": "бт00023",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "stock": 32,
+  "specs": {
+   "Вылет": "160 мм",
+   "Конус": "BT40",
+   "Цанга": "ER32",
+   "Балансировка": "G2.5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4e543542-d321-4d67-9775-9797d0844e93",
+  "slug": "nabor-cang-er32g-m3-m16-9sht-pogreshnost-0-015-cb30058",
+  "name": "Набор цанг ER32G-М3-М16 - 9шт. (погрешность 0.015)",
+  "sku": "cb30058",
+  "section": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "stock": 63,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f841cc0b-339a-4312-9eba-7f0b6a4a5abb",
+  "slug": "plastina-tverdosplavnaya-tpgh080204l-at9030-db03294",
+  "name": "Пластина твердосплавная TPGH080204L AT9030",
+  "sku": "db03294",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для растачивания",
+  "stock": 269,
+  "specs": {
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "802",
+   "Радиус при вершине": "0.4 мм",
+   "Тип пластины": "TPGH"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "20bd2d0d-93d7-4868-af90-4cb964f56680",
+  "slug": "freza-koncevaya-16mm-l-117-l-32-km2-z2-k-h-r6m5-m2-mc01622",
+  "name": "Фреза концевая 16мм (L=117. l=32 КМ2) Z2 к/х Р6М5/М2",
+  "sku": "mc01622",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "stock": 63,
+  "specs": {
+   "Вид": "Концевая",
+   "Общая длина": "117 мм",
+   "Диаметр": "16 мм",
+   "Марка стали": "Р6М5",
+   "Рабочая длина": "32 мм",
+   "Число зубьев": "2",
+   "Хвостовик": "Конус Морзе КМ2"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9dcb6a92-21c2-47ec-8721-021639aadf30",
+  "slug": "patron-cangovyi-bt30-dc06-120-bt00179",
+  "name": "Патрон цанговый BT30-DC06-120",
+  "sku": "бт00179",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые DC",
+  "stock": 5,
+  "specs": {
+   "Конус": "BT30",
+   "Вылет": "120 мм",
+   "Хвостовик инструмента": "6 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2a9fc7ff-ef43-432c-bc52-f38889ac1b74",
+  "slug": "sverlo-10-0mm-ch-vyshlifovannoe-klass-a1-lh-r6m5-hss-upakovka-5sht-dc00841",
+  "name": "Сверло 10.0мм цх вышлифованное Класс А1 LH Р6М5/HSS (упаковка 5шт)",
+  "sku": "dc00841",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "stock": 260,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Цилиндрический",
+   "Направление": "Левое",
+   "Класс точности": "А1",
+   "Диаметр": "10 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "671d7e9f-e822-4aa5-9c13-da306a019757",
+  "slug": "delitelnaya-golovka-udg-250-f11-125a-universalnaya-polnaya-komplektaciya-patron-160mm-fw00125",
+  "name": "Делительная головка УДГ-250 (F11 125A) универсальная (полная комплектация, патрон 160мм)",
+  "sku": "fw00125",
+  "section": "Станочная оснастка и приспособления > Универсальные делительные головки (УДГ)",
+  "stock": 12,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3f411c51-0f9c-488a-8e49-46de7e5816fe",
+  "slug": "sverlo-4-0mm-ch-dvuhstoronnee-klass-a1-r6m5-m2-upakovka-10sht-dc00549",
+  "name": "Сверло 4.0мм цх двухстороннее Класс А1 Р6М5/M2 (упаковка 10шт)",
+  "sku": "dc00549",
+  "section": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "stock": 288,
+  "specs": {
+   "Класс точности": "А1",
+   "Марка стали": "Р6М5",
+   "Диаметр": "4 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0a02b54a-00c2-4d6e-9dd4-f7a8ac822568",
+  "slug": "korpusnaya-freza-ajx09-c25-25-200-2t-mb00032",
+  "name": "Корпусная фреза AJX09 C25-25-200-2T",
+  "sku": "mb00032",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "stock": 10,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "827f32ba-26c1-4477-8dcb-41ee8b5c8c57",
+  "slug": "derzhavka-tokarnaya-kanav-otrezn-ttel2020-4-0-ht00222",
+  "name": "Державка токарная канав./отрезн. TTEL2020-4.0",
+  "sku": "ht00222",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки отрезные и канавочные",
+  "stock": 24,
+  "specs": {
+   "Сечение державки": "20х20 мм",
+   "Назначение": "Отрезка и канавки",
+   "Исполнение": "Левая"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fc301e55-09a2-495b-937e-d19158f168e8",
+  "slug": "borshtanga-rastochnoi-rezec-ewb1616-65-ht00211",
+  "name": "Борштанга (Расточной резец) EWB1616-65",
+  "sku": "ht00211",
+  "section": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "stock": 14,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "86866c7c-4f6b-4eec-95e7-5218fbaed29b",
+  "slug": "koronka-bimetallicheskaya-po-metallu-68mm-m42-kobalt-8-cw00191",
+  "name": "Коронка биметаллическая по металлу 68мм М42 (Кобальт 8%)",
+  "sku": "cw00191",
+  "section": "Металлорежущий инструмент > Коронки > Коронки М42",
+  "stock": 69,
+  "specs": {
+   "Режущая часть": "М42",
+   "Диаметр": "68 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "39cdc57b-98a0-4212-bcb0-56fb4d867947",
+  "slug": "patron-cangovyi-din-2080-nt40-er20-70-pogreshnost-0-005-cc00057",
+  "name": "Патрон цанговый DIN 2080 NT40-ER20-70 (погрешность 0.005）",
+  "sku": "cc00057",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые NT",
+  "stock": 46,
+  "specs": {
+   "Конус": "NT40",
+   "Цанга": "ER20",
+   "Вылет": "70 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0958dbb1-d164-47ae-b39c-6b2652553060",
+  "slug": "plastina-tverdosplavnaya-rdmw1605mo-fm-pd5130-mi00095",
+  "name": "Пластина твердосплавная RDMW1605MO-FM PD5130",
+  "sku": "mi00095",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины фрезерные",
+  "stock": 292,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0f9d04dd-e4a8-418d-b2c5-47a92cfbcdf2",
+  "slug": "freza-koncevaya-6-6-15-50-5f-hrc50-alcrn-c-h-k40-celnaya-mf80606",
+  "name": "Фреза концевая 6*6*15*50 5F HRC50 AlCrN ц/х, К40 цельная",
+  "sku": "mf80606",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые, К40 (ВК10ОМ), AlTiN, AlCrN",
+  "stock": 18,
+  "specs": {
+   "Покрытие": "AlCrN",
+   "Твердость детали": "До HRC50",
+   "Марка стали": "Твердый сплав К40",
+   "Диаметр": "6 мм",
+   "Вид": "Концевая",
+   "Число зубьев": "5",
+   "Рабочая длина": "15 мм",
+   "Хвостовик": "Цилиндрический",
+   "Общая длина": "50 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d5f196be-0f8b-4a7d-8c5e-3223467a9db9",
+  "slug": "freza-sfericheskaya-12-12-30-75-2f-hrc45-altin-c-h-k40-celnaya-mf41202",
+  "name": "Фреза сферическая 12*12*30*75 2F HRC45 AlTiN ц/х, К40 цельная",
+  "sku": "mf41202",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "stock": 14,
+  "specs": {
+   "Рабочая длина": "30 мм",
+   "Хвостовик": "Цилиндрический",
+   "Вид": "Сферическая",
+   "Общая длина": "75 мм",
+   "Твердость детали": "До HRC45",
+   "Диаметр": "12 мм",
+   "Число зубьев": "2",
+   "Покрытие": "AlTiN",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6f3a69c0-7094-42e8-8eb8-3093b95d8337",
+  "slug": "nabor-sverl-2-5mm-5sht-2-3-4-5-6mm-po-metallu-s-tin-hss-hb5-tin-se00014",
+  "name": "Набор сверл 2-5мм (5шт. 2; 3; 4; 5; 6мм) по металлу с TiN HSS HB5-TiN",
+  "sku": "se00014",
+  "section": "Металлорежущий инструмент > Сверла > Сверла в наборе",
+  "stock": 132,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ffd8caa8-3ad7-4525-8d43-6df1ce2d97c1",
+  "slug": "nabor-metchikov-m3-m10-r6m5-kombinirovannyh-ta00278",
+  "name": "Набор метчиков М3-М10 Р6М5 комбинированных",
+  "sku": "ta00278",
+  "section": "Металлорежущий инструмент > Метчики > Метчики комбинированные",
+  "stock": 238,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "be518e36-5c78-4665-bcac-8dd9f5d97bb6",
+  "slug": "freza-shponochnaya-2mm-l-36-l-4-c-h-r6m5-m2-mk00002",
+  "name": "Фреза шпоночная 2мм (L=36. l=4) ц/х Р6М5/M2",
+  "sku": "mk00002",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы шпоночные",
+  "stock": 69,
+  "specs": {
+   "Рабочая длина": "4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "2 мм",
+   "Марка стали": "Р6М5",
+   "Вид": "Шпоночная",
+   "Общая длина": "36 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "96383452-0195-4275-b01b-98b507edc094",
+  "slug": "patron-cangovyi-hsk63a-er32-75-0-003-g2-5-20crmnti-bt01559",
+  "name": "Патрон цанговый HSK63A-ER32-75 0.003 G2.5 20CrMnTi",
+  "sku": "бт01559",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые HSK",
+  "stock": 6,
+  "specs": {
+   "Вылет": "75 мм",
+   "Конус": "HSK63A",
+   "Балансировка": "G2.5",
+   "Цанга": "ER32"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0fd19497-f7f1-49a6-aa4a-02829380af75",
+  "slug": "sverlo-18-5mm-ch-klass-v-r6m5-hss-s-protochennym-hv-12-8mm-dj10185",
+  "name": "Сверло 18.5мм цх Класс В Р6М5/HSS с проточенным хв.12,8мм",
+  "sku": "dj10185",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с проточенным хвостовиком",
+  "stock": 182,
+  "specs": {
+   "Класс точности": "В",
+   "Диаметр": "18.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f2b8f802-34f7-41a2-b6b9-3da2d6f45682",
+  "slug": "freza-koncevaya-28mm-l-166-l-90-z6-udl-c-h-r6m5-m2-mc12806",
+  "name": "Фреза концевая 28мм (L=166. l=90) Z6 удл ц/х Р6М5/M2",
+  "sku": "mc12806",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые с цилиндрическим хвостовиком",
+  "stock": 6,
+  "specs": {
+   "Рабочая длина": "90 мм",
+   "Хвостовик": "Цилиндрический",
+   "Общая длина": "166 мм",
+   "Число зубьев": "6",
+   "Диаметр": "28 мм",
+   "Марка стали": "Р6М5",
+   "Вид": "Концевая"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e374c4fd-6a6b-4b9b-98b0-2d9a1cc55edc",
+  "slug": "zenkovka-120-20-0mm-r6m5-z-6-km2-co22020",
+  "name": "Зенковка 120°, 20.0мм, Р6М5, z-6, КМ2",
+  "sku": "co22020",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с коническим хвостовиком",
+  "stock": 18,
+  "specs": {
+   "Диаметр": "20 мм",
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Конус Морзе КМ2",
+   "Число зубьев": "6",
+   "Угол": "120°"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0f72495b-1465-4086-b172-42de32643996",
+  "slug": "patron-tokarnyi-250mm-4-h-kulachkovyi-k12-250-s6-pryam-i-obr-kulachki-ch25011",
+  "name": "Патрон токарный 250мм 4-х кулачковый (K12-250/С6) прям. и обр. кулачки",
+  "sku": "ch25011",
+  "section": "Станочная оснастка и приспособления > Патроны токарные > Патроны 4-х кулачковые",
+  "stock": 13,
+  "specs": {
+   "Диаметр": "250 мм",
+   "Посадка на шпиндель": "C6",
+   "Число кулачков": "4"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0c1d9bac-fc53-410b-b884-85df7bf0857e",
+  "slug": "nabor-klinovyh-stupenchatyh-prizhimov-58sht-paz-16mm-15-7-m14-2-0-kalenye-hc00004",
+  "name": "Набор клиновых ступенчатых прижимов 58шт. паз 16мм (15,7) М14*2,0 каленые",
+  "sku": "hc00004",
+  "section": "Станочная оснастка и приспособления > Универсально-сборные приспособления (УСП)",
+  "stock": 225,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1a2e862f-e79f-4e67-8137-6cab86659b35",
+  "slug": "freza-koncevaya-6-6-15-50-4f-hrc45-altin-obdirochnaya-c-h-k40-celnaya-mf50604",
+  "name": "Фреза концевая 6*6*15*50 4F HRC45 AlTiN обдирочная ц/х, К40 цельная",
+  "sku": "mf50604",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы обдирочные, К40 (ВК10ОМ), AlTiN",
+  "stock": 11,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "6 мм",
+   "Число зубьев": "4",
+   "Общая длина": "50 мм",
+   "Твердость детали": "До HRC45",
+   "Марка стали": "Твердый сплав К40",
+   "Рабочая длина": "15 мм",
+   "Вид": "Обдирочная",
+   "Покрытие": "AlTiN"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2cfde318-029e-4e29-88e8-292f9e98edf7",
+  "slug": "derzhavka-tokarnaya-sel2020k16-ht00016",
+  "name": "Державка токарная SEL2020K16",
+  "sku": "ht00016",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки резьбовые",
+  "stock": 16,
+  "specs": {
+   "Исполнение": "Левая",
+   "Назначение": "Нарезание резьбы",
+   "Сечение державки": "20х20 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5c4a684b-c2d8-444c-826b-90eae79b6bbf",
+  "slug": "vtulka-perehodnaya-sk40-sk30-50-0-005-g6-3-20crmnti-bt01016",
+  "name": "Втулка переходная SK40-SK30-50 0.005 G6.3 20CrMnTi",
+  "sku": "бт01016",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки SK-SK",
+  "stock": 5,
+  "specs": {
+   "Конус": "SK40",
+   "Балансировка": "G6.3",
+   "Вылет": "50 мм"
+  },
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "12aefe55-9325-47a4-a2db-cf96cd2120a7",
+  "slug": "derzhatel-tokarnogo-rezca-bmt45-od20-60-posle-ispytanii-pp00201",
+  "name": "Держатель токарного резца BMT45-OD20-60 (после испытаний)",
+  "sku": "пп00201",
+  "section": "Станочная оснастка и приспособления > Оснастка после испытаний",
+  "stock": 1,
+  "specs": {},
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]
