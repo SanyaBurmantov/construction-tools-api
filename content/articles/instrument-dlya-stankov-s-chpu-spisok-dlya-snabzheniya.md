@@ -19,7 +19,7 @@ categories: metallorezhushchii-instrument, stanochnaya-osnastka-i-prisposobleniy
 | Резьбовые пластины | По заказам | Наружная или внутренняя, шаг |
 | Центры вращающиеся | Раз в несколько лет | Конус Морзе, нагрузка |
 
-::products category=plastiny-tverdosplavnye limit=8 title="Пластины для токарной обработки"
+::products category=plastiny-tverdosplavnye search="WNMG" limit=8 title="Пластины для токарной обработки"
 
 ## Фрезерный участок
 

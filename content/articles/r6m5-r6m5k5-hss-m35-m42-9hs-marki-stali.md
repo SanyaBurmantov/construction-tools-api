@@ -5,7 +5,7 @@ title: "Р6М5, Р6М5К5, HSS, М35, М42, 9ХС: марки стали для 
 seoTitle: Р6М5, Р6М5К5, HSS, М35, 9ХС — отличия и что выбрать
 seoDescription: Чем отличаются Р6М5, Р6М5К5, М2, М35, М42, HSS-E и 9ХС, что взять для стали, нержавейки и чугуна, и когда переходить на твёрдый сплав.
 lead: Одно и то же сверло бывает из Р6М5 и из Р6М5К5, метчик — из 9ХС и из быстрореза. Показываем, что стоит за маркой и когда доплата окупается.
-categories: sverla, metchiki, plashki
+categories: metallorezhushchii-instrument-sverla, metchiki, plashki
 ---
 ## Таблица соответствия
 
@@ -49,7 +49,7 @@ categories: sverla, metchiki, plashki
 
 Для отверстия под резьбу и для станка берите А1: меньше биение и точнее диаметр.
 
-::products category=sverla search="Р6М5К5" limit=8 title="Свёрла Р6М5К5"
+::products category=metallorezhushchii-instrument-sverla search="Р6М5К5" limit=8 title="Свёрла Р6М5К5"
 
 ## Когда переходить на твёрдый сплав
 

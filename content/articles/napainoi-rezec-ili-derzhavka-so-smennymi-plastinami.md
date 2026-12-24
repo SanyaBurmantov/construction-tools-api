@@ -68,10 +68,10 @@ categories: tokarnye-derzhavki, plastiny-tverdosplavnye, rezcy-tokarnye
 
 | Напайной резец | Державка | Пластина |
 |---|---|---|
-| Проходной, подрезной | PCLNR/L, MCLNR/L | CNMG |
-| Проходной упорный | PWLNR/L, MWLNR/L | WNMG |
-| Проходной для контура | PDJNR/L, MDJNR/L | DNMG |
-| Чистовой, тонкие валы | SCLCR/L, SDJCR/L | CCMT, DCMT |
+| Проходной, подрезной | MCLNR/L | CNMG |
+| Проходной упорный | MTJNR/L, MTGNR/L | TNMG |
+| Проходной для контура | MDJNR/L, MVJNR/L | DNMG, VNMG |
+| Чистовой, тонкие валы | SCLCR/L, SVJBR/L | CCMT, VBMT |
 | Расточной | S…-SCLCR/L, S…-SDQCR/L | CCMT, DCMT |
 | Отрезной | Отрезная державка | Отрезная пластина по ширине реза |
 | Резьбовой наружный | SER/L | 16ER/IL по шагу |
@@ -79,7 +79,7 @@ categories: tokarnye-derzhavki, plastiny-tverdosplavnye, rezcy-tokarnye
 
 Сечение державки берут как у прежнего резца: 16×16, 20×20, 25×25, 32×32. Если был резец 25×16, проверьте паз резцедержателя: державка 25×25 шире.
 
-::products category=tokarnye-derzhavki limit=8 title="Токарные державки"
+::products category=tokarnye-derzhavki search="MCLN" limit=8 title="Токарные державки"
 
 ## С чего начать
 

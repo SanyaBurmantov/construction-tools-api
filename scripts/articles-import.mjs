@@ -103,7 +103,7 @@ async function main() {
   const walk = (nodes) => nodes.forEach((n) => { ids.set(n.slug, n.id); walk(n.children ?? []) })
   walk(tree)
 
-  const STATIC = new Set(['/', '/catalog', '/sales', '/brand', '/delivery', '/organizaciyam', '/contacts', '/about', '/garantiya', '/usloviya', '/privacy', '/spravochnik', '/stati'])
+  const STATIC = new Set(['/', '/catalog', '/sales', '/brand', '/delivery', '/organizaciyam', '/zayavka', '/snabzhenie-predpriyatii', '/contacts', '/about', '/garantiya', '/usloviya', '/privacy', '/spravochnik', '/stati'])
   const PREFIX = { REFERENCE: '/spravochnik', GUIDE: '/stati' }
   const articlePaths = new Set(articles.map((a) => `${PREFIX[a.section]}/${a.slug}`))
   const checkedProducts = new Map()
