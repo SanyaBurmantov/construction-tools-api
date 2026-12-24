@@ -46,6 +46,8 @@ export const SEARCH_SYNONYMS: string[][] = [
   ['наждак', 'точильн', 'заточн'],
   ['сварк', 'сварочн'],
   ['шлифмашин', 'шлифовальн'],
+  // Кобальтовое сверло в названии — марка стали, слово есть у немногих.
+  ['кобальт', 'р6м5к5'],
 ];
 
 type SynonymPrefix = { prefix: string; group: string[] };
@@ -118,7 +120,9 @@ export function buildFtsQuery(
   const words = term
     .toLowerCase()
     .replace(/ё/g, 'е')
-    .split(/[^\p{L}\p{N}]+/u)
+    // Десятичный размер — одно слово: «8.5» по частям находил «8» и «5».
+    .replace(/(?<![\p{L}\p{N}.,])(\d+)[.,](\d+)(?![\p{N}.,])/gu, ' $1.$2 ')
+    .split(/[^\p{L}\p{N}.]+|\.(?!\d)|(?<!\d)\./u)
     // One letter is noise («м» of «м 10»); a lone digit is a size.
     .filter((word) => word.length >= 2 || /^\d$/.test(word))
     .slice(0, MAX_WORDS);
@@ -126,6 +130,10 @@ export function buildFtsQuery(
   return [...new Set(words)]
     .map((word) => {
       const options = wordGroup(word, prefixes).map((option) => `${option}:*`);
+      // «ER32-10» Postgres читает как «er32» и число −10; «8,5» — как два.
+      if (/^\d+$/.test(word)) options.push(`'-${word}'`);
+      const decimal = /^(\d+)\.(\d+)$/.exec(word);
+      if (decimal) options.push(`(${decimal[1]} <-> ${decimal[2]}:*)`);
       return options.length > 1 ? `(${options.join(' | ')})` : options[0];
     })
     .join(' & ');

@@ -604,3 +604,24 @@ export type AdminArticle = Omit<Article, 'categories'> & {
   isPublished: boolean
   createdAt: string
 }
+
+/** «По размеру»: семейство и его страницы (`GET /size-pages`). */
+export interface SizeFamily {
+  family: string
+  title: string
+  pages: Array<{ slug: string, h1: string, count: number }>
+}
+
+/** `/podbor/<slug>` — пластины CNMG 1204, метчики М10, цанги ER32. */
+export interface SizePage extends Paginated<CatalogProduct> {
+  slug: string
+  h1: string
+  family: string
+  familyTitle: string
+  categorySlug: string
+  text: string[]
+  table: { head: string[], rows: string[][] } | null
+  seoTitle: string
+  seoDescription: string
+  pair: { title: string, products: CatalogProduct[] } | null
+}

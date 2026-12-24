@@ -7,6 +7,7 @@ const PHOTO = 'https://storage-1339.s3hoster.by/gost-by-media/v/7d/7d31936cca4ce
 
 const snapshot: SitemapSnapshot = {
   top: [],
+  metalworking: [],
   products: [
     { slug: 'a-tovar', lastmod: '2026-11-28T10:00:00.000Z', image: PHOTO },
     { slug: 'b-tovar', lastmod: '2026-11-01T00:00:00.000Z' },
@@ -15,6 +16,7 @@ const snapshot: SitemapSnapshot = {
   landings: [],
   articles: [],
   brands: [],
+  sizePages: [],
   hasSales: true,
   fetchedAt: 0,
 }
@@ -54,13 +56,22 @@ test('brand pages go to the static sitemap', () => {
   assert.ok(urls.includes('https://gost.by/brand'))
 })
 
+test('size pages are listed with their index, or not at all', () => {
+  const urls = staticUrls('https://gost.by', { ...snapshot, sizePages: ['metchiki-m10'] }).map(url => url.loc)
+  assert.ok(urls.includes('https://gost.by/podbor'))
+  assert.ok(urls.includes('https://gost.by/podbor/metchiki-m10'))
+  assert.ok(!staticUrls('https://gost.by', snapshot).some(url => url.loc.includes('/podbor')))
+})
+
 test('/sales leaves the static sitemap while nothing is on sale', () => {
   assert.ok(staticUrls('https://gost.by', snapshot).some(url => url.loc === 'https://gost.by/sales'))
   assert.ok(!staticUrls('https://gost.by', { ...snapshot, hasSales: false }).some(url => url.loc === 'https://gost.by/sales'))
 })
 
 test('complete cards get files of their own; the rest keep sitemap-products', () => {
-  const split: SitemapSnapshot = { ...snapshot, top: [{ slug: 'c-tovar' }] }
+  const split: SitemapSnapshot = { ...snapshot, top: [{ slug: 'c-tovar' }], metalworking: [{ slug: 'd-sverlo' }] }
+  assert.deepEqual(productUrls('https://gost.by', split, 'metalworking', 1).map(url => url.loc), ['https://gost.by/product/d-sverlo'])
+  assert.equal(productChunkCount(snapshot, 'metalworking'), 0)
   assert.equal(productChunkCount(split, 'top'), 1)
   assert.equal(productChunkCount(split, 'products'), 1)
   assert.deepEqual(productUrls('https://gost.by', split, 'top', 1).map(url => url.loc), ['https://gost.by/product/c-tovar'])

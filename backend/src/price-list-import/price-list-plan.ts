@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { brandRemover, unknownWords } from './price-list-brand';
 import { catalogBranch } from './price-list-sections';
+import { toolSpecs } from './price-list-specs';
 import { cutterFrom } from './price-list-cutters';
 import type { PriceListKind, PriceListRow } from './price-list-workbook';
 
@@ -47,14 +48,15 @@ export type PriceListPlan = {
 };
 
 function toolFrom(row: PriceListRow, clean: (text: string) => string) {
+  const name = clean(row.name);
   return {
     url: `price-list:${row.sku.toLowerCase()}`,
     sku: row.sku,
-    name: clean(row.name),
+    name,
     branch: catalogBranch(row.path.map(clean)),
     cost: null,
     note: null,
-    specs: [],
+    specs: toolSpecs(name),
   };
 }
 
@@ -77,7 +79,7 @@ function ownItem(row: PriceListRow) {
     branch: row.path,
     cost: row.retailPrice,
     note: null,
-    specs: [],
+    specs: toolSpecs(row.name),
   };
 }
 

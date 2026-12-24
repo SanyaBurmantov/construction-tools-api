@@ -4,6 +4,11 @@ import { Prisma } from '@prisma/client';
 import { CategoriesService } from '../categories/categories.service';
 import { MEDIA_SLIM_CURSOR_KEY } from '../media/media-slim.service';
 import { PrismaService } from '../prisma/prisma.service';
+import {
+  CUTTERS_SOURCE_CODE,
+  OWN_IMPORT_SOURCE_CODE,
+  PRICE_LIST_SOURCE_CODE,
+} from '../common/constants/catalog';
 import { TtlValue } from '../common/utils/ttl-cache';
 import {
   PLACEHOLDER_IMAGE_MARKERS,
@@ -19,6 +24,12 @@ import {
   sitemapLastmod,
   slimDoneAt,
 } from './sitemap-entry';
+
+const PRICE_LIST_SOURCES = [
+  PRICE_LIST_SOURCE_CODE,
+  CUTTERS_SOURCE_CODE,
+  OWN_IMPORT_SOURCE_CODE,
+];
 
 /** Сколько товаров уходит в товарный фид: больше 384 МБ фронта не разберёт. */
 export const FEED_MAX_ITEMS = 5_000;
@@ -88,6 +99,11 @@ export class ProductFeedService {
           contentUpdatedAt: true,
           stockStatus: true,
           listingRank: true,
+          sourceProducts: {
+            where: { source: { code: { in: PRICE_LIST_SOURCES } } },
+            select: { id: true },
+            take: 1,
+          },
         },
         orderBy: { id: 'asc' },
         take: SITEMAP_CHUNK,
@@ -107,6 +123,7 @@ export class ProductFeedService {
           ),
           ...(image ? { image } : {}),
           ...(isCompleteCard(row) ? { top: true as const } : {}),
+          ...(row.sourceProducts.length ? { metal: true as const } : {}),
         };
       });
       if (rows.length < SITEMAP_CHUNK) return;

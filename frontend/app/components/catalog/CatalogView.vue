@@ -890,6 +890,8 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
       </div>
     </section>
 
+    <CatalogSizeLinks v-if="page === 1 && !activeFiltersCount && !landing && categorySlug" :category="categorySlug" />
+
     <!-- Direct crawlable links to published «категория + бренд» landings, independent
          of `showAbout` so categories without copy and sibling landings still pass equity. -->
     <nav

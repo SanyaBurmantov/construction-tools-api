@@ -61,3 +61,7 @@ Russian full-text search beside trigrams, synonyms, the search journal.
   `SEARCH_LOG_TTL_DAYS` (365), purged nightly by the worker. It is the input
   for the next search work (vectors only if the zero-result list turns out to
   be «смысловые» queries).
+
+- **Размер — одно слово** (24.12): «8,5» и «8.5» ищутся как `8.5` или `8 <-> 5`,
+  а не как «8» и «5» по отдельности; число ищется и со знаком минус, потому что
+  Postgres читает «ER32-10» как `er32` и `-10`. «Кобальт» — синоним Р6М5К5.

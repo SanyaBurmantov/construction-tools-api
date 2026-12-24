@@ -1,0 +1,409 @@
+import { type ToolPair, tapDrill, toolPairs } from './relations/tool-pairs';
+
+/**
+ * Страницы «по размеру»: /podbor/plastiny-cnmg-1204, /podbor/metchiki-m10,
+ * /podbor/cangi-er32, /podbor/osnastka-bt40. Их так и ищут, а в дереве такого
+ * раздела нет: метчики М10 лежат в пятнадцати ветках, 45 пластин CNMG 1204 —
+ * среди 809.
+ *
+ * Собираются из названий товара в наличии: меньше MIN_ITEMS позиций — страницы
+ * нет. Поэтому списка размеров в коде нет, и мёртвая страница не появится.
+ */
+export type SizeItem = { id: string; name: string; stockQuantity: number };
+
+type Table = { head: string[]; rows: string[][] };
+type Facts = {
+  h1: string;
+  family: SizeFamily;
+  text: string[];
+  table: Table | null;
+  seoTitle: string;
+  seoDescription: string;
+  /** Что берут вместе: державки к пластинам, патроны к цангам. */
+  pair: ToolPair | null;
+};
+export type SizeFamily = 'inserts' | 'taps' | 'collets' | 'cones';
+export type SizePage = Facts & { slug: string; ids: string[] };
+
+/** Семейства: название и разделы каталога, где стоят ссылки на страницы. */
+export const SIZE_FAMILIES: Record<
+  SizeFamily,
+  { title: string; categories: string[] }
+> = {
+  inserts: {
+    title: 'Токарные пластины по размеру',
+    categories: ['plastiny-tverdosplavnye', 'tokarnye-derzhavki'],
+  },
+  taps: {
+    title: 'Метчики по размеру резьбы',
+    categories: ['metchiki', 'plashki'],
+  },
+  collets: {
+    title: 'Цанги ER',
+    categories: ['cangi', 'patrony-cangovye'],
+  },
+  cones: {
+    title: 'Оснастка по конусу шпинделя',
+    categories: ['stanochnaya-osnastka-i-prisposobleniya', 'patrony-cangovye'],
+  },
+};
+
+export const MIN_ITEMS = 5;
+/** Начала названий, которые вообще стоит читать из базы. */
+export const SIZE_PREFIXES = [
+  'Пластина твердосплавная',
+  'Метчик',
+  'Цанга',
+  'Патрон',
+  'Оправка',
+  'Втулка переходная',
+];
+
+const comma = (value: number | string) => String(value).replace('.', ',');
+/** «0,4; 0,8 и 1,2»: между дробями запятая путает. */
+const list = (values: string[]) =>
+  values.length < 2
+    ? values.join('')
+    : `${values.slice(0, -1).join(values.some((v) => v.includes(',')) ? '; ' : ', ')} и ${values.at(-1)}`;
+const numbers = (values: number[]) =>
+  [...new Set(values)].sort((a, b) => a - b);
+function plural(count: number, one: string, few: string, many: string) {
+  const tens = count % 100;
+  const ones = count % 10;
+  if (tens > 10 && tens < 20) return `${count} ${many}`;
+  if (ones === 1) return `${count} ${one}`;
+  return `${count} ${ones > 1 && ones < 5 ? few : many}`;
+}
+const positions = (count: number) =>
+  plural(count, 'позиция', 'позиции', 'позиций');
+
+/* ---- Пластины -------------------------------------------------------- */
+
+const INSERT =
+  /^Пластина твердосплавная ([CDVSTW])([NCPB])([A-Z]{2})\s?(\d{2})([\dT]\d)(\d{2})(?=\D|$)/;
+const SHAPES: Record<string, string> = {
+  C: 'ромб 80°',
+  D: 'ромб 55°',
+  V: 'ромб 35°',
+  S: 'квадрат',
+  T: 'треугольник',
+  W: 'тригон 80°',
+};
+const SHAPE_USE: Record<string, string> = {
+  C: 'Ромб 80° — самая универсальная форма: одной державкой точат цилиндр и подрезают торец.',
+  D: 'Ромб 55° берут для контурного точения, где пластине 80° не хватает места.',
+  V: 'Ромб 35° проходит в узкие канавки и сложный профиль; вершина слабее, поэтому режимы легче.',
+  S: 'Квадрат — самая прочная из многогранных пластин: черновая обточка и снятие фасок, но уступ 90° ей не сделать.',
+  T: 'Треугольник подходит и для точения, и для уступов 90°; кромка слабее, чем у ромба 80°.',
+  W: 'Тригон заменяет ромб 80° и даёт в полтора раза больше кромок: шесть вместо четырёх у двусторонней пластины.',
+};
+const RELIEF: Record<string, string> = {
+  N: 'Задний угол 0°: негативная пластина, для наружного точения и жёсткого крепления.',
+  C: 'Задний угол 7°: позитивная пластина, сила резания меньше — для расточки и нежёстких деталей.',
+  P: 'Задний угол 11°: позитивная пластина с самой малой силой резания.',
+  B: 'Задний угол 5°: позитивная пластина для расточки и чистовых проходов.',
+};
+const THICKNESS: Record<string, number> = {
+  '02': 2.38,
+  '03': 3.18,
+  T3: 3.97,
+  '04': 4.76,
+  '05': 5.56,
+  '06': 6.35,
+};
+const MATERIALS: Array<[RegExp, string]> = [
+  [/по стали/i, 'стали'],
+  [/чугун/i, 'чугуну'],
+  [/нерж/i, 'нержавеющей стали'],
+  [/жаропроч/i, 'жаропрочной стали'],
+  [/алюм/i, 'алюминию'],
+];
+
+function insertPage(name: string) {
+  const match = INSERT.exec(name);
+  if (!match) return null;
+  const [, shape, relief, rest, size, thickness] = match;
+  const code = `${shape}${relief}${rest} ${size}${thickness}`;
+  return {
+    slug: `plastiny-${code.toLowerCase().replace(' ', '-')}`,
+    facts: (items: SizeItem[]): Facts => {
+      const byRadius = new Map<number, number>();
+      for (const item of items) {
+        const radius = Number(INSERT.exec(item.name)![6]) / 10;
+        byRadius.set(radius, (byRadius.get(radius) ?? 0) + 1);
+      }
+      const radii = numbers([...byRadius.keys()]).filter(Boolean);
+      const materials = MATERIALS.filter(([pattern]) =>
+        items.some((item) => pattern.test(item.name)),
+      ).map(([, title]) => title);
+      const depth = THICKNESS[thickness];
+      return {
+        h1: `Пластины ${code}`,
+        family: 'inserts',
+        text: [
+          `${code} — токарная твердосплавная пластина: ${SHAPES[shape]}${depth ? `, толщина ${comma(depth)} мм` : ''}. ${RELIEF[relief]}`,
+          SHAPE_USE[shape],
+          `В наличии ${positions(items.length)}, радиус при вершине ${list(radii.map(comma))} мм.${materials.length ? ` Есть сплавы по ${list(materials)}.` : ''}`,
+          `Державка должна совпасть по форме (${shape}), заднему углу (${relief}) и размеру (${size}): в обозначении державки это вторая, четвёртая буква и последние цифры.`,
+        ],
+        table: radii.length
+          ? {
+              head: ['Радиус при вершине', 'Подача не больше', 'В наличии'],
+              // Правило цеха: подача — до половины радиуса, иначе остаётся гребёнка.
+              rows: radii.map((radius) => [
+                `${comma(radius)} мм`,
+                `${comma(Math.round(radius * 50) / 100)} мм/об`,
+                positions(byRadius.get(radius)!),
+              ]),
+            }
+          : null,
+        seoTitle: `Пластины ${code} твердосплавные — купить в Беларуси`,
+        seoDescription: `Токарные пластины ${code}: ${SHAPES[shape]}, радиус ${list(radii.map(comma))} мм. ${positions(items.length)} в наличии, подбор державки, счёт для организаций.`,
+        pair:
+          toolPairs(items[0].name).find((row) => row.key === 'pair:holders') ??
+          null,
+      };
+    },
+  };
+}
+
+/* ---- Метчики --------------------------------------------------------- */
+
+const TAP = /^Метчик\D*?\s[МM](\d+(?:[.,]\d+)?)х(\d+(?:[.,]\d+)?)(?![\d.,])/;
+const COARSE: Record<number, number> = {
+  2: 0.4,
+  2.5: 0.45,
+  3: 0.5,
+  4: 0.7,
+  5: 0.8,
+  6: 1,
+  7: 1,
+  8: 1.25,
+  10: 1.5,
+  12: 1.75,
+  14: 2,
+  16: 2,
+  18: 2.5,
+  20: 2.5,
+  22: 2.5,
+  24: 3,
+  27: 3,
+  30: 3.5,
+  33: 3.5,
+  36: 4,
+  39: 4,
+  42: 4.5,
+  48: 5,
+};
+const parse = (text: string) => Number(text.replace(',', '.'));
+
+function tapPage(name: string) {
+  const match = TAP.exec(name);
+  if (!match) return null;
+  const size = parse(match[1]);
+  const thread = `М${comma(size)}`;
+  return {
+    slug: `metchiki-m${String(size).replace('.', '-')}`,
+    facts: (items: SizeItem[]): Facts => {
+      const byPitch = new Map<number, SizeItem[]>();
+      for (const item of items) {
+        const pitch = parse(TAP.exec(item.name)![2]);
+        byPitch.set(pitch, [...(byPitch.get(pitch) ?? []), item]);
+      }
+      const pitches = numbers([...byPitch.keys()]);
+      const coarse = COARSE[size];
+      const has = (pattern: RegExp) =>
+        items.some((item) => pattern.test(item.name));
+      const kinds = [
+        has(/м\/р/i) && 'машинно-ручные',
+        has(/ручн\./i) && 'ручные комплекты',
+        has(/гаечн/i) && 'гаечные',
+        has(/бесструж/i) && 'бесстружечные',
+        has(/\sLh/i) && 'для левой резьбы',
+      ].filter((kind): kind is string => Boolean(kind));
+      const main = byPitch.has(coarse) ? coarse : null;
+      const drill = main && comma(tapDrill(size, main));
+      return {
+        h1: `Метчики ${thread}`,
+        family: 'taps',
+        text: [
+          main
+            ? `Основной шаг резьбы ${thread} — ${comma(main)} мм, сверло под неё — ${drill} мм. Если на чертеже шаг не указан, нужен именно он.`
+            : `Для резьбы ${thread} в наличии метчики с шагом ${list(pitches.map(comma))} мм.`,
+          `В наличии ${positions(items.length)}${kinds.length ? `: ${list(kinds)}` : ''}.`,
+          'Винтовая канавка поднимает стружку вверх — для глухих отверстий. Спиральная подточка гонит её вперёд — для сквозных. По нержавеющей стали берите кобальт (Р6М5К5) или покрытие TiCN.',
+        ],
+        table: {
+          head: ['Резьба', 'Сверло', 'Метчиков в наличии'],
+          rows: pitches.map((pitch) => [
+            `${thread}х${comma(pitch)}${pitch === coarse ? ' — основной шаг' : ''}`,
+            `${comma(tapDrill(size, pitch))} мм`,
+            positions(byPitch.get(pitch)!.length),
+          ]),
+        },
+        seoTitle: `Метчики ${thread}: шаг ${list(pitches.map(comma))} мм — купить`,
+        seoDescription: `Метчики ${thread}${drill ? `, сверло под резьбу ${drill} мм` : ''}. ${positions(items.length)} в наличии в Беларуси: для глухих и сквозных отверстий. Счёт для организаций.`,
+        pair: main
+          ? (toolPairs(`Метчик м/р М${size}х${main}`).find(
+              (row) => row.key === 'pair:drills',
+            ) ?? null)
+          : null,
+      };
+    },
+  };
+}
+
+/* ---- Цанги ER -------------------------------------------------------- */
+
+const COLLET = /^Цанга.*?ER(\d\d)(?!\d)/;
+/** Диапазон зажима серии, ISO 15488. */
+const ER_RANGE: Record<string, string> = {
+  '11': '0,5–7',
+  '16': '0,5–10',
+  '20': '1–13',
+  '25': '1–16',
+  '32': '2–20',
+  '40': '3–26',
+};
+
+function colletPage(name: string) {
+  const series = COLLET.exec(name)?.[1];
+  if (!series) return null;
+  return {
+    slug: `cangi-er${series}`,
+    facts: (items: SizeItem[]): Facts => {
+      const sizes = numbers(
+        items.flatMap((item) => {
+          const size = /ER\d\d[\s-]+0?(\d+(?:\.\d+)?)(?:мм|\s|$)/.exec(
+            item.name,
+          )?.[1];
+          return size ? [Number(size)] : [];
+        }),
+      );
+      const taps = items.some((item) => /метчик/i.test(item.name));
+      return {
+        h1: `Цанги ER${series}`,
+        family: 'collets',
+        text: [
+          `Цанги ER${series} ставят в цанговые патроны ER${series} для свёрл, фрез и метчиков.${ER_RANGE[series] ? ` Серия рассчитана на хвостовики ${ER_RANGE[series]} мм.` : ''}`,
+          `В наличии ${positions(items.length)}, диаметр зажима: ${sizes.map(comma).join('; ')} мм.${taps ? ' Есть цанги с квадратом под метчики.' : ''}`,
+          'Берите цангу точно под диаметр хвостовика: зажать меньший она может, но биение растёт, а фреза держится хуже. Цангу сначала защёлкивают в гайку и только потом ставят в патрон.',
+        ],
+        table: null,
+        seoTitle: `Цанги ER${series} — диаметры в наличии, купить в Беларуси`,
+        seoDescription: `Цанги ER${series} под хвостовик ${sizes.length ? `${comma(sizes[0])}–${comma(sizes.at(-1)!)} мм` : 'фрез и свёрл'}. ${positions(items.length)} в наличии, патроны ER${series} под BT, SK и конус Морзе.`,
+        pair: toolPairs(`Цанга ER${series}`)[0] ?? null,
+      };
+    },
+  };
+}
+
+/* ---- Конусы ---------------------------------------------------------- */
+
+const CONE = /^(?:Патрон|Оправка|Втулка).*?\s(BT|SK|HSK)\s?(\d{2}A?)(?=[-\s])/;
+const PULL_STUD: Record<string, string> = {
+  '30': 'М12',
+  '40': 'М16',
+  '50': 'М24',
+};
+const CONE_ABOUT: Record<string, (size: string) => string> = {
+  BT: (size) =>
+    `BT${size} — конус 7:24 по японскому стандарту MAS 403 (JIS B 6339), его ставят на большинство азиатских обрабатывающих центров.`,
+  SK: (size) =>
+    `SK${size} — конус 7:24 по DIN 69871, обычный для европейских фрезерных станков с ЧПУ.`,
+  HSK: (size) =>
+    `HSK${size} — полый короткий конус 1:10 по DIN 69893. Прилегает и по конусу, и по торцу, поэтому держит точность на высоких оборотах.`,
+};
+
+const OTHER_CONE = 'Другая оснастка';
+
+function conePage(name: string) {
+  const match = CONE.exec(name);
+  if (!match) return null;
+  const [, kind, size] = match;
+  const cone = kind + size;
+  return {
+    slug: `osnastka-${cone.toLowerCase()}`,
+    facts: (items: SizeItem[]): Facts => {
+      const kinds: Array<[RegExp, string]> = [
+        [/^Патрон цанговый/, 'Цанговые патроны ER'],
+        [/^Патрон с термозажимом/, 'Патроны с термозажимом'],
+        [/^Патрон гидравлический/, 'Гидравлические патроны'],
+        [/^Оправка Weldon/, 'Оправки Weldon'],
+        [
+          /^Оправка для (?:торц|насадн)/,
+          'Оправки для торцевых и насадных фрез',
+        ],
+        [/^Оправка для расточных/, 'Оправки для расточных головок'],
+        [/^Оправка для сверлильного/, 'Оправки для сверлильного патрона'],
+        [/^Втулка/, 'Переходные втулки'],
+        [/^Оправка для (?:сверл|концев)/, 'Оправки для сверл и концевых фрез'],
+        [/./, OTHER_CONE],
+      ];
+      const counts = new Map<string, number>();
+      for (const item of items) {
+        const title = kinds.find(([start]) => start.test(item.name))![1];
+        counts.set(title, (counts.get(title) ?? 0) + 1);
+      }
+      const rows = [...counts].sort(
+        (a, b) =>
+          Number(a[0] === OTHER_CONE) - Number(b[0] === OTHER_CONE) ||
+          b[1] - a[1],
+      );
+      const stud = PULL_STUD[size];
+      return {
+        h1: `Оснастка ${cone}: патроны и оправки`,
+        family: 'cones',
+        text: [
+          CONE_ABOUT[kind](size),
+          kind === 'HSK'
+            ? 'Тянущий болт (штревель) ему не нужен: зажим держит конус изнутри. Оснастка BT и SK в такой шпиндель не подходит.'
+            : `BT и SK одного размера не взаимозаменяемы: конус одинаковый, но фланец под захват разный.${stud ? ` Резьба под штревель — ${stud}; сам штревель подбирают по станку.` : ''}`,
+          `В наличии ${positions(items.length)}. Число после размера в обозначении — вылет в миллиметрах: чем он меньше, тем жёстче инструмент.`,
+        ],
+        table: {
+          head: ['Вид оснастки', 'В наличии'],
+          rows: rows.map(([title, count]) => [title, positions(count)]),
+        },
+        seoTitle: `Оснастка ${cone}: патроны и оправки — купить в Беларуси`,
+        seoDescription: `Патроны и оправки ${cone} в наличии: ${rows
+          .slice(0, 3)
+          .map(([title]) => title[0].toLowerCase() + title.slice(1))
+          .join(', ')}. ${positions(items.length)}, счёт для организаций.`,
+        pair: null,
+      };
+    },
+  };
+}
+
+const READERS = [insertPage, tapPage, colletPage, conePage];
+
+export function buildSizePages(items: SizeItem[]): SizePage[] {
+  const groups = new Map<
+    string,
+    { items: SizeItem[]; facts: (items: SizeItem[]) => Facts }
+  >();
+  for (const item of items) {
+    for (const read of READERS) {
+      const page = read(item.name);
+      if (!page) continue;
+      const group = groups.get(page.slug);
+      if (group) group.items.push(item);
+      else groups.set(page.slug, { items: [item], facts: page.facts });
+      break;
+    }
+  }
+  return [...groups]
+    .filter(([, group]) => group.items.length >= MIN_ITEMS)
+    .map(([slug, group]) => {
+      const sorted = group.items.sort(
+        (a, b) => b.stockQuantity - a.stockQuantity || (a.id < b.id ? -1 : 1),
+      );
+      return {
+        slug,
+        ...group.facts(sorted),
+        ids: sorted.map((item) => item.id),
+      };
+    })
+    .sort((a, b) => a.h1.localeCompare(b.h1, 'ru', { numeric: true }));
+}

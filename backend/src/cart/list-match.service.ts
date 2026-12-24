@@ -63,12 +63,23 @@ export class ListMatchService {
     });
 
     const cards = await this.cards(found.flatMap((line) => line.ids));
-    return found.map(({ ids, exact }) => {
+    return found.map(({ ids, exact }, index) => {
       const products = ids
         .map((id) => cards.get(id))
         .filter((card): card is MatchedProduct => Boolean(card))
         .slice(0, CANDIDATES);
       if (!products.length) return { status: 'none', products };
+      // «Державка MCLNR2525M12»: артикул поставщика другой, а обозначение
+      // стоит в названии — снабженец пишет именно его.
+      const { codes } = lines[index];
+      const named = products.filter((product) =>
+        listCodes(undefined, product.name).some((code) => codes.includes(code)),
+      );
+      if (!exact && named.length)
+        return {
+          status: named.length === 1 ? 'exact' : 'choose',
+          products: named,
+        };
       return { status: exact ? 'exact' : 'choose', products };
     });
   }

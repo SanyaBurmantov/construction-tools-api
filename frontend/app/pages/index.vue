@@ -312,6 +312,7 @@ useHead({
         <span class="eyebrow">Отдел продаж</span>
         <a :href="company.phoneHref" class="hero-phone">{{ company.phone }}</a>
         <p>Подберём инструмент и аналоги, уточним наличие, выставим счёт организации</p>
+        <UiButton block to="/zayavka">Загрузить заявку из Excel</UiButton>
         <UiButton variant="secondary" block :href="company.emailHref">
           Написать на почту
         </UiButton>
@@ -367,6 +368,8 @@ useHead({
         />
       </div>
     </section>
+
+    <HomeWorkshop />
 
     <!-- Sales -->
     <section v-if="sales.data.length" class="block">

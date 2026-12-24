@@ -6,9 +6,11 @@ import { reachGoal } from '~/utils/metrika'
  * question to a manager, not a cart. Goes to `POST /leads` (Telegram + mail).
  */
 const props = defineProps<{
-  productId: string
-  productName: string
-  inStock: boolean
+  productId?: string
+  productName?: string
+  inStock?: boolean
+  /** Готовый список вместо товара: корзина, избранное, заявка списком. */
+  list?: string
   /** A full button instead of the quiet text link (the «нет в наличии» page). */
   prominent?: boolean
 }>()
@@ -38,7 +40,8 @@ function start() {
     form.email ||= account.email || ''
     form.companyName ||= account.companyName || ''
   }
-  form.message ||= props.inStock
+  // Список прикладывается сам, поле — для примечания: срок, адрес, аналоги.
+  if (!props.list) form.message ||= props.inStock
     ? 'Нужно N шт. — подтвердите наличие и срок поставки.'
     : 'Когда будет в наличии? Если долго — подберите, пожалуйста, аналог.'
   open.value = true
@@ -48,7 +51,7 @@ async function send() {
   error.value = ''
   if (form.contactName.trim().length < 2) error.value = 'Укажите имя'
   else if (form.phone.trim().length < 5) error.value = 'Укажите телефон'
-  else if (form.message.trim().length < 2) error.value = 'Напишите вопрос'
+  else if (!props.list && form.message.trim().length < 2) error.value = 'Напишите вопрос'
   else if (!consent.value) error.value = 'Дайте согласие на обработку персональных данных'
   if (error.value) return
 
@@ -62,14 +65,14 @@ async function send() {
         phone: form.phone.trim(),
         email: form.email.trim() || undefined,
         companyName: form.companyName.trim() || undefined,
-        message: form.message.trim(),
+        message: [form.message.trim(), props.list].filter(Boolean).join('\n\n').slice(0, 20000),
         website: form.website || undefined,
         attribution: getAttribution(),
       },
     })
     reachGoal('lead')
     open.value = false
-    toast.success('Вопрос отправлен — менеджер перезвонит в рабочее время')
+    toast.success(`${props.list ? 'Заявка отправлена' : 'Вопрос отправлен'} — менеджер перезвонит в рабочее время`)
   } catch (err) {
     error.value = errorMessage(err, 'Не удалось отправить. Позвоните нам — ответим сразу.')
   } finally {
@@ -80,7 +83,8 @@ async function send() {
 
 <template>
   <span class="ask-manager">
-  <UiButton v-if="prominent" size="lg" block @click="start">
+  <UiButton v-if="list" block @click="start">Отправить заявку с сайта</UiButton>
+  <UiButton v-else-if="prominent" size="lg" block @click="start">
     Узнать срок поставки или подобрать аналог
   </UiButton>
   <button v-else type="button" class="ask" @click="start">
@@ -88,10 +92,10 @@ async function send() {
     {{ inStock ? 'Уточнить наличие и срок' : 'Подобрать аналог' }}
   </button>
 
-  <UiModal v-model:open="open" title="Вопрос менеджеру">
+  <UiModal v-model:open="open" :title="list ? 'Заявка менеджеру' : 'Вопрос менеджеру'">
     <!-- ym-*: Webvisor records neither the phone typed here nor its keys. -->
     <form class="ask-form ym-hide-content ym-disable-keys" novalidate @submit.prevent="send">
-      <p class="about">{{ productName }}</p>
+      <p class="about">{{ list ? 'Список приложим к заявке. Менеджер посчитает цены и сроки и перезвонит.' : productName }}</p>
       <UiAlert v-if="error" tone="danger">{{ error }}</UiAlert>
       <div class="grid">
         <UiField label="Имя" required for="ask-name">
@@ -107,7 +111,7 @@ async function send() {
           <UiInput id="ask-company" v-model="form.companyName" autocomplete="organization" />
         </UiField>
       </div>
-      <UiField label="Вопрос" required for="ask-message">
+      <UiField :label="list ? 'Примечание' : 'Вопрос'" :required="!list" for="ask-message">
         <UiTextarea id="ask-message" v-model="form.message" :rows="3" :maxlength="2000" />
       </UiField>
       <!-- Honeypot: off-screen, only a bot fills it. -->

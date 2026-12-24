@@ -57,6 +57,13 @@ const CUTTERS_MARKUP_PERCENT = 30;
 const STALE_AFTER_DAYS = 14;
 const DAY_MS = 24 * 3_600_000;
 
+/**
+ * Поднимать, когда из той же строки прайса получается другая карточка
+ * (разбор названия, характеристики, разделы). 2 — характеристики, 24.12.2026.
+ */
+const PRICE_LIST_RULES_VERSION = 2;
+const RULES_KEY = 'priceList.rulesVersion';
+
 const LIST_FIELDS = {
   id: true,
   fileName: true,
@@ -194,9 +201,39 @@ export class PriceListImportService implements OnApplicationBootstrap {
 
   /* --------------------------------------------------------- воркер ---- */
 
+  /**
+   * Правила разбора сменились с релизом — последний прайс каждого вида
+   * перечитывается сам: файл хранится, загружать его заново не нужно.
+   */
+  private async rereadAfterRulesChange() {
+    const version = String(PRICE_LIST_RULES_VERSION);
+    const stored = await this.prisma.siteSetting.findUnique({
+      where: { key: RULES_KEY },
+    });
+    if (stored?.value === version) return;
+    for (const kind of Object.keys(KINDS)) {
+      const last = await this.prisma.priceListImport.findFirst({
+        where: { kind, status: 'DONE' },
+        orderBy: { createdAt: 'desc' },
+        select: { id: true },
+      });
+      if (last)
+        await this.prisma.priceListImport.update({
+          where: { id: last.id },
+          data: { status: 'APPROVED' },
+        });
+    }
+    await this.prisma.siteSetting.upsert({
+      where: { key: RULES_KEY },
+      update: { value: version },
+      create: { key: RULES_KEY, value: version },
+    });
+  }
+
   /** Загрузку прервал перезапуск воркера — она идёт заново с того же места. */
   async onApplicationBootstrap() {
     if (!runsBackgroundJobs()) return;
+    await this.rereadAfterRulesChange();
     await this.prisma.priceListImport.updateMany({
       where: { status: 'RUNNING' },
       data: { status: 'APPROVED' },

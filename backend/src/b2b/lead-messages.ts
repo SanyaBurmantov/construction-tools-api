@@ -67,7 +67,9 @@ const escapeTelegram = (value: string) =>
 export function buildLeadTelegram(lead: LeadNotice, origin?: string): string {
   const lines = [`📨 <b>${KIND_TITLE[lead.kind]} №${lead.number}</b>`, ''];
   for (const [label, value] of leadRows(lead)) {
-    lines.push(`<b>${label}:</b> ${escapeTelegram(value.slice(0, 800))}`);
+    lines.push(
+      `<b>${label}:</b> ${escapeTelegram(value.length > 800 ? `${value.slice(0, 800)}… (полностью — в админке и на почте)` : value)}`,
+    );
   }
   const items = itemLines(lead);
   if (items.length) lines.push('', ...items.map(escapeTelegram));

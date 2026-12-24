@@ -24,6 +24,7 @@ import { ProductFilterDto } from './dto/product-filter-dto';
 import { SpecSelection, parseSpecFilter } from './spec-filter';
 import { fromLatinLayout } from '../common/utils/keyboard-layout';
 import { searchVariants } from '../common/utils/transliterate';
+import { searchedPair } from './relations/tool-pairs';
 import { gostToDinTerms } from './gost-din';
 import {
   isCodeLikeTerm,
@@ -1327,6 +1328,16 @@ export class ProductService {
       );
     }
 
+    const pair = searchedPair(term);
+    const pairHit = pair
+      ? (column: Prisma.Sql) =>
+          Prisma.sql`${column} LIKE ${`${pair.prefix}%`} AND ${column} ~ ${pair.pattern}`
+      : null;
+    if (pairHit)
+      branches.push(
+        Prisma.sql`SELECT "id" FROM "Product" WHERE ${pairHit(Prisma.sql`"name"`)}`,
+      );
+
     const rankClauses = variants.map((variant) => {
       const like = `%${escapeLike(variant)}%`;
       const prefix = `${escapeLike(variant)}%`;
@@ -1353,6 +1364,10 @@ export class ProductService {
           OR regexp_replace(lower(p."model"), '[-[:space:]/.]', '', 'g') = ${code} THEN 92 ELSE 0 END`);
       }
     }
+    if (pairHit)
+      rankClauses.push(
+        Prisma.sql`CASE WHEN ${pairHit(Prisma.sql`p."name"`)} THEN 90 ELSE 0 END`,
+      );
     if (barcodeHit) {
       rankClauses.push(Prisma.sql`CASE WHEN ${barcodeHit} THEN 100 ELSE 0 END`);
     }

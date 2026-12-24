@@ -13,6 +13,9 @@ import {
 } from './relations/recommendations.controller';
 import { RecommendationsService } from './relations/recommendations.service';
 import { SimilarRefreshService } from './relations/similar-refresh.service';
+import { SizePagesController } from './size-pages.controller';
+import { SizePagesService } from './size-pages.service';
+
 @Module({
   imports: [CategoriesModule, LandingLinksModule],
   providers: [
@@ -23,11 +26,13 @@ import { SimilarRefreshService } from './relations/similar-refresh.service';
     CompatibilityRefreshService,
     RecommendationsService,
     SimilarRefreshService,
+    SizePagesService,
   ],
   controllers: [
     ProductController,
     RecommendationsController,
     CartRecommendationsController,
+    SizePagesController,
   ],
   exports: [ProductService, ProductFeedService],
 })

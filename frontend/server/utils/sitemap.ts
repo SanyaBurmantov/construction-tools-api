@@ -4,8 +4,8 @@
  *
  * Why an index: the single file used to list ~55 000 URLs in 9 MB — over the
  * protocol's 50 000-URL limit, so a crawler may reject it outright. The index
- * points at `sitemap-static.xml`, `sitemap-categories.xml`, `sitemap-top-N.xml`
- * and `sitemap-products-N.xml` (`PRODUCTS_PER_SITEMAP` URLs each).
+ * points at `sitemap-static.xml`, `sitemap-categories.xml`, `sitemap-top-N.xml`,
+ * `sitemap-metalworking-N.xml` and `sitemap-products-N.xml` (`PRODUCTS_PER_SITEMAP` URLs each).
  *
  * Why two product groups (14.12): half the products are unknown to Google
  * (URL Inspection, 73 of 150) and the crawl has not come back for a month.
@@ -33,7 +33,7 @@ import { createError } from 'h3'
  * `lastmod`: when the page text or its main photo changed (older APIs sent
  * `updatedAt`); `image`: the main photo, our own copy only.
  */
-type ProductEntry = { slug: string, lastmod?: string | null, updatedAt?: string | null, image?: string | null, top?: boolean }
+type ProductEntry = { slug: string, lastmod?: string | null, updatedAt?: string | null, image?: string | null, top?: boolean, metal?: boolean }
 type ProductUrl = { slug: string, lastmod?: string, image?: string }
 type CategoryTreeNode = { slug: string, children?: CategoryTreeNode[] }
 type CategoryLastmod = { slug: string, lastmod?: string | null }
@@ -68,6 +68,8 @@ export type SitemapSnapshot = {
    * stays in the same chunk between snapshots (until it changes group).
    */
   top: ProductUrl[]
+  /** Станочный инструмент из прайсов: свой файл, свой отчёт в Search Console. */
+  metalworking: ProductUrl[]
   products: ProductUrl[]
   /** `lastmod`: when the section's own text changed, absent while nobody wrote it. */
   categories: Array<{ slug: string, lastmod?: string }>
@@ -77,6 +79,8 @@ export type SitemapSnapshot = {
   articles: Array<{ path: string, lastmod?: string }>
   /** Brands with at least `BRAND_MIN_PRODUCTS` products: `/brand/<slug>`. */
   brands: string[]
+  /** Страницы «по размеру»: `/podbor/<slug>`. */
+  sizePages: string[]
   /** Whether anything is on sale: an empty `/sales` is `noindex` and left out. */
   hasSales: boolean
   fetchedAt: number
@@ -113,7 +117,7 @@ async function fetchSnapshot(previous?: SitemapSnapshot): Promise<SitemapSnapsho
   const apiBase = String(config.apiBaseServer).replace(/\/$/, '')
 
   // No `?depth=`: the full tree is what the sitemap needs.
-  const [products, categories, categoryDates, landings, articles, brands, sales] = await Promise.all([
+  const [products, categories, categoryDates, landings, articles, brands, sales, sizes] = await Promise.all([
     $fetch<ProductEntry[]>(`${apiBase}/products/sitemap`, { timeout: FETCH_TIMEOUT_MS }),
     $fetch<CategoryTreeNode[]>(`${apiBase}/categories/tree`, { timeout: FETCH_TIMEOUT_MS }),
     // `lastmod` per category, additive like the landings below: on a cold start
@@ -138,6 +142,8 @@ async function fetchSnapshot(previous?: SitemapSnapshot): Promise<SitemapSnapsho
       params: { onSale: true, limit: 1 },
       timeout: FETCH_TIMEOUT_MS,
     }).catch(() => undefined),
+    $fetch<Array<{ pages: Array<{ slug: string }> }>>(`${apiBase}/size-pages`, { timeout: FETCH_TIMEOUT_MS })
+      .catch(() => undefined),
   ])
 
   if (!Array.isArray(products) || !Array.isArray(categories)) {
@@ -196,7 +202,8 @@ async function fetchSnapshot(previous?: SitemapSnapshot): Promise<SitemapSnapsho
 
   return {
     top: listed.filter(product => product.top).map(toUrl).sort(bySlug),
-    products: listed.filter(product => !product.top).map(toUrl).sort(bySlug),
+    metalworking: listed.filter(product => product.metal && !product.top).map(toUrl).sort(bySlug),
+    products: listed.filter(product => !product.top && !product.metal).map(toUrl).sort(bySlug),
     categories: [...new Set(flattenCategories(categories).filter(Boolean))].map(slug => ({
       slug,
       lastmod: toLastmod(categoryLastmods.get(slug)),
@@ -204,6 +211,11 @@ async function fetchSnapshot(previous?: SitemapSnapshot): Promise<SitemapSnapsho
     landings: resolveOptional(freshLandings, previous?.landings, []),
     articles: resolveOptional(freshArticles, previous?.articles, []),
     brands: resolveOptional(freshBrands, previous?.brands, []),
+    sizePages: resolveOptional(
+      Array.isArray(sizes) ? sizes.flatMap(family => family.pages.map(page => page.slug)) : undefined,
+      previous?.sizePages,
+      [],
+    ),
     hasSales: resolveOptional(freshHasSales, previous?.hasSales, true),
     fetchedAt: Date.now(),
   }
@@ -245,9 +257,9 @@ export async function getSitemapSnapshot(): Promise<SitemapSnapshot> {
 }
 
 /** The product files: `sitemap-top-N.xml` and `sitemap-products-N.xml`. */
-export type ProductGroup = 'top' | 'products'
+export type ProductGroup = 'top' | 'metalworking' | 'products'
 
-/** At least one `products` file, as before; no `top` file while it is empty. */
+/** At least one `products` file, as before; the others only while they hold something. */
 export function productChunkCount(data: SitemapSnapshot, group: ProductGroup) {
   const chunks = Math.ceil(data[group].length / PRODUCTS_PER_SITEMAP)
   return group === 'products' ? Math.max(1, chunks) : chunks
@@ -271,6 +283,8 @@ export function staticUrls(origin: string, data?: SitemapSnapshot): SitemapUrl[]
       .map(path => ({ loc: `${origin}${path}` })),
     ...sections.map(path => ({ loc: `${origin}${path}` })),
     ...articles.map(article => ({ loc: `${origin}${article.path}`, lastmod: article.lastmod })),
+    ...(data?.sizePages.length ? ['/podbor', ...data.sizePages.map(slug => `/podbor/${slug}`)] : [])
+      .map(path => ({ loc: `${origin}${path}` })),
     ...(data?.brands ?? []).map(slug => ({ loc: `${origin}/brand/${slug}` })),
   ]
 }
