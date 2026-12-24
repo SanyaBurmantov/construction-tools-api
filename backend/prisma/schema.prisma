@@ -1330,6 +1330,36 @@ model SiteSetting {
   updatedAt DateTime @updatedAt
 }
 
+enum PriceListImportStatus {
+  /// Uploaded; the worker has not read the file yet.
+  UPLOADED
+  /// Read, the summary waits for the admin.
+  READY
+  /// Confirmed; the worker writes it to the catalogue.
+  APPROVED
+  RUNNING
+  DONE
+  FAILED
+}
+
+/// The Excel price list an admin uploads (`price-list-import/`). The file is
+/// kept, so a brand added later can be cleaned out of the same list again.
+/// It holds the supplier's prices: admin-only, never in a public answer.
+model PriceListImport {
+  id         String                @id @default(uuid())
+  fileName   String
+  file       Bytes
+  status     PriceListImportStatus @default(UPLOADED)
+  priceDate  DateTime?             @db.Date
+  summary    Json?
+  result     Json?
+  error      String?
+  createdAt  DateTime              @default(now())
+  finishedAt DateTime?
+
+  @@index([status, createdAt])
+}
+
 enum LeadKind {
   /// A commercial offer downloaded from the cart.
   QUOTE

@@ -823,7 +823,7 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
       <div class="head-links">
         <!-- Purchasers compare in their own sheet; same URL for everyone, so
              the cached page can carry it. -->
-        <a :href="priceListUrl({ categorySlug: category?.slug })" class="price-link" rel="nofollow" download @click="reachGoal('price_list')">
+        <a v-if="!category || priceRange?.min" :href="priceListUrl({ categorySlug: category?.slug })" class="price-link" rel="nofollow" download @click="reachGoal('price_list')">
           Прайс-лист{{ category ? ' раздела' : '' }} (Excel)
         </a>
       </div>
@@ -1107,7 +1107,7 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
           <li><UiIcon name="check" :size="16" :stroke-width="2.2" /> Самовывоз в Витебске</li>
         </ul>
 
-        <a :href="priceListUrl({ categorySlug: category?.slug })" class="facts-price" rel="nofollow" download @click="reachGoal('price_list')">
+        <a v-if="priceRange?.min" :href="priceListUrl({ categorySlug: category?.slug })" class="facts-price" rel="nofollow" download @click="reachGoal('price_list')">
           Прайс-лист раздела (Excel)
         </a>
       </aside>

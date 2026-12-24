@@ -535,7 +535,7 @@ useHead(() => {
             <p class="availability" :class="{ 'is-in-stock': inStock }">
               <span class="dot" aria-hidden="true" />
               {{ availabilityLabel }}
-              <span v-if="priceCheckedLabel" class="price-checked">· цена обновлена {{ priceCheckedLabel }}</span>
+              <span v-if="priceCheckedLabel" class="price-checked">· {{ canBuy ? 'цена обновлена' : 'остаток на' }} {{ priceCheckedLabel }}</span>
             </p>
 
             <ProductVariants v-if="recommendations?.variants?.length" :variants="recommendations.variants" />
@@ -548,6 +548,9 @@ useHead(() => {
                 {{ inCart ? 'Добавить ещё' : 'В корзину' }}
               </UiButton>
             </div>
+            <UiAlert v-else-if="inStock">
+              Напишите или позвоните — назовём цену и договоримся о доставке.
+            </UiAlert>
             <UiAlert v-else tone="warning">
               Цена уточняется — свяжитесь с нами, чтобы оформить заказ.
             </UiAlert>
@@ -597,7 +600,8 @@ useHead(() => {
             <dl class="terms">
               <div>
                 <dt>Доставка</dt>
-                <dd>
+                <dd v-if="!canBuy">обсуждается индивидуально</dd>
+                <dd v-else>
                   курьер {{ formatPrice(courierCost, 'BYN') }} ·
                   почта {{ formatPrice(postCost, 'BYN') }} ·
                   самовывоз бесплатно · организациям бесплатно от

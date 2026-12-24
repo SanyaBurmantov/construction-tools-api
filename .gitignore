@@ -26,3 +26,6 @@ hs_err_pid*.log
 # anything out of it still can; safe to `rm -rf` once nobody does.
 frontend-new/
 .agents/
+
+# Прайсы поставщика: в них цены закупки
+excel-price/Прайс-лист*

@@ -3,6 +3,7 @@ import { IndexNowService, productPath } from '../seo/indexnow.service';
 import { Prisma } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { PricingService } from '../pricing/pricing.service';
+import { PRICE_LIST_SOURCE_CODE } from '../common/constants/catalog';
 import { pickBestOffer } from './best-offer';
 import { ProductMergeService } from './product-merge.service';
 import { planAutoMerge } from './auto-merge-plan';
@@ -35,6 +36,13 @@ export type DuplicateGroup = {
     image: string | null;
   }>;
 };
+
+/** A live offer of the Excel price list: in stock, its price not published. */
+const ON_REQUEST_OFFER = {
+  price: null,
+  stock: true,
+  source: { code: PRICE_LIST_SOURCE_CODE },
+} satisfies Prisma.SourceProductWhereInput;
 
 @Injectable()
 export class OffersService {
@@ -72,10 +80,12 @@ export class OffersService {
       // last — on sale at a cost the supplier no longer quotes. The card stays
       // (its page keeps its place in search), without a price and out of stock.
       await this.pricing.withdrawPrice(productId);
+      const onRequest = await this.hasOnRequestOffer(productId);
       await this.prisma.product.update({
         where: { id: productId },
-        data: { stockStatus: 'out_of_stock' },
+        data: { stockStatus: onRequest ? 'in_stock' : 'out_of_stock' },
       });
+      if (onRequest) await this.publishIfReady(productId, { onRequest });
       return null;
     }
     const result = await this.pricing.applyCost(productId, offer.price, {
@@ -90,6 +100,18 @@ export class OffersService {
   }
 
   /**
+   * «Цена по запросу»: the product is in the admin's Excel price list, whose
+   * prices are never shown. Its offer has stock and no price by design, unlike
+   * a parsed offer without a price, which is a supplier's gap.
+   */
+  private async hasOnRequestOffer(productId: string) {
+    const offers = await this.prisma.sourceProduct.count({
+      where: { productId, ...ON_REQUEST_OFFER },
+    });
+    return offers > 0;
+  }
+
+  /**
    * The automatic half of the publication rules: a product the *system* put
    * in DRAFT (just created) or HIDDEN (every offer delisted) goes on sale as
    * soon as it has a live offer and a price. Nothing an admin set is touched
@@ -99,13 +121,16 @@ export class OffersService {
    * everything in DRAFT — including what an admin had parked there — and is
    * what lets a product a supplier briefly 404'd return by itself.
    */
-  private async publishIfReady(productId: string) {
+  private async publishIfReady(
+    productId: string,
+    { onRequest = false }: { onRequest?: boolean } = {},
+  ) {
     const published = await this.prisma.product.updateMany({
       where: {
         id: productId,
         statusSource: 'SYSTEM',
         status: { in: ['DRAFT', 'HIDDEN'] },
-        priceValue: { gt: 0 },
+        ...(onRequest ? {} : { priceValue: { gt: 0 } }),
       },
       data: { status: 'PUBLISHED' },
     });
@@ -149,11 +174,20 @@ export class OffersService {
   async delistOffer(sourceId: string, url: string) {
     const offer = await this.prisma.sourceProduct.findUnique({
       where: { sourceId_url: { sourceId, url } },
-      select: { id: true, productId: true, price: true },
+      select: {
+        id: true,
+        productId: true,
+        price: true,
+        stock: true,
+        source: { select: { code: true } },
+      },
     });
     // Unknown, or already withdrawn by an earlier pass (the weekly re-check
     // of SKIPPED rows lands here again): nothing to do.
-    if (!offer || offer.price == null) {
+    const live =
+      offer?.price != null ||
+      (offer?.stock && offer.source.code === PRICE_LIST_SOURCE_CODE);
+    if (!offer || !live) {
       return { delisted: false, productHidden: false };
     }
 
@@ -165,7 +199,10 @@ export class OffersService {
     if (!offer.productId) return { delisted: true, productHidden: false };
 
     const remaining = await this.prisma.sourceProduct.count({
-      where: { productId: offer.productId, price: { not: null, gt: 0 } },
+      where: {
+        productId: offer.productId,
+        OR: [{ price: { gt: 0 } }, ON_REQUEST_OFFER],
+      },
     });
 
     if (remaining > 0) {
@@ -225,6 +262,18 @@ export class OffersService {
         source: { select: { id: true, name: true, code: true } },
       },
     });
+    // The Excel list's own prices, for the manager who quotes one on request.
+    // Asked for apart: other suppliers' snapshots are large and unused here.
+    const priceLists = await this.prisma.sourceProduct.findMany({
+      where: {
+        productId: { in: productIds },
+        source: { code: PRICE_LIST_SOURCE_CODE },
+      },
+      select: { url: true, specifications: true },
+    });
+    const priceListByUrl = new Map(
+      priceLists.map((offer) => [offer.url, offer.specifications]),
+    );
 
     const byProduct: Record<
       string,
@@ -237,6 +286,7 @@ export class OffersService {
         currency: string | null;
         stock: boolean;
         lastSync: Date;
+        priceList?: Prisma.JsonValue;
       }>
     > = {};
 
@@ -251,6 +301,7 @@ export class OffersService {
         currency: offer.currency,
         stock: offer.stock,
         lastSync: offer.lastSync,
+        priceList: priceListByUrl.get(offer.url),
       });
     }
 

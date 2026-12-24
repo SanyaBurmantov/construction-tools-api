@@ -291,6 +291,17 @@ export class TelegramService implements OnModuleInit {
     return this.send(lines.join('\n'), 'slow site', 'alerts');
   }
 
+  /** The Excel price list is older than the two weeks the owner set for it. */
+  async notifyPriceListStale(date: string, days: number): Promise<boolean> {
+    const lines = [
+      '📄 <b>Пора обновить прайс</b>',
+      `На сайте остатки из прайса от ${this.escape(date)} — ему ${days} дн.`,
+    ];
+    const origin = process.env.PUBLIC_ORIGIN?.replace(/\/$/, '');
+    if (origin) lines.push(`${origin}/admin/price-list`);
+    return this.send(lines.join('\n'), 'price list', 'alerts');
+  }
+
   /**
    * Outgoing mail is broken (wrong password, blocked port). Order letters and
    * registration confirmations silently stop otherwise. Throttled by

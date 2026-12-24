@@ -68,6 +68,7 @@ const allNav = computed(() => [
     badge: badges.value?.recentErrors,
   },
   { label: 'Парсинг', to: '/admin/parsing', icon: 'refresh' },
+  { label: 'Прайс Excel', to: '/admin/price-list', icon: 'log' },
   { label: 'Статьи', to: '/admin/articles', icon: 'book' },
   { label: 'ИИ-тексты', to: '/admin/ai', icon: 'spark' },
   { label: 'ИИ-детектор', to: '/admin/ai-detector', icon: 'search' },

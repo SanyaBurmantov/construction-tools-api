@@ -95,13 +95,16 @@ export function useProductActions(product: MaybeRefOrGetter<CatalogProduct>) {
   /**
    * Availability with a number when we know one — "В наличии 7 шт." answers the
    * question a bare "В наличии" leaves open, which is what buyers actually
-   * check before adding to cart.
+   * check before adding to cart. The number comes from the Excel price list
+   * (the owner wants its free stock shown in full) or from an admin; that list
+   * counts a multi-pack in packs.
    */
   const availabilityLabel = computed(() => {
     const quantity = item.value.stockQuantity
     if (item.value.stockStatus === 'in_stock') {
       if (quantity != null && quantity > 0) {
-        return quantity > 10 ? 'В наличии' : `В наличии ${quantity} шт.`
+        const unit = /\(упаковка/i.test(item.value.name) ? 'уп.' : 'шт.'
+        return `В наличии ${quantity} ${unit}`
       }
       return 'В наличии'
     }

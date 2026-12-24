@@ -1,0 +1,388 @@
+import {
+  ConflictException,
+  Injectable,
+  Logger,
+  NotFoundException,
+  OnApplicationBootstrap,
+} from '@nestjs/common';
+import { Cron, Interval } from '@nestjs/schedule';
+import type { Prisma } from '@prisma/client';
+import { PRICE_LIST_SOURCE_CODE } from '../common/constants/catalog';
+import { generateSlug } from '../common/utils/generate-slug';
+import { runsBackgroundJobs } from '../common/utils/process-role';
+import { mapWithConcurrency } from '../common/utils/run-with-concurrency';
+import { TelegramService } from '../notifications/telegram.service';
+import { OffersService } from '../offers/offers.service';
+import { CategoryTreeService } from '../parser/categories/category-tree.service';
+import { ProductIdentityService } from '../parser/product-identity.service';
+import { readWorkerHeartbeat } from '../parser/worker-heartbeat';
+import { PrismaService } from '../prisma/prisma.service';
+import {
+  planImport,
+  type PriceListItem,
+  type StoredOffer,
+  summarize,
+  toItems,
+} from './price-list-plan';
+import { readPriceList } from './price-list-workbook';
+
+const BRANDS_KEY = 'priceList.brands';
+const POLL_EVERY_MS = 5_000;
+const CONCURRENCY = 3;
+/** Сколько последних файлов хранить. */
+const KEEP_IMPORTS = 5;
+/** Владелец, 2026-12-24: обновлять раз в две недели как минимум. */
+const STALE_AFTER_DAYS = 14;
+const DAY_MS = 24 * 3_600_000;
+
+const LIST_FIELDS = {
+  id: true,
+  fileName: true,
+  status: true,
+  priceDate: true,
+  summary: true,
+  result: true,
+  error: true,
+  createdAt: true,
+  finishedAt: true,
+} satisfies Prisma.PriceListImportSelect;
+
+/**
+ * Прайс Excel, который владелец загружает в админке раз в две недели.
+ *
+ * API только кладёт файл в базу и меняет статус: чтение файла занимает
+ * секунды процессора, а запись — тысячи запросов, и в процессе, который
+ * отдаёт витрину, им не место. Всё это делает воркер: UPLOADED → READY
+ * (предпросмотр ждёт человека) → APPROVED → RUNNING → DONE.
+ */
+@Injectable()
+export class PriceListImportService implements OnApplicationBootstrap {
+  private readonly logger = new Logger(PriceListImportService.name);
+  private working = false;
+
+  constructor(
+    private readonly prisma: PrismaService,
+    private readonly identity: ProductIdentityService,
+    private readonly categories: CategoryTreeService,
+    private readonly offers: OffersService,
+    private readonly telegram: TelegramService,
+  ) {}
+
+  /* ------------------------------------------------------------ API ---- */
+
+  async overview() {
+    const [imports, brands, worker] = await Promise.all([
+      this.prisma.priceListImport.findMany({
+        orderBy: { createdAt: 'desc' },
+        take: KEEP_IMPORTS,
+        select: LIST_FIELDS,
+      }),
+      this.extraBrands(),
+      readWorkerHeartbeat(this.prisma),
+    ]);
+    return {
+      imports,
+      brands,
+      workerAlive: worker.alive,
+      staleAfterDays: STALE_AFTER_DAYS,
+    };
+  }
+
+  async upload(fileName: string, file: Buffer) {
+    await this.assertIdle();
+    // Непроведённые прайсы новый заменяет: решать по ним больше нечего.
+    await this.prisma.priceListImport.deleteMany({
+      where: { status: { in: ['UPLOADED', 'READY', 'FAILED'] } },
+    });
+    return this.prisma.priceListImport.create({
+      data: { fileName, file },
+      select: LIST_FIELDS,
+    });
+  }
+
+  async approve(id: string) {
+    await this.assertIdle();
+    const { count } = await this.prisma.priceListImport.updateMany({
+      where: { id, status: 'READY' },
+      data: { status: 'APPROVED' },
+    });
+    if (!count)
+      throw new NotFoundException('Этот прайс уже загружен или заменён новым');
+    return { ok: true };
+  }
+
+  /**
+   * Бренды сверх списка в коде. Последний прайс перечитывается сразу: ждущий —
+   * чтобы обновить предпросмотр, уже загруженный — чтобы убрать бренд с сайта.
+   */
+  async setBrands(brands: string[]) {
+    await this.assertIdle();
+    const value = JSON.stringify(
+      [...new Set(brands.map((brand) => brand.trim()))].filter(Boolean),
+    );
+    await this.prisma.siteSetting.upsert({
+      where: { key: BRANDS_KEY },
+      update: { value },
+      create: { key: BRANDS_KEY, value },
+    });
+    const last = await this.prisma.priceListImport.findFirst({
+      where: { status: { in: ['READY', 'DONE'] } },
+      orderBy: { createdAt: 'desc' },
+      select: { id: true, status: true },
+    });
+    if (last)
+      await this.prisma.priceListImport.update({
+        where: { id: last.id },
+        data: { status: last.status === 'DONE' ? 'APPROVED' : 'UPLOADED' },
+      });
+    return { ok: true };
+  }
+
+  private async assertIdle() {
+    const busy = await this.prisma.priceListImport.count({
+      where: { status: { in: ['APPROVED', 'RUNNING'] } },
+    });
+    if (busy)
+      throw new ConflictException(
+        'Прайс сейчас загружается на сайт — дождитесь окончания',
+      );
+  }
+
+  private async extraBrands(): Promise<string[]> {
+    const row = await this.prisma.siteSetting.findUnique({
+      where: { key: BRANDS_KEY },
+    });
+    return row ? (JSON.parse(row.value) as string[]) : [];
+  }
+
+  /* --------------------------------------------------------- воркер ---- */
+
+  /** Загрузку прервал перезапуск воркера — она идёт заново с того же места. */
+  async onApplicationBootstrap() {
+    if (!runsBackgroundJobs()) return;
+    await this.prisma.priceListImport.updateMany({
+      where: { status: 'RUNNING' },
+      data: { status: 'APPROVED' },
+    });
+  }
+
+  @Interval(POLL_EVERY_MS)
+  async poll() {
+    if (this.working) return;
+    this.working = true;
+    try {
+      const next = await this.prisma.priceListImport.findFirst({
+        where: { status: { in: ['UPLOADED', 'APPROVED'] } },
+        orderBy: { createdAt: 'asc' },
+        select: { id: true, status: true },
+      });
+      if (next) await this.process(next.id, next.status === 'APPROVED');
+    } catch (error) {
+      this.logger.error(`Price list poll failed: ${errorText(error)}`);
+    } finally {
+      this.working = false;
+    }
+  }
+
+  /** По понедельникам: прайс старше двух недель — напомнить, раз в неделю. */
+  @Cron('0 15 9 * * 1')
+  async remindStale() {
+    const last = await this.prisma.priceListImport.findFirst({
+      where: { status: 'DONE' },
+      orderBy: { createdAt: 'desc' },
+      select: { priceDate: true, createdAt: true },
+    });
+    if (!last) return;
+    const date = last.priceDate ?? last.createdAt;
+    const days = Math.floor((Date.now() - date.getTime()) / DAY_MS);
+    if (days > STALE_AFTER_DAYS)
+      await this.telegram.notifyPriceListStale(
+        date.toLocaleDateString('ru-RU', { timeZone: 'UTC' }),
+        days,
+      );
+  }
+
+  private async process(id: string, publish: boolean) {
+    try {
+      const row = await this.prisma.priceListImport.findUniqueOrThrow({
+        where: { id },
+        select: { file: true },
+      });
+      const list = await readPriceList(Buffer.from(row.file));
+      const items = toItems(list.rows, await this.extraBrands());
+      const source = await this.source();
+      const stored = await this.storedOffers(source.id);
+      const plan = planImport(items, stored);
+
+      if (!publish) {
+        // Условие на статус: пока файл читался, его могли заменить другим.
+        await this.prisma.priceListImport.updateMany({
+          where: { id, status: 'UPLOADED' },
+          data: {
+            status: 'READY',
+            priceDate: list.date,
+            summary: summarize(items, plan, stored),
+            error: null,
+          },
+        });
+        return;
+      }
+
+      await this.prisma.priceListImport.update({
+        where: { id },
+        data: { status: 'RUNNING' },
+      });
+      const failed = await this.apply(
+        source.id,
+        [...plan.create, ...plan.update],
+        plan.withdraw,
+      );
+      await this.prisma.priceListImport.update({
+        where: { id },
+        data: {
+          status: 'DONE',
+          finishedAt: new Date(),
+          error: null,
+          result: {
+            created: plan.create.length,
+            updated: plan.update.length,
+            withdrawn: plan.withdraw.length,
+            failed: failed.length,
+            failures: failed.slice(0, 20),
+          },
+        },
+      });
+      await this.prune();
+      this.logger.log(
+        `Price list published: ${plan.create.length} new, ${plan.update.length} changed, ${plan.withdraw.length} withdrawn, ${failed.length} failed`,
+      );
+    } catch (error) {
+      this.logger.error(`Price list ${id} failed: ${errorText(error)}`);
+      await this.prisma.priceListImport.updateMany({
+        where: { id },
+        data: { status: 'FAILED', error: errorText(error) },
+      });
+    }
+  }
+
+  /** Возвращает то, что не записалось: одна строка не останавливает прайс. */
+  private async apply(
+    sourceId: string,
+    items: PriceListItem[],
+    withdraw: string[],
+  ) {
+    // Дерево — заранее и по одному: параллельные записи создали бы раздел дважды.
+    const categoryIds = new Map<string, string>();
+    for (const { branch } of items) {
+      const key = branch.join(' > ');
+      if (categoryIds.has(key)) continue;
+      const category = await this.categories.upsertBranch(branch);
+      if (!category) throw new Error(`Раздел «${key}» не создан`);
+      categoryIds.set(key, category.id);
+    }
+
+    const failed: Array<{ sku: string; error: string }> = [];
+    await mapWithConcurrency(items, CONCURRENCY, async (item) => {
+      try {
+        await this.saveItem(
+          sourceId,
+          categoryIds.get(item.branch.join(' > '))!,
+          item,
+        );
+      } catch (error) {
+        failed.push({ sku: item.sku, error: errorText(error) });
+      }
+    });
+    await mapWithConcurrency(withdraw, CONCURRENCY, async (url) => {
+      try {
+        await this.offers.delistOffer(sourceId, url);
+      } catch (error) {
+        failed.push({ sku: url, error: errorText(error) });
+      }
+    });
+    await this.prisma.sourceProduct.updateMany({
+      where: { sourceId, stock: true },
+      data: { lastSync: new Date() },
+    });
+    return failed;
+  }
+
+  private async saveItem(
+    sourceId: string,
+    categoryId: string,
+    item: PriceListItem,
+  ) {
+    const fields = {
+      name: item.name,
+      sku: item.sku,
+      categoryId,
+      priceCurrency: 'BYN',
+      stockStatus: 'in_stock',
+      stockQuantity: item.quantity,
+    };
+    // Артикул в адресе: без бренда названия двух производителей совпадают.
+    const slug = generateSlug(`${item.name} ${item.sku}`);
+    const product = await this.identity.save({
+      sourceId,
+      url: item.url,
+      baseSlug: slug,
+      data: { update: fields, create: { ...fields, slug } },
+    });
+    const offer = {
+      name: item.name,
+      sku: item.sku,
+      // Цена не публикуется, поэтому и не попадает туда, откуда её возьмёт
+      // PricingService; для менеджера она в `specifications`.
+      price: null,
+      currency: 'BYN',
+      stock: true,
+      specifications: { ...item.original, hash: item.hash },
+      productId: product.id,
+      lastSync: new Date(),
+    };
+    await this.prisma.sourceProduct.upsert({
+      where: { sourceId_url: { sourceId, url: item.url } },
+      update: offer,
+      create: { ...offer, sourceId, url: item.url, externalId: item.sku },
+    });
+    await this.offers.onProductParsed(product.id);
+  }
+
+  private source() {
+    return this.prisma.source.upsert({
+      where: { code: PRICE_LIST_SOURCE_CODE },
+      update: {},
+      create: {
+        code: PRICE_LIST_SOURCE_CODE,
+        name: 'Прайс Excel',
+        url: PRICE_LIST_SOURCE_CODE,
+      },
+    });
+  }
+
+  private async storedOffers(sourceId: string): Promise<StoredOffer[]> {
+    const offers = await this.prisma.sourceProduct.findMany({
+      where: { sourceId },
+      select: { url: true, name: true, stock: true, specifications: true },
+    });
+    return offers.map(({ specifications, ...offer }) => ({
+      ...offer,
+      hash: (specifications as { hash?: string } | null)?.hash ?? null,
+    }));
+  }
+
+  private async prune() {
+    const old = await this.prisma.priceListImport.findMany({
+      orderBy: { createdAt: 'desc' },
+      skip: KEEP_IMPORTS,
+      select: { id: true },
+    });
+    await this.prisma.priceListImport.deleteMany({
+      where: { id: { in: old.map((row) => row.id) } },
+    });
+  }
+}
+
+function errorText(error: unknown): string {
+  return error instanceof Error ? error.message : String(error);
+}

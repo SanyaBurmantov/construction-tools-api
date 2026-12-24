@@ -108,13 +108,17 @@ function lastSyncLabel(iso: string) {
               </span>
             </span>
             <span v-for="offer in group.offers" :key="offer.url" class="banner-offer">
-              <span class="muted">закупка {{ formatPrice(offer.price, offer.currency) }}</span>
+              <span v-if="offer.priceList" class="muted">
+                {{ offer.priceList.name }} · дилерская {{ formatPrice(offer.priceList.dealerPrice, offer.currency) }}
+                · розничная {{ offer.priceList.retailPrice != null ? formatPrice(offer.priceList.retailPrice, offer.currency) : 'не указана' }}
+              </span>
+              <span v-else class="muted">закупка {{ formatPrice(offer.price, offer.currency) }}</span>
               <span v-if="isPriceOffer(offer)" class="price-mark">цена на сайте отсюда</span>
               <span :class="offer.stock ? 'in-stock' : 'out-of-stock'">
                 {{ offer.stock ? 'в наличии' : 'нет у поставщика' }}
               </span>
               <span class="muted">обновлено {{ lastSyncLabel(offer.lastSync) }}</span>
-              <a :href="offer.url" target="_blank" rel="noopener noreferrer">
+              <a v-if="!offer.priceList" :href="offer.url" target="_blank" rel="noopener noreferrer">
                 страница поставщика ↗
               </a>
             </span>
@@ -142,13 +146,13 @@ function lastSyncLabel(iso: string) {
             <a
               v-for="offer in group.offers"
               :key="offer.url"
-              :href="offer.url"
+              :href="offer.priceList ? undefined : offer.url"
               target="_blank"
               rel="noopener noreferrer"
               class="order-source-link"
             >
-              <span>{{ group.sourceName }} ↗</span>
-              <span class="muted">{{ formatPrice(offer.price, offer.currency) }}</span>
+              <span>{{ group.sourceName }}{{ offer.priceList ? '' : ' ↗' }}</span>
+              <span class="muted">{{ formatPrice(offer.priceList?.dealerPrice ?? offer.price, offer.currency) }}</span>
               <span v-if="isPriceOffer(offer)" class="price-mark">цена на сайте</span>
               <span v-if="!offer.stock" class="out-of-stock">нет у поставщика</span>
             </a>
@@ -165,12 +169,12 @@ function lastSyncLabel(iso: string) {
       >
         <template v-if="groups.length">
           <span v-for="group in groups" :key="group.sourceId" class="line-item">
-            <a :href="group.offers[0]!.url" target="_blank" rel="noopener noreferrer">
+            <a :href="group.offers[0]!.priceList ? undefined : group.offers[0]!.url" target="_blank" rel="noopener noreferrer">
               {{ group.sourceName }}
             </a>
             <span v-if="group.offers.length > 1" class="muted">×{{ group.offers.length }}</span>
             <span class="muted">
-              {{ formatPrice(group.offers[0]!.price, group.offers[0]!.currency) }}
+              {{ formatPrice(group.offers[0]!.priceList?.dealerPrice ?? group.offers[0]!.price, group.offers[0]!.currency) }}
             </span>
             <span v-if="isPriceOffer(group.offers[0]!)" class="price-mark">цена</span>
           </span>

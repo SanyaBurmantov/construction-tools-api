@@ -10,3 +10,11 @@
  * product URLs keep working, until an admin places them.
  */
 export const FALLBACK_CATEGORY_SLUG = 'unmapped-supplier-products';
+
+/**
+ * Код источника «прайс Excel», который владелец загружает в админке
+ * (`price-list-import/`). Его цены на сайт не выходят («цена по запросу»),
+ * поэтому у его предложений `price` пустой — и только у этого источника
+ * предложение без цены, но с остатком считается живым (`OffersService`).
+ */
+export const PRICE_LIST_SOURCE_CODE = 'price-list';
