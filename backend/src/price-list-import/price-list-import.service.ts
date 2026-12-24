@@ -61,7 +61,7 @@ const DAY_MS = 24 * 3_600_000;
  * Поднимать, когда из той же строки прайса получается другая карточка
  * (разбор названия, характеристики, разделы). 2 — характеристики, 24.12.2026.
  */
-const PRICE_LIST_RULES_VERSION = 2;
+const PRICE_LIST_RULES_VERSION = 3;
 const RULES_KEY = 'priceList.rulesVersion';
 
 const LIST_FIELDS = {

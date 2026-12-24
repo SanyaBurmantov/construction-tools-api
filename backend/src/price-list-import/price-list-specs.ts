@@ -43,6 +43,7 @@ const steel = oneOf(
   [/твердосплавн/i, 'Твердый сплав'],
 );
 const coating = oneOf(
+  [/AL?SiTiN/i, 'AlSiTiN'],
   [/TiCN/, 'TiCN'],
   [/TiAlN/, 'TiAlN'],
   [/AlTiN/, 'AlTiN'],
