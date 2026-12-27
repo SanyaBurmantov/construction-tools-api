@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "c17b7a69-7a48-40e9-823d-4ff992a09100",
+  "slug": "metchik-gaechnyi-m4-0h0-7-r6m5-gost-1604-71-mt00616",
+  "name": "Метчик гаечный М4,0х0,7 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "мт00616",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 224,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 1604-71",
+   "Резьба": "М4х0.7",
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "03fe209e-55a2-48a7-8957-cf3822232ac7",
+  "slug": "metchik-gaechnyi-m18h2-0-r6m5-gost-1604-71-ta00247",
+  "name": "Метчик гаечный М18х2,0 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "ta00247",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 223,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М18х2",
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный",
+   "Стандарт": "ГОСТ 1604-71"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "75d3cfff-bef5-4160-a3d4-7cf1bc954dbe",
+  "slug": "metchik-gaechnyi-m24h1-0-r6m5-gost-1604-71-ta00394",
+  "name": "Метчик гаечный М24х1,0 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "ta00394",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 223,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 1604-71"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b9fdef25-56a5-49d6-9af3-bd00f70b760e",
+  "slug": "metchik-gaechnyi-m30h1-5-r6m5-gost-1604-71-ta00399",
+  "name": "Метчик гаечный М30х1,5 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "ta00399",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 221,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М30х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "28ca31a8-5a74-4205-ab22-0e18c6902c81",
+  "slug": "metchik-gaechnyi-m3-0h0-5-r6m5-gost-1604-71-mt00613",
+  "name": "Метчик гаечный М3,0х0,5 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "мт00613",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 214,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М3х0.5",
+   "Марка стали": "Р6М5",
+   "Вид": "Гаечный"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f7fc73f2-6d3a-48ac-aa4c-d63da0b9173c",
+  "slug": "metchik-gaechnyi-m14h2-0-r6m5-gost-1604-71-mt00628",
+  "name": "Метчик гаечный М14х2,0 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "мт00628",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 208,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Гаечный",
+   "Стандарт": "ГОСТ 1604-71",
+   "Резьба": "М14х2",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5e030fc3-4f30-4965-ad6f-9dd7d369fc38",
+  "slug": "metchik-gaechnyi-m20h2-5-r6m5-gost-1604-71-mt00631",
+  "name": "Метчик гаечный М20х2,5 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "мт00631",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 206,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М20х2.5",
+   "Вид": "Гаечный",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2237df3d-c4f8-419b-b508-fb4b08bcd12b",
+  "slug": "metchik-gaechnyi-m18h1-5-r6m5-gost-1604-71-mt00630",
+  "name": "Метчик гаечный М18х1,5 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "мт00630",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 203,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Гаечный",
+   "Марка стали": "Р6М5",
+   "Резьба": "М18х1.5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "096b64fd-c4ea-4837-b608-f31b74668532",
+  "slug": "metchik-gaechnyi-m10h1-25-r6m5-m2-gost-1604-71-tn40248",
+  "name": "Метчик гаечный М10х1,25 Р6М5/М2 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40248",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 200,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.25",
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный",
+   "Стандарт": "ГОСТ 1604-71"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "18156271-53a8-42ea-a3ff-01b8d4b7eff4",
+  "slug": "metchik-gaechnyi-m10h1-25-r6m5k5-gost-1604-71-tn40268",
+  "name": "Метчик гаечный М10х1,25 Р6М5К5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40268",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 200,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.25",
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b5faf2f5-d700-46ce-9a4a-a4d86134af8d",
+  "slug": "metchik-gaechnyi-m20h2-5-r6m5k5-gost-1604-71-tn40274",
+  "name": "Метчик гаечный М20х2,5 Р6М5К5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40274",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 200,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Гаечный",
+   "Стандарт": "ГОСТ 1604-71",
+   "Резьба": "М20х2.5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "463d3da9-aba7-46d7-aa5b-d7bd6817ef08",
+  "slug": "metchik-gaechnyi-m12h1-75-r6m5-m2-gost-1604-71-tn40249",
+  "name": "Метчик гаечный М12х1,75 Р6М5/М2 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40249",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 198,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 1604-71",
+   "Резьба": "М12х1.75",
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fabbd81c-d7d9-47c6-94fe-e97ab95811de",
+  "slug": "metchik-gaechnyi-m20h2-5-r6m5-m2-gost-1604-71-tn40255",
+  "name": "Метчик гаечный М20х2,5 Р6М5/М2 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40255",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 198,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 1604-71",
+   "Резьба": "М20х2.5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c4f85000-4fd2-401c-bf02-074af3148b7a",
+  "slug": "metchik-gaechnyi-m2-5h0-45-r6m5-gost-1604-71-mt00612",
+  "name": "Метчик гаечный М2,5х0,45 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "мт00612",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 197,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М2.5х0.45",
+   "Стандарт": "ГОСТ 1604-71",
+   "Вид": "Гаечный",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a49a7f8a-6d7c-4c66-8e84-9c59e21f765f",
+  "slug": "metchik-gaechnyi-m16h2-0-r6m5-m2-gost-1604-71-tn40252",
+  "name": "Метчик гаечный М16х2,0 Р6М5/М2 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40252",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 194,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 1604-71",
+   "Вид": "Гаечный"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "006b7766-4027-4bc2-aa93-9d2314d0fa78",
+  "slug": "metchik-gaechnyi-m3-5h0-6-r6m5-gost-1604-71-mt00614",
+  "name": "Метчик гаечный М3,5х0,6 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "мт00614",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 194,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М3.5х0.6",
+   "Вид": "Гаечный",
+   "Направление резьбы": "Правая",
+   "Стандарт": "ГОСТ 1604-71"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "203171bc-6ad4-44a6-b985-5c66031a64c7",
+  "slug": "metchik-gaechnyi-m12h1-75-r6m5k5-gost-1604-71-tn40269",
+  "name": "Метчик гаечный М12х1,75 Р6М5К5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40269",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 186,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный",
+   "Резьба": "М12х1.75"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5cafe5bb-c4c7-47ff-b32d-af4760969df8",
+  "slug": "metchik-gaechnyi-m4-0h0-7-r6m5-m2-gost-1604-71-tn40244",
+  "name": "Метчик гаечный М4,0х0,7 Р6М5/М2 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40244",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 174,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М4х0.7",
+   "Стандарт": "ГОСТ 1604-71",
+   "Марка стали": "Р6М5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bf92f80c-cbb7-43b9-9139-743ef188d0b8",
+  "slug": "metchik-gaechnyi-m27h1-5-r6m5-gost-1604-71-ta00396",
+  "name": "Метчик гаечный М27х1,5 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "ta00396",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 164,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5",
+   "Резьба": "М27х1.5",
+   "Вид": "Гаечный"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "31ed93cf-8454-4443-b866-642183784ad8",
+  "slug": "metchik-gaechnyi-m20h2-0-r6m5-gost-1604-71-ta00389",
+  "name": "Метчик гаечный М20х2,0 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "ta00389",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 163,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 1604-71",
+   "Резьба": "М20х2",
+   "Марка стали": "Р6М5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9010809b-14e9-4128-b3ba-828b6c4107c7",
+  "slug": "metchik-gaechnyi-m3-0h0-5-r6m5-m2-gost-1604-71-tn40243",
+  "name": "Метчик гаечный М3,0х0,5 Р6М5/М2 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40243",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 150,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 1604-71",
+   "Резьба": "М3х0.5",
+   "Вид": "Гаечный"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f68ef6c4-0051-48f5-a36a-aabe6a8ea138",
+  "slug": "metchik-gaechnyi-m30h2-0-r6m5-gost-1604-71-ta00397",
+  "name": "Метчик гаечный М30х2,0 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "ta00397",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 149,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М30х2",
+   "Марка стали": "Р6М5",
+   "Вид": "Гаечный"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c4370d04-5174-4238-8c98-373d9a8c0803",
+  "slug": "metchik-gaechnyi-m2-0h0-4-r6m5-gost-1604-71-mt00611",
+  "name": "Метчик гаечный М2,0х0,4 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "мт00611",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 147,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Гаечный",
+   "Резьба": "М2х0.4",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e186e3e6-9254-4810-9af8-c18b0b24db27",
+  "slug": "metchik-gaechnyi-m4-0h0-5-r6m5-gost-1604-71-mt00615",
+  "name": "Метчик гаечный М4,0х0,5 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "мт00615",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 128,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М4х0.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный",
+   "Стандарт": "ГОСТ 1604-71"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f8be57a2-6749-44fd-917b-fd35f38963a3",
+  "slug": "metchik-gaechnyi-m18h1-0-r6m5-gost-1604-71-ta00384",
+  "name": "Метчик гаечный М18х1,0 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "ta00384",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 119,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М18х1",
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ed2a5bc6-b791-4c83-993a-1f6db6063120",
+  "slug": "metchik-gaechnyi-m6-0h0-5-r6m5-gost-1604-71-mt00619",
+  "name": "Метчик гаечный М6,0х0,5 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "мт00619",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 108,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Гаечный",
+   "Резьба": "М6х0.5",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bc0fdbf6-2a0d-4644-bb8c-983db99129e7",
+  "slug": "metchik-gaechnyi-m5-0h0-5-r6m5-gost-1604-71-mt00617",
+  "name": "Метчик гаечный М5,0х0,5 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "мт00617",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 106,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М5х0.5",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5",
+   "Вид": "Гаечный"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "36efae43-3bb5-495e-bff8-78aae118bc38",
+  "slug": "metchik-gaechnyi-m22h2-5-r6m5-gost-1604-71-mt00632",
+  "name": "Метчик гаечный М22х2,5 Р6М5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "мт00632",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 104,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М22х2.5",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 1604-71",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "20e73063-4ac4-4277-bc17-771b1d1eb21b",
+  "slug": "metchik-gaechnyi-m14h1-5-r6m5k5-gost-1604-71-tn40270",
+  "name": "Метчик гаечный М14х1,5 Р6М5К5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40270",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М14х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "76f86f03-2c36-432e-9b22-3db5f3c1e8dc",
+  "slug": "metchik-gaechnyi-m14h2-0-r6m5-m2-gost-1604-71-tn40251",
+  "name": "Метчик гаечный М14х2,0 Р6М5/М2 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40251",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный",
+   "Резьба": "М14х2",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c695c500-56d2-4d9f-9dc1-2c788330e3a5",
+  "slug": "metchik-gaechnyi-m14h2-0-r6m5k5-gost-1604-71-tn40271",
+  "name": "Метчик гаечный М14х2,0 Р6М5К5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40271",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 1604-71",
+   "Резьба": "М14х2",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "63794a36-9091-43e3-9242-717fa5d317bd",
+  "slug": "metchik-gaechnyi-m18h1-5-r6m5-m2-gost-1604-71-tn40253",
+  "name": "Метчик гаечный М18х1,5 Р6М5/М2 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40253",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Гаечный",
+   "Резьба": "М18х1.5",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 1604-71"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "07afe2ad-b6a4-455b-b515-dfd53e228021",
+  "slug": "metchik-gaechnyi-m18h1-5-r6m5k5-gost-1604-71-tn40273",
+  "name": "Метчик гаечный М18х1,5 Р6М5К5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40273",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М18х1.5",
+   "Марка стали": "Р6М5К5",
+   "Направление резьбы": "Правая",
+   "Стандарт": "ГОСТ 1604-71"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "52b96b23-66c3-4cac-82ac-4d83e64a57eb",
+  "slug": "metchik-gaechnyi-m2-5h0-45-r6m5k5-gost-1604-71-tn40262",
+  "name": "Метчик гаечный М2,5х0,45 Р6М5К5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40262",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М2.5х0.45",
+   "Марка стали": "Р6М5К5",
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d1b3928a-55b0-4294-91fd-fd638957cef3",
+  "slug": "metchik-gaechnyi-m22h2-5-r6m5k5-gost-1604-71-tn40275",
+  "name": "Метчик гаечный М22х2,5 Р6М5К5 ГОСТ 1604-71",
+  "brand": null,
+  "sku": "tn40275",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "category": "Метчики гаечные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики гаечные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Резьба": "М22х2.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Гаечный"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

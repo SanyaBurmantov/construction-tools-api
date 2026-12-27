@@ -1,0 +1,982 @@
+[
+ {
+  "id": "2cd0accd-6347-4832-84d3-115c3da49535",
+  "slug": "patron-cangovyi-sk50-er40-80-0-003-g2-5-20crmnti-bt00651",
+  "name": "Патрон цанговый SK50-ER40-80 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00651",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK50",
+   "Балансировка": "G2.5",
+   "Цанга": "ER40",
+   "Вылет": "80 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bf720683-36c6-4658-918c-21e9350eabbe",
+  "slug": "patron-cangovyi-sk50-er50-100-0-003-g2-5-20crmnti-bt00652",
+  "name": "Патрон цанговый SK50-ER50-100 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00652",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK50",
+   "Цанга": "ER50",
+   "Балансировка": "G2.5",
+   "Вылет": "100 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b170549d-cd07-4cf6-969b-97d4c7c8d9ea",
+  "slug": "patron-cangovyi-sk40-er40-100-0-003-g2-5-20crmnti-bt00635",
+  "name": "Патрон цанговый SK40-ER40-100 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00635",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER40",
+   "Вылет": "100 мм",
+   "Конус": "SK40",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "eb0678ac-517c-444f-866b-744129c421fb",
+  "slug": "patron-cangovyi-sk50-er40-160-0-003-g2-5-20crmnti-bt00662",
+  "name": "Патрон цанговый SK50-ER40-160 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00662",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "160 мм",
+   "Балансировка": "G2.5",
+   "Конус": "SK50",
+   "Цанга": "ER40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7af24dd0-2851-4048-b85f-b69e1fb1e780",
+  "slug": "patron-cangovyi-sk40-er40-80-0-003-g2-5-20crmnti-bt00630",
+  "name": "Патрон цанговый SK40-ER40-80 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00630",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40",
+   "Балансировка": "G2.5",
+   "Цанга": "ER40",
+   "Вылет": "80 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "640a81c3-1587-4922-b48e-05fdaa35ddf5",
+  "slug": "patron-cangovyi-sk50-er25-160-0-003-g2-5-20crmnti-bt00660",
+  "name": "Патрон цанговый SK50-ER25-160 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00660",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "160 мм",
+   "Балансировка": "G2.5",
+   "Конус": "SK50",
+   "Цанга": "ER25"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "437944de-b11f-4ce0-b01a-a5ff8ea49cf4",
+  "slug": "patron-cangovyi-bt40-er40-80-0-003-g2-5-20crmnti-bt00014",
+  "name": "Патрон цанговый BT40-ER40-80 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00014",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "category": "Патроны цанговые BT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER40",
+   "Балансировка": "G2.5",
+   "Конус": "BT40",
+   "Вылет": "80 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7d3bebea-38f2-4aa5-969b-9c0ae29691c7",
+  "slug": "patron-cangovyi-bt30-er40-70-0-003-g2-5-20crmnti-bt00005",
+  "name": "Патрон цанговый BT30-ER40-70 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00005",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "category": "Патроны цанговые BT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Конус": "BT30",
+   "Цанга": "ER40",
+   "Вылет": "70 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3544c29a-4d73-4bcf-a3dc-84ea9540499d",
+  "slug": "patron-cangovyi-bt30-er25-70-0-003-g2-5-20crmnti-bt00003",
+  "name": "Патрон цанговый BT30-ER25-70 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00003",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "category": "Патроны цанговые BT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "70 мм",
+   "Конус": "BT30",
+   "Цанга": "ER25",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3ad958c1-7f4f-47be-8888-e6b75e075191",
+  "slug": "patron-cangovyi-bt30-er32-100-0-003-g2-5-20crmnti-bt00009",
+  "name": "Патрон цанговый BT30-ER32-100 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00009",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "category": "Патроны цанговые BT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Конус": "BT30",
+   "Вылет": "100 мм",
+   "Цанга": "ER32"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "477d9e75-75e9-4699-a1ed-bf22edd45990",
+  "slug": "patron-cangovyi-bt30-er32-70-0-003-g2-5-20crmnti-bt00004",
+  "name": "Патрон цанговый BT30-ER32-70 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00004",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "category": "Патроны цанговые BT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "70 мм",
+   "Конус": "BT30",
+   "Цанга": "ER32",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "77927f6d-dac7-4ea1-bddc-4bc14fb313c4",
+  "slug": "patron-cangovyi-bt40-er32-70-0-003-g2-5-20crmnti-bt00013",
+  "name": "Патрон цанговый BT40-ER32-70 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00013",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "category": "Патроны цанговые BT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Цанга": "ER32",
+   "Конус": "BT40",
+   "Вылет": "70 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5088ddaa-68cd-49df-9c34-059fb2c3ba0e",
+  "slug": "patron-cangovyi-bt50-er40-100-0-003-g2-5-20crmnti-bt00040",
+  "name": "Патрон цанговый BT50-ER40-100 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00040",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "category": "Патроны цанговые BT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые BT",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "100 мм",
+   "Балансировка": "G2.5",
+   "Конус": "BT50",
+   "Цанга": "ER40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e61f0a2e-867c-40a5-a121-a9b3ce8b13d9",
+  "slug": "patron-cangovyi-bt40-dc12-120-bt00194",
+  "name": "Патрон цанговый BT40-DC12-120",
+  "brand": null,
+  "sku": "бт00194",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые DC",
+  "category": "Патроны цанговые DC",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые DC",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик инструмента": "12 мм",
+   "Конус": "BT40",
+   "Вылет": "120 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2bd540a5-cbca-4088-9af1-d193e2b325b1",
+  "slug": "patron-cangovyi-bt40-dc12-90-bt00193",
+  "name": "Патрон цанговый BT40-DC12-90",
+  "brand": null,
+  "sku": "бт00193",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые DC",
+  "category": "Патроны цанговые DC",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые DC",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Хвостовик инструмента": "12 мм",
+   "Вылет": "90 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "da370357-764f-4152-8086-1f5ab26a3a3a",
+  "slug": "patron-cangovyi-bt30-dc12-80-bt00183",
+  "name": "Патрон цанговый BT30-DC12-80",
+  "brand": null,
+  "sku": "бт00183",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые DC",
+  "category": "Патроны цанговые DC",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые DC",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT30",
+   "Хвостовик инструмента": "12 мм",
+   "Вылет": "80 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c2e4ae1d-ad40-40d3-be37-7d044b8cec19",
+  "slug": "patron-cangovyi-bt40-dc08-120-bt00190",
+  "name": "Патрон цанговый BT40-DC08-120",
+  "brand": null,
+  "sku": "бт00190",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые DC",
+  "category": "Патроны цанговые DC",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые DC",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Хвостовик инструмента": "8 мм",
+   "Вылет": "120 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "90c900fd-e6cc-4c2a-bc3f-718d6c1af488",
+  "slug": "patron-cangovyi-bt30-dc06-60-bt00177",
+  "name": "Патрон цанговый BT30-DC06-60",
+  "brand": null,
+  "sku": "бт00177",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые DC",
+  "category": "Патроны цанговые DC",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые DC",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT30",
+   "Хвостовик инструмента": "6 мм",
+   "Вылет": "60 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dab65fda-efce-406a-86b6-501df0a79b35",
+  "slug": "patron-cangovyi-din-2080-nt40-er16-100-pogreshnost-0-005-cc00056",
+  "name": "Патрон цанговый DIN 2080 NT40-ER16-100 (погрешность 0.005）",
+  "brand": null,
+  "sku": "cc00056",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые NT",
+  "category": "Патроны цанговые NT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые NT",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "NT40",
+   "Вылет": "100 мм",
+   "Цанга": "ER16"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e16f5cc6-8f7c-4f16-b869-bbece187a736",
+  "slug": "patron-cangovyi-din-2080-nt50-er25-100-pogreshnost-0-005-cc00061",
+  "name": "Патрон цанговый DIN 2080 NT50-ER25-100 (погрешность 0.005）",
+  "brand": null,
+  "sku": "cc00061",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые NT",
+  "category": "Патроны цанговые NT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые NT",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER25",
+   "Конус": "NT50",
+   "Вылет": "100 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2eb4c741-c53b-4585-bf3f-8f92c0adf845",
+  "slug": "patron-cangovyi-nt30xer32-m12x1-75-cc00020",
+  "name": "Патрон цанговый NT30xER32 M12x1.75",
+  "brand": null,
+  "sku": "cc00020",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые NT",
+  "category": "Патроны цанговые NT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые NT",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Конус": "NT30",
+   "Цанга": "ER32"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "879381d8-98fc-43c6-a31a-010940c32861",
+  "slug": "patron-s-termozazhimom-4-5-hsk63f-sf16-95-bt04561",
+  "name": "Патрон с термозажимом 4,5° HSK63F-SF16-95",
+  "brand": null,
+  "sku": "бт04561",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "category": "Патроны с термозажимом",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "95 мм",
+   "Конус": "HSK63F",
+   "Хвостовик инструмента": "16 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "db6e48bd-2d5b-4b5b-9e8a-4c49a7d9ba76",
+  "slug": "patron-s-termozazhimom-4-5-sk40-sf20-80-bt03843",
+  "name": "Патрон с термозажимом 4,5° SK40-SF20-80",
+  "brand": null,
+  "sku": "бт03843",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "category": "Патроны с термозажимом",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "80 мм",
+   "Конус": "SK40",
+   "Хвостовик инструмента": "20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d9abb66d-a58f-4c20-8ed9-de8d7cd102fd",
+  "slug": "patron-s-termozazhimom-bt40-sfra4-120-cv-bt06585",
+  "name": "Патрон с термозажимом BT40-SFRA4-120 CV",
+  "brand": null,
+  "sku": "бт06585",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "category": "Патроны с термозажимом",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Хвостовик инструмента": "4 мм",
+   "Вылет": "120 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a62bf6ba-e05b-45eb-ada9-c7aa994f81e0",
+  "slug": "patron-s-termozazhimom-bt40-sfs12-120-bt04613",
+  "name": "Патрон с термозажимом BT40-SFS12-120",
+  "brand": null,
+  "sku": "бт04613",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "category": "Патроны с термозажимом",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Хвостовик инструмента": "12 мм",
+   "Вылет": "120 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0a216840-f735-4f93-bf14-dcc48fa89a4f",
+  "slug": "patron-s-termozazhimom-hsk63a-sfra12-120-cv-bt06809",
+  "name": "Патрон с термозажимом HSK63A-SFRA12-120 CV",
+  "brand": null,
+  "sku": "бт06809",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "category": "Патроны с термозажимом",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик инструмента": "12 мм",
+   "Конус": "HSK63A",
+   "Вылет": "120 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c66d31ec-97e8-405b-a90b-4d8d34c7d30c",
+  "slug": "patron-s-termozazhimom-hsk63a-sfsb16-150-cv-bt06820",
+  "name": "Патрон с термозажимом HSK63A-SFSB16-150 CV",
+  "brand": null,
+  "sku": "бт06820",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "category": "Патроны с термозажимом",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "150 мм",
+   "Конус": "HSK63A",
+   "Хвостовик инструмента": "16 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fb6dba7a-8058-4e2d-8264-d0c2c92c5e2c",
+  "slug": "udlinitel-termousadochnogo-patrona-12-sf6-110s-bt04991",
+  "name": "Удлинитель термоусадочного патрона 12-SF6-110S",
+  "brand": null,
+  "sku": "бт04991",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "category": "Патроны с термозажимом",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "stock": 1,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1bc074ac-855a-409d-a3be-ff1436e06bd3",
+  "slug": "udlinitel-termousadochnogo-patrona-12-sf8-55-bt05043",
+  "name": "Удлинитель термоусадочного патрона 12-SF8-55",
+  "brand": null,
+  "sku": "бт05043",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "category": "Патроны с термозажимом",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны с термозажимом",
+  "stock": 1,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "64b03a40-bc8e-44c6-b86a-de53d7a5776c",
+  "slug": "patron-gidravlicheskii-mod80-hy16-80-bt07205",
+  "name": "Патрон гидравлический MOD80-HY16-80",
+  "brand": null,
+  "sku": "бт07205",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны гидравлические",
+  "category": "Патроны гидравлические",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны гидравлические",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик инструмента": "16 мм",
+   "Вылет": "80 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4b2ec583-0b72-4c31-afc6-a47527786473",
+  "slug": "patron-rezbonareznoi-nt40-ter20-100-pogreshnost-0-02-cc00104",
+  "name": "Патрон резьбонарезной NT40-TER20-100 (погрешность 0.02）",
+  "brand": null,
+  "sku": "cc00104",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "category": "Патроны резьбонарезные",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "NT40",
+   "Цанга": "ER20",
+   "Вылет": "100 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8ec725e8-0f46-4b0e-9c43-ab7e401a9838",
+  "slug": "patron-rezbonareznoi-nt40-ter32-120-pogreshnost-0-02-cc00106",
+  "name": "Патрон резьбонарезной NT40-TER32-120 (погрешность 0.02）",
+  "brand": null,
+  "sku": "cc00106",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "category": "Патроны резьбонарезные",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "NT40",
+   "Цанга": "ER32",
+   "Вылет": "120 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "38dd5944-aaa8-49f0-ac2a-d05f800809f1",
+  "slug": "canga-er16g-m3-pogreshnost-0-015-dlya-metchikov-cb30100",
+  "name": "Цанга ER16G-М3 (погрешность 0.015) для метчиков",
+  "brand": null,
+  "sku": "cb30100",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "category": "Патроны резьбонарезные",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER16",
+   "Под метчик": "М3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4572742d-08c7-4482-b42d-7ada646c0122",
+  "slug": "canga-er16g-m4-pogreshnost-0-015-dlya-metchikov-cb30101",
+  "name": "Цанга ER16G-М4 (погрешность 0.015) для метчиков",
+  "brand": null,
+  "sku": "cb30101",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "category": "Патроны резьбонарезные",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER16",
+   "Под метчик": "М4"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1fc7d9e0-3b37-4263-b40f-1f82b4dc1ffe",
+  "slug": "canga-er16g-m6-pogreshnost-0-015-dlya-metchikov-cb30103",
+  "name": "Цанга ER16G-М6 (погрешность 0.015) для метчиков",
+  "brand": null,
+  "sku": "cb30103",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "category": "Патроны резьбонарезные",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER16",
+   "Под метчик": "М6"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

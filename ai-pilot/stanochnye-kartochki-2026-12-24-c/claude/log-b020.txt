@@ -1,0 +1,69 @@
+=== START b020 (sonnet) 2026-12-24T22:48:48Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Написано 35 карточек из 35, пропущено 0 (`skipped-b020.json` — `[]`). Все три проверки проходят.
+
+- **`check.ts`:** 35/35 pass, ошибок нет. WARN остались: числа и обозначения из наших статей и из соседних позиций каталога (80°, 12,7, 8125 и т. п.). Выдуманных цифр и кодов в текстах нет.
+- **`check_dups.py`:** запрещённых слов нет, повторяющихся предложений 0, шаблонных пар 0.
+- **`factcheck.py`:** срабатываний нет.
+
+В ходе вычитки я исправил несколько мест:
+- В паре текстов были перепутаны стороны: правая пластина работает с подачей к патрону, левая — от патрона к задней бабке.
+- Убрал фразы про «другой винт» и «завод», слова «позволяет», «предназначен» и «надёжный», а также ссылки на соседние сплавы в кратких описаниях.
+- Не стал расшифровывать форму X и буквы O в XCMT, XOMT и SOMT, потому что их нет в наших статьях.
+
+Тексты писал вручную, без скриптов-генераторов; Python использовал только для проверки JSON и длин. На сайт ничего не записывал, `git` не трогал.
+
+Файлы лежат в `ai-pilot/stanochnye-kartochki-2026-12-24-c/claude/`: `out-b020.json` и `skipped-b020.json`.
+=== CLAUDE EXIT b020 rc=0 2026-12-24T22:54:26Z ===
+--- VERIFY check.ts b020 ---
+WARN plastina-tverdosplavnaya-xomt-040204-dp-upakovka-10-sht-mi01668u {"descriptionFull":"число 50204 не из данных товара"}
+WARN plastina-tverdosplavnaya-xomt-050204-dp-upakovka-10-sht-mi01669u {"descriptionShort":"число 40204 не из данных товара","descriptionFull":"число 40204 не из данных товара"}
+WARN plastina-tverdosplavnaya-xomt-090305-dp-upakovka-10-sht-mi01672u {"descriptionShort":"число 7 не из данных товара","descriptionFull":"число 9 не из данных товара"}
+WARN plastina-tverdosplavnaya-xomt-11t306-dp-upakovka-10-sht-mi01673u {"descriptionShort":"число 40204 не из данных товара","descriptionFull":"число 3 не из данных товара"}
+WARN plastina-tverdosplavnaya-sclt080308-hc-yp425-mi00203 {"descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-spmg060204-dg-pdtt9030-upakovka-10sht-mi00250u {"descriptionShort":"число 11 не из данных товара","descriptionFull":"число 11 не из данных товара"}
+WARN plastina-tverdosplavnaya-xomt-07t205-dp-upakovka-10-sht-mi01671u {"descriptionFull":"число 50204 не из данных товара"}
+WARN plastina-tverdosplavnaya-sclt050204-hc-yp425-mi00213 {"descriptionShort":"число 7 не из данных товара","descriptionFull":"число 4 не из данных товара"}
+WARN plastina-tverdosplavnaya-sclt06t206-hc-yp425-upakovka-10sht-mi00303u {"descriptionShort":"число 7 не из данных товара","descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-sclt10t308-hc-yp425-upakovka-10sht-mi00392u {"descriptionFull":"число 80308 не из данных товара"}
+WARN plastina-tverdosplavnaya-somt08t306-dp-ap9030-upakovka-10sht-mi00341u {"descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-sclt070308-hc-yp425-upakovka-10sht-mi00214u {"descriptionShort":"число 7 не из данных товара","descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-somt08t306-dp-ap9030-mi00341 {"descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-xcmt050204-tg-at8020-upakovka-10-sht-db01863u {"descriptionShort":"число 2 не из данных товара","descriptionFull":"число 5 не из данных товара"}
+WARN plastina-tverdosplavnaya-sclt050204-hc-yp425-upakovka-10sht-mi00213u {"descriptionShort":"число 7 не из данных товара","descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-wcmt040208-fn-az330-mi00005 {"descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120412-gt-wf8125-mi00461 {"descriptionFull":"число 0 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120408r-m-wf8125-mi00478 {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120412-gt-wf8125-mi00476 {"descriptionFull":"число 12 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080412-gt-wf8125-mi00508 {"descriptionFull":"число 55 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120412-mt-wf8115-mi01225 {"descriptionFull":"число 8125 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120404-gf-wf8125-mi00676 {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120408l-m-wf8115-mi01227 {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120408r-m-wf8115-mi01226 {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080408-km-zt6215-mi01613 {"descriptionFull":"число 8 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080408l-dl-dhq8815-mi01624 {"descriptionFull":"число 8 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080408r-m-wf8125-mi00503 {"descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080412-km-zt6215-mi01633 {"descriptionFull":"число 80408 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080412-mt-wf8125-mi00501 {"descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120408l-m-wf8125-mi00480 {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080412-43-sp3620-mi01631 {"descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080412-mt-wf8115-mi01229 {"descriptionFull":"число 8125 не из данных товара"}
+WARN plastina-tverdosplavnaya-tnmg220416-km-zt6215-mi01568 {"descriptionFull":"число 60 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120412-km-zt6215-mi01374 {"descriptionFull":"число 12.7 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b020 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b020 ---

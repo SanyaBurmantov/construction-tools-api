@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "1d47485f-7592-44a1-879e-cdcaac25c17d",
+  "slug": "patron-cangovyi-mta2-er20m-50-20crmnti-bt07586",
+  "name": "Патрон цанговый MTA2-ER20M-50 20CrMnTi",
+  "brand": null,
+  "sku": "бт07586",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Крепление конуса": "Лапка",
+   "Цанга": "ER20",
+   "Конус": "Морзе КМ2",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f1a50dc7-a771-4008-8e73-f098ba550387",
+  "slug": "patron-cangovyi-mta3-er16m-60-20crmnti-bt07589",
+  "name": "Патрон цанговый MTA3-ER16M-60 20CrMnTi",
+  "brand": null,
+  "sku": "бт07589",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Крепление конуса": "Лапка",
+   "Цанга": "ER16",
+   "Конус": "Морзе КМ3",
+   "Вылет": "60 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4cabf5fe-f736-448a-ab45-de08c95c1691",
+  "slug": "patron-cangovyi-mta3-er20m-60-20crmnti-bt07590",
+  "name": "Патрон цанговый MTA3-ER20M-60 20CrMnTi",
+  "brand": null,
+  "sku": "бт07590",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ3",
+   "Крепление конуса": "Лапка",
+   "Вылет": "60 мм",
+   "Цанга": "ER20"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6e8f334f-e0a9-4a89-ba84-8c852ccc556a",
+  "slug": "patron-cangovyi-mta4-er25-60-20crmnti-bt07594",
+  "name": "Патрон цанговый MTA4-ER25-60 20CrMnTi",
+  "brand": null,
+  "sku": "бт07594",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER25",
+   "Конус": "Морзе КМ4",
+   "Крепление конуса": "Лапка",
+   "Вылет": "60 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "12c37307-0e0e-42ed-ab9a-1f80e9bc52df",
+  "slug": "patron-cangovyi-mtb1-er11a-30-20crmnti-bt07598",
+  "name": "Патрон цанговый MTB1-ER11A-30 20CrMnTi",
+  "brand": null,
+  "sku": "бт07598",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ1",
+   "Крепление конуса": "Шомпол",
+   "Цанга": "ER11",
+   "Вылет": "30 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bcb88fb8-01ba-4d54-929d-5f27a0d6b6fb",
+  "slug": "patron-cangovyi-mtb1-er16a-40-20crmnti-bt07599",
+  "name": "Патрон цанговый MTB1-ER16A-40 20CrMnTi",
+  "brand": null,
+  "sku": "бт07599",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ1",
+   "Вылет": "40 мм",
+   "Крепление конуса": "Шомпол",
+   "Цанга": "ER16"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5337a51a-f984-4e44-92ef-70bec7f70338",
+  "slug": "patron-cangovyi-mtb2-er11-30-20crmnti-bt07602",
+  "name": "Патрон цанговый MTB2-ER11-30 20CrMnTi",
+  "brand": null,
+  "sku": "бт07602",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER11",
+   "Конус": "Морзе КМ2",
+   "Крепление конуса": "Шомпол",
+   "Вылет": "30 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e1af751f-b1f7-4099-bbb2-fccaacbe2032",
+  "slug": "patron-cangovyi-mtb2-er16-50-20crmnti-bt07603",
+  "name": "Патрон цанговый MTB2-ER16-50 20CrMnTi",
+  "brand": null,
+  "sku": "бт07603",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "50 мм",
+   "Цанга": "ER16",
+   "Крепление конуса": "Шомпол",
+   "Конус": "Морзе КМ2"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5ee6bd9b-7a75-4c82-b547-41f86b62ae30",
+  "slug": "patron-cangovyi-mtb2-er20m-50-20crmnti-bt07601",
+  "name": "Патрон цанговый MTB2-ER20M-50 20CrMnTi",
+  "brand": null,
+  "sku": "бт07601",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ2",
+   "Цанга": "ER20",
+   "Крепление конуса": "Шомпол",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b94bc235-8b04-44df-84f8-efeafc89ef38",
+  "slug": "patron-cangovyi-mtb3-er16-50-20crmnti-bt07610",
+  "name": "Патрон цанговый MTB3-ER16-50 20CrMnTi",
+  "brand": null,
+  "sku": "бт07610",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER16",
+   "Конус": "Морзе КМ3",
+   "Вылет": "50 мм",
+   "Крепление конуса": "Шомпол"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2541e212-6b2d-440d-9d6c-a67856e7d1ed",
+  "slug": "patron-cangovyi-mtb3-er20-50-20crmnti-bt07611",
+  "name": "Патрон цанговый MTB3-ER20-50 20CrMnTi",
+  "brand": null,
+  "sku": "бт07611",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER20",
+   "Конус": "Морзе КМ3",
+   "Крепление конуса": "Шомпол",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dc0efe23-2223-46eb-939c-ea66e937dd86",
+  "slug": "patron-cangovyi-mtb3-er20m-50-20crmnti-bt07609",
+  "name": "Патрон цанговый MTB3-ER20M-50 20CrMnTi",
+  "brand": null,
+  "sku": "бт07609",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ3",
+   "Цанга": "ER20",
+   "Крепление конуса": "Шомпол",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "90ea2782-d3c2-4340-a3a3-43b7f2a1cd01",
+  "slug": "patron-cangovyi-mta2-er25-60-20crmnti-bt07587",
+  "name": "Патрон цанговый MTA2-ER25-60 20CrMnTi",
+  "brand": null,
+  "sku": "бт07587",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ2",
+   "Вылет": "60 мм",
+   "Крепление конуса": "Лапка",
+   "Цанга": "ER25"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b0cfe4cf-eb07-429e-a6ef-b8913ed6c484",
+  "slug": "patron-cangovyi-mta3-er32-70-20crmnti-bt07592",
+  "name": "Патрон цанговый MTA3-ER32-70 20CrMnTi",
+  "brand": null,
+  "sku": "бт07592",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ3",
+   "Крепление конуса": "Лапка",
+   "Цанга": "ER32",
+   "Вылет": "70 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "749c330c-3af7-4ff6-9419-5e202aeb2353",
+  "slug": "patron-cangovyi-mtb2-er16m-50-20crmnti-bt07600",
+  "name": "Патрон цанговый MTB2-ER16M-50 20CrMnTi",
+  "brand": null,
+  "sku": "бт07600",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER16",
+   "Конус": "Морзе КМ2",
+   "Крепление конуса": "Шомпол",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bf355fbc-117c-491a-927a-86cf65ade90e",
+  "slug": "patron-cangovyi-mta3-er25-60-20crmnti-bt07591",
+  "name": "Патрон цанговый MTA3-ER25-60 20CrMnTi",
+  "brand": null,
+  "sku": "бт07591",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ3",
+   "Крепление конуса": "Лапка",
+   "Цанга": "ER25",
+   "Вылет": "60 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "04896a08-7099-4d85-8e80-6bfab77d8420",
+  "slug": "patron-cangovyi-mtb2-er20-50-20crmnti-bt07604",
+  "name": "Патрон цанговый MTB2-ER20-50 20CrMnTi",
+  "brand": null,
+  "sku": "бт07604",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER20",
+   "Конус": "Морзе КМ2",
+   "Крепление конуса": "Шомпол",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "98989f1d-d94a-4cd0-8583-73855238a7bb",
+  "slug": "patron-cangovyi-mtb3-er25-56-20crmnti-bt07612",
+  "name": "Патрон цанговый MTB3-ER25-56 20CrMnTi",
+  "brand": null,
+  "sku": "бт07612",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Крепление конуса": "Шомпол",
+   "Конус": "Морзе КМ3",
+   "Цанга": "ER25",
+   "Вылет": "56 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7cf177f4-b532-4c3d-8784-5f4f18b13570",
+  "slug": "patron-cangovyi-mtb3-er32-60-20crmnti-bt07613",
+  "name": "Патрон цанговый MTB3-ER32-60 20CrMnTi",
+  "brand": null,
+  "sku": "бт07613",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Крепление конуса": "Шомпол",
+   "Конус": "Морзе КМ3",
+   "Вылет": "60 мм",
+   "Цанга": "ER32"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1278668f-8be5-4f29-b9af-ec6165f06084",
+  "slug": "patron-cangovyi-mtb4-er25-60-20crmnti-bt07615",
+  "name": "Патрон цанговый MTB4-ER25-60 20CrMnTi",
+  "brand": null,
+  "sku": "бт07615",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER25",
+   "Конус": "Морзе КМ4",
+   "Крепление конуса": "Шомпол",
+   "Вылет": "60 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2e9ffdb4-85ed-4b81-8384-b8b1c414a9f8",
+  "slug": "patron-cangovyi-mta3-er40-80-20crmnti-bt07593",
+  "name": "Патрон цанговый MTA3-ER40-80 20CrMnTi",
+  "brand": null,
+  "sku": "бт07593",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER40",
+   "Крепление конуса": "Лапка",
+   "Вылет": "80 мм",
+   "Конус": "Морзе КМ3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "429b918b-0601-4a13-bfe2-2865c1ad40f0",
+  "slug": "patron-cangovyi-mta4-er32-70-20crmnti-bt07595",
+  "name": "Патрон цанговый MTA4-ER32-70 20CrMnTi",
+  "brand": null,
+  "sku": "бт07595",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER32",
+   "Вылет": "70 мм",
+   "Конус": "Морзе КМ4",
+   "Крепление конуса": "Лапка"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7526526d-4c50-4bed-900d-ef5c37622ead",
+  "slug": "patron-cangovyi-mtb3-er16m-60-20crmnti-bt07608",
+  "name": "Патрон цанговый MTB3-ER16M-60 20CrMnTi",
+  "brand": null,
+  "sku": "бт07608",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Крепление конуса": "Шомпол",
+   "Конус": "Морзе КМ3",
+   "Цанга": "ER16",
+   "Вылет": "60 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e13f6792-c3ac-4dc1-b229-63e613cc1335",
+  "slug": "patron-cangovyi-mtb4-er25-70-0-003-cc00166",
+  "name": "Патрон цанговый MTB4 ER25-70 (0.003)",
+  "brand": null,
+  "sku": "cc00166",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ4",
+   "Крепление конуса": "Шомпол",
+   "Цанга": "ER25",
+   "Вылет": "70 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "27a2f4a2-bfe3-4c70-a7c9-a3f46d9043ac",
+  "slug": "patron-cangovyi-mtb2-er25-47-20crmnti-bt07605",
+  "name": "Патрон цанговый MTB2-ER25-47 20CrMnTi",
+  "brand": null,
+  "sku": "бт07605",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ2",
+   "Крепление конуса": "Шомпол",
+   "Цанга": "ER25",
+   "Вылет": "47 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f8daf931-9c2b-4d4a-af1a-2f031a3e20d3",
+  "slug": "patron-cangovyi-mtb2-er32-75-20crmnti-bt07606",
+  "name": "Патрон цанговый MTB2-ER32-75 20CrMnTi",
+  "brand": null,
+  "sku": "бт07606",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Крепление конуса": "Шомпол",
+   "Конус": "Морзе КМ2",
+   "Цанга": "ER32",
+   "Вылет": "75 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "511861f2-7fec-4773-8443-ac8ca20bc58a",
+  "slug": "patron-cangovyi-sk30-er32-70-0-003-g2-5-20crmnti-bt00620",
+  "name": "Патрон цанговый SK30-ER32-70 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00620",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK30",
+   "Цанга": "ER32",
+   "Балансировка": "G2.5",
+   "Вылет": "70 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "19eab90e-57dc-4e6c-987a-e09d855493cf",
+  "slug": "patron-cangovyi-sk50-er32-70-0-003-g2-5-20crmnti-bt00650",
+  "name": "Патрон цанговый SK50-ER32-70 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00650",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER32",
+   "Вылет": "70 мм",
+   "Балансировка": "G2.5",
+   "Конус": "SK50"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8c1fc7a9-4f1c-4ac8-851f-0181a2ae7144",
+  "slug": "patron-cangovyi-sk30-er25-100-0-003-g2-5-20crmnti-bt00624",
+  "name": "Патрон цанговый SK30-ER25-100 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00624",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK30",
+   "Цанга": "ER25",
+   "Вылет": "100 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e9d38a94-f659-4b6b-a0e8-2f11bd1d4f09",
+  "slug": "patron-cangovyi-sk30-er25-70-0-003-g2-5-20crmnti-bt00619",
+  "name": "Патрон цанговый SK30-ER25-70 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00619",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "70 мм",
+   "Балансировка": "G2.5",
+   "Конус": "SK30",
+   "Цанга": "ER25"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8e8b189b-e87a-4536-ac53-7aaa5ca858b0",
+  "slug": "patron-cangovyi-sk30-er32-100-0-003-g2-5-20crmnti-bt00625",
+  "name": "Патрон цанговый SK30-ER32-100 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00625",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK30",
+   "Вылет": "100 мм",
+   "Балансировка": "G2.5",
+   "Цанга": "ER32"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a9acc334-57fb-4c6c-8a31-9b575a2d63f6",
+  "slug": "patron-cangovyi-sk30-er40-70-0-003-g2-5-20crmnti-bt00621",
+  "name": "Патрон цанговый SK30-ER40-70 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00621",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK30",
+   "Цанга": "ER40",
+   "Балансировка": "G2.5",
+   "Вылет": "70 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b3fb1b6f-45bf-4eb6-9244-454d0d960371",
+  "slug": "patron-cangovyi-sk40-er40-160-0-003-g2-5-20crmnti-bt00641",
+  "name": "Патрон цанговый SK40-ER40-160 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00641",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Цанга": "ER40",
+   "Конус": "SK40",
+   "Вылет": "160 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c1b3b2c7-bd28-4c83-963a-4d309956fd9f",
+  "slug": "patron-cangovyi-sk50-er25-60-0-003-g2-5-20crmnti-bt00649",
+  "name": "Патрон цанговый SK50-ER25-60 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00649",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Вылет": "60 мм",
+   "Конус": "SK50",
+   "Цанга": "ER25"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "008a6bd8-c102-474b-aa37-4c0b19c6870a",
+  "slug": "patron-cangovyi-sk50-er32-160-0-003-g2-5-20crmnti-bt00661",
+  "name": "Патрон цанговый SK50-ER32-160 0.003 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00661",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "category": "Патроны цанговые SK",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые SK",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Конус": "SK50",
+   "Цанга": "ER32",
+   "Вылет": "160 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

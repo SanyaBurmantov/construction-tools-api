@@ -1,0 +1,3 @@
+=== START b004 (sonnet) 2026-12-24T16:13:57Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+You've hit your 5-hour limit · resets 4:40pm (UTC)

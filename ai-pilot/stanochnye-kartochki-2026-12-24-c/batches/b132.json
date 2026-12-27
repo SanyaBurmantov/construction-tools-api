@@ -1,0 +1,982 @@
+[
+ {
+  "id": "4d043fda-1176-4130-9c39-0ad0e97bf954",
+  "slug": "sverlo-12-8mm-kh-r6m5-ds20128",
+  "name": "Сверло 12.8мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20128",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 251,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "12.8 мм",
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "41579e1f-b174-4f7f-9edb-528742f45454",
+  "slug": "sverlo-42-0mm-kh-r6m5-ds20420",
+  "name": "Сверло 42.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20420",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 251,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "42 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b565fe45-ddb0-41ce-9f43-9cf24f6bb35a",
+  "slug": "sverlo-6-8mm-kh-r6m5-ds20068",
+  "name": "Сверло 6.8мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20068",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 248,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6.8 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8cacba5c-462c-4759-b599-79093894eb06",
+  "slug": "sverlo-17-0mm-kh-r6m5-ds00170",
+  "name": "Сверло 17.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds00170",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 245,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "17 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c9139d66-719e-4640-8680-348d838c3a5f",
+  "slug": "sverlo-15-25mm-kh-r6m5-ds20152",
+  "name": "Сверло 15.25мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20152",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 241,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "15.25 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "656cd83a-4376-4ae3-b1bc-b365afb4f058",
+  "slug": "sverlo-11-0mm-kh-r6m5-ds20110",
+  "name": "Сверло 11.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20110",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 238,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "11 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a5b864f3-301e-4aed-8373-d3c63d18de5a",
+  "slug": "sverlo-43-0mm-kh-r6m5-ds20430",
+  "name": "Сверло 43.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20430",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 236,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "43 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3e3fad1b-f6e7-41bd-bba6-91feb2375b79",
+  "slug": "sverlo-16-75mm-kh-r6m5-ds20167",
+  "name": "Сверло 16.75мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20167",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 233,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "16.75 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0f4cc70e-d8cf-47b7-9c0e-158392069af8",
+  "slug": "sverlo-14-0mm-kh-r6m5-ds00140",
+  "name": "Сверло 14.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds00140",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 222,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "14 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "14df31ef-97e7-48ed-a145-a0a58bb2913b",
+  "slug": "sverlo-33-5mm-kh-r6m5-ds20335",
+  "name": "Сверло 33.5мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20335",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 212,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "33.5 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "98b1a9bf-2154-4810-8b36-8bc79c85bf2c",
+  "slug": "sverlo-8-7mm-kh-r6m5-ds20087",
+  "name": "Сверло 8.7мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20087",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 208,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "8.7 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b74beb15-9920-4d9f-b1aa-e8d119778523",
+  "slug": "sverlo-5-5mm-kh-r6m5-ds20055",
+  "name": "Сверло 5.5мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20055",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 204,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "5.5 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f28d8515-0f40-4446-8e0d-0cf1fbf5aa3c",
+  "slug": "sverlo-36-0mm-kh-r6m5-ds20360",
+  "name": "Сверло 36.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20360",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 201,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5",
+   "Диаметр": "36 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dda6a1ad-491c-4678-bb66-e127ea5292e1",
+  "slug": "sverlo-35-0mm-kh-r6m5-ds20350",
+  "name": "Сверло 35.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20350",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 190,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "35 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b41e21ec-c136-49a9-87b3-3b127c4f2c9c",
+  "slug": "sverlo-14-25mm-kh-r6m5-ds00142",
+  "name": "Сверло 14.25мм кх Р6М5",
+  "brand": null,
+  "sku": "ds00142",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 178,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Диаметр": "14.25 мм",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ac92973b-ac6c-4694-9d1b-c54235931deb",
+  "slug": "sverlo-7-8mm-kh-r6m5-ds20078",
+  "name": "Сверло 7.8мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20078",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 178,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "7.8 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4510c780-0e67-4a7a-8d10-91fc60ee157a",
+  "slug": "sverlo-10-2mm-kh-r6m5-ds00102",
+  "name": "Сверло 10.2мм кх Р6М5",
+  "brand": null,
+  "sku": "ds00102",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 177,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "10.2 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "70123631-ee75-4bf1-881e-4265ff8560fb",
+  "slug": "sverlo-34-0mm-kh-r6m5-ds20340",
+  "name": "Сверло 34.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20340",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 171,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "34 мм",
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9d47d81e-9c07-4256-8e2d-1cb6234897aa",
+  "slug": "sverlo-15-0mm-kh-r6m5-ds00150",
+  "name": "Сверло 15.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds00150",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 169,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Диаметр": "15 мм",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9164ff8d-6b28-4509-a420-9adcb0eeb912",
+  "slug": "sverlo-32-0mm-kh-r6m5-ds20320",
+  "name": "Сверло 32.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20320",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 168,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Диаметр": "32 мм",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fba49916-5a08-4443-8bc7-23b2a37e695d",
+  "slug": "sverlo-14-5mm-kh-r6m5-ds00145",
+  "name": "Сверло 14.5мм кх Р6М5",
+  "brand": null,
+  "sku": "ds00145",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 167,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "14.5 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1a113931-a8e2-4c2d-995e-72c2f66e1b0d",
+  "slug": "sverlo-19-4mm-kh-r6m5-ds20194",
+  "name": "Сверло 19.4мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20194",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 163,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "19.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "883a04e8-a706-4578-bac5-312b37ffabc9",
+  "slug": "sverlo-19-0mm-kh-r6m5-ds00190",
+  "name": "Сверло 19.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds00190",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 162,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "19 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "579cf77e-708a-42b3-80dc-405527350a45",
+  "slug": "sverlo-9-5mm-kh-r6m5-ds20095",
+  "name": "Сверло 9.5мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20095",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 161,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "9.5 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b0421d70-5418-4415-9c5c-7e0d26a0ba52",
+  "slug": "sverlo-33-0mm-kh-r6m5-ds20330",
+  "name": "Сверло 33.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20330",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 159,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "33 мм",
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "768043e4-53dd-420d-9923-cbd0b679c2d0",
+  "slug": "sverlo-17-5mm-kh-r6m5-ds00175",
+  "name": "Сверло 17.5мм кх Р6М5",
+  "brand": null,
+  "sku": "ds00175",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 158,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "17.5 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "09af703f-caad-483c-b1ee-d4af2b391b75",
+  "slug": "sverlo-7-5mm-kh-r6m5-ds20075",
+  "name": "Сверло 7.5мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20075",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 158,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "7.5 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8dd8ba6b-9437-4c8b-af32-e765e22055fb",
+  "slug": "sverlo-38-0mm-kh-r6m5-ds20380",
+  "name": "Сверло 38.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20380",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 154,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "38 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cd34cc94-8f7f-4394-82ed-37afccf85e70",
+  "slug": "sverlo-50-0mm-kh-r6m5-ds20500",
+  "name": "Сверло 50.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20500",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 154,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f405aa3e-6fb0-4a98-b7d1-83fc4882b8db",
+  "slug": "sverlo-14-0mm-kh-r6m5-ds20140",
+  "name": "Сверло 14.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20140",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 152,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "14 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2c7db9d9-678f-473a-a192-7b7053c1a30b",
+  "slug": "sverlo-11-2mm-kh-r6m5-ds20112",
+  "name": "Сверло 11.2мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20112",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 146,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "11.2 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bc96869d-6197-4e0d-856f-111b97d59874",
+  "slug": "sverlo-70-0mm-kh-r6m5-ds20700",
+  "name": "Сверло 70.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20700",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 146,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "70 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cd27295b-3e2e-40c7-bcc9-559baa139414",
+  "slug": "sverlo-31-0mm-kh-r6m5-ds00310",
+  "name": "Сверло 31.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds00310",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 145,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "31 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "62cc2b5b-7a01-4c84-ad22-258a1317fd34",
+  "slug": "sverlo-19-5mm-kh-r6m5-ds20195",
+  "name": "Сверло 19.5мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20195",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 140,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "19.5 мм",
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f11cc23f-b91d-4d22-8d70-5842d0508843",
+  "slug": "sverlo-17-75mm-kh-r6m5-ds20177",
+  "name": "Сверло 17.75мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20177",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 130,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5",
+   "Диаметр": "17.75 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

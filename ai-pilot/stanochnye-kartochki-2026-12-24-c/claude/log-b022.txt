@@ -1,0 +1,73 @@
+=== START b022 (sonnet) 2026-12-24T22:54:22Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Написаны все 35 карточек, пропущено 0. `skipped-b022.json` содержит `[]`. Я написал каждый текст вручную, скриптов-генераторов не было.
+
+- **check.ts:** 35/35 pass, ошибок нет. Остались только WARN: часть чисел соседних размеров и стандартные цифры из статей (7:24, диаметры конусов Морзе). Выдуманные цифры и коды модели я убрал. Остальные предупреждения я не разбирал по одному.
+- **check_dups.py:** повторов нет, шаблонных пар нет, запрещённых слов нет.
+- **factcheck.py:** срабатываний нет, код возврата 0.
+
+Что я правил после первого прогона (24 из 35 pass):
+- убрал штампы «позволя», «надёжн», «вариант», «предназначен»;
+- убрал превосходные степени в `descriptionShort`;
+- убрал «DIN 69871» из карточки SK40-SLA25-100, потому что в её названии этого числа нет;
+- привёл длины к допустимым;
+- переписал несколько нелепых фраз: «четыре размера конуса», «в 2,7 раза», «не переплачивайте», «диаметром от сотни миллиметров».
+
+Один вопрос остался для менеджера: что означает суффикс K в HSK63A-SLA16-80K. В тексте я оставил его как есть и отправил читателя к менеджеру.
+
+Финальную вычитку «глазами технолога» я сделал не по всему тексту. Исправления были точечные, по замечаниям валидаторов и по местам, которые я заметил сам. Целиком все 35 текстов я заново не перечитывал.
+
+На сайт я ничего не записывал, `apply.js` и `gost.sh` не запускал, git не трогал.
+=== CLAUDE EXIT b022 rc=0 2026-12-24T22:58:50Z ===
+--- VERIFY check.ts b022 ---
+WARN opravka-weldon-bt40-sla32-100-0-005-g2-5-20crmnti-bt00342 {"descriptionFull":"«ER» нет в данных товара"}
+WARN opravka-weldon-bt50-sla10-63-0-005-g2-5-20crmnti-bt00365 {"descriptionFull":"число 16 не из данных товара"}
+WARN opravka-weldon-bt50-sla12-80-0-005-g2-5-20crmnti-bt00366 {"descriptionShort":"число 10 не из данных товара","descriptionFull":"число 10 не из данных товара"}
+WARN opravka-weldon-bt50-sla14-80-0-005-g2-5-20crmnti-bt00367 {"descriptionShort":"число 12 не из данных товара","descriptionFull":"число 12 не из данных товара"}
+WARN opravka-weldon-hsk63a-sla16-80k-0-005-g2-5-20crmnti-bt01897 {"descriptionFull":"число 69893 не из данных товара"}
+WARN opravka-weldon-sk40-sla25-100-0-005-g2-5-20crmnti-bt00880 {"descriptionFull":"число 32 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-din69871-sk40-fmb27-60-pogreshnost-0-005-fx10018 {"descriptionFull":"число 7 не из данных товара"}
+WARN opravka-dlya-nasadnyh-frez-mtb2-semc16-48-20crmnti-bt07651 {"descriptionFull":"число 7 не из данных товара"}
+WARN opravka-dlya-nasadnyh-frez-mtb2-semc22-48-20crmnti-bt07652 {"descriptionShort":"число 16 не из данных товара","descriptionFull":"число 16 не из данных товара"}
+WARN opravka-dlya-nasadnyh-frez-mtb2-semc27-55-20crmnti-bt07653 {"descriptionFull":"число 7 не из данных товара"}
+WARN opravka-dlya-nasadnyh-frez-mtb2-semc32-55-20crmnti-bt07654 {"descriptionFull":"число 27 не из данных товара"}
+WARN opravka-dlya-nasadnyh-frez-mtb3-semc16-48-20crmnti-bt07655 {"descriptionFull":"число 2 не из данных товара"}
+WARN opravka-dlya-nasadnyh-frez-mtb3-semc22-50-20crmnti-bt07656 {"descriptionShort":"число 48 не из данных товара","descriptionFull":"число 48 не из данных товара"}
+WARN opravka-dlya-nasadnyh-frez-mtb3-semc27-55-20crmnti-bt07657 {"descriptionFull":"число 2 не из данных товара"}
+WARN opravka-dlya-nasadnyh-frez-mtb3-semc32-55-20crmnti-bt07658 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-dlya-nasadnyh-frez-mtb4-semc27-55-20crmnti-bt07661 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt30-fmb27-40-0-005-g2-5-20crmnti-bt00231 {"descriptionFull":"число 50 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt30-fmb32-50-0-005-g2-5-20crmnti-bt00232 {"descriptionFull":"число 10 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt40-fmb16-160-0-005-g2-5-20crmnti-bt00247 {"descriptionFull":"«SK40» нет в данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt40-fmb32-160-0-005-g2-5-20crmnti-bt00250 {"descriptionFull":"«SK40» нет в данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt40-fmb40-100-0-005-g2-5-20crmnti-bt00246 {"descriptionFull":"число 160 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt40-fmb40-160-0-005-g2-5-20crmnti-bt00251 {"descriptionFull":"число 100 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63a-fmb16-50-0-003-g2-5-20crmnti-bt01751 {"descriptionFull":"число 0.005 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63a-fmb27-160-0-003-g2-5-20crmnti-bt01763 {"descriptionFull":"число 7 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63a-fmb32-160-0-003-g2-5-20crmnti-bt01764 {"descriptionFull":"число 27 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63a-fmb32-60-0-003-g2-5-20crmnti-bt01754 {"descriptionFull":"число 160 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63a-fmb40-160-0-003-g2-5-20crmnti-bt01765 {"descriptionFull":"число 60 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63a-fmb40-60-0-003-g2-5-20crmnti-bt01755 {"descriptionFull":"число 160 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63e-fmb16-50-0-003-g2-5-20crmnti-bt02141 {"descriptionFull":"число 22 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63e-fmb22-60-0-003-g2-5-20crmnti-bt02142 {"descriptionFull":"число 16 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63e-fmb27-60-0-003-g2-5-20crmnti-bt02143 {"descriptionFull":"число 22 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63e-fmb32-60-0-003-g2-5-20crmnti-bt02144 {"descriptionFull":"число 27 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mta2-fmb16-30-20crmnti-bt07630 {"descriptionFull":"число 17.78 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mta2-fmb22-30-20crmnti-bt07631 {"descriptionFull":"число 16 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b022 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b022 ---

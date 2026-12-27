@@ -1,0 +1,977 @@
+[
+ {
+  "id": "b4d744ae-91a8-48fc-89bb-f755b4d36eed",
+  "slug": "plastina-tverdosplavnaya-snmg120408-gf-wf8125-mi00675",
+  "name": "Пластина твердосплавная SNMG120408-GF WF8125",
+  "brand": null,
+  "sku": "mi00675",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 70,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "1204",
+   "Тип пластины": "SNMG",
+   "Форма пластины": "Квадрат",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "63c1c4f3-547a-4a9d-8a16-89560249bb04",
+  "slug": "plastina-tverdosplavnaya-tnmg160404r-ls-sp3620-mi01539",
+  "name": "Пластина твердосплавная TNMG160404R-LS SP3620",
+  "brand": null,
+  "sku": "mi01539",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 70,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.4 мм",
+   "Тип пластины": "TNMG",
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "1604"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a57a7396-75cf-4062-9c8d-8aebb67827d5",
+  "slug": "plastina-tverdosplavnaya-wnmg080404l-dl-dhq8815-mi01602",
+  "name": "Пластина твердосплавная WNMG080404L-DL DHQ8815",
+  "brand": null,
+  "sku": "mi01602",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 70,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Тригон 80°",
+   "Размер пластины": "804",
+   "Тип пластины": "WNMG",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cb60e38f-a224-49da-b187-8a332a167c8c",
+  "slug": "plastina-tverdosplavnaya-wnmg080408l-ls-sp3620-mi01626",
+  "name": "Пластина твердосплавная WNMG080408L-LS SP3620",
+  "brand": null,
+  "sku": "mi01626",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 70,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "804",
+   "Радиус при вершине": "0.8 мм",
+   "Тип пластины": "WNMG",
+   "Форма пластины": "Тригон 80°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "48cf3093-7579-46b5-a4a5-4efa68ad86ff",
+  "slug": "plastina-tverdosplavnaya-wnmg080408l-m-wf8115-mi01231",
+  "name": "Пластина твердосплавная WNMG080408L-M WF8115",
+  "brand": null,
+  "sku": "mi01231",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 70,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "WNMG",
+   "Размер пластины": "804",
+   "Радиус при вершине": "0.8 мм",
+   "Форма пластины": "Тригон 80°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "50219864-c7c9-4284-82e5-09926f8c7807",
+  "slug": "plastina-tverdosplavnaya-wnmg080408r-dl-dhq8815-mi01627",
+  "name": "Пластина твердосплавная WNMG080408R-DL DHQ8815",
+  "brand": null,
+  "sku": "mi01627",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 70,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Тригон 80°",
+   "Тип пластины": "WNMG",
+   "Радиус при вершине": "0.8 мм",
+   "Размер пластины": "804"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7f300a0f-cf89-49b5-96f2-773676c86a80",
+  "slug": "plastina-tverdosplavnaya-wnmg080408r-ls-sp3620-mi01629",
+  "name": "Пластина твердосплавная WNMG080408R-LS SP3620",
+  "brand": null,
+  "sku": "mi01629",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 70,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Тригон 80°",
+   "Радиус при вершине": "0.8 мм",
+   "Размер пластины": "804",
+   "Тип пластины": "WNMG"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "11e9f731-d2fc-43e7-acac-a7e8e065bbf9",
+  "slug": "plastina-tverdosplavnaya-wnmg080412-fdz-sp3620-mi01632",
+  "name": "Пластина твердосплавная WNMG080412-FDZ SP3620",
+  "brand": null,
+  "sku": "mi01632",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 70,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "804",
+   "Тип пластины": "WNMG",
+   "Форма пластины": "Тригон 80°",
+   "Радиус при вершине": "1.2 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3217326e-72ca-4cd1-920b-7135aafc0d23",
+  "slug": "plastina-tverdosplavnaya-cnmg120408-pma-acp20e-po-stali-poluchistovaya-upakovka-10sht-ah01639u",
+  "name": "Пластина твердосплавная CNMG120408-PMA ACP20E по стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah01639у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 65,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 80°",
+   "Обрабатываемый материал": "Сталь",
+   "Тип пластины": "CNMG",
+   "Размер пластины": "1204"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "00b9d549-d395-4880-9d5c-1d61e2b6a978",
+  "slug": "plastina-tverdosplavnaya-snmg120404-bf-wf7125-mi00564",
+  "name": "Пластина твердосплавная SNMG120404-BF WF7125",
+  "brand": null,
+  "sku": "mi00564",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 65,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "1204",
+   "Тип пластины": "SNMG",
+   "Форма пластины": "Квадрат",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4bbaf862-197d-4d8b-a83e-26aa4eecf1c2",
+  "slug": "plastina-tverdosplavnaya-cnma120408-zt6215-mi01360",
+  "name": "Пластина твердосплавная CNMA120408 ZT6215",
+  "brand": null,
+  "sku": "mi01360",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "CNMA",
+   "Размер пластины": "1204",
+   "Форма пластины": "Ромб 80°",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5ca9e7c8-215d-4e39-9af6-e98900c27ab8",
+  "slug": "plastina-tverdosplavnaya-cnma120412-zt6215-mi01361",
+  "name": "Пластина твердосплавная CNMA120412 ZT6215",
+  "brand": null,
+  "sku": "mi01361",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "CNMA",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "1204",
+   "Радиус при вершине": "1.2 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "874ad4e3-e5ec-46aa-98ec-d71ea70fe679",
+  "slug": "plastina-tverdosplavnaya-dcmt070208-mp-dhq8815-mi01383",
+  "name": "Пластина твердосплавная DCMT070208-MP DHQ8815",
+  "brand": null,
+  "sku": "mi01383",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.8 мм",
+   "Форма пластины": "Ромб 55°",
+   "Тип пластины": "DCMT",
+   "Размер пластины": "702"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f7075bb0-32fc-4ec7-8475-186c2313d6a2",
+  "slug": "plastina-tverdosplavnaya-dcmt070208-mp-zt6215-mi01385",
+  "name": "Пластина твердосплавная DCMT070208-MP ZT6215",
+  "brand": null,
+  "sku": "mi01385",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.8 мм",
+   "Тип пластины": "DCMT",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "702"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "adb37021-2a39-4d49-91de-c476dd1d6f64",
+  "slug": "plastina-tverdosplavnaya-epnw0603tn-8-dhq8030a-mi01396",
+  "name": "Пластина твердосплавная EPNW0603TN-8 DHQ8030A",
+  "brand": null,
+  "sku": "mi01396",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "22cf8e1f-0a6d-49b7-81b9-28315e3b3afc",
+  "slug": "plastina-tverdosplavnaya-logu030310er-gm-dhq8030a-mi01399",
+  "name": "Пластина твердосплавная LOGU030310ER-GM DHQ8030A",
+  "brand": null,
+  "sku": "mi01399",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e10772f4-550a-41b2-ab04-5353c028f874",
+  "slug": "plastina-tverdosplavnaya-rdmt1003mo-rl-dhq8026-mi01424",
+  "name": "Пластина твердосплавная RDMT1003MO-RL DHQ8026",
+  "brand": null,
+  "sku": "mi01424",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "842dbb69-444c-43ff-8db7-987f971b6df0",
+  "slug": "plastina-tverdosplavnaya-rdmw1204mo-dhq8030a-mi01428",
+  "name": "Пластина твердосплавная RDMW1204MO DHQ8030A",
+  "brand": null,
+  "sku": "mi01428",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "11fbb22a-5b4d-45f1-9f0b-064b12c92902",
+  "slug": "plastina-tverdosplavnaya-rdmw1605mo-dhq8030a-mi01429",
+  "name": "Пластина твердосплавная RDMW1605MO DHQ8030A",
+  "brand": null,
+  "sku": "mi01429",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1bc10cd5-3e08-475e-ae46-02733c1c1d0f",
+  "slug": "plastina-tverdosplavnaya-rpmt10t3mo-js-dhq8030a-mi01431",
+  "name": "Пластина твердосплавная RPMT10T3MO-JS DHQ8030A",
+  "brand": null,
+  "sku": "mi01431",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fb557768-0dca-4985-b089-6a949e193704",
+  "slug": "plastina-tverdosplavnaya-rpmw1003mo-dhq8030a-mi01434",
+  "name": "Пластина твердосплавная RPMW1003MO DHQ8030A",
+  "brand": null,
+  "sku": "mi01434",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ebb080ec-7c3f-4b23-91d8-db5858a3b6ec",
+  "slug": "plastina-tverdosplavnaya-scmt09t304-mp-sp3620-mi01437",
+  "name": "Пластина твердосплавная SCMT09T304-MP SP3620",
+  "brand": null,
+  "sku": "mi01437",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "09T3",
+   "Тип пластины": "SCMT",
+   "Форма пластины": "Квадрат",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ccf064e3-5787-4b10-9a46-5344d6158258",
+  "slug": "plastina-tverdosplavnaya-scmt09t304-mp-zt6215-mi01438",
+  "name": "Пластина твердосплавная SCMT09T304-MP ZT6215",
+  "brand": null,
+  "sku": "mi01438",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SCMT",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "09T3",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c0beb957-33f6-4bd7-bc21-f9a3d9cc3d04",
+  "slug": "plastina-tverdosplavnaya-scmt120404-mp-zt6215-mi01443",
+  "name": "Пластина твердосплавная SCMT120404-MP ZT6215",
+  "brand": null,
+  "sku": "mi01443",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "1204",
+   "Тип пластины": "SCMT",
+   "Форма пластины": "Квадрат",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7b4266b8-f4c6-4e9a-89dd-e1faaa9462cd",
+  "slug": "plastina-tverdosplavnaya-scmt120408-mp-zt6215-mi01444",
+  "name": "Пластина твердосплавная SCMT120408-MP ZT6215",
+  "brand": null,
+  "sku": "mi01444",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SCMT",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "1204",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "81e87b58-2a0a-4343-9bb5-2fbeb2cd3d4f",
+  "slug": "plastina-tverdosplavnaya-sdmt150512-g-dhq8030a-mi01446",
+  "name": "Пластина твердосплавная SDMT150512-G DHQ8030A",
+  "brand": null,
+  "sku": "mi01446",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SDMT",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "1505",
+   "Радиус при вершине": "1.2 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d9ee3664-eeb7-4d6d-afde-20fc0328c54a",
+  "slug": "plastina-tverdosplavnaya-sekr1203az-ym-dhq8030a-mi01447",
+  "name": "Пластина твердосплавная SEKR1203AZ-YM DHQ8030A",
+  "brand": null,
+  "sku": "mi01447",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bb0a0982-ae10-41aa-9819-f74991cfede5",
+  "slug": "plastina-tverdosplavnaya-snma120404-zt6215-mi01450",
+  "name": "Пластина твердосплавная SNMA120404 ZT6215",
+  "brand": null,
+  "sku": "mi01450",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SNMA",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "1204",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "99ed59af-f345-4877-b394-1195a3701fe7",
+  "slug": "plastina-tverdosplavnaya-snma120408-zt6215-mi01451",
+  "name": "Пластина твердосплавная SNMA120408 ZT6215",
+  "brand": null,
+  "sku": "mi01451",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SNMA",
+   "Размер пластины": "1204",
+   "Радиус при вершине": "0.8 мм",
+   "Форма пластины": "Квадрат"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "18790418-a5fb-49e2-a975-f4c407dc32c2",
+  "slug": "plastina-tverdosplavnaya-somt100420er-gm-dhq8030a-mi01471",
+  "name": "Пластина твердосплавная SOMT100420ER-GM DHQ8030A",
+  "brand": null,
+  "sku": "mi01471",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SOMT",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "1004",
+   "Радиус при вершине": "2 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c31a68db-9cff-4f41-a0df-db6fa29c2c6e",
+  "slug": "plastina-tverdosplavnaya-tcmt16t308-mp-sp3620-mi01495",
+  "name": "Пластина твердосплавная TCMT16T308-MP SP3620",
+  "brand": null,
+  "sku": "mi01495",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "TCMT",
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "16T3",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ac58576c-9e52-4188-ae59-b5ce57f5ed3f",
+  "slug": "plastina-tverdosplavnaya-tcmt16t308-mp-zt6215-mi01496",
+  "name": "Пластина твердосплавная TCMT16T308-MP ZT6215",
+  "brand": null,
+  "sku": "mi01496",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "TCMT",
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "16T3",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9faff0e6-9ea6-463c-a3dd-1628e8bf670d",
+  "slug": "plastina-tverdosplavnaya-tnmg160404-fdz-sp3620-mi01524",
+  "name": "Пластина твердосплавная TNMG160404-FDZ SP3620",
+  "brand": null,
+  "sku": "mi01524",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "TNMG",
+   "Форма пластины": "Треугольник",
+   "Радиус при вершине": "0.4 мм",
+   "Размер пластины": "1604"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b47ba27a-f6ae-41fc-8881-88688192bb25",
+  "slug": "plastina-tverdosplavnaya-tnmg160404-mq-dhq8815-mi01527",
+  "name": "Пластина твердосплавная TNMG160404-MQ DHQ8815",
+  "brand": null,
+  "sku": "mi01527",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "TNMG",
+   "Размер пластины": "1604",
+   "Форма пластины": "Треугольник",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2695c025-f259-42fa-9759-bda5616fd2eb",
+  "slug": "plastina-tverdosplavnaya-tnmg160404-sm-dhq8815-mi01531",
+  "name": "Пластина твердосплавная TNMG160404-SM DHQ8815",
+  "brand": null,
+  "sku": "mi01531",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 60,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "TNMG",
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "1604",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

@@ -1,0 +1,62 @@
+=== START b024 (sonnet) 2026-12-24T22:55:30Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Написано 35 карточек из 35, пропущено 0 (`skipped-b024.json` — пустой массив). Все три проверки проходят.
+
+- **check.ts:** 35/35 pass. Остались только WARN про справочные цифры из статей: вписанная окружность 9,525 мм и 12,7 мм, коды радиуса и т. п. Выдуманных чисел модели нет.
+- **check_dups.py:** запрещённых слов нет, повторяющихся предложений 0, шаблонных пар 0.
+- **factcheck.py:** срабатываний нет.
+
+Тексты я писал вручную. Чтобы закрыть ошибки валидатора, правил отдельные поля точечным Python-скриптом с заранее написанными мной значениями. Генераторов и шаблонов не было.
+
+В тексты я не вносил данные, которых нет у товара:
+- **Резьбовые пластины 16IR…:** шаг по числовому коду не расшифровывал, отправляю к менеджеру.
+- **Фрезерные пластины, MGMN800 и хвосты обозначений** (-MP, AGSN-JM, -MFA и т. п.): стружколом и сплав приписаны изготовителю без расшифровки. Ширину 8 мм у MGMN800 вывел из обозначения («по обозначению»).
+- **Что вычитал при перечитывании:** убрал неверный счёт вершин («восемь» для CNMG вместо четырёх), выдуманные ссылки на соседние артикулы, которых нет в каталоге, и неловкие обороты.
+
+На сайт ничего не записывал, `apply.js` и `gost.sh` не запускал, git не трогал.
+=== CLAUDE EXIT b024 rc=0 2026-12-24T23:00:35Z ===
+--- VERIFY check.ts b024 ---
+WARN plastina-tverdosplavnaya-vnmg160412-mt-fp8251-mi00495 {"descriptionShort":"число 80 не из данных товара","descriptionFull":"число 80 не из данных товара"}
+WARN plastina-tverdosplavnaya-dcmt11t308-mv-sp3620-mi01393 {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-dcmt070204-mp-zt6215-mi01382 {"descriptionFull":"число 6.35 не из данных товара"}
+WARN plastina-tverdosplavnaya-dnmg150412-zt6215-mi01395 {"descriptionFull":"число 15 не из данных товара"}
+WARN plastina-tverdosplavnaya-rdmt1204mo-rl-dhq8030a-mi01426 {"descriptionShort":"число 12 не из данных товара","descriptionFull":"число 12 не из данных товара"}
+WARN plastina-tverdosplavnaya-rpmt08t2mo-js-dhq8030a-mi01430 {"descriptionFull":"число 12 не из данных товара"}
+WARN plastina-tverdosplavnaya-rpmt1204mo-js-dhq8030a-mi01433 {"descriptionShort":"число 12 не из данных товара","descriptionFull":"число 12 не из данных товара"}
+WARN plastina-tverdosplavnaya-scmt09t304-mp-dhq8815-mi01435 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-scmt09t308-mp-zt6215-mi01442 {"descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-semt13t3agsn-jm-dhq8030a-mi01449 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 3.97 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120408-bf-wf7125-mi00565 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 12 не из данных товара"}
+WARN plastina-tverdosplavnaya-somt140520er-gm-dhq8030a-mi01472 {"descriptionFull":"число 14 не из данных товара"}
+WARN plastina-tverdosplavnaya-tcmt110204-mp-zt6215-mi01484 {"descriptionFull":"число 60 не из данных товара"}
+WARN plastina-tverdosplavnaya-tcmt16t308-mp-dhq8815-mi01493 {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-tnmg160408-zt6215-mi01540 {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160412-mt-wf8115-mi01064 {"descriptionFull":"число 8251 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg060408-mfa-apm20b-po-zharoproch-i-nerzh-stali-poluchistovaya-upakovka-10sht-ah40264u {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080408-psx-acp10d-po-stali-chistovaya-upakovka-10sht-ah40607u {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-tcmt110208-mp-dhq8815-mi01485 {"descriptionFull":"число 6.35 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080412-pma-acp20e-po-stali-poluchistovaya-upakovka-10sht-ah01786u {"descriptionShort":"число 1.2 не из данных товара","descriptionFull":"число 1.2 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnma120412-wf6120-mi00647 {"descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnma160608-wf6120-mi00648 {"descriptionShort":"число 6.35 не из данных товара","descriptionFull":"число 15.875 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnma160616-wf6120-mi00650 {"descriptionShort":"число 6.35 не из данных товара","descriptionFull":"число 15.875 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120412-ma-dhq8815-mi01375 {"descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120412-ma-dhq8815h-mi01376 {"descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120412-pmd-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40014u {"descriptionFull":"число 80 не из данных товара"}
+WARN plastina-tverdosplavnaya-mgmn800-m-dhq1010-mi01421 {"descriptionShort":"число 8 не из данных товара","descriptionFull":"число 8 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b024 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b024 ---

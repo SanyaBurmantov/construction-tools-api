@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "5c16a205-8076-49a0-a51b-fb63eb2d334e",
+  "slug": "metchik-m-r-m12h1-5-r6m5k5-m35-gost-3266-81-dlya-gluh-s-proh-hv-mt00440",
+  "name": "Метчик м/р М12х1,5 Р6М5К5(М35) ГОСТ 3266-81 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00440",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 291,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Глухое",
+   "Направление резьбы": "Правая",
+   "Резьба": "М12х1.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "969be1fe-e4be-40e8-9391-25e34fad6a9c",
+  "slug": "metchik-m-r-m8-0h1-0-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00125",
+  "name": "Метчик м/р М8,0х1,0 Р6М5(4341) ГОСТ 3266-81 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00125",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 291,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М8х1",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Глухое",
+   "Стандарт": "ГОСТ 3266-81"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8450a230-b9d3-4997-bddc-26d70c54cb5d",
+  "slug": "metchik-m-r-m16h2-0-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00139",
+  "name": "Метчик м/р М16х2,0 Р6М5(4341) ГОСТ 3266-81 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00139",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 289,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Резьба": "М16х2",
+   "Направление резьбы": "Правая",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a1bef948-7e8e-4fb9-b67c-74023a55f3cf",
+  "slug": "metchik-m-r-m2-0h0-4-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-mt00382",
+  "name": "Метчик м/р М2,0х0,4 Р6М5К5(М35) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00382",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 282,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М2х0.4",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1c720787-3580-441a-8e0c-883dd99c20f6",
+  "slug": "metchik-m-r-m24h3-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00094",
+  "name": "Метчик м/р М24х3,0 Р6М5(4341) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00094",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 279,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М24х3",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c9f86131-dd4b-43e1-a643-84f877f18b69",
+  "slug": "metchik-m-r-m20h1-5-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-mt00400",
+  "name": "Метчик м/р М20х1,5 Р6М5К5(М35) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00400",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 277,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Направление резьбы": "Правая",
+   "Резьба": "М20х1.5",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "13fae5e5-b309-4819-9ce9-f4ede320c965",
+  "slug": "metchik-m-r-m10h1-25-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-mt00389",
+  "name": "Метчик м/р М10х1,25 Р6М5К5(М35) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00389",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 276,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.25",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7c1326d1-46ea-469a-98de-6d4c3a048ab1",
+  "slug": "metchik-m-r-m2-0h0-4-r6m5k5-m35-gost-3266-81-dlya-gluh-s-proh-hv-mt00430",
+  "name": "Метчик м/р М2,0х0,4 Р6М5К5(М35) ГОСТ 3266-81 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00430",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 274,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М2х0.4",
+   "Отверстие": "Глухое",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5a7965f5-9b2f-4188-9961-b194df771683",
+  "slug": "metchik-m-r-m18h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00082",
+  "name": "Метчик м/р М18х1,5 Р6М5(4341) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00082",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 259,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М18х1.5",
+   "Направление резьбы": "Правая",
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cee1a5d0-8bc2-4473-8666-6f498e96cf38",
+  "slug": "metchik-m-r-m3-0h0-5-r6m5k5-m35-gost-3266-81-dlya-gluh-s-proh-hv-mt00432",
+  "name": "Метчик м/р М3,0х0,5 Р6М5К5(М35) ГОСТ 3266-81 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00432",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 253,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М3х0.5",
+   "Отверстие": "Глухое",
+   "Стандарт": "ГОСТ 3266-81",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e822974c-989a-4655-ac6d-152240239253",
+  "slug": "metchik-m-r-m18h2-5-r6m5-dlya-gluh-s-proh-hv-ta00122",
+  "name": "Метчик м/р М18х2,5 Р6М5 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "ta00122",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 244,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Направление резьбы": "Правая",
+   "Резьба": "М18х2.5",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "feb61c0d-d5e4-4366-9a62-3a6eccf338b2",
+  "slug": "metchik-m-r-m24h1-0-r6m5-dlya-gluh-s-proh-hv-ta00332",
+  "name": "Метчик м/р М24х1,0 Р6М5 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "ta00332",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 235,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М24х1",
+   "Отверстие": "Глухое",
+   "Марка стали": "Р6М5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0fadaf2c-8fe2-4e65-ab53-42da19875afe",
+  "slug": "metchik-m-r-m12h1-25-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-mt00391",
+  "name": "Метчик м/р М12х1,25 Р6М5К5(М35) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00391",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 231,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М12х1.25",
+   "Отверстие": "Сквозное",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dfc4aefe-5c1b-4a37-b253-8a1b54712444",
+  "slug": "metchik-m-r-m2-5h0-45-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00503",
+  "name": "Метчик м/р М2,5х0,45 Р6М5(4341) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00503",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 212,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a25539e9-b115-483a-b447-bc2a6a0b7e56",
+  "slug": "metchik-m-r-m6-0h1-0-r6m5k5-m35-gost-3266-81-dlya-gluh-s-proh-hv-upakovka-2-sht-mt00435u",
+  "name": "Метчик м/р М6,0х1,0 Р6М5К5(М35) ГОСТ 3266-81 для глух. с прох. хв. (УПАКОВКА 2 шт.)",
+  "brand": null,
+  "sku": "мт00435у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 200,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М6х1",
+   "Отверстие": "Глухое",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d3c21731-e15a-4ea0-99c1-cd44508a9bab",
+  "slug": "metchik-m-r-m8-0h1-25-r6m5k5-m35-gost-3266-81-dlya-gluh-s-proh-hv-upakovka-2-sht-mt00436u",
+  "name": "Метчик м/р М8,0х1,25 Р6М5К5(М35) ГОСТ 3266-81 для глух. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00436у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 200,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М8х1.25",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1d26a6b6-5027-440d-bcc4-28111d72eb03",
+  "slug": "metchik-m-r-m8-0h1-25-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00388u",
+  "name": "Метчик м/р М8,0х1,25 Р6М5К5(М35) ГОСТ 3266-81 для скв. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00388у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 200,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М8х1.25",
+   "Направление резьбы": "Правая",
+   "Отверстие": "Сквозное",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3e2ca5ce-7e15-494b-b1eb-b278ae718732",
+  "slug": "metchik-m-r-m22h2-5-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-mt00403",
+  "name": "Метчик м/р М22х2,5 Р6М5К5(М35) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00403",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 195,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5К5",
+   "Стандарт": "ГОСТ 3266-81"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "51b9518a-344a-40d6-8a69-05a9e000d17f",
+  "slug": "metchik-m-r-m16h1-0-r6m5-dlya-skv-otverstii-gost-3266-81-tm01610",
+  "name": "Метчик м/р М16х1,0 Р6М5 для скв.отверстий ГОСТ 3266-81",
+  "brand": null,
+  "sku": "tm01610",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 194,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Стандарт": "ГОСТ 3266-81",
+   "Марка стали": "Р6М5",
+   "Резьба": "М16х1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "16db876d-4bba-4beb-ab4e-b6de3a197b9c",
+  "slug": "metchik-m-r-m16h1-5-r6m5k5-m35-gost-3266-81-dlya-gluh-s-proh-hv-mt00444",
+  "name": "Метчик м/р М16х1,5 Р6М5К5(М35) ГОСТ 3266-81 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00444",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 194,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М16х1.5",
+   "Вид": "Машинно-ручной",
+   "Стандарт": "ГОСТ 3266-81",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bae17bd4-1774-4010-bfa3-3aa61ee30d0f",
+  "slug": "metchik-m-r-m18h2-5-dlya-skv-s-proh-hv-r6m5-m2-gost-3266-81-ta00533",
+  "name": "Метчик м/р М18х2,5 для скв. с прох. хв. Р6М5/М2 ГОСТ 3266-81",
+  "brand": null,
+  "sku": "ta00533",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 190,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М18х2.5",
+   "Вид": "Машинно-ручной",
+   "Направление резьбы": "Правая",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cf158f2b-5d3a-4df6-b2c5-062d746c2715",
+  "slug": "metchik-m-r-m16h1-5-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-mt00396",
+  "name": "Метчик м/р М16х1,5 Р6М5К5(М35) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00396",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 189,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5К5",
+   "Направление резьбы": "Правая",
+   "Резьба": "М16х1.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f95eb18f-14bd-4990-987e-5ada1c405131",
+  "slug": "metchik-m-r-m22h2-5-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00148",
+  "name": "Метчик м/р М22х2,5 Р6М5(4341) ГОСТ 3266-81 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00148",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 189,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М22х2.5",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 3266-81",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "64a131e6-0c03-4304-99d3-dbe54da7783b",
+  "slug": "metchik-m-r-m5-0h0-8-r6m5k5-m35-gost-3266-81-dlya-gluh-s-proh-hv-mt00434",
+  "name": "Метчик м/р М5,0х0,8 Р6М5К5(М35) ГОСТ 3266-81 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00434",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 184,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М5х0.8",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f6470427-4787-4330-b639-2b2f886c6b31",
+  "slug": "metchik-m-r-m12h1-5-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-mt00392",
+  "name": "Метчик м/р М12х1,5 Р6М5К5(М35) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00392",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 179,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М12х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b562cd3a-30a6-4b99-96f6-fd1eb11e5e12",
+  "slug": "metchik-m-r-m36h4-0-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00168",
+  "name": "Метчик м/р М36х4,0 Р6М5(4341) ГОСТ 3266-81 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00168",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 177,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 3266-81",
+   "Резьба": "М36х4"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "da2331f0-04bb-4387-a7c3-8f012f51cd45",
+  "slug": "metchik-m-r-m24h1-5-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00150",
+  "name": "Метчик м/р М24х1,5 Р6М5(4341) ГОСТ 3266-81 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00150",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 172,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Направление резьбы": "Правая",
+   "Резьба": "М24х1.5",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "720bf618-cd57-4fec-9ac3-a0b879863331",
+  "slug": "metchik-m-r-m24h3-0-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-mt00405",
+  "name": "Метчик м/р М24х3,0 Р6М5К5(М35) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00405",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 172,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Отверстие": "Сквозное",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М24х3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "40595dcd-8292-4e53-8278-e044e7dbb862",
+  "slug": "metchik-m-r-m14h2-0-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-mt00395",
+  "name": "Метчик м/р М14х2,0 Р6М5К5(М35) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00395",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 164,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М14х2",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5e34c46c-69ef-44a6-960a-9f959fbdc731",
+  "slug": "metchik-m-r-m30h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00099",
+  "name": "Метчик м/р М30х1,5 Р6М5(4341) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00099",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 164,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М30х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ce1c53e7-8eaa-4641-96cb-0256b3ea9f5e",
+  "slug": "metchik-m-r-m32h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00103",
+  "name": "Метчик м/р М32х1,5 Р6М5(4341) ГОСТ 3266-81 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00103",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 162,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 3266-81",
+   "Резьба": "М32х1.5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5b364267-b1b4-43c7-ab6b-0699b3464af9",
+  "slug": "metchik-m-r-m18h1-5-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00142",
+  "name": "Метчик м/р М18х1,5 Р6М5(4341) ГОСТ 3266-81 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00142",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 156,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Глухое",
+   "Резьба": "М18х1.5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "30f2e68a-01f8-4183-8838-bc4a5826127a",
+  "slug": "metchik-m-r-m16h2-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00079u",
+  "name": "Метчик м/р М16х2,0 Р6М5(4341) ГОСТ 3266-81 для скв. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00079у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 150,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М16х2",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3b46ac22-7441-42c2-8389-f5bec94e6b26",
+  "slug": "metchik-m-r-m27h1-0-r6m5-dlya-gluh-s-proh-hv-ta00335",
+  "name": "Метчик м/р М27х1,0 Р6М5 для глух. с прох. хв.",
+  "brand": null,
+  "sku": "ta00335",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 143,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М27х1",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Глухое",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "40195891-3567-44f4-813d-7d45b13f1796",
+  "slug": "metchik-m-r-m10h1-5-r6m5-dlya-skv-s-proh-hv-upakovka-3-sht-ta00057u",
+  "name": "Метчик м/р М10х1,5 Р6М5 для скв. с прох. хв. (УПАКОВКА 3 шт)",
+  "brand": null,
+  "sku": "ta00057у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 140,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

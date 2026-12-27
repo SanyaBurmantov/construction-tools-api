@@ -1,0 +1,1016 @@
+[
+ {
+  "id": "e72e1c49-ca59-4280-a2b3-f697d67e216b",
+  "slug": "sverlo-9-2mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-5sht-dc00645",
+  "name": "Сверло 9.2мм цх вышлифованное Класс А1 Р6М5/М2 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00645",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1",
+   "Диаметр": "9.2 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2f2811d1-189e-4e40-b02d-a14932f1f02f",
+  "slug": "sverlo-6-6mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-10sht-dc00619",
+  "name": "Сверло 6.6мм цх вышлифованное Класс А1 Р6М5/М2 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00619",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6.6 мм",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "516b9c2b-8a91-4fc1-b31b-f868a97342df",
+  "slug": "sverlo-8-1mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-10sht-dc00390",
+  "name": "Сверло 8.1мм цх вышлифованное Класс А1 Р6М5 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00390",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "8.1 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c5e23fed-6d4e-4a21-95b8-fbe8913c797c",
+  "slug": "sverlo-11-4mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-da00114",
+  "name": "Сверло 11.4мм цх вышлифованное Класс А1 Р6М5/M2",
+  "brand": null,
+  "sku": "da00114",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Диаметр": "11.4 мм",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "743b5ec6-1b0f-4e5c-bed9-65588e3ff471",
+  "slug": "sverlo-10-3mm-ch-vyshlifovannoe-klass-a1-r6m5-dc00506",
+  "name": "Сверло 10.3мм цх вышлифованное Класс А1 Р6М5",
+  "brand": null,
+  "sku": "dc00506",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "10.3 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a9e3bbf6-9d3e-45b2-bd3f-88ed4358377a",
+  "slug": "sverlo-12-1mm-ch-vyshlifovannoe-klass-a1-r6m5-dc00520",
+  "name": "Сверло 12.1мм цх вышлифованное Класс А1 Р6М5",
+  "brand": null,
+  "sku": "dc00520",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "12.1 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "91edc3a9-ef63-44ce-8285-b9a7bcd8134a",
+  "slug": "sverlo-3-1mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-10sht-dc00354",
+  "name": "Сверло 3.1мм цх вышлифованное Класс А1 Р6М5 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00354",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "3.1 мм",
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "28d9c323-3c65-4b72-a394-094bdd430f24",
+  "slug": "sverlo-3-7mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-10sht-da00234",
+  "name": "Сверло 3.7мм цх вышлифованное Класс А1 Р6М5/М2 (упаковка 10шт)",
+  "brand": null,
+  "sku": "da00234",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "3.7 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "57faba80-da87-4df8-a7ac-f6e0c7abf9ac",
+  "slug": "sverlo-3-9mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-10sht-da00236",
+  "name": "Сверло 3.9мм цх вышлифованное Класс А1 Р6М5/М2 (упаковка 10шт)",
+  "brand": null,
+  "sku": "da00236",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "3.9 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "48f64fa3-0e93-4d4c-ba51-f465d9dbe8cd",
+  "slug": "sverlo-6-9mm-ch-vyshlifovannoe-klass-a1-r6m5-dc00479",
+  "name": "Сверло 6.9мм цх вышлифованное Класс А1 Р6М5",
+  "brand": null,
+  "sku": "dc00479",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Диаметр": "6.9 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "499daa16-a9fa-4373-aad3-4468767e2f30",
+  "slug": "sverlo-7-9mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-10sht-dc00389",
+  "name": "Сверло 7.9мм цх вышлифованное Класс А1 Р6М5 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00389",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "7.9 мм",
+   "Класс точности": "А1",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a6a4cfc2-b8c8-4907-bc7e-a8fcf1d7c1e2",
+  "slug": "sverlo-7-2mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-10sht-dc00383",
+  "name": "Сверло 7.2мм цх вышлифованное Класс А1 Р6М5 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00383",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "7.2 мм",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c0443bcf-5976-498d-8fb2-aacf5ce7d18c",
+  "slug": "sverlo-8-1mm-ch-vyshlifovannoe-klass-a1-r6m5-dc00488",
+  "name": "Сверло 8.1мм цх вышлифованное Класс А1 Р6М5",
+  "brand": null,
+  "sku": "dc00488",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "8.1 мм",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "95166ab7-debe-418c-b04a-32c79afce6c0",
+  "slug": "sverlo-8-6mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-10sht-dc00394",
+  "name": "Сверло 8.6мм цх вышлифованное Класс А1 Р6М5 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00394",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Диаметр": "8.6 мм",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b2cd7257-3065-4a0b-ab93-23c84e2913c3",
+  "slug": "sverlo-10-3mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-5sht-dc00409",
+  "name": "Сверло 10.3мм цх вышлифованное Класс А1 Р6М5 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00409",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Класс точности": "А1",
+   "Диаметр": "10.3 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bf97a0cc-49dc-48fd-a661-a93aad1c9dc8",
+  "slug": "sverlo-3-3mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-10sht-dc00355",
+  "name": "Сверло 3.3мм цх вышлифованное Класс А1 Р6М5 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00355",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "3.3 мм",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "acce5407-1509-418e-afba-b2117f63f875",
+  "slug": "sverlo-7-5mm-ch-vyshlifovannoe-klass-a1-hss-g-upakovka-5sht-dc00297",
+  "name": "Сверло 7.5мм цх вышлифованное Класс А1 HSS-G (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00297",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Класс точности": "А1",
+   "Диаметр": "7.5 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2ff6c619-f9cf-4363-8af3-fe81221768d8",
+  "slug": "sverlo-7-5mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-10sht-dc00628",
+  "name": "Сверло 7.5мм цх вышлифованное Класс А1 Р6М5/М2 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00628",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Диаметр": "7.5 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "11af997a-64ac-49c3-b51f-486b2a0a00a3",
+  "slug": "sverlo-10-8mm-ch-vyshlifovannoe-klass-a1-r6m5-dc00510",
+  "name": "Сверло 10.8мм цх вышлифованное Класс А1 Р6М5",
+  "brand": null,
+  "sku": "dc00510",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "10.8 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a36a9333-3a09-4d13-aafb-271aedd85378",
+  "slug": "sverlo-7-4mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-10sht-dc00627",
+  "name": "Сверло 7.4мм цх вышлифованное Класс А1 Р6М5/М2 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00627",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "7.4 мм",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2e90f9e6-19db-4369-bccf-866cf98207e9",
+  "slug": "sverlo-7-6mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-10sht-dc00629",
+  "name": "Сверло 7.6мм цх вышлифованное Класс А1 Р6М5/М2 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00629",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Диаметр": "7.6 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "19918876-533f-4456-93bc-95f854aa8834",
+  "slug": "sverlo-7-8mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-10sht-dc00388",
+  "name": "Сверло 7.8мм цх вышлифованное Класс А1 Р6М5 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00388",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1",
+   "Диаметр": "7.8 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "78982732-968f-4f5c-a200-331dc83ff5ef",
+  "slug": "sverlo-10-8mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-5sht-dc00414",
+  "name": "Сверло 10.8мм цх вышлифованное Класс А1 Р6М5 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00414",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "10.8 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "af4e29f9-fa92-40c3-a8a9-2a89decb086c",
+  "slug": "sverlo-11-4mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-5sht-dc00420",
+  "name": "Сверло 11.4мм цх вышлифованное Класс А1 Р6М5 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00420",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "11.4 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0f8142a2-c275-4add-b41b-2819f15771ea",
+  "slug": "sverlo-11-7mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-5sht-dc00423",
+  "name": "Сверло 11.7мм цх вышлифованное Класс А1 Р6М5 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00423",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "11.7 мм",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "41e69498-7145-4c81-af88-43d2a2534c42",
+  "slug": "sverlo-11-9mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-5sht-dc00425",
+  "name": "Сверло 11.9мм цх вышлифованное Класс А1 Р6М5 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00425",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "11.9 мм",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8c8e624d-9113-4673-aa7d-af95ad1ca721",
+  "slug": "sverlo-3-8mm-ch-vyshlifovannoe-klass-a1-r6m5-upakovka-10sht-dc00359",
+  "name": "Сверло 3.8мм цх вышлифованное Класс А1 Р6М5 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00359",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "3.8 мм",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0cee6d54-c52b-427b-bc95-731fa2ad8bb7",
+  "slug": "sverlo-4-4mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-10sht-da00241",
+  "name": "Сверло 4.4мм цх вышлифованное Класс А1 Р6М5/М2 (упаковка 10шт)",
+  "brand": null,
+  "sku": "da00241",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "4.4 мм",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c8706d26-bdae-448e-9340-cd4dcd1ff535",
+  "slug": "sverlo-8-8mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-10sht-dc00641",
+  "name": "Сверло 8.8мм цх вышлифованное Класс А1 Р6М5/М2 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00641",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Диаметр": "8.8 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3ad89693-b6fe-407c-8dad-d509f6cc9b4a",
+  "slug": "sverlo-0-9mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-da00009",
+  "name": "Сверло 0.9мм цх вышлифованное Класс А1 Р6М5/M2",
+  "brand": null,
+  "sku": "da00009",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "0.9 мм",
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0ce25245-2720-40d6-a8eb-49b20182a76d",
+  "slug": "sverlo-9-3mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-da00093",
+  "name": "Сверло 9.3мм цх вышлифованное Класс А1 Р6М5/M2",
+  "brand": null,
+  "sku": "da00093",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "9.3 мм",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e2c60ae1-6e60-4714-b901-8f9a4d2be251",
+  "slug": "sverlo-9-7mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-5sht-dc00650",
+  "name": "Сверло 9.7мм цх вышлифованное Класс А1 Р6М5/М2 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00650",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "9.7 мм",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e3a97402-6d49-4e4e-8e06-b886f2595af5",
+  "slug": "sverlo-0-7mm-ch-vyshlifovannoe-klass-a1-r6m5-m2-da00007",
+  "name": "Сверло 0.7мм цх вышлифованное Класс А1 Р6М5/M2",
+  "brand": null,
+  "sku": "da00007",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "0.7 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c7572fa6-0708-44cf-9248-0d2b8fc03217",
+  "slug": "sverlo-1-2mm-ch-vyshlifovannoe-klass-a1-r6m5-dc00437",
+  "name": "Сверло 1.2мм цх вышлифованное Класс А1 Р6М5",
+  "brand": null,
+  "sku": "dc00437",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "1.2 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "04d26066-d601-4549-b9db-74328ab62e65",
+  "slug": "sverlo-10-1mm-ch-vyshlifovannoe-klass-a1-r6m5-dc00504",
+  "name": "Сверло 10.1мм цх вышлифованное Класс А1 Р6М5",
+  "brand": null,
+  "sku": "dc00504",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 Р6М5",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "10.1 мм",
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

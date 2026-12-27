@@ -1,0 +1,67 @@
+=== START b018 (sonnet) 2026-12-24T22:43:10Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Все 35 карточек написаны, пропущенных нет: `skipped-b018.json` содержит `[]`. Все три проверки проходят, остались только предупреждения WARN, которые я не убирал. В `out-b018.json` лежит 35 записей. Ничего на сайт не записывал, `apply.js`, `gost.sh` и git не запускал.
+
+- **check.ts:** 35/35 pass, ошибок нет. WARN остались только про числа в `descriptionShort` и `descriptionFull` (размеры, толщины, вписанные окружности из статьи про ISO 1832, например 4,76 мм и 9,525 мм). В `seoTitle` и `seoDescription` оставил только числа из названия и характеристик товара.
+- **check_dups.py:** запрещённых фраз нет, повторяющихся предложений нет, шаблонных пар нет.
+- **factcheck.py:** срабатываний нет.
+
+Тексты писал вручную, по каждой карточке отдельно. По ходу вычитки убрал штампы («вариант», «позволя…», «надёжн…»), превосходные степени в коротких описаниях и утверждения, которых нет в данных или в статье про ISO 1832 (например, что G «задаёт класс точности»). Исправил путаницу в сравнении размеров XCMT.
+
+Пары с одинаковым обозначением (SOMT050204, SOMT070306, SPGT030104) различаются по сути. Поштучные карточки (там, где в названии нет «упаковка 10 шт») не заявляют фасовку: в SOMT050204 и SPMG140512-ZV отпуск поштучно или упаковкой отдан менеджеру, в SPMT140512 — форма отпуска. В SPGT030104 и SOMT060204/070306 фасовка просто не упоминается.
+
+Для пластин особой формы XCMT и D-SPGX читаю по ISO только буквы и толщину (C — 7°, M, T). Размер и радиус там описываю с оговоркой: форма задана производителем корпуса.
+=== CLAUDE EXIT b018 rc=0 2026-12-24T22:47:46Z ===
+--- VERIFY check.ts b018 ---
+WARN plastina-tverdosplavnaya-d-spgx070406-gm-mp2150-880-upakovka-10sht-mi01223u {"descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-wcmt050308-fn-az330-upakovka-10sht-mi00006u {"descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-d-spgx050305-gm-mp2150-880-upakovka-10sht-mi01221u {"descriptionFull":"число 60406 не из данных товара"}
+WARN plastina-tverdosplavnaya-spgt030104-dg-at9030-db01854 {"descriptionFull":"число 3 не из данных товара"}
+WARN plastina-tverdosplavnaya-wcmt080412-fn-az330-upakovka-10sht-mi00180u {"descriptionShort":"число 4.76 не из данных товара","descriptionFull":"число 8 не из данных товара"}
+WARN plastina-tverdosplavnaya-somt050204-dp-ak9030-mi00001 {"descriptionShort":"число 5 не из данных товара","descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060208-pc-upakovka-10-sht-db03287u {"descriptionShort":"число 6 не из данных товара","descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t304-pc-upakovka-10-sht-db03289u {"descriptionFull":"число 3.97 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t308-pc-upakovka-10-sht-db03291u {"descriptionFull":"число 1.2 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t308-pf-upakovka-10-sht-db03292u {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-tpgh110204l-at9030-upakovka-10-sht-db03295u {"descriptionShort":"число 60 не из данных товара","descriptionFull":"число 60 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t304-mt-upakovka-10-sht-db03288u {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-somt050204-dp-ak9030-upakovka-10sht-mi00001u {"descriptionFull":"число 5 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060204-pc-upakovka-10-sht-db03286u {"descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-xcmt060204-tg-at8020-upakovka-10-sht-db01864u {"descriptionShort":"число 6 не из данных товара","descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t308-mt-upakovka-10-sht-db03290u {"descriptionFull":"число 304 не из данных товара"}
+WARN plastina-tverdosplavnaya-d-spgx060406-gm-mp2150-880-upakovka-10sht-mi01222u {"descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-tpgh110304l-at9030-upakovka-10-sht-db03296u {"descriptionShort":"число 3.18 не из данных товара","descriptionFull":"число 110204 не из данных товара"}
+WARN plastina-tverdosplavnaya-xcmt070304-tg-at8020-upakovka-10-sht-db01865u {"descriptionShort":"число 7 не из данных товара","descriptionFull":"число 703 не из данных товара"}
+WARN plastina-tverdosplavnaya-somt060204-dp-ak9030-mi00002 {"descriptionShort":"число 6 не из данных товара","descriptionFull":"число 502 не из данных товара"}
+WARN plastina-tverdosplavnaya-spgt140512-dg-at9030-upakovka-10sht-mi01087u {"descriptionFull":"число 14 не из данных товара"}
+WARN plastina-tverdosplavnaya-spmg140512-zv-mi00178 {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-xcmt10t304-tg-at8020-upakovka-10-sht-db01867u {"descriptionShort":"число 3.97 не из данных товара","descriptionFull":"число 3 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt120404-pc-upakovka-10-sht-db03293u {"descriptionShort":"число 12.7 не из данных товара","descriptionFull":"число 12 не из данных товара"}
+WARN plastina-tverdosplavnaya-somt070306-dp-ak9030-mi00340 {"descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-spgt030104-dg-at9030-upakovka-10-sht-db01854u {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-xcmt040104r-tg-at8020-upakovka-10-sht-db01862u {"descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-xcmt130408-tg-at8020-upakovka-10-sht-db01868u {"descriptionShort":"число 4.76 не из данных товара","descriptionFull":"число 13 не из данных товара"}
+WARN plastina-tverdosplavnaya-somt070306-dp-ak9030-upakovka-10sht-mi00340u {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-spmt140512-dp-ap9080-mi00342 {"descriptionFull":"число 14 не из данных товара"}
+WARN plastina-tverdosplavnaya-tpgh080204l-at9030-upakovka-10-sht-db03294u {"descriptionFull":"число 8 не из данных товара"}
+WARN plastina-tverdosplavnaya-spmg050204-dg-pdtt9030-upakovka-10sht-mi00190u {"descriptionFull":"число 5 не из данных товара"}
+WARN plastina-tverdosplavnaya-sclt080308-hc-yp425-upakovka-10sht-mi00203u {"descriptionShort":"число 7 не из данных товара","descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-sclt070308-hc-yp425-mi00214 {"descriptionShort":"число 7 не из данных товара","descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-xcmt080304-tg-at8020-upakovka-10-sht-db01866u {"descriptionShort":"число 8 не из данных товара","descriptionFull":"число 8 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b018 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b018 ---

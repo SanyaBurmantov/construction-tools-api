@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "803e6e47-9719-4f43-8b4c-208d5150ff9d",
+  "slug": "borfreza-j060506-konicheskaya-60-dvoinaya-nasechka-vk8-cu00375",
+  "name": "Борфреза J060506, коническая 60°, двойная насечка ВК8",
+  "brand": null,
+  "sku": "cu00375",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 40,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "6 мм",
+   "Форма": "Коническая 60°",
+   "Диаметр головки": "6 мм",
+   "Длина головки": "5 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a82cade6-0b79-486b-938f-ed83b66268e0",
+  "slug": "borfreza-d080706-sc-s-odinarnoi-nasechkoi-vk8-cu00219",
+  "name": "Борфреза D080706-SC с одинарной насечкой ВК8",
+  "brand": null,
+  "sku": "cu00219",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 35,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "6 мм",
+   "Насечка": "Одинарная",
+   "Форма": "Сферическая",
+   "Диаметр головки": "8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dfd3302b-8c22-4638-a286-205bdd2e0787",
+  "slug": "borfreza-j161306-konicheskaya-60-dvoinaya-nasechka-vk8-cu00380",
+  "name": "Борфреза J161306, коническая 60°, двойная насечка ВК8",
+  "brand": null,
+  "sku": "cu00380",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 34,
+  "orderNote": null,
+  "specs": {
+   "Диаметр головки": "16 мм",
+   "Форма": "Коническая 60°",
+   "Длина головки": "13 мм",
+   "Хвостовик": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "12460f82-6ef8-4602-9327-29a4408015e3",
+  "slug": "borfreza-c252508-hv-8mm-sferocilindricheskaya-dvoinaya-nasechka-vk8-cu00416",
+  "name": "Борфреза C252508, хв-8мм, сфероцилиндрическая, двойная насечка ВК8",
+  "brand": null,
+  "sku": "cu00416",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 31,
+  "orderNote": null,
+  "specs": {
+   "Форма": "Сфероцилиндрическая",
+   "Диаметр головки": "25 мм",
+   "Длина головки": "25 мм",
+   "Хвостовик": "8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2deccbd1-095e-4a70-8706-7e5b11f51042",
+  "slug": "borfreza-f252508-hv-8mm-sferokonicheskaya-dvoinaya-nasechka-vk8-cu00434",
+  "name": "Борфреза F252508, хв-8мм, сфероконическая, двойная насечка ВК8",
+  "brand": null,
+  "sku": "cu00434",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 29,
+  "orderNote": null,
+  "specs": {
+   "Диаметр головки": "25 мм",
+   "Длина головки": "25 мм",
+   "Насечка": "Двойная",
+   "Форма": "Сфероконическая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "467c224f-9982-4f45-953c-d4c16a661c2c",
+  "slug": "borfreza-j201606-konicheskaya-60-dvoinaya-nasechka-vk8-cu00381",
+  "name": "Борфреза J201606, коническая 60°, двойная насечка ВК8",
+  "brand": null,
+  "sku": "cu00381",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 29,
+  "orderNote": null,
+  "specs": {
+   "Форма": "Коническая 60°",
+   "Диаметр головки": "20 мм",
+   "Длина головки": "16 мм",
+   "Хвостовик": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b1bd6d90-fb08-4e1d-a569-b8cd04358df6",
+  "slug": "borfreza-h143208-sc-s-odinarnoi-nasechkoi-vk8-cu00246",
+  "name": "Борфреза H143208-SC с одинарной насечкой ВК8",
+  "brand": null,
+  "sku": "cu00246",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 25,
+  "orderNote": null,
+  "specs": {
+   "Диаметр головки": "14 мм",
+   "Насечка": "Одинарная",
+   "Форма": "Пламевидная",
+   "Длина головки": "32 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "79257ea8-178e-47aa-b037-92c15451cbea",
+  "slug": "borfreza-e142508-sc-s-odinarnoi-nasechkoi-vk8-cu00228",
+  "name": "Борфреза E142508-SC с одинарной насечкой ВК8",
+  "brand": null,
+  "sku": "cu00228",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 24,
+  "orderNote": null,
+  "specs": {
+   "Форма": "Овальная",
+   "Диаметр головки": "14 мм",
+   "Длина головки": "25 мм",
+   "Хвостовик": "8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6d6d48d9-6905-4f05-a925-9277eda6fad4",
+  "slug": "borfreza-n101108-sc-s-odinarnoi-nasechkoi-vk8-cu00274",
+  "name": "Борфреза N101108-SC с одинарной насечкой ВК8",
+  "brand": null,
+  "sku": "cu00274",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 24,
+  "orderNote": null,
+  "specs": {
+   "Диаметр головки": "10 мм",
+   "Длина головки": "11 мм",
+   "Форма": "Обратный конус",
+   "Хвостовик": "8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6c192bbb-9ed2-4061-9d80-459e8950b83c",
+  "slug": "borfreza-a162506-cilindricheskaya-dvoinaya-nasechka-bf00078",
+  "name": "Борфреза A162506, цилиндрическая, двойная насечка",
+  "brand": null,
+  "sku": "бф00078",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Форма": "Цилиндрическая",
+   "Диаметр головки": "16 мм",
+   "Насечка": "Двойная",
+   "Длина головки": "25 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0ff4728c-f2e3-4b82-988a-a69854e0968f",
+  "slug": "borfreza-j080706-konicheskaya-60-dvoinaya-nasechka-bf00136",
+  "name": "Борфреза J080706, коническая 60°, двойная насечка",
+  "brand": null,
+  "sku": "бф00136",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Форма": "Коническая 60°",
+   "Длина головки": "7 мм",
+   "Диаметр головки": "8 мм",
+   "Насечка": "Двойная"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f9471c55-f013-43ef-a43f-9421ed7013be",
+  "slug": "borfreza-k250906-konicheskaya-90-dvoinaya-nasechka-vk8-cu00449",
+  "name": "Борфреза K250906, коническая 90°, двойная насечка ВК8",
+  "brand": null,
+  "sku": "cu00449",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Длина головки": "9 мм",
+   "Форма": "Коническая 90°",
+   "Диаметр головки": "25 мм",
+   "Хвостовик": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b0ac8824-9072-4c86-b638-9c6e9966f090",
+  "slug": "borfreza-n101006-dvoinaya-nasechka-bf00167",
+  "name": "Борфреза N101006, двойная насечка",
+  "brand": null,
+  "sku": "бф00167",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Диаметр головки": "10 мм",
+   "Хвостовик": "6 мм",
+   "Насечка": "Двойная",
+   "Длина головки": "10 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4a0ccdb2-6048-4746-8fb0-fa16b0ea50ce",
+  "slug": "borfreza-e162508-sc-s-odinarnoi-nasechkoi-vk8-cu00229",
+  "name": "Борфреза E162508-SC с одинарной насечкой ВК8",
+  "brand": null,
+  "sku": "cu00229",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Длина головки": "25 мм",
+   "Диаметр головки": "16 мм",
+   "Форма": "Овальная",
+   "Насечка": "Одинарная"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5c8acb53-7503-477d-8d88-e715db7ba222",
+  "slug": "borfreza-j100806-konicheskaya-60-dvoinaya-nasechka-bf00137",
+  "name": "Борфреза J100806, коническая 60°, двойная насечка",
+  "brand": null,
+  "sku": "бф00137",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Длина головки": "8 мм",
+   "Форма": "Коническая 60°",
+   "Диаметр головки": "10 мм",
+   "Насечка": "Двойная"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a6c5d243-2903-452f-80d2-d9f9a9471ac1",
+  "slug": "borfreza-n080906-dvoinaya-nasechka-bf00166",
+  "name": "Борфреза N080906, двойная насечка",
+  "brand": null,
+  "sku": "бф00166",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Диаметр головки": "8 мм",
+   "Насечка": "Двойная",
+   "Хвостовик": "6 мм",
+   "Форма": "Обратный конус"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7768c866-5737-4f5e-b269-c6dc4e208088",
+  "slug": "borfreza-n121308-sc-s-odinarnoi-nasechkoi-vk8-cu00275",
+  "name": "Борфреза N121308-SC с одинарной насечкой ВК8",
+  "brand": null,
+  "sku": "cu00275",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "8 мм",
+   "Насечка": "Одинарная",
+   "Форма": "Обратный конус",
+   "Диаметр головки": "12 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "96cd083a-1e81-43a0-bb57-5e706d090343",
+  "slug": "borfreza-j080706-sc-s-odinarnoi-nasechkoi-vk8-cu00249",
+  "name": "Борфреза J080706-SC с одинарной насечкой ВК8",
+  "brand": null,
+  "sku": "cu00249",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Форма": "Коническая 60°",
+   "Диаметр головки": "8 мм",
+   "Длина головки": "7 мм",
+   "Хвостовик": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4dfe788b-4e1e-47ef-b0e3-f0085e237686",
+  "slug": "borfreza-a142506-cilindricheskaya-dvoinaya-nasechka-bf00077",
+  "name": "Борфреза A142506, цилиндрическая, двойная насечка",
+  "brand": null,
+  "sku": "бф00077",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "6 мм",
+   "Диаметр головки": "14 мм",
+   "Форма": "Цилиндрическая",
+   "Насечка": "Двойная"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c1d9375b-1aba-42a7-84ba-aec5e12a103d",
+  "slug": "borfreza-h061806-plamevidnaya-dvoinaya-nasechka-bf00128",
+  "name": "Борфреза H061806, пламевидная, двойная насечка",
+  "brand": null,
+  "sku": "бф00128",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Форма": "Пламевидная",
+   "Диаметр головки": "6 мм",
+   "Хвостовик": "6 мм",
+   "Насечка": "Двойная"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "678b3ef4-139b-4bdd-bb77-e7b804d3011b",
+  "slug": "borfreza-j141008-sc-s-odinarnoi-nasechkoi-vk8-cu00252",
+  "name": "Борфреза J141008-SC с одинарной насечкой ВК8",
+  "brand": null,
+  "sku": "cu00252",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Диаметр головки": "14 мм",
+   "Форма": "Коническая 60°",
+   "Длина головки": "10 мм",
+   "Хвостовик": "8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "444090cf-f607-4944-bfb9-3857d8934afc",
+  "slug": "borfreza-n060706-dvoinaya-nasechka-bf00165",
+  "name": "Борфреза N060706, двойная насечка",
+  "brand": null,
+  "sku": "бф00165",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Диаметр головки": "6 мм",
+   "Длина головки": "7 мм",
+   "Форма": "Обратный конус",
+   "Хвостовик": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "76dcf285-fea7-472f-8975-c2e2918661e7",
+  "slug": "borfreza-e162506-ovalnaya-dvoinaya-nasechka-bf00110",
+  "name": "Борфреза E162506, овальная, двойная насечка",
+  "brand": null,
+  "sku": "бф00110",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Форма": "Овальная",
+   "Диаметр головки": "16 мм",
+   "Длина головки": "25 мм",
+   "Хвостовик": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c4aefcfd-7e08-4ed5-9f68-e4473193d81b",
+  "slug": "borfreza-g102008-sc-s-odinarnoi-nasechkoi-vk8-cu00238",
+  "name": "Борфреза G102008-SC с одинарной насечкой ВК8",
+  "brand": null,
+  "sku": "cu00238",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Диаметр головки": "10 мм",
+   "Форма": "Сфероконическая заостренная",
+   "Длина головки": "20 мм",
+   "Хвостовик": "8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1c29ba4a-d9a0-43fd-a4ab-fead673c59cc",
+  "slug": "borfreza-e061006-ovalnaya-dvoinaya-nasechka-bf00105",
+  "name": "Борфреза E061006, овальная, двойная насечка",
+  "brand": null,
+  "sku": "бф00105",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Форма": "Овальная",
+   "Длина головки": "10 мм",
+   "Хвостовик": "6 мм",
+   "Насечка": "Двойная"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "414d9ac5-53b7-46f0-b893-bf3eb3ace8a6",
+  "slug": "borfreza-n161908-sc-s-odinarnoi-nasechkoi-vk8-cu00277",
+  "name": "Борфреза N161908-SC с одинарной насечкой ВК8",
+  "brand": null,
+  "sku": "cu00277",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "8 мм",
+   "Длина головки": "19 мм",
+   "Насечка": "Одинарная",
+   "Форма": "Обратный конус"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "05c77edb-084c-491c-887d-dab4eb829179",
+  "slug": "borfreza-j121006-konicheskaya-60-dvoinaya-nasechka-bf00138",
+  "name": "Борфреза J121006, коническая 60°, двойная насечка",
+  "brand": null,
+  "sku": "бф00138",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "6 мм",
+   "Форма": "Коническая 60°",
+   "Длина головки": "10 мм",
+   "Диаметр головки": "12 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "29a7f2d9-d0bd-415d-8641-becc436d4aac",
+  "slug": "borfreza-n060706-sc-s-odinarnoi-nasechkoi-vk8-cu00272",
+  "name": "Борфреза N060706-SC с одинарной насечкой ВК8",
+  "brand": null,
+  "sku": "cu00272",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Форма": "Обратный конус",
+   "Хвостовик": "6 мм",
+   "Насечка": "Одинарная",
+   "Диаметр головки": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "938fe4e5-cc03-46f6-9f36-3c9eaece9803",
+  "slug": "borfreza-h163606-plamevidnaya-dvoinaya-nasechka-bf00133",
+  "name": "Борфреза H163606, пламевидная, двойная насечка",
+  "brand": null,
+  "sku": "бф00133",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "6 мм",
+   "Диаметр головки": "16 мм",
+   "Форма": "Пламевидная",
+   "Длина головки": "36 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1c914e47-62f5-4be1-82a4-1b78c77fdb3b",
+  "slug": "borfreza-e142206-ovalnaya-dvoinaya-nasechka-bf00109",
+  "name": "Борфреза E142206, овальная, двойная насечка",
+  "brand": null,
+  "sku": "бф00109",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Диаметр головки": "14 мм",
+   "Насечка": "Двойная",
+   "Форма": "Овальная",
+   "Хвостовик": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2625f4a6-484b-4387-b3ec-1f080d084c3c",
+  "slug": "borfreza-g182506-sferokonicheskaya-s-zaostrennym-koncom-dvoinaya-nasechka-bf00126",
+  "name": "Борфреза G182506, сфероконическая с заостренным концом, двойная насечка",
+  "brand": null,
+  "sku": "бф00126",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Диаметр головки": "18 мм",
+   "Длина головки": "25 мм",
+   "Хвостовик": "6 мм",
+   "Насечка": "Двойная"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "41b8e83e-4aee-48e9-b0fc-7139092e4111",
+  "slug": "borfreza-n080806-sc-s-odinarnoi-nasechkoi-vk8-cu00273",
+  "name": "Борфреза N080806-SC с одинарной насечкой ВК8",
+  "brand": null,
+  "sku": "cu00273",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Насечка": "Одинарная",
+   "Форма": "Обратный конус",
+   "Диаметр головки": "8 мм",
+   "Длина головки": "8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7ad13bc5-4597-420d-954e-cd5784eecba4",
+  "slug": "borfreza-d080706-sfericheskaya-dvoinaya-nasechka-bf00098",
+  "name": "Борфреза D080706, сферическая, двойная насечка",
+  "brand": null,
+  "sku": "бф00098",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Форма": "Сферическая",
+   "Диаметр головки": "8 мм",
+   "Длина головки": "7 мм",
+   "Хвостовик": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6570cc0d-1478-4c09-af34-380282705689",
+  "slug": "borfreza-m202506-konicheskaya-s-zaostrennym-koncom-dvoinaya-nasechka-vk8-cu00374",
+  "name": "Борфреза M202506, коническая с заостренным концом, двойная насечка ВК8",
+  "brand": null,
+  "sku": "cu00374",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Длина головки": "25 мм",
+   "Форма": "Коническая с заостренным концом",
+   "Диаметр головки": "20 мм",
+   "Хвостовик": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dd173d90-502f-422e-80f3-83a00e2b176c",
+  "slug": "borfreza-n121306-dvoinaya-nasechka-bf00168",
+  "name": "Борфреза N121306, двойная насечка",
+  "brand": null,
+  "sku": "бф00168",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "category": "Борфрезы",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Борфрезы",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Насечка": "Двойная",
+   "Хвостовик": "6 мм",
+   "Форма": "Обратный конус",
+   "Диаметр головки": "12 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

@@ -1,0 +1,973 @@
+[
+ {
+  "id": "1cf4f320-f2ee-4bf9-b428-fc9374b7a893",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb1-115-sh00039",
+  "name": "Оправка для расточных головок BT40-CKB1-115",
+  "brand": null,
+  "sku": "sh00039",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Соединение": "CKB1",
+   "Вылет": "115 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aea15ab8-20de-4ad7-b2d2-055a0f0b35e5",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb3-95-sh00008",
+  "name": "Оправка для расточных головок BT40-CKB3-95",
+  "brand": null,
+  "sku": "sh00008",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "95 мм",
+   "Соединение": "CKB3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dc10d4a5-2f2b-41b9-bebe-fe4dc1e48365",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb1-125-sh00094",
+  "name": "Оправка для расточных головок BT50-CKB1-125",
+  "brand": null,
+  "sku": "sh00094",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "125 мм",
+   "Конус": "BT50",
+   "Соединение": "CKB1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "39ae38f0-da73-4601-902e-3fd500d21910",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb4-205-sh00087",
+  "name": "Оправка для расточных головок BT50-CKB4-205",
+  "brand": null,
+  "sku": "sh00087",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Вылет": "205 мм",
+   "Соединение": "CKB4"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ba291f2f-9062-49e6-bc6f-9dcded2fe670",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt30-ckb1-70-sh00113",
+  "name": "Оправка для расточных головок BT30-CKB1-70",
+  "brand": null,
+  "sku": "sh00113",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT30",
+   "Соединение": "CKB1",
+   "Вылет": "70 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d9a5e315-7726-4fcf-9019-24c69f27d9d6",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt30-ckb2-80-sh00002",
+  "name": "Оправка для расточных головок BT30-CKB2-80",
+  "brand": null,
+  "sku": "sh00002",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT30",
+   "Соединение": "CKB2",
+   "Вылет": "80 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e876b58f-62bf-4015-b678-f6bb1b1d11f0",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb5-230-sh00114",
+  "name": "Оправка для расточных головок BT40-CKB5-230",
+  "brand": null,
+  "sku": "sh00114",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "230 мм",
+   "Соединение": "CKB5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7fd57063-d473-4d81-b462-770a081e736c",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb5-235-sh00115",
+  "name": "Оправка для расточных головок BT40-CKB5-235",
+  "brand": null,
+  "sku": "sh00115",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "235 мм",
+   "Конус": "BT40",
+   "Соединение": "CKB5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6c38e1fe-9a83-46ce-8217-1e9d878b8255",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb1-165-sh00095",
+  "name": "Оправка для расточных головок BT50-CKB1-165",
+  "brand": null,
+  "sku": "sh00095",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB1",
+   "Вылет": "165 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dc37198d-038c-4964-9bff-c232229e1f0c",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb3-165-sh00019",
+  "name": "Оправка для расточных головок BT50-CKB3-165",
+  "brand": null,
+  "sku": "sh00019",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "165 мм",
+   "Конус": "BT50",
+   "Соединение": "CKB3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ac0bd708-6027-43cc-9646-765014a77a51",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb5-210-sh00117",
+  "name": "Оправка для расточных головок BT50-CKB5-210",
+  "brand": null,
+  "sku": "sh00117",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB5",
+   "Вылет": "210 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9b066260-65ed-4a1c-9616-abf839757c69",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb5-245-sh00022",
+  "name": "Оправка для расточных головок BT50-CKB5-245",
+  "brand": null,
+  "sku": "sh00022",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Соединение": "CKB5",
+   "Вылет": "245 мм",
+   "Конус": "BT50"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9be0fa82-1a8a-4648-8f26-fb92490b6242",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb2-115-sh00006",
+  "name": "Оправка для расточных головок BT40-CKB2-115",
+  "brand": null,
+  "sku": "sh00006",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Соединение": "CKB2",
+   "Вылет": "115 мм",
+   "Конус": "BT40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c3adaa0c-c997-4e97-9826-94b1703e9f08",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb3-125-sh00024",
+  "name": "Оправка для расточных головок BT50-CKB3-125",
+  "brand": null,
+  "sku": "sh00024",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB3",
+   "Вылет": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aba3e128-d742-43a7-a879-daf4c9fdf2b2",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb4-245-sh00099",
+  "name": "Оправка для расточных головок BT50-CKB4-245",
+  "brand": null,
+  "sku": "sh00099",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB4",
+   "Вылет": "245 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7ae55b3a-2670-4018-9a6b-970c2119e4ff",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb6-225-sh00086",
+  "name": "Оправка для расточных головок BT40-CKB6-225",
+  "brand": null,
+  "sku": "sh00086",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Соединение": "CKB6",
+   "Конус": "BT40",
+   "Вылет": "225 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3b6d8361-cdda-46d6-b567-90a47d1719ab",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb6-245-sh00102",
+  "name": "Оправка для расточных головок BT50-CKB6-245",
+  "brand": null,
+  "sku": "sh00102",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Соединение": "CKB6",
+   "Вылет": "245 мм",
+   "Конус": "BT50"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "21b9a67a-00ac-416c-a111-7a9a3f19871d",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb4-95-sh00010",
+  "name": "Оправка для расточных головок BT40-CKB4-95",
+  "brand": null,
+  "sku": "sh00010",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Соединение": "CKB4",
+   "Конус": "BT40",
+   "Вылет": "95 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3579ebe8-1029-4230-b87a-e97e0eb83a12",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb3-205-sh00098",
+  "name": "Оправка для расточных головок BT50-CKB3-205",
+  "brand": null,
+  "sku": "sh00098",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB3",
+   "Вылет": "205 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8f9a1b87-a6df-4e86-92bb-fb69de3c2b38",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb4-165-sh00020",
+  "name": "Оправка для расточных головок BT50-CKB4-165",
+  "brand": null,
+  "sku": "sh00020",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Вылет": "165 мм",
+   "Соединение": "CKB4"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8c4dd060-2b0b-442c-8a29-8041a1f6e977",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb2-85-sh00005",
+  "name": "Оправка для расточных головок BT40-CKB2-85",
+  "brand": null,
+  "sku": "sh00005",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "85 мм",
+   "Соединение": "CKB2"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fb709607-c289-4a86-ae41-21fa3f5cd722",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb5-125-sh00040",
+  "name": "Оправка для расточных головок BT50-CKB5-125",
+  "brand": null,
+  "sku": "sh00040",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB5",
+   "Вылет": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "52438e87-0a69-49e1-a0ff-81220e448715",
+  "slug": "opravka-dlya-rastochnyh-golovok-din69871-sk40-ck5-175l-sh00035",
+  "name": "Оправка для расточных головок DIN69871 SK40-CK5-175L",
+  "brand": null,
+  "sku": "sh00035",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "efa2d354-227d-48b0-84d6-978f91c053a5",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb4-125-sh00025",
+  "name": "Оправка для расточных головок BT50-CKB4-125",
+  "brand": null,
+  "sku": "sh00025",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB4",
+   "Вылет": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "430ca9dd-a2b2-4d93-a7e0-e2ad235b9f3e",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb5-165-sh00021",
+  "name": "Оправка для расточных головок BT50-CKB5-165",
+  "brand": null,
+  "sku": "sh00021",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB5",
+   "Вылет": "165 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1e9a2281-9432-4fea-8647-9d2514495a2d",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb6-205-sh00101",
+  "name": "Оправка для расточных головок BT50-CKB6-205",
+  "brand": null,
+  "sku": "sh00101",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB6",
+   "Вылет": "205 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e6df224c-57c6-4894-adb5-a45ce60ed2fb",
+  "slug": "opravka-dlya-rastochnyh-golovok-din69871-sk40-ck3-125l-sh00032",
+  "name": "Оправка для расточных головок DIN69871 SK40-CK3-125L",
+  "brand": null,
+  "sku": "sh00032",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c13536d4-eed2-4a64-804c-0bacb0ffa555",
+  "slug": "opravka-dlya-rastochnyh-golovok-din69871-sk40-ck3-155l-sh00033",
+  "name": "Оправка для расточных головок DIN69871 SK40-CK3-155L",
+  "brand": null,
+  "sku": "sh00033",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "215b8505-a485-4575-9306-b6b331f75bb0",
+  "slug": "opravka-dlya-rastochnyh-golovok-din69871-sk40-ckb4-125-sh00140",
+  "name": "Оправка для расточных головок DIN69871 SK40-CKB4-125",
+  "brand": null,
+  "sku": "sh00140",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40",
+   "Соединение": "CKB4",
+   "Вылет": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1f2a9a4b-f804-4f24-a255-044f7018b010",
+  "slug": "opravka-dlya-rastochnyh-golovok-din69871-sk40-ckb5-125-sh00144",
+  "name": "Оправка для расточных головок DIN69871 SK40-CKB5-125",
+  "brand": null,
+  "sku": "sh00144",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40",
+   "Соединение": "CKB5",
+   "Вылет": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2bf70f42-311e-4be9-966c-2a9f68595c1d",
+  "slug": "opravka-dlya-rastochnyh-golovok-din69871-sk40-ckb6-155-sh00151",
+  "name": "Оправка для расточных головок DIN69871 SK40-CKB6-155",
+  "brand": null,
+  "sku": "sh00151",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Соединение": "CKB6",
+   "Конус": "SK40",
+   "Вылет": "155 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5e942d5d-f126-48ac-9688-d5578fd3bc2c",
+  "slug": "opravka-dlya-rastochnyh-golovok-din69871-sk50-lbk6-105-sh00089",
+  "name": "Оправка для расточных головок DIN69871 SK50-LBK6-105",
+  "brand": null,
+  "sku": "sh00089",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK50",
+   "Вылет": "105 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3d07f147-4ac5-4b53-bca5-a8ada7554f93",
+  "slug": "opravka-dlya-rastochnyh-golovok-hsk63a-ckb5-125-db01982",
+  "name": "Оправка для расточных головок HSK63A-CKB5-125",
+  "brand": null,
+  "sku": "db01982",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "HSK63A",
+   "Вылет": "125 мм",
+   "Соединение": "CKB5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7f8b6931-f59a-4e2e-8c3f-6f518ae0878d",
+  "slug": "opravka-dlya-rastochnyh-sistem-bt40-dm32-60-db01964",
+  "name": "Оправка для расточных систем BT40-DM32-60",
+  "brand": null,
+  "sku": "db01964",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "60 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ba95f7a0-951c-4924-911e-dbda7703c283",
+  "slug": "opravka-dlya-rastochnyh-sistem-bt40-dm32-60-fx10028",
+  "name": "Оправка для расточных систем BT40-DM32-60",
+  "brand": null,
+  "sku": "fx10028",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "60 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

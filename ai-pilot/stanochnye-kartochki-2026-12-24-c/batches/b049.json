@@ -1,0 +1,910 @@
+[
+ {
+  "id": "add71980-0ed1-47ec-98ef-5db3b4a17c66",
+  "slug": "tiski-stanochnye-125mm-precizionnye-modulnye-gt125-ts00076",
+  "name": "Тиски станочные 125мм прецизионные модульные GT125",
+  "brand": null,
+  "sku": "тс00076",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 25,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Модульные",
+   "Ширина губок": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "67747506-cf75-426e-934d-7efd64f5a959",
+  "slug": "tiski-stanochnye-200mm-s-zakr-vintom-povorotnye-qh200-mv00200",
+  "name": "Тиски станочные 200мм с закр.винтом поворотные QH200",
+  "brand": null,
+  "sku": "mv00200",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 21,
+  "orderNote": null,
+  "specs": {
+   "Ширина губок": "200 мм",
+   "Вид": "Поворотные"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2657ff9a-be03-408c-a1f9-eaadca5946fa",
+  "slug": "tiski-lekalnye-125mm-precizionnye-qkg125-mv90125",
+  "name": "Тиски лекальные 125мм прецизионные QKG125",
+  "brand": null,
+  "sku": "mv90125",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Ширина губок": "125 мм",
+   "Вид": "Лекальные"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4652549f-6908-4fdb-bf59-452895b3dde6",
+  "slug": "tiski-stanochnye-160mm-s-zakr-vintom-povorotnye-qh160-mv00160",
+  "name": "Тиски станочные 160мм с закр.винтом поворотные QH160",
+  "brand": null,
+  "sku": "mv00160",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Поворотные",
+   "Ширина губок": "160 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "672b6ec1-6a9c-422a-bbd9-d28c0c01b075",
+  "slug": "tiski-stanochnye-100mm-precizionnye-modulnye-gt100-mv11100",
+  "name": "Тиски станочные 100мм прецизионные модульные GT100",
+  "brand": null,
+  "sku": "mv11100",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Модульные",
+   "Ширина губок": "100 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1029aa9e-5767-487b-a838-ca2cec8c727d",
+  "slug": "tiski-stanochnye-63mm-lekalnye-precizionnye-qgg63-ts00064",
+  "name": "Тиски станочные 63мм лекальные прецизионные QGG63",
+  "brand": null,
+  "sku": "тс00064",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Лекальные",
+   "Ширина губок": "63 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "18ffd392-2ede-4be3-a4ed-cf4baf40b897",
+  "slug": "tiski-lekalnye-125mm-precizionnye-qgg125-mv80125",
+  "name": "Тиски лекальные 125мм прецизионные QGG125",
+  "brand": null,
+  "sku": "mv80125",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Лекальные",
+   "Ширина губок": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "177d7a4b-5f3b-4514-897c-29c70568edf1",
+  "slug": "tiski-stanochnye-300mm-precizionnye-modulnye-gt300a-mv11300",
+  "name": "Тиски станочные 300мм прецизионные модульные GT300A",
+  "brand": null,
+  "sku": "mv11300",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Ширина губок": "300 мм",
+   "Вид": "Модульные"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8b8b1f94-4ea0-4344-a534-0703cef17284",
+  "slug": "tiski-stanochnye-100mm-globusnye-3-h-osevye-povorotnye-qw100-mv16100",
+  "name": "Тиски станочные 100мм глобусные 3-х осевые поворотные QW100",
+  "brand": null,
+  "sku": "mv16100",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Ширина губок": "100 мм",
+   "Вид": "Поворотные"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c32fcd44-6b54-488e-9fd4-55c3720bc64b",
+  "slug": "tiski-stanochnye-150mm-2-supporta-nepovorotnye-q97150-mv18150",
+  "name": "Тиски станочные 150мм 2 суппорта неповоротные Q97150",
+  "brand": null,
+  "sku": "mv18150",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Ширина губок": "150 мм",
+   "Вид": "Поворотные"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e78d80b5-efcf-442f-839f-91bc9b5e2458",
+  "slug": "tiski-stanochnye-200mm-2-supporta-nepovorotnye-q97200-mv18200",
+  "name": "Тиски станочные 200мм 2 суппорта неповоротные Q97200",
+  "brand": null,
+  "sku": "mv18200",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Поворотные",
+   "Ширина губок": "200 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0999e0ec-f28e-4ac4-8cb4-d6ed57b59e07",
+  "slug": "tiski-stanochnye-125mm-2-supporta-nepovorotnye-q97125-mv18125",
+  "name": "Тиски станочные 125мм 2 суппорта неповоротные Q97125",
+  "brand": null,
+  "sku": "mv18125",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Поворотные",
+   "Ширина губок": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ed238b1e-b306-4023-8b86-25f3c1a5bd31",
+  "slug": "tiski-stanochnye-160mm-precizionnye-povorotnye-qm16160l-mv20161",
+  "name": "Тиски станочные 160мм прецизионные поворотные QM16160L",
+  "brand": null,
+  "sku": "mv20161",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Ширина губок": "160 мм",
+   "Вид": "Поворотные"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9d8997e8-f570-4596-9292-09e6f9a906aa",
+  "slug": "tiski-stanochnye-100mm-precizionnye-dvuhzazhimnye-q93100-mv15100",
+  "name": "Тиски станочные 100мм прецизионные двухзажимные Q93100",
+  "brand": null,
+  "sku": "mv15100",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Ширина губок": "100 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1a09ec34-8af2-40bb-9b3e-45a7e396ac7f",
+  "slug": "tiski-stanochnye-125mm-globusnye-3-h-osevye-povorotnye-qw125-mv16125",
+  "name": "Тиски станочные 125мм глобусные 3-х осевые поворотные QW125",
+  "brand": null,
+  "sku": "mv16125",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Поворотные",
+   "Ширина губок": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ab92e741-bccf-444a-95df-5e7607b250d5",
+  "slug": "tiski-stanochnye-150mm-precizionnye-nepovorotnye-qm16160n-mv20162",
+  "name": "Тиски станочные 150мм прецизионные неповоротные QM16160N",
+  "brand": null,
+  "sku": "mv20162",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Ширина губок": "150 мм",
+   "Вид": "Поворотные"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "87e64273-1db3-401e-afdc-1ddb9b1f55d1",
+  "slug": "tiski-stanochnye-160mm-precizionnye-povorotnye-qm16160-mv20160",
+  "name": "Тиски станочные 160мм прецизионные поворотные QM16160",
+  "brand": null,
+  "sku": "mv20160",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Ширина губок": "160 мм",
+   "Вид": "Поворотные"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c8530d71-25dc-4eca-b794-b85c9a4a6278",
+  "slug": "tiski-lekalnye-100mm-precizionnye-qgg100-mv80100",
+  "name": "Тиски лекальные 100мм прецизионные QGG100",
+  "brand": null,
+  "sku": "mv80100",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Ширина губок": "100 мм",
+   "Вид": "Лекальные"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "55afcb80-c256-4102-a6ec-fd837a26c462",
+  "slug": "tiski-stanochnye-125mm-precizionnye-povorotnye-qm16125-mv20125",
+  "name": "Тиски станочные 125мм прецизионные поворотные QM16125",
+  "brand": null,
+  "sku": "mv20125",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Ширина губок": "125 мм",
+   "Вид": "Поворотные"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3582cbf2-75fa-4f78-92dd-d804dfcac7cb",
+  "slug": "tiski-stanochnye-150mm-precizionnye-modulnye-gt150a-ts00079",
+  "name": "Тиски станочные 150мм прецизионные модульные GT150A",
+  "brand": null,
+  "sku": "тс00079",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Модульные",
+   "Ширина губок": "150 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3138a45a-a647-4538-bc26-f5b498993456",
+  "slug": "tiski-stanochnye-200mm-s-otkr-vintom-nepovorotnye-qb200-mv10201",
+  "name": "Тиски станочные 200мм с откр.винтом неповоротные QB200",
+  "brand": null,
+  "sku": "mv10201",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Тиски",
+  "category": "Тиски",
+  "categoryTrail": "Станочная оснастка и приспособления > Тиски",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Ширина губок": "200 мм",
+   "Вид": "Поворотные"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "622ef9dd-73dc-4814-8639-dc689ddf5a9d",
+  "slug": "stol-povorotnyi-gorizontalnyi-ts320a-d320-rt00004",
+  "name": "Стол поворотный горизонтальный TS320A D320",
+  "brand": null,
+  "sku": "rt00004",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Столы поворотные",
+  "category": "Столы поворотные",
+  "categoryTrail": "Станочная оснастка и приспособления > Столы поворотные",
+  "stock": 6,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cd3623d9-a3ee-4dd3-a0cf-52ec13707e59",
+  "slug": "stol-povorotnyi-naklonyaemyi-tip-5050-tsk150-d150-rt00029",
+  "name": "Стол поворотный наклоняемый ТИП 5050 TSK150 D150",
+  "brand": null,
+  "sku": "rt00029",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Столы поворотные",
+  "category": "Столы поворотные",
+  "categoryTrail": "Станочная оснастка и приспособления > Столы поворотные",
+  "stock": 6,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "53ea9e83-621e-4437-8784-bc5d354ff145",
+  "slug": "stol-povorotnyi-gorizontalno-vertikalnyi-tsl-630-d630-rt00019",
+  "name": "Стол поворотный горизонтально-вертикальный TSL 630 D630",
+  "brand": null,
+  "sku": "rt00019",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Столы поворотные",
+  "category": "Столы поворотные",
+  "categoryTrail": "Станочная оснастка и приспособления > Столы поворотные",
+  "stock": 3,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f40a62fd-1164-4b33-858c-8f73bc93a47c",
+  "slug": "stol-povorotnyi-gorizontalnyi-ts400a-d400-rt00005",
+  "name": "Стол поворотный горизонтальный TS400A D400",
+  "brand": null,
+  "sku": "rt00005",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Столы поворотные",
+  "category": "Столы поворотные",
+  "categoryTrail": "Станочная оснастка и приспособления > Столы поворотные",
+  "stock": 3,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7f2c5662-656f-4a0d-8c76-2ac961933075",
+  "slug": "stol-povorotnyi-gorizontalno-vertikalnyi-tsl-350-d350-rt00017",
+  "name": "Стол поворотный горизонтально-вертикальный TSL 350 D350",
+  "brand": null,
+  "sku": "rt00017",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Столы поворотные",
+  "category": "Столы поворотные",
+  "categoryTrail": "Станочная оснастка и приспособления > Столы поворотные",
+  "stock": 2,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e39df75d-83d7-4533-986e-43238ecf7031",
+  "slug": "stol-povorotnyi-gorizontalnyi-ts500a-d500-rt00006",
+  "name": "Стол поворотный горизонтальный TS500A D500",
+  "brand": null,
+  "sku": "rt00006",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Столы поворотные",
+  "category": "Столы поворотные",
+  "categoryTrail": "Станочная оснастка и приспособления > Столы поворотные",
+  "stock": 2,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "58c1dbd9-5f69-42f0-8a94-4d28ea009da2",
+  "slug": "stol-povorotnyi-m-tsk4-xx00325",
+  "name": "Стол поворотный M-TSK4",
+  "brand": null,
+  "sku": "xx00325",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Столы поворотные",
+  "category": "Столы поворотные",
+  "categoryTrail": "Станочная оснастка и приспособления > Столы поворотные",
+  "stock": 1,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "97660c14-3c72-4842-b6ad-170c22937eea",
+  "slug": "stol-povorotnyi-naklonyaemyi-tip-5050-tsk630-d630-rt00025",
+  "name": "Стол поворотный наклоняемый ТИП 5050 TSK630 D630",
+  "brand": null,
+  "sku": "rt00025",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Столы поворотные",
+  "category": "Столы поворотные",
+  "categoryTrail": "Станочная оснастка и приспособления > Столы поворотные",
+  "stock": 1,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fce01a06-d9ab-4c43-a085-debc0cf26259",
+  "slug": "delitelnaya-golovka-udg-200-f11-100a-universalnaya-polnaya-komplektaciya-patron-125mm-fw00100",
+  "name": "Делительная головка УДГ-200 (F11 100A) универсальная (полная комплектация, патрон 125мм)",
+  "brand": null,
+  "sku": "fw00100",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Универсальные делительные головки (УДГ)",
+  "category": "Универсальные делительные головки (УДГ)",
+  "categoryTrail": "Станочная оснастка и приспособления > Универсальные делительные головки (УДГ)",
+  "stock": 5,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8f7ec97a-b868-4288-8c82-37c8a1410405",
+  "slug": "delitelnaya-golovka-udg-160-fw-80-universalnaya-polnaya-komplektaciya-patron-100mm-fw00080",
+  "name": "Делительная головка УДГ-160 (FW 80) универсальная (полная комплектация, патрон 100мм)",
+  "brand": null,
+  "sku": "fw00080",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Универсальные делительные головки (УДГ)",
+  "category": "Универсальные делительные головки (УДГ)",
+  "categoryTrail": "Станочная оснастка и приспособления > Универсальные делительные головки (УДГ)",
+  "stock": 4,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0216baf4-2972-40aa-b766-22473f026983",
+  "slug": "delitelnaya-golovka-udg-500-f12-250-bez-differencialnogo-deleniya-fw10250",
+  "name": "Делительная головка УДГ-500 (F12 250) без дифференциального деления",
+  "brand": null,
+  "sku": "fw10250",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Универсальные делительные головки (УДГ)",
+  "category": "Универсальные делительные головки (УДГ)",
+  "categoryTrail": "Станочная оснастка и приспособления > Универсальные делительные головки (УДГ)",
+  "stock": 4,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ec2e8184-9532-4572-bca0-859adf022eff",
+  "slug": "delitelnaya-golovka-udg-400-f12-200-bez-differencialnogo-deleniya-fw10200",
+  "name": "Делительная головка УДГ-400 (F12 200) без дифференциального деления",
+  "brand": null,
+  "sku": "fw10200",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Универсальные делительные головки (УДГ)",
+  "category": "Универсальные делительные головки (УДГ)",
+  "categoryTrail": "Станочная оснастка и приспособления > Универсальные делительные головки (УДГ)",
+  "stock": 1,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dc3cfcd7-9fd5-468b-a86b-8be0d61f6221",
+  "slug": "centr-vrashchayushchiisya-gribkovyi-ds5x160b-cr20014",
+  "name": "Центр вращающийся грибковый DS5x160B",
+  "brand": null,
+  "sku": "cr20014",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 293,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ5",
+   "Вид": "Грибковый"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "36bd6f6b-9561-4d49-8976-0cc4d58fd2de",
+  "slug": "centr-vrashchayushchiisya-gribkovyi-ds5x140b-cr20012",
+  "name": "Центр вращающийся грибковый DS5x140B",
+  "brand": null,
+  "sku": "cr20012",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 168,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Грибковый",
+   "Конус Морзе": "КМ5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

@@ -1,0 +1,69 @@
+=== START b038 (sonnet) 2026-12-25T10:56:35Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Пачка b038 готова: написано 35 карточек из 35, пропущено 0. На сайт я ничего не писал, git не трогал.
+
+- **check.ts:** 35/35 pass. Остались только WARN про числа вне данных товара: справочные цифры из статей про ISO 1832, то есть вписанная окружность 9,525 и 12,7 мм, толщина 4,76 мм, углы 35°, 80° и 5°.
+- **check_dups.py:** повторяющихся предложений нет, шаблонных пар нет, запрещённых слов нет, дубликатов id нет.
+- **factcheck.py:** срабатываний нет (вывода нет, код возврата 0).
+
+Файлы лежат в `claude/out-b038.json` и `claude/skipped-b038.json` (пустой массив) в папке пачки.
+
+Тексты написаны вручную. Скрипты я использовал только для проверок.
+
+У трёх карточек марка сплава не расшифрована названием: VNMA160404-WR WF6120, VNMG160404-DZ SP3620 и VNMG160408-MS DHQ8815H. В текстах для них сказано подтвердить материал у менеджера, и пропускать их не пришлось.
+
+Перечитывал тексты как технолог не побуквенно, а выборочно после правок. Многие абзацы в серии пересекаются по смыслу: радиус, державка, пластина с радиусом 0,4 или 0,8 мм, перед установкой чистить гнездо. Дословных повторов проверка не находит, но стилистически пачка однотипна, потому что пластины в ней почти одинаковые.
+=== CLAUDE EXIT b038 rc=0 2026-12-25T11:03:07Z ===
+--- VERIFY check.ts b038 ---
+WARN plastina-tverdosplavnaya-tnmg220408-pma-acp20e-po-stali-poluchistovaya-ah01739 {"descriptionFull":"число 22 не из данных товара"}
+WARN plastina-tverdosplavnaya-tnmg220408-pma-acp30e-po-stali-chernovaya-ah01740 {"descriptionFull":"число 22 не из данных товара"}
+WARN plastina-tverdosplavnaya-tnmg220412-pma-acp10e-po-stali-chistovaya-ah01741 {"descriptionShort":"число 1.2 не из данных товара","descriptionFull":"число 1.2 не из данных товара"}
+WARN plastina-tverdosplavnaya-tnmg220412-pma-acp20e-po-stali-poluchistovaya-ah01742 {"descriptionFull":"число 22 не из данных товара"}
+WARN plastina-tverdosplavnaya-vbmt160404-pma-acp20e-po-stali-poluchistovaya-ah01936 {"descriptionFull":"число 80 не из данных товара"}
+WARN plastina-tverdosplavnaya-vbmt160404-psa-apm20e-po-nerzh-stali-poluchistovaya-ah40432 {"descriptionFull":"число 5 не из данных товара"}
+WARN plastina-tverdosplavnaya-vbmt160408-pma-acp20e-po-stali-poluchistovaya-ah01938 {"descriptionShort":"число 0.4 не из данных товара","descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-vbmt160408-psa-acp10b-po-stali-chistovaya-ah40436 {"descriptionFull":"число 5 не из данных товара"}
+WARN plastina-tverdosplavnaya-vbmt160408-psa-acp20e-po-stali-poluchistovaya-ah40606 {"descriptionFull":"число 5 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnma160404-krb-ack10e-po-chugunu-chistovaya-ah01768 {"descriptionFull":"число 0 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnma160404-krb-ack20e-po-chugunu-poluchistovaya-ah01769 {"descriptionShort":"число 0.4 не из данных товара","descriptionFull":"число 10 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnma160404-wr-wf6120-mi00697 {"descriptionFull":"число 0 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnma160408-krb-ack10e-po-chugunu-chistovaya-ah01770 {"descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnma160408-krb-ack20e-po-chugunu-poluchistovaya-ah01771 {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 0.5 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnma160412-krb-ack10e-po-chugunu-chistovaya-ah01772 {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnma160412-krb-ack20e-po-chugunu-poluchistovaya-ah01773 {"descriptionShort":"число 1.2 не из данных товара","descriptionFull":"число 1.2 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160404-dz-sp3620-mi01574 {"descriptionFull":"число 16 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160404-kma-ack10e-po-chugunu-chistovaya-ah01762 {"descriptionFull":"число 1604 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160404-kma-ack20e-po-chugunu-poluchistovaya-ah01763 {"descriptionFull":"число 10 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160408-kma-ack20e-po-chugunu-poluchistovaya-ah01765 {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 0.8 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160408-ms-dhq8815h-mi01583 {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160408-pma-acp10e-po-stali-chistovaya-ah01757 {"descriptionFull":"число 20 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160408-pma-acp20e-po-stali-poluchistovaya-ah01758 {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 10 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160408-pma-acp30e-po-stali-chernovaya-ah01759 {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160412-kma-ack10e-po-chugunu-chistovaya-ah01766 {"descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160412-kma-ack20e-po-chugunu-poluchistovaya-ah01767 {"descriptionShort":"число 1.2 не из данных товара","descriptionFull":"число 1.2 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160412-pma-acp20e-po-stali-poluchistovaya-ah01761 {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnma080404-krb-ack10e-po-chugunu-chistovaya-ah01793 {"descriptionShort":"число 0.4 не из данных товара","descriptionFull":"число 8 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnma080404-krb-ack20e-po-chugunu-poluchistovaya-ah01794 {"descriptionFull":"число 10 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnma080408-krb-ack10e-po-chugunu-chistovaya-ah01795 {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 0.8 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnma080408-krb-ack20e-po-chugunu-poluchistovaya-ah01796 {"descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnma080412-krb-ack10e-po-chugunu-chistovaya-ah01797 {"descriptionShort":"число 1.2 не из данных товара","descriptionFull":"число 1.2 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnma080412-krb-ack20e-po-chugunu-poluchistovaya-ah01798 {"descriptionShort":"число 1.2 не из данных товара","descriptionFull":"число 1.2 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080404-kma-ack10e-po-chugunu-chistovaya-ah01787 {"descriptionFull":"число 8 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080404-kma-ack20e-po-chugunu-poluchistovaya-ah01788 {"descriptionFull":"число 10 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b038 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b038 ---

@@ -1,0 +1,66 @@
+=== START b030 (sonnet) 2026-12-24T23:04:44Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Все 35 текстов написаны вручную, пропусков нет. Все три проверки проходят без ошибок, но у check.ts остались WARN.
+
+- **Написано и пропущено:** 35 текстов в `claude/out-b030.json`, `claude/skipped-b030.json` — пустой массив.
+- **check.ts:** 35/35 pass. WARN остались только на числах, которых нет в характеристиках товара. Это размеры и радиусы из самого обозначения пластины (вписанная окружность 12,7 или 9,525 мм, углы 60°/90°, толщина, радиус) и справочные цифры из статьи про ISO 1832. Выдуманные цифры я убрал. Это глубины резания, «MWLNR» и «упаковка не указана».
+- **check_dups.py:** повторов предложений нет (0), запрещённых слов нет, шаблонных пар нет.
+- **factcheck.py b030:** ничего не вывел и завершился с кодом 0, срабатываний нет.
+
+Тексты я писал сам, без скриптов-генераторов. Python использовал только для сборки `id` и `slug` из пачки и для проверок.
+
+Я удалил временный файл с черновиками `claude/texts-b030.json`. Перечитал тексты и поправил штампы и повторы. На сайт ничего не записывал, git не трогал.
+=== CLAUDE EXIT b030 rc=0 2026-12-24T23:08:58Z ===
+--- VERIFY check.ts b030 ---
+WARN plastina-tverdosplavnaya-cnmg120412-wf6120-mi00635 {"descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120412-pra-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40029u {"descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120408-pma-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40010u {"descriptionFull":"число 1.2 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120408-mfa-apm20e-po-nerzh-stali-poluchistovaya-upakovka-10sht-ah04000u {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120412-pmd-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40104u {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg060404-mfa-apm20b-po-zharoproch-i-nerzh-stali-poluchistovaya-upakovka-10sht-ah04003u {"descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080408-pra-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40217u {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 0.8 не из данных товара"}
+WARN plastina-tverdosplavnaya-dcmt070208-psa-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40331u {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 6.35 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120408-pma-acp10e-po-stali-chistovaya-upakovka-10sht-ah01703u {"descriptionShort":"число 8 не из данных товара","descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t308-psa-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40282u {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120412-bm-wf7125-mi00543 {"descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080408-pra-acp30b-po-stali-chernovaya-upakovka-10sht-ah40218u {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 20 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnma120408-wf6120-mi00646 {"descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-dnmg110408-pma-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40078u {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060208-psa-acp10b-po-stali-chistovaya-upakovka-10sht-ah40277u {"descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060208-uma-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40305u {"descriptionFull":"число 6.35 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t304-psa-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40280u {"descriptionShort":"число 0.4 не из данных товара","descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt120404-mfa-apm20b-po-zharoproch-i-nerzh-stali-poluchistovaya-upakovka-10sht-ah40298u {"descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t308-mfa-apm20b-po-zharoproch-i-nerzh-stali-poluchistovaya-upakovka-10sht-ah40297u {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-tnmg160408-psx-acp10e-po-stali-chistovaya-upakovka-10sht-ah01727u {"descriptionFull":"число 60 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t304-psa-acp10b-po-stali-chistovaya-upakovka-10sht-ah40279u {"descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080408-psx-acp10e-po-stali-chistovaya-upakovka-10sht-ah01776u {"descriptionFull":"число 8 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060204-kma-ack10e-po-chugunu-chistovaya-ah01811 {"descriptionShort":"число 0.4 не из данных товара","descriptionFull":"число 6.35 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060204-kma-ack20e-po-chugunu-poluchistovaya-ah01812 {"descriptionFull":"число 10 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060204-psa-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40276u {"descriptionShort":"число 6 не из данных товара","descriptionFull":"число 6.35 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060204-uma-acp20b-po-stali-poluchistovaya-ah40301 {"descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060208-kma-ack10e-po-chugunu-chistovaya-ah01813 {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060208-kma-ack20e-po-chugunu-poluchistovaya-ah01814 {"descriptionShort":"число 6 не из данных товара","descriptionFull":"число 10 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060208-pma-acp20e-po-stali-poluchistovaya-ah01802 {"descriptionShort":"число 6 не из данных товара","descriptionFull":"число 6.35 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060208-psa-acp10b-po-stali-chistovaya-ah40277 {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060208-uma-acp20b-po-stali-poluchistovaya-ah40305 {"descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t302-fa-apm820l-po-zharoproch-i-nerzh-stali-poluchistovaya-ah40602 {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t304-kma-ack10e-po-chugunu-chistovaya-ah01815 {"descriptionShort":"число 3 не из данных товара","descriptionFull":"число 3 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t304-psa-acp10b-po-stali-chistovaya-ah40279 {"descriptionShort":"число 0.4 не из данных товара","descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t304-psa-acp20b-po-stali-poluchistovaya-ah40280 {"descriptionFull":"число 9.525 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b030 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b030 ---

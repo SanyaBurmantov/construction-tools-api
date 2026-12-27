@@ -1,0 +1,1013 @@
+[
+ {
+  "id": "c623d37a-200d-4339-a387-418969860b62",
+  "slug": "derzhavka-tokarnaya-s25s-svqcr16-ht00129",
+  "name": "Державка токарная S25S-SVQCR16",
+  "brand": null,
+  "sku": "ht00129",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Диаметр державки": "25 мм",
+   "Исполнение": "Правая",
+   "Форма пластины": "Ромб 35°",
+   "Назначение": "Растачивание"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d0561b0b-8251-4118-b9e1-6f6332880f7f",
+  "slug": "derzhavka-tokarnaya-mcknr2525m12-ht00034",
+  "name": "Державка токарная MCKNR2525M12",
+  "brand": null,
+  "sku": "ht00034",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Правая",
+   "Размер пластины": "12",
+   "Назначение": "Наружное точение",
+   "Сечение державки": "25х25 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "99979aaf-b7ff-42c0-b53c-550ebf396e75",
+  "slug": "derzhavka-tokarnaya-svjbl2525m16-ht00080",
+  "name": "Державка токарная SVJBL2525M16",
+  "brand": null,
+  "sku": "ht00080",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "25х25 мм",
+   "Форма пластины": "Ромб 35°",
+   "Назначение": "Наружное точение",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ffdc1998-80ef-4ed7-ab27-16a9c34d6e1e",
+  "slug": "derzhavka-tokarnaya-mclnl2525m16-ht00028",
+  "name": "Державка токарная MCLNL2525M16",
+  "brand": null,
+  "sku": "ht00028",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Сечение державки": "25х25 мм",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "16"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0a2bc943-a46e-4947-ba0d-d119fc48aee8",
+  "slug": "derzhavka-tokarnaya-s20r-svucr16-ht00139",
+  "name": "Державка токарная S20R-SVUCR16",
+  "brand": null,
+  "sku": "ht00139",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Диаметр державки": "20 мм",
+   "Исполнение": "Правая",
+   "Форма пластины": "Ромб 35°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "510a89ff-495a-4675-8666-ffe70afd630d",
+  "slug": "derzhavka-tokarnaya-mgehl2020-1-5-ht00006",
+  "name": "Державка токарная MGEHL2020-1.5",
+  "brand": null,
+  "sku": "ht00006",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Левая",
+   "Назначение": "Отрезка и канавки",
+   "Сечение державки": "20х20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6b861fab-3c58-4d9c-a397-8e44acb4d1f3",
+  "slug": "derzhavka-tokarnaya-s32t-mclnl12-ht01896",
+  "name": "Державка токарная S32T-MCLNL12",
+  "brand": null,
+  "sku": "ht01896",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "12",
+   "Назначение": "Растачивание",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2a27a290-bb56-483e-aa17-935d9f57fe16",
+  "slug": "derzhavka-tokarnaya-kanav-otrezn-tter2020-2-0-ht00151",
+  "name": "Державка токарная канав./отрезн. TTER2020-2.0",
+  "brand": null,
+  "sku": "ht00151",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Правая",
+   "Назначение": "Отрезка и канавки",
+   "Сечение державки": "20х20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cecce03f-d610-46e9-a4ae-0852310470cc",
+  "slug": "derzhavka-tokarnaya-s16q-ssscr09-ht01984",
+  "name": "Державка токарная S16Q-SSSCR09",
+  "brand": null,
+  "sku": "ht01984",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Размер пластины": "9",
+   "Диаметр державки": "16 мм",
+   "Исполнение": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "73151707-5239-49d9-a933-f308cb9b1f02",
+  "slug": "derzhavka-tokarnaya-s20r-sdqcr11-ht00207",
+  "name": "Державка токарная S20R-SDQCR11",
+  "brand": null,
+  "sku": "ht00207",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Диаметр державки": "20 мм",
+   "Назначение": "Растачивание",
+   "Размер пластины": "11",
+   "Исполнение": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f7214ffb-e6d0-4deb-985e-2aa2f4747465",
+  "slug": "derzhavka-tokarnaya-s25s-mdunr15-ht01900",
+  "name": "Державка токарная S25S-MDUNR15",
+  "brand": null,
+  "sku": "ht01900",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Диаметр державки": "25 мм",
+   "Исполнение": "Правая",
+   "Назначение": "Растачивание",
+   "Форма пластины": "Ромб 55°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6b079500-3685-4caf-9798-16609cc6bf69",
+  "slug": "derzhavka-tokarnaya-s32t-svxbr16-ht02033",
+  "name": "Державка токарная S32T-SVXBR16",
+  "brand": null,
+  "sku": "ht02033",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Размер пластины": "16",
+   "Форма пластины": "Ромб 35°",
+   "Исполнение": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a982635c-84c2-44c3-95dd-b19780d3832a",
+  "slug": "derzhavka-tokarnaya-mdpnn2525m15-ht00047",
+  "name": "Державка токарная MDPNN2525M15",
+  "brand": null,
+  "sku": "ht00047",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Сечение державки": "25х25 мм",
+   "Исполнение": "Нейтральная",
+   "Форма пластины": "Ромб 55°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "61d2eca5-1725-4d82-9d2c-498747ef2f94",
+  "slug": "derzhavka-tokarnaya-s12m-sclcl09-ht00091",
+  "name": "Державка токарная S12M-SCLCL09",
+  "brand": null,
+  "sku": "ht00091",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 80°",
+   "Назначение": "Растачивание",
+   "Размер пластины": "9",
+   "Диаметр державки": "12 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "eedbee78-1b7c-4f17-a286-d9de9b7e01d1",
+  "slug": "derzhavka-tokarnaya-s16q-stucr11-ht02006",
+  "name": "Державка токарная S16Q-STUCR11",
+  "brand": null,
+  "sku": "ht02006",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "11",
+   "Назначение": "Растачивание",
+   "Диаметр державки": "16 мм",
+   "Исполнение": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9372d293-efe7-45e0-a499-6b03e9f5115c",
+  "slug": "derzhavka-tokarnaya-mgehl1616-1-5-ht00003",
+  "name": "Державка токарная MGEHL1616-1.5",
+  "brand": null,
+  "sku": "ht00003",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "16х16 мм",
+   "Назначение": "Отрезка и канавки",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3f7beea5-56db-4bfe-b968-852bcba29fbd",
+  "slug": "derzhavka-tokarnaya-s25s-mclnr12-ht01893",
+  "name": "Державка токарная S25S-MCLNR12",
+  "brand": null,
+  "sku": "ht01893",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Диаметр державки": "25 мм",
+   "Исполнение": "Правая",
+   "Назначение": "Растачивание",
+   "Размер пластины": "12"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ebe4603b-00ac-4c44-8037-8454c7ea7907",
+  "slug": "derzhavka-tokarnaya-svjbl2020k16-ht00078",
+  "name": "Державка токарная SVJBL2020K16",
+  "brand": null,
+  "sku": "ht00078",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Левая",
+   "Размер пластины": "16",
+   "Форма пластины": "Ромб 35°",
+   "Назначение": "Наружное точение"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c4aa9306-a76a-4fdf-b09e-faec50b8aa95",
+  "slug": "derzhavka-tokarnaya-snl0016q16-ht02082",
+  "name": "Державка токарная SNL0016Q16",
+  "brand": null,
+  "sku": "ht02082",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Левая",
+   "Назначение": "Нарезание резьбы",
+   "Диаметр державки": "16 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0bc14d28-5a78-499b-83e8-7233de956f9c",
+  "slug": "derzhavka-tokarnaya-s16q-sducl11-ht00114",
+  "name": "Державка токарная S16Q-SDUCL11",
+  "brand": null,
+  "sku": "ht00114",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки",
+  "category": "Токарные державки",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Размер пластины": "11",
+   "Форма пластины": "Ромб 55°",
+   "Диаметр державки": "16 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "141309b3-5998-49b6-900c-b3c388ea1356",
+  "slug": "derzhavka-tokarnaya-s25s-mtwnl16-ht01930",
+  "name": "Державка токарная S25S-MTWNL16",
+  "brand": null,
+  "sku": "ht01930",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Левая",
+   "Размер пластины": "16",
+   "Назначение": "Растачивание",
+   "Диаметр державки": "25 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cc95da43-dcec-4d2e-83a6-b1cf2c53e17e",
+  "slug": "derzhavka-tokarnaya-s25s-stfcl16-ht02000",
+  "name": "Державка токарная S25S-STFCL16",
+  "brand": null,
+  "sku": "ht02000",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Диаметр державки": "25 мм",
+   "Исполнение": "Левая",
+   "Форма пластины": "Треугольник"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fd1fc7c6-423e-42b3-ac08-403cf97885e7",
+  "slug": "derzhavka-tokarnaya-s32t-mtfnl16-ht01912",
+  "name": "Державка токарная S32T-MTFNL16",
+  "brand": null,
+  "sku": "ht01912",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Исполнение": "Левая",
+   "Диаметр державки": "32 мм",
+   "Форма пластины": "Треугольник"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "818c2e6c-f30e-418a-9508-19a2e6e91a4c",
+  "slug": "derzhavka-tokarnaya-s20r-svqcl16-ht00128",
+  "name": "Державка токарная S20R-SVQCL16",
+  "brand": null,
+  "sku": "ht00128",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Диаметр державки": "20 мм",
+   "Исполнение": "Левая",
+   "Форма пластины": "Ромб 35°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "690115a0-b601-40ea-a5fc-33fda99cec3c",
+  "slug": "derzhavka-tokarnaya-s20r-svxbl11-ht02024",
+  "name": "Державка токарная S20R-SVXBL11",
+  "brand": null,
+  "sku": "ht02024",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Диаметр державки": "20 мм",
+   "Исполнение": "Левая",
+   "Назначение": "Растачивание",
+   "Форма пластины": "Ромб 35°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "710f9f80-1e6d-402a-b93c-4fed8c3f2cc4",
+  "slug": "derzhavka-tokarnaya-s20r-svxcl11-ht02028",
+  "name": "Державка токарная S20R-SVXCL11",
+  "brand": null,
+  "sku": "ht02028",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Форма пластины": "Ромб 35°",
+   "Размер пластины": "11",
+   "Диаметр державки": "20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6c66d97c-9278-4cb6-8f2a-625b970962c6",
+  "slug": "derzhavka-tokarnaya-s16q-svqbl11-ht00132",
+  "name": "Державка токарная S16Q-SVQBL11",
+  "brand": null,
+  "sku": "ht00132",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Диаметр державки": "16 мм",
+   "Исполнение": "Левая",
+   "Размер пластины": "11"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "14dc8e51-4848-445e-9417-f76a35f8f118",
+  "slug": "derzhavka-tokarnaya-s20r-msknl12-ht01903",
+  "name": "Державка токарная S20R-MSKNL12",
+  "brand": null,
+  "sku": "ht01903",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Размер пластины": "12",
+   "Исполнение": "Левая",
+   "Диаметр державки": "20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "77d34898-ceb2-41a3-a790-ed16dd822798",
+  "slug": "derzhavka-tokarnaya-s25s-mvqnl16-ht00104",
+  "name": "Державка токарная S25S-MVQNL16",
+  "brand": null,
+  "sku": "ht00104",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Диаметр державки": "25 мм",
+   "Исполнение": "Левая",
+   "Размер пластины": "16",
+   "Форма пластины": "Ромб 35°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d43f98c2-b4a3-4a63-b95f-a1ab16f8275e",
+  "slug": "derzhavka-tokarnaya-s32t-mtjnl16-ht01916",
+  "name": "Державка токарная S32T-MTJNL16",
+  "brand": null,
+  "sku": "ht01916",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Диаметр державки": "32 мм",
+   "Исполнение": "Левая",
+   "Форма пластины": "Треугольник"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8a2d58f8-ab15-4f05-96c6-6d7bc7779440",
+  "slug": "derzhavka-tokarnaya-s32t-stfcl16-ht02001",
+  "name": "Державка токарная S32T-STFCL16",
+  "brand": null,
+  "sku": "ht02001",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Исполнение": "Левая",
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "16"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "62e15e4a-1fb7-4ed4-839a-c8ee4cb8c0df",
+  "slug": "derzhavka-tokarnaya-s20r-mtunl16-ht01922",
+  "name": "Державка токарная S20R-MTUNL16",
+  "brand": null,
+  "sku": "ht01922",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "16",
+   "Назначение": "Растачивание",
+   "Исполнение": "Левая",
+   "Диаметр державки": "20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3faccf25-6ad1-4f89-aa0b-80f6661eb142",
+  "slug": "derzhavka-tokarnaya-s20r-stwcl16-ht02015",
+  "name": "Державка токарная S20R-STWCL16",
+  "brand": null,
+  "sku": "ht02015",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Левая",
+   "Форма пластины": "Треугольник",
+   "Назначение": "Растачивание",
+   "Диаметр державки": "20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9b8224bc-bce2-4ab9-907a-18f2474cded5",
+  "slug": "derzhavka-tokarnaya-s32t-mtunl16-ht01926",
+  "name": "Державка токарная S32T-MTUNL16",
+  "brand": null,
+  "sku": "ht01926",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Диаметр державки": "32 мм",
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "16",
+   "Назначение": "Растачивание"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2d1e12b7-f984-40c2-9757-5eceb041822a",
+  "slug": "derzhavka-tokarnaya-s25s-sdxcl11-ht01977",
+  "name": "Державка токарная S25S-SDXCL11",
+  "brand": null,
+  "sku": "ht01977",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "category": "Державки для внутреннего точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для внутреннего точения",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Растачивание",
+   "Диаметр державки": "25 мм",
+   "Размер пластины": "11",
+   "Форма пластины": "Ромб 55°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

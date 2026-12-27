@@ -1,0 +1,971 @@
+[
+ {
+  "id": "8a5c5667-214a-4503-b383-016a3ea3df7c",
+  "slug": "metchik-konicheskii-m-r-k3-4-r6m5-gost-6227-80-ta00268",
+  "name": "Метчик конический м/р K3/4 Р6М5 ГОСТ 6227-80",
+  "brand": null,
+  "sku": "ta00268",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики конические K (NPT)",
+  "category": "Метчики конические K (NPT)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики конические K (NPT)",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 6227-80",
+   "Резьба": "K3/4",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fc301e55-09a2-495b-937e-d19158f168e8",
+  "slug": "borshtanga-rastochnoi-rezec-ewb1616-65-ht00211",
+  "name": "Борштанга (Расточной резец) EWB1616-65",
+  "brand": null,
+  "sku": "ht00211",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "category": "Борштанги расточные",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "stock": 14,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8ad723e3-1daf-4681-8bce-af90e07e832c",
+  "slug": "borshtanga-rastochnoi-rezec-ewb1637-90-db01947",
+  "name": "Борштанга (Расточной резец) EWB1637-90",
+  "brand": null,
+  "sku": "db01947",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "category": "Борштанги расточные",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0ce21f31-074e-424c-9281-5aa56f18cf7b",
+  "slug": "borshtanga-rastochnoi-rezec-ewb1620-85-db01945",
+  "name": "Борштанга (Расточной резец) EWB1620-85",
+  "brand": null,
+  "sku": "db01945",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "category": "Борштанги расточные",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "stock": 9,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7dbbff46-04bb-4f52-b31b-838e03125b6f",
+  "slug": "borshtanga-rastochnoi-rezec-ewb1643-90-ht00212",
+  "name": "Борштанга (Расточной резец) EWB1643-90",
+  "brand": null,
+  "sku": "ht00212",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "category": "Борштанги расточные",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "stock": 9,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f6b94c43-1602-4b9d-849d-6e2afd38315a",
+  "slug": "borshtanga-rastochnoi-rezec-ewb1625-90-db01946",
+  "name": "Борштанга (Расточной резец) EWB1625-90",
+  "brand": null,
+  "sku": "db01946",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "category": "Борштанги расточные",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "stock": 8,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1c18850e-664d-41f0-b714-370075e87029",
+  "slug": "borshtanga-rastochnoi-rezec-ewb1631-90-sh00088",
+  "name": "Борштанга (Расточной резец) EWB1631-90",
+  "brand": null,
+  "sku": "sh00088",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "category": "Борштанги расточные",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "stock": 8,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ee64517f-6fa7-4d4e-a616-541903e75e31",
+  "slug": "borshtanga-rastochnoi-rezec-ewb1612-50-db01944",
+  "name": "Борштанга (Расточной резец) EWB1612-50",
+  "brand": null,
+  "sku": "db01944",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "category": "Борштанги расточные",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "stock": 6,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6371e16f-1e76-463b-b6bd-ce9c90843428",
+  "slug": "borshtanga-rastochnoi-rezec-ewb1608-32-db01943",
+  "name": "Борштанга (Расточной резец) EWB1608-32",
+  "brand": null,
+  "sku": "db01943",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "category": "Борштанги расточные",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Борштанги расточные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c1eef7a2-6c5d-48fc-8f48-241d09436786",
+  "slug": "metchik-konicheskii-m-r-rc3-8-r6m5-4341-gost-6227-80-dlya-skv-s-proh-hv-mt00354",
+  "name": "Метчик конический м/р Rc3/8 Р6М5(4341) ГОСТ 6227-80 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00354",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "category": "Метчики конические Rc (BSPT)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "stock": 57,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 6227-80",
+   "Резьба": "Rc3/8",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4a47e8b0-7832-442f-aa24-4245d1615f65",
+  "slug": "metchik-konicheskii-m-r-rc1-4-r6m5-4341-gost-6227-80-dlya-skv-s-proh-hv-upakovka-2-sht-mt00355u",
+  "name": "Метчик конический м/р Rc1/4 Р6М5(4341) ГОСТ 6227-80 для скв. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00355у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "category": "Метчики конические Rc (BSPT)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5",
+   "Резьба": "Rc1/4",
+   "Стандарт": "ГОСТ 6227-80"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "89453d34-03a5-4bda-9672-55bbdca48a74",
+  "slug": "metchik-trubnyi-konicheskii-m-r-rc2-r6m5-gost-6227-80-ta00263",
+  "name": "Метчик трубный конический м/р Rc2\" Р6М5 ГОСТ 6227-80",
+  "brand": null,
+  "sku": "ta00263",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "category": "Метчики конические Rc (BSPT)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "stock": 40,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "Rc2",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 6227-80"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8d7f996b-85ac-4d1b-9834-8cabac6538a4",
+  "slug": "metchik-trubnyi-konicheskii-m-r-rc3-4-r6m5-gost-6227-80-ta00259",
+  "name": "Метчик трубный конический м/р Rc3/4\" Р6М5 ГОСТ 6227-80",
+  "brand": null,
+  "sku": "ta00259",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "category": "Метчики конические Rc (BSPT)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "stock": 28,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "Rc3/4",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 6227-80"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9eeba271-cc40-4af4-8095-300370cebc8a",
+  "slug": "metchik-trubnyi-konicheskii-m-r-rc3-4-r6m5-m2-gost-6227-80-ta00475",
+  "name": "Метчик трубный конический м/р Rc3/4\" Р6М5/М2 ГОСТ 6227-80",
+  "brand": null,
+  "sku": "ta00475",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "category": "Метчики конические Rc (BSPT)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "Rc3/4",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 6227-80"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7e2f4a21-3652-4601-8844-50e5fb13a4a9",
+  "slug": "metchik-trubnyi-konicheskii-m-r-rc2-r6m5-m2-gost-6227-80-ta00479",
+  "name": "Метчик трубный конический м/р Rc2\" Р6М5/М2 ГОСТ 6227-80",
+  "brand": null,
+  "sku": "ta00479",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "category": "Метчики конические Rc (BSPT)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "Rc2",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 6227-80"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "95896fd5-9e7e-4e17-ab39-67c619710a42",
+  "slug": "metchik-trubnyi-konicheskii-m-r-rc1-1-2-r6m5-gost-6227-80-ta00262",
+  "name": "Метчик трубный конический м/р Rc1 1/2\" Р6М5 ГОСТ 6227-80",
+  "brand": null,
+  "sku": "ta00262",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "category": "Метчики конические Rc (BSPT)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики конические Rc (BSPT)",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "Rc1 1/2",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 6227-80"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a2215db6-dfc4-42cf-b2ea-9ac676e3c0fb",
+  "slug": "metchik-m-r-m10h1-5-r6m5k5-tin-shahmatnyi-tn40226",
+  "name": "Метчик м/р М10х1,5 Р6М5К5 TiN, шахматный",
+  "brand": null,
+  "sku": "tn40226",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "category": "Метчики шахматный шаг",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "stock": 200,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Покрытие": "TiN"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "316bd149-5d8b-427c-9a4e-859a2e6e9fe7",
+  "slug": "metchik-m-r-m2-0h0-4-r6m5k5-tin-shahmatnyi-tn40219",
+  "name": "Метчик м/р М2,0х0,4 Р6М5К5 TiN, шахматный",
+  "brand": null,
+  "sku": "tn40219",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "category": "Метчики шахматный шаг",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "stock": 200,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М2х0.4",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5К5",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8377230f-9847-4913-b7f6-49fee1998bef",
+  "slug": "metchik-m-r-m2-5h0-45-r6m5k5-tin-shahmatnyi-tn40220",
+  "name": "Метчик м/р М2,5х0,45 Р6М5К5 TiN, шахматный",
+  "brand": null,
+  "sku": "tn40220",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "category": "Метчики шахматный шаг",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М2.5х0.45",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a57f4a24-6802-42a4-8c35-a5c5e2a2d99b",
+  "slug": "metchik-m-r-m12h1-75-r6m5k5-tin-shahmatnyi-tn40227",
+  "name": "Метчик м/р М12х1,75 Р6М5К5 TiN, шахматный",
+  "brand": null,
+  "sku": "tn40227",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "category": "Метчики шахматный шаг",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "stock": 94,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М12х1.75",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "02604c65-72c9-4e5d-af5f-fee7253622e0",
+  "slug": "metchik-m-r-m16h2-0-r6m5k5-tin-shahmatnyi-tn40229",
+  "name": "Метчик м/р М16х2,0 Р6М5К5 TiN, шахматный",
+  "brand": null,
+  "sku": "tn40229",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "category": "Метчики шахматный шаг",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5",
+   "Покрытие": "TiN",
+   "Резьба": "М16х2"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3ca1771f-cd8c-42da-9f56-52ead13a7ee4",
+  "slug": "metchik-m-r-m14h2-0-r6m5k5-tin-shahmatnyi-tn40228",
+  "name": "Метчик м/р М14х2,0 Р6М5К5 TiN, шахматный",
+  "brand": null,
+  "sku": "tn40228",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "category": "Метчики шахматный шаг",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М14х2",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "13ed9f16-7e04-4134-9d2a-381a254da373",
+  "slug": "metchik-m-r-m14h2-0-hss-e-tin-shahmatnyi-tc01420",
+  "name": "Метчик м/р М14х2,0 HSS-E TiN, шахматный",
+  "brand": null,
+  "sku": "tc01420",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "category": "Метчики шахматный шаг",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики шахматный шаг",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М14х2",
+   "Направление резьбы": "Правая",
+   "Покрытие": "TiN",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d6df33fe-53c0-4574-8253-63e80bb3088a",
+  "slug": "freza-diskovaya-3-h-storonnyaya-200h40h22-z26-r6m5-s-pryamym-zubom-ma00047",
+  "name": "Фреза дисковая 3-х сторонняя 200х40х22 Z26 Р6М5 с прямым зубом",
+  "brand": null,
+  "sku": "ma00047",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "category": "Фрезы трехсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Посадочное отверстие": "40 мм",
+   "Число зубьев": "26",
+   "Ширина": "22 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c595791d-2a88-4672-8f40-2247531d6c70",
+  "slug": "freza-diskovaya-3-h-storonnyaya-200h40h32-z26-r6m5-s-pryamym-zubom-ma00050",
+  "name": "Фреза дисковая 3-х сторонняя 200х40х32 Z26 Р6М5 с прямым зубом",
+  "brand": null,
+  "sku": "ma00050",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "category": "Фрезы трехсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "26",
+   "Ширина": "32 мм",
+   "Посадочное отверстие": "40 мм",
+   "Диаметр": "200 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "16f4be9c-9530-417a-b53a-940780376714",
+  "slug": "freza-diskovaya-3-h-storonnyaya-200h40h14-z26-r6m5-s-pryamym-zubom-ma00043",
+  "name": "Фреза дисковая 3-х сторонняя 200х40х14 Z26 Р6М5 с прямым зубом",
+  "brand": null,
+  "sku": "ma00043",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "category": "Фрезы трехсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Ширина": "14 мм",
+   "Посадочное отверстие": "40 мм",
+   "Диаметр": "200 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "94d9ad77-b3ef-4ce9-8574-d25663e45a84",
+  "slug": "freza-diskovaya-3-h-storonnyaya-200h40h28-z26-r6m5-s-pryamym-zubom-ma00049",
+  "name": "Фреза дисковая 3-х сторонняя 200х40х28 Z26 Р6М5 с прямым зубом",
+  "brand": null,
+  "sku": "ma00049",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "category": "Фрезы трехсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "200 мм",
+   "Посадочное отверстие": "40 мм",
+   "Ширина": "28 мм",
+   "Число зубьев": "26"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e358e715-ac78-4c2a-8aa0-23016966413b",
+  "slug": "freza-diskovaya-3-h-storonnyaya-200h40h25-z26-r6m5-s-pryamym-zubom-ma00048",
+  "name": "Фреза дисковая 3-х сторонняя 200х40х25 Z26 Р6М5 с прямым зубом",
+  "brand": null,
+  "sku": "ma00048",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "category": "Фрезы трехсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "200 мм",
+   "Посадочное отверстие": "40 мм",
+   "Ширина": "25 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4694edbb-f1c5-4fb5-a59d-0456add82a6d",
+  "slug": "freza-diskovaya-3-h-storonnyaya-200h40h20-z26-r6m5-s-pryamym-zubom-ma00046",
+  "name": "Фреза дисковая 3-х сторонняя 200х40х20 Z26 Р6М5 с прямым зубом",
+  "brand": null,
+  "sku": "ma00046",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "category": "Фрезы трехсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "200 мм",
+   "Число зубьев": "26",
+   "Марка стали": "Р6М5",
+   "Посадочное отверстие": "40 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "69806525-f9ac-4b30-819c-59382d680acf",
+  "slug": "freza-diskovaya-3-h-storonnyaya-63h22h10-z16-r6m5-s-pryamym-zubom-ma00010",
+  "name": "Фреза дисковая 3-х сторонняя 63х22х10 Z16 Р6М5 с прямым зубом",
+  "brand": null,
+  "sku": "ma00010",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "category": "Фрезы трехсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы трехсторонние",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "16",
+   "Диаметр": "63 мм",
+   "Ширина": "10 мм",
+   "Посадочное отверстие": "22 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "04892cb8-f30c-4598-b3d2-a936d3a959d7",
+  "slug": "freza-koncevaya-12mm-l-111-l-26-km2-z4-k-h-r6m5k5-hss-e-mc00050",
+  "name": "Фреза концевая 12мм (L=111. l=26 КМ2) Z4 к/х Р6М5К5/HSS-E",
+  "brand": null,
+  "sku": "mc00050",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "category": "Фрезы концевые с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "4",
+   "Общая длина": "111 мм",
+   "Хвостовик": "Конус Морзе КМ2",
+   "Диаметр": "12 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e9ab7f7a-e8e7-417c-a94a-01e7841b3e0d",
+  "slug": "freza-koncevaya-22mm-l-123-l-38-km2-z4-k-h-r6m5k5-hss-e-mc00055",
+  "name": "Фреза концевая 22мм (L=123. l=38 КМ2) Z4 к/х Р6М5К5/HSS-E",
+  "brand": null,
+  "sku": "mc00055",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "category": "Фрезы концевые с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "22 мм",
+   "Общая длина": "123 мм",
+   "Число зубьев": "4",
+   "Вид": "Концевая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0feb4675-f09a-4e0f-aead-1d6119301b03",
+  "slug": "freza-koncevaya-22mm-l-140-l-38-km3-z3-k-h-r6m5-m2-ms02233",
+  "name": "Фреза концевая 22мм (L=140. l=38 КМ3) Z3 к/х Р6М5/M2",
+  "brand": null,
+  "sku": "ms02233",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "category": "Фрезы концевые с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Концевая",
+   "Рабочая длина": "38 мм",
+   "Общая длина": "140 мм",
+   "Диаметр": "22 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "74a76841-798d-4c4b-9988-37f9d6a00066",
+  "slug": "freza-koncevaya-36mm-l-178-l-53-km4-z2-k-h-r6m5-mc00031",
+  "name": "Фреза концевая 36мм (L=178. l=53 КМ4) Z2 к/х Р6М5",
+  "brand": null,
+  "sku": "mc00031",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "category": "Фрезы концевые с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "36 мм",
+   "Число зубьев": "2",
+   "Рабочая длина": "53 мм",
+   "Вид": "Концевая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4704ce8e-a42c-4ba8-b010-ff1be7a4f362",
+  "slug": "freza-koncevaya-14mm-l-111-l-26-km2-z4-k-h-r6m5k5-hss-e-mc00051",
+  "name": "Фреза концевая 14мм (L=111. l=26 КМ2) Z4 к/х Р6М5К5/HSS-E",
+  "brand": null,
+  "sku": "mc00051",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "category": "Фрезы концевые с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "14 мм",
+   "Рабочая длина": "26 мм",
+   "Хвостовик": "Конус Морзе КМ2",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

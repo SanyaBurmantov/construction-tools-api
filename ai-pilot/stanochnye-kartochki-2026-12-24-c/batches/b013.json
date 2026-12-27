@@ -1,0 +1,992 @@
+[
+ {
+  "id": "6eb48853-d6be-4d7b-b9c8-419bfbabd787",
+  "slug": "canga-er16g-m8-pogreshnost-0-015-dlya-metchikov-cb30104",
+  "name": "Цанга ER16G-М8 (погрешность 0.015) для метчиков",
+  "brand": null,
+  "sku": "cb30104",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "category": "Патроны резьбонарезные",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER16",
+   "Под метчик": "М8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6d9aee8a-747f-4cc7-99a8-0810728df076",
+  "slug": "patron-rezbonareznoi-sk40-tc312-59-20crmnti-bt01056",
+  "name": "Патрон резьбонарезной SK40-TC312-59 20CrMnTi",
+  "brand": null,
+  "sku": "бт01056",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "category": "Патроны резьбонарезные",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны резьбонарезные",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40",
+   "Вылет": "59 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "26d46771-5298-4740-9580-a5e9206927aa",
+  "slug": "opravka-dlya-korpusnyh-sverl-mta5-sl40-95-db03400",
+  "name": "Оправка для корпусных сверл MTA5-SL40-95",
+  "brand": null,
+  "sku": "db03400",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 22,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "95 мм",
+   "Конус": "Морзе КМ5",
+   "Крепление конуса": "Лапка"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c7a260bd-8eb5-4241-899c-6c99e9f06d84",
+  "slug": "opravka-dlya-korpusnyh-sverl-mta5-sl25-80-db03398",
+  "name": "Оправка для корпусных сверл MTA5-SL25-80",
+  "brand": null,
+  "sku": "db03398",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ5",
+   "Крепление конуса": "Лапка",
+   "Вылет": "80 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a3e9e280-18d8-4021-b275-b01963fc2c5d",
+  "slug": "opravka-dlya-korpusnyh-sverl-mta5-sl32-80-db03399",
+  "name": "Оправка для корпусных сверл MTA5-SL32-80",
+  "brand": null,
+  "sku": "db03399",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ5",
+   "Крепление конуса": "Лапка",
+   "Вылет": "80 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "07960a4a-6359-4664-885e-8a2525cdb0a4",
+  "slug": "opravka-dlya-korpusnyh-sverl-bt40-sl20-100-sh00118",
+  "name": "Оправка для корпусных сверл BT40-SL20-100",
+  "brand": null,
+  "sku": "sh00118",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "100 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5abadf13-c291-4ff8-a8c2-6cd450e407ba",
+  "slug": "opravka-dlya-korpusnyh-sverl-mta4-sl32-80-db03397",
+  "name": "Оправка для корпусных сверл MTA4-SL32-80",
+  "brand": null,
+  "sku": "db03397",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ4",
+   "Крепление конуса": "Лапка",
+   "Вылет": "80 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9bfa1c21-aa11-4e59-9d79-33debb352db9",
+  "slug": "opravka-dlya-korpusnyh-sverl-bt50-sl20-100-sh00129",
+  "name": "Оправка для корпусных сверл BT50-SL20-100",
+  "brand": null,
+  "sku": "sh00129",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "100 мм",
+   "Конус": "BT50"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c02daeff-a225-46f8-bde3-d1c9f089c2f2",
+  "slug": "opravka-dlya-korpusnyh-sverl-bt40-sla40-100-ca00008",
+  "name": "Оправка для корпусных сверл BT40-SLA40-100",
+  "brand": null,
+  "sku": "ca00008",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "100 мм",
+   "Конус": "BT40",
+   "Хвостовик инструмента": "40 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "61f525b1-ff73-4da0-9f6e-7df02b948dd8",
+  "slug": "opravka-dlya-korpusnyh-sverl-bt50-sln32-100-ca00011",
+  "name": "Оправка для корпусных сверл BT50-SLN32-100",
+  "brand": null,
+  "sku": "ca00011",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Вылет": "100 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5473a436-6e22-4f73-a4d0-05a867f5e688",
+  "slug": "opravka-dlya-korpusnyh-sverl-mta5-sl25-100-sh00126",
+  "name": "Оправка для корпусных сверл MTA5-SL25-100",
+  "brand": null,
+  "sku": "sh00126",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Крепление конуса": "Лапка",
+   "Вылет": "100 мм",
+   "Конус": "Морзе КМ5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c6829b1a-5269-4d56-ac90-517d2c10a8f5",
+  "slug": "derzhavka-dlya-sverla-c50-d40-305-db03345",
+  "name": "Державка для сверла C50-D40-305",
+  "brand": null,
+  "sku": "db03345",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 6,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "82994670-ba86-4e06-aa64-a1551faa1b34",
+  "slug": "opravka-dlya-korpusnyh-sverl-bt50-sln40-100-ca00012",
+  "name": "Оправка для корпусных сверл BT50-SLN40-100",
+  "brand": null,
+  "sku": "ca00012",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Вылет": "100 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "195a6e75-a0bb-44e3-9f24-c98c064472bb",
+  "slug": "opravka-dlya-korpusnyh-sverl-din69871-sk40-sln10-63-pogreshnost-0-005-sh00057",
+  "name": "Оправка для корпусных сверл DIN69871 SK40-SLN10-63 (погрешность 0.005）",
+  "brand": null,
+  "sku": "sh00057",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "63 мм",
+   "Конус": "SK40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5b8a9428-2bae-4fbe-aca5-5587c8c1c49f",
+  "slug": "opravka-weldon-bt30-sla06-50-0-005-g2-5-20crmnti-bt00324",
+  "name": "Оправка Weldon BT30-SLA06-50 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00324",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "50 мм",
+   "Балансировка": "G2.5",
+   "Конус": "BT30",
+   "Хвостовик инструмента": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "58f5d511-9f54-4355-836e-4c3b4584959a",
+  "slug": "opravka-weldon-bt30-sla08-50-0-005-g2-5-20crmnti-bt00325",
+  "name": "Оправка Weldon BT30-SLA08-50 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00325",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT30",
+   "Вылет": "50 мм",
+   "Балансировка": "G2.5",
+   "Хвостовик инструмента": "8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0f0d484c-6c8b-4006-bfed-2dba98076984",
+  "slug": "opravka-weldon-bt30-sla10-50-0-005-g2-5-20crmnti-bt00326",
+  "name": "Оправка Weldon BT30-SLA10-50 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00326",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик инструмента": "10 мм",
+   "Конус": "BT30",
+   "Вылет": "50 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "98a5250e-3749-48a3-b1f4-8403c78ff80b",
+  "slug": "opravka-weldon-bt30-sla14-50-0-005-g2-5-20crmnti-bt00328",
+  "name": "Оправка Weldon BT30-SLA14-50 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00328",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Хвостовик инструмента": "14 мм",
+   "Конус": "BT30",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "47a2feec-09d6-42d9-86b8-f72ad9d0f8a1",
+  "slug": "opravka-weldon-bt30-sla18-63-0-005-g2-5-20crmnti-bt00330",
+  "name": "Оправка Weldon BT30-SLA18-63 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00330",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Конус": "BT30",
+   "Хвостовик инструмента": "18 мм",
+   "Вылет": "63 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "16021f54-46ee-4e32-a9f3-2cd7bddf30fd",
+  "slug": "opravka-weldon-bt30-sla25-90-0-005-g2-5-20crmnti-bt00332",
+  "name": "Оправка Weldon BT30-SLA25-90 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00332",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT30",
+   "Балансировка": "G2.5",
+   "Хвостовик инструмента": "25 мм",
+   "Вылет": "90 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e875ec52-c054-4cae-98f0-27cd45aaed18",
+  "slug": "opravka-weldon-bt40-sla06-50-0-005-g2-5-20crmnti-bt00333",
+  "name": "Оправка Weldon BT40-SLA06-50 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00333",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "50 мм",
+   "Балансировка": "G2.5",
+   "Конус": "BT40",
+   "Хвостовик инструмента": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8511cb76-df70-4c3b-9525-41bba5dd17cf",
+  "slug": "opravka-weldon-bt40-sla08-50-0-005-g2-5-20crmnti-bt00334",
+  "name": "Оправка Weldon BT40-SLA08-50 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00334",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Хвостовик инструмента": "8 мм",
+   "Вылет": "50 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "594dc2a0-f3af-4d2c-a7f6-91d48e270a1a",
+  "slug": "opravka-weldon-bt40-sla14-63-0-005-g2-5-20crmnti-bt00337",
+  "name": "Оправка Weldon BT40-SLA14-63 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00337",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик инструмента": "14 мм",
+   "Балансировка": "G2.5",
+   "Конус": "BT40",
+   "Вылет": "63 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9ea94071-6061-4ecf-b157-2ce439af9608",
+  "slug": "opravka-weldon-bt50-sla06-63-0-005-g2-5-20crmnti-bt00363",
+  "name": "Оправка Weldon BT50-SLA06-63 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00363",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Хвостовик инструмента": "6 мм",
+   "Вылет": "63 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c333a0ff-f341-4ae2-b136-eefb0f13d4ee",
+  "slug": "opravka-weldon-bt50-sla08-63-0-005-g2-5-20crmnti-bt00364",
+  "name": "Оправка Weldon BT50-SLA08-63 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00364",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик инструмента": "8 мм",
+   "Балансировка": "G2.5",
+   "Конус": "BT50",
+   "Вылет": "63 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bf721ff7-fd47-437f-a4d6-42268c2c3585",
+  "slug": "opravka-weldon-bt50-sla18-80-0-005-g2-5-20crmnti-bt00369",
+  "name": "Оправка Weldon BT50-SLA18-80 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00369",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик инструмента": "18 мм",
+   "Конус": "BT50",
+   "Вылет": "80 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2be85af5-f2ae-4f5a-baa2-4c6598b9aedd",
+  "slug": "opravka-weldon-hsk63a-sla06-160-0-005-g2-5-20crmnti-bt01850",
+  "name": "Оправка Weldon HSK63A-SLA06-160 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01850",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик инструмента": "6 мм",
+   "Конус": "HSK63A",
+   "Вылет": "160 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "513dfbc3-1e29-4e77-883b-bfe63ed32d19",
+  "slug": "opravka-weldon-hsk63a-sla06-65-0-005-g2-5-20crmnti-bt01833",
+  "name": "Оправка Weldon HSK63A-SLA06-65 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01833",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "65 мм",
+   "Хвостовик инструмента": "6 мм",
+   "Конус": "HSK63A",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a4e6d98e-901e-402e-abce-029ea7c3c07f",
+  "slug": "opravka-weldon-hsk63a-sla08-160-0-005-g2-5-20crmnti-bt01851",
+  "name": "Оправка Weldon HSK63A-SLA08-160 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01851",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "HSK63A",
+   "Вылет": "160 мм",
+   "Хвостовик инструмента": "8 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d090c047-222d-47fc-9dfa-46bb7b360124",
+  "slug": "opravka-weldon-hsk63a-sla08-65-0-005-g2-5-20crmnti-bt01834",
+  "name": "Оправка Weldon HSK63A-SLA08-65 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01834",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "HSK63A",
+   "Балансировка": "G2.5",
+   "Хвостовик инструмента": "8 мм",
+   "Вылет": "65 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "21974f04-3c68-408e-9254-c9f62bff3667",
+  "slug": "opravka-weldon-hsk63a-sla10-160-0-005-g2-5-20crmnti-bt01852",
+  "name": "Оправка Weldon HSK63A-SLA10-160 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01852",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Хвостовик инструмента": "10 мм",
+   "Вылет": "160 мм",
+   "Конус": "HSK63A"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8060b70c-e823-4e09-8795-f000bc418050",
+  "slug": "opravka-weldon-hsk63a-sla10-65-0-005-g2-5-20crmnti-bt01835",
+  "name": "Оправка Weldon HSK63A-SLA10-65 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01835",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Хвостовик инструмента": "10 мм",
+   "Вылет": "65 мм",
+   "Конус": "HSK63A"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6191cec5-76e2-4145-8aae-80444e2d07a3",
+  "slug": "opravka-weldon-hsk63a-sla12-160-0-005-g2-5-20crmnti-bt01853",
+  "name": "Оправка Weldon HSK63A-SLA12-160 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01853",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Конус": "HSK63A",
+   "Хвостовик инструмента": "12 мм",
+   "Вылет": "160 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "af18df30-f2c7-48c5-84d6-a7787b85bdfa",
+  "slug": "opravka-weldon-hsk63a-sla12-80-0-005-g2-5-20crmnti-bt01836",
+  "name": "Оправка Weldon HSK63A-SLA12-80 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01836",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "80 мм",
+   "Хвостовик инструмента": "12 мм",
+   "Конус": "HSK63A",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "563fdb15-e01f-46b2-af8b-27242bbe67ae",
+  "slug": "opravka-weldon-hsk63a-sla14-160-0-005-g2-5-20crmnti-bt01854",
+  "name": "Оправка Weldon HSK63A-SLA14-160 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01854",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "category": "Оправки для сверл, фрез Weldon",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез Weldon",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик инструмента": "14 мм",
+   "Вылет": "160 мм",
+   "Балансировка": "G2.5",
+   "Конус": "HSK63A"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

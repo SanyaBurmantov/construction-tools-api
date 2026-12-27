@@ -1,0 +1,992 @@
+[
+ {
+  "id": "60cefb73-c831-43ec-a801-7f8baad8cb57",
+  "slug": "sverlo-10-0mm-ch-dlinnoe-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-10sht-dc00735",
+  "name": "Сверло 10.0мм цх длинное вышлифованное Класс А1 Р6М5/М2 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00735",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "category": "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "10 мм",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "88e100f9-4525-4854-9fce-fb8033401aa3",
+  "slug": "sverlo-11-0mm-ch-dlinnoe-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-5sht-dc00737",
+  "name": "Сверло 11.0мм цх длинное вышлифованное Класс А1 Р6М5/М2 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00737",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "category": "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "11 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "34e6e10a-0233-4340-b916-6bd9335d4d2d",
+  "slug": "sverlo-6-8mm-ch-dlinnoe-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-10sht-dc00728",
+  "name": "Сверло 6.8мм цх длинное вышлифованное Класс А1 Р6М5/М2 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00728",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "category": "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6.8 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "da230b58-3c3e-4aac-8703-3463e7debdd0",
+  "slug": "sverlo-9-5mm-ch-dlinnoe-vyshlifovannoe-klass-a1-r6m5-upakovka-10sht-dc00706",
+  "name": "Сверло 9.5мм цх длинное вышлифованное Класс А1 Р6М5 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00706",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "category": "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Диаметр": "9.5 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d1c8a11c-7b4d-4568-a4df-378bc8b6f710",
+  "slug": "sverlo-7-5mm-ch-dlinnoe-vyshlifovannoe-klass-a1-r6m5-dk10075",
+  "name": "Сверло 7.5мм цх длинное вышлифованное Класс А1 Р6М5",
+  "brand": null,
+  "sku": "dk10075",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "category": "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "7.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "78a0c023-cceb-44e9-9abb-51a3161ebb85",
+  "slug": "sverlo-10-5mm-ch-dlinnoe-vyshlifovannoe-klass-a1-r6m5-m2-upakovka-5sht-dc00736",
+  "name": "Сверло 10.5мм цх длинное вышлифованное Класс А1 Р6М5/М2 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00736",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "category": "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "10.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2c3b6127-598f-4969-a640-c2851523847e",
+  "slug": "sverlo-7-5mm-ch-dlinnoe-vyshlifovannoe-klass-a1-r6m5-m2-dk00075",
+  "name": "Сверло 7.5мм цх длинное вышлифованное Класс А1 Р6М5/M2",
+  "brand": null,
+  "sku": "dk00075",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "category": "Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком длинные класс А1 ГОСТ 886-77",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "7.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d42762de-ba6d-406d-8798-c12c98a03a3c",
+  "slug": "sverlo-10-5mm-ch-s-plast-vk8-l-87-l-133-ds50013",
+  "name": "Сверло 10.5мм цх с пласт. ВК8 (l=87, L=133)",
+  "brand": null,
+  "sku": "ds50013",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 35,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "10.5 мм",
+   "Марка стали": "ВК8",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b0da1de3-b2df-46f7-82dd-5860abcaefde",
+  "slug": "sverlo-5-4h40h75mm-c-h-k40-celnoe-df10054",
+  "name": "Сверло 5.4х40х75мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df10054",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 34,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Твердый сплав К40",
+   "Диаметр": "5.4 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0a790d8b-a27e-4fc9-9f51-e434d7a014d5",
+  "slug": "sverlo-4-2h25h50mm-c-h-k44-celnoe-alsitin-df20042",
+  "name": "Сверло 4.2х25х50мм ц/х, К44 цельное ALSiTiN",
+  "brand": null,
+  "sku": "df20042",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "4.2 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К44",
+   "Покрытие": "AlSiTiN"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8c34bd94-ba67-44f0-bc3f-e764629d1edb",
+  "slug": "sverlo-5-7h40h75mm-c-h-k40-celnoe-df10057",
+  "name": "Сверло 5.7х40х75мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df10057",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 28,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Твердый сплав К40",
+   "Диаметр": "5.7 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2470045f-205c-42b2-ba15-2f5a75d9c34d",
+  "slug": "sverlo-4-2h17h66mm-c-h-k44-celnoe-ticn-hv-6mm-df40042",
+  "name": "Сверло 4.2х17х66мм ц/х, К44 цельное TiCN хв. 6мм",
+  "brand": null,
+  "sku": "df40042",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 27,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "4.2 мм",
+   "Хвостовик": "Цилиндрический",
+   "Покрытие": "TiCN",
+   "Марка стали": "Твердый сплав К44"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "303f7e15-0109-420a-8d8b-9b4ca8ba74f6",
+  "slug": "sverlo-11-5h65h110mm-c-h-k40-celnoe-df10115",
+  "name": "Сверло 11.5х65х110мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df10115",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 22,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "11.5 мм",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b1b108dd-47c3-4ac7-896a-3d89a3ee087c",
+  "slug": "sverlo-7-2h34h75mm-c-h-k40-celnoe-df00072",
+  "name": "Сверло 7.2х34х75мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df00072",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 21,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "7.2 мм",
+   "Марка стали": "Твердый сплав К40",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f8ae0080-1fc7-4906-a9b1-347f8a9064c8",
+  "slug": "sverlo-7-5h32h70mm-c-h-k44-celnoe-alsitin-df20075",
+  "name": "Сверло 7.5х32х70мм ц/х, К44 цельное ALSiTiN",
+  "brand": null,
+  "sku": "df20075",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Покрытие": "AlSiTiN",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К44",
+   "Диаметр": "7.5 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e538286f-41d7-43a6-b020-612988699e98",
+  "slug": "sverlo-6-4h42h80mm-c-h-k40-celnoe-df10064",
+  "name": "Сверло 6.4х42х80мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df10064",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6.4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7cb7398c-b099-47a3-a857-63ba3cb6fde9",
+  "slug": "sverlo-10-2mm-ch-s-plast-vk8-l-87-l-133-ds50012",
+  "name": "Сверло 10.2мм цх с пласт. ВК8 (l=87, L=133)",
+  "brand": null,
+  "sku": "ds50012",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "10.2 мм",
+   "Марка стали": "ВК8",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7404e313-4ed8-4a66-a698-a1ed8170d7c7",
+  "slug": "sverlo-5-3h26h63mm-c-h-k40-celnoe-df00053",
+  "name": "Сверло 5.3х26х63мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df00053",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "5.3 мм",
+   "Марка стали": "Твердый сплав К40",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3f11d24c-4fa3-4624-9acc-8c8a9ec8a105",
+  "slug": "sverlo-6-4h30h70mm-c-h-k40-celnoe-df00064",
+  "name": "Сверло 6.4х30х70мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df00064",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6.4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "76413092-bd31-40c3-89f5-0ab52009bf76",
+  "slug": "sverlo-5-7h28h65mm-c-h-k40-celnoe-df00057",
+  "name": "Сверло 5.7х28х65мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df00057",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "5.7 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "74a2bc53-c95e-4e62-bc60-dc879a5e7ba9",
+  "slug": "sverlo-5-6h28h65mm-c-h-k40-celnoe-df00056",
+  "name": "Сверло 5.6х28х65мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df00056",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "5.6 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "66f064b2-0b61-4dbd-ac26-791c33474b18",
+  "slug": "sverlo-3-6h28h60mm-c-h-k40-celnoe-df10036",
+  "name": "Сверло 3.6х28х60мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df10036",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "3.6 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b8083159-ee74-4e2f-a3c7-07dbcc7b42e9",
+  "slug": "sverlo-3-1h24h55mm-c-h-k40-celnoe-df10031",
+  "name": "Сверло 3.1х24х55мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df10031",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "3.1 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "527e46a0-e6c5-49fa-b685-4eaf53ad472d",
+  "slug": "sverlo-5-3h26h63mm-c-h-k40-celnoe-df30015",
+  "name": "Сверло 5.3х26х63мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df30015",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "5.3 мм",
+   "Марка стали": "Твердый сплав К40",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cc9296b9-78b6-480d-aaa5-cd7231cc6c65",
+  "slug": "sverlo-9-5mm-ch-s-plast-vk8-l-81-l-125-ds50010",
+  "name": "Сверло 9.5мм цх с пласт. ВК8 (l=81, L=125)",
+  "brand": null,
+  "sku": "ds50010",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "9.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1c0fa155-abef-4bbd-b51b-e6130316229a",
+  "slug": "sverlo-11-5h48h95mm-c-h-k40-celnoe-df00115",
+  "name": "Сверло 11.5х48х95мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df00115",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "11.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "29980748-94f2-4074-ab25-c0e89aa1bf7b",
+  "slug": "sverlo-6-2h30h70mm-c-h-k40-celnoe-df30017",
+  "name": "Сверло 6.2х30х70мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df30017",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6.2 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "73eac93f-3034-4d5b-a2b1-aba8000864db",
+  "slug": "sverlo-6-5h30h70mm-c-h-k40-celnoe-df00065",
+  "name": "Сверло 6.5х30х70мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df00065",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40",
+   "Диаметр": "6.5 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "abfe810d-bddd-4d92-9539-3948ff9fbce2",
+  "slug": "sverlo-6-5h30h70mm-c-h-k40-celnoe-df30018",
+  "name": "Сверло 6.5х30х70мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df30018",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "91c0ac3d-22d5-4450-b238-eaacbd9e13fc",
+  "slug": "sverlo-4-2h30h63mm-c-h-k40-celnoe-df10042",
+  "name": "Сверло 4.2х30х63мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df10042",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "4.2 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c15e7b23-719b-416d-ae21-87767a186aec",
+  "slug": "sverlo-3-7h20h52mm-c-h-k40-celnoe-df00037",
+  "name": "Сверло 3.7х20х52мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df00037",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "3.7 мм",
+   "Марка стали": "Твердый сплав К40",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "25d832c4-0cb4-44f5-af30-d0f6986fa26e",
+  "slug": "sverlo-5-4h28h65mm-c-h-k40-celnoe-df00054",
+  "name": "Сверло 5.4х28х65мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df00054",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "5.4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d32d7502-2325-489f-a09c-0c39398213a0",
+  "slug": "sverlo-6-2h30h70mm-c-h-k40-celnoe-df00062",
+  "name": "Сверло 6.2х30х70мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df00062",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6.2 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Твердый сплав К40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2767bf72-04df-4176-9c54-b2037b05f354",
+  "slug": "sverlo-4-7h24h60mm-c-h-k40-celnoe-df00047",
+  "name": "Сверло 4.7х24х60мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df00047",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "4.7 мм",
+   "Марка стали": "Твердый сплав К40",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7c8ab24e-49ac-4ef4-89ce-ccc3c46fdcc7",
+  "slug": "sverlo-4-7h32h65mm-c-h-k40-celnoe-df10047",
+  "name": "Сверло 4.7х32х65мм ц/х, К40 цельное",
+  "brand": null,
+  "sku": "df10047",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "category": "Сверла с цилиндрическим хвостовиком твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком твердосплавные",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Твердый сплав К40",
+   "Диаметр": "4.7 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

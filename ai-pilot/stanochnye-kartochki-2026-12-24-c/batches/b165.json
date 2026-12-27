@@ -1,0 +1,710 @@
+[
+ {
+  "id": "5dd6a189-848e-41a9-a331-de50390fc312",
+  "slug": "freza-koncevaya-18mm-l-117-l-32-km2-z4-k-h-r6m5k5-hss-e-mc00053",
+  "name": "Фреза концевая 18мм (L=117. l=32 КМ2) Z4 к/х Р6М5К5/HSS-E",
+  "brand": null,
+  "sku": "mc00053",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "category": "Фрезы концевые с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые с коническим хвостовиком",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "18 мм",
+   "Число зубьев": "4",
+   "Вид": "Концевая",
+   "Общая длина": "117 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ffd8caa8-3ad7-4525-8d43-6df1ce2d97c1",
+  "slug": "nabor-metchikov-m3-m10-r6m5-kombinirovannyh-ta00278",
+  "name": "Набор метчиков М3-М10 Р6М5 комбинированных",
+  "brand": null,
+  "sku": "ta00278",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики комбинированные",
+  "category": "Метчики комбинированные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики комбинированные",
+  "stock": 238,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "eed89dbf-9a68-45c2-9f99-6b202a9682ef",
+  "slug": "metchik-m-r-m10h1-5-r6m5-m2-kombinirovannyi-ta00277",
+  "name": "Метчик м/р М10х1,5 Р6М5/М2 комбинированный",
+  "brand": null,
+  "sku": "ta00277",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики комбинированные",
+  "category": "Метчики комбинированные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики комбинированные",
+  "stock": 178,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5",
+   "Резьба": "М10х1.5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "852d4b19-340c-4bb7-8417-409b90906298",
+  "slug": "metchik-m-r-m10h1-5-r6m5-m2-kombinirovannyi-upakovka-2-sht-ta00277u",
+  "name": "Метчик м/р М10х1,5 Р6М5/М2 комбинированный (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "ta00277у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики комбинированные",
+  "category": "Метчики комбинированные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики комбинированные",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ea390aec-e7dd-4ffa-b0f2-b4f88e09a3e8",
+  "slug": "metchik-m-r-m5-0h0-8-r6m5-m2-kombinirovannyi-ta00274",
+  "name": "Метчик м/р М5,0х0,8 Р6М5/М2 комбинированный",
+  "brand": null,
+  "sku": "ta00274",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики комбинированные",
+  "category": "Метчики комбинированные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики комбинированные",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М5х0.8",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c94807aa-c0be-4daa-b6a6-7658ed552b6f",
+  "slug": "metchik-m-r-m5-0h0-8-r6m5-m2-kombinirovannyi-upakovka-2-sht-ta00274u",
+  "name": "Метчик м/р М5,0х0,8 Р6М5/М2 комбинированный (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "ta00274у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики комбинированные",
+  "category": "Метчики комбинированные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики комбинированные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Резьба": "М5х0.8",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a78aac46-841a-478c-aaae-4f6a426c3adc",
+  "slug": "sverlo-4-0mm-ch-dvuhstoronnee-klass-a1-r6m5k5-m35-upakovka-10sht-dc00551",
+  "name": "Сверло 4.0мм цх двухстороннее Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00551",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "category": "Сверла двухсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "stock": 34,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1",
+   "Диаметр": "4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "57a99267-9318-4e3c-ac52-67b211f4445e",
+  "slug": "sverlo-4-0mm-ch-dvuhstoronnee-klass-a1-r6m5-m2-upakovka-20-sht-dj00040u",
+  "name": "Сверло 4.0мм цх двухстороннее Класс А1 Р6М5/M2 (УПАКОВКА 20 шт.)",
+  "brand": null,
+  "sku": "dj00040у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "category": "Сверла двухсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "be298198-0a4b-4fa8-bdf0-4174866afd06",
+  "slug": "sverlo-4-0mm-ch-dvuhstoronnee-klass-a1-r6m5k5-m35-dj40040",
+  "name": "Сверло 4.0мм цх двухстороннее Класс А1 Р6М5К5/М35",
+  "brand": null,
+  "sku": "dj40040",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "category": "Сверла двухсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0e2430f5-5ef2-4843-92fd-1bbb86011f34",
+  "slug": "sverlo-4-5mm-ch-dvuhstoronnee-klass-a1-r6m5-m2-dj00045",
+  "name": "Сверло 4.5мм цх двухстороннее Класс А1 Р6М5/M2",
+  "brand": null,
+  "sku": "dj00045",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "category": "Сверла двухсторонние",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла двухсторонние",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Класс точности": "А1",
+   "Диаметр": "4.5 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dc195577-4175-4814-8c20-0b1af39c8bc3",
+  "slug": "sverlo-11-0mm-ch-vyshlifovannoe-klass-a1-lh-r6m5-hss-upakovka-5sht-dc00842",
+  "name": "Сверло 11.0мм цх вышлифованное Класс А1 LH Р6М5/HSS (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00842",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "stock": 75,
+  "orderNote": null,
+  "specs": {
+   "Направление": "Левое",
+   "Диаметр": "11 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6fca8cc1-ccd3-47e9-8939-ed134ee53737",
+  "slug": "sverlo-10-0mm-ch-vyshlifovannoe-klass-a1-lh-r6m5-hss-dp00100",
+  "name": "Сверло 10.0мм цх вышлифованное Класс А1 LH Р6М5/HSS",
+  "brand": null,
+  "sku": "dp00100",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Класс точности": "А1",
+   "Диаметр": "10 мм",
+   "Направление": "Левое",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dbecdf11-10f9-4d07-8a8d-d194dd61b2a0",
+  "slug": "sverlo-9-0mm-ch-vyshlifovannoe-klass-a1-lh-r6m5-hss-dp00090",
+  "name": "Сверло 9.0мм цх вышлифованное Класс А1 LH Р6М5/HSS",
+  "brand": null,
+  "sku": "dp00090",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "9 мм",
+   "Марка стали": "Р6М5",
+   "Направление": "Левое",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c5dfe526-4bd1-423c-8ef0-7247ef9a3e4a",
+  "slug": "sverlo-8-0mm-ch-vyshlifovannoe-klass-a1-lh-r6m5-hss-dp00080",
+  "name": "Сверло 8.0мм цх вышлифованное Класс А1 LH Р6М5/HSS",
+  "brand": null,
+  "sku": "dp00080",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 левые (Lh)",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "8 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Направление": "Левое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9735e7eb-71dc-4258-904e-58bc69e6ca92",
+  "slug": "korpusnaya-freza-ejx12-50-22-4t-mb00049",
+  "name": "Корпусная фреза EJX12 50-22-4T",
+  "brand": null,
+  "sku": "mb00049",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "category": "Фрезы корпусные (со сменными пластинами)",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "stock": 1,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f7913c32-f0fc-413d-b756-4682f54073d1",
+  "slug": "korpusnaya-freza-ejx12-63-22-4t-mb00050",
+  "name": "Корпусная фреза EJX12 63-22-4T",
+  "brand": null,
+  "sku": "mb00050",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "category": "Фрезы корпусные (со сменными пластинами)",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "stock": 1,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c4b941f3-a62b-47e4-ac52-ab366815e4c1",
+  "slug": "korpusnaya-freza-emrw-6r200-60-10t-mb00029",
+  "name": "Корпусная фреза EMRW 6R200-60-10T",
+  "brand": null,
+  "sku": "mb00029",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "category": "Фрезы корпусные (со сменными пластинами)",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы корпусные (со сменными пластинами)",
+  "stock": 1,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "efa50680-6d42-4862-99a9-2fa85a9bd45c",
+  "slug": "nabor-rastochnoi-sistemy-ckb6-ewb08203-50-bh00020",
+  "name": "Набор расточной системы CKB6-EWB08203-50",
+  "brand": null,
+  "sku": "bh00020",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Расточные системы > Наборы расточных систем",
+  "category": "Наборы расточных систем",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Наборы расточных систем",
+  "stock": 64,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0909aa5e-c937-4ed9-8e80-4203a73a385e",
+  "slug": "nabor-rastochnoi-sistemy-ckb6-ewb0850-65-bh00005",
+  "name": "Набор расточной системы CKB6-EWB0850-65",
+  "brand": null,
+  "sku": "bh00005",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Расточные системы > Наборы расточных систем",
+  "category": "Наборы расточных систем",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Наборы расточных систем",
+  "stock": 26,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7815d7a2-852a-4256-8a8e-1ace3b67e63f",
+  "slug": "rastochnaya-golovka-ckb6-ewb0850-65-bh00004",
+  "name": "Расточная головка CKB6-EWB0850-65",
+  "brand": null,
+  "sku": "bh00004",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Расточные системы > Расточные головки высокоточные (чист)",
+  "category": "Расточные головки высокоточные (чист)",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Расточные головки высокоточные (чист)",
+  "stock": 8,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fc69e940-0906-4120-a78b-908021452f70",
+  "slug": "rastochnaya-golovka-ckb6-ewb08203-52-bh00013",
+  "name": "Расточная головка CKB6-EWB08203-52",
+  "brand": null,
+  "sku": "bh00013",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Расточные системы > Расточные головки высокоточные (чист)",
+  "category": "Расточные головки высокоточные (чист)",
+  "categoryTrail": "Металлорежущий инструмент > Расточные системы > Расточные головки высокоточные (чист)",
+  "stock": 5,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "543e74b1-a9b7-4753-a3c5-7705ea725754",
+  "slug": "freza-koncevaya-6-6-16-40-4f-hrc50-alcrn-c-h-k40-celnaya-mf80605",
+  "name": "Фреза концевая 6*6*16*40 4F HRC50 AlCrN ц/х, К40 цельная",
+  "brand": null,
+  "sku": "mf80605",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые, К40 (ВК10ОМ), AlTiN, AlCrN",
+  "category": "Фрезы концевые, К40 (ВК10ОМ), AlTiN, AlCrN",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые, К40 (ВК10ОМ), AlTiN, AlCrN",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6 мм",
+   "Твердость детали": "До HRC50",
+   "Общая длина": "40 мм",
+   "Число зубьев": "4"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "93f04050-8af2-4ad8-9ed1-04c9875e3b74",
+  "slug": "freza-koncevaya-16-16-45-100-2f-hrc50-alcrn-c-h-k40-celnaya-mf81602",
+  "name": "Фреза концевая 16*16*45*100 2F HRC50 AlCrN ц/х, К40 цельная",
+  "brand": null,
+  "sku": "mf81602",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые, К40 (ВК10ОМ), AlTiN, AlCrN",
+  "category": "Фрезы концевые, К40 (ВК10ОМ), AlTiN, AlCrN",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые, К40 (ВК10ОМ), AlTiN, AlCrN",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "16 мм",
+   "Общая длина": "100 мм",
+   "Число зубьев": "2",
+   "Вид": "Концевая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6f3a69c0-7094-42e8-8eb8-3093b95d8337",
+  "slug": "nabor-sverl-2-5mm-5sht-2-3-4-5-6mm-po-metallu-s-tin-hss-hb5-tin-se00014",
+  "name": "Набор сверл 2-5мм (5шт. 2; 3; 4; 5; 6мм) по металлу с TiN HSS HB5-TiN",
+  "brand": null,
+  "sku": "se00014",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла в наборе",
+  "category": "Сверла в наборе",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла в наборе",
+  "stock": 132,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9f18ede4-1a89-4383-9e76-1272642dd70b",
+  "slug": "freza-sfericheskaya-1-5-4-4-50-2f-hrc45-altin-c-h-k40-celnaya-mf40152",
+  "name": "Фреза сферическая 1.5*4*4*50 2F HRC45 AlTiN ц/х, К40 цельная",
+  "brand": null,
+  "sku": "mf40152",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "category": "Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы сферические, К40 (ВК10ОМ), AlTiN",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Рабочая длина": "4 мм",
+   "Диаметр": "1.5 мм",
+   "Число зубьев": "2",
+   "Вид": "Сферическая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6ff2c936-cdaa-4b23-a147-0c60be15f97d",
+  "slug": "freza-shponochnaya-14mm-16h101-km2-k-h-z2-s-pryam-pl-t5k10-mc40046",
+  "name": "Фреза шпоночная 14мм (16х101, KM2) к/х z2 с прям.пл. Т5К10",
+  "brand": null,
+  "sku": "mc40046",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы шпоночные",
+  "category": "Фрезы шпоночные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы шпоночные",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "14 мм",
+   "Вид": "Шпоночная",
+   "Хвостовик": "Конус Морзе КМ2"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

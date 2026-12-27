@@ -1,0 +1,935 @@
+[
+ {
+  "id": "986a63e5-c2f5-4293-ad16-d777ae3c6754",
+  "slug": "udlinitel-dlya-rastochnoi-golovki-19-m10-250-db01924",
+  "name": "Удлинитель для расточной головки 19-M10-250",
+  "brand": null,
+  "sku": "db01924",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "84b3bced-85a2-49ec-a173-9a0aa5f97481",
+  "slug": "udlinitel-dlya-rastochnoi-golovki-24-m12-250-db01932",
+  "name": "Удлинитель для расточной головки 24-M12-250",
+  "brand": null,
+  "sku": "db01932",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b958383a-d58d-4ef8-8e29-8cd7ec5fb748",
+  "slug": "udlinitel-dlya-rastochnoi-golovki-25-m12-150-db01934",
+  "name": "Удлинитель для расточной головки 25-M12-150",
+  "brand": null,
+  "sku": "db01934",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 3,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3aefbe7e-95a2-48a0-b466-003f98ad3528",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt30-ckb1-80-sh00001",
+  "name": "Оправка для расточных головок BT30-CKB1-80",
+  "brand": null,
+  "sku": "sh00001",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT30",
+   "Вылет": "80 мм",
+   "Соединение": "CKB1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1becda82-78ff-4c59-988f-6f93bb0d57fd",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb6-125-sh00026",
+  "name": "Оправка для расточных головок BT50-CKB6-125",
+  "brand": null,
+  "sku": "sh00026",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB6",
+   "Вылет": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7b732d8b-5d90-4e01-8eb8-096419e7f47c",
+  "slug": "opravka-dlya-rastochnyh-golovok-din69871-sk40-ck1-105l-sh00031",
+  "name": "Оправка для расточных головок DIN69871 SK40-CK1-105L",
+  "brand": null,
+  "sku": "sh00031",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "de49c69b-ffb9-4e93-a51c-f0d051ebce50",
+  "slug": "opravka-dlya-rastochnyh-golovok-din69871-sk40-ck4-130l-sh00034",
+  "name": "Оправка для расточных головок DIN69871 SK40-CK4-130L",
+  "brand": null,
+  "sku": "sh00034",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "26baae08-32c2-4154-b452-b8a89751b167",
+  "slug": "opravka-dlya-rastochnyh-golovok-din69871-sk40-ck6-165l-sh00037",
+  "name": "Оправка для расточных головок DIN69871 SK40-CK6-165L",
+  "brand": null,
+  "sku": "sh00037",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "11e988a7-7294-42be-b881-979f9503d25c",
+  "slug": "opravka-dlya-rastochnyh-golovok-hsk63a-ckb4-125-db01979",
+  "name": "Оправка для расточных головок HSK63A-CKB4-125",
+  "brand": null,
+  "sku": "db01979",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "HSK63A",
+   "Соединение": "CKB4",
+   "Вылет": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e5c2eaf8-c141-4e51-81b9-3cb20c2158e0",
+  "slug": "udlinitel-dlya-rastochnoi-golovki-20-m10-150-db01926",
+  "name": "Удлинитель для расточной головки 20-M10-150",
+  "brand": null,
+  "sku": "db01926",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 2,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9215fe58-1416-4cfa-ad20-7604cef0f6bf",
+  "slug": "udlinitel-dlya-rastochnoi-golovki-32-m16-300-db01941",
+  "name": "Удлинитель для расточной головки 32-M16-300",
+  "brand": null,
+  "sku": "db01941",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 2,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "73be912d-fbe0-46ea-ba05-616b69c63979",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ck3-100-20crmnti-bt07256",
+  "name": "Оправка для расточных головок BT40-CK3-100 20CrMnTi",
+  "brand": null,
+  "sku": "бт07256",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "100 мм",
+   "Конус": "BT40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "43462f28-04e8-4cf9-8163-ca6e7beb3bbd",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb5-205-sh00100",
+  "name": "Оправка для расточных головок BT50-CKB5-205",
+  "brand": null,
+  "sku": "sh00100",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Соединение": "CKB5",
+   "Вылет": "205 мм",
+   "Конус": "BT50"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "be43eb9f-5527-4f15-b0c9-d0c3549a9ae3",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb6-285-db01991",
+  "name": "Оправка для расточных головок BT50-CKB6-285",
+  "brand": null,
+  "sku": "db01991",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB6",
+   "Вылет": "285 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "92496d72-2751-46bb-8bad-41839c53a946",
+  "slug": "opravka-dlya-rastochnyh-golovok-hsk63a-ck3-100-20crmnti-bt07387",
+  "name": "Оправка для расточных головок HSK63A-CK3-100 20CrMnTi",
+  "brand": null,
+  "sku": "бт07387",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "100 мм",
+   "Конус": "HSK63A"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7abff428-d01a-4a76-a156-196eedb202b3",
+  "slug": "opravka-dlya-rastochnyh-golovok-hsk63t-e2-12-060-20crmnti-bt02228",
+  "name": "Оправка для расточных головок HSK63T-E2-12-060 20CrMnTi",
+  "brand": null,
+  "sku": "бт02228",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Конус": "HSK63"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "02742da1-3bf5-4f9f-b574-891a8a5f194e",
+  "slug": "opravka-dlya-rastochnyh-sistem-bt50-dm32-150-db01966",
+  "name": "Оправка для расточных систем BT50-DM32-150",
+  "brand": null,
+  "sku": "db01966",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Вылет": "150 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "77225bed-4b6a-4881-938c-c9e81fbe808d",
+  "slug": "opravka-dlya-rastochnyh-sistem-bt50-dm32-250-db01968",
+  "name": "Оправка для расточных систем BT50-DM32-250",
+  "brand": null,
+  "sku": "db01968",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Вылет": "250 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f252719d-0331-4bca-80b0-e04acd53d150",
+  "slug": "udlinitel-dlya-rastochnoi-golovki-16-m8-300-db01920",
+  "name": "Удлинитель для расточной головки 16-M8-300",
+  "brand": null,
+  "sku": "db01920",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 1,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a98938c8-df82-48c1-85a0-c679c8739cb2",
+  "slug": "udlinitel-dlya-rastochnoi-golovki-20-m10-300-db01929",
+  "name": "Удлинитель для расточной головки 20-M10-300",
+  "brand": null,
+  "sku": "db01929",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 1,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8f7c977c-530a-46b8-b965-dba669300d29",
+  "slug": "opravka-dlya-koncevyh-frez-bt40-mtb2-60-pogreshnost-0-005-sh00052",
+  "name": "Оправка для концевых фрез BT40-MTB2-60 (погрешность 0.005）",
+  "brand": null,
+  "sku": "sh00052",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 23,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "60 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9aaf2f3c-2b5c-4735-bd14-e9e7e38c6a1f",
+  "slug": "opravka-dlya-koncevyh-frez-bt40-mtb4-100-pogreshnost-0-005-sh00054",
+  "name": "Оправка для концевых фрез BT40-MTB4-100 (погрешность 0.005）",
+  "brand": null,
+  "sku": "sh00054",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "100 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a9d1fb80-ddde-4cc4-93d5-5ee2e2cabdd7",
+  "slug": "opravka-dlya-koncevyh-frez-bt40-mtb3-75-pogreshnost-0-005-sh00053",
+  "name": "Оправка для концевых фрез BT40-MTB3-75 (погрешность 0.005）",
+  "brand": null,
+  "sku": "sh00053",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "75 мм",
+   "Конус": "BT40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8016b505-9b08-44d4-a662-3b9525341d92",
+  "slug": "opravka-dlya-sverl-bt40-mta3-70-0-005-g6-3-20crmnti-bt00451",
+  "name": "Оправка для сверл BT40-MTA3-70 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00451",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "70 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "20a11db4-0b79-4e10-825b-5510254fade3",
+  "slug": "opravka-dlya-sverl-bt40-mta1-45-pogreshnost-0-005-sh00047",
+  "name": "Оправка для сверл BT40-MTA1-45 (погрешность 0.005）",
+  "brand": null,
+  "sku": "sh00047",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "45 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "892e283a-d8e1-4c45-af5d-1ed504353d5f",
+  "slug": "opravka-dlya-sverl-bt40-mta2-60-pogreshnost-0-005-sh00048",
+  "name": "Оправка для сверл BT40-MTA2-60 (погрешность 0.005）",
+  "brand": null,
+  "sku": "sh00048",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "60 мм",
+   "Конус": "BT40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ec6ff0b0-753a-4187-b175-94a8ae3b04e8",
+  "slug": "opravka-dlya-koncevyh-frez-sk40-mtb4-95-0-005-g6-3-20crmnti-bt01010",
+  "name": "Оправка для концевых фрез SK40-MTB4-95 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01010",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "95 мм",
+   "Конус": "SK40",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "098d0bb4-3fd3-4071-a459-35539f0a341b",
+  "slug": "opravka-dlya-sverl-bt40-mta4-90-pogreshnost-0-005-sh00050",
+  "name": "Оправка для сверл BT40-MTA4-90 (погрешность 0.005）",
+  "brand": null,
+  "sku": "sh00050",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "90 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c0c81ae1-bc4a-4b49-bab2-d7c61372d429",
+  "slug": "opravka-dlya-sverl-din2080-nt40-mta2-50-pogreshnost-0-005-sh00075",
+  "name": "Оправка для сверл DIN2080 NT40-MTA2-50 (погрешность 0.005）",
+  "brand": null,
+  "sku": "sh00075",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "50 мм",
+   "Конус": "NT40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "55d0aee3-1046-4acd-b75a-4f49562f0265",
+  "slug": "opravka-dlya-koncevyh-frez-bt50-mtb1-45-0-005-g6-3-20crmnti-bt00464",
+  "name": "Оправка для концевых фрез BT50-MTB1-45 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00464",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "45 мм",
+   "Балансировка": "G6.3",
+   "Конус": "BT50"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "82c34dfd-feac-4b41-a5b0-7b953ab47639",
+  "slug": "opravka-dlya-koncevyh-frez-bt50-mtb5-120-0-005-g6-3-20crmnti-bt00468",
+  "name": "Оправка для концевых фрез BT50-MTB5-120 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00468",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G6.3",
+   "Конус": "BT50",
+   "Вылет": "120 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a07e5f45-d1d4-40b1-a3a3-345519046e3e",
+  "slug": "opravka-dlya-koncevyh-frez-hsk80a-mtb1-110-0-005-g6-3-20crmnti-bt01959",
+  "name": "Оправка для концевых фрез HSK80A-MTB1-110 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01959",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "HSK80A",
+   "Вылет": "110 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9db2f920-ec32-437f-bd24-2cd2220b884d",
+  "slug": "opravka-dlya-koncevyh-frez-hsk80a-mtb2-120-0-005-g6-3-20crmnti-bt01960",
+  "name": "Оправка для концевых фрез HSK80A-MTB2-120 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01960",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "HSK80A",
+   "Вылет": "120 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "43844c92-80b2-4346-9c0d-1c5f669d1b0c",
+  "slug": "opravka-dlya-koncevyh-frez-hsk80a-mtb3-150-0-005-g6-3-20crmnti-bt01961",
+  "name": "Оправка для концевых фрез HSK80A-MTB3-150 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01961",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "HSK80A",
+   "Вылет": "150 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "800e8e6b-5980-4805-b946-f6bce2b16a77",
+  "slug": "opravka-dlya-koncevyh-frez-hsk80a-mtb4-170-0-005-g6-3-20crmnti-bt01962",
+  "name": "Оправка для концевых фрез HSK80A-MTB4-170 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01962",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "HSK80A",
+   "Вылет": "170 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

@@ -1,0 +1,951 @@
+[
+ {
+  "id": "00ef914e-b8b9-480a-ae18-6ee489fc146c",
+  "slug": "prizhim2217-ht02103",
+  "name": "Прижим2217",
+  "brand": null,
+  "sku": "ht02103",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "category": "Запасные части к державкам",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "stock": 29,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e7e2ffb3-06ab-4595-ac5b-643b5ccac5bd",
+  "slug": "prizhim1813-ht02098",
+  "name": "Прижим1813",
+  "brand": null,
+  "sku": "ht02098",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "category": "Запасные части к державкам",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "stock": 15,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "beeb6bfe-3736-465e-99b9-20c031188f9c",
+  "slug": "prizhim-t-16-ht02123",
+  "name": "Прижим T-16",
+  "brand": null,
+  "sku": "ht02123",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "category": "Запасные части к державкам",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "stock": 4,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "453e0880-2127-4c3d-bc91-5b7d405b75e9",
+  "slug": "podkladnye-opornye-plastiny-ms1504-ht02116",
+  "name": "Подкладные опорные пластины MS1504",
+  "brand": null,
+  "sku": "ht02116",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "category": "Запасные части к державкам",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "stock": 3,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3fb6a8af-678f-4df0-b3e9-fd84e6a645a9",
+  "slug": "podkladnye-opornye-plastiny-mc1604-ht02101",
+  "name": "Подкладные опорные пластины MC1604",
+  "brand": null,
+  "sku": "ht02101",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "category": "Запасные части к державкам",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Запасные части к державкам",
+  "stock": 1,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1f654c88-d1b3-46f1-9327-f0388b145b19",
+  "slug": "derzhavka-tokarnaya-ttfl-25-50-4-ht00219",
+  "name": "Державка токарная TTFL 25-50-4",
+  "brand": null,
+  "sku": "ht00219",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки отрезные и канавочные",
+  "category": "Державки отрезные и канавочные",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки отрезные и канавочные",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Отрезка и канавки",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0ecdb1c9-2db7-47dc-85d8-6a2470470fb2",
+  "slug": "derzhavka-tokarnaya-ttfl-25-60-4-ht00220",
+  "name": "Державка токарная TTFL 25-60-4",
+  "brand": null,
+  "sku": "ht00220",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки отрезные и канавочные",
+  "category": "Державки отрезные и канавочные",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки отрезные и канавочные",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Левая",
+   "Назначение": "Отрезка и канавки"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d9923dee-9094-4a13-889c-14c205162bcc",
+  "slug": "derzhavka-tokarnaya-ttfl-25-80-5-ht00221",
+  "name": "Державка токарная TTFL 25-80-5",
+  "brand": null,
+  "sku": "ht00221",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки отрезные и канавочные",
+  "category": "Державки отрезные и канавочные",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки отрезные и канавочные",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Отрезка и канавки",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d59396d2-9387-48a4-ba72-ac745102baea",
+  "slug": "derzhavka-tokarnaya-ktkfr1010k-16-ht00224",
+  "name": "Державка токарная KTKFR1010K-16",
+  "brand": null,
+  "sku": "ht00224",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки отрезные и канавочные",
+  "category": "Державки отрезные и канавочные",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки отрезные и канавочные",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Отрезка и канавки",
+   "Исполнение": "Правая",
+   "Сечение державки": "10х10 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bb001e57-0d5f-4705-b75e-eb267e498b45",
+  "slug": "derzhavka-rezbofrezernaya-sr0017h14-ht00175",
+  "name": "Державка резьбофрезерная SR0017H14",
+  "brand": null,
+  "sku": "ht00175",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки резьбовые",
+  "category": "Державки резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки резьбовые",
+  "stock": 10,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "432b4d05-9b7f-4caf-b4db-7211d5bd534f",
+  "slug": "derzhavka-rezbofrezernaya-smt18-20k16-ht00179",
+  "name": "Державка резьбофрезерная SMT18-20K16",
+  "brand": null,
+  "sku": "ht00179",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки резьбовые",
+  "category": "Державки резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки резьбовые",
+  "stock": 2,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bbaae17f-1385-479f-936b-9ed33cbb2412",
+  "slug": "rezec-rastochnoi-dlya-gluhih-otverstii-2141-0024-t5k10-16h16h140-gost-18883",
+  "name": "Резец расточной для глухих отверстий 2141-0024 Т5К10 16х16х140 ГОСТ 18883",
+  "brand": null,
+  "sku": "2141-0024 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 2237,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "16х16х140",
+   "Стандарт": "ГОСТ 18883",
+   "Твердый сплав": "Т5К10"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b763c8f9-05d0-423b-a177-f96a2b1e4e78",
+  "slug": "rezec-rastochnoi-dlya-gluhih-otverstii-2141-0024-vk8-16h16h140-gost-18883",
+  "name": "Резец расточной для глухих отверстий 2141-0024 ВК8 16х16х140 ГОСТ 18883",
+  "brand": null,
+  "sku": "2141-0024 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 2116,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "ВК8",
+   "Размер (HхBхL), мм": "16х16х140",
+   "Стандарт": "ГОСТ 18883"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bd6d1508-950a-4f77-a425-40eb663eb296",
+  "slug": "rezec-rastochnoi-dlya-gluhih-otverstii-2141-0008-t5k10-20h20h170-gost-18883",
+  "name": "Резец расточной для глухих отверстий 2141-0008 Т5К10 20х20х170 ГОСТ 18883",
+  "brand": null,
+  "sku": "2141-0008 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 1376,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "20х20х170",
+   "Стандарт": "ГОСТ 18883"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "32e96c7b-7bd3-45e3-9754-25120d8928c2",
+  "slug": "rezec-rastochnoi-dlya-gluhih-otverstii-2141-0024-t15k6-16h16h140-gost-18883",
+  "name": "Резец расточной для глухих отверстий 2141-0024 Т15К6 16х16х140 ГОСТ 18883",
+  "brand": null,
+  "sku": "2141-0024 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 1270,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18883",
+   "Твердый сплав": "Т15К6",
+   "Размер (HхBхL), мм": "16х16х140"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "71c792c9-c9e5-4e09-a7b4-bd32adf3e237",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0006-t5k10-20h20h170-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0006 Т5К10 20х20х170 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0006 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 1010,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "20х20х170",
+   "Стандарт": "ГОСТ 18882",
+   "Твердый сплав": "Т5К10"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f4d3e9c5-c78f-466d-9b3f-53cf8058e982",
+  "slug": "rezec-rastochnoi-dlya-gluhih-otverstii-2141-0009-t5k10-20h20h200-gost-18883",
+  "name": "Резец расточной для глухих отверстий 2141-0009 Т5К10 20х20х200 ГОСТ 18883",
+  "brand": null,
+  "sku": "2141-0009 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 991,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18883",
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "20х20х200"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "627635a7-942c-4af4-ace1-3f15039697f3",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0009-vk8-25h25h200-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0009 ВК8 25х25х200 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0009 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 921,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "ВК8",
+   "Размер (HхBхL), мм": "25х25х200",
+   "Стандарт": "ГОСТ 18882"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "acbe0111-4378-4003-b991-11680fddf7c1",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0006-vk8-20h20h170-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0006 ВК8 20х20х170 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0006 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 840,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "ВК8",
+   "Размер (HхBхL), мм": "20х20х170",
+   "Стандарт": "ГОСТ 18882"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4330bc0a-0fd7-4638-923d-ff3729ef26f9",
+  "slug": "rezec-rastochnoi-dlya-gluhih-otverstii-2141-0008-vk8-20h20h170-gost-18883",
+  "name": "Резец расточной для глухих отверстий 2141-0008 ВК8 20х20х170 ГОСТ 18883",
+  "brand": null,
+  "sku": "2141-0008 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 821,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "ВК8",
+   "Размер (HхBхL), мм": "20х20х170",
+   "Стандарт": "ГОСТ 18883"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0d5ae56d-8404-41ed-9331-bf60ff6939ba",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0006-t15k6-20h20h170-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0006 Т15К6 20х20х170 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0006 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 533,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т15К6",
+   "Стандарт": "ГОСТ 18882",
+   "Размер (HхBхL), мм": "20х20х170"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dbbb626b-64fa-4c9b-9ce2-481734576818",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0004-t5k10-16h16h170-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0004 Т5К10 16х16х170 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0004 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 456,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т5К10",
+   "Стандарт": "ГОСТ 18882",
+   "Размер (HхBхL), мм": "16х16х170"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d2224547-0dba-4313-a6b2-f2830433581a",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0004-vk8-16h16h170-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0004 ВК8 16х16х170 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0004 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 380,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "16х16х170",
+   "Твердый сплав": "ВК8",
+   "Стандарт": "ГОСТ 18882"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3c830af7-003c-4ff4-8b7e-b297e8a28e83",
+  "slug": "rezec-rastochnoi-dlya-gluhih-otverstii-2141-0010-t5k10-25h25h200-gost-18883",
+  "name": "Резец расточной для глухих отверстий 2141-0010 Т5К10 25х25х200 ГОСТ 18883",
+  "brand": null,
+  "sku": "2141-0010 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 336,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18883",
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "25х25х200"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "431ffc88-e39a-4c53-a3da-0e1fde289fc8",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0005-vk8-20h20h140-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0005 ВК8 20х20х140 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0005 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 331,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "20х20х140",
+   "Твердый сплав": "ВК8",
+   "Стандарт": "ГОСТ 18882"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "971f1831-17d5-4fda-945d-2baf5c4fc5b3",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0009-t5k10-25h25h200-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0009 Т5К10 25х25х200 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0009 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 297,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "25х25х200",
+   "Стандарт": "ГОСТ 18882"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a5885ec9-9501-4993-a379-4d44858ac727",
+  "slug": "rezec-rastochnoi-dlya-gluhih-otverstii-2141-0011-vk8-25h25h240-gost-18883",
+  "name": "Резец расточной для глухих отверстий 2141-0011 ВК8 25х25х240 ГОСТ 18883",
+  "brand": null,
+  "sku": "2141-0011 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 290,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "ВК8",
+   "Стандарт": "ГОСТ 18883",
+   "Размер (HхBхL), мм": "25х25х240"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f6a1cf59-fbc4-4289-9e23-1b031c1330c2",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0010-vk8-25h25h240-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0010 ВК8 25х25х240 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0010 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 285,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "ВК8",
+   "Размер (HхBхL), мм": "25х25х240",
+   "Стандарт": "ГОСТ 18882"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5aef4a07-900b-478d-8a59-c53465410039",
+  "slug": "rezec-rastochnoi-dlya-gluhih-otverstii-2141-0009-vk8-20h20h200-gost-18883",
+  "name": "Резец расточной для глухих отверстий 2141-0009 ВК8 20х20х200 ГОСТ 18883",
+  "brand": null,
+  "sku": "2141-0009 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 242,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "20х20х200",
+   "Стандарт": "ГОСТ 18883",
+   "Твердый сплав": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d4bb9599-29dc-429e-8011-738663a28e68",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0008-vk8-20h20h200-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0008 ВК8 20х20х200 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0008 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 235,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "20х20х200",
+   "Стандарт": "ГОСТ 18882",
+   "Твердый сплав": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8c670af5-1b9c-4f22-851e-823fa2b39cda",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0005-t15k6-20h20h140-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0005 Т15К6 20х20х140 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0005 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 231,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т15К6",
+   "Размер (HхBхL), мм": "20х20х140",
+   "Стандарт": "ГОСТ 18882"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "97e65e40-268b-4725-a430-4711fcc610de",
+  "slug": "rezec-rastochnoi-dlya-gluhih-otverstii-2141-0009-t15k6-20h20h200-gost-18883",
+  "name": "Резец расточной для глухих отверстий 2141-0009 Т15К6 20х20х200 ГОСТ 18883",
+  "brand": null,
+  "sku": "2141-0009 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 228,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т15К6",
+   "Стандарт": "ГОСТ 18883",
+   "Размер (HхBхL), мм": "20х20х200"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9ac2878b-b1fe-498a-b483-21d7257079ba",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0008-t5k10-20h20h200-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0008 Т5К10 20х20х200 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0008 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 226,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "20х20х200",
+   "Стандарт": "ГОСТ 18882"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "19446447-980c-4579-9699-305e67e65cc7",
+  "slug": "rezec-rastochnoi-dlya-skvoznyh-otverstii-2140-0005-t5k10-20h20h140-gost-18882",
+  "name": "Резец расточной для сквозных отверстий 2140-0005 Т5К10 20х20х140 ГОСТ 18882",
+  "brand": null,
+  "sku": "2140-0005 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 217,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "20х20х140",
+   "Стандарт": "ГОСТ 18882"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4ea835de-ecc4-4ea9-9797-23329e0e0bc7",
+  "slug": "rezec-rastochnoi-dlya-gluhih-otverstii-2141-0010-vk8-25h25h200-gost-18883",
+  "name": "Резец расточной для глухих отверстий 2141-0010 ВК8 25х25х200 ГОСТ 18883",
+  "brand": null,
+  "sku": "2141-0010 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "category": "Резцы расточные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы расточные",
+  "stock": 190,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18883",
+   "Твердый сплав": "ВК8",
+   "Размер (HхBхL), мм": "25х25х200"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

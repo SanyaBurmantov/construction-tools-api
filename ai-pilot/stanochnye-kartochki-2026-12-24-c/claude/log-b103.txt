@@ -1,0 +1,62 @@
+=== START b103 (sonnet) 2026-12-25T10:59:19Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Написано 35 карточек, пропущено 0 (`skipped-b103.json` содержит `[]`). Все три проверки проходят.
+
+- **check.ts:** 35 из 35 pass. Остались WARN «число N не из данных товара» в `descriptionFull`. Это диаметры сверл под резьбу, посчитанные как диаметр резьбы минус шаг. Формула и часть значений есть в статье про сверла под резьбу. Значения для М14х1,25, М20х1,5, М33х1,5 и М12х1,5 в таблице статьи отсутствуют, их я посчитал сам. Из `descriptionShort` и `seoDescription` такие числа убрал: в `seoDescription` валидатор считает их ошибкой.
+- **check_dups.py:** повторяющихся предложений нет, шаблонных пар нет, запрещённых слов нет.
+- **factcheck.py:** срабатываний нет, код выхода 0.
+
+Тексты писал по каждой карточке отдельно, без генераторов. После первого прогона правил их скриптом-подстановщиком, куда вручную вписал новые строки по артикулу. Он подставлял готовый текст, а не собирал его из шаблонов. Он исправил штампы («предназначен», «надёжн», «позволя»), слова «дешевле», превосходную степень, повторы предложений и недобор длины у трёх карточек.
+
+Перечитал тексты глазами технолога и подправил огрехи. Трактовку z-4 как «четыре канавки» взял из обозначения, в данных товара её нет. На сайт ничего не записывал, git не трогал.
+=== CLAUDE EXIT b103 rc=0 2026-12-25T11:03:53Z ===
+--- VERIFY check.ts b103 ---
+WARN metchik-m-r-m14h2-0-hss-e-din376-ticn-so-spiral-podtochkoi-tn61420 {"descriptionFull":"число 12 не из данных товара"}
+WARN metchik-m-r-m2-0h0-4-r6m5k5-hss-e-din371-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40004 {"descriptionFull":"число 1.6 не из данных товара"}
+WARN metchik-m-r-m6-0h1-0-hss-e-din371-tin-z-4-pp00087 {"descriptionFull":"число 5 не из данных товара"}
+WARN metchik-m-r-m10h1-5-hss-e-iso-ticn-pp00089 {"descriptionFull":"число 8.5 не из данных товара"}
+WARN metchik-m-r-m12h1-75-hss-din376-so-spiral-podtochkoi-pp00108 {"descriptionFull":"число 10.2 не из данных товара"}
+WARN metchik-m-r-m6-0h1-0-hss-e-din371-ticn-pp00082 {"descriptionFull":"число 5 не из данных товара"}
+WARN metchik-m-r-m8-0h1-25-hss-e-din371-ticn-z-4-pp00091 {"descriptionFull":"число 6.8 не из данных товара"}
+WARN metchik-m-r-m5-0h0-8-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00172 {"descriptionFull":"число 4.2 не из данных товара"}
+WARN metchik-m-r-m8-0h1-25-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00177 {"descriptionFull":"число 6.8 не из данных товара"}
+WARN metchik-m-r-m4-0h0-7-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00171 {"descriptionFull":"число 3.3 не из данных товара"}
+WARN metchik-m-r-m8-0h1-25-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00484 {"descriptionFull":"число 6.8 не из данных товара"}
+WARN metchik-m-r-m12h1-75-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00183 {"descriptionFull":"число 10.2 не из данных товара"}
+WARN metchik-m-r-m8-0h1-25-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00596 {"descriptionFull":"число 6.8 не из данных товара"}
+WARN metchik-m-r-m20h1-5-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00196 {"descriptionFull":"число 18.5 не из данных товара"}
+WARN metchik-m-r-m5-0h0-8-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00594 {"descriptionFull":"число 4.2 не из данных товара"}
+WARN metchik-m-r-m4-0h0-7-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00593 {"descriptionFull":"число 3.3 не из данных товара"}
+WARN metchik-m-r-m3-0h0-5-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00592 {"descriptionFull":"число 2.5 не из данных товара"}
+WARN metchik-m-r-m10h1-5-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00598 {"descriptionFull":"число 8.5 не из данных товара"}
+WARN metchik-m-r-m16h2-0-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00190 {"descriptionFull":"число 14 не из данных товара"}
+WARN metchik-m-r-m22h2-5-r6m5-k-t-2-sht-s-proh-hv-ta00166 {"descriptionFull":"число 19.5 не из данных товара"}
+WARN metchik-m-r-m33h1-5-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00216 {"descriptionFull":"число 31.5 не из данных товара"}
+WARN metchik-m-r-m14h1-25-r6m5-k-t-2-sht-s-proh-hv-ta00155 {"descriptionFull":"число 12.75 не из данных товара"}
+WARN metchik-m-r-m12h1-5-r6m5-k-t-2-sht-s-proh-hv-ta00150 {"descriptionFull":"число 10.5 не из данных товара"}
+WARN metchik-m-r-m10h1-5-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00486 {"descriptionFull":"число 8.5 не из данных товара"}
+WARN metchik-m-r-m16h2-0-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00606 {"descriptionFull":"число 14 не из данных товара"}
+WARN metchik-m-r-m10h1-25-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00597 {"descriptionFull":"число 8.8 не из данных товара"}
+WARN metchik-m-r-m12h1-75-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00601 {"descriptionFull":"число 10.2 не из данных товара"}
+WARN metchik-m-r-m10h1-0-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00179 {"descriptionFull":"число 9 не из данных товара"}
+WARN metchik-m-r-m20h1-5-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00496 {"descriptionFull":"число 18.5 не из данных товара"}
+WARN metchik-m-r-m12h1-5-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00488 {"descriptionFull":"число 10.5 не из данных товара"}
+WARN metchik-m-r-m2-0h0-4-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00478 {"descriptionFull":"число 1.6 не из данных товара"}
+WARN metchik-m-r-m12h1-25-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00487 {"descriptionFull":"число 10.8 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b103 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b103 ---

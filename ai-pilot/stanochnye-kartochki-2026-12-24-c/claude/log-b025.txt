@@ -1,0 +1,65 @@
+=== START b025 (sonnet) 2026-12-24T22:58:55Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Все 35 текстов написаны, ни один не пропущен. Все три проверки проходят.
+
+- **Написано и пропущено:** написано 35, пропущено 0. `skipped-b025.json` содержит `[]`.
+- **check.ts:** 35/35 pass. Остались только WARN про числа вроде диаметров конусов Морзе и номеров DIN/JIS (например, «число 69871 не из данных товара»). Эти числа взяты из статьи про конусы, поэтому я их оставил. Из SEO-описаний номер DIN убрал, потому что там проверка его не пропускала.
+- **check_dups.py:** повторяющихся предложений нет, шаблонных пар нет, запрещённых слов нет.
+- **factcheck.py:** срабатываний нет. Единственное срабатывание (диаметр КМ4 в карточке КМ3) я исправил.
+
+Я писал все тексты вручную, скриптов-генераторов не было. Python использовал только для точечных правок формулировок после проверки и для запуска валидаторов. После перечитывания поправил пару грамматических огрехов и превосходные степени («самая ходовая» и т. п.), которые валидатор не принимал. На сайт ничего не записывал, `apply.js` и `gost.sh` не запускал, git не трогал.
+
+Для оправок MTB/SEMC я предположил, что число в обозначении — это посадочный диаметр, как у FMB, и в текстах прямо советую сверить его с отверстием фрезы. Обозначение SEMC в данных и статьях не расшифровано.
+=== CLAUDE EXIT b025 rc=0 2026-12-24T23:02:30Z ===
+--- VERIFY check.ts b025 ---
+WARN opravka-dlya-torcevyh-frez-mta2-fmb27-30-20crmnti-bt07632 {"descriptionFull":"число 17.78 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mta3-fmb16-30-20crmnti-bt07633 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mta3-fmb27-30-20crmnti-bt07635 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mta3-fmb32-30-20crmnti-bt07636 {"descriptionFull":"число 22 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mta4-fmb32-32-20crmnti-bt07640 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mtb3-fmb22-48-20crmnti-bt07643 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mtb3-fmb32-48-20crmnti-bt07645 {"descriptionFull":"число 22 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mtb3-fmb40-48-20crmnti-bt07646 {"descriptionFull":"число 4 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mtb4-fmb32-55-20crmnti-bt07649 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk30-fmb16-40-0-005-g2-5-20crmnti-bt00770 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk30-fmb22-40-0-005-g2-5-20crmnti-bt00771 {"descriptionShort":"число 69871 не из данных товара","descriptionFull":"число 44.45 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk30-fmb27-50-0-005-g2-5-20crmnti-bt00772 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk40-fmb16-160-0-005-g2-5-20crmnti-bt00784 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk40-fmb16-35-0-005-g2-5-20crmnti-bt00774 {"descriptionFull":"число 160 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk40-fmb27-160-0-005-g2-5-20crmnti-bt00786 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk40-fmb27-40-0-005-g2-5-20crmnti-bt00776 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk40-fmb40-160-0-005-g2-5-20crmnti-bt00788 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk50-fmb16-160-0-005-g2-5-20crmnti-bt00812 {"descriptionFull":"число 69.85 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk50-fmb27-160-0-005-g2-5-20crmnti-bt00814 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-nasadnyh-frez-mtb4-semc16-55-20crmnti-bt07659 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-nasadnyh-frez-mtb4-semc22-55-20crmnti-bt07660 {"descriptionFull":"число 16 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt30-fmb22-40-0-005-g2-5-20crmnti-bt00230 {"descriptionShort":"число 6339 не из данных товара","descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt40-fmb27-100-0-005-g2-5-20crmnti-bt00244 {"descriptionFull":"число 160 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt40-fmb27-160-0-005-g2-5-20crmnti-bt00249 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt40-fmb27-40-0-005-g2-5-20crmnti-bt00235 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt40-fmb32-100-0-005-g2-5-20crmnti-bt00245 {"descriptionFull":"число 27 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63a-fmb16-160-0-003-g2-5-20crmnti-bt01761 {"descriptionFull":"число 69893 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63a-fmb22-50-0-003-g2-5-20crmnti-bt01752 {"descriptionFull":"число 7 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-hsk63a-fmb27-60-0-003-g2-5-20crmnti-bt01753 {"descriptionFull":"число 69893 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mta3-fmb22-30-20crmnti-bt07634 {"descriptionFull":"число 48 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mta4-fmb27-32-20crmnti-bt07639 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mta4-fmb40-32-20crmnti-bt07641 {"descriptionFull":"число 3 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mtb4-fmb40-55-20crmnti-bt07650 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk30-fmb32-50-0-005-g2-5-20crmnti-bt00773 {"descriptionFull":"число 40 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b025 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b025 ---

@@ -1,0 +1,63 @@
+=== START b104 (sonnet) 2026-12-25T10:59:19Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Написано 35 карточек из 35, пропущено 0 (`skipped-b104.json` — `[]`). Все три проверки проходят.
+
+- **`check.ts`:** 35/35 pass. Остались только WARN «число … не из данных товара». Это справочные диаметры свёрл под резьбу из таблицы в статье, шаги резьбы и размеры соседних резьб. Диаметры, которых нет в таблице, посчитаны по формуле «диаметр минус шаг»: для М9х1,25, М11х1, М14х1,25, М24х1,5, М26х1,5, М30х1,5, М33х2.
+- **`check_dups.py`:** повторяющихся предложений 0, шаблонных пар 0, запрещённых слов 0, пропущенных и лишних id нет.
+- **`factcheck.py b104`:** срабатываний нет, код возврата 0.
+
+Все тексты я писал вручную, генераторов не использовал. Python шёл только на валидацию и точечные замены фраз после проверок. Перечитал тексты и убрал «позволя…», «дешевле», «самый мелкий», «ориентировочно вдвое», цену и бренд. Сами тексты — в `claude/out-b104.json`. Четыре временных файла `part-b104-*.json` из той же папки удалил.
+=== CLAUDE EXIT b104 rc=0 2026-12-25T11:04:08Z ===
+--- VERIFY check.ts b104 ---
+WARN metchik-m-r-m14h1-5-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00189 {"descriptionFull":"число 12.5 не из данных товара"}
+WARN metchik-m-r-m20h1-5-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00609 {"descriptionFull":"число 18.5 не из данных товара"}
+WARN metchik-m-r-m16h1-5-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00605 {"descriptionFull":"число 2 не из данных товара"}
+WARN metchik-m-r-m10h1-5-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-upakovka-2-sht-mt00181u {"descriptionFull":"число 8.5 не из данных товара"}
+WARN metchik-m-r-m12h1-5-r6m5-k-t-2-sht-s-proh-hv-upakovka-2-sht-ta00150u {"descriptionFull":"число 1.75 не из данных товара"}
+WARN metchik-m-r-m8-0h1-25-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-upakovka-2-sht-mt00177u {"descriptionFull":"число 6.8 не из данных товара"}
+WARN metchik-m-r-m9-0h1-25-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00178 {"descriptionShort":"число 8 не из данных товара","descriptionFull":"число 8 не из данных товара"}
+WARN metchik-m-r-m14h2-0-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00187 {"descriptionFull":"число 1.5 не из данных товара"}
+WARN metchik-m-r-m24h3-0-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00205 {"descriptionFull":"число 21 не из данных товара"}
+WARN metchik-m-r-m18h2-5-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00192 {"descriptionFull":"число 15.5 не из данных товара"}
+WARN metchik-m-r-m22h2-5-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00499 {"descriptionFull":"число 19.5 не из данных товара"}
+WARN metchik-m-r-m20h2-5-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00610 {"descriptionFull":"число 17.5 не из данных товара"}
+WARN metchik-m-r-m16h1-5-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00492 {"descriptionFull":"число 14.5 не из данных товара"}
+WARN metchik-m-r-m18h2-5-r6m5-k-t-2-sht-s-proh-hv-ta00160 {"descriptionFull":"число 15.5 не из данных товара"}
+WARN metchik-m-r-m10h1-25-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00485 {"descriptionFull":"число 1.5 не из данных товара"}
+WARN metchik-m-r-m24h3-0-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00501 {"descriptionFull":"число 21 не из данных товара"}
+WARN metchik-m-r-m10h1-25-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00180 {"descriptionFull":"число 1.5 не из данных товара"}
+WARN metchik-m-r-m18h1-0-r6m5-k-t-2-sht-s-proh-hv-tm21810 {"descriptionFull":"число 1.5 не из данных товара"}
+WARN metchik-m-r-m18h2-5-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00608 {"descriptionFull":"число 15.5 не из данных товара"}
+WARN metchik-m-r-m14h1-25-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00602 {"descriptionFull":"число 1.5 не из данных товара"}
+WARN metchik-m-r-m14h2-0-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00604 {"descriptionFull":"число 12 не из данных товара"}
+WARN metchik-m-r-m18h1-5-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00607 {"descriptionFull":"число 16.5 не из данных товара"}
+WARN metchik-m-r-m12h1-25-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00599 {"descriptionFull":"число 1.75 не из данных товара"}
+WARN metchik-m-r-m12h1-5-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00600 {"descriptionFull":"число 1.75 не из данных товара"}
+WARN metchik-m-r-m14h2-0-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00491 {"descriptionFull":"число 12 не из данных товара"}
+WARN metchik-m-r-m33h2-0-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00217 {"descriptionFull":"число 3.5 не из данных товара"}
+WARN metchik-m-r-m14h1-5-r6m5-4341-gost-3266-81-k-t-3-sht-s-proh-hv-mt00603 {"descriptionFull":"число 12.5 не из данных товара"}
+WARN metchik-m-r-m26h1-5-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00206 {"descriptionFull":"число 24.5 не из данных товара"}
+WARN metchik-m-r-m18h1-5-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00494 {"descriptionFull":"число 16.5 не из данных товара"}
+WARN metchik-m-r-m11h1-0-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00682 {"descriptionShort":"число 10 не из данных товара","descriptionFull":"число 10 не из данных товара"}
+WARN metchik-m-r-m30h1-5-r6m5-4341-gost-3266-81-k-t-2-sht-s-proh-hv-mt00210 {"descriptionFull":"число 3.5 не из данных товара"}
+WARN metchik-m-r-m18h2-5-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00495 {"descriptionFull":"число 15.5 не из данных товара"}
+WARN metchik-m-r-m12h1-75-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00489 {"descriptionFull":"число 10.2 не из данных товара"}
+WARN metchik-m-r-m24h1-5-r6m5k5-m35-gost-3266-81-k-t-2-sht-s-proh-hv-mt00500 {"descriptionFull":"число 3 не из данных товара"}
+WARN metchik-m-r-m16h1-5-r6m5-m2-gost-3266-81-k-t-2-sht-s-proh-hv-mt00468 {"descriptionFull":"число 14.5 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b104 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b104 ---

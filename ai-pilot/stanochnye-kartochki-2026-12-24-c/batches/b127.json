@@ -1,0 +1,952 @@
+[
+ {
+  "id": "00081f6f-0912-48b6-bd3c-ee30d64580ae",
+  "slug": "plashka-dyuimovaya-3-4-16-unf-60-r6m5-pl00333",
+  "name": "Плашка дюймовая 3/4-16 UNF 60° Р6М5",
+  "brand": null,
+  "sku": "пл00333",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 98,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Резьба": "3/4-16 UNF"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d73f8d3b-930a-42fc-ad18-67e6bb71ad3e",
+  "slug": "plashka-dyuimovaya-1-8-unc-60-r6m5-pl00327",
+  "name": "Плашка дюймовая 1- 8 UNC 60° Р6М5",
+  "brand": null,
+  "sku": "пл00327",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 90,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "1-8 UNC",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bce22a59-8c43-40af-bf7f-481b88b803e0",
+  "slug": "plashka-dyuimovaya-2-64-unf-60-9xc-du02064",
+  "name": "Плашка дюймовая № 2-64 UNF 60° 9XC",
+  "brand": null,
+  "sku": "du02064",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 84,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "№ 2-64 UNF",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bcc28a07-9232-4969-9575-0df07482f6f3",
+  "slug": "plashka-dyuimovaya-3-48-uns-60-9xc-du03048",
+  "name": "Плашка дюймовая № 3-48 UNС 60° 9XC",
+  "brand": null,
+  "sku": "du03048",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 84,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "№ 3-48 UNC",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2fe54005-3105-4e2e-8717-1e9fb066ab3d",
+  "slug": "plashka-dyuimovaya-3-56-unf-60-9xc-du03056",
+  "name": "Плашка дюймовая № 3-56 UNF 60° 9XC",
+  "brand": null,
+  "sku": "du03056",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 82,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Резьба": "№ 3-56 UNF"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7c0f25e3-d97b-42b2-bbd1-c54b8aa2be16",
+  "slug": "plashka-dyuimovaya-8-36-unf-60-9xc-du08036",
+  "name": "Плашка дюймовая № 8-36 UNF 60° 9XC",
+  "brand": null,
+  "sku": "du08036",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 80,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "№ 8-36 UNF",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ba075d6b-24ab-4377-873e-3108ffab9888",
+  "slug": "plashka-dyuimovaya-1-64-uns-60-9xc-du01064",
+  "name": "Плашка дюймовая № 1-64 UNС 60° 9XC",
+  "brand": null,
+  "sku": "du01064",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 75,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "№ 1-64 UNC",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cc3819a3-0811-42a8-ae97-000e12df87c1",
+  "slug": "plashka-dyuimovaya-1-72-unf-60-9xc-du01072",
+  "name": "Плашка дюймовая № 1-72 UNF 60° 9XC",
+  "brand": null,
+  "sku": "du01072",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 75,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Резьба": "№ 1-72 UNF"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1a859dea-41a1-4970-b257-e37863ad4c4d",
+  "slug": "plashka-dyuimovaya-12-28-unf-60-9xc-du12028",
+  "name": "Плашка дюймовая №12-28 UNF 60° 9XC",
+  "brand": null,
+  "sku": "du12028",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 73,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "№12-28 UNF",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cb245b63-9783-406f-9061-007c44b49fd8",
+  "slug": "plashka-dyuimovaya-6-32-uns-60-9xc-du06032",
+  "name": "Плашка дюймовая № 6-32 UNС 60° 9XC",
+  "brand": null,
+  "sku": "du06032",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 71,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "№ 6-32 UNC",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9a867ae1-a2fc-4d9e-99a4-508baf9885e3",
+  "slug": "plashka-dyuimovaya-1-2-20-unf-60-9xc-pl00014",
+  "name": "Плашка дюймовая 1/2-20 UNF 60° 9XC",
+  "brand": null,
+  "sku": "пл00014",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 70,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "1/2-20 UNF",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2bdab297-a75d-43c5-8b5e-ece84ed201dd",
+  "slug": "plashka-dyuimovaya-5-44-unf-60-9xc-du05044",
+  "name": "Плашка дюймовая № 5-44 UNF 60° 9XC",
+  "brand": null,
+  "sku": "du05044",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 69,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "№ 5-44 UNF",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ff1fb91e-21f9-4eb4-9823-9b84b85f5c7f",
+  "slug": "plashka-dyuimovaya-7-16-20-unf-60-9xc-pl00026",
+  "name": "Плашка дюймовая 7/16-20 UNF 60° 9XC",
+  "brand": null,
+  "sku": "пл00026",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 68,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "7/16-20 UNF",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bf2e6ed5-65dc-4b7d-9885-d3e2b42d2d34",
+  "slug": "plashka-dyuimovaya-4-48-unf-60-9xc-du04048",
+  "name": "Плашка дюймовая № 4-48 UNF 60° 9XC",
+  "brand": null,
+  "sku": "du04048",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 67,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "№ 4-48 UNF",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "97bbf2da-b4aa-49b4-8411-6f3d636469c7",
+  "slug": "plashka-dyuimovaya-6-40-unf-60-9xc-du06040",
+  "name": "Плашка дюймовая № 6-40 UNF 60° 9XC",
+  "brand": null,
+  "sku": "du06040",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 62,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "№ 6-40 UNF",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "299e93a6-970f-4dd2-a651-007dd2832541",
+  "slug": "plashka-dyuimovaya-9-16-18-unf-60-9xc-upakovka-2-sht-pl00030u",
+  "name": "Плашка дюймовая 9/16-18 UNF 60° 9XC (УПАКОВКА 2 шт.)",
+  "brand": null,
+  "sku": "пл00030у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Резьба": "9/16-18 UNF"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ea197f60-b791-409e-b2e4-354512d2cddc",
+  "slug": "plashka-dyuimovaya-0-80-unf-60-9xc-du00080",
+  "name": "Плашка дюймовая № 0-80 UNF 60° 9XC",
+  "brand": null,
+  "sku": "du00080",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 49,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "№ 0-80 UNF",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6de8d6ad-ce3e-4372-94c2-7afa43de2878",
+  "slug": "plashka-dyuimovaya-2-4-5-unc-60-9xc-du20045",
+  "name": "Плашка дюймовая 2\"- 4.5 UNC 60° 9XC",
+  "brand": null,
+  "sku": "du20045",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 49,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d408de4d-d2c4-4d70-b5ed-1d22bd25f73a",
+  "slug": "plashka-dyuimovaya-8-32-uns-60-9xc-du08032",
+  "name": "Плашка дюймовая № 8-32 UNС 60° 9XC",
+  "brand": null,
+  "sku": "du08032",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 43,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "№ 8-32 UNC",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "132f06c8-abc9-48aa-b5fa-4e79fa5d8bc8",
+  "slug": "plashka-dyuimovaya-1-2-20-unf-60-9xc-upakovka-2-sht-pl00014u",
+  "name": "Плашка дюймовая 1/2-20 UNF 60° 9XC (УПАКОВКА 2 шт.)",
+  "brand": null,
+  "sku": "пл00014у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 40,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "1/2-20 UNF",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "66387e64-6224-4b60-9424-67961674ce31",
+  "slug": "plashka-dyuimovaya-1-3-4-5-unc-60-9xc-du13405",
+  "name": "Плашка дюймовая 1 3/4\"- 5 UNC 60° 9XC",
+  "brand": null,
+  "sku": "du13405",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 40,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "1 3/4\"-5 UNC",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9ed59c03-d41a-4fad-9c85-de1f8a28de86",
+  "slug": "plashka-dyuimovaya-1-1-2-6-unc-60-9xc-du11206",
+  "name": "Плашка дюймовая 1 1/2\"- 6 UNC 60° 9XC",
+  "brand": null,
+  "sku": "du11206",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 38,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Резьба": "1 1/2\"-6 UNC"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7043f887-34ed-4416-be6e-ddacc215a80b",
+  "slug": "plashka-dyuimovaya-1-3-8-12-unf-60-9xc-du13812",
+  "name": "Плашка дюймовая 1 3/8\"-12 UNF 60° 9XC",
+  "brand": null,
+  "sku": "du13812",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 33,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Резьба": "1 3/8\"-12 UNF"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1fb3108d-e9e9-4eef-b4fa-474cc4378f5c",
+  "slug": "plashka-dyuimovaya-4-40-uns-60-9xc-du04040",
+  "name": "Плашка дюймовая № 4-40 UNС 60° 9XC",
+  "brand": null,
+  "sku": "du04040",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 33,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Резьба": "№ 4-40 UNC"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1e48e9e5-0095-44c0-9637-32ca4ffd4ab7",
+  "slug": "plashka-dyuimovaya-1-1-8-12-unf-60-9xc-du11812",
+  "name": "Плашка дюймовая 1 1/8\"-12 UNF 60° 9XC",
+  "brand": null,
+  "sku": "du11812",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Резьба": "1 1/8\"-12 UNF"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c92b327b-c548-434c-8116-990a991c90c3",
+  "slug": "plashka-dyuimovaya-7-16-20-unf-60-9xc-upakovka-3-sht-pl00026u",
+  "name": "Плашка дюймовая 7/16-20 UNF 60° 9XC (УПАКОВКА 3 шт.)",
+  "brand": null,
+  "sku": "пл00026у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "7/16-20 UNF",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "44ce9263-8ca8-4f3f-a6a0-e6e95cc9ec00",
+  "slug": "plashka-dyuimovaya-1-3-8-6-unc-60-9xc-du13806",
+  "name": "Плашка дюймовая 1 3/8\"- 6 UNC 60° 9XC",
+  "brand": null,
+  "sku": "du13806",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 28,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "1 3/8\"-6 UNC",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "22aae781-ab4e-4600-ad90-e6ccde9ce9f8",
+  "slug": "plashka-dyuimovaya-1-1-8-7-unc-60-9xc-du11807",
+  "name": "Плашка дюймовая 1 1/8\"- 7 UNC 60° 9XC",
+  "brand": null,
+  "sku": "du11807",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "1 1/8\"-7 UNC",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a8fd648f-e575-43fd-8905-e57ae6e50afe",
+  "slug": "plashka-dyuimovaya-1-1-4-7-unc-60-9xc-du11407",
+  "name": "Плашка дюймовая 1 1/4\"- 7 UNC 60° 9XC",
+  "brand": null,
+  "sku": "du11407",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Резьба": "1 1/4\"-7 UNC"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "90ff9725-af96-42a7-808b-933d8f974554",
+  "slug": "plashka-dyuimovaya-2-56-uns-60-9xc-du02056",
+  "name": "Плашка дюймовая № 2-56 UNС 60° 9XC",
+  "brand": null,
+  "sku": "du02056",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "№ 2-56 UNC",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a2af13ad-944c-4194-b317-cd6762879cd4",
+  "slug": "plashka-dyuimovaya-3-8-16-unc-60-9xc-du38016",
+  "name": "Плашка дюймовая 3/8-16 UNC 60° 9XC",
+  "brand": null,
+  "sku": "du38016",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Резьба": "3/8-16 UNC"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0aab874b-6692-4de0-9970-05e509ef97df",
+  "slug": "plashka-dyuimovaya-1-2-20-unf-60-9xc-du12020",
+  "name": "Плашка дюймовая 1/2\"-20 UNF 60° 9XC",
+  "brand": null,
+  "sku": "du12020",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "category": "Плашки дюймовые UNC/UNF",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки дюймовые UNC/UNF",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "1/2\"-20 UNF",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0db70e69-9b8b-4e7e-ae3f-cb0e6455f2d6",
+  "slug": "plashka-metricheskaya-m20h2-5-9hs-gost-9740-pl00182",
+  "name": "Плашка метрическая М20х2.5 9ХС Гост 9740",
+  "brand": null,
+  "sku": "пл00182",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 1890,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М20х2.5",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3740d22a-39b2-4845-a960-7e6e68939638",
+  "slug": "plashka-metricheskaya-m16h1-5-d-45mm-9hs-gost-9740-dr16150",
+  "name": "Плашка метрическая М16х1,5 (D=45мм) 9ХС Гост 9740",
+  "brand": null,
+  "sku": "dr16150",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 1565,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М16х1.5",
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fe62ded5-6673-4fb8-9426-4a6bcb2068ed",
+  "slug": "plashka-metricheskaya-m20h1-5-9hs-gost-9740-pl00175",
+  "name": "Плашка метрическая М20х1,5 9ХС Гост 9740",
+  "brand": null,
+  "sku": "пл00175",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 1539,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Стандарт": "ГОСТ 9740",
+   "Марка стали": "9ХС",
+   "Резьба": "М20х1.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

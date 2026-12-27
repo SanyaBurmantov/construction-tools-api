@@ -1,0 +1,977 @@
+[
+ {
+  "id": "38c4cbab-2dad-4ce0-8618-1881bcaa5274",
+  "slug": "zenkovka-60-10-0mm-r6m5-z-4-c-h-co06010",
+  "name": "Зенковка 60°, 10.0мм, Р6М5, z-4, ц/х",
+  "brand": null,
+  "sku": "co06010",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 107,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "10 мм",
+   "Угол": "60°",
+   "Хвостовик": "Цилиндрический",
+   "Число зубьев": "4"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "838136f1-acab-40dd-8f9b-f6e124c7f2e5",
+  "slug": "zenkovka-60-10-0mm-r6m5-z-6-c-h-zn00003",
+  "name": "Зенковка 60°, 10.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00003",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 105,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "6",
+   "Угол": "60°",
+   "Диаметр": "10 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e8223cd3-ef11-405c-a285-9df0f0a4cecc",
+  "slug": "zenkovka-90-6-0mm-r6m5-z-6-c-h-upakovka-3-sht-zn00008u",
+  "name": "Зенковка 90°, 6.0мм, Р6М5, z-6, ц/х (УПАКОВКА 3 шт.)",
+  "brand": null,
+  "sku": "зн00008у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Угол": "90°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dd0c14b7-db6b-45b8-82ec-f83cc62b2996",
+  "slug": "zenkovka-90-8-0mm-r6m5-z-6-c-h-upakovka-2-sht-zn00009u",
+  "name": "Зенковка 90°, 8.0мм, Р6М5, z-6, ц/х (УПАКОВКА 2 шт.)",
+  "brand": null,
+  "sku": "зн00009у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Угол": "90°",
+   "Диаметр": "8 мм",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9ed8beb1-298d-4463-aa66-c95028a63fe2",
+  "slug": "zenkovka-60-6-0mm-r6m5-z-6-c-h-zn00001",
+  "name": "Зенковка 60°, 6.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00001",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 62,
+  "orderNote": null,
+  "specs": {
+   "Угол": "60°",
+   "Диаметр": "6 мм",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "71f981bf-5333-4b94-a3d6-9ac09a6c6c35",
+  "slug": "zenkovka-120-10-0mm-r6m5-z-6-c-h-upakovka-2-sht-zn00017u",
+  "name": "Зенковка 120°, 10.0мм, Р6М5, z-6, ц/х (УПАКОВКА 2 шт.)",
+  "brand": null,
+  "sku": "зн00017у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Угол": "120°",
+   "Марка стали": "Р6М5",
+   "Диаметр": "10 мм",
+   "Число зубьев": "6"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d0b6a6bc-88e6-477f-b711-f379d5f6dbb0",
+  "slug": "zenkovka-120-12-5mm-r6m5-z-6-c-h-upakovka-2-sht-zn00018u",
+  "name": "Зенковка 120°, 12.5мм, Р6М5, z-6, ц/х (УПАКОВКА 2 шт.)",
+  "brand": null,
+  "sku": "зн00018у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "6",
+   "Диаметр": "12.5 мм",
+   "Марка стали": "Р6М5",
+   "Угол": "120°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "016f4395-0c3f-4886-b601-c1915ecb843b",
+  "slug": "zenkovka-120-8-0mm-r6m5-z-6-c-h-upakovka-2-sht-zn00016u",
+  "name": "Зенковка 120°, 8.0мм, Р6М5, z-6, ц/х (УПАКОВКА 2 шт.)",
+  "brand": null,
+  "sku": "зн00016у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Угол": "120°",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "546c5e34-fc85-48a0-a6e6-5293de9fde6d",
+  "slug": "zenkovka-60-12-5mm-r6m5-z-6-c-h-upakovka-2-sht-zn00004u",
+  "name": "Зенковка 60°, 12.5мм, Р6М5, z-6, ц/х (УПАКОВКА 2 шт.)",
+  "brand": null,
+  "sku": "зн00004у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "6",
+   "Марка стали": "Р6М5",
+   "Угол": "60°",
+   "Диаметр": "12.5 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2d24f9c7-1fdd-49c0-979b-58299e541730",
+  "slug": "zenkovka-60-8-0mm-r6m5-z-6-c-h-upakovka-2-sht-zn00002u",
+  "name": "Зенковка 60°, 8.0мм, Р6М5, z-6, ц/х (УПАКОВКА 2 шт.)",
+  "brand": null,
+  "sku": "зн00002у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Угол": "60°",
+   "Диаметр": "8 мм",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fcd2fc8a-dc3a-4da7-8e18-38e018d47a4e",
+  "slug": "zenkovka-120-6-0mm-r6m5-z-6-c-h-zn00015",
+  "name": "Зенковка 120°, 6.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00015",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 48,
+  "orderNote": null,
+  "specs": {
+   "Угол": "120°",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6906b409-7262-4b04-9eac-4e605681162a",
+  "slug": "zenkovka-60-25-0mm-r6m5-z-6-c-h-zn00007",
+  "name": "Зенковка 60°, 25.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00007",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 39,
+  "orderNote": null,
+  "specs": {
+   "Угол": "60°",
+   "Диаметр": "25 мм",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "77fb96d9-d10a-4229-8846-018ad944334f",
+  "slug": "zenkovka-60-10-0mm-r6m5-z-6-c-h-upakovka-2-sht-zn00003u",
+  "name": "Зенковка 60°, 10.0мм, Р6М5, z-6, ц/х (УПАКОВКА 2 шт.)",
+  "brand": null,
+  "sku": "зн00003у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Угол": "60°",
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "10 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5f2b4d35-3f6f-4890-9f97-6e9fdeee1ce8",
+  "slug": "zenkovka-60-6-0mm-r6m5-z-6-c-h-upakovka-3-sht-zn00001u",
+  "name": "Зенковка 60°, 6.0мм, Р6М5, z-6, ц/х (УПАКОВКА 3 шт.)",
+  "brand": null,
+  "sku": "зн00001у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Угол": "60°",
+   "Марка стали": "Р6М5",
+   "Диаметр": "6 мм",
+   "Число зубьев": "6"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c1152d12-281f-46d3-b255-fbb43bd78d91",
+  "slug": "zenkovka-120-6-0mm-r6m5-z-6-c-h-upakovka-3-sht-zn00015u",
+  "name": "Зенковка 120°, 6.0мм, Р6М5, z-6, ц/х (УПАКОВКА 3 шт.)",
+  "brand": null,
+  "sku": "зн00015у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Угол": "120°",
+   "Диаметр": "6 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "25eea2f5-e09c-42b4-add9-5454a99ca0a6",
+  "slug": "koronka-tverdosplavnaya-po-metallu-17mm-s-plastinami-vk8-cw00004",
+  "name": "Коронка твердосплавная по металлу 17мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00004",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 486,
+  "orderNote": null,
+  "specs": {
+   "Режущая часть": "ВК8",
+   "Диаметр": "17 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9a10b235-bdcd-4df3-bfa1-eae19b44a085",
+  "slug": "koronka-tverdosplavnaya-po-metallu-52mm-s-plastinami-vk8-cw00038",
+  "name": "Коронка твердосплавная по металлу 52мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00038",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 257,
+  "orderNote": null,
+  "specs": {
+   "Режущая часть": "ВК8",
+   "Диаметр": "52 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c479b20a-4939-4dff-873f-e43c7512e3a8",
+  "slug": "koronka-tverdosplavnaya-po-metallu-45mm-s-plastinami-vk8-cw00032",
+  "name": "Коронка твердосплавная по металлу 45мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00032",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 243,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "45 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9915338c-973e-43d9-a617-96389fa407cb",
+  "slug": "koronka-tverdosplavnaya-po-metallu-16mm-s-plastinami-vk8-cw00003",
+  "name": "Коронка твердосплавная по металлу 16мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00003",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 234,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "16 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cd35015b-2ab7-4cb8-9add-9ec36e0449be",
+  "slug": "koronka-tverdosplavnaya-po-metallu-55mm-s-plastinami-vk8-cw00041",
+  "name": "Коронка твердосплавная по металлу 55мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00041",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 215,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "55 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "665c5e8f-7c38-4c7c-bc5a-d484aa0ea85a",
+  "slug": "koronka-tverdosplavnaya-po-metallu-22mm-s-plastinami-vk8-cw00009",
+  "name": "Коронка твердосплавная по металлу 22мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00009",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 192,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "22 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f44db157-c21e-4261-ac7b-a1a24fffa1a7",
+  "slug": "koronka-tverdosplavnaya-po-metallu-42mm-s-plastinami-vk8-cw00029",
+  "name": "Коронка твердосплавная по металлу 42мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00029",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 185,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "42 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "47cbfa5c-034e-4613-9779-3ea4e0559de6",
+  "slug": "koronka-tverdosplavnaya-po-metallu-41mm-s-plastinami-vk8-cw00028",
+  "name": "Коронка твердосплавная по металлу 41мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00028",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 166,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "41 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "422a0484-a662-4b6f-9c1d-a1270e5647af",
+  "slug": "koronka-tverdosplavnaya-po-metallu-21mm-s-plastinami-vk8-cw00008",
+  "name": "Коронка твердосплавная по металлу 21мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00008",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 155,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "21 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b7c4a842-7aea-4f78-bd3a-93c7414712ea",
+  "slug": "koronka-tverdosplavnaya-po-metallu-53mm-s-plastinami-vk8-cw00039",
+  "name": "Коронка твердосплавная по металлу 53мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00039",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 133,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "53 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1f7e0ab5-7997-4bd7-976f-4cbc03dabecf",
+  "slug": "koronka-tverdosplavnaya-po-metallu-51mm-s-plastinami-vk8-cw00037",
+  "name": "Коронка твердосплавная по металлу 51мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00037",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 128,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "51 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5d1b5cd3-be20-4368-adbb-60ece31bbd7f",
+  "slug": "koronka-tverdosplavnaya-po-metallu-70mm-s-plastinami-vk8-cw00049",
+  "name": "Коронка твердосплавная по металлу 70мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00049",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 128,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "70 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2ad39170-4e58-4250-93de-e162ed0c8912",
+  "slug": "koronka-tverdosplavnaya-po-metallu-47mm-s-plastinami-vk8-cw00034",
+  "name": "Коронка твердосплавная по металлу 47мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00034",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 127,
+  "orderNote": null,
+  "specs": {
+   "Режущая часть": "ВК8",
+   "Диаметр": "47 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "92dcfd0e-ebcf-4b60-9b45-be3078d30332",
+  "slug": "koronka-tverdosplavnaya-po-metallu-56mm-s-plastinami-vk8-cw00042",
+  "name": "Коронка твердосплавная по металлу 56мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00042",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 117,
+  "orderNote": null,
+  "specs": {
+   "Режущая часть": "ВК8",
+   "Диаметр": "56 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dc1c360e-d6a2-4d26-b57b-799fb6c22ced",
+  "slug": "koronka-tverdosplavnaya-po-metallu-72mm-s-plastinami-vk8-cw00050",
+  "name": "Коронка твердосплавная по металлу 72мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00050",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 117,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "72 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f31d3445-e0fa-454a-9cb8-b660fa8ae77e",
+  "slug": "koronka-tverdosplavnaya-po-metallu-29mm-s-plastinami-vk8-cw00016",
+  "name": "Коронка твердосплавная по металлу 29мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00016",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 107,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "29 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "13e67d82-a5cc-42e9-9884-dd5deea02091",
+  "slug": "koronka-tverdosplavnaya-po-metallu-50mm-s-plastinami-vk8-cw00036",
+  "name": "Коронка твердосплавная по металлу 50мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00036",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 102,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "50 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "44c3d318-34a9-47ef-96c0-9a751b858b20",
+  "slug": "koronka-tverdosplavnaya-po-metallu-31mm-s-plastinami-vk8-cw00018",
+  "name": "Коронка твердосплавная по металлу 31мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00018",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Режущая часть": "ВК8",
+   "Диаметр": "31 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "29b667b7-acd7-47b5-91c5-44fea4d596a0",
+  "slug": "koronka-tverdosplavnaya-po-metallu-46mm-s-plastinami-vk8-cw00033",
+  "name": "Коронка твердосплавная по металлу 46мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00033",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 79,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "46 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5172de4d-c280-4425-8d4b-a904b1c88c45",
+  "slug": "koronka-tverdosplavnaya-po-metallu-68mm-s-plastinami-vk8-cw00048",
+  "name": "Коронка твердосплавная по металлу 68мм с пластинами ВК8",
+  "brand": null,
+  "sku": "cw00048",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "category": "Коронки ВК8",
+  "categoryTrail": "Металлорежущий инструмент > Коронки > Коронки ВК8",
+  "stock": 78,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "68 мм",
+   "Режущая часть": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

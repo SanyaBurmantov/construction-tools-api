@@ -1,0 +1,82 @@
+=== START b048 (sonnet) 2026-12-25T11:13:02Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+You've hit your 5-hour limit · resets 3:50pm (UTC)
+=== CLAUDE EXIT b048 rc=1 2026-12-25T11:16:27Z ===
+--- VERIFY check.ts b048 ---
+plastina-tverdosplavnaya-vnmg160412-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01767u {"seoDescription":"число 1.2 не из данных товара"}
+plastina-tverdosplavnaya-wnma080404-krb-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01793u {"seoDescription":"число 0.4 не из данных товара; длина 167"}
+plastina-tverdosplavnaya-wnma080408-krb-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01795u {"seoTitle":"число 0.8 не из данных товара","seoDescription":"число 0.8 не из данных товара; длина 166","descriptionFull":"штамп «вариант»"}
+plastina-tverdosplavnaya-wnmg080404-kma-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01787u {"seoDescription":"число 80 не из данных товара; длина 173"}
+plastina-tverdosplavnaya-wnmg080404-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01788u {"seoDescription":"число 0.4 не из данных товара; длина 164"}
+plastina-tverdosplavnaya-wnmg080412-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01792u {"seoDescription":"число 80 не из данных товара"}
+plastina-tverdosplavnaya-16nr1-75iso-dm215-mi00161 {"seoDescription":"длина 172"}
+plastina-tverdosplavnaya-11nr1-00iso-dm215-mi00152 {"seoDescription":"длина 164"}
+plastina-tverdosplavnaya-22er4-00iso-dm215-mi00051 {"descriptionFull":"утверждение не из данных: превосходная степень"}
+plastina-tverdosplavnaya-16er1-75iso-dm215-mi00045 {"seoDescription":"длина 162"}
+plastina-tverdosplavnaya-14n1-25iso-br215-mi00065 {"seoDescription":"длина 162"}
+plastina-tverdosplavnaya-14n1-75iso-br215-mi00164 {"seoDescription":"число 12 не из данных товара; длина 162"}
+plastina-tverdosplavnaya-16er0-5iso-dm215-mi00038 {"seoDescription":"длина 162"}
+plastina-tverdosplavnaya-vbmt110308-tm-pdw7225-mi00116 {"seoDescription":"число 5 не из данных товара; длина 162"}
+plastina-tverdosplavnaya-vbmt110304-tm-pdw8125-mi00113 {"seoDescription":"число 5 не из данных товара"}
+plastina-tverdosplavnaya-dnmg150408-bm-pdw7225-mi00133 {"seoDescription":"длина 162"}
+plastina-tverdosplavnaya-vcmt160408-tm-pdw7225-mi00124 {"seoTitle":"число 7 не из данных товара","seoDescription":"число 7 не из данных товара"}
+plastina-tverdosplavnaya-vcmt160408-tm-pdw8125-mi00123 {"seoDescription":"число 7 не из данных товара; длина 161"}
+plastina-tverdosplavnaya-vbmt110304-tm-pdw7225-mi00114 {"seoDescription":"число 5 не из данных товара; длина 162"}
+plastina-tverdosplavnaya-vbmt160408-tm-pdw8125-mi00117 {"seoTitle":"число 16 не из данных товара","seoDescription":"число 16 не из данных товара"}
+plastina-tverdosplavnaya-ccmt060208-ahf-pd9320-mi00225 {"seoTitle":"число 7 не из данных товара","seoDescription":"число 7 не из данных товара; длина 169"}
+plastina-tverdosplavnaya-ccmt09t308-mp-pdh8125-mi00105 {"seoDescription":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-vnmg160412-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01767u {"descriptionShort":"число 1.2 не из данных товара","descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnma080404-krb-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01793u {"descriptionShort":"число 0.4 не из данных товара","descriptionFull":"число 8 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnma080408-krb-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01795u {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 0.8 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnma080412-krb-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01797u {"descriptionFull":"число 8 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080404-kma-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01787u {"descriptionShort":"число 0.4 не из данных товара","descriptionFull":"число 80 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080404-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01788u {"descriptionShort":"число 12.7 не из данных товара","descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080412-kma-ack10e-po-chugunu-poluchistovaya-upakovka-10sht-ah01791u {"descriptionFull":"число 8 не из данных товара"}
+WARN plastina-tverdosplavnaya-wnmg080412-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01792u {"descriptionShort":"«ACK10E» нет в данных товара","descriptionFull":"число 80 не из данных товара"}
+WARN plastina-tverdosplavnaya-14n2-5iso-br215-mi00064 {"descriptionShort":"число 18 не из данных товара","descriptionFull":"число 18 не из данных товара"}
+WARN plastina-tverdosplavnaya-16nr1-75iso-dm215-mi00161 {"descriptionShort":"число 12 не из данных товара","descriptionFull":"число 12 не из данных товара"}
+WARN plastina-tverdosplavnaya-11nr1-00iso-dm215-mi00152 {"descriptionShort":"число 6 не из данных товара","descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-16er1-75iso-dm215-mi00045 {"descriptionShort":"число 12 не из данных товара","descriptionFull":"число 12 не из данных товара"}
+WARN plastina-tverdosplavnaya-22ir5-0tr-dm215-mi00061 {"descriptionFull":"«NR5» нет в данных товара"}
+WARN plastina-tverdosplavnaya-14n1-25iso-br215-mi00065 {"descriptionShort":"число 8 не из данных товара","descriptionFull":"число 8 не из данных товара"}
+WARN plastina-tverdosplavnaya-16er18un-dm215-mi00059 {"descriptionFull":"число 1.41 не из данных товара"}
+WARN plastina-tverdosplavnaya-21n1-0iso-br215-mi00074 {"descriptionShort":"число 6 не из данных товара","descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-14e2-5iso-br215-mi00067 {"descriptionShort":"число 18 не из данных товара","descriptionFull":"число 18 не из данных товара"}
+WARN plastina-tverdosplavnaya-14n1-75iso-br215-mi00164 {"descriptionShort":"число 12 не из данных товара","descriptionFull":"число 12 не из данных товара"}
+WARN plastina-tverdosplavnaya-16er0-5iso-dm215-mi00038 {"descriptionFull":"число 3 не из данных товара"}
+WARN plastina-tverdosplavnaya-vbmt110308-tm-pdw7225-mi00116 {"descriptionShort":"число 5 не из данных товара","descriptionFull":"число 80 не из данных товара"}
+WARN plastina-tverdosplavnaya-vbmt110304-tm-pdw8125-mi00113 {"descriptionShort":"число 5 не из данных товара","descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-dnmg150408-bm-pdw7225-mi00133 {"descriptionFull":"число 35 не из данных товара"}
+WARN plastina-tverdosplavnaya-vcmt160408-tm-pdw7225-mi00124 {"descriptionShort":"число 7 не из данных товара","descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-vcmt160408-tm-pdw8125-mi00123 {"descriptionShort":"число 7 не из данных товара","descriptionFull":"число 7225 не из данных товара"}
+WARN plastina-tverdosplavnaya-vbmt110304-tm-pdw7225-mi00114 {"descriptionShort":"число 5 не из данных товара","descriptionFull":"число 11 не из данных товара"}
+WARN plastina-tverdosplavnaya-vbmt160408-tm-pdw8125-mi00117 {"descriptionShort":"число 16 не из данных товара","descriptionFull":"число 16 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120408-em-ptt9225-mi00209 {"descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt060208-ahf-pd9320-mi00225 {"descriptionShort":"число 7 не из данных товара","descriptionFull":"число 6 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt09t308-mp-pdh8125-mi00105 {"descriptionShort":"число 9.525 не из данных товара","descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120408-mt-pdh8125-mi00126 {"descriptionShort":"«CNMG120408-EM» нет в данных товара","descriptionFull":"число 12.7 не из данных товара"}
+10/32 pass
+--- VERIFY check_dups.py b048 ---
+{
+  "cards": 35,
+  "written": 32,
+  "skipped": 3,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 1,
+  "dup_sentences_sample": [
+    {
+      "sentence": "марка ack10e в названии отнесена к чистовой обработке чугуна.",
+      "slugs": [
+        "plastina-tverdosplavnaya-wnma080404-krb-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01793u",
+        "plastina-tverdosplavnaya-wnmg080404-kma-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01787u"
+      ]
+    }
+  ],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b048 ---

@@ -1,0 +1,982 @@
+[
+ {
+  "id": "2d65f835-4d0d-4a36-8e40-788aabfea91f",
+  "slug": "sverlo-koronchatoe-po-metallu-16h55mm-r6m5-m2-hv-weldon-19mm-cw00082",
+  "name": "Сверло корончатое по металлу 16х55мм Р6М5/М2 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00082",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 51,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Диаметр": "16 мм",
+   "Хвостовик": "Weldon 19 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3e91c965-7cec-4c3a-90eb-a6b6f972959c",
+  "slug": "sverlo-koronchatoe-po-metallu-21h55mm-r6m5k5-hv-weldon-19mm-cw00213",
+  "name": "Сверло корончатое по металлу 21х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00213",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "21 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b1cdee6b-3134-405a-8a27-00ac85cf7bc4",
+  "slug": "sverlo-koronchatoe-po-metallu-22h55mm-r6m5k5-hv-weldon-19mm-cw00214",
+  "name": "Сверло корончатое по металлу 22х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00214",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Weldon 19 мм",
+   "Диаметр": "22 мм",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "724bde1c-c59c-4387-85cf-41cc0162668a",
+  "slug": "sverlo-koronchatoe-po-metallu-25h55mm-r6m5-m2-hv-weldon-19mm-cw00090",
+  "name": "Сверло корончатое по металлу 25х55мм Р6М5/М2 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00090",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Диаметр": "25 мм",
+   "Хвостовик": "Weldon 19 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "314ab847-3246-4cba-81ba-23867019a2f3",
+  "slug": "sverlo-koronchatoe-po-metallu-26h55mm-tst-hv-weldon-19mm-cw00233",
+  "name": "Сверло корончатое по металлу 26х55мм ТСТ хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00233",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Weldon 19 мм",
+   "Диаметр": "26 мм",
+   "Марка стали": "Твердый сплав ТСТ"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3d8a830f-915e-4f95-96d3-159cd6969705",
+  "slug": "sverlo-koronchatoe-po-metallu-28h55mm-r6m5k5-hv-weldon-19mm-cw00220",
+  "name": "Сверло корончатое по металлу 28х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00220",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "28 мм",
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Weldon 19 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fe61f2d2-9707-4f9f-b144-076ea5ab83b8",
+  "slug": "sverlo-koronchatoe-po-metallu-17h55mm-r6m5k5-hv-weldon-19mm-cw00209",
+  "name": "Сверло корончатое по металлу 17х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00209",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 49,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "17 мм",
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Weldon 19 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b5a6fcf7-7eb8-4932-8541-0834ecf4c998",
+  "slug": "sverlo-koronchatoe-po-metallu-15h55mm-r6m5-m2-hv-weldon-19mm-cw00081",
+  "name": "Сверло корончатое по металлу 15х55мм Р6М5/М2 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00081",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 48,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "15 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b426c2c0-35a9-457d-ac22-5d662d768476",
+  "slug": "sverlo-koronchatoe-po-metallu-14h55mm-tst-hv-weldon-19mm-cw00118",
+  "name": "Сверло корончатое по металлу 14х55мм ТСТ хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00118",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 46,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Твердый сплав ТСТ",
+   "Диаметр": "14 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "802d67cc-ae9f-4953-b4ad-514dbddc7efe",
+  "slug": "sverlo-koronchatoe-po-metallu-32h55mm-tst-hv-weldon-19mm-cw00130",
+  "name": "Сверло корончатое по металлу 32х55мм ТСТ хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00130",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 44,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "32 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Твердый сплав ТСТ"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "146a87f5-32c1-44eb-8ccc-6150a25ef7b6",
+  "slug": "sverlo-koronchatoe-po-metallu-15h55mm-r6m5k5-hv-weldon-19mm-cw00207",
+  "name": "Сверло корончатое по металлу 15х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00207",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 43,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "15 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "df20afec-14b6-44f9-9889-4c94860f8a3b",
+  "slug": "sverlo-koronchatoe-po-metallu-22h55mm-tst-hv-weldon-19mm-cw00231",
+  "name": "Сверло корончатое по металлу 22х55мм ТСТ хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00231",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 43,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Твердый сплав ТСТ",
+   "Диаметр": "22 мм",
+   "Хвостовик": "Weldon 19 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6b98ff9d-090b-4afc-b7da-06546b9ec0c8",
+  "slug": "sverlo-koronchatoe-po-metallu-27h55mm-r6m5-m2-hv-weldon-19mm-cw00091",
+  "name": "Сверло корончатое по металлу 27х55мм Р6М5/М2 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00091",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 37,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Weldon 19 мм",
+   "Диаметр": "27 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bc711491-7bec-45a3-86a1-d368c0fba530",
+  "slug": "sverlo-koronchatoe-po-metallu-30h55mm-tst-hv-weldon-19mm-cw00129",
+  "name": "Сверло корончатое по металлу 30х55мм ТСТ хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00129",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 37,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "30 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Твердый сплав ТСТ"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c2b67141-02d5-4774-ba1d-74a012af6baf",
+  "slug": "sverlo-koronchatoe-po-metallu-36h55mm-r6m5-m2-hv-weldon-19mm-cw00096",
+  "name": "Сверло корончатое по металлу 36х55мм Р6М5/М2 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00096",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 36,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "36 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d1d6ce64-0aed-4f02-8402-24f9c12e5a36",
+  "slug": "sverlo-koronchatoe-po-metallu-18h55mm-r6m5-m2-hv-weldon-19mm-cw00084",
+  "name": "Сверло корончатое по металлу 18х55мм Р6М5/М2 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00084",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 34,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "18 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "237d5350-3417-4047-8ce1-d42b005d5d3f",
+  "slug": "sverlo-koronchatoe-po-metallu-35h55mm-tst-hv-weldon-19mm-cw00131",
+  "name": "Сверло корончатое по металлу 35х55мм ТСТ хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00131",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 32,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "35 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Твердый сплав ТСТ"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aeadb622-f75a-444a-8490-299655c21415",
+  "slug": "sverlo-koronchatoe-po-metallu-23h55mm-r6m5k5-hv-weldon-19mm-cw00215",
+  "name": "Сверло корончатое по металлу 23х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00215",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 31,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Weldon 19 мм",
+   "Диаметр": "23 мм",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "01a089ef-76df-487c-8f74-f175c4a119a4",
+  "slug": "sverlo-koronchatoe-po-metallu-12h55mm-tst-hv-weldon-19mm-cw00116",
+  "name": "Сверло корончатое по металлу 12х55мм ТСТ хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00116",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "12 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Твердый сплав ТСТ"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "662ed5aa-f710-45ce-8356-b9acc002bf4a",
+  "slug": "sverlo-koronchatoe-po-metallu-26h55mm-r6m5k5-hv-weldon-19mm-cw00218",
+  "name": "Сверло корончатое по металлу 26х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00218",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "26 мм",
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Weldon 19 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "05827b2e-d4c6-4328-9387-a383cc5ab60a",
+  "slug": "sverlo-koronchatoe-po-metallu-32h55mm-r6m5k5-hv-weldon-19mm-cw00222",
+  "name": "Сверло корончатое по металлу 32х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00222",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Диаметр": "32 мм",
+   "Хвостовик": "Weldon 19 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a77334ea-e308-4e75-813c-e15f229f0b07",
+  "slug": "sverlo-koronchatoe-po-metallu-24h55mm-r6m5k5-hv-weldon-19mm-cw00216",
+  "name": "Сверло корончатое по металлу 24х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00216",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 29,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Weldon 19 мм",
+   "Диаметр": "24 мм",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "44d99ea7-b6ac-4487-93ad-924470c9f270",
+  "slug": "sverlo-koronchatoe-po-metallu-27h55mm-r6m5k5-hv-weldon-19mm-cw00219",
+  "name": "Сверло корончатое по металлу 27х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00219",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 29,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5К5",
+   "Диаметр": "27 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f8b6b5aa-88c2-4887-a7dc-a307e4541804",
+  "slug": "sverlo-koronchatoe-po-metallu-50h55mm-r6m5k5-hv-weldon-19mm-cw00228",
+  "name": "Сверло корончатое по металлу 50х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00228",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 29,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "50 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a7fbe1d5-7b25-484a-b4b9-4c5a64caf4cf",
+  "slug": "sverlo-koronchatoe-po-metallu-19h55mm-r6m5k5-hv-weldon-19mm-cw00211",
+  "name": "Сверло корончатое по металлу 19х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00211",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 27,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "19 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "33a112c2-7d48-4b4f-a27a-9d83ad0d438c",
+  "slug": "sverlo-koronchatoe-po-metallu-21h55mm-tst-hv-weldon-19mm-cw00230",
+  "name": "Сверло корончатое по металлу 21х55мм ТСТ хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00230",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 26,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Твердый сплав ТСТ",
+   "Диаметр": "21 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0465ca85-cb60-4819-9935-9b393de7fa18",
+  "slug": "sverlo-koronchatoe-po-metallu-26h55mm-r6m5-m2-hv-weldon-19mm-cw00229",
+  "name": "Сверло корончатое по металлу 26х55мм Р6М5/М2 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00229",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 26,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "26 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6fcdf9ce-4a2e-4e16-ae08-abb2984294b9",
+  "slug": "sverlo-koronchatoe-po-metallu-35h55mm-r6m5k5-hv-weldon-19mm-cw00223",
+  "name": "Сверло корончатое по металлу 35х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00223",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 25,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "35 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5b102900-629e-4def-bd92-4a46ebd26c3a",
+  "slug": "sverlo-koronchatoe-po-metallu-45h55mm-r6m5k5-hv-weldon-19mm-cw00226",
+  "name": "Сверло корончатое по металлу 45х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00226",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "45 мм",
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Weldon 19 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7858bc3d-bbee-4987-b79d-1ba82bfdb43f",
+  "slug": "sverlo-koronchatoe-po-metallu-20h55mm-r6m5-m2-hv-weldon-19mm-cw00086",
+  "name": "Сверло корончатое по металлу 20х55мм Р6М5/М2 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00086",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Weldon 19 мм",
+   "Диаметр": "20 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d1c2df89-4a34-4f7d-89a3-7ebaeec95a70",
+  "slug": "sverlo-koronchatoe-po-metallu-40h55mm-r6m5k5-hv-weldon-19mm-cw00225",
+  "name": "Сверло корончатое по металлу 40х55мм Р6М5К5 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00225",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "40 мм",
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Weldon 19 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "548ef613-5ce7-46c2-a167-40c046c471a3",
+  "slug": "sverlo-koronchatoe-po-metallu-24h55mm-r6m5-m2-hv-weldon-19mm-cw00089",
+  "name": "Сверло корончатое по металлу 24х55мм Р6М5/М2 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00089",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "24 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6219f921-fcd8-43b3-956f-936468ddc1f2",
+  "slug": "sverlo-koronchatoe-po-metallu-28h30mm-r6m5-m2-hv-weldon-19mm-cw00071",
+  "name": "Сверло корончатое по металлу 28х30мм Р6М5/М2 хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00071",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "28 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5c4d919c-2d44-4208-9770-2ed7022bde68",
+  "slug": "sverlo-koronchatoe-po-metallu-28h55mm-tst-hv-weldon-19mm-cw00128",
+  "name": "Сверло корончатое по металлу 28х55мм ТСТ хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00128",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Weldon 19 мм",
+   "Диаметр": "28 мм",
+   "Марка стали": "Твердый сплав ТСТ"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4d01ca70-6d48-4059-bf97-244bbb21768e",
+  "slug": "sverlo-koronchatoe-po-metallu-45h55mm-tst-hv-weldon-19mm-cw00234",
+  "name": "Сверло корончатое по металлу 45х55мм ТСТ хв.Weldon 19mm",
+  "brand": null,
+  "sku": "cw00234",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "category": "Сверла корончатые",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корончатые",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "45 мм",
+   "Хвостовик": "Weldon 19 мм",
+   "Марка стали": "Твердый сплав ТСТ"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]
