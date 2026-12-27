@@ -1,0 +1,74 @@
+=== START b037 (sonnet) 2026-12-25T10:56:35Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Пачка b037 готова: написано 35 карточек, пропущено 0, `skipped-b037.json` содержит пустой массив. Все три проверки проходят.
+
+- **check.ts:** 35/35 pass, ошибок нет. Остались только WARN про числа не из данных товара. Это справочные цифры из статьи про конусы: большие диаметры конусов Морзе, 44,45 и 69,85 мм у BT/SK, стандарты DIN 69871, DIN 69893 и JIS B 6339.
+- **check_dups.py:** повторяющихся предложений 0, шаблонных пар 0, запрещённых слов нет.
+- **factcheck.py:** срабатываний нет.
+
+Все тексты я написал вручную, скриптов-генераторов не было. После первого прогона пришлось удлинить описания, и три раза поправить повторы:
+- Первая версия получилась короче 750 знаков. К 32 карточкам я добавил по одному индивидуальному абзацу вручную через Edit.
+- Одинаковые итоговые строки про биение 0,005 мм, баланс G6.3 и сталь 20CrMnTi на 14 карточках переписал по-разному.
+- Убрал утверждения, которых нет в данных: «самый ходовой хвост» и «чаще всего заказывают».
+
+Одно допущение, которое стоит проверить. Я трактовал число после MTA/MTB как номер конуса Морзе (КМ). Статья про конусы этого прямо не говорит, но это общепринятая расшифровка. Для MTA я писал «с лапкой», для MTB — «с резьбой» (по статье, но порядок слов в ней допускает и обратное прочтение).
+
+В карточке `sh00065` в `descriptionFull` нет класса балансировки, потому что его нет в данных товара. Там сказано, что для скоростных станков его лучше сверить у менеджера. На сайт ничего не записывал, git не трогал.
+
+Файлы лежат в `ai-pilot/stanochnye-kartochki-2026-12-24-c/claude/`:
+- out-b037.json
+- skipped-b037.json
+=== CLAUDE EXIT b037 rc=0 2026-12-25T11:03:52Z ===
+--- VERIFY check.ts b037 ---
+WARN opravka-dlya-koncevyh-frez-sk40-mtb1-50-0-005-g6-3-20crmnti-bt01007 {"descriptionFull":"число 12.065 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-sk40-mtb2-50-0-005-g6-3-20crmnti-bt01008 {"descriptionShort":"число 1 не из данных товара","descriptionFull":"число 1 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-sk40-mtb3-70-0-005-g6-3-20crmnti-bt01009 {"descriptionFull":"число 1 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-sk50-mtb1-45-0-005-g6-3-20crmnti-bt01011 {"descriptionFull":"число 69.85 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-sk50-mtb2-60-0-005-g6-3-20crmnti-bt01012 {"descriptionFull":"число 17.78 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-sk50-mtb3-65-0-005-g6-3-20crmnti-bt01013 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-sk50-mtb4-70-0-005-g6-3-20crmnti-bt01014 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-sk50-mtb5-100-0-005-g6-3-20crmnti-bt01015 {"descriptionFull":"число 44.399 не из данных товара"}
+WARN opravka-dlya-sverl-bt30-mta1-45-0-005-g6-3-20crmnti-bt00446 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-sverl-bt30-mta2-60-0-005-g6-3-20crmnti-bt00447 {"descriptionFull":"число 1 не из данных товара"}
+WARN opravka-dlya-sverl-bt30-mta3-75-0-005-g6-3-20crmnti-bt00448 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-dlya-sverl-bt40-mta1-50-0-005-g6-3-20crmnti-bt00449 {"descriptionFull":"число 44.45 не из данных товара"}
+WARN opravka-dlya-sverl-bt40-mta4-95-0-005-g6-3-20crmnti-bt00452 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-sverl-bt50-mta1-45-0-005-g6-3-20crmnti-bt00453 {"descriptionFull":"число 69.85 не из данных товара"}
+WARN opravka-dlya-sverl-bt50-mta2-60-0-005-g6-3-20crmnti-bt00454 {"descriptionFull":"число 17.78 не из данных товара"}
+WARN opravka-dlya-sverl-bt50-mta3-65-0-005-g6-3-20crmnti-bt00455 {"descriptionFull":"число 180 не из данных товара"}
+WARN opravka-dlya-sverl-bt50-mta3-180-0-005-g6-3-20crmnti-bt00456 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-dlya-sverl-bt50-mta4-95-0-005-g6-3-20crmnti-bt00457 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-sverl-bt50-mta5-105-0-005-g6-3-20crmnti-bt00459 {"descriptionFull":"число 44.399 не из данных товара"}
+WARN opravka-dlya-sverl-sk30-mta1-50-0-005-g6-3-20crmnti-bt00995 {"descriptionFull":"число 40 не из данных товара"}
+WARN opravka-dlya-sverl-sk30-mta2-65-0-005-g6-3-20crmnti-bt00996 {"descriptionFull":"число 17.78 не из данных товара"}
+WARN opravka-dlya-sverl-sk30-mta3-80-0-005-g6-3-20crmnti-bt00997 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-dlya-sverl-sk40-mta2-50-0-005-g6-3-20crmnti-bt00999 {"descriptionFull":"число 17.78 не из данных товара"}
+WARN opravka-dlya-sverl-sk40-mta4-95-0-005-g6-3-20crmnti-bt01001 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-sverl-din69871-sk40-mta4-95-pogreshnost-0-005-sh00065 {"descriptionFull":"число 2.5 не из данных товара"}
+WARN opravka-dlya-sverl-sk50-mta1-45-0-005-g6-3-20crmnti-bt01002 {"descriptionFull":"число 12.065 не из данных товара"}
+WARN opravka-dlya-sverl-sk50-mta2-60-0-005-g6-3-20crmnti-bt01003 {"descriptionFull":"число 17.78 не из данных товара"}
+WARN opravka-dlya-sverl-sk50-mta3-65-0-005-g6-3-20crmnti-bt01004 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-dlya-sverl-sk50-mta5-105-0-005-g6-3-20crmnti-bt01006 {"descriptionFull":"число 44.399 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-bt40-mtb1-50-0-005-g6-3-20crmnti-bt00460 {"descriptionFull":"число 12.065 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-bt40-mtb3-70-0-005-g6-3-20crmnti-bt00462 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-bt40-mtb4-95-0-005-g6-3-20crmnti-bt00463 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-hsk63a-mtb2-120-0-005-g2-5-20crmnti-bt01956 {"descriptionFull":"число 69893 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-hsk63a-mtb3-140-0-005-g2-5-20crmnti-bt01957 {"descriptionFull":"число 69893 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-hsk63a-mtb4-160-0-005-g2-5-20crmnti-bt01958 {"descriptionFull":"число 31.267 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b037 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b037 ---

@@ -1,0 +1,1012 @@
+[
+ {
+  "id": "be70eec7-d640-4056-bcc8-0183caf8fee6",
+  "slug": "plastina-tverdosplavnaya-dcmt11t308-kma-ack20e-po-chugunu-poluchistovaya-ah01840",
+  "name": "Пластина твердосплавная DCMT11T308-KMA ACK20E по чугуну, получистовая",
+  "brand": null,
+  "sku": "ah01840",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DCMT",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "11T3",
+   "Обрабатываемый материал": "Чугун"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7184b438-c6e6-49df-b7f0-ab60f571e062",
+  "slug": "plastina-tverdosplavnaya-dcmt11t308-mfa-apm20b-po-zharoproch-i-nerzh-stali-poluchistovaya-ah40345",
+  "name": "Пластина твердосплавная DCMT11T308-MFA APM20B по жаропроч. и нерж.стали, получистовая",
+  "brand": null,
+  "sku": "ah40345",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DCMT",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "11T3",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ce7b8e0e-33c4-4516-952f-966f310b20ad",
+  "slug": "plastina-tverdosplavnaya-dcmt11t308-pma-acp10e-po-stali-chistovaya-ah01829",
+  "name": "Пластина твердосплавная DCMT11T308-PMA ACP10E по стали, чистовая",
+  "brand": null,
+  "sku": "ah01829",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DCMT",
+   "Радиус при вершине": "0.8 мм",
+   "Форма пластины": "Ромб 55°",
+   "Обрабатываемый материал": "Сталь"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "db4cc050-fbb3-40be-99f7-284ee305e879",
+  "slug": "plastina-tverdosplavnaya-dnma150404-krb-ack10e-po-chugunu-chistovaya-ah01693",
+  "name": "Пластина твердосплавная DNMA150404-KRB ACK10E по чугуну, чистовая",
+  "brand": null,
+  "sku": "ah01693",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "1504",
+   "Радиус при вершине": "0.4 мм",
+   "Форма пластины": "Ромб 55°",
+   "Тип пластины": "DNMA"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "61b6b32b-8a9d-4f24-a210-a61c21605a5a",
+  "slug": "plastina-tverdosplavnaya-dnma150404-krb-ack20e-po-chugunu-poluchistovaya-ah01694",
+  "name": "Пластина твердосплавная DNMA150404-KRB ACK20E по чугуну, получистовая",
+  "brand": null,
+  "sku": "ah01694",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DNMA",
+   "Радиус при вершине": "0.4 мм",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "1504"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1799afaa-fb70-4a4f-ada8-faa94c620f70",
+  "slug": "plastina-tverdosplavnaya-dnma150404-wf6120-mi00659",
+  "name": "Пластина твердосплавная DNMA150404 WF6120",
+  "brand": null,
+  "sku": "mi00659",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DNMA",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "1504",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aec3d4db-ef98-484a-aa0a-abc1d9494eaa",
+  "slug": "plastina-tverdosplavnaya-dnma150408-krb-ack10e-po-chugunu-chistovaya-ah01695",
+  "name": "Пластина твердосплавная DNMA150408-KRB ACK10E по чугуну, чистовая",
+  "brand": null,
+  "sku": "ah01695",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.8 мм",
+   "Размер пластины": "1504",
+   "Вид обработки": "Чистовая",
+   "Тип пластины": "DNMA"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "04fdbf09-1971-4c1c-a893-14eafb67af93",
+  "slug": "plastina-tverdosplavnaya-dnma150408-wf6120-mi00660",
+  "name": "Пластина твердосплавная DNMA150408 WF6120",
+  "brand": null,
+  "sku": "mi00660",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DNMA",
+   "Размер пластины": "1504",
+   "Форма пластины": "Ромб 55°",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d7a32a73-5e2f-42ab-803e-03ff8af98b8f",
+  "slug": "plastina-tverdosplavnaya-dnma150412-krb-ack10e-po-chugunu-chistovaya-ah01697",
+  "name": "Пластина твердосплавная DNMA150412-KRB ACK10E по чугуну, чистовая",
+  "brand": null,
+  "sku": "ah01697",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DNMA",
+   "Вид обработки": "Чистовая",
+   "Размер пластины": "1504",
+   "Радиус при вершине": "1.2 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "822407f3-123c-4f8c-90cf-f577862ed60b",
+  "slug": "plastina-tverdosplavnaya-dnma150412-krb-ack20e-po-chugunu-poluchistovaya-ah01698",
+  "name": "Пластина твердосплавная DNMA150412-KRB ACK20E по чугуну, получистовая",
+  "brand": null,
+  "sku": "ah01698",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "1504",
+   "Обрабатываемый материал": "Чугун",
+   "Форма пластины": "Ромб 55°",
+   "Радиус при вершине": "1.2 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c4d13270-85a3-465a-916f-39c78857bd38",
+  "slug": "plastina-tverdosplavnaya-dnma150412-wf6120-mi00661",
+  "name": "Пластина твердосплавная DNMA150412 WF6120",
+  "brand": null,
+  "sku": "mi00661",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DNMA",
+   "Радиус при вершине": "1.2 мм",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "1504"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "380705c7-9dd8-4f33-849f-9a39dd0f25ec",
+  "slug": "plastina-tverdosplavnaya-dnma150608-krb-ack20e-po-chugunu-poluchistovaya-ah01700",
+  "name": "Пластина твердосплавная DNMA150608-KRB ACK20E по чугуну, получистовая",
+  "brand": null,
+  "sku": "ah01700",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DNMA",
+   "Размер пластины": "1506",
+   "Радиус при вершине": "0.8 мм",
+   "Обрабатываемый материал": "Чугун"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "588799c4-1f04-4e83-876e-f32bbc75c75d",
+  "slug": "plastina-tverdosplavnaya-dnmg110408-pma-acp10e-po-stali-chistovaya-ah01670",
+  "name": "Пластина твердосплавная DNMG110408-PMA ACP10E по стали, чистовая",
+  "brand": null,
+  "sku": "ah01670",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 55°",
+   "Тип пластины": "DNMG",
+   "Вид обработки": "Чистовая",
+   "Размер пластины": "1104"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1b61924f-7214-46f5-85a6-304a18fc57a5",
+  "slug": "plastina-tverdosplavnaya-dnmg110408-pma-acp20b-po-stali-poluchistovaya-ah40078",
+  "name": "Пластина твердосплавная DNMG110408-PMA ACP20B по стали, получистовая",
+  "brand": null,
+  "sku": "ah40078",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 55°",
+   "Обрабатываемый материал": "Сталь",
+   "Вид обработки": "Получистовая",
+   "Размер пластины": "1104"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "709a9468-8e4d-4cc4-aaa1-f1c41b3d6865",
+  "slug": "plastina-tverdosplavnaya-dnmg150404-kma-ack20e-po-chugunu-poluchistovaya-ah01688",
+  "name": "Пластина твердосплавная DNMG150404-KMA ACK20E по чугуну, получистовая",
+  "brand": null,
+  "sku": "ah01688",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.4 мм",
+   "Тип пластины": "DNMG",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "1504"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d39a034b-9ec6-4307-813b-256a988eb1d3",
+  "slug": "plastina-tverdosplavnaya-dnmg150404-mt-wf8115-mi00468",
+  "name": "Пластина твердосплавная DNMG150404-MT WF8115",
+  "brand": null,
+  "sku": "mi00468",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.4 мм",
+   "Тип пластины": "DNMG",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "1504"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "74a283be-95f7-4cea-9193-694c5c0917a8",
+  "slug": "plastina-tverdosplavnaya-dnmg150404-mt-wf8125-mi00670",
+  "name": "Пластина твердосплавная DNMG150404-MT WF8125",
+  "brand": null,
+  "sku": "mi00670",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 55°",
+   "Радиус при вершине": "0.4 мм",
+   "Размер пластины": "1504",
+   "Тип пластины": "DNMG"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b57f2b7c-6ee6-454a-b660-5f2fe265f422",
+  "slug": "plastina-tverdosplavnaya-dnmg150404-pma-acp10e-po-stali-chistovaya-ah01672",
+  "name": "Пластина твердосплавная DNMG150404-PMA ACP10E по стали, чистовая",
+  "brand": null,
+  "sku": "ah01672",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "1504",
+   "Вид обработки": "Чистовая",
+   "Тип пластины": "DNMG"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aeaa5526-7870-4bf7-aee9-ba9db00be1b9",
+  "slug": "plastina-tverdosplavnaya-dnmg150404-pma-acp20e-po-stali-poluchistovaya-ah01673",
+  "name": "Пластина твердосплавная DNMG150404-PMA ACP20E по стали, получистовая",
+  "brand": null,
+  "sku": "ah01673",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Обрабатываемый материал": "Сталь",
+   "Вид обработки": "Получистовая",
+   "Тип пластины": "DNMG",
+   "Форма пластины": "Ромб 55°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5ac14607-36dd-44ee-aa4d-bf8527eddb0d",
+  "slug": "plastina-tverdosplavnaya-dnmg150408-kma-ack20e-po-chugunu-poluchistovaya-ah01690",
+  "name": "Пластина твердосплавная DNMG150408-KMA ACK20E по чугуну, получистовая",
+  "brand": null,
+  "sku": "ah01690",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DNMG",
+   "Вид обработки": "Получистовая",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "1504"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d5a85914-d8bd-4bde-ac21-a8ec344a1f56",
+  "slug": "plastina-tverdosplavnaya-dnmg150408-pma-acp10e-po-stali-chistovaya-ah01674",
+  "name": "Пластина твердосплавная DNMG150408-PMA ACP10E по стали, чистовая",
+  "brand": null,
+  "sku": "ah01674",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DNMG",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "1504",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "351c8bd0-cb3c-46d0-b912-53175e74a4a4",
+  "slug": "plastina-tverdosplavnaya-dnmg150412-kma-ack20e-po-chugunu-poluchistovaya-ah01692",
+  "name": "Пластина твердосплавная DNMG150412-KMA ACK20E по чугуну, получистовая",
+  "brand": null,
+  "sku": "ah01692",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 55°",
+   "Обрабатываемый материал": "Чугун",
+   "Тип пластины": "DNMG",
+   "Вид обработки": "Получистовая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "64d4db56-d44d-4fa8-9f41-c9611bfd6ca9",
+  "slug": "plastina-tverdosplavnaya-dnmg150412-pma-acp10e-po-stali-chistovaya-ah01677",
+  "name": "Пластина твердосплавная DNMG150412-PMA ACP10E по стали, чистовая",
+  "brand": null,
+  "sku": "ah01677",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "1504",
+   "Тип пластины": "DNMG",
+   "Форма пластины": "Ромб 55°",
+   "Радиус при вершине": "1.2 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5cf05c9b-f33d-40fa-aa8d-235e9f4e3afe",
+  "slug": "plastina-tverdosplavnaya-dnmg150412-pma-acp20e-po-stali-poluchistovaya-ah01678",
+  "name": "Пластина твердосплавная DNMG150412-PMA ACP20E по стали, получистовая",
+  "brand": null,
+  "sku": "ah01678",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "1.2 мм",
+   "Вид обработки": "Получистовая",
+   "Тип пластины": "DNMG",
+   "Форма пластины": "Ромб 55°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "20b1fa8b-d4cf-4aa8-90b3-263e01a7344c",
+  "slug": "plastina-tverdosplavnaya-dnmg150608-pma-acp10e-po-stali-chistovaya-ah01682",
+  "name": "Пластина твердосплавная DNMG150608-PMA ACP10E по стали, чистовая",
+  "brand": null,
+  "sku": "ah01682",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DNMG",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "1506",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "de64cfb6-d887-4eff-9c47-f05469647909",
+  "slug": "plastina-tverdosplavnaya-dnmg150612-pma-acp10e-po-stali-chistovaya-ah01685",
+  "name": "Пластина твердосплавная DNMG150612-PMA ACP10E по стали, чистовая",
+  "brand": null,
+  "sku": "ah01685",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "DNMG",
+   "Вид обработки": "Чистовая",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "1506"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bb7eaa73-2bc2-40ea-ae85-3c7a43ee57fe",
+  "slug": "plastina-tverdosplavnaya-lnmu0303zer-dz-dhq8030a-mi01398",
+  "name": "Пластина твердосплавная LNMU0303ZER-DZ DHQ8030A",
+  "brand": null,
+  "sku": "mi01398",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3f76588e-e9b0-4c0c-ab6b-fa9f7650ce37",
+  "slug": "plastina-tverdosplavnaya-scmt09t304-kma-ack20e-po-chugunu-poluchistovaya-ah01906",
+  "name": "Пластина твердосплавная SCMT09T304-KMA ACK20E по чугуну, получистовая",
+  "brand": null,
+  "sku": "ah01906",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SCMT",
+   "Форма пластины": "Квадрат",
+   "Обрабатываемый материал": "Чугун",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "55cef720-bf3d-46c6-8b35-8040afc0b777",
+  "slug": "plastina-tverdosplavnaya-scmt09t308-kma-ack10e-po-chugunu-chistovaya-ah01907",
+  "name": "Пластина твердосплавная SCMT09T308-KMA ACK10E по чугуну, чистовая",
+  "brand": null,
+  "sku": "ah01907",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.8 мм",
+   "Тип пластины": "SCMT",
+   "Размер пластины": "09T3",
+   "Обрабатываемый материал": "Чугун"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "24b9ce25-a7c3-4590-bad7-0be6746228fb",
+  "slug": "plastina-tverdosplavnaya-scmt09t308-kma-ack20e-po-chugunu-poluchistovaya-ah01908",
+  "name": "Пластина твердосплавная SCMT09T308-KMA ACK20E по чугуну, получистовая",
+  "brand": null,
+  "sku": "ah01908",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "09T3",
+   "Форма пластины": "Квадрат",
+   "Радиус при вершине": "0.8 мм",
+   "Тип пластины": "SCMT"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0a74bd35-425b-4a3c-a54b-c47094b4e77b",
+  "slug": "plastina-tverdosplavnaya-scmt120404-kma-ack10e-po-chugunu-chistovaya-ah01909",
+  "name": "Пластина твердосплавная SCMT120404-KMA ACK10E по чугуну, чистовая",
+  "brand": null,
+  "sku": "ah01909",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SCMT",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "1204",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "205caef5-811d-4776-a1a2-10fccca7e4bf",
+  "slug": "plastina-tverdosplavnaya-scmt120404-kma-ack20e-po-chugunu-poluchistovaya-ah01910",
+  "name": "Пластина твердосплавная SCMT120404-KMA ACK20E по чугуну, получистовая",
+  "brand": null,
+  "sku": "ah01910",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "1204",
+   "Тип пластины": "SCMT",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f8fae919-e23f-4121-8d89-afa88c412ff0",
+  "slug": "plastina-tverdosplavnaya-scmt120408-kma-ack20e-po-chugunu-poluchistovaya-ah01912",
+  "name": "Пластина твердосплавная SCMT120408-KMA ACK20E по чугуну, получистовая",
+  "brand": null,
+  "sku": "ah01912",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Обрабатываемый материал": "Чугун",
+   "Тип пластины": "SCMT",
+   "Форма пластины": "Квадрат",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "eb7e91a9-96c6-41c9-9d62-3324512edae1",
+  "slug": "plastina-tverdosplavnaya-scmt120408-pma-acp10e-po-stali-chistovaya-ah01903",
+  "name": "Пластина твердосплавная SCMT120408-PMA ACP10E по стали, чистовая",
+  "brand": null,
+  "sku": "ah01903",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "1204",
+   "Тип пластины": "SCMT",
+   "Форма пластины": "Квадрат",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f487a22e-5462-462c-adae-a0b702ca6cbb",
+  "slug": "plastina-tverdosplavnaya-scmt120408-psa-acp20b-po-stali-poluchistovaya-ah40370",
+  "name": "Пластина твердосплавная SCMT120408-PSA ACP20B по стали, получистовая",
+  "brand": null,
+  "sku": "ah40370",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SCMT",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "1204",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

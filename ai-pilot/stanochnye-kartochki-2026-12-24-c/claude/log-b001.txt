@@ -1,0 +1,63 @@
+=== START b001 (sonnet) 2026-12-24T16:11:17Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Все 35 карточек написаны, пропущенных нет (`skipped-b001.json` = `[]`). Обе проверки пройдены.
+
+- **check.ts:** 35/35 pass. Остались 35 предупреждений WARN «число не из данных товара». Это справочные диапазоны ER из статьи (ER16 — 0,5–10 мм, ER20 — 1–13, ER25 — 1–16, ER32 — 2–20) и диаметр соседнего номинала. Выдуманных цифр модели в текстах нет.
+- **check_dups.py:** повторяющихся предложений 0, запрещённых слов нет, все id на месте.
+
+Все 35 карточек — цанги ER16/20/25/32, из данных у них только серия и номинал. Поэтому тексты собраны по шаблону: формулировки чередуются, а номинал и серия стоят почти в каждом предложении. Дословных повторов между карточками нет. Но по структуре они похожи, и уникальны они за счёт номинала и места в диапазоне серии.
+
+Что в текстах: что цанга держит хвостовик номинала и чуть тоньше, какой инструмент берут под этот размер, граница серии и какая серия нужна выше, чистота конуса и гайки, что патрон должен быть той же серии. Комплектацию (гайка, патрон) я не утверждаю — отправляю к менеджеру, по разу на карточку.
+
+По ходу работы другой агент перезаписал общий файл в `/tmp/gen`. Мой генератор лежит в `/tmp/gen_c_b001/g.py`, а записывал я только `out-b001.json` и `skipped-b001.json`. На сайт ничего не писал, git не трогал.
+=== CLAUDE EXIT b001 rc=0 2026-12-24T16:13:52Z ===
+--- VERIFY check.ts b001 ---
+WARN canga-er20-01-bt07770 {"descriptionFull":"число 13 не из данных товара"}
+WARN canga-er20-02-bt07771 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er20-07-bt07776 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er20-09-bt07778 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er20-11-bt07780 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er20-13-bt07782 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er25-13-bt07795 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er25-14-bt07796 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er25-15-bt07797 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er32-11-bt07808 {"descriptionFull":"число 2 не из данных товара"}
+WARN canga-er32-17-bt07814 {"descriptionFull":"число 2 не из данных товара"}
+WARN canga-er32-19-bt07816 {"descriptionFull":"число 2 не из данных товара"}
+WARN canga-er16-01-bt07760 {"descriptionFull":"число 0.5 не из данных товара"}
+WARN canga-er20-10-bt07779 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er32-15-bt07812 {"descriptionFull":"число 2 не из данных товара"}
+WARN canga-er20-08-bt07777 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er25-09-bt07791 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er25-11-bt07793 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er32-13-bt07810 {"descriptionFull":"число 2 не из данных товара"}
+WARN canga-er20-03-bt07772 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er20-12-bt07781 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er25-16-bt07798 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er32-02-bt07799 {"descriptionFull":"число 20 не из данных товара"}
+WARN canga-er32-09-bt07806 {"descriptionFull":"число 2 не из данных товара"}
+WARN canga-er32-14-bt07811 {"descriptionFull":"число 2 не из данных товара"}
+WARN canga-er16-05-bt07764 {"descriptionFull":"число 0.5 не из данных товара"}
+WARN canga-er16-08-bt07767 {"descriptionFull":"число 0.5 не из данных товара"}
+WARN canga-er16-06-bt07765 {"descriptionFull":"число 0.5 не из данных товара"}
+WARN canga-er32-04-bt07801 {"descriptionFull":"число 2 не из данных товара"}
+WARN canga-er16-03-bt07762 {"descriptionFull":"число 0.5 не из данных товара"}
+WARN canga-er16-07-bt07766 {"descriptionFull":"число 0.5 не из данных товара"}
+WARN canga-er16-10-bt07769 {"descriptionFull":"число 0.5 не из данных товара"}
+WARN canga-er20-06-bt07775 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er25-02-bt07784 {"descriptionFull":"число 1 не из данных товара"}
+WARN canga-er25-12-bt07794 {"descriptionFull":"число 1 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b001 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": []
+}

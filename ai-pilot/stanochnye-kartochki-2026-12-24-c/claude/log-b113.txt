@@ -1,0 +1,58 @@
+=== START b113 (sonnet) 2026-12-25T11:10:13Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+You've hit your 5-hour limit · resets 3:50pm (UTC)
+=== CLAUDE EXIT b113 rc=1 2026-12-25T11:14:39Z ===
+--- VERIFY check.ts b113 ---
+metchik-m-r-m12h1-75-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00369u {"descriptionFull":"длина 732"}
+WARN metchik-m-r-m10h1-5-r6m5k5-dlya-skv-otverstii-gost-3266-81-tm31015 {"descriptionFull":"число 8.5 не из данных товара"}
+WARN metchik-m-r-m12h1-5-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-mt00368 {"descriptionFull":"число 1.75 не из данных товара"}
+WARN metchik-m-r-m10h1-5-r6m5-m2-gost-3266-81-dlya-gluh-s-proh-hv-upakovka-2-sht-mt00414u {"descriptionFull":"число 8.5 не из данных товара"}
+WARN metchik-m-r-m12h1-25-r6m5-m2-gost-3266-81-dlya-gluh-s-proh-hv-upakovka-2-sht-mt00415u {"descriptionFull":"число 1.5 не из данных товара"}
+WARN metchik-m-r-m12h1-25-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00367u {"descriptionFull":"число 10.8 не из данных товара"}
+WARN metchik-m-r-m18h2-0-r6m5-dlya-skv-s-proh-hv-upakovka-2-sht-ta00073u {"descriptionShort":"число 2.5 не из данных товара","descriptionFull":"число 2.5 не из данных товара"}
+WARN metchik-m-r-m45h4-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00685 {"descriptionFull":"число 4.5 не из данных товара"}
+WARN metchik-m-r-m5-0h0-8-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-upakovka-3-sht-mt00362u {"descriptionFull":"число 4.2 не из данных товара"}
+WARN metchik-m-r-m12h1-75-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-mt00369 {"descriptionFull":"число 1.5 не из данных товара"}
+WARN metchik-m-r-m22h1-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00087 {"descriptionFull":"число 2.5 не из данных товара"}
+WARN metchik-m-r-m22h1-5-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-mt00378 {"descriptionFull":"число 2.5 не из данных товара"}
+WARN metchik-m-r-m24h1-0-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00149 {"descriptionFull":"число 23 не из данных товара"}
+WARN metchik-m-r-m10h1-5-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-mt00366 {"descriptionFull":"число 8.5 не из данных товара"}
+WARN metchik-m-r-m14h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00078 {"descriptionFull":"число 2 не из данных товара"}
+WARN metchik-m-r-m25h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00524 {"descriptionFull":"число 24 не из данных товара"}
+WARN metchik-m-r-m36h1-5-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00165 {"descriptionFull":"число 34.5 не из данных товара"}
+WARN metchik-m-r-m45h4-0-r6m5-dlya-gluh-s-proh-hv-ta00352 {"descriptionFull":"число 41 не из данных товара"}
+WARN metchik-m-r-m12h1-5-r6m5-m2-gost-3266-81-dlya-gluh-s-proh-hv-upakovka-2-sht-mt00416u {"descriptionFull":"число 10.5 не из данных товара"}
+WARN metchik-m-r-m20h1-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00084 {"descriptionFull":"число 2.5 не из данных товара"}
+WARN metchik-m-r-m24h3-0-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00152 {"descriptionFull":"число 21 не из данных товара"}
+WARN metchik-m-r-m33h3-0-r6m5-dlya-gluh-s-proh-hv-ta00338 {"descriptionFull":"число 3.5 не из данных товара"}
+WARN metchik-m-r-m38h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00533 {"descriptionFull":"число 36.5 не из данных товара"}
+WARN metchik-m-r-m5-0h0-8-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00386u {"descriptionFull":"число 4.2 не из данных товара"}
+WARN metchik-m-r-m36h1-0-r6m5-dlya-gluh-s-proh-hv-ta00343 {"descriptionFull":"число 35 не из данных товара"}
+WARN metchik-m-r-m40h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00534 {"descriptionFull":"число 38.5 не из данных товара"}
+WARN metchik-m-r-m24h1-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00091 {"descriptionFull":"число 3 не из данных товара"}
+WARN metchik-m-r-m39h3-0-r6m5-dlya-gluh-s-proh-hv-ta00345 {"descriptionFull":"число 36 не из данных товара"}
+WARN metchik-m-r-m45h4-5-r6m5-dlya-skv-s-proh-hv-ta00107 {"descriptionFull":"число 4 не из данных товара"}
+WARN metchik-m-r-m48h4-5-r6m5-dlya-gluh-s-proh-hv-ta00604 {"descriptionFull":"число 45 не из данных товара"}
+WARN metchik-m-r-m22h2-0-r6m5-dlya-gluh-s-proh-hv-ta00331 {"descriptionFull":"число 2.5 не из данных товара"}
+WARN metchik-m-r-m33h1-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00104 {"descriptionFull":"число 32 не из данных товара"}
+WARN metchik-m-r-m33h3-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00107 {"descriptionFull":"число 3.5 не из данных товара"}
+WARN metchik-m-r-m52h4-0-r6m5-dlya-gluh-s-proh-hv-ta00361 {"descriptionFull":"число 48 не из данных товара"}
+WARN metchik-m-r-m10h1-5-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00366u {"descriptionFull":"число 8.5 не из данных товара"}
+WARN metchik-m-r-m12h1-75-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00369u {"descriptionFull":"число 10.2 не из данных товара"}
+34/35 pass
+--- VERIFY check_dups.py b113 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b113 ---

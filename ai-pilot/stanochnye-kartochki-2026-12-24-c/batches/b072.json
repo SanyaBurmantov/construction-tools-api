@@ -1,0 +1,986 @@
+[
+ {
+  "id": "d38c4ede-739c-4c63-a7c1-587a8adde0d5",
+  "slug": "sverlo-korpusnoe-tcap-25r-2-25d-db01545",
+  "name": "Сверло корпусное TCAP 25R 2.25D",
+  "brand": null,
+  "sku": "db01545",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 15,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "14a24dae-d7d8-487a-b19f-1ba35c9e5a85",
+  "slug": "perehodnik-pc12-m20-2-5-as00003",
+  "name": "Переходник PC12-M20*2.5",
+  "brand": null,
+  "sku": "as00003",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 14,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f970a491-d97b-4b2e-b8f3-6b42e43b1b48",
+  "slug": "sverlo-korpusnoe-13-0mm-c25-3d13-42sp05-db00393",
+  "name": "Сверло корпусное 13.0мм C25-3D13-42SP05",
+  "brand": null,
+  "sku": "db00393",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "25 мм",
+   "Пластины": "SP05",
+   "Диаметр": "13 мм",
+   "Глубина сверления": "3D"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c03f4c4e-1ae2-4ce5-9f59-0ebeabf405dc",
+  "slug": "sverlo-korpusnoe-14-0mm-ksd140-3d-s20-sp05-h13-db00453",
+  "name": "Сверло корпусное 14.0мм KSD140-3D-S20-SP05(H13)",
+  "brand": null,
+  "sku": "db00453",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "14 мм",
+   "Глубина сверления": "3D",
+   "Пластины": "SP05",
+   "Хвостовик": "20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "779a6af9-99f9-4ad6-809c-c17f7fa84cb0",
+  "slug": "sverlo-korpusnoe-14-0mm-ksd140-4d-s20-sp05-h13-db03300",
+  "name": "Сверло корпусное 14.0мм KSD140-4D-S20-SP05(H13)",
+  "brand": null,
+  "sku": "db03300",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "14 мм",
+   "Глубина сверления": "4D",
+   "Хвостовик": "20 мм",
+   "Пластины": "SP05"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b7bf38ab-81f2-4582-89e0-febb49f8c706",
+  "slug": "sverlo-korpusnoe-19-0mm-c25-2d19-41sp06-db00134",
+  "name": "Сверло корпусное 19.0мм C25-2D19-41SP06",
+  "brand": null,
+  "sku": "db00134",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "19 мм",
+   "Пластины": "SP06",
+   "Глубина сверления": "2D",
+   "Хвостовик": "25 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aea72b4b-7574-45d7-a170-dc1645916752",
+  "slug": "sverlo-korpusnoe-21-5mm-c25-3d21-5-68sp06-db00844",
+  "name": "Сверло корпусное 21.5мм C25-3D21.5-68SP06",
+  "brand": null,
+  "sku": "db00844",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Глубина сверления": "3D",
+   "Диаметр": "21.5 мм",
+   "Пластины": "SP06",
+   "Хвостовик": "25 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e1cf33a4-0284-4901-a855-bbd3e0c0f564",
+  "slug": "sverlo-korpusnoe-24-0mm-c25-2d24-51sp07-db00139",
+  "name": "Сверло корпусное 24.0мм C25-2D24-51SP07",
+  "brand": null,
+  "sku": "db00139",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "24 мм",
+   "Глубина сверления": "2D",
+   "Хвостовик": "25 мм",
+   "Пластины": "SP07"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e1804e3e-2db3-4a75-9e30-fd8bb97d81a3",
+  "slug": "sverlo-korpusnoe-28-0mm-c32-4d28-115sp07-db00893",
+  "name": "Сверло корпусное 28.0мм C32-4D28-115SP07",
+  "brand": null,
+  "sku": "db00893",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "28 мм",
+   "Хвостовик": "32 мм",
+   "Пластины": "SP07",
+   "Глубина сверления": "4D"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "76042b5a-3812-4221-b1f0-463d8f51ae30",
+  "slug": "sverlo-korpusnoe-34-0mm-c32-3d34-106sp09-db03340",
+  "name": "Сверло корпусное 34.0мм C32-3D34-106SP09",
+  "brand": null,
+  "sku": "db03340",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "32 мм",
+   "Пластины": "SP09",
+   "Диаметр": "34 мм",
+   "Глубина сверления": "3D"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ed6cf27f-e623-4782-a43c-f8d6c57000c2",
+  "slug": "sverlo-korpusnoe-tcap-32r-2-25d-db01546",
+  "name": "Сверло корпусное TCAP 32R 2.25D",
+  "brand": null,
+  "sku": "db01546",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 14,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "091c33d7-2467-4780-b280-cf5d5497b56b",
+  "slug": "sverlo-korpusnoe-13-5mm-c20-3d13-5-44sp05-db00836",
+  "name": "Сверло корпусное 13.5мм C20-3D13.5-44SP05",
+  "brand": null,
+  "sku": "db00836",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "13.5 мм",
+   "Глубина сверления": "3D",
+   "Хвостовик": "20 мм",
+   "Пластины": "SP05"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "94be20e6-3956-4e5c-b23f-1f5d17f4533d",
+  "slug": "sverlo-korpusnoe-29-0mm-c32-4d29-120sp09-db00895",
+  "name": "Сверло корпусное 29.0мм C32-4D29-120SP09",
+  "brand": null,
+  "sku": "db00895",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "29 мм",
+   "Хвостовик": "32 мм",
+   "Глубина сверления": "4D",
+   "Пластины": "SP09"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bd4a4176-a01b-410c-a3a1-71095204c0a0",
+  "slug": "sverlo-korpusnoe-39-0mm-c32-3d39-122sp011-db00181",
+  "name": "Сверло корпусное 39.0мм C32-3D39-122SP011",
+  "brand": null,
+  "sku": "db00181",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Глубина сверления": "3D",
+   "Диаметр": "39 мм",
+   "Хвостовик": "32 мм",
+   "Пластины": "SP11"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ca8035d2-0272-4119-8ce2-08e33e3b778b",
+  "slug": "sverlo-korpusnoe-50-0mm-c40-4d50-205sp14-db00927",
+  "name": "Сверло корпусное 50.0мм C40-4D50-205SP14",
+  "brand": null,
+  "sku": "db00927",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "40 мм",
+   "Диаметр": "50 мм",
+   "Глубина сверления": "4D",
+   "Пластины": "SP14"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "26aed061-d3f6-48e8-b0d1-5ffc31e3c299",
+  "slug": "sverlo-korpusnoe-tcap-12r-3d-db01549",
+  "name": "Сверло корпусное TCAP 12R 3D",
+  "brand": null,
+  "sku": "db01549",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Глубина сверления": "3D"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f1251920-314b-4522-bc58-7b630a4803d8",
+  "slug": "sverlo-korpusnoe-13-5mm-c20-4d13-5-57sp05-db00870",
+  "name": "Сверло корпусное 13.5мм C20-4D13.5-57SP05",
+  "brand": null,
+  "sku": "db00870",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "20 мм",
+   "Пластины": "SP05",
+   "Диаметр": "13.5 мм",
+   "Глубина сверления": "4D"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9bb0fa81-0031-42ef-b828-a00b629e3861",
+  "slug": "sverlo-korpusnoe-22-0mm-ksd220-3d-s25-sp07-h13-db00458",
+  "name": "Сверло корпусное 22.0мм KSD220-3D-S25-SP07(H13)",
+  "brand": null,
+  "sku": "db00458",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "22 мм",
+   "Хвостовик": "25 мм",
+   "Пластины": "SP07",
+   "Глубина сверления": "3D"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a1ee404e-2b4a-4ffa-a972-a33e046e5543",
+  "slug": "sverlo-korpusnoe-25-0mm-ksd250-3d-s25-sp07-h13-db00460",
+  "name": "Сверло корпусное 25.0мм KSD250-3D-S25-SP07(H13)",
+  "brand": null,
+  "sku": "db00460",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "25 мм",
+   "Диаметр": "25 мм",
+   "Пластины": "SP07",
+   "Глубина сверления": "3D"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "53e41865-8a78-465b-9dd7-1c6652a71037",
+  "slug": "sverlo-korpusnoe-27-0mm-c32-4d27-111sp07-db00891",
+  "name": "Сверло корпусное 27.0мм C32-4D27-111SP07",
+  "brand": null,
+  "sku": "db00891",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Пластины": "SP07",
+   "Хвостовик": "32 мм",
+   "Диаметр": "27 мм",
+   "Глубина сверления": "4D"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8f1d6882-8082-4dc9-afaa-e55be4ca56a6",
+  "slug": "sverlo-korpusnoe-29-0mm-c32-3d29-91sp09-db00171",
+  "name": "Сверло корпусное 29.0мм C32-3D29-91SP09",
+  "brand": null,
+  "sku": "db00171",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Пластины": "SP09",
+   "Диаметр": "29 мм",
+   "Глубина сверления": "3D",
+   "Хвостовик": "32 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a7fa25fb-c7f0-490c-9528-00713e441398",
+  "slug": "sverlo-korpusnoe-34-0mm-c32-4d34-140sp09-db00905",
+  "name": "Сверло корпусное 34.0мм C32-4D34-140SP09",
+  "brand": null,
+  "sku": "db00905",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Пластины": "SP09",
+   "Диаметр": "34 мм",
+   "Глубина сверления": "4D",
+   "Хвостовик": "32 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "37ae8faa-f0f1-4c4d-b8a0-d88d6b6d6f5d",
+  "slug": "sverlo-korpusnoe-10-0mm-ksd100-4d-s20-sp04-db00863",
+  "name": "Сверло корпусное 10.0мм KSD100-4D-S20-SP04",
+  "brand": null,
+  "sku": "db00863",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Глубина сверления": "4D",
+   "Пластины": "SP04",
+   "Диаметр": "10 мм",
+   "Хвостовик": "20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "03291f7f-4f00-41de-8f58-4d263f718ab2",
+  "slug": "sverlo-korpusnoe-15-0mm-c20-4d15-63sp05-db00695",
+  "name": "Сверло корпусное 15.0мм C20-4D15-63SP05",
+  "brand": null,
+  "sku": "db00695",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Пластины": "SP05",
+   "Диаметр": "15 мм",
+   "Глубина сверления": "4D",
+   "Хвостовик": "20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "218b7476-8445-45bb-b121-785b49597378",
+  "slug": "sverlo-korpusnoe-17-0mm-c25-5d17-88sp06-db03279",
+  "name": "Сверло корпусное 17.0мм C25-5D17-88SP06",
+  "brand": null,
+  "sku": "db03279",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "17 мм",
+   "Хвостовик": "25 мм",
+   "Глубина сверления": "5D",
+   "Пластины": "SP06"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "59eb0308-e161-4e9d-b4f4-4ae0c9c0e773",
+  "slug": "sverlo-korpusnoe-20-5mm-c25-3d20-5-65sp06-db00843",
+  "name": "Сверло корпусное 20.5мм C25-3D20.5-65SP06",
+  "brand": null,
+  "sku": "db00843",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Пластины": "SP06",
+   "Диаметр": "20.5 мм",
+   "Глубина сверления": "3D",
+   "Хвостовик": "25 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "513d5c45-4a36-4144-8822-ba108a5e415a",
+  "slug": "sverlo-korpusnoe-34-0mm-c32-2d34-72sp011-db00149",
+  "name": "Сверло корпусное 34.0мм C32-2D34-72SP011",
+  "brand": null,
+  "sku": "db00149",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Глубина сверления": "2D",
+   "Диаметр": "34 мм",
+   "Хвостовик": "32 мм",
+   "Пластины": "SP11"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9c2f18f4-e460-442b-8701-401a0f161fb9",
+  "slug": "sverlo-korpusnoe-35-0mm-c32-2d35-74sp011-db00150",
+  "name": "Сверло корпусное 35.0мм C32-2D35-74SP011",
+  "brand": null,
+  "sku": "db00150",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "35 мм",
+   "Глубина сверления": "2D",
+   "Хвостовик": "32 мм",
+   "Пластины": "SP11"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b832d135-879d-4ee4-9923-f85d7867876c",
+  "slug": "sverlo-korpusnoe-42-0mm-c40-3d42-131wc08-db00074",
+  "name": "Сверло корпусное 42.0мм C40-3D42-131WC08",
+  "brand": null,
+  "sku": "db00074",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "42 мм",
+   "Глубина сверления": "3D",
+   "Хвостовик": "40 мм",
+   "Пластины": "WC08"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7122d84d-eeb4-443c-94b6-bf9be4d0c05b",
+  "slug": "sverlo-korpusnoe-50-0mm-c40-2d50-105sp14-db00235",
+  "name": "Сверло корпусное 50.0мм C40-2D50-105SP14",
+  "brand": null,
+  "sku": "db00235",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "40 мм",
+   "Диаметр": "50 мм",
+   "Глубина сверления": "2D",
+   "Пластины": "SP14"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1a5c41ef-85ba-44a1-818c-6e4c31309c26",
+  "slug": "sverlo-korpusnoe-60mm-c40-4d60-248wc06-db03347",
+  "name": "Сверло корпусное 60мм C40-4D60-248WC06",
+  "brand": null,
+  "sku": "db03347",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "60 мм",
+   "Хвостовик": "40 мм",
+   "Глубина сверления": "4D",
+   "Пластины": "WC06"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ecda91ea-3e53-44c7-ac6a-140c36ac7330",
+  "slug": "sverlo-korpusnoe-60mm-c40-5d60-305wc06-db01474",
+  "name": "Сверло корпусное 60мм C40-5D60-305WC06",
+  "brand": null,
+  "sku": "db01474",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "60 мм",
+   "Пластины": "WC06",
+   "Глубина сверления": "5D",
+   "Хвостовик": "40 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0cbaf212-a436-44b6-8017-040dc8156c58",
+  "slug": "sverlo-korpusnoe-tcap-14r-2-25d-db01542",
+  "name": "Сверло корпусное TCAP 14R 2.25D",
+  "brand": null,
+  "sku": "db01542",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d96b79cc-01f9-4986-b544-1fa3397903b9",
+  "slug": "sverlo-korpusnoe-tcap-14r-3d-db01550",
+  "name": "Сверло корпусное TCAP 14R 3D",
+  "brand": null,
+  "sku": "db01550",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Глубина сверления": "3D"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "318c76ca-d23a-4df7-a685-7b2b1c53071d",
+  "slug": "sverlo-korpusnoe-tcap-16r-2-25d-db01543",
+  "name": "Сверло корпусное TCAP 16R 2.25D",
+  "brand": null,
+  "sku": "db01543",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "category": "Сверла корпусные",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла корпусные",
+  "stock": 11,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

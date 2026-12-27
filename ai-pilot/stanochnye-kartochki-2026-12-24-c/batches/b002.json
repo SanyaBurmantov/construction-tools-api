@@ -1,0 +1,1014 @@
+[
+ {
+  "id": "9d56cda8-1ed0-445b-b45f-af12d3d3d772",
+  "slug": "derzhavka-tokarnaya-msbnl2525m12-ht00479",
+  "name": "Державка токарная MSBNL2525M12",
+  "brand": null,
+  "sku": "ht00479",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Размер пластины": "12",
+   "Сечение державки": "25х25 мм",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "50921e61-507e-4456-9033-e81e32c9ee59",
+  "slug": "derzhavka-tokarnaya-sdqcl2020k11-ht00066",
+  "name": "Державка токарная SDQCL2020K11",
+  "brand": null,
+  "sku": "ht00066",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Исполнение": "Левая",
+   "Форма пластины": "Ромб 55°",
+   "Размер пластины": "11"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ad414eca-20eb-443c-9774-66a5318de4e4",
+  "slug": "derzhavka-tokarnaya-ssscl2525m09-ht00742",
+  "name": "Державка токарная SSSCL2525M09",
+  "brand": null,
+  "sku": "ht00742",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "25х25 мм",
+   "Размер пластины": "9",
+   "Исполнение": "Левая",
+   "Назначение": "Наружное точение"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bc60b08c-043a-463e-9d7d-1e02c39ff771",
+  "slug": "derzhavka-tokarnaya-msbnr3232p12-ht00471",
+  "name": "Державка токарная MSBNR3232P12",
+  "brand": null,
+  "sku": "ht00471",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "32х32 мм",
+   "Назначение": "Наружное точение",
+   "Исполнение": "Правая",
+   "Форма пластины": "Квадрат"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1a7ce0fa-a285-4825-aace-a6dd0b9009e3",
+  "slug": "derzhavka-tokarnaya-mtfnl3232p16-ht00545",
+  "name": "Державка токарная MTFNL3232P16",
+  "brand": null,
+  "sku": "ht00545",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Сечение державки": "32х32 мм",
+   "Исполнение": "Левая",
+   "Форма пластины": "Треугольник"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ed07e412-b704-45eb-9859-3d37ec5733c1",
+  "slug": "derzhavka-tokarnaya-mtgnl2020k16-ht00548",
+  "name": "Державка токарная MTGNL2020K16",
+  "brand": null,
+  "sku": "ht00548",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Сечение державки": "20х20 мм",
+   "Исполнение": "Левая",
+   "Форма пластины": "Треугольник"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d2b25a18-8222-4f43-bdc1-f5299f82a393",
+  "slug": "derzhavka-tokarnaya-cgbl2020k22-ht02073",
+  "name": "Державка токарная CGBL2020K22",
+  "brand": null,
+  "sku": "ht02073",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "20х20 мм",
+   "Назначение": "Отрезка и канавки",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4b3e30df-80ed-4eae-ae47-a1254362a0fb",
+  "slug": "derzhavka-tokarnaya-msbnl2020k12-ht00478",
+  "name": "Державка токарная MSBNL2020K12",
+  "brand": null,
+  "sku": "ht00478",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "12",
+   "Назначение": "Наружное точение",
+   "Сечение державки": "20х20 мм",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a3f8735a-fef5-4fa3-b4c9-82b1fffc875f",
+  "slug": "derzhavka-tokarnaya-msknl3232p12-ht00500",
+  "name": "Державка токарная MSKNL3232P12",
+  "brand": null,
+  "sku": "ht00500",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Левая",
+   "Назначение": "Наружное точение",
+   "Сечение державки": "32х32 мм",
+   "Размер пластины": "12"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ec75520a-66fa-44d0-8f6d-18ab90d6135a",
+  "slug": "derzhavka-tokarnaya-msknl3232p15-ht00501",
+  "name": "Державка токарная MSKNL3232P15",
+  "brand": null,
+  "sku": "ht00501",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "15",
+   "Сечение державки": "32х32 мм",
+   "Исполнение": "Левая",
+   "Назначение": "Наружное точение"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aeeb2ab4-1e81-4661-8553-d838b221ef43",
+  "slug": "derzhavka-tokarnaya-scbcl2020k09-ht00631",
+  "name": "Державка токарная SCBCL2020K09",
+  "brand": null,
+  "sku": "ht00631",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Форма пластины": "Ромб 80°",
+   "Сечение державки": "20х20 мм",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "23b5375b-110c-4749-af49-1966094a52ad",
+  "slug": "derzhavka-tokarnaya-stfcl2020k16-ht00749",
+  "name": "Державка токарная STFCL2020K16",
+  "brand": null,
+  "sku": "ht00749",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Левая",
+   "Назначение": "Наружное точение",
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "16"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "56571081-35e3-452d-9cea-198f127283d6",
+  "slug": "derzhavka-tokarnaya-stgcl2020k16-ht00755",
+  "name": "Державка токарная STGCL2020K16",
+  "brand": null,
+  "sku": "ht00755",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Размер пластины": "16",
+   "Сечение державки": "20х20 мм",
+   "Форма пластины": "Треугольник"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4145bafa-42d1-4b67-8307-91053a2be577",
+  "slug": "derzhavka-tokarnaya-mtfnl2525m16-ht00544",
+  "name": "Державка токарная MTFNL2525M16",
+  "brand": null,
+  "sku": "ht00544",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Левая",
+   "Назначение": "Наружное точение",
+   "Сечение державки": "25х25 мм",
+   "Форма пластины": "Треугольник"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cabdb58f-27a9-43cb-aea0-14c32a9ceb72",
+  "slug": "derzhavka-tokarnaya-mtfnr3232p16-ht00514",
+  "name": "Державка токарная MTFNR3232P16",
+  "brand": null,
+  "sku": "ht00514",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Правая",
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "16",
+   "Назначение": "Наружное точение"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "18a04a0f-c432-413a-802c-fc3844caad1f",
+  "slug": "derzhavka-tokarnaya-mtgnl3232p16-ht00550",
+  "name": "Державка токарная MTGNL3232P16",
+  "brand": null,
+  "sku": "ht00550",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Сечение державки": "32х32 мм",
+   "Исполнение": "Левая",
+   "Форма пластины": "Треугольник"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f7eb0417-db37-4133-a5a9-f149e6876756",
+  "slug": "derzhavka-tokarnaya-scbcl2525m09-ht00632",
+  "name": "Державка токарная SCBCL2525M09",
+  "brand": null,
+  "sku": "ht00632",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Сечение державки": "25х25 мм",
+   "Форма пластины": "Ромб 80°",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "37943af3-2f20-47c4-a2eb-e32881b89aff",
+  "slug": "derzhavka-tokarnaya-sracr1616h05-ht00727",
+  "name": "Державка токарная SRACR1616H05",
+  "brand": null,
+  "sku": "ht00727",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Правая",
+   "Назначение": "Наружное точение",
+   "Сечение державки": "16х16 мм",
+   "Размер пластины": "5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c07967b5-5c5a-47a9-b089-e42a383e1313",
+  "slug": "derzhavka-tokarnaya-ssbcl2020k09-ht00695",
+  "name": "Державка токарная SSBCL2020K09",
+  "brand": null,
+  "sku": "ht00695",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "20х20 мм",
+   "Форма пластины": "Квадрат",
+   "Исполнение": "Левая",
+   "Назначение": "Наружное точение"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "24be5ce8-177e-4a60-a66d-085bf3c57ff6",
+  "slug": "derzhavka-tokarnaya-stfcl2020k11-ht00748",
+  "name": "Державка токарная STFCL2020K11",
+  "brand": null,
+  "sku": "ht00748",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "11",
+   "Форма пластины": "Треугольник",
+   "Назначение": "Наружное точение",
+   "Сечение державки": "20х20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e422b7d7-193b-4beb-8dfe-350d2960e29e",
+  "slug": "derzhavka-tokarnaya-stgcl2020k11-ht00754",
+  "name": "Державка токарная STGCL2020K11",
+  "brand": null,
+  "sku": "ht00754",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Исполнение": "Левая",
+   "Размер пластины": "11",
+   "Сечение державки": "20х20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e37eee3a-3de9-4627-8924-7677dffe2b83",
+  "slug": "derzhavka-tokarnaya-wtjnl3232p16-ht00623",
+  "name": "Державка токарная WTJNL3232P16",
+  "brand": null,
+  "sku": "ht00623",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Исполнение": "Левая",
+   "Размер пластины": "16",
+   "Назначение": "Наружное точение",
+   "Сечение державки": "32х32 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7a03a8c3-8aa3-4e63-8546-6cca9588014b",
+  "slug": "derzhavka-tokarnaya-cgbl2020k16-ht01449",
+  "name": "Державка токарная CGBL2020K16",
+  "brand": null,
+  "sku": "ht01449",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "20х20 мм",
+   "Исполнение": "Левая",
+   "Назначение": "Отрезка и канавки"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7b9961a8-e297-4e1e-9ae7-90c50054376a",
+  "slug": "derzhavka-tokarnaya-mcknl2525m12-ht00416",
+  "name": "Державка токарная MCKNL2525M12",
+  "brand": null,
+  "sku": "ht00416",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "25х25 мм",
+   "Размер пластины": "12",
+   "Назначение": "Наружное точение",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "46cbb79f-ffef-40f1-bf46-2a71eaaaa499",
+  "slug": "derzhavka-tokarnaya-mcknr3232p16-ht00396",
+  "name": "Державка токарная MCKNR3232P16",
+  "brand": null,
+  "sku": "ht00396",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Исполнение": "Правая",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "16"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3e34c500-dff3-420a-91c0-4a3c68451949",
+  "slug": "derzhavka-tokarnaya-mtjnl3232p16-ht00556",
+  "name": "Державка токарная MTJNL3232P16",
+  "brand": null,
+  "sku": "ht00556",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "32х32 мм",
+   "Исполнение": "Левая",
+   "Назначение": "Наружное точение",
+   "Форма пластины": "Треугольник"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "23fb27df-18ce-4621-bff8-600d5215c2d1",
+  "slug": "derzhavka-tokarnaya-sckcl2525m12-ht00638",
+  "name": "Державка токарная SCKCL2525M12",
+  "brand": null,
+  "sku": "ht00638",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Исполнение": "Левая",
+   "Размер пластины": "12",
+   "Сечение державки": "25х25 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3daca3e5-5e17-4edc-9ac6-68a8faeaa016",
+  "slug": "derzhavka-tokarnaya-srgcl2020k08-ht00843",
+  "name": "Державка токарная SRGCL2020K08",
+  "brand": null,
+  "sku": "ht00843",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "20х20 мм",
+   "Размер пластины": "8",
+   "Назначение": "Наружное точение",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "907cdf87-7964-4fc6-a618-b76824dc0675",
+  "slug": "derzhavka-tokarnaya-svqbl1616h11-ht00860",
+  "name": "Державка токарная SVQBL1616H11",
+  "brand": null,
+  "sku": "ht00860",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "16х16 мм",
+   "Назначение": "Наружное точение",
+   "Исполнение": "Левая",
+   "Форма пластины": "Ромб 35°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f3bbcb54-5183-4993-8b16-b7810b16f59a",
+  "slug": "derzhavka-tokarnaya-svqbl1616h16-ht00861",
+  "name": "Державка токарная SVQBL1616H16",
+  "brand": null,
+  "sku": "ht00861",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Сечение державки": "16х16 мм",
+   "Форма пластины": "Ромб 35°",
+   "Размер пластины": "16"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f946dc35-8e69-41b8-bace-e0b1a51b30af",
+  "slug": "derzhavka-tokarnaya-svqbl2020k16-ht00862",
+  "name": "Державка токарная SVQBL2020K16",
+  "brand": null,
+  "sku": "ht00862",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "16",
+   "Назначение": "Наружное точение",
+   "Сечение державки": "20х20 мм",
+   "Исполнение": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e4ccda74-1d24-4ece-b493-b496707de88a",
+  "slug": "derzhavka-tokarnaya-cgbl2525m22-ht02075",
+  "name": "Державка токарная CGBL2525M22",
+  "brand": null,
+  "sku": "ht02075",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "25х25 мм",
+   "Исполнение": "Левая",
+   "Назначение": "Отрезка и канавки"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8f8067eb-d3a2-41b5-b3a2-27b3040acfe8",
+  "slug": "derzhavka-tokarnaya-mcknl3232p16-ht00418",
+  "name": "Державка токарная MCKNL3232P16",
+  "brand": null,
+  "sku": "ht00418",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "32х32 мм",
+   "Исполнение": "Левая",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "16"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "95a2b1dd-bb79-4304-a878-d3c6f8cbd386",
+  "slug": "derzhavka-tokarnaya-mtfnl2020k16-ht00543",
+  "name": "Державка токарная MTFNL2020K16",
+  "brand": null,
+  "sku": "ht00543",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Сечение державки": "20х20 мм",
+   "Исполнение": "Левая",
+   "Назначение": "Наружное точение",
+   "Форма пластины": "Треугольник"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d4f00dae-a6b6-4bc4-b369-eb2e1fcbd486",
+  "slug": "derzhavka-tokarnaya-sckcl2020k12-ht00637",
+  "name": "Державка токарная SCKCL2020K12",
+  "brand": null,
+  "sku": "ht00637",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "category": "Державки для наружного точения",
+  "categoryTrail": "Металлорежущий инструмент > Токарные державки > Державки для наружного точения",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Наружное точение",
+   "Сечение державки": "20х20 мм",
+   "Исполнение": "Левая",
+   "Форма пластины": "Ромб 80°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

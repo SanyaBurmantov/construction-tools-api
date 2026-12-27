@@ -1,0 +1,942 @@
+[
+ {
+  "id": "3c144f16-a67d-47cf-9b4d-e17d9bd84938",
+  "slug": "canga-er32-12-bt07809",
+  "name": "Цанга ER32-12",
+  "brand": null,
+  "sku": "бт07809",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "12 мм",
+   "Серия": "ER32"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4a3f7f49-dc93-4b5e-8eed-612a8ad9ccf1",
+  "slug": "canga-er20-04-bt07773",
+  "name": "Цанга ER20-04",
+  "brand": null,
+  "sku": "бт07773",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER20",
+   "Диаметр зажима": "4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ce696ffe-01fb-4210-9719-b10ed1ff3db0",
+  "slug": "canga-er25-01-bt07783",
+  "name": "Цанга ER25-01",
+  "brand": null,
+  "sku": "бт07783",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER25",
+   "Диаметр зажима": "1 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "820f05f6-3211-462b-8a02-c46cfb43af3f",
+  "slug": "canga-er32-03-bt07800",
+  "name": "Цанга ER32-03",
+  "brand": null,
+  "sku": "бт07800",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER32",
+   "Диаметр зажима": "3 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6ed4e969-d670-4349-823a-29f76056b985",
+  "slug": "canga-er32-18-bt07815",
+  "name": "Цанга ER32-18",
+  "brand": null,
+  "sku": "бт07815",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "18 мм",
+   "Серия": "ER32"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0feb54c9-bb2d-470d-af21-4ee825606656",
+  "slug": "nabor-cang-er11-1-7mm-13pcs-plastik-keis-cb20003",
+  "name": "Набор цанг ER11 (1-7mm) -13pcs пластик.кейс",
+  "brand": null,
+  "sku": "cb20003",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 18,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9b5bf38b-bfdf-4dd9-a397-8a3f74bfbdc7",
+  "slug": "canga-er20-05-bt07774",
+  "name": "Цанга ER20-05",
+  "brand": null,
+  "sku": "бт07774",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "5 мм",
+   "Серия": "ER20"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a418ab9a-b0a0-499f-be91-5161926a221e",
+  "slug": "canga-er32-05-bt07802",
+  "name": "Цанга ER32-05",
+  "brand": null,
+  "sku": "бт07802",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER32",
+   "Диаметр зажима": "5 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9bc8fc2f-b441-4bb7-aae2-f3ad650f2fdf",
+  "slug": "canga-er32-08-bt07805",
+  "name": "Цанга ER32-08",
+  "brand": null,
+  "sku": "бт07805",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "8 мм",
+   "Серия": "ER32"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ac59d802-729f-45a2-9f4a-4733a1ad7736",
+  "slug": "canga-er25-03-bt07785",
+  "name": "Цанга ER25-03",
+  "brand": null,
+  "sku": "бт07785",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER25",
+   "Диаметр зажима": "3 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "20d65ca8-3885-481b-b65b-d5e20dcb5623",
+  "slug": "canga-er25-05-bt07787",
+  "name": "Цанга ER25-05",
+  "brand": null,
+  "sku": "бт07787",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER25",
+   "Диаметр зажима": "5 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9ae7d01c-8e86-4fff-b867-7517014c9147",
+  "slug": "canga-er25-07-bt07789",
+  "name": "Цанга ER25-07",
+  "brand": null,
+  "sku": "бт07789",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "7 мм",
+   "Серия": "ER25"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "84e5f871-3151-405c-8026-75e59dec239f",
+  "slug": "canga-er40-17-0mm-cb10017",
+  "name": "Цанга ER40 17.0мм",
+  "brand": null,
+  "sku": "cb10017",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "17 мм",
+   "Серия": "ER40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "41c4c005-3195-42e7-bc1b-a22b7bfbef69",
+  "slug": "canga-er25-04-bt07786",
+  "name": "Цанга ER25-04",
+  "brand": null,
+  "sku": "бт07786",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER25",
+   "Диаметр зажима": "4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "387d1c5b-d265-4ee2-984c-46ef3afdb7cb",
+  "slug": "canga-er25-10-bt07792",
+  "name": "Цанга ER25-10",
+  "brand": null,
+  "sku": "бт07792",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER25",
+   "Диаметр зажима": "10 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "eddd43b7-94c1-423c-8986-51acc1e60115",
+  "slug": "canga-er16-04-bt07763",
+  "name": "Цанга ER16-04",
+  "brand": null,
+  "sku": "бт07763",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "4 мм",
+   "Серия": "ER16"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c3a2a25c-ce35-4097-a617-f53a2750dd7d",
+  "slug": "canga-er32-07-bt07804",
+  "name": "Цанга ER32-07",
+  "brand": null,
+  "sku": "бт07804",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER32",
+   "Диаметр зажима": "7 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "011947d8-47aa-490a-88da-fa3d5433bc2f",
+  "slug": "canga-er32-16-bt07813",
+  "name": "Цанга ER32-16",
+  "brand": null,
+  "sku": "бт07813",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER32",
+   "Диаметр зажима": "16 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ea171b60-fe8d-44e4-b052-83eb3e1c639c",
+  "slug": "canga-er40-21-0mm-cb10021",
+  "name": "Цанга ER40 21.0мм",
+  "brand": null,
+  "sku": "cb10021",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "21 мм",
+   "Серия": "ER40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "94604237-74d9-4271-bc98-4511da3fb022",
+  "slug": "canga-er25-08-bt07790",
+  "name": "Цанга ER25-08",
+  "brand": null,
+  "sku": "бт07790",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER25",
+   "Диаметр зажима": "8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4013ee14-af18-47fd-a4f0-26c9c23ae21d",
+  "slug": "canga-er32-20-bt07817",
+  "name": "Цанга ER32-20",
+  "brand": null,
+  "sku": "бт07817",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER32",
+   "Диаметр зажима": "20 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "73b93f87-9e8b-4377-88a9-80f6232970db",
+  "slug": "canga-er40-15-0mm-cb10015",
+  "name": "Цанга ER40 15.0мм",
+  "brand": null,
+  "sku": "cb10015",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "15 мм",
+   "Серия": "ER40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "19845d7f-7635-4921-8caf-e8ac6fa41fe8",
+  "slug": "canga-er32-10-bt07807",
+  "name": "Цанга ER32-10",
+  "brand": null,
+  "sku": "бт07807",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "10 мм",
+   "Серия": "ER32"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3e19dc78-0856-4c36-82c5-a23998aa2311",
+  "slug": "canga-er32-19-pogreshnost-0-005-cb30054",
+  "name": "Цанга ER32-19 (погрешность 0.005）",
+  "brand": null,
+  "sku": "cb30054",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "19 мм",
+   "Серия": "ER32"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a5f58acb-65dd-45ee-90e0-f89c00ddb256",
+  "slug": "canga-er40-23-0mm-cb10023",
+  "name": "Цанга ER40 23.0мм",
+  "brand": null,
+  "sku": "cb10023",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "23 мм",
+   "Серия": "ER40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3abaec5b-5232-45db-8cf0-89cd092e31a3",
+  "slug": "canga-er40-7-0mm-cb10007",
+  "name": "Цанга ER40 7.0мм",
+  "brand": null,
+  "sku": "cb10007",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "7 мм",
+   "Серия": "ER40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "17c9c90e-015d-4cd8-8ec1-d0c7744a106a",
+  "slug": "canga-er16-3-pogreshnost-0-005-cb30005",
+  "name": "Цанга ER16-3 (погрешность 0.005）",
+  "brand": null,
+  "sku": "cb30005",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "3 мм",
+   "Серия": "ER16"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dc9a9954-3ce5-4fd1-a395-1573eb56eb2e",
+  "slug": "canga-er32-11-0mm-cb00011",
+  "name": "Цанга ER32 11.0мм",
+  "brand": null,
+  "sku": "cb00011",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER32",
+   "Диаметр зажима": "11 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4603591e-9683-4c6a-9f7c-3f227a0112e8",
+  "slug": "canga-er32-2-5mm-cb00002",
+  "name": "Цанга ER32 2.5мм",
+  "brand": null,
+  "sku": "cb00002",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER32",
+   "Диаметр зажима": "2.5 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cb9c6433-3d27-4a28-8f2e-6e2c2d3c4148",
+  "slug": "canga-er16-3-5-pogreshnost-0-005-cb30006",
+  "name": "Цанга ER16-3.5 (погрешность 0.005）",
+  "brand": null,
+  "sku": "cb30006",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER16",
+   "Диаметр зажима": "3.5 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "347397fd-3778-460c-b88c-09cc0a4a5ae8",
+  "slug": "canga-er32-15-pogreshnost-0-005-cb30050",
+  "name": "Цанга ER32-15 (погрешность 0.005）",
+  "brand": null,
+  "sku": "cb30050",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Серия": "ER32",
+   "Диаметр зажима": "15 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d5870292-a2b8-4750-9c3e-821498f25577",
+  "slug": "canga-er32-17-pogreshnost-0-005-cb30052",
+  "name": "Цанга ER32-17 (погрешность 0.005）",
+  "brand": null,
+  "sku": "cb30052",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Диаметр зажима": "17 мм",
+   "Серия": "ER32"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "91cde709-68f2-4b25-9a6a-3d68f639ad04",
+  "slug": "canga-ers32-06-rezinovoe-uplotnenie-bt08129",
+  "name": "Цанга ERS32-06 резиновое уплотнение",
+  "brand": null,
+  "sku": "бт08129",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 1,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "08f69a94-390f-40fe-a8c4-302f4aa7f72d",
+  "slug": "canga-gidravlicheskaya-hy20-04-germetichnaya-bt07219",
+  "name": "Цанга гидравлическая HY20-04 герметичная",
+  "brand": null,
+  "sku": "бт07219",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "category": "Цанги",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Цанги",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Серия": "HY20"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "22557d7d-2865-485f-bb0c-5a7ac4f426b0",
+  "slug": "patron-cangovyi-mta2-er16m-50-20crmnti-bt07585",
+  "name": "Патрон цанговый MTA2-ER16M-50 20CrMnTi",
+  "brand": null,
+  "sku": "бт07585",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "category": "Патроны цанговые MT",
+  "categoryTrail": "Станочная оснастка и приспособления > Патроны цанговые > Патроны цанговые MT",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ2",
+   "Крепление конуса": "Лапка",
+   "Цанга": "ER16",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "bb43457f-c369-4477-8ffb-b15ecc602852",
+  "slug": "metchik-m-r-m5-0h0-8-r6m5k5-hss-e-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40045",
+  "name": "Метчик м/р М5,0х0,8 Р6М5К5/HSS-E DIN371 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40045",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 275,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5К5",
+   "Резьба": "М5х0.8",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6f0e1f44-acd2-41f3-9ca7-005d289aecf2",
+  "slug": "metchik-m-r-m10h1-5-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40091",
+  "name": "Метчик м/р М10х1,5 Р6М5/М2 ГОСТ 3266-81 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40091",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 268,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5f2efbc9-d248-4aea-b5ac-df2f96b1823a",
+  "slug": "metchik-m-r-m5-0h0-8-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40049",
+  "name": "Метчик м/р М5,0х0,8 Р6М5К5/HSS-E ГОСТ 3266-81 TiCN, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40049",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 268,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5К5",
+   "Резьба": "М5х0.8",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cb335f22-89e5-4b50-8943-016ea4ce022b",
+  "slug": "metchik-m-r-m10h1-5-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40090",
+  "name": "Метчик м/р М10х1,5 Р6М5К5/HSS-E ГОСТ 3266-81 TiCN, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40090",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 264,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.5",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0558b5b1-62ea-4611-bbe3-3d929cf22003",
+  "slug": "metchik-m-r-m8-0h1-25-r6m5k5-hss-e-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40068",
+  "name": "Метчик м/р М8,0х1,25 Р6М5К5/HSS-E DIN371 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40068",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 262,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М8х1.25",
+   "Отверстие": "Сквозное",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f86ded31-beea-4586-ba15-4b15107e386e",
+  "slug": "metchik-m-r-m3-0h0-5-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40029",
+  "name": "Метчик м/р М3,0х0,5 Р6М5К5/HSS-E ГОСТ 3266-81 TiCN, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40029",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 250,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 3266-81",
+   "Резьба": "М3х0.5",
+   "Марка стали": "Р6М5К5",
+   "Покрытие": "TiCN"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "20b8f17e-f79d-4a1c-9a9e-60dfdd64fcc7",
+  "slug": "metchik-m-r-m8-0h1-25-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40073",
+  "name": "Метчик м/р М8,0х1,25 Р6М5/М2 ГОСТ 3266-81 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40073",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 242,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Резьба": "М8х1.25",
+   "Направление резьбы": "Правая",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "89a747f3-abfb-4a64-b7ef-2f794d9cebd3",
+  "slug": "metchik-m-r-m14h2-0-r6m5k5-hss-e-din376-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40113",
+  "name": "Метчик м/р М14х2,0 Р6М5К5/HSS-E DIN376 TiCN, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40113",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 238,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М14х2"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "847d90c7-7200-4d86-9bcb-d4866b1a9107",
+  "slug": "metchik-m-r-m8-0h1-25-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40072",
+  "name": "Метчик м/р М8,0х1,25 Р6М5К5/HSS-E ГОСТ 3266-81 TiCN, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40072",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 238,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М8х1.25",
+   "Покрытие": "TiCN",
+   "Стандарт": "ГОСТ 3266-81",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "20423ee4-f923-4a90-aefd-82336ff7c6f5",
+  "slug": "metchik-m-r-m6-0h1-0-r6m5k5-6h-iso529-gost3266-81-s-pryamoi-kanavkoi-s-podtochkoi-mt00044",
+  "name": "Метчик м/р М6,0х1,0 Р6М5К5 6H ISO529 ГОСТ3266-81, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "мт00044",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 216,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М6х1",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d14e1ad6-8352-4239-8050-b0d796f42f83",
+  "slug": "metchik-m-r-m2-0h0-4-r6m5-m2-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40006",
+  "name": "Метчик м/р М2,0х0,4 Р6М5/М2 DIN371 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40006",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 215,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М2х0.4",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c1ead721-f803-4301-b09f-d691672e67e4",
+  "slug": "metchik-m-r-m2-0h0-4-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40009",
+  "name": "Метчик м/р М2,0х0,4 Р6М5К5/HSS-E ГОСТ 3266-81 TiCN, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40009",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 207,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М2х0.4",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f22d0fb5-a22b-4060-8cfd-e149931dca8b",
+  "slug": "metchik-m-r-m12h1-25-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40239",
+  "name": "Метчик м/р М12х1,25 Р6М5/М2 ГОСТ 3266-81 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40239",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 200,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Резьба": "М12х1.25",
+   "Направление резьбы": "Правая",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "71662e62-b0bc-4c19-8100-1dccd845bb28",
+  "slug": "metchik-m-r-m10h1-25-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40237",
+  "name": "Метчик м/р М10х1,25 Р6М5/М2 ГОСТ 3266-81 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40237",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 199,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Резьба": "М10х1.25",
+   "Стандарт": "ГОСТ 3266-81",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bc2fc23d-9618-4b1a-8722-df55ab6c0e21",
+  "slug": "metchik-m-r-m20h2-5-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40158",
+  "name": "Метчик м/р М20х2,5 Р6М5/М2 ГОСТ 3266-81 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40158",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 198,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5",
+   "Резьба": "М20х2.5",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "335957d3-0aa1-4b47-8bff-1a4331256d9c",
+  "slug": "metchik-m-r-m14h2-0-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40118",
+  "name": "Метчик м/р М14х2,0 Р6М5/М2 ГОСТ 3266-81 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40118",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 195,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М14х2",
+   "Марка стали": "Р6М5",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b67b265f-6fa6-404a-a10f-e6fe49461e4e",
+  "slug": "metchik-m-r-m18h2-5-r6m5k5-hss-e-din376-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40141",
+  "name": "Метчик м/р М18х2,5 Р6М5К5/HSS-E DIN376 TiCN, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40141",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 195,
+  "orderNote": null,
+  "specs": {
+   "Покрытие": "TiCN",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М18х2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1552f243-6644-4395-b4cc-16d2890c520d",
+  "slug": "metchik-m-r-m16h2-0-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40133",
+  "name": "Метчик м/р М16х2,0 Р6М5К5/HSS-E ГОСТ 3266-81 TiCN, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40133",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 194,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 3266-81",
+   "Резьба": "М16х2",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c1dfa144-15a8-45b6-a197-939e42bc3bbb",
+  "slug": "metchik-m-r-m20h2-5-r6m5k5-hss-e-din376-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40153",
+  "name": "Метчик м/р М20х2,5 Р6М5К5/HSS-E DIN376 TiCN, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40153",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 187,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5",
+   "Покрытие": "TiCN",
+   "Резьба": "М20х2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9013b78d-bc22-4e7c-9e47-dbb64e0199fa",
+  "slug": "metchik-m-r-m10h1-5-r6m5k5-hss-e-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40086",
+  "name": "Метчик м/р М10х1,5 Р6М5К5/HSS-E DIN371 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40086",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 186,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Резьба": "М10х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7e896bf8-1bc5-43bd-818e-496f8d6a9a52",
+  "slug": "metchik-m-r-m16h2-0-r6m5k5-hss-e-din376-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40195",
+  "name": "Метчик м/р М16х2,0 Р6М5К5/HSS-E DIN376 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40195",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 184,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М16х2",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c75040b8-df4f-41d7-a73d-91cc32091655",
+  "slug": "metchik-m-r-m3-0h0-5-r6m5-m2-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40026",
+  "name": "Метчик м/р М3,0х0,5 Р6М5/М2 DIN371 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40026",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 180,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Резьба": "М3х0.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9da0c774-7cdf-40d2-bbf6-491280ab0a9c",
+  "slug": "metchik-m-r-m16h2-0-r6m5k5-6h-iso529-gost3266-81-s-pryamoi-kanavkoi-s-podtochkoi-mt00056",
+  "name": "Метчик м/р М16х2,0 Р6М5К5 6H ISO529 ГОСТ3266-81, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "мт00056",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 173,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Стандарт": "ГОСТ 3266-81",
+   "Резьба": "М16х2",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "21d34e57-92ae-4f3c-9146-607c5033c715",
+  "slug": "metchik-m-r-m12h1-75-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40102",
+  "name": "Метчик м/р М12х1,75 Р6М5/М2 ГОСТ 3266-81 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40102",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 165,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 3266-81",
+   "Резьба": "М12х1.75"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b40d8550-7fb2-4993-9721-3ba85442db34",
+  "slug": "metchik-m-r-m14h2-0-r6m5-m2-din376-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40114",
+  "name": "Метчик м/р М14х2,0 Р6М5/М2 DIN376 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40114",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 165,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Отверстие": "Сквозное",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М14х2"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "361fd269-fc1a-49c4-8e79-ee7d3664b6c4",
+  "slug": "metchik-m-r-m2-5h0-45-r6m5k5-hss-e-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40015",
+  "name": "Метчик м/р М2,5х0,45 Р6М5К5/HSS-E DIN371 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40015",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 165,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М2.5х0.45",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "705047b5-ccc7-4b0e-b487-ecad6bbdca2b",
+  "slug": "metchik-m-r-m12h1-75-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40101",
+  "name": "Метчик м/р М12х1,75 Р6М5К5/HSS-E ГОСТ 3266-81 TiCN, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40101",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 164,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М12х1.75",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "71c0b213-9949-4a05-b597-097cdc9cdb00",
+  "slug": "metchik-m-r-m5-0h0-8-r6m5-m2-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40046",
+  "name": "Метчик м/р М5,0х0,8 Р6М5/М2 DIN371 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40046",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 162,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Резьба": "М5х0.8",
+   "Отверстие": "Сквозное",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fd1462f3-e187-4acd-b6a4-f32bc314807c",
+  "slug": "metchik-m-r-m12h1-75-r6m5-m2-din376-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40098",
+  "name": "Метчик м/р М12х1,75 Р6М5/М2 DIN376 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40098",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 155,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М12х1.75",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9f1f46f3-ecaf-4322-a35c-e8ca74b6a6e0",
+  "slug": "metchik-m-r-m6-0h1-0-r6m5-m2-gost-3266-81-black-oxide-s-pryam-kanav-s-podtochkoi-upakovka-2sht-tn40060u",
+  "name": "Метчик м/р М6,0х1,0 Р6М5/М2 ГОСТ 3266-81 BLACK OXIDE, с прям.канав., с подточкой (УПАКОВКА 2шт)",
+  "brand": null,
+  "sku": "tn40060у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 150,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Стандарт": "ГОСТ 3266-81",
+   "Резьба": "М6х1",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3b70cfc3-1161-423f-9541-44dfd73ab01e",
+  "slug": "metchik-m-r-m18h2-5-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40146",
+  "name": "Метчик м/р М18х2,5 Р6М5/М2 ГОСТ 3266-81 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40146",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 147,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 3266-81",
+   "Резьба": "М18х2.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "816ad780-67f2-4980-a4b8-fa602fa86bed",
+  "slug": "metchik-m-r-m22h2-5-r6m5k5-hss-e-din376-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40161",
+  "name": "Метчик м/р М22х2,5 Р6М5К5/HSS-E DIN376 TiCN, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40161",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 140,
+  "orderNote": null,
+  "specs": {
+   "Покрытие": "TiCN",
+   "Резьба": "М22х2.5",
+   "Отверстие": "Сквозное",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "75457b5e-abf7-4bf8-a328-b451d8b56ea8",
+  "slug": "metchik-m-r-m8-0h1-25-r6m5-m2-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40069",
+  "name": "Метчик м/р М8,0х1,25 Р6М5/М2 DIN371 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40069",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 137,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М8х1.25",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8e579ced-3541-476d-9d8c-c7ac669f6001",
+  "slug": "metchik-m-r-m10h1-5-r6m5-m2-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40087",
+  "name": "Метчик м/р М10х1,5 Р6М5/М2 DIN371 BLACK OXIDE, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40087",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 133,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3827874d-4575-4f56-81f6-90909da31689",
+  "slug": "metchik-m-r-m2-5h0-45-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40019",
+  "name": "Метчик м/р М2,5х0,45 Р6М5К5/HSS-E ГОСТ 3266-81 TiCN, с прямой канавкой, с подточкой",
+  "brand": null,
+  "sku": "tn40019",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "category": "Метчики метрические прямая канавка с подточкой",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические прямая канавка с подточкой",
+  "stock": 119,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М2.5х0.45",
+   "Покрытие": "TiCN",
+   "Стандарт": "ГОСТ 3266-81"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

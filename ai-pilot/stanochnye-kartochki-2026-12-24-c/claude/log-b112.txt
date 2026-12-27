@@ -1,0 +1,109 @@
+=== START b112 (sonnet) 2026-12-25T11:09:44Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+You've hit your 5-hour limit · resets 3:50pm (UTC)
+=== CLAUDE EXIT b112 rc=1 2026-12-25T11:15:05Z ===
+--- VERIFY check.ts b112 ---
+metchik-m-r-m30h3-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00102 {"descriptionFull":"длина 721"}
+metchik-m-r-m24h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00092 {"descriptionFull":"длина 728"}
+metchik-m-r-m36h3-0-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00167 {"descriptionFull":"длина 730"}
+metchik-m-r-m14h2-0-dlya-skv-s-proh-hv-r6m5-m2-gost-3266-81-ta00529 {"descriptionFull":"длина 728"}
+metchik-m-r-m28h3-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00530 {"descriptionFull":"длина 692"}
+metchik-m-r-m32h3-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00531 {"descriptionFull":"длина 731"}
+metchik-m-r-m25h2-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00525 {"descriptionFull":"длина 681"}
+metchik-m-r-m45h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00116 {"descriptionFull":"длина 741"}
+metchik-m-r-m30h1-5-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00156 {"descriptionFull":"длина 700"}
+metchik-m-r-m26h2-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00527 {"descriptionFull":"длина 690"}
+metchik-m-r-m39h4-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00113 {"descriptionFull":"длина 731"}
+metchik-m-r-m22h2-5-dlya-skv-s-proh-hv-r6m5-m2-gost-3266-81-ta00535 {"descriptionFull":"длина 726"}
+metchik-m-r-m10h1-25-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00365u {"descriptionFull":"длина 678"}
+metchik-m-r-m11h1-5-r6m5-dlya-skv-s-proh-hv-upakovka-2-sht-ta00060u {"descriptionFull":"длина 737"}
+metchik-m-r-m14h1-0-r6m5-dlya-gluh-s-proh-hv-upakovka-2-sht-ta00327u {"descriptionFull":"длина 695"}
+metchik-m-r-m14h2-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00076u {"descriptionFull":"длина 711"}
+metchik-m-r-m16h1-0-r6m5-dlya-skv-s-proh-hv-upakovka-2-sht-ta00071u {"descriptionFull":"длина 722"}
+metchik-m-r-m25h1-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00523 {"descriptionFull":"длина 651"}
+metchik-m-r-m28h2-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00528 {"descriptionFull":"длина 671"}
+metchik-m-r-m30h3-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00101 {"descriptionFull":"длина 669"}
+metchik-m-r-m33h3-5-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00164 {"descriptionFull":"длина 723"}
+metchik-m-r-m8-0h1-25-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00364u {"descriptionFull":"длина 657"}
+metchik-m-r-m5-0h0-8-r6m5-m2-gost-3266-81-dlya-gluh-s-proh-hv-mt00410 {"descriptionFull":"длина 688"}
+WARN metchik-m-r-m12h1-25-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-mt00367 {"descriptionFull":"число 10.8 не из данных товара"}
+WARN metchik-m-r-m11h1-5-r6m5-dlya-skv-s-proh-hv-ta00060 {"descriptionFull":"число 9.5 не из данных товара"}
+WARN metchik-m-r-m25h3-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00526 {"descriptionFull":"число 22 не из данных товара"}
+WARN metchik-m-r-m30h3-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00102 {"descriptionFull":"число 26.5 не из данных товара"}
+WARN metchik-m-r-m10h0-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00512 {"descriptionFull":"число 9.5 не из данных товара"}
+WARN metchik-m-r-m22h1-5-r6m5-m2-gost-3266-81-dlya-gluh-s-proh-hv-mt00426 {"descriptionFull":"число 20.5 не из данных товара"}
+WARN metchik-m-r-m24h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00092 {"descriptionFull":"число 22.5 не из данных товара"}
+WARN metchik-m-r-m42h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00114 {"descriptionFull":"число 40.5 не из данных товара"}
+WARN metchik-m-r-m24h3-0-r6m5-m2-gost-3266-81-dlya-gluh-s-proh-hv-mt00429 {"descriptionFull":"число 21 не из данных товара"}
+WARN metchik-m-r-m36h3-0-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00167 {"descriptionFull":"число 33 не из данных товара"}
+WARN metchik-m-r-m5-0h0-5-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00122 {"descriptionFull":"число 4.5 не из данных товара"}
+WARN metchik-m-r-m14h2-0-dlya-skv-s-proh-hv-r6m5-m2-gost-3266-81-ta00529 {"descriptionFull":"число 12 не из данных товара"}
+WARN metchik-m-r-m28h3-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00530 {"descriptionFull":"число 25 не из данных товара"}
+WARN metchik-m-r-m32h3-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00531 {"descriptionFull":"число 28.5 не из данных товара"}
+WARN metchik-m-r-m12h1-5-r6m5-m2-gost-3266-81-dlya-gluh-s-proh-hv-mt00416 {"descriptionFull":"число 10.5 не из данных товара"}
+WARN metchik-m-r-m25h2-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00525 {"descriptionFull":"число 23 не из данных товара"}
+WARN metchik-m-r-m45h1-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00116 {"descriptionFull":"число 43.5 не из данных товара"}
+WARN metchik-m-r-m30h1-5-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00156 {"descriptionFull":"число 28.5 не из данных товара"}
+WARN metchik-m-r-m33h3-5-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00108 {"descriptionFull":"число 29.5 не из данных товара"}
+WARN metchik-m-r-m26h2-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00527 {"descriptionFull":"число 24 не из данных товара"}
+WARN metchik-m-r-m39h4-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00113 {"descriptionFull":"число 35 не из данных товара"}
+WARN metchik-m-r-m22h2-5-dlya-skv-s-proh-hv-r6m5-m2-gost-3266-81-ta00535 {"descriptionFull":"число 19.5 не из данных товара"}
+WARN metchik-m-r-m5-0h0-8-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-mt00386 {"descriptionFull":"число 4.2 не из данных товара"}
+WARN metchik-m-r-m10h1-25-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00365u {"descriptionFull":"число 8.8 не из данных товара"}
+WARN metchik-m-r-m11h1-5-r6m5-dlya-skv-s-proh-hv-upakovka-2-sht-ta00060u {"descriptionFull":"число 9.5 не из данных товара"}
+WARN metchik-m-r-m14h1-0-r6m5-dlya-gluh-s-proh-hv-upakovka-2-sht-ta00327u {"descriptionFull":"число 13 не из данных товара"}
+WARN metchik-m-r-m14h2-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00076u {"descriptionFull":"число 12 не из данных товара"}
+WARN metchik-m-r-m16h1-0-r6m5-dlya-skv-s-proh-hv-upakovka-2-sht-ta00071u {"descriptionFull":"число 15 не из данных товара"}
+WARN metchik-m-r-m25h1-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00523 {"descriptionFull":"число 24 не из данных товара"}
+WARN metchik-m-r-m28h2-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00528 {"descriptionFull":"число 26 не из данных товара"}
+WARN metchik-m-r-m30h3-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00101 {"descriptionFull":"число 27 не из данных товара"}
+WARN metchik-m-r-m33h3-5-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00164 {"descriptionFull":"число 29.5 не из данных товара"}
+WARN metchik-m-r-m8-0h1-25-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00364u {"descriptionFull":"число 6.8 не из данных товара"}
+WARN metchik-m-r-m5-0h0-8-r6m5-m2-gost-3266-81-dlya-gluh-s-proh-hv-mt00410 {"descriptionFull":"число 4.2 не из данных товара"}
+12/35 pass
+--- VERIFY check_dups.py b112 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 4,
+  "dup_sentences_sample": [
+    {
+      "sentence": "сверло под отверстие по формуле «диаметр минус шаг» — 9,5 мм.",
+      "slugs": [
+        "metchik-m-r-m11h1-5-r6m5-dlya-skv-s-proh-hv-ta00060",
+        "metchik-m-r-m11h1-5-r6m5-dlya-skv-s-proh-hv-upakovka-2-sht-ta00060u"
+      ]
+    },
+    {
+      "sentence": "сталь р6м5 с кодом 4341 — экономичный быстрорез.",
+      "slugs": [
+        "metchik-m-r-m26h2-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00527",
+        "metchik-m-r-m30h3-0-r6m5-4341-gost-3266-81-dlya-skv-s-proh-hv-mt00101",
+        "metchik-m-r-m36h3-0-r6m5-4341-gost-3266-81-dlya-gluh-s-proh-hv-mt00167"
+      ]
+    },
+    {
+      "sentence": "отверстие сквозное, стружка идёт вперёд.",
+      "slugs": [
+        "metchik-m-r-m10h1-25-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00365u",
+        "metchik-m-r-m2-5h0-45-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00383u"
+      ]
+    },
+    {
+      "sentence": "отверстие сквозное, стружка выходит вперёд.",
+      "slugs": [
+        "metchik-m-r-m5-0h0-8-r6m5k5-m35-gost-3266-81-dlya-skv-s-proh-hv-mt00386",
+        "metchik-m-r-m8-0h1-25-r6m5-m2-gost-3266-81-dlya-skv-s-proh-hv-upakovka-2-sht-mt00364u"
+      ]
+    }
+  ],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b112 ---

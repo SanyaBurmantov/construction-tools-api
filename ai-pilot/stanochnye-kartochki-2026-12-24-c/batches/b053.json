@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "08748c2c-f666-42f7-85e8-1c809edaedc9",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-10mm-l-75-l-20-hv-10-z2-35-po-alyuminiyu-i-cvet-metallam-bral-2b-r5-0-ah02270",
+  "name": "Фреза твердосплавная сферическая 10мм (L=75, l=20, хв=10) Z2 35° по алюминию и цвет.металлам BRAL-2B-R5.0",
+  "brand": null,
+  "sku": "ah02270",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 39,
+  "orderNote": null,
+  "specs": {
+   "Рабочая длина": "20 мм",
+   "Диаметр": "10 мм",
+   "Число зубьев": "2",
+   "Обрабатываемый материал": "Алюминий"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "92abb7de-161f-4702-ac3d-7645ab2c50ba",
+  "slug": "freza-tverdosplavnaya-2-5mm-l-50-l-7-hv-4-z2-45-po-alyuminiyu-i-cvet-metallam-bral-2e-d2-5-ah04037",
+  "name": "Фреза твердосплавная 2.5мм (L=50, l=7, хв=4) Z2 45° по алюминию и цвет.металлам BRAL-2E-D2.5",
+  "brand": null,
+  "sku": "ah04037",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 38,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "2.5 мм",
+   "Вид": "Концевая",
+   "Обрабатываемый материал": "Алюминий",
+   "Рабочая длина": "7 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a5f68720-8170-42e5-9b93-13b983c4d0f4",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-2-5mm-l-50-l-5-hv-4-z2-35-po-stali-nerzh-chugunu-brgm-2b-r1-25s-hrc55-ah02600",
+  "name": "Фреза твердосплавная сферическая 2.5мм (L=50, l=5, хв=4) Z2 35° по стали, нерж., чугуну BRGM-2B-R1.25S HRC55",
+  "brand": null,
+  "sku": "ah02600",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 38,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "2",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, чугун",
+   "Диаметр": "2.5 мм",
+   "Рабочая длина": "5 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "78dc44f4-b7c2-4212-b72d-6dbaef171b5a",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-12mm-l-75-l-24-hv-12-z2-35-po-alyuminiyu-i-cvet-metallam-bral-2b-r6-0-ah02271",
+  "name": "Фреза твердосплавная сферическая 12мм (L=75, l=24, хв=12) Z2 35° по алюминию и цвет.металлам BRAL-2B-R6.0",
+  "brand": null,
+  "sku": "ah02271",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 37,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Твердый сплав",
+   "Диаметр": "12 мм",
+   "Число зубьев": "2",
+   "Обрабатываемый материал": "Алюминий"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4ca77842-25ed-44e3-9910-424c76dd5c6d",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-1mm-l-50-l-2-hv-4-z2-35-po-stali-nerzh-chugunu-brgm-2b-r0-5s-hrc55-ah02597",
+  "name": "Фреза твердосплавная сферическая 1мм (L=50, l=2, хв=4) Z2 35° по стали, нерж., чугуну BRGM-2B-R0.5S HRC55",
+  "brand": null,
+  "sku": "ah02597",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 36,
+  "orderNote": null,
+  "specs": {
+   "Твердость детали": "До HRC55",
+   "Вид": "Сферическая",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, чугун",
+   "Хвостовик": "4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ce704848-d6c1-4e1f-a5ee-f55805b1c046",
+  "slug": "freza-tverdosplavnaya-6mm-l-50-l-18-hv-6-z6-45-po-stali-nerzh-chugunu-brgm-6e-d6-0-hrc55-ah02171",
+  "name": "Фреза твердосплавная 6мм (L=50, l=18, хв=6) Z6 45° по стали, нерж., чугуну BRGM-6E-D6.0 HRC55",
+  "brand": null,
+  "sku": "ah02171",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 35,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "6",
+   "Диаметр": "6 мм",
+   "Вид": "Концевая",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, чугун"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "69dab80d-7b25-4791-8fdd-e5348132cb0e",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-6mm-l-50-l-12-hv-6-z2-35-po-zakalennoi-stali-brhm-2b-r3-0-hrc65-ah02415",
+  "name": "Фреза твердосплавная сферическая 6мм (L=50, l=12, хв=6) Z2 35° по закаленной стали BRHM-2B-R3.0 HRC65",
+  "brand": null,
+  "sku": "ah02415",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 35,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "2",
+   "Вид": "Сферическая",
+   "Твердость детали": "До HRC65",
+   "Диаметр": "6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0f2d52b8-d4a1-4a21-a7f9-bca711da51e8",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-18mm-l-100-l-36-hv-18-z4-35-po-stali-nerzh-chugunu-brgm-4b-r9-0-ah02225",
+  "name": "Фреза твердосплавная сферическая 18мм (L=100, l=36, хв=18) Z4 35° по стали, нерж., чугуну BRGM-4B-R9.0",
+  "brand": null,
+  "sku": "ah02225",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 33,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "18 мм",
+   "Рабочая длина": "36 мм",
+   "Марка стали": "Твердый сплав",
+   "Число зубьев": "4"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e4497dc4-ac0f-4a03-aad2-188aad3f9f02",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-8mm-l-60-l-16-hv-8-z2-35-po-zakalennoi-stali-brhm-2b-r4-0-hrc65-ah02417",
+  "name": "Фреза твердосплавная сферическая 8мм (L=60, l=16, хв=8) Z2 35° по закаленной стали BRHM-2B-R4.0 HRC65",
+  "brand": null,
+  "sku": "ah02417",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 33,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "8 мм",
+   "Число зубьев": "2",
+   "Вид": "Сферическая",
+   "Обрабатываемый материал": "Закаленная сталь"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "50c46114-e8ca-4197-85ff-833bab6be0ab",
+  "slug": "freza-tverdosplavnaya-0-6mm-l-50-l-1-5-hv-4-z2-35-mikro-brgm-2es-d0-6-ah02307",
+  "name": "Фреза твердосплавная 0.6мм (L=50, l=1.5, хв=4) Z2 35° микро BRGM-2ES-D0.6",
+  "brand": null,
+  "sku": "ah02307",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 32,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "2",
+   "Общая длина": "50 мм",
+   "Хвостовик": "4 мм",
+   "Диаметр": "0.6 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "494dc3e8-18e0-47b4-b5d9-9b6a537968f9",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-14mm-l-75-l-28-hv-14-z4-35-po-stali-nerzh-chugunu-brgm-4b-r7-0-ah02223",
+  "name": "Фреза твердосплавная сферическая 14мм (L=75, l=28, хв=14) Z4 35° по стали, нерж., чугуну BRGM-4B-R7.0",
+  "brand": null,
+  "sku": "ah02223",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 32,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "14 мм",
+   "Диаметр": "14 мм",
+   "Число зубьев": "4",
+   "Вид": "Сферическая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "25c17b2a-6a49-4f15-9a3a-cb295b08b1a0",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-16mm-l-100-l-32-hv-16-z4-35-po-stali-nerzh-chugunu-brgm-4b-r8-0-ah02224",
+  "name": "Фреза твердосплавная сферическая 16мм (L=100, l=32, хв=16) Z4 35° по стали, нерж., чугуну BRGM-4B-R8.0",
+  "brand": null,
+  "sku": "ah02224",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 32,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "4",
+   "Диаметр": "16 мм",
+   "Вид": "Сферическая",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, чугун"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0660efa9-55b0-4159-9257-3d908a95417b",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-8mm-l-60-l-16-hv-8-z4-35-po-zakalennoi-stali-brhm-4b-r4-0-hrc65-ah02442",
+  "name": "Фреза твердосплавная сферическая 8мм (L=60, l=16, хв=8) Z4 35° по закаленной стали BRHM-4B-R4.0 HRC65",
+  "brand": null,
+  "sku": "ah02442",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 32,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Твердый сплав",
+   "Диаметр": "8 мм",
+   "Число зубьев": "4",
+   "Вид": "Сферическая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "45d67aac-721c-4c6f-83b2-d15128647e5a",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-4mm-l-50-l-8-hv-4-z2-35-po-zakalennoi-stali-brhm-2b-r2-0s-hrc65-ah02413",
+  "name": "Фреза твердосплавная сферическая 4мм (L=50, l=8, хв=4) Z2 35° по закаленной стали BRHM-2B-R2.0S HRC65",
+  "brand": null,
+  "sku": "ah02413",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Рабочая длина": "8 мм",
+   "Общая длина": "50 мм",
+   "Хвостовик": "4 мм",
+   "Вид": "Сферическая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8a13a6ae-4d6a-4ecc-b53a-55a5553cd9eb",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-1mm-l-50-l-2-hv-4-z2-35-po-zakalennoi-stali-brhm-2b-r0-5s-hrc65-ah02408",
+  "name": "Фреза твердосплавная сферическая 1мм (L=50, l=2, хв=4) Z2 35° по закаленной стали BRHM-2B-R0.5S HRC65",
+  "brand": null,
+  "sku": "ah02408",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 29,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "1 мм",
+   "Число зубьев": "2",
+   "Вид": "Сферическая",
+   "Твердость детали": "До HRC65"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "22865504-f093-43eb-99ea-f688b933d8c5",
+  "slug": "freza-tverdosplavnaya-radiusnaya-3mm-l-50-l-8-hv-4-z4-35-po-stali-nerzh-chugunu-s-radiusnoi-faskoi-brgm-4r-d3-0r0-2-ah02227",
+  "name": "Фреза твердосплавная радиусная 3мм (L=50, l=8, хв=4) Z4 35° по стали, нерж., чугуну, с радиусной фаской BRGM-4R-D3.0R0.2",
+  "brand": null,
+  "sku": "ah02227",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 28,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "4",
+   "Вид": "Радиусная",
+   "Диаметр": "3 мм",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, чугун"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "80f2f687-066e-47d7-afbe-b49e83fb76e5",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-6mm-l-50-l-12-hv-6-z4-35-po-zakalennoi-stali-brhm-4b-r3-0-hrc65-ah02441",
+  "name": "Фреза твердосплавная сферическая 6мм (L=50, l=12, хв=6) Z4 35° по закаленной стали BRHM-4B-R3.0 HRC65",
+  "brand": null,
+  "sku": "ah02441",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 28,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6 мм",
+   "Число зубьев": "4",
+   "Вид": "Сферическая",
+   "Обрабатываемый материал": "Закаленная сталь"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b465ebb0-03ea-4098-8785-4d643ae6fc4a",
+  "slug": "freza-tverdosplavnaya-radiusnaya-5mm-l-50-l-13-hv-6-z4-35-po-stali-nerzh-chugunu-s-radiusnoi-faskoi-brgm-4r-d5-0r1-0-ah02231",
+  "name": "Фреза твердосплавная радиусная 5мм (L=50, l=13, хв=6) Z4 35° по стали, нерж., чугуну, с радиусной фаской BRGM-4R-D5.0R1.0",
+  "brand": null,
+  "sku": "ah02231",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 27,
+  "orderNote": null,
+  "specs": {
+   "Рабочая длина": "13 мм",
+   "Марка стали": "Твердый сплав",
+   "Диаметр": "5 мм",
+   "Число зубьев": "4"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e9cff6b1-b22c-47d1-89b6-6b2d579530bd",
+  "slug": "freza-tverdosplavnaya-radiusnaya-4mm-l-50-l-10-hv-4-z4-35-po-stali-nerzh-chugunu-s-radiusnoi-faskoi-brgm-4r-d4-0r0-3-ah02228",
+  "name": "Фреза твердосплавная радиусная 4мм (L=50, l=10, хв=4) Z4 35° по стали, нерж., чугуну, с радиусной фаской BRGM-4R-D4.0R0.3",
+  "brand": null,
+  "sku": "ah02228",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 26,
+  "orderNote": null,
+  "specs": {
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, чугун",
+   "Число зубьев": "4",
+   "Вид": "Радиусная",
+   "Марка стали": "Твердый сплав"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "86627ffa-d9a5-4d4a-b640-81bf96034b4c",
+  "slug": "freza-tverdosplavnaya-radiusnaya-6mm-l-50-l-16-hv-6-z4-35-po-stali-nerzh-chugunu-s-radiusnoi-faskoi-brgm-4r-d6-0r1-0-ah02233",
+  "name": "Фреза твердосплавная радиусная 6мм (L=50, l=16, хв=6) Z4 35° по стали, нерж., чугуну, с радиусной фаской BRGM-4R-D6.0R1.0",
+  "brand": null,
+  "sku": "ah02233",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 26,
+  "orderNote": null,
+  "specs": {
+   "Рабочая длина": "16 мм",
+   "Диаметр": "6 мм",
+   "Число зубьев": "4",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, чугун"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9795464e-bd5d-4839-94ee-4dc361e5eb7c",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-12mm-l-75-l-24-hv-12-z4-35-po-stali-nerzh-chugunu-brgm-4b-r6-0-ah02222",
+  "name": "Фреза твердосплавная сферическая 12мм (L=75, l=24, хв=12) Z4 35° по стали, нерж., чугуну BRGM-4B-R6.0",
+  "brand": null,
+  "sku": "ah02222",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 26,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "12 мм",
+   "Диаметр": "12 мм",
+   "Число зубьев": "4",
+   "Вид": "Сферическая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0c3e63c2-ba42-447e-a3c1-8ec39471d505",
+  "slug": "freza-tverdosplavnaya-radiusnaya-8mm-l-60-l-20-hv-8-z4-35-po-stali-nerzh-chugunu-s-radiusnoi-faskoi-brgm-4r-d8-0r0-5-ah02234",
+  "name": "Фреза твердосплавная радиусная 8мм (L=60, l=20, хв=8) Z4 35° по стали, нерж., чугуну, с радиусной фаской BRGM-4R-D8.0R0.5",
+  "brand": null,
+  "sku": "ah02234",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 25,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Радиусная",
+   "Диаметр": "8 мм",
+   "Число зубьев": "4",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, чугун"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "da3f8d31-4683-4f5b-8d7d-1b5305d2e5cd",
+  "slug": "freza-tverdosplavnaya-koncevaya-0-2mm-l-50-l-0-5-hv-4-z2-35-mikro-brgm-2es-d0-2-ah04009",
+  "name": "Фреза твердосплавная концевая 0.2мм (L=50, l=0.5, хв=4) Z2 35° микро BRGM-2ES-D0.2",
+  "brand": null,
+  "sku": "ah04009",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 24,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "0.2 мм",
+   "Рабочая длина": "0 мм",
+   "Число зубьев": "2",
+   "Вид": "Концевая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a92e7f02-d4d0-4b82-a1d7-52560d7e0f25",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-3mm-l-50-l-6-hv-4-z4-35-po-zakalennoi-stali-brhm-4b-r1-5s-hrc65-ah02438",
+  "name": "Фреза твердосплавная сферическая 3мм (L=50, l=6, хв=4) Z4 35° по закаленной стали BRHM-4B-R1.5S HRC65",
+  "brand": null,
+  "sku": "ah02438",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 24,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "4",
+   "Диаметр": "3 мм",
+   "Вид": "Сферическая",
+   "Общая длина": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dd367f5f-c11c-4e3f-9dc5-081b9c189db9",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-4mm-l-50-l-8-hv-4-z4-35-po-zakalennoi-stali-brhm-4b-r2-0-hrc65-ah02439",
+  "name": "Фреза твердосплавная сферическая 4мм (L=50, l=8, хв=4) Z4 35° по закаленной стали BRHM-4B-R2.0 HRC65",
+  "brand": null,
+  "sku": "ah02439",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 24,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "4 мм",
+   "Число зубьев": "4",
+   "Вид": "Сферическая",
+   "Общая длина": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ca3763d5-afb2-4843-b52c-555d95e3b267",
+  "slug": "freza-tverdosplavnaya-12mm-l-75-l-30-hv-12-z4-35-po-stali-nerzh-chugunu-brgm-4e-d12-0-hrc55-ah02551",
+  "name": "Фреза твердосплавная 12мм (L=75, l=30, хв=12) Z4 35° по стали, нерж., чугуну BRGM-4E-D12.0 HRC55",
+  "brand": null,
+  "sku": "ah02551",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 23,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Концевая",
+   "Общая длина": "75 мм",
+   "Хвостовик": "12 мм",
+   "Твердость детали": "До HRC55"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "05bcab55-1d2b-4fef-a97c-9544943c8195",
+  "slug": "freza-tverdosplavnaya-obdirochnaya-20mm-l-100-l-45-hv-20-z4-30-po-stali-nerzh-chugunu-brgm-4w-d20-0-ah02263",
+  "name": "Фреза твердосплавная обдирочная 20мм (L=100, l=45, хв=20) Z4 30° по стали, нерж., чугуну BRGM-4W-D20.0",
+  "brand": null,
+  "sku": "ah02263",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 23,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "20 мм",
+   "Число зубьев": "4",
+   "Вид": "Обдирочная",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, чугун"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "101155c7-2316-46a2-9c05-f4e07b579a71",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-10mm-l-75-l-20-hv-10-z2-35-po-stali-nerzh-chugunu-brgm-2b-r5-0-hrc55-ah02608",
+  "name": "Фреза твердосплавная сферическая 10мм (L=75, l=20, хв=10) Z2 35° по стали, нерж., чугуну BRGM-2B-R5.0 HRC55",
+  "brand": null,
+  "sku": "ah02608",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 23,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "10 мм",
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, чугун",
+   "Твердость детали": "До HRC55",
+   "Хвостовик": "10 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1cf39d81-4a72-4da2-b642-d4d16432c4ef",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-12mm-l-75-l-24-hv-12-z2-35-po-stali-nerzh-chugunu-brgm-2b-r6-0-hrc55-ah02609",
+  "name": "Фреза твердосплавная сферическая 12мм (L=75, l=24, хв=12) Z2 35° по стали, нерж., чугуну BRGM-2B-R6.0 HRC55",
+  "brand": null,
+  "sku": "ah02609",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 23,
+  "orderNote": null,
+  "specs": {
+   "Общая длина": "75 мм",
+   "Хвостовик": "12 мм",
+   "Диаметр": "12 мм",
+   "Число зубьев": "2"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "692e16f7-9dfd-48a6-8dd3-cdc34b95a189",
+  "slug": "freza-tverdosplavnaya-16mm-l-100-l-45-hv-16-z3-45-po-alyuminiyu-i-cvet-metallam-bral-3e-d16-0-ah02595",
+  "name": "Фреза твердосплавная 16мм (L=100, l=45, хв=16) Z3 45° по алюминию и цвет.металлам BRAL-3E-D16.0",
+  "brand": null,
+  "sku": "ah02595",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 22,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "16 мм",
+   "Число зубьев": "3",
+   "Рабочая длина": "45 мм",
+   "Вид": "Концевая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ab64f2db-6c1a-48f6-861a-ebc27a025cdb",
+  "slug": "freza-tverdosplavnaya-20mm-l-100-l-45-hv-20-z6-45-po-stali-nerzh-chugunu-brgm-6e-d20-0-hrc55-ah02177",
+  "name": "Фреза твердосплавная 20мм (L=100, l=45, хв=20) Z6 45° по стали, нерж., чугуну BRGM-6E-D20.0 HRC55",
+  "brand": null,
+  "sku": "ah02177",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 22,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "20 мм",
+   "Общая длина": "100 мм",
+   "Диаметр": "20 мм",
+   "Число зубьев": "6"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d119be38-6443-454c-9def-0b66b808096f",
+  "slug": "freza-tverdosplavnaya-sfericheskaya-2mm-l-50-l-4-hv-4-z2-35-po-stali-nerzh-chugunu-brgm-2b-r1-0s-hrc55-ah02599",
+  "name": "Фреза твердосплавная сферическая 2мм (L=50, l=4, хв=4) Z2 35° по стали, нерж., чугуну BRGM-2B-R1.0S HRC55",
+  "brand": null,
+  "sku": "ah02599",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 22,
+  "orderNote": null,
+  "specs": {
+   "Обрабатываемый материал": "Сталь, нержавеющая сталь, чугун",
+   "Число зубьев": "2",
+   "Диаметр": "2 мм",
+   "Вид": "Сферическая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8d66366d-ea8d-40f2-81cc-443cf6d60c08",
+  "slug": "freza-tverdosplavnaya-0-7mm-l-50-l-1-8-hv-4-z2-35-mikro-brgm-2es-d0-7-ah02308",
+  "name": "Фреза твердосплавная 0.7мм (L=50, l=1.8, хв=4) Z2 35° микро BRGM-2ES-D0.7",
+  "brand": null,
+  "sku": "ah02308",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 21,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Твердый сплав",
+   "Число зубьев": "2",
+   "Вид": "Концевая",
+   "Рабочая длина": "1 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "46c74f83-e148-4a65-96d5-8adfe7ae51c9",
+  "slug": "freza-tverdosplavnaya-20mm-l-100-l-45-hv-20-z2-45-po-alyuminiyu-i-cvet-metallam-bral-2e-d20-0-ah04047",
+  "name": "Фреза твердосплавная 20мм (L=100, l=45, хв=20) Z2 45° по алюминию и цвет.металлам BRAL-2E-D20.0",
+  "brand": null,
+  "sku": "ah04047",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Концевая",
+   "Обрабатываемый материал": "Алюминий",
+   "Рабочая длина": "45 мм",
+   "Число зубьев": "2"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "147aeca7-5c49-4911-ae1a-00840a8533ab",
+  "slug": "freza-tverdosplavnaya-obdirochnaya-12mm-l-75-l-30-hv-12-z4-30-po-stali-nerzh-chugunu-brgm-4w-d12-0-ah02259",
+  "name": "Фреза твердосплавная обдирочная 12мм (L=75, l=30, хв=12) Z4 30° по стали, нерж., чугуну BRGM-4W-D12.0",
+  "brand": null,
+  "sku": "ah02259",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "category": "Фрезы концевые твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Фрезы > Фрезы концевые твердосплавные",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Обдирочная",
+   "Число зубьев": "4",
+   "Рабочая длина": "30 мм",
+   "Диаметр": "12 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

@@ -1,0 +1,74 @@
+=== START b044 (sonnet) 2026-12-25T11:08:13Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Все 35 карточек написаны, пропущенных нет. Все три проверки проходят.
+
+- **check.ts:** 35/35 pass. Остались только WARN «число не из данных». Это справочные цифры из статьи: вписанная окружность 12,7 или 9,525 мм, толщина 4,76 мм, задние углы 0° и 7°, радиусы соседних размеров.
+- **check_dups.py:** 35 написано, 0 пропущено, дублей, шаблонных пар и запрещённых слов нет.
+- **factcheck.py:** срабатываний нет.
+- **Служебные слова:** «справочник», «карточка» и «партия» в текстах не встречаются.
+
+Тексты писал вручную. Скрипт `/tmp/fix.py` только подставлял уже готовые исправления в готовый JSON.
+
+Перечитывал глазами технолога. Убрал неподтверждённые названия державок (PSSNR, TTJNR и другие), слово «идеально» и «позволяет», бессвязные места про число кромок у DNMG и SCMT. Исправил фразу про державку у DCMT11T308.
+
+Углы 55°, 60°, 80°, 90° и радиусы из SEO-полей я убрал там, где их нет в данных товара. Остались в основном тексте.
+
+Остатки WARN про чужие радиусы и размеры (например «0,4 мм» в карточке на 0,8) стоят в сравнениях с соседними размерами.
+
+Для TCMT0902 (размер «902» в данных) вписанную окружность не называл: в статье этого размера нет. Менеджера предложено подключить в одной карточке.
+
+Файлы лежат в `claude/`: `out-b044.json` и `skipped-b044.json` (пустой массив).
+=== CLAUDE EXIT b044 rc=0 2026-12-25T11:12:33Z ===
+--- VERIFY check.ts b044 ---
+WARN plastina-tverdosplavnaya-ccmt09t304-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01816u {"descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-ccmt120408-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01822u {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 12.7 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnma120404-krb-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01662u {"descriptionFull":"число 0 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnma120404-krb-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01663u {"descriptionFull":"число 0 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnma120408-krb-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01665u {"descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120404-mma-apm20b-po-zharoproch-i-nerzh-stali-poluchistovaya-upakovka-10sht-ah40074u {"descriptionFull":"число 0 не из данных товара"}
+WARN plastina-tverdosplavnaya-cnmg120408-psx-acp10e-po-stali-chistovaya-upakovka-10sht-ah01632u {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 12 не из данных товара"}
+WARN plastina-tverdosplavnaya-dcmt070208-kma-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01835u {"descriptionFull":"число 80 не из данных товара"}
+WARN plastina-tverdosplavnaya-dcmt11t304-psa-acp10b-po-stali-chistovaya-upakovka-10sht-ah40332u {"descriptionFull":"число 9.525 не из данных товара"}
+WARN plastina-tverdosplavnaya-dcmt11t308-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01840u {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-dnmg150404-pma-acp20e-po-stali-poluchistovaya-upakovka-10sht-ah01673u {"descriptionShort":"число 0.4 не из данных товара","descriptionFull":"число 80 не из данных товара"}
+WARN plastina-tverdosplavnaya-dnmg150408-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01690u {"descriptionFull":"число 150404 не из данных товара"}
+WARN plastina-tverdosplavnaya-dnmg150412-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01692u {"descriptionFull":"число 55 не из данных товара"}
+WARN plastina-tverdosplavnaya-dnmg150412-pma-acp20e-po-stali-poluchistovaya-upakovka-10sht-ah01678u {"descriptionShort":"число 1.2 не из данных товара","descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-scmt09t304-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01906u {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-scmt09t308-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01908u {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-scmt120404-kma-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01909u {"descriptionShort":"число 12.7 не из данных товара","descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-scmt120404-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01910u {"descriptionFull":"число 90 не из данных товара"}
+WARN plastina-tverdosplavnaya-scmt120408-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01912u {"descriptionShort":"число 12.7 не из данных товара","descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-snma120404-krb-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01720u {"descriptionFull":"число 7 не из данных товара"}
+WARN plastina-tverdosplavnaya-snma120408-krb-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01722u {"descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-snma120412-krb-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01724u {"descriptionShort":"число 1.2 не из данных товара","descriptionFull":"число 1.2 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120404-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01714u {"descriptionFull":"число 0 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120408-kma-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01715u {"descriptionFull":"число 20 не из данных товара"}
+WARN plastina-tverdosplavnaya-snmg120408-pma-acp30e-po-stali-chernovaya-upakovka-10sht-ah01705u {"descriptionFull":"число 20 не из данных товара"}
+WARN plastina-tverdosplavnaya-tcmt090204-pma-acp20e-po-stali-poluchistovaya-upakovka-10sht-ah01858u {"descriptionFull":"число 60 не из данных товара"}
+WARN plastina-tverdosplavnaya-tcmt110208-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01928u {"descriptionFull":"число 60 не из данных товара"}
+WARN plastina-tverdosplavnaya-tcmt110208-pma-acp20e-po-stali-poluchistovaya-upakovka-10sht-ah01920u {"descriptionShort":"число 0.8 не из данных товара","descriptionFull":"число 60 не из данных товара"}
+WARN plastina-tverdosplavnaya-tcmt16t304-kma-ack10e-po-chugunu-chistovaya-upakovka-10sht-ah01929u {"descriptionShort":"число 9.525 не из данных товара","descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-tcmt16t304-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01930u {"descriptionShort":"число 0.4 не из данных товара","descriptionFull":"число 0.4 не из данных товара"}
+WARN plastina-tverdosplavnaya-tcmt16t304-pma-acp10e-po-stali-chistovaya-upakovka-10sht-ah01921u {"descriptionFull":"число 20 не из данных товара"}
+WARN plastina-tverdosplavnaya-tcmt16t304-pma-acp20e-po-stali-poluchistovaya-upakovka-10sht-ah01922u {"descriptionFull":"число 308 не из данных товара"}
+WARN plastina-tverdosplavnaya-tcmt16t308-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01932u {"descriptionFull":"число 304 не из данных товара"}
+WARN plastina-tverdosplavnaya-tnma160408-krb-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01752u {"descriptionFull":"число 0.8 не из данных товара"}
+WARN plastina-tverdosplavnaya-tnma160412-krb-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01754u {"descriptionFull":"число 16 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b044 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b044 ---

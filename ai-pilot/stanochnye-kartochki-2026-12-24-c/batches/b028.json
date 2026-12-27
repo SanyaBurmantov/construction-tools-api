@@ -1,0 +1,999 @@
+[
+ {
+  "id": "a1d8e5f0-8f54-4a1a-8b28-1c911d139160",
+  "slug": "opravka-dlya-torcevyh-frez-sk40-fmb22-160-0-005-g2-5-20crmnti-bt00785",
+  "name": "Оправка для торцевых фрез SK40-FMB22-160 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00785",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Посадка фрезы": "22 мм",
+   "Балансировка": "G2.5",
+   "Конус": "SK40",
+   "Вылет": "160 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "617ad697-8d9f-4d19-a81c-1ca5bb0790f5",
+  "slug": "opravka-dlya-torcevyh-frez-sk40-fmb22-35-0-005-g2-5-20crmnti-bt00775",
+  "name": "Оправка для торцевых фрез SK40-FMB22-35 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00775",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40",
+   "Балансировка": "G2.5",
+   "Посадка фрезы": "22 мм",
+   "Вылет": "35 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b5d7c2a3-c2f0-452a-94cb-4870fd579d73",
+  "slug": "opravka-dlya-torcevyh-frez-sk40-fmb32-50-0-005-g2-5-20crmnti-bt00777",
+  "name": "Оправка для торцевых фрез SK40-FMB32-50 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00777",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40",
+   "Посадка фрезы": "32 мм",
+   "Вылет": "50 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2b9bca28-70a1-4fe7-8bbc-ef4fd0ea84af",
+  "slug": "opravka-dlya-torcevyh-frez-sk50-fmb32-160-0-005-g2-5-20crmnti-bt00815",
+  "name": "Оправка для торцевых фрез SK50-FMB32-160 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00815",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "160 мм",
+   "Балансировка": "G2.5",
+   "Конус": "SK50",
+   "Посадка фрезы": "32 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5e9936a0-4234-403d-b622-a7bad3003ac0",
+  "slug": "opravka-dlya-torcevyh-frez-sk50-fmb40-160-0-005-g2-5-20crmnti-bt00816",
+  "name": "Оправка для торцевых фрез SK50-FMB40-160 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00816",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "160 мм",
+   "Балансировка": "G2.5",
+   "Конус": "SK50",
+   "Посадка фрезы": "40 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "eafe033c-f398-45e4-9cab-6e35ba92e6c2",
+  "slug": "opravka-dlya-torcevyh-frez-mta4-fmb16-32-20crmnti-bt07637",
+  "name": "Оправка для торцевых фрез MTA4-FMB16-32 20CrMnTi",
+  "brand": null,
+  "sku": "бт07637",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ4",
+   "Крепление конуса": "Лапка",
+   "Посадка фрезы": "16 мм",
+   "Вылет": "32 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3a51d909-456c-482b-8cc1-969585d5c9bb",
+  "slug": "opravka-dlya-torcevyh-frez-mtb3-fmb16-48-20crmnti-bt07642",
+  "name": "Оправка для торцевых фрез MTB3-FMB16-48 20CrMnTi",
+  "brand": null,
+  "sku": "бт07642",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ3",
+   "Крепление конуса": "Шомпол",
+   "Посадка фрезы": "16 мм",
+   "Вылет": "48 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0161168c-45e9-4329-8489-4243abdc4cf9",
+  "slug": "opravka-dlya-torcevyh-frez-mtb4-fmb22-55-20crmnti-bt07647",
+  "name": "Оправка для торцевых фрез MTB4-FMB22-55 20CrMnTi",
+  "brand": null,
+  "sku": "бт07647",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ4",
+   "Вылет": "55 мм",
+   "Крепление конуса": "Шомпол",
+   "Посадка фрезы": "22 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0a1ba0b8-87f8-4cf5-a793-572fbccbcc3e",
+  "slug": "opravka-dlya-torcevyh-frez-mtb4-fmb27-55-20crmnti-bt07648",
+  "name": "Оправка для торцевых фрез MTB4-FMB27-55 20CrMnTi",
+  "brand": null,
+  "sku": "бт07648",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Крепление конуса": "Шомпол",
+   "Конус": "Морзе КМ4",
+   "Посадка фрезы": "27 мм",
+   "Вылет": "55 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "779bce1f-089d-4035-a54d-101bd0abdfc9",
+  "slug": "opravka-dlya-torcevyh-frez-sk40-fmb32-160-0-005-g2-5-20crmnti-bt00787",
+  "name": "Оправка для торцевых фрез SK40-FMB32-160 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00787",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Вылет": "160 мм",
+   "Конус": "SK40",
+   "Посадка фрезы": "32 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2b5ce28e-444a-4506-a133-dbdc213d02ef",
+  "slug": "opravka-dlya-torcevyh-frez-sk50-fmb16-35-0-005-g2-5-20crmnti-bt00802",
+  "name": "Оправка для торцевых фрез SK50-FMB16-35 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00802",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Конус": "SK50",
+   "Посадка фрезы": "16 мм",
+   "Вылет": "35 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9643f679-223e-493a-82ea-c4ad5977a67e",
+  "slug": "opravka-dlya-nasadnyh-frez-mtb4-semc32-55-20crmnti-bt07662",
+  "name": "Оправка для насадных фрез MTB4-SEMC32-55 20CrMnTi",
+  "brand": null,
+  "sku": "бт07662",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "Морзе КМ4",
+   "Крепление конуса": "Шомпол",
+   "Вылет": "55 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7e5579ff-cc47-4be8-a2eb-109b871e4d8d",
+  "slug": "opravka-dlya-torcevyh-frez-bt30-fmb16-40-0-005-g2-5-20crmnti-bt00229",
+  "name": "Оправка для торцевых фрез BT30-FMB16-40 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00229",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Посадка фрезы": "16 мм",
+   "Конус": "BT30",
+   "Балансировка": "G2.5",
+   "Вылет": "40 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e125d737-35ec-4e38-a090-7250de2db2e5",
+  "slug": "opravka-dlya-torcevyh-frez-bt40-fmb40-50-0-005-g2-5-20crmnti-bt00237",
+  "name": "Оправка для торцевых фрез BT40-FMB40-50 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00237",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Посадка фрезы": "40 мм",
+   "Вылет": "50 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ac5fb5f5-5f75-4081-befd-c80b459e03e2",
+  "slug": "opravka-dlya-torcevyh-frez-sk50-fmb22-160-0-005-g2-5-20crmnti-bt00813",
+  "name": "Оправка для торцевых фрез SK50-FMB22-160 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00813",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "160 мм",
+   "Конус": "SK50",
+   "Посадка фрезы": "22 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fc937c80-5b59-45ec-bded-c3f4355ee2f9",
+  "slug": "opravka-dlya-torcevyh-frez-sk50-fmb40-50-0-005-g2-5-20crmnti-bt00806",
+  "name": "Оправка для торцевых фрез SK50-FMB40-50 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00806",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Посадка фрезы": "40 мм",
+   "Вылет": "50 мм",
+   "Балансировка": "G2.5",
+   "Конус": "SK50"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ec3c6efa-4029-4e51-b7ec-23b8f227e851",
+  "slug": "opravka-dlya-torcevyh-frez-bt40-fmb22-100-0-005-g2-5-20crmnti-bt00243",
+  "name": "Оправка для торцевых фрез BT40-FMB22-100 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00243",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Посадка фрезы": "22 мм",
+   "Вылет": "100 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a7ad1194-48f0-4851-8f49-2816e215091c",
+  "slug": "opravka-dlya-torcevyh-frez-bt40-fmb32-50-0-005-g2-5-20crmnti-bt00236",
+  "name": "Оправка для торцевых фрез BT40-FMB32-50 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт00236",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Посадка фрезы": "32 мм",
+   "Балансировка": "G2.5",
+   "Конус": "BT40",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e4010d1f-29ca-4d35-b479-0b7bf9db723f",
+  "slug": "opravka-dlya-torcevyh-frez-bt50-fmb27-60-pogreshnost-0-005-fx10009",
+  "name": "Оправка для торцевых фрез BT50-FMB27-60 (погрешность 0.005）",
+  "brand": null,
+  "sku": "fx10009",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "category": "Оправки для торцевых, насадных фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для торцевых, насадных фрез",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Вылет": "60 мм",
+   "Посадка фрезы": "27 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3b185290-da70-4448-aba8-988784c60529",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb4-155-sh00012",
+  "name": "Оправка для расточных головок BT40-CKB4-155",
+  "brand": null,
+  "sku": "sh00012",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "155 мм",
+   "Конус": "BT40",
+   "Соединение": "CKB4"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ee0a8e59-023d-499c-8e6b-c91b0cb1c84f",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb6-95-sh00029",
+  "name": "Оправка для расточных головок BT40-CKB6-95",
+  "brand": null,
+  "sku": "sh00029",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Соединение": "CKB6",
+   "Вылет": "95 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "07dba03c-d832-4cbc-ad25-580d21a2a7f9",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb6-180-sh00116",
+  "name": "Оправка для расточных головок BT40-CKB6-180",
+  "brand": null,
+  "sku": "sh00116",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Соединение": "CKB6",
+   "Вылет": "180 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b0f945ab-5316-43a6-b0e4-aa983818de36",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb5-95-sh00013",
+  "name": "Оправка для расточных головок BT40-CKB5-95",
+  "brand": null,
+  "sku": "sh00013",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Соединение": "CKB5",
+   "Вылет": "95 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "901a6ccb-1ecc-421c-93b6-4b17202443a9",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb5-125-sh00014",
+  "name": "Оправка для расточных головок BT40-CKB5-125",
+  "brand": null,
+  "sku": "sh00014",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Соединение": "CKB5",
+   "Конус": "BT40",
+   "Вылет": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c898cc3a-c49d-4b7a-ad47-6ed86a583d03",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb5-185-sh00016",
+  "name": "Оправка для расточных головок BT40-CKB5-185",
+  "brand": null,
+  "sku": "sh00016",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Соединение": "CKB5",
+   "Вылет": "185 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "11ae388d-37f1-495d-8900-4cfde95d0833",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb4-125-sh00011",
+  "name": "Оправка для расточных головок BT40-CKB4-125",
+  "brand": null,
+  "sku": "sh00011",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Соединение": "CKB4",
+   "Вылет": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2696a9e1-3bbe-4763-afa4-aa72053c0969",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb5-155-sh00015",
+  "name": "Оправка для расточных головок BT40-CKB5-155",
+  "brand": null,
+  "sku": "sh00015",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "155 мм",
+   "Соединение": "CKB5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "76be8f14-7b25-49db-a57f-1d7b8401a255",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb3-155-sh00009",
+  "name": "Оправка для расточных головок BT40-CKB3-155",
+  "brand": null,
+  "sku": "sh00009",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Соединение": "CKB3",
+   "Вылет": "155 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "68d39e25-a82d-489d-83c9-1f482496a02a",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb3-185-sh00091",
+  "name": "Оправка для расточных головок BT40-CKB3-185",
+  "brand": null,
+  "sku": "sh00091",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Соединение": "CKB3",
+   "Вылет": "185 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "91e79f38-6c0a-4375-be5e-8f60d1311156",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb4-185-sh00028",
+  "name": "Оправка для расточных головок BT40-CKB4-185",
+  "brand": null,
+  "sku": "sh00028",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "185 мм",
+   "Конус": "BT40",
+   "Соединение": "CKB4"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3d12f21d-be2e-4a6e-b3f1-88db01fab96c",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb2-125-sh00096",
+  "name": "Оправка для расточных головок BT50-CKB2-125",
+  "brand": null,
+  "sku": "sh00096",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB2",
+   "Вылет": "125 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d82e8511-ccad-4a6c-b700-04e131e70d1d",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb2-165-sh00097",
+  "name": "Оправка для расточных головок BT50-CKB2-165",
+  "brand": null,
+  "sku": "sh00097",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Соединение": "CKB2",
+   "Вылет": "165 мм",
+   "Конус": "BT50"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "476e1066-9805-478c-9226-4db589e4e0eb",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt30-ckb4-80-sh00003",
+  "name": "Оправка для расточных головок BT30-CKB4-80",
+  "brand": null,
+  "sku": "sh00003",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT30",
+   "Соединение": "CKB4",
+   "Вылет": "80 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4e7fdf99-f07b-4ec7-b2bd-5ae7c996e08e",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt40-ckb6-65-sh00093",
+  "name": "Оправка для расточных головок BT40-CKB6-65",
+  "brand": null,
+  "sku": "sh00093",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "65 мм",
+   "Конус": "BT40",
+   "Соединение": "CKB6"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bc924c0d-504a-415a-a5fe-186d9dd2fc18",
+  "slug": "opravka-dlya-rastochnyh-golovok-bt50-ckb6-165-sh00023",
+  "name": "Оправка для расточных головок BT50-CKB6-165",
+  "brand": null,
+  "sku": "sh00023",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "category": "Оправки для расточных головок",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для расточных головок",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Соединение": "CKB6",
+   "Вылет": "165 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

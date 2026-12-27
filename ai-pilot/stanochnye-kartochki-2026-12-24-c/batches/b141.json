@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "edc8d039-b0de-4498-b6f5-482e7305747f",
+  "slug": "sverlo-0-7h4-5h25mm-ch-ut-hv-1-2mm-klass-a1-r6m5k5-da00263",
+  "name": "Сверло 0.7х4.5х25мм цх ут.хв-1.2мм Класс А1 Р6М5К5",
+  "brand": null,
+  "sku": "da00263",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 879,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "0.7 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cac7e7fa-33ae-42fc-98db-fe149672bb8c",
+  "slug": "sverlo-6-0mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00279",
+  "name": "Сверло 6.0мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00279",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 790,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6 мм",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "43cb0e3d-5f9f-4c76-b459-560822efebbc",
+  "slug": "sverlo-2-6mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00026",
+  "name": "Сверло 2.6мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00026",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 749,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "2.6 мм",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4b19c48c-bce7-4bd0-9c5d-e45524bea8b3",
+  "slug": "sverlo-6-2mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00062",
+  "name": "Сверло 6.2мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00062",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 747,
+  "orderNote": null,
+  "specs": {
+   "Класс точности": "А1",
+   "Диаметр": "6.2 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1bdfbc11-db41-4e67-b81d-af4324d4a391",
+  "slug": "sverlo-7-8mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00078",
+  "name": "Сверло 7.8мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00078",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 734,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "7.8 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "261a125e-c957-441a-9612-2db98816fa6b",
+  "slug": "sverlo-8-2mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00082",
+  "name": "Сверло 8.2мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00082",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 734,
+  "orderNote": null,
+  "specs": {
+   "Класс точности": "А1",
+   "Диаметр": "8.2 мм",
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e6106aa7-f2c9-4740-a9a3-d9c623d1d565",
+  "slug": "sverlo-0-9mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00207",
+  "name": "Сверло 0.9мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00207",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 729,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1",
+   "Диаметр": "0.9 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "be686d14-576d-4633-86c8-289369d1a3bc",
+  "slug": "sverlo-6-4mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00064",
+  "name": "Сверло 6.4мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00064",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 713,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6.4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d6cad01d-6c43-4d6f-92c6-70771481cef9",
+  "slug": "sverlo-6-3mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00063",
+  "name": "Сверло 6.3мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00063",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 691,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "6.3 мм",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dd7ffda9-afea-4f57-ae4e-485b29e98dd5",
+  "slug": "sverlo-2-4mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00225",
+  "name": "Сверло 2.4мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00225",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 676,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Диаметр": "2.4 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "84752a54-d699-47b9-b852-2f699a93e529",
+  "slug": "sverlo-2-3mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00224",
+  "name": "Сверло 2.3мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00224",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 664,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "2.3 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "664ea05e-cce1-4402-b640-2ad2bccf1d89",
+  "slug": "sverlo-4-0mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00249",
+  "name": "Сверло 4.0мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00249",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 650,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "4 мм",
+   "Класс точности": "А1",
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a3544317-d44a-4722-92df-a6ca5731f58e",
+  "slug": "sverlo-9-5mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00095",
+  "name": "Сверло 9.5мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00095",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 621,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "9.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "42a9a5c8-ae9e-401b-9c6a-1987e54c39e5",
+  "slug": "sverlo-1-8mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00218",
+  "name": "Сверло 1.8мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00218",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 605,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "1.8 мм",
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "37a5f018-4c6d-4ea8-ae94-56fc7f40739f",
+  "slug": "sverlo-0-7mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00205",
+  "name": "Сверло 0.7мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00205",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 599,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Диаметр": "0.7 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "af46b47f-8179-461c-a407-0b07c83af636",
+  "slug": "sverlo-13-5mm-ch-vyshlifovannoe-klass-a1-r6m5k5-dc10135",
+  "name": "Сверло 13.5мм цх вышлифованное Класс А1 Р6М5К5",
+  "brand": null,
+  "sku": "dc10135",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 597,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "13.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a8b78033-c83f-440c-a9eb-e1cc73f32cd7",
+  "slug": "sverlo-4-8mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00048",
+  "name": "Сверло 4.8мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00048",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 597,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "4.8 мм",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0fd06c5f-73f0-4d4c-b2ae-3368c64b1ad1",
+  "slug": "sverlo-1-3mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00212",
+  "name": "Сверло 1.3мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00212",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 591,
+  "orderNote": null,
+  "specs": {
+   "Класс точности": "А1",
+   "Диаметр": "1.3 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "381c2b25-70b8-4216-b7db-bbfb94e60e40",
+  "slug": "sverlo-14-25mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00142",
+  "name": "Сверло 14.25мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00142",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 565,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "14.25 мм",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "54b94939-593d-4ddc-8cb2-42bb02a48f62",
+  "slug": "sverlo-0-6mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00204",
+  "name": "Сверло 0.6мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00204",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 556,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "0.6 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7d7fd15b-4010-4935-82d8-4ad003509378",
+  "slug": "sverlo-2-0mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00221",
+  "name": "Сверло 2.0мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00221",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 523,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "2 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "611b9aa4-7926-4493-879e-8bc1594f5e88",
+  "slug": "sverlo-6-8mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00068",
+  "name": "Сверло 6.8мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00068",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 505,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "6.8 мм",
+   "Класс точности": "А1",
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "993d0645-6fae-4067-a38c-fe0fa5b39ce0",
+  "slug": "sverlo-1-4mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00213",
+  "name": "Сверло 1.4мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00213",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 487,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "1.4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2199d905-1f6f-4d27-8264-4009889e63da",
+  "slug": "sverlo-7-9mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00079",
+  "name": "Сверло 7.9мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00079",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 467,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Диаметр": "7.9 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fbba0ae5-2f69-4b33-b362-5b49cfb82b67",
+  "slug": "sverlo-0-8h5h25mm-ch-ut-hv-1-2mm-klass-a1-r6m5k5-da00270",
+  "name": "Сверло 0.8х5х25мм цх ут.хв-1.2мм Класс А1 Р6М5К5",
+  "brand": null,
+  "sku": "da00270",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 465,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "0.8 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ab423e08-cb9e-4f9f-999e-acd0d51a5ee6",
+  "slug": "sverlo-7-1mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00071",
+  "name": "Сверло 7.1мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00071",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 443,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "7.1 мм",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dc297a18-1d72-43e4-a055-97e7c1490101",
+  "slug": "sverlo-6-9mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00069",
+  "name": "Сверло 6.9мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00069",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 424,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Диаметр": "6.9 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b15f84e1-9906-4830-ae5e-d35a91dc7ff4",
+  "slug": "sverlo-3-1mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00031",
+  "name": "Сверло 3.1мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00031",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 409,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "3.1 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d7131e1c-a5e2-40a0-b721-b7b3f3277e2f",
+  "slug": "sverlo-1-2mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00211",
+  "name": "Сверло 1.2мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00211",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 408,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "1.2 мм",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bc705801-24a9-46b2-90da-d04ca8ba2b01",
+  "slug": "sverlo-6-5mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00771",
+  "name": "Сверло 6.5мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00771",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 406,
+  "orderNote": null,
+  "specs": {
+   "Класс точности": "А1",
+   "Диаметр": "6.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "876cbc54-ce55-45b3-a05b-ae843ea34899",
+  "slug": "sverlo-8-5mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00791",
+  "name": "Сверло 8.5мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00791",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 405,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "8.5 мм",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3b0f8d00-4aa1-40f7-a925-9e7da070baee",
+  "slug": "sverlo-2-1mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00222",
+  "name": "Сверло 2.1мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00222",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 403,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "2.1 мм",
+   "Класс точности": "А1",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d7c847f8-fa1a-44d1-9851-f33fd5e346e4",
+  "slug": "sverlo-10-5mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00105",
+  "name": "Сверло 10.5мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00105",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 401,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "10.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b12a1809-9234-467d-8e90-0fbdae715072",
+  "slug": "sverlo-10-8mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00108",
+  "name": "Сверло 10.8мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00108",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 378,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "10.8 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3ba750b0-b46f-4cd7-ab85-20a812cfc179",
+  "slug": "sverlo-4-2mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00252",
+  "name": "Сверло 4.2мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00252",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 375,
+  "orderNote": null,
+  "specs": {
+   "Класс точности": "А1",
+   "Диаметр": "4.2 мм",
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

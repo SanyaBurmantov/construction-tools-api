@@ -1,0 +1,972 @@
+[
+ {
+  "id": "cb955bfb-3aa9-4bcc-a7da-260130f303f0",
+  "slug": "plastina-tverdosplavnaya-d-spgx070406-gm-mp2150-880-upakovka-10sht-mi01223u",
+  "name": "Пластина твердосплавная D-SPGX070406-GM MP2150 880 (упаковка 10шт)",
+  "brand": null,
+  "sku": "mi01223у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 33,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "668ce30c-b8aa-40d9-ba8a-1b5b6fab2816",
+  "slug": "plastina-tverdosplavnaya-wcmt050308-fn-az330-upakovka-10sht-mi00006u",
+  "name": "Пластина твердосплавная WCMT050308 FN, AZ330 (упаковка 10шт)",
+  "brand": null,
+  "sku": "mi00006у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 31,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Тригон 80°",
+   "Тип пластины": "WCMT",
+   "Размер пластины": "503",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "660eb349-6f6d-4e62-8c5a-d8c4f2518160",
+  "slug": "plastina-tverdosplavnaya-d-spgx050305-gm-mp2150-880-upakovka-10sht-mi01221u",
+  "name": "Пластина твердосплавная D-SPGX050305-GM MP2150 880 (упаковка 10шт)",
+  "brand": null,
+  "sku": "mi01221у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 30,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6634b2b8-7ce2-4d32-a7eb-461d8a0273fc",
+  "slug": "plastina-tverdosplavnaya-spgt030104-dg-at9030-db01854",
+  "name": "Пластина твердосплавная SPGT030104 DG AT9030",
+  "brand": null,
+  "sku": "db01854",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SPGT",
+   "Радиус при вершине": "0.4 мм",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "301"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8ccac0a8-af27-487a-924a-deda2eb68f30",
+  "slug": "plastina-tverdosplavnaya-wcmt080412-fn-az330-upakovka-10sht-mi00180u",
+  "name": "Пластина твердосплавная WCMT080412, FN AZ330 (упаковка 10шт)",
+  "brand": null,
+  "sku": "mi00180у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 27,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "WCMT",
+   "Форма пластины": "Тригон 80°",
+   "Радиус при вершине": "1.2 мм",
+   "Размер пластины": "804"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a235ed53-22e4-4998-b5e1-67de5fd6e9e7",
+  "slug": "plastina-tverdosplavnaya-somt050204-dp-ak9030-mi00001",
+  "name": "Пластина твердосплавная SOMT050204 DP, AK9030",
+  "brand": null,
+  "sku": "mi00001",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 24,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.4 мм",
+   "Тип пластины": "SOMT",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "502"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ba978451-f4c2-4d93-964d-e36729d8af54",
+  "slug": "plastina-tverdosplavnaya-ccmt060208-pc-upakovka-10-sht-db03287u",
+  "name": "Пластина твердосплавная CCMT060208-PC (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db03287у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 80°",
+   "Тип пластины": "CCMT",
+   "Размер пластины": "602",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "940fed50-b285-43d9-8cc6-ab1d08013864",
+  "slug": "plastina-tverdosplavnaya-ccmt09t304-pc-upakovka-10-sht-db03289u",
+  "name": "Пластина твердосплавная CCMT09T304-PC (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db03289у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "CCMT",
+   "Форма пластины": "Ромб 80°",
+   "Радиус при вершине": "0.4 мм",
+   "Размер пластины": "09T3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3c433835-d2cb-4b28-89ca-d328a6c940ba",
+  "slug": "plastina-tverdosplavnaya-ccmt09t308-pc-upakovka-10-sht-db03291u",
+  "name": "Пластина твердосплавная CCMT09T308-PC (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db03291у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "CCMT",
+   "Размер пластины": "09T3",
+   "Радиус при вершине": "0.8 мм",
+   "Форма пластины": "Ромб 80°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "34229a06-9bb5-4f7b-9305-a097753b3ba1",
+  "slug": "plastina-tverdosplavnaya-ccmt09t308-pf-upakovka-10-sht-db03292u",
+  "name": "Пластина твердосплавная CCMT09T308-PF (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db03292у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.8 мм",
+   "Тип пластины": "CCMT",
+   "Размер пластины": "09T3",
+   "Форма пластины": "Ромб 80°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "49dd58f7-85ec-42b6-b520-6c6ca905fca4",
+  "slug": "plastina-tverdosplavnaya-tpgh110204l-at9030-upakovka-10-sht-db03295u",
+  "name": "Пластина твердосплавная TPGH110204L AT9030 (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db03295у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "TPGH",
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "1102",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a2ea2e96-1e15-462d-a768-e397dfeef405",
+  "slug": "plastina-tverdosplavnaya-ccmt09t304-mt-upakovka-10-sht-db03288u",
+  "name": "Пластина твердосплавная CCMT09T304-MT (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db03288у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "CCMT",
+   "Радиус при вершине": "0.4 мм",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "09T3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b2598225-6263-4243-a52a-4a1657f5ed77",
+  "slug": "plastina-tverdosplavnaya-somt050204-dp-ak9030-upakovka-10sht-mi00001u",
+  "name": "Пластина твердосплавная SOMT050204 DP, AK9030 (упаковка 10шт)",
+  "brand": null,
+  "sku": "mi00001у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.4 мм",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "502",
+   "Тип пластины": "SOMT"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a82a7a4a-d170-4a91-af2e-ce12b6deeb27",
+  "slug": "plastina-tverdosplavnaya-ccmt060204-pc-upakovka-10-sht-db03286u",
+  "name": "Пластина твердосплавная CCMT060204-PC (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db03286у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "602",
+   "Радиус при вершине": "0.4 мм",
+   "Тип пластины": "CCMT",
+   "Форма пластины": "Ромб 80°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6e7a9d06-75be-43d7-9d8e-690ae61f8764",
+  "slug": "plastina-tverdosplavnaya-xcmt060204-tg-at8020-upakovka-10-sht-db01864u",
+  "name": "Пластина твердосплавная XCMT060204 TG AT8020 (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db01864у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 16,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6b933e0d-4cbc-4892-8ad2-9255bdb6bd6d",
+  "slug": "plastina-tverdosplavnaya-ccmt09t308-mt-upakovka-10-sht-db03290u",
+  "name": "Пластина твердосплавная CCMT09T308-MT (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db03290у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "CCMT",
+   "Радиус при вершине": "0.8 мм",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "09T3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f043dc4d-a420-4cb5-839d-5449dfd99a95",
+  "slug": "plastina-tverdosplavnaya-d-spgx060406-gm-mp2150-880-upakovka-10sht-mi01222u",
+  "name": "Пластина твердосплавная D-SPGX060406-GM MP2150 880 (упаковка 10шт)",
+  "brand": null,
+  "sku": "mi01222у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 15,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "91132bb9-6e09-4f41-ae28-d5a12b04c61f",
+  "slug": "plastina-tverdosplavnaya-tpgh110304l-at9030-upakovka-10-sht-db03296u",
+  "name": "Пластина твердосплавная TPGH110304L AT9030 (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db03296у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "TPGH",
+   "Радиус при вершине": "0.4 мм",
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "1103"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dd4e1966-7d4f-432a-a1cc-e78599e04268",
+  "slug": "plastina-tverdosplavnaya-xcmt070304-tg-at8020-upakovka-10-sht-db01865u",
+  "name": "Пластина твердосплавная XCMT070304 TG AT8020 (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db01865у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 12,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dcc754b5-acac-4e4d-95c1-f5ecbf90d9b3",
+  "slug": "plastina-tverdosplavnaya-somt060204-dp-ak9030-mi00002",
+  "name": "Пластина твердосплавная SOMT060204 DP, AK9030",
+  "brand": null,
+  "sku": "mi00002",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.4 мм",
+   "Форма пластины": "Квадрат",
+   "Тип пластины": "SOMT",
+   "Размер пластины": "602"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "416fa2f5-dfe2-488b-af08-bfee1fec1af4",
+  "slug": "plastina-tverdosplavnaya-spgt140512-dg-at9030-upakovka-10sht-mi01087u",
+  "name": "Пластина твердосплавная SPGT140512 DG, AT9030 (упаковка 10шт)",
+  "brand": null,
+  "sku": "mi01087у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SPGT",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "1405",
+   "Радиус при вершине": "1.2 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1e5e849e-bf34-4876-859e-40c44550f582",
+  "slug": "plastina-tverdosplavnaya-spmg140512-zv-mi00178",
+  "name": "Пластина твердосплавная SPMG140512-ZV",
+  "brand": null,
+  "sku": "mi00178",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 11,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "1405",
+   "Тип пластины": "SPMG",
+   "Форма пластины": "Квадрат",
+   "Радиус при вершине": "1.2 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "042f89ed-1cb6-4776-b75a-78365c7b3138",
+  "slug": "plastina-tverdosplavnaya-xcmt10t304-tg-at8020-upakovka-10-sht-db01867u",
+  "name": "Пластина твердосплавная XCMT10T304 TG AT8020 (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db01867у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 11,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "49ef33f3-c679-4e0e-bc3b-ebfd99fd8609",
+  "slug": "plastina-tverdosplavnaya-ccmt120404-pc-upakovka-10-sht-db03293u",
+  "name": "Пластина твердосплавная CCMT120404-PC (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db03293у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "1204",
+   "Тип пластины": "CCMT",
+   "Форма пластины": "Ромб 80°",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a7383e1d-5248-4ad7-8d8d-e1ff4030f604",
+  "slug": "plastina-tverdosplavnaya-somt070306-dp-ak9030-mi00340",
+  "name": "Пластина твердосплавная SOMT070306 DP, AK9030",
+  "brand": null,
+  "sku": "mi00340",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Квадрат",
+   "Радиус при вершине": "0.6 мм",
+   "Тип пластины": "SOMT",
+   "Размер пластины": "703"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "37b27957-4462-4af6-8786-252d6ecefb10",
+  "slug": "plastina-tverdosplavnaya-spgt030104-dg-at9030-upakovka-10-sht-db01854u",
+  "name": "Пластина твердосплавная SPGT030104 DG AT9030 (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db01854у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "301",
+   "Тип пластины": "SPGT",
+   "Радиус при вершине": "0.4 мм",
+   "Форма пластины": "Квадрат"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "39a0b274-740a-4b9b-88ae-b3c6b9fbcafe",
+  "slug": "plastina-tverdosplavnaya-xcmt040104r-tg-at8020-upakovka-10-sht-db01862u",
+  "name": "Пластина твердосплавная XCMT040104R TG AT8020 (УПАКОВКА 10 шт)",
+  "brand": null,
+  "sku": "db01862у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 10,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5d227fe0-d651-41a8-8dac-2a7fd7ea372b",
+  "slug": "plastina-tverdosplavnaya-xcmt130408-tg-at8020-upakovka-10-sht-db01868u",
+  "name": "Пластина твердосплавная XCMT130408 TG AT8020 (УПАКОВКА 10 шт)",
+  "brand": null,
+  "sku": "db01868у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 10,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7a2fdb61-9e1f-4def-8ff4-fdb458643627",
+  "slug": "plastina-tverdosplavnaya-somt070306-dp-ak9030-upakovka-10sht-mi00340u",
+  "name": "Пластина твердосплавная SOMT070306 DP, AK9030 (упаковка 10шт)",
+  "brand": null,
+  "sku": "mi00340у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SOMT",
+   "Радиус при вершине": "0.6 мм",
+   "Размер пластины": "703",
+   "Форма пластины": "Квадрат"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "38054e8c-8c3b-4be0-87a7-2bff7b85a38c",
+  "slug": "plastina-tverdosplavnaya-spmt140512-dp-ap9080-mi00342",
+  "name": "Пластина твердосплавная SPMT140512 DP, AP9080",
+  "brand": null,
+  "sku": "mi00342",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Квадрат",
+   "Тип пластины": "SPMT",
+   "Размер пластины": "1405",
+   "Радиус при вершине": "1.2 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ce1d2ffa-dc9f-45cc-a09d-a9fe9826c701",
+  "slug": "plastina-tverdosplavnaya-tpgh080204l-at9030-upakovka-10-sht-db03294u",
+  "name": "Пластина твердосплавная TPGH080204L AT9030 (УПАКОВКА 10 шт.)",
+  "brand": null,
+  "sku": "db03294у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "802",
+   "Тип пластины": "TPGH",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f50e6974-f156-47b8-a3ea-697c552f48c3",
+  "slug": "plastina-tverdosplavnaya-spmg050204-dg-pdtt9030-upakovka-10sht-mi00190u",
+  "name": "Пластина твердосплавная SPMG050204 DG, PDTT9030 (упаковка 10шт)",
+  "brand": null,
+  "sku": "mi00190у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "502",
+   "Тип пластины": "SPMG",
+   "Радиус при вершине": "0.4 мм",
+   "Форма пластины": "Квадрат"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6c075175-7381-467a-b007-c607001c47de",
+  "slug": "plastina-tverdosplavnaya-sclt080308-hc-yp425-upakovka-10sht-mi00203u",
+  "name": "Пластина твердосплавная SCLT080308 HC, YP425 (упаковка 10шт)",
+  "brand": null,
+  "sku": "mi00203у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SCLT",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "803",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "48f46777-4b78-4468-b9a6-48f693fcf2ff",
+  "slug": "plastina-tverdosplavnaya-sclt070308-hc-yp425-mi00214",
+  "name": "Пластина твердосплавная SCLT070308 HC, YP425",
+  "brand": null,
+  "sku": "mi00214",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SCLT",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "703",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "034affa6-fc18-4115-a2aa-49f91a626816",
+  "slug": "plastina-tverdosplavnaya-xcmt080304-tg-at8020-upakovka-10-sht-db01866u",
+  "name": "Пластина твердосплавная XCMT080304 TG AT8020 (УПАКОВКА 10 шт)",
+  "brand": null,
+  "sku": "db01866у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "category": "Пластины для свёрел",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные > Пластины для свёрел",
+  "stock": 5,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

@@ -1,0 +1,931 @@
+[
+ {
+  "id": "a4b092eb-cf44-4c01-90ac-0d54cc99b5b1",
+  "slug": "opravka-dlya-koncevyh-frez-bt50-mtb2-60-0-005-g6-3-20crmnti-bt00465",
+  "name": "Оправка для концевых фрез BT50-MTB2-60 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00465",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Вылет": "60 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "33d10d0f-db4d-4643-80e9-dfbd33f8d44b",
+  "slug": "opravka-dlya-koncevyh-frez-bt50-mtb3-65-0-005-g6-3-20crmnti-bt00466",
+  "name": "Оправка для концевых фрез BT50-MTB3-65 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00466",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Балансировка": "G6.3",
+   "Вылет": "65 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "09a72b90-6f1a-47b4-b64e-d27e7bfcf359",
+  "slug": "opravka-dlya-koncevyh-frez-bt50-mtb4-70-0-005-g6-3-20crmnti-bt00467",
+  "name": "Оправка для концевых фрез BT50-MTB4-70 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00467",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Вылет": "70 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4454efc4-8f21-4981-9291-c743320650dc",
+  "slug": "opravka-dlya-koncevyh-frez-hsk63a-mtb1-100-0-005-g2-5-20crmnti-bt01955",
+  "name": "Оправка для концевых фрез HSK63A-MTB1-100 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01955",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "HSK63A",
+   "Вылет": "100 мм",
+   "Балансировка": "G2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d1f85c1a-f8b0-4740-a8bf-0c1548b45ae4",
+  "slug": "opravka-dlya-sverl-bt40-mta2-50-0-005-g6-3-20crmnti-bt00450",
+  "name": "Оправка для сверл BT40-MTA2-50 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00450",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G6.3",
+   "Конус": "BT40",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ebe58db4-3362-45f8-b9bb-501c6289cf43",
+  "slug": "opravka-dlya-sverl-sk40-mta3-70-0-005-g6-3-20crmnti-bt01000",
+  "name": "Оправка для сверл SK40-MTA3-70 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01000",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "70 мм",
+   "Балансировка": "G6.3",
+   "Конус": "SK40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b8c1056f-b456-46a0-bf8c-2b37201f8fdd",
+  "slug": "opravka-dlya-koncevyh-frez-bt40-mtb2-50-0-005-g6-3-20crmnti-bt00461",
+  "name": "Оправка для концевых фрез BT40-MTB2-50 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00461",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "50 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "92756e92-9764-4ebc-ace9-eb7d773c3301",
+  "slug": "opravka-dlya-sverl-din2080-nt40-mta3-70-pogreshnost-0-005-sh00076",
+  "name": "Оправка для сверл DIN2080 NT40-MTA3-70 (погрешность 0.005）",
+  "brand": null,
+  "sku": "sh00076",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "NT40",
+   "Вылет": "70 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b3b2bca2-ef3f-4255-b57c-c3389e115c54",
+  "slug": "opravka-dlya-sverl-sk40-mta1-50-0-005-g6-3-20crmnti-bt00998",
+  "name": "Оправка для сверл SK40-MTA1-50 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00998",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40",
+   "Балансировка": "G6.3",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e6e8ea7d-d114-4bde-8844-54ca1cab63fc",
+  "slug": "opravka-dlya-sverl-sk50-mta4-95-0-005-g6-3-20crmnti-bt01005",
+  "name": "Оправка для сверл SK50-MTA4-95 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01005",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK50",
+   "Вылет": "95 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "db6e1efb-d6aa-4fc3-8775-f3ed62aebf59",
+  "slug": "opravka-dlya-sverl-sk50-mta2-60-gost-0-005-g6-3-20crmnti-bt02706",
+  "name": "Оправка для сверл SK50-MTA2-60 GOST 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт02706",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G6.3",
+   "Конус": "SK50",
+   "Вылет": "60 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "65fbc18a-fd30-427a-ad9b-ecf583b6f558",
+  "slug": "opravka-km4-b24-dlya-sverlilnogo-patrona-gost-2682-86-fx00424",
+  "name": "Оправка KM4 B24 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx00424",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 198,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "817e4d93-4ab9-4e9f-96da-8b1cf799dd21",
+  "slug": "opravka-km3-b24-dlya-sverlilnogo-patrona-gost-2682-86-fx00324",
+  "name": "Оправка KM3 B24 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx00324",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 169,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "23461a0f-aaaf-49d0-a0db-9600ecee3f5a",
+  "slug": "opravka-km5-b18-dlya-sverlilnogo-patrona-gost-2682-86-fx00518",
+  "name": "Оправка KM5 B18 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx00518",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 134,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "83dedb09-952e-4760-89ff-d1b7e23deee5",
+  "slug": "opravka-km5-b24-dlya-sverlilnogo-patrona-gost-2682-86-fx00524",
+  "name": "Оправка KM5 B24 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx00524",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 101,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8cfb4748-0674-4d08-8aa9-9039d927cc01",
+  "slug": "opravka-km3-b10-dlya-sverlilnogo-patrona-gost-2682-86-fx00310",
+  "name": "Оправка KM3 B10 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx00310",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 88,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "52e768ab-1fac-4cb7-ae44-d34d1c39e9b3",
+  "slug": "opravka-km5-b16-dlya-sverlilnogo-patrona-gost-2682-86-fx00516",
+  "name": "Оправка KM5 B16 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx00516",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 85,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "225a0e5c-8e20-4247-89bb-217de1e5ceec",
+  "slug": "opravka-km4-b22-dlya-sverlilnogo-patrona-gost-2682-86-fx00422",
+  "name": "Оправка KM4 B22 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx00422",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 74,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fc229586-6754-4170-8d88-08a057591054",
+  "slug": "opravka-km2-b10-dlya-sverlilnogo-patrona-gost-2682-86-fx00210",
+  "name": "Оправка KM2 B10 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx00210",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 53,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4501b2ad-5433-48fe-bcb5-cb2b6476e5e8",
+  "slug": "opravka-km2-b12-dlya-sverlilnogo-patrona-gost-2682-86-fx00212",
+  "name": "Оправка KM2 B12 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx00212",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 50,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "de110466-cf5b-4cbd-9174-274c5afd415c",
+  "slug": "opravka-nt40-b16-dlya-sverlilnogo-patrona-gost-2682-86-fx04016",
+  "name": "Оправка NT40-B16 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx04016",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 32,
+  "orderNote": null,
+  "specs": {
+   "Конус": "NT40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5e537e3d-bccf-429f-94ec-7a2bdbfd1d48",
+  "slug": "opravka-km5-b22-dlya-sverlilnogo-patrona-gost-2682-86-fx00522",
+  "name": "Оправка KM5 B22 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx00522",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 25,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e29315d6-4e72-46b3-9dc0-ff69038fe873",
+  "slug": "opravka-nt40-b22-dlya-sverlilnogo-patrona-gost-2682-86-fx04022",
+  "name": "Оправка NT40-B22 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx04022",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Конус": "NT40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a06c8b22-f991-425e-98d8-20f957879096",
+  "slug": "opravka-nt40-b18-dlya-sverlilnogo-patrona-gost-2682-86-fx04018",
+  "name": "Оправка NT40-B18 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx04018",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Конус": "NT40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b4355c47-eb98-4967-bd5e-b08d0d5fe4f6",
+  "slug": "opravka-km4-b12-dlya-sverlilnogo-patrona-gost-2682-86-fx00412",
+  "name": "Оправка KM4 B12 для сверлильного патрона ГОСТ 2682-86",
+  "brand": null,
+  "sku": "fx00412",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 11,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b195d80e-7f53-49db-8534-ca5bd4d88783",
+  "slug": "opravka-dlya-sverlilnyh-patronov-bt30-b12-25-0-005-g6-3-20crmnti-bt00485",
+  "name": "Оправка для сверлильных патронов BT30-B12-25 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00485",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT30",
+   "Вылет": "25 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b7223786-ee4f-4075-af92-935ab4afec48",
+  "slug": "opravka-dlya-sverlilnyh-patronov-bt30-b16-25-0-005-g6-3-20crmnti-bt00486",
+  "name": "Оправка для сверлильных патронов BT30-B16-25 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00486",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT30",
+   "Балансировка": "G6.3",
+   "Вылет": "25 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5af242c5-398f-45e7-86a6-efa7bcce01f9",
+  "slug": "opravka-dlya-sverlilnyh-patronov-bt40-b12-32-0-005-g6-3-20crmnti-bt00487",
+  "name": "Оправка для сверлильных патронов BT40-B12-32 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00487",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "32 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3eaa8af0-a18c-4e00-8c97-204a5ceec5b7",
+  "slug": "opravka-dlya-sverlilnyh-patronov-bt50-b16-45-0-005-g6-3-20crmnti-bt00491",
+  "name": "Оправка для сверлильных патронов BT50-B16-45 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00491",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G6.3",
+   "Вылет": "45 мм",
+   "Конус": "BT50"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "de8989ec-5f09-4f4a-9820-42c630121163",
+  "slug": "opravka-dlya-sverlilnyh-patronov-bt50-b18-45-0-005-g6-3-20crmnti-bt00492",
+  "name": "Оправка для сверлильных патронов BT50-B18-45 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00492",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "45 мм",
+   "Конус": "BT50",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "156f4b0c-637f-4206-87e2-90337cf34f5b",
+  "slug": "opravka-dlya-sverlilnyh-patronov-sk30-b12-25-0-005-g6-3-20crmnti-bt01032",
+  "name": "Оправка для сверлильных патронов SK30-B12-25 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01032",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK30",
+   "Балансировка": "G6.3",
+   "Вылет": "25 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e7212a95-247d-4369-a9c3-5f3affa14740",
+  "slug": "opravka-dlya-sverlilnyh-patronov-sk30-b16-25-0-005-g6-3-20crmnti-bt01033",
+  "name": "Оправка для сверлильных патронов SK30-B16-25 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01033",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G6.3",
+   "Вылет": "25 мм",
+   "Конус": "SK30"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0c87a93f-68c4-4acc-a3ef-e616627d259d",
+  "slug": "opravka-dlya-sverlilnyh-patronov-sk40-b12-25-0-005-g6-3-20crmnti-bt01034",
+  "name": "Оправка для сверлильных патронов SK40-B12-25 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01034",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G6.3",
+   "Конус": "SK40",
+   "Вылет": "25 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "679d0fe1-7fe5-4f19-ba1c-c11d449852ce",
+  "slug": "opravka-dlya-sverlilnyh-patronov-sk40-b18-25-0-005-g6-3-20crmnti-bt01036",
+  "name": "Оправка для сверлильных патронов SK40-B18-25 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01036",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G6.3",
+   "Конус": "SK40",
+   "Вылет": "25 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6391ce22-2e81-4fae-afaa-5ec984120ad6",
+  "slug": "opravka-dlya-sverlilnyh-patronov-sk50-b12-25-0-005-g6-3-20crmnti-bt01037",
+  "name": "Оправка для сверлильных патронов SK50-B12-25 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01037",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "category": "Оправки для сверлильного патрона",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверлильного патрона",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK50",
+   "Вылет": "25 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

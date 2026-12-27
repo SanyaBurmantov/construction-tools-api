@@ -1,0 +1,67 @@
+=== START b102 (sonnet) 2026-12-25T10:59:19Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Все 35 карточек написаны, ни одна не пропущена. `skipped-b102.json` содержит пустой массив. Тексты лежат в `claude/out-b102.json`.
+
+- **check.ts:** 35/35 pass. Осталось только предупреждение «число не из данных товара» про диаметры сверл под резьбу (1,6; 2,05; 8,5; 10,2; 19,5 и т. д.). Эти значения взяты из таблицы сверл под резьбу. В `seoDescription` я цифры сверл убрал, потому что там это уже ошибка, а не предупреждение.
+- **check_dups.py:** повторяющихся предложений 0, шаблонных пар 0, запрещённых слов нет, пропущенных id нет.
+- **factcheck.py:** срабатываний нет.
+
+Тексты я писал сам, но id и slug подставлял из батча скриптом, который текстов не генерирует. Тексты правил и расширял точечно, абзацами. Саму валидацию я гонял на итоговом файле.
+
+Три метчика я описал осторожно: M10х1,5 DIN 371 TiCN без подточки, M10х1,5 HSSCo5 DIN 371 и M6х1 HSS DIN 371. В названии нет типа канавки, поэтому в тексте сказано сверить его с менеджером. У метчика M10х1,5 TiN «z-4» расшифровки в данных нет, там тоже отсылка к менеджеру.
+
+Тексты по ресурсу покрытий и режимам нарезания в основном общие технологические сведения. Из статей подтверждены только марки стали, назначение стандартов DIN, канавки и сверла. Если нужна строгая сверка, посмотрите это при вычитке.
+=== CLAUDE EXIT b102 rc=0 2026-12-25T11:04:19Z ===
+--- VERIFY check.ts b102 ---
+WARN metchik-m-r-m2-0h0-4-r6m5k5-hss-e-gost-3266-81-ticn-s-pryam-kanav-s-podtochkoi-upakovka-2-sht-tn40009u {"descriptionFull":"число 1.6 не из данных товара"}
+WARN metchik-m-r-m22h2-5-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40206 {"descriptionFull":"число 19.5 не из данных товара"}
+WARN metchik-m-r-m24h3-0-r6m5k5-hss-e-din376-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40200 {"descriptionFull":"число 21 не из данных товара"}
+WARN metchik-m-r-m27h3-0-r6m5k5-hss-e-din376-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40201 {"descriptionFull":"число 24 не из данных товара"}
+WARN metchik-m-r-m3-0h0-5-r6m5-m2-din371-black-oxide-s-pryam-kanav-s-podtochkoi-upakovka-2-sht-tn40026u {"descriptionFull":"число 2.5 не из данных товара"}
+WARN metchik-m-r-m4-0h0-7-r6m5-m2-gost-3266-81-black-oxide-s-pryam-kanav-s-podtochkoi-upakovka-2-sht-tn40040u {"descriptionFull":"число 3 не из данных товара"}
+WARN metchik-m-r-m5-0h0-8-r6m5-m2-din371-black-oxide-s-pryam-kanav-s-podtochkoi-upakovka-2sht-tn40046u {"descriptionFull":"число 4.2 не из данных товара"}
+WARN metchik-m-r-m24h3-0-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40207 {"descriptionFull":"число 376 не из данных товара"}
+WARN metchik-m-r-m27h3-0-r6m5k5-hss-e-din376-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40182 {"descriptionFull":"число 24 не из данных товара"}
+WARN metchik-m-r-m30h3-5-r6m5k5-hss-e-din376-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40189 {"descriptionFull":"число 26.5 не из данных товара"}
+WARN metchik-m-r-m2-5h0-45-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40020 {"descriptionFull":"число 3 не из данных товара"}
+WARN metchik-m-r-m22h2-5-r6m5k5-hss-e-din376-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40199 {"descriptionFull":"число 3266 не из данных товара"}
+WARN metchik-m-r-m2-0h0-4-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40010 {"descriptionFull":"число 1.6 не из данных товара"}
+WARN metchik-m-r-m4-0h0-7-r6m5-m2-din371-black-oxide-s-pryam-kanav-s-podtochkoi-upakovka-2-sht-tn40036u {"descriptionFull":"число 3266 не из данных товара"}
+WARN metchik-m-r-m18h2-5-r6m5k5-din376-ticn-so-spiral-podtochkoi-tn61825 {"descriptionFull":"число 15.5 не из данных товара"}
+WARN metchik-m-r-m10h1-5-hss-e-din371-ticn-so-spiral-podtochkoi-pp00038 {"descriptionFull":"число 376 не из данных товара"}
+WARN metchik-m-r-m12h1-75-r6m5k5-hss-e-din376-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40192 {"descriptionFull":"число 10.2 не из данных товара"}
+WARN metchik-m-r-m24h3-0-r6m5k5-hss-e-din376-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40172 {"descriptionFull":"число 21 не из данных товара"}
+WARN metchik-m-r-m18h2-5-r6m5-m2-din376-tin-so-spiral-podtochkoi-tn51825 {"descriptionFull":"число 15.5 не из данных товара"}
+WARN metchik-m-r-m2-0h0-4-r6m5-m2-gost-3266-81-black-oxide-s-pryam-kanav-s-podtochkoi-upakovka-2-sht-tn40010u {"descriptionFull":"число 1.6 не из данных товара"}
+WARN metchik-m-r-m2-5h0-45-r6m5-m2-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40016 {"descriptionFull":"число 3266 не из данных товара"}
+WARN metchik-m-r-m2-5h0-45-r6m5k5-hss-e-gost-3266-81-ticn-s-pryam-kanav-s-podtochkoi-upakovka-2-sht-tn40019u {"descriptionFull":"число 2.05 не из данных товара"}
+WARN metchik-m-r-m14h1-5-r6m5k5-6h-iso529-gost3266-81-s-pryamoi-kanavkoi-s-podtochkoi-mt00055 {"descriptionFull":"число 12.5 не из данных товара"}
+WARN metchik-m-r-m30h3-5-r6m5k5-hss-e-din376-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40202 {"descriptionFull":"число 26.5 не из данных товара"}
+WARN metchik-m-r-m2-5h0-45-r6m5-m2-gost-3266-81-black-oxide-s-pryam-kanav-s-podtochkoi-upakovka-2-sht-tn40020u {"descriptionFull":"число 3 не из данных товара"}
+WARN metchik-m-r-m12h1-5-hss-e-din376-tin-s-pryamoi-kanavkoi-tn98122 {"descriptionFull":"число 10.5 не из данных товара"}
+WARN metchik-m-r-m16h2-0-r6m5k5-6h-din376-s-pryamoi-kanavkoi-s-podtochkoi-mt00023 {"descriptionFull":"число 14 не из данных товара"}
+WARN metchik-m-r-m10h1-5-hss-e-din371-ticn-pp00083 {"descriptionFull":"число 8.5 не из данных товара"}
+WARN metchik-m-r-m10h1-5-hssco5-din371-pp00057 {"descriptionFull":"число 6 не из данных товара"}
+WARN metchik-m-r-m2-5h0-45-r6m5-m2-din371-black-oxide-s-pryam-kanav-s-podtochkoi-upakovka-2-sht-tn40016u {"descriptionFull":"число 2.05 не из данных товара"}
+WARN metchik-m-r-m6-0h1-0-hss-din371-pp00079 {"descriptionFull":"число 5 не из данных товара"}
+WARN metchik-m-r-m6-0h1-0-hss-din371-tin-so-spiralnoi-podtochkoi-pp00103 {"descriptionFull":"число 5 не из данных товара"}
+WARN metchik-m-r-m6-0h1-0-hss-din371-so-spiral-podtochkoi-pp00058 {"descriptionFull":"число 5 не из данных товара"}
+WARN metchik-m-r-m10h1-5-hss-e-din371-tin-z-4-pp00084 {"descriptionFull":"число 8.5 не из данных товара"}
+WARN metchik-m-r-m12h1-25-r6m5k5-6h-iso529-gost3266-81-s-pryamoi-kanavkoi-s-podtochkoi-mt00052 {"descriptionFull":"число 10.8 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b102 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b102 ---

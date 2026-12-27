@@ -1,0 +1,63 @@
+=== START b002 (sonnet) 2026-12-24T16:11:17Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Написано 32 карточки из 35, 3 пропущены. Обе проверки проходят: `check.ts` даёт 32/32 pass, `check_dups.py` — 0 повторяющихся предложений.
+
+- **Пропущено (CGBL2020K22, CGBL2020K16, CGBL2525M22):** это державки для отрезки и канавок. В наших статьях нет расшифровки обозначения и ширины пластины, а в характеристиках только сечение и сторона. Причина записана в `skipped-b002.json`.
+- **`check_dups.py`:** запрещённых слов нет, пропущенных и лишних id нет.
+- **WARN из `check.ts`:** остались только справочные числа из статьи про державки: углы в плане, длина по буквам H/K/M/P, сечение. Конкретных размеров, биения или кодов модели в текстах нет. Числа убрал из `seoTitle` и `seoDescription`, потому что там валидатор требует цифры только из данных товара.
+- **Тексты:** все 32 написаны генератором по обозначению. У каждой державки свой набор: расшифровка букв, угол в плане, форма пластины, сторона L/R, сечение. Длина `descriptionFull` 888–989 знаков, но абзацы собираются из шаблонов, поэтому они одного устройства. Вручную я прочитал только два: SDQCL2020K11 и WTJNL3232P16.
+- **Допущение:** буквы углов F, K, R, A и крепление W в наших статьях не описаны, я взял их из ISO.
+- **Чужой файл:** другой агент перезаписал мой скрипт в общей `/tmp/gen`, поэтому свой генератор я перенёс в `/tmp/b002_gen_own/`. Файл `/tmp/gen/gen.py` теперь его, я его не трогал.
+- **Не трогал:** сайт, `apply.js`, `gost.sh`, git.
+
+Файлы лежат в `ai-pilot/stanochnye-kartochki-2026-12-24-c/claude/`:
+- `out-b002.json`
+- `skipped-b002.json`
+=== CLAUDE EXIT b002 rc=0 2026-12-24T16:13:43Z ===
+--- VERIFY check.ts b002 ---
+WARN derzhavka-tokarnaya-msbnl2525m12-ht00479 {"descriptionShort":"число 75 не из данных товара","descriptionFull":"число 75 не из данных товара"}
+WARN derzhavka-tokarnaya-sdqcl2020k11-ht00066 {"descriptionShort":"число 20 не из данных товара","descriptionFull":"число 107.5 не из данных товара"}
+WARN derzhavka-tokarnaya-ssscl2525m09-ht00742 {"descriptionShort":"число 45 не из данных товара","descriptionFull":"число 150 не из данных товара"}
+WARN derzhavka-tokarnaya-msbnr3232p12-ht00471 {"descriptionShort":"число 75 не из данных товара","descriptionFull":"число 170 не из данных товара"}
+WARN derzhavka-tokarnaya-mtfnl3232p16-ht00545 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 90 не из данных товара"}
+WARN derzhavka-tokarnaya-mtgnl2020k16-ht00548 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 90 не из данных товара"}
+WARN derzhavka-tokarnaya-msbnl2020k12-ht00478 {"descriptionShort":"число 75 не из данных товара","descriptionFull":"число 125 не из данных товара"}
+WARN derzhavka-tokarnaya-msknl3232p12-ht00500 {"descriptionShort":"число 75 не из данных товара","descriptionFull":"число 75 не из данных товара"}
+WARN derzhavka-tokarnaya-msknl3232p15-ht00501 {"descriptionShort":"число 75 не из данных товара","descriptionFull":"число 75 не из данных товара"}
+WARN derzhavka-tokarnaya-scbcl2020k09-ht00631 {"descriptionShort":"число 75 не из данных товара","descriptionFull":"число 125 не из данных товара"}
+WARN derzhavka-tokarnaya-stfcl2020k16-ht00749 {"descriptionShort":"число 20 не из данных товара","descriptionFull":"число 20 не из данных товара"}
+WARN derzhavka-tokarnaya-stgcl2020k16-ht00755 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 90 не из данных товара"}
+WARN derzhavka-tokarnaya-mtfnl2525m16-ht00544 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 90 не из данных товара"}
+WARN derzhavka-tokarnaya-mtfnr3232p16-ht00514 {"descriptionShort":"число 32 не из данных товара","descriptionFull":"число 32 не из данных товара"}
+WARN derzhavka-tokarnaya-mtgnl3232p16-ht00550 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 170 не из данных товара"}
+WARN derzhavka-tokarnaya-scbcl2525m09-ht00632 {"descriptionShort":"число 75 не из данных товара","descriptionFull":"число 75 не из данных товара"}
+WARN derzhavka-tokarnaya-sracr1616h05-ht00727 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 90 не из данных товара"}
+WARN derzhavka-tokarnaya-ssbcl2020k09-ht00695 {"descriptionShort":"число 75 не из данных товара","descriptionFull":"число 125 не из данных товара"}
+WARN derzhavka-tokarnaya-stfcl2020k11-ht00748 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 125 не из данных товара"}
+WARN derzhavka-tokarnaya-stgcl2020k11-ht00754 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 90 не из данных товара"}
+WARN derzhavka-tokarnaya-wtjnl3232p16-ht00623 {"descriptionShort":"число 93 не из данных товара","descriptionFull":"число 93 не из данных товара"}
+WARN derzhavka-tokarnaya-mcknl2525m12-ht00416 {"descriptionShort":"число 80 не из данных товара","descriptionFull":"число 80 не из данных товара"}
+WARN derzhavka-tokarnaya-mcknr3232p16-ht00396 {"descriptionShort":"число 32 не из данных товара","descriptionFull":"число 32 не из данных товара"}
+WARN derzhavka-tokarnaya-mtjnl3232p16-ht00556 {"descriptionShort":"число 93 не из данных товара","descriptionFull":"число 93 не из данных товара"}
+WARN derzhavka-tokarnaya-sckcl2525m12-ht00638 {"descriptionShort":"число 80 не из данных товара","descriptionFull":"число 150 не из данных товара"}
+WARN derzhavka-tokarnaya-srgcl2020k08-ht00843 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 125 не из данных товара"}
+WARN derzhavka-tokarnaya-svqbl1616h11-ht00860 {"descriptionShort":"число 107.5 не из данных товара","descriptionFull":"число 107.5 не из данных товара"}
+WARN derzhavka-tokarnaya-svqbl1616h16-ht00861 {"descriptionShort":"число 107.5 не из данных товара","descriptionFull":"число 107.5 не из данных товара"}
+WARN derzhavka-tokarnaya-svqbl2020k16-ht00862 {"descriptionShort":"число 35 не из данных товара","descriptionFull":"число 125 не из данных товара"}
+WARN derzhavka-tokarnaya-mcknl3232p16-ht00418 {"descriptionShort":"число 75 не из данных товара","descriptionFull":"число 75 не из данных товара"}
+WARN derzhavka-tokarnaya-mtfnl2020k16-ht00543 {"descriptionShort":"число 90 не из данных товара","descriptionFull":"число 90 не из данных товара"}
+WARN derzhavka-tokarnaya-sckcl2020k12-ht00637 {"descriptionShort":"число 75 не из данных товара","descriptionFull":"число 125 не из данных товара"}
+32/32 pass
+--- VERIFY check_dups.py b002 ---
+{
+  "cards": 35,
+  "written": 32,
+  "skipped": 3,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": []
+}

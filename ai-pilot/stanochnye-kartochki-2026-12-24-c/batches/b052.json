@@ -1,0 +1,913 @@
+[
+ {
+  "id": "7600b867-dffc-42d5-8bad-ab3158af7511",
+  "slug": "centr-vrashchayushchiisya-gribkovyi-ds5x130b-cr20011",
+  "name": "Центр вращающийся грибковый DS5x130B",
+  "brand": null,
+  "sku": "cr20011",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 148,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ5",
+   "Вид": "Грибковый"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3cf3d4a7-a5cd-4243-98b0-901abf0bf929",
+  "slug": "centr-vrashchayushchiisya-a-1-3-u-d63mm-usilennyi-cr10003",
+  "name": "Центр вращающийся A-1-3-У D63мм усиленный",
+  "brand": null,
+  "sku": "cr10003",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 132,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ3",
+   "Вид": "Вращающийся"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "decd157a-d98e-48ec-9c72-702d26320b81",
+  "slug": "centr-vrashchayushchiisya-a-1-5-h-d80mm-chpu-vk8-cr30055",
+  "name": "Центр вращающийся A-1-5-H D80мм ЧПУ ВК8",
+  "brand": null,
+  "sku": "cr30055",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 130,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ5",
+   "Вид": "Вращающийся"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "74d8329b-24a9-432c-a63b-82e5d3382289",
+  "slug": "centr-vrashchayushchiisya-a-2-5-h-d80mm-chpu-vk8-vysokotochnyi-0-005mm-udlinennyi-cr30035",
+  "name": "Центр вращающийся A-2-5-H D80мм ЧПУ ВК8 высокоточный 0.005мм удлиненный",
+  "brand": null,
+  "sku": "cr30035",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 127,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Вращающийся"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "11ff6070-ab6a-42f5-84ef-b9017e009da0",
+  "slug": "centr-vrashchayushchiisya-a-1-4-h-d63mm-gost-8742-75-cr00004",
+  "name": "Центр вращающийся A-1-4-H D63мм ГОСТ 8742-75",
+  "brand": null,
+  "sku": "cr00004",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 124,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ4",
+   "Вид": "Вращающийся",
+   "Стандарт": "ГОСТ 8742-75"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3ace9e7f-f98e-49af-8e00-92062edf4d74",
+  "slug": "centr-vrashchayushchiisya-gribkovyi-ds3x120b-gost-8742-75-cr20017",
+  "name": "Центр вращающийся грибковый DS3x120B ГОСТ 8742-75",
+  "brand": null,
+  "sku": "cr20017",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 85,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ3",
+   "Стандарт": "ГОСТ 8742-75",
+   "Вид": "Грибковый"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9015450c-b2a8-4b5b-8009-74dd823932b4",
+  "slug": "centr-vrashchayushchiisya-a-1-6-u-d120mm-usilennyi-cr10006",
+  "name": "Центр вращающийся A-1-6-У D120мм усиленный",
+  "brand": null,
+  "sku": "cr10006",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 76,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ6",
+   "Вид": "Вращающийся"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0526be23-fa65-4856-849d-501e79be67dc",
+  "slug": "centr-vrashchayushchiisya-a-1-4-h-d63mm-chpu-vk8-cr30044",
+  "name": "Центр вращающийся A-1-4-H D63мм ЧПУ ВК8",
+  "brand": null,
+  "sku": "cr30044",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 71,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ4",
+   "Вид": "Вращающийся"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6986020a-7c60-47bf-9422-b17eaff0c61b",
+  "slug": "centr-vrashchayushchiisya-a-1-5-u-d90mm-gost-8742-75-cr10090",
+  "name": "Центр вращающийся A-1-5-У D90мм ГОСТ 8742-75",
+  "brand": null,
+  "sku": "cr10090",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 65,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Вращающийся",
+   "Конус Морзе": "КМ5",
+   "Стандарт": "ГОСТ 8742-75"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ab75ae6c-8a7b-4f33-88e0-07dfe806a04d",
+  "slug": "centr-vrashchayushchiisya-a-1-2-h-d40mm-gost-8742-75-cr00002",
+  "name": "Центр вращающийся A-1-2-H D40мм ГОСТ 8742-75",
+  "brand": null,
+  "sku": "cr00002",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 61,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ2",
+   "Стандарт": "ГОСТ 8742-75",
+   "Вид": "Вращающийся"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aa7c31b7-dbbf-4363-b33b-e6c4df1a488a",
+  "slug": "centr-vrashchayushchiisya-gribkovyi-ds3x100b-gost-8742-75-cr20018",
+  "name": "Центр вращающийся грибковый DS3x100B ГОСТ 8742-75",
+  "brand": null,
+  "sku": "cr20018",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 57,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ3",
+   "Вид": "Грибковый",
+   "Стандарт": "ГОСТ 8742-75"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5fd3c705-1cd4-423b-8d09-e9d47880c85c",
+  "slug": "centr-vrashchayushchiisya-gribkovyi-ds5x80b-gost-8742-75-cr20005",
+  "name": "Центр вращающийся грибковый DS5x80B ГОСТ 8742-75",
+  "brand": null,
+  "sku": "cr20005",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 57,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ5",
+   "Стандарт": "ГОСТ 8742-75",
+   "Вид": "Грибковый"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "82dbb512-1aca-4f13-8bb9-f0b88a6564d4",
+  "slug": "centr-vrashchayushchiisya-gribkovyi-ds3x150b-gost-8742-75-cr20019",
+  "name": "Центр вращающийся грибковый DS3x150B ГОСТ 8742-75",
+  "brand": null,
+  "sku": "cr20019",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 31,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ3",
+   "Вид": "Грибковый",
+   "Стандарт": "ГОСТ 8742-75"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e65f5633-3eb1-43d3-bd3c-4bd65d46db51",
+  "slug": "centr-vrashchayushchiisya-a-1-3-h-d53mm-chpu-vk8-cr30046",
+  "name": "Центр вращающийся A-1-3-H D53мм ЧПУ ВК8",
+  "brand": null,
+  "sku": "cr30046",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ3",
+   "Вид": "Вращающийся"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "54e12ccf-cca4-4665-ab07-407fb35d8f0f",
+  "slug": "centr-vrashchayushchiisya-gribkovyi-ds5x60b-gost-8742-75-cr20003",
+  "name": "Центр вращающийся грибковый DS5x60B ГОСТ 8742-75",
+  "brand": null,
+  "sku": "cr20003",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 25,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ5",
+   "Вид": "Грибковый",
+   "Стандарт": "ГОСТ 8742-75"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "43bd2b8e-5f15-4dff-8483-bbfde0fe8485",
+  "slug": "centr-vrashchayushchiisya-gribkovyi-ds4x120b-gost-8742-75-cr20002",
+  "name": "Центр вращающийся грибковый DS4x120B ГОСТ 8742-75",
+  "brand": null,
+  "sku": "cr20002",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 24,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 8742-75",
+   "Конус Морзе": "КМ4",
+   "Вид": "Грибковый"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8d2b58c7-f2ee-40bd-bc7a-7516f451c793",
+  "slug": "centr-vrashchayushchiisya-gribkovyi-ds5x100b-gost-8742-75-cr20007",
+  "name": "Центр вращающийся грибковый DS5x100B ГОСТ 8742-75",
+  "brand": null,
+  "sku": "cr20007",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 23,
+  "orderNote": null,
+  "specs": {
+   "Конус Морзе": "КМ5",
+   "Вид": "Грибковый",
+   "Стандарт": "ГОСТ 8742-75"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "96bbb9cc-1986-4a42-8e92-5496b277a53c",
+  "slug": "centr-vrashchayushchiisya-gribkovyi-ds5x180b-cr20021",
+  "name": "Центр вращающийся грибковый DS5x180B",
+  "brand": null,
+  "sku": "cr20021",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Грибковый",
+   "Конус Морзе": "КМ5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "eda2c8c9-09a2-49d2-88c8-7ff39cd041ad",
+  "slug": "centr-vrashchayushchiisya-gribkovyi-ds4x150b-gost-8742-75-cr20020",
+  "name": "Центр вращающийся грибковый DS4x150B ГОСТ 8742-75",
+  "brand": null,
+  "sku": "cr20020",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Грибковый",
+   "Конус Морзе": "КМ4",
+   "Стандарт": "ГОСТ 8742-75"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "882f2529-0199-4921-97a4-bf28015a3101",
+  "slug": "centr-vrashchayushchiisya-a-3-4-h-d63mm-chpu-vysokotochnyi-0-005-s-uzkim-nosikom-cr50003",
+  "name": "Центр вращающийся A-3-4-H D63мм ЧПУ высокоточный 0.005 с узким носиком",
+  "brand": null,
+  "sku": "cr50003",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Вращающийся"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9da58745-d53a-45b6-8842-6a67828cf68e",
+  "slug": "centr-vrashchayushchiisya-a-2-4-h-d63mm-chpu-vk8-vysokotochnyi-0-005-udlinennyi-cr30064",
+  "name": "Центр вращающийся A-2-4-H D63мм ЧПУ ВК8 высокоточный 0.005 удлиненный",
+  "brand": null,
+  "sku": "cr30064",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Центры станочные",
+  "category": "Центры станочные",
+  "categoryTrail": "Станочная оснастка и приспособления > Центры станочные",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Вращающийся"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "55a2dab7-1257-4cbc-a45e-bab8f5c02c3c",
+  "slug": "vtulka-perehodnaya-5-2-dlya-koncevyh-frez-as20052",
+  "name": "Втулка переходная 5/2 для концевых фрез",
+  "brand": null,
+  "sku": "as20052",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 457,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ba56bc96-1069-4a5d-8dc0-bdea42dbe575",
+  "slug": "vtulka-perehodnaya-5-4-dlya-koncevyh-frez-as20054",
+  "name": "Втулка переходная 5/4 для концевых фрез",
+  "brand": null,
+  "sku": "as20054",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 429,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "de57f156-0281-4baf-94bd-c6aa1f5eaa93",
+  "slug": "vtulka-perehodnaya-4-2-dlya-koncevyh-frez-as20042",
+  "name": "Втулка переходная 4/2 для концевых фрез",
+  "brand": null,
+  "sku": "as20042",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 363,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d36ae66b-2921-45a2-b658-184a6a3f8503",
+  "slug": "vtulka-perehodnaya-4-3-dlya-koncevyh-frez-as20043",
+  "name": "Втулка переходная 4/3 для концевых фрез",
+  "brand": null,
+  "sku": "as20043",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 303,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a269a324-5b8c-43f3-af8a-a655c00abc60",
+  "slug": "vtulka-perehodnaya-5-3-s-lapkoi-as10053",
+  "name": "Втулка переходная 5/3 с лапкой",
+  "brand": null,
+  "sku": "as10053",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 165,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9b115fdc-ecef-4f42-8012-d8f5267483c6",
+  "slug": "vtulka-perehodnaya-6-1-s-lapkoi-as10061",
+  "name": "Втулка переходная 6/1 с лапкой",
+  "brand": null,
+  "sku": "as10061",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 90,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "31c00bf5-cad0-4f24-ba76-968b7cbb93b2",
+  "slug": "vtulka-perehodnaya-6-2-s-lapkoi-as10062",
+  "name": "Втулка переходная 6/2 с лапкой",
+  "brand": null,
+  "sku": "as10062",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 87,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e1fc8643-2b54-4d51-86ad-f39d43bbc86d",
+  "slug": "vtulka-perehodnaya-5-2-s-lapkoi-as10052",
+  "name": "Втулка переходная 5/2 с лапкой",
+  "brand": null,
+  "sku": "as10052",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 60,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "284a37cb-7e0b-4f7f-b9d6-ce8a44c2c51b",
+  "slug": "vtulka-perehodnaya-5-4-s-lapkoi-as10054",
+  "name": "Втулка переходная 5/4 с лапкой",
+  "brand": null,
+  "sku": "as10054",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "category": "Втулки КМ-КМ",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки КМ-КМ",
+  "stock": 17,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ecc6282b-2a09-42b1-9e3c-0041057cc736",
+  "slug": "vtulka-perehodnaya-32-20-pogreshnost-0-02-as30013",
+  "name": "Втулка переходная 32-20 (погрешность 0.02）",
+  "brand": null,
+  "sku": "as30013",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "category": "Втулки цилиндр-цилиндр",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "stock": 151,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f886f40e-3c1f-4f82-9d67-5e2e571757f4",
+  "slug": "vtulka-perehodnaya-40-06-pogreshnost-0-02-as30007",
+  "name": "Втулка переходная 40-06 (погрешность 0.02）",
+  "brand": null,
+  "sku": "as30007",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "category": "Втулки цилиндр-цилиндр",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "stock": 125,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "23e7a99a-956d-4143-ab0b-0cd9bb37e140",
+  "slug": "vtulka-perehodnaya-32-16-pogreshnost-0-02-as30012",
+  "name": "Втулка переходная 32-16 (погрешность 0.02）",
+  "brand": null,
+  "sku": "as30012",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "category": "Втулки цилиндр-цилиндр",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "stock": 117,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "93ea6c29-1e23-422b-b7c4-11624c66b9dc",
+  "slug": "vtulka-perehodnaya-32-25-pogreshnost-0-02-as30014",
+  "name": "Втулка переходная 32-25 (погрешность 0.02）",
+  "brand": null,
+  "sku": "as30014",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "category": "Втулки цилиндр-цилиндр",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "stock": 90,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "070a3fc4-e2ab-4695-8899-0825c03670bd",
+  "slug": "vtulka-perehodnaya-40-10-pogreshnost-0-02-as30009",
+  "name": "Втулка переходная 40-10 (погрешность 0.02）",
+  "brand": null,
+  "sku": "as30009",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "category": "Втулки цилиндр-цилиндр",
+  "categoryTrail": "Станочная оснастка и приспособления > Втулки переходные > Втулки цилиндр-цилиндр",
+  "stock": 49,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

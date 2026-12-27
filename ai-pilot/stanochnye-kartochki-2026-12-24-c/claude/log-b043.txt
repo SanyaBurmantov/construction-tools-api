@@ -1,0 +1,63 @@
+=== START b043 (sonnet) 2026-12-25T11:07:08Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Написаны 34 карточки из 35, одну я пропустила. Все три проверки проходят.
+
+- **Пропущен:** патрон токарный наклонный T-100 (`b92940e7…`). У него нет характеристик и описания, и ни одна статья его не покрывает. Тип патрона и посадка неизвестны, достоверный текст не написать. Причина записана в `skipped-b043.json`.
+- **check.ts:** 34/34 pass. Остались только WARN про числа не из данных товара. Это размеры соседних патронов и кулачков для сравнения (400, 315, 80 мм и т. п.) и справочные цифры из статей: конусы C5, C6, D8, DIN 55027 и 55029, G2.5. Выдуманных кодов моделей нет.
+- **check_dups.py:** повторяющихся предложений и пар по шаблону нет, запрещённых слов нет, id не потеряны.
+- **factcheck.py b043:** завершился с кодом 0 и ничего не вывел, замечаний нет.
+
+Правила проверки сначала выявили штампы («надёжн»), «Camlock» в заголовках и мета-описаниях, «выгодн», «дешевле» и слово «Sпри». Я это вычистила. Дважды правила целые абзацы, где текст был сомнительным или сбивчивым, например про сырые кулачки «квадрат» и про К72.
+
+Тексты я писала вручную, без скриптов-генераторов. Python использовала только для сборки JSON-файла из двух частей, для точечных замен и для валидации. На сайт ничего не записывалось, `git` не трогала. Рабочие части лежат в `/tmp/b043_p1.json` и `/tmp/b043_p2.json`. Результат — `claude/out-b043.json` и `claude/skipped-b043.json`.
+
+Свою перечитку технологом я не доводила до конца. Особенно стоит глянуть карточки с формулировками «посадка базы привязана к серии патрона» (сборные кулачки 250 мм) и «квадрат» у сырых кулачков. Я сослалась в них на менеджера, но это моя осторожная трактовка, а не факт из данных.
+=== CLAUDE EXIT b043 rc=0 2026-12-25T11:11:38Z ===
+--- VERIFY check.ts b043 ---
+WARN opravka-dlya-sverlilnyh-patronov-sk50-b16-25-0-005-g6-3-20crmnti-bt01038 {"descriptionFull":"число 2.5 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-bt40-b18-32-0-005-g6-3-20crmnti-bt00489 {"descriptionFull":"число 16 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-sk40-b16-25-0-005-g6-3-20crmnti-bt01035 {"descriptionShort":"число 69871 не из данных товара","descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-bt40-b16-32-0-005-g6-3-20crmnti-bt00488 {"descriptionFull":"число 18 не из данных товара"}
+WARN opravka-nt50-b22-dlya-sverlilnogo-patrona-gost-2682-86-fx05022 {"descriptionFull":"число 16 не из данных товара"}
+WARN patron-tokarnyi-400mm-7100-0015-16-k11-400-sbornye-kulachki-ch31539 {"descriptionFull":"число 8 не из данных товара"}
+WARN patron-tokarnyi-400mm-7100-0043-44-k11-400-c8-sbornye-kulachki-ch40043 {"descriptionFull":"число 55027 не из данных товара"}
+WARN patron-tokarnyi-400mm-7100-0045-46-k11-400c-c11-sbornye-kulachki-ch40006 {"descriptionFull":"число 196.869 не из данных товара"}
+WARN patron-tokarnyi-315mm-7100-0039-40-k11-315-c6-sbornye-kulachki-ch25035 {"descriptionFull":"число 250 не из данных товара"}
+WARN patron-tokarnyi-160mm-7100-0029-k11-160-c5-pryam-i-obr-kulachki-ch16029 {"descriptionFull":"число 82.563 не из данных товара"}
+WARN patron-tokarnyi-250mm-7100-0035-k11-250-c6-pryam-i-obr-kulachki-ch25009 {"descriptionFull":"число 106.375 не из данных товара"}
+WARN patron-tokarnyi-250mm-7100-0083-k11-250-d8-pryam-i-obr-kulachki-ch25083 {"descriptionFull":"число 55029 не из данных товара"}
+WARN patron-tokarnyi-315mm-7100-0041-42-k11-315-c8-sbornye-kulachki-ch31511 {"descriptionFull":"число 39 не из данных товара"}
+WARN patron-tokarnyi-315mm-7100-0085-k11-315-d8-pryam-i-obr-kulachki-cg31542 {"descriptionFull":"число 55029 не из данных товара"}
+WARN kulachki-obratnye-250mm-gost-celnye-kalenye-s-9mm-s-28mm-ce00051 {"descriptionFull":"число 10 не из данных товара"}
+WARN kulachki-obratnye-250mm-k11-celnye-kalenye-s-10mm-s-27mm-ce00008 {"descriptionFull":"число 9 не из данных товара"}
+WARN kulachki-pryamye-315mm-k11-celnye-kalenye-s-11mm-ce00004 {"descriptionFull":"число 400 не из данных товара"}
+WARN kulachki-obratnye-80mm-k11-celnye-kalenye-s-5mm-ce00017 {"descriptionFull":"число 1 не из данных товара"}
+WARN kulachki-obratnye-400mm-k11-celnye-kalenye-s-11mm-ce00010 {"descriptionFull":"число 315 не из данных товара"}
+WARN kulachki-sbornye-250mm-k11-bazovye-i-nakladnye-kalenye-ce00023 {"descriptionFull":"число 40 не из данных товара"}
+WARN kulachki-pryamye-400mm-k11-celnye-kalenye-s-11mm-ce00005 {"descriptionFull":"число 315 не из данных товара"}
+WARN kulachki-syrye-kvadrat-315mm-k11-celnye-ce00026 {"descriptionFull":"число 400 не из данных товара"}
+WARN kulachki-sbornye-400mm-k11-bazovye-i-nakladnye-kalenye-ce00024 {"descriptionFull":"число 315 не из данных товара"}
+WARN kulachki-pryamye-100mm-k11-celnye-kalenye-s-6mm-ce00021 {"descriptionFull":"число 80 не из данных товара"}
+WARN kulachki-pryamye-200mm-k11-celnye-kalenye-s-8mm-ce00002 {"descriptionFull":"число 72 не из данных товара"}
+WARN kulachki-syrye-obratnye-stupenki-250mm-k11-celnye-ce00068 {"descriptionFull":"число 9 не из данных товара"}
+WARN kulachki-obratnye-100mm-k11-celnye-kalenye-s-6mm-ce00018 {"descriptionFull":"число 80 не из данных товара"}
+WARN kulachki-sbornye-200mm-k11-bazovye-i-nakladnye-kalenye-ce00045 {"descriptionFull":"число 8 не из данных товара"}
+WARN kulachki-pryamye-80mm-k11-celnye-kalenye-s-5mm-ce00020 {"descriptionFull":"число 100 не из данных товара"}
+WARN kulachki-200mm-k72-kalenye-4sht-ce00039 {"descriptionFull":"число 11 не из данных товара"}
+34/34 pass
+--- VERIFY check_dups.py b043 ---
+{
+  "cards": 35,
+  "written": 34,
+  "skipped": 1,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b043 ---

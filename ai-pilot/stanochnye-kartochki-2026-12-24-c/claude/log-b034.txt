@@ -1,0 +1,67 @@
+=== START b034 (sonnet) 2026-12-24T23:11:17Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Написано и проверено все 35 текстов, пропущено 0 (`skipped-b034.json` = `[]`). Тексты на сайт не записывал, `git`, `apply.js` и `gost.sh` не трогал.
+
+- **`check.ts`:** 35/35 pass. Первый прогон дал 15 ошибок: штампы вроде «позволя» и «надёжн», превосходные степени в `descriptionShort`, число из названия соседнего товара в `seoDescription`, фраза «в наших данных». Всё исправил точечными заменами, текстов скриптом не собирал.
+- **`check_dups.py`:** без нарушений. Дублей, шаблонных пар и запрещённых слов нет. Первый прогон ловил слово «дешевле», его убрал.
+- **`factcheck.py`:** без срабатываний. Сначала он ловил код `BT40-CK1`, которого нет в каталоге, его заменил.
+
+**WARN:** у `check.ts` они остались, это числа и коды, которых нет в данных товара (например, соседние вылеты 125, 205, 250 или `SK30`, `HSK63T`, `JIS`). Они стоят в сравнениях между соседними размерами и формами, их оставил.
+
+**Чего нет в данных.**
+- Расшифровки CK/CKB, DM32, `E2-12-060` и размеров удлинителей (19-M10-250 и т. п.) нет ни в данных, ни в статьях. Поэтому в текстах только сверка с головкой и оговорка «назовите менеджеру модель головки».
+- Номер в MTA/MTB (КМ1…КМ5) я читаю как номер конуса Морзе: статья даёт только «с лапкой» и «с резьбой», а `factcheck.py` исходит из того же прочтения.
+- В 20CrMnTi написал «цементируемая легированная сталь» по общим знаниям, не по нашим статьям.
+=== CLAUDE EXIT b034 rc=0 2026-12-24T23:15:16Z ===
+--- VERIFY check.ts b034 ---
+WARN udlinitel-dlya-rastochnoi-golovki-24-m12-250-db01932 {"descriptionShort":"число 19 не из данных товара","descriptionFull":"число 19 не из данных товара"}
+WARN udlinitel-dlya-rastochnoi-golovki-25-m12-150-db01934 {"descriptionFull":"число 250 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt30-ckb1-80-sh00001 {"descriptionFull":"«SK30» нет в данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt50-ckb6-125-sh00026 {"descriptionFull":"число 205 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-din69871-sk40-ck1-105l-sh00031 {"descriptionFull":"«BT40» нет в данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-din69871-sk40-ck4-130l-sh00034 {"descriptionFull":"число 1 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-din69871-sk40-ck6-165l-sh00037 {"descriptionFull":"число 50 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-hsk63a-ckb4-125-db01979 {"descriptionFull":"«HSK63T» нет в данных товара"}
+WARN udlinitel-dlya-rastochnoi-golovki-20-m10-150-db01926 {"descriptionFull":"число 19 не из данных товара"}
+WARN udlinitel-dlya-rastochnoi-golovki-32-m16-300-db01941 {"descriptionFull":"число 8 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ck3-100-20crmnti-bt07256 {"descriptionFull":"«JIS» нет в данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt50-ckb5-205-sh00100 {"descriptionFull":"число 4 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt50-ckb6-285-db01991 {"descriptionFull":"число 125 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-hsk63a-ck3-100-20crmnti-bt07387 {"descriptionFull":"число 40 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-hsk63t-e2-12-060-20crmnti-bt02228 {"descriptionFull":"«HSK63A» нет в данных товара"}
+WARN opravka-dlya-rastochnyh-sistem-bt50-dm32-150-db01966 {"descriptionFull":"число 250 не из данных товара"}
+WARN opravka-dlya-rastochnyh-sistem-bt50-dm32-250-db01968 {"descriptionFull":"число 150 не из данных товара"}
+WARN udlinitel-dlya-rastochnoi-golovki-16-m8-300-db01920 {"descriptionFull":"число 19 не из данных товара"}
+WARN udlinitel-dlya-rastochnoi-golovki-20-m10-300-db01929 {"descriptionShort":"число 16 не из данных товара","descriptionFull":"число 8 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-bt40-mtb2-60-pogreshnost-0-005-sh00052 {"descriptionFull":"«MTA» нет в данных товара"}
+WARN opravka-dlya-koncevyh-frez-bt40-mtb4-100-pogreshnost-0-005-sh00054 {"descriptionFull":"число 2 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-bt40-mtb3-75-pogreshnost-0-005-sh00053 {"descriptionFull":"число 2 не из данных товара"}
+WARN opravka-dlya-sverl-bt40-mta3-70-0-005-g6-3-20crmnti-bt00451 {"descriptionFull":"число 2.5 не из данных товара"}
+WARN opravka-dlya-sverl-bt40-mta1-45-pogreshnost-0-005-sh00047 {"descriptionFull":"«MTB» нет в данных товара"}
+WARN opravka-dlya-sverl-bt40-mta2-60-pogreshnost-0-005-sh00048 {"descriptionFull":"число 1 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-sk40-mtb4-95-0-005-g6-3-20crmnti-bt01010 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-sverl-bt40-mta4-90-pogreshnost-0-005-sh00050 {"descriptionFull":"число 3 не из данных товара"}
+WARN opravka-dlya-sverl-din2080-nt40-mta2-50-pogreshnost-0-005-sh00075 {"descriptionFull":"число 3 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-bt50-mtb1-45-0-005-g6-3-20crmnti-bt00464 {"descriptionFull":"«SK50» нет в данных товара"}
+WARN opravka-dlya-koncevyh-frez-bt50-mtb5-120-0-005-g6-3-20crmnti-bt00468 {"descriptionFull":"число 44 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-hsk80a-mtb1-110-0-005-g6-3-20crmnti-bt01959 {"descriptionFull":"число 2 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-hsk80a-mtb2-120-0-005-g6-3-20crmnti-bt01960 {"descriptionFull":"число 10 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-hsk80a-mtb3-150-0-005-g6-3-20crmnti-bt01961 {"descriptionFull":"число 1 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-hsk80a-mtb4-170-0-005-g6-3-20crmnti-bt01962 {"descriptionFull":"число 2 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b034 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b034 ---

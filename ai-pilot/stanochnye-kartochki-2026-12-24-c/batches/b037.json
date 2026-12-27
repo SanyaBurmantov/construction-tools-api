@@ -1,0 +1,981 @@
+[
+ {
+  "id": "de53de3d-264f-4e64-9d19-ed585012b7bc",
+  "slug": "opravka-dlya-koncevyh-frez-sk40-mtb1-50-0-005-g6-3-20crmnti-bt01007",
+  "name": "Оправка для концевых фрез SK40-MTB1-50 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01007",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "50 мм",
+   "Балансировка": "G6.3",
+   "Конус": "SK40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "18084d36-b746-42bc-98f3-4241059c1571",
+  "slug": "opravka-dlya-koncevyh-frez-sk40-mtb2-50-0-005-g6-3-20crmnti-bt01008",
+  "name": "Оправка для концевых фрез SK40-MTB2-50 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01008",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G6.3",
+   "Конус": "SK40",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a519c937-211e-4eef-8bda-6c0f41bb1a47",
+  "slug": "opravka-dlya-koncevyh-frez-sk40-mtb3-70-0-005-g6-3-20crmnti-bt01009",
+  "name": "Оправка для концевых фрез SK40-MTB3-70 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01009",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "70 мм",
+   "Балансировка": "G6.3",
+   "Конус": "SK40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ee81daba-dec4-4939-8822-abe6599170c5",
+  "slug": "opravka-dlya-koncevyh-frez-sk50-mtb1-45-0-005-g6-3-20crmnti-bt01011",
+  "name": "Оправка для концевых фрез SK50-MTB1-45 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01011",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK50",
+   "Вылет": "45 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b936d839-78d4-48ca-a32a-7da7c694c87e",
+  "slug": "opravka-dlya-koncevyh-frez-sk50-mtb2-60-0-005-g6-3-20crmnti-bt01012",
+  "name": "Оправка для концевых фрез SK50-MTB2-60 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01012",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK50",
+   "Вылет": "60 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f6cb7f15-e56d-4f42-9c34-b14b21232a0e",
+  "slug": "opravka-dlya-koncevyh-frez-sk50-mtb3-65-0-005-g6-3-20crmnti-bt01013",
+  "name": "Оправка для концевых фрез SK50-MTB3-65 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01013",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK50",
+   "Вылет": "65 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c41082de-662c-49fb-9571-025b35239587",
+  "slug": "opravka-dlya-koncevyh-frez-sk50-mtb4-70-0-005-g6-3-20crmnti-bt01014",
+  "name": "Оправка для концевых фрез SK50-MTB4-70 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01014",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK50",
+   "Вылет": "70 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "eb17b7c6-55c1-4f21-b1ef-449d4791354c",
+  "slug": "opravka-dlya-sverl-bt30-mta1-45-0-005-g6-3-20crmnti-bt00446",
+  "name": "Оправка для сверл BT30-MTA1-45 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00446",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "45 мм",
+   "Балансировка": "G6.3",
+   "Конус": "BT30"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8cc09909-1b64-4d29-ac19-9b03880bf2c1",
+  "slug": "opravka-dlya-sverl-bt30-mta2-60-0-005-g6-3-20crmnti-bt00447",
+  "name": "Оправка для сверл BT30-MTA2-60 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00447",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT30",
+   "Вылет": "60 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "269cce87-7ef5-44cc-968c-a86fa4c5fe61",
+  "slug": "opravka-dlya-sverl-bt40-mta1-50-0-005-g6-3-20crmnti-bt00449",
+  "name": "Оправка для сверл BT40-MTA1-50 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00449",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "50 мм",
+   "Конус": "BT40",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "232cc4a6-eac3-4345-9b32-d61c8000f13e",
+  "slug": "opravka-dlya-sverl-bt50-mta1-45-0-005-g6-3-20crmnti-bt00453",
+  "name": "Оправка для сверл BT50-MTA1-45 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00453",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "45 мм",
+   "Конус": "BT50",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f4f4c9eb-bbe0-493d-a186-b761c5802b56",
+  "slug": "opravka-dlya-sverl-bt50-mta2-60-0-005-g6-3-20crmnti-bt00454",
+  "name": "Оправка для сверл BT50-MTA2-60 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00454",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "60 мм",
+   "Балансировка": "G6.3",
+   "Конус": "BT50"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aaa5bd52-c4ef-4fdf-9260-6ac40421ca46",
+  "slug": "opravka-dlya-sverl-bt50-mta3-180-0-005-g6-3-20crmnti-bt00456",
+  "name": "Оправка для сверл BT50-MTA3-180 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00456",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Балансировка": "G6.3",
+   "Вылет": "180 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d4c92a25-b357-4235-8ed3-543a3788abed",
+  "slug": "opravka-dlya-sverl-bt50-mta3-65-0-005-g6-3-20crmnti-bt00455",
+  "name": "Оправка для сверл BT50-MTA3-65 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00455",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "65 мм",
+   "Конус": "BT50",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9626d734-2ab8-4ae3-bb9d-bae280f68f8e",
+  "slug": "opravka-dlya-sverl-bt50-mta4-95-0-005-g6-3-20crmnti-bt00457",
+  "name": "Оправка для сверл BT50-MTA4-95 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00457",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT50",
+   "Вылет": "95 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "46375566-45ba-46fb-9478-c457129a15d5",
+  "slug": "opravka-dlya-sverl-sk30-mta1-50-0-005-g6-3-20crmnti-bt00995",
+  "name": "Оправка для сверл SK30-MTA1-50 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00995",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "50 мм",
+   "Конус": "SK30",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2511e24a-1fbe-40ca-bb75-f994ee2aae58",
+  "slug": "opravka-dlya-sverl-sk30-mta2-65-0-005-g6-3-20crmnti-bt00996",
+  "name": "Оправка для сверл SK30-MTA2-65 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00996",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK30",
+   "Вылет": "65 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9a99e567-c83f-4516-a860-e0b41a2c31aa",
+  "slug": "opravka-dlya-sverl-sk30-mta3-80-0-005-g6-3-20crmnti-bt00997",
+  "name": "Оправка для сверл SK30-MTA3-80 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00997",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "80 мм",
+   "Конус": "SK30",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7c22420e-520b-4c07-8bba-53249566a07e",
+  "slug": "opravka-dlya-sverl-sk40-mta2-50-0-005-g6-3-20crmnti-bt00999",
+  "name": "Оправка для сверл SK40-MTA2-50 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00999",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40",
+   "Балансировка": "G6.3",
+   "Вылет": "50 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3bfa12dd-241b-4e3b-8aa2-edc494aa74ab",
+  "slug": "opravka-dlya-sverl-sk40-mta4-95-0-005-g6-3-20crmnti-bt01001",
+  "name": "Оправка для сверл SK40-MTA4-95 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01001",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G6.3",
+   "Конус": "SK40",
+   "Вылет": "95 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "39dd1d23-715c-4592-9b8f-849b7416864b",
+  "slug": "opravka-dlya-sverl-sk50-mta1-45-0-005-g6-3-20crmnti-bt01002",
+  "name": "Оправка для сверл SK50-MTA1-45 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01002",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK50",
+   "Вылет": "45 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b0467f75-8665-4911-b5ed-05a1e6a6f2d0",
+  "slug": "opravka-dlya-sverl-sk50-mta2-60-0-005-g6-3-20crmnti-bt01003",
+  "name": "Оправка для сверл SK50-MTA2-60 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01003",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK50",
+   "Балансировка": "G6.3",
+   "Вылет": "60 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "42e2c17b-1f73-4f6b-ae0b-8cb09d7ef8ac",
+  "slug": "opravka-dlya-sverl-sk50-mta3-65-0-005-g6-3-20crmnti-bt01004",
+  "name": "Оправка для сверл SK50-MTA3-65 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01004",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK50",
+   "Вылет": "65 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3fe80c6a-96bb-4df5-8850-3701a05fa18a",
+  "slug": "opravka-dlya-sverl-sk50-mta5-105-0-005-g6-3-20crmnti-bt01006",
+  "name": "Оправка для сверл SK50-MTA5-105 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01006",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "105 мм",
+   "Балансировка": "G6.3",
+   "Конус": "SK50"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "901e4df6-9fda-4e34-a82e-af54aa549584",
+  "slug": "opravka-dlya-koncevyh-frez-bt40-mtb1-50-0-005-g6-3-20crmnti-bt00460",
+  "name": "Оправка для концевых фрез BT40-MTB1-50 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00460",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "50 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "da040ff1-bcf5-462e-9783-7a66bb46ce0f",
+  "slug": "opravka-dlya-koncevyh-frez-bt40-mtb3-70-0-005-g6-3-20crmnti-bt00462",
+  "name": "Оправка для концевых фрез BT40-MTB3-70 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00462",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "70 мм",
+   "Балансировка": "G6.3",
+   "Конус": "BT40"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "de878b93-40bf-4393-b39c-0c32145dbf24",
+  "slug": "opravka-dlya-koncevyh-frez-hsk63a-mtb2-120-0-005-g2-5-20crmnti-bt01956",
+  "name": "Оправка для концевых фрез HSK63A-MTB2-120 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01956",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G2.5",
+   "Вылет": "120 мм",
+   "Конус": "HSK63A"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "53d878a9-5fb3-4504-8cd3-081ef68982fd",
+  "slug": "opravka-dlya-koncevyh-frez-hsk63a-mtb3-140-0-005-g2-5-20crmnti-bt01957",
+  "name": "Оправка для концевых фрез HSK63A-MTB3-140 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01957",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "140 мм",
+   "Балансировка": "G2.5",
+   "Конус": "HSK63A"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cde4f58d-3728-4879-8962-ca62b14274af",
+  "slug": "opravka-dlya-koncevyh-frez-hsk63a-mtb4-160-0-005-g2-5-20crmnti-bt01958",
+  "name": "Оправка для концевых фрез HSK63A-MTB4-160 0.005 G2.5 20CrMnTi",
+  "brand": null,
+  "sku": "бт01958",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "160 мм",
+   "Балансировка": "G2.5",
+   "Конус": "HSK63A"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "14c82cce-200f-43c2-9b0c-653208ae7336",
+  "slug": "opravka-dlya-koncevyh-frez-sk50-mtb5-100-0-005-g6-3-20crmnti-bt01015",
+  "name": "Оправка для концевых фрез SK50-MTB5-100 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт01015",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Балансировка": "G6.3",
+   "Конус": "SK50",
+   "Вылет": "100 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aa4d9750-1fda-4881-96ed-27b7c127f0c3",
+  "slug": "opravka-dlya-sverl-bt30-mta3-75-0-005-g6-3-20crmnti-bt00448",
+  "name": "Оправка для сверл BT30-MTA3-75 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00448",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT30",
+   "Балансировка": "G6.3",
+   "Вылет": "75 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9909a4cd-35d4-4879-b481-a831be90b556",
+  "slug": "opravka-dlya-sverl-bt40-mta4-95-0-005-g6-3-20crmnti-bt00452",
+  "name": "Оправка для сверл BT40-MTA4-95 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00452",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "95 мм",
+   "Конус": "BT40",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a77c2cae-2be4-4d0b-9554-40f5d1e6ddcc",
+  "slug": "opravka-dlya-sverl-bt50-mta5-105-0-005-g6-3-20crmnti-bt00459",
+  "name": "Оправка для сверл BT50-MTA5-105 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00459",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Вылет": "105 мм",
+   "Балансировка": "G6.3",
+   "Конус": "BT50"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "76b28205-c164-4dd2-85de-d36363ddeef8",
+  "slug": "opravka-dlya-sverl-din69871-sk40-mta4-95-pogreshnost-0-005-sh00065",
+  "name": "Оправка для сверл DIN69871 SK40-MTA4-95 (погрешность 0.005）",
+  "brand": null,
+  "sku": "sh00065",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Конус": "SK40",
+   "Вылет": "95 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b6ca06af-0d41-4067-9c3d-dd7261146272",
+  "slug": "opravka-dlya-koncevyh-frez-bt40-mtb4-95-0-005-g6-3-20crmnti-bt00463",
+  "name": "Оправка для концевых фрез BT40-MTB4-95 0.005 G6.3 20CrMnTi",
+  "brand": null,
+  "sku": "бт00463",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "section": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "category": "Оправки для сверл, фрез",
+  "categoryTrail": "Станочная оснастка и приспособления > Оправки для сверл, фрез",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Конус": "BT40",
+   "Вылет": "95 мм",
+   "Балансировка": "G6.3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "c0f9e91b-27ee-4407-81e5-8abb6ab9b5b7",
+  "slug": "razvertka-9h7-5-mashinnaya-c-h-r6m5-m2-re10008",
+  "name": "Развертка 9H7 5° машинная ц/х Р6М5/М2",
+  "brand": null,
+  "sku": "re10008",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Поле допуска": "Н7",
+   "Вид": "Машинная",
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "9 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "22ad138f-4314-4c32-8389-3a6f388103ec",
+  "slug": "razvertka-17h7-5-mashinnaya-k-h-r6m5-m2-re10035",
+  "name": "Развертка 17H7 5° машинная к/х Р6М5/М2",
+  "brand": null,
+  "sku": "re10035",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "17 мм",
+   "Поле допуска": "Н7",
+   "Марка стали": "Р6М5",
+   "Вид": "Машинная"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7fc32e07-aa8e-4406-9283-acefbddaa04b",
+  "slug": "razvertka-18h7-5-mashinnaya-k-h-r6m5-m2-re10037",
+  "name": "Развертка 18H7 5° машинная к/х Р6М5/М2",
+  "brand": null,
+  "sku": "re10037",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Поле допуска": "Н7",
+   "Вид": "Машинная",
+   "Диаметр": "18 мм",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0e5ade1f-bfc6-4380-acc5-46d2e1d696d4",
+  "slug": "razvertka-19h7-15-mashinnaya-k-h-r6m5-m2-re10038",
+  "name": "Развертка 19H7 15° машинная к/х Р6М5/М2",
+  "brand": null,
+  "sku": "re10038",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 16,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "19 мм",
+   "Поле допуска": "Н7",
+   "Вид": "Машинная",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dd84f400-ac01-4368-84e0-80822618b0ba",
+  "slug": "razvertka-13h7-5-mashinnaya-k-h-r6m5-m2-re10027",
+  "name": "Развертка 13H7 5° машинная к/х Р6М5/М2",
+  "brand": null,
+  "sku": "re10027",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "13 мм",
+   "Поле допуска": "Н7",
+   "Вид": "Машинная",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b194d655-c4af-41db-8a42-5aeab3cf7274",
+  "slug": "razvertka-40h7-5-mashinnaya-k-h-r6m5-m2-re10063",
+  "name": "Развертка 40H7 5° машинная к/х Р6М5/М2",
+  "brand": null,
+  "sku": "re10063",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "40 мм",
+   "Поле допуска": "Н7",
+   "Вид": "Машинная",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "75102879-8bd2-437b-b5d0-7ef754924a4f",
+  "slug": "razvertka-37h7-5-mashinnaya-k-h-r6m5-m2-re10088",
+  "name": "Развертка 37H7 5° машинная к/х Р6М5/М2",
+  "brand": null,
+  "sku": "re10088",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Поле допуска": "Н7",
+   "Вид": "Машинная",
+   "Диаметр": "37 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "68cb926b-7e47-4496-bbfa-1d97aaa076d8",
+  "slug": "razvertka-19h7-5-mashinnaya-k-h-r6m5-m2-re10039",
+  "name": "Развертка 19H7 5° машинная к/х Р6М5/М2",
+  "brand": null,
+  "sku": "re10039",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинная",
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "19 мм",
+   "Поле допуска": "Н7"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "751acd31-5133-4100-94f4-d2fecfdf999f",
+  "slug": "razvertka-22h7-5-mashinnaya-k-h-r6m5-m2-re10045",
+  "name": "Развертка 22H7 5° машинная к/х Р6М5/М2",
+  "brand": null,
+  "sku": "re10045",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "22 мм",
+   "Поле допуска": "Н7",
+   "Хвостовик": "Конус Морзе",
+   "Вид": "Машинная"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "99435256-1895-48c8-b9a4-7f45ff63b9a7",
+  "slug": "razvertka-23h7-5-mashinnaya-k-h-r6m5-m2-re10047",
+  "name": "Развертка 23H7 5° машинная к/х Р6М5/М2",
+  "brand": null,
+  "sku": "re10047",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "23 мм",
+   "Марка стали": "Р6М5",
+   "Поле допуска": "Н7",
+   "Вид": "Машинная"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2ab4fd7c-acd8-412d-97ee-cd870ad2e28d",
+  "slug": "razvertka-31h7-5-mashinnaya-k-h-r6m5-m2-re10084",
+  "name": "Развертка 31H7 5° машинная к/х Р6М5/М2",
+  "brand": null,
+  "sku": "re10084",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "category": "Развертки машинные",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки машинные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "31 мм",
+   "Поле допуска": "Н7",
+   "Вид": "Машинная",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3848bb67-a984-4dd5-bcd0-c6ed75e485dc",
+  "slug": "razvertka-9h7-ch-s-vintovoi-kanavkoi-r6m5-m2-re10074",
+  "name": "Развертка 9H7 цх с винтовой канавкой Р6М5/M2",
+  "brand": null,
+  "sku": "re10074",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "category": "Развертки винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "stock": 75,
+  "orderNote": null,
+  "specs": {
+   "Поле допуска": "Н7",
+   "Вид": "С винтовой канавкой",
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "9 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6fbc13ca-a190-45c7-82aa-afeb148930da",
+  "slug": "razvertka-3h7-ch-s-vintovoi-kanavkoi-r6m5-m2-re10066",
+  "name": "Развертка 3H7 цх с винтовой канавкой Р6М5/M2",
+  "brand": null,
+  "sku": "re10066",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "category": "Развертки винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "stock": 69,
+  "orderNote": null,
+  "specs": {
+   "Поле допуска": "Н7",
+   "Вид": "С винтовой канавкой",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a96f0512-408e-4a68-b727-f5cf9760d286",
+  "slug": "razvertka-14h7-ch-s-vintovoi-kanavkoi-r6m5-m2-re10078",
+  "name": "Развертка 14H7 цх с винтовой канавкой Р6М5/M2",
+  "brand": null,
+  "sku": "re10078",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "category": "Развертки винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "stock": 64,
+  "orderNote": null,
+  "specs": {
+   "Поле допуска": "Н7",
+   "Вид": "С винтовой канавкой",
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "14 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b82820b6-f117-4c25-8766-8e7bcf4aa10c",
+  "slug": "razvertka-16h7-ch-s-vintovoi-kanavkoi-r6m5-m2-re10079",
+  "name": "Развертка 16H7 цх с винтовой канавкой Р6М5/M2",
+  "brand": null,
+  "sku": "re10079",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "category": "Развертки винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "stock": 59,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "16 мм",
+   "Поле допуска": "Н7",
+   "Вид": "С винтовой канавкой"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ac3ff54a-c20d-4209-8da2-df066fd4d58a",
+  "slug": "razvertka-13h7-ch-s-vintovoi-kanavkoi-r6m5-m2-re10077",
+  "name": "Развертка 13H7 цх с винтовой канавкой Р6М5/M2",
+  "brand": null,
+  "sku": "re10077",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "category": "Развертки винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "13 мм",
+   "Марка стали": "Р6М5",
+   "Поле допуска": "Н7",
+   "Вид": "С винтовой канавкой"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "71485a9b-7fb5-4906-b18e-490b6cf78370",
+  "slug": "razvertka-18h7-ch-s-vintovoi-kanavkoi-r6m5-m2-re10080",
+  "name": "Развертка 18H7 цх с винтовой канавкой Р6М5/M2",
+  "brand": null,
+  "sku": "re10080",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "category": "Развертки винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "stock": 37,
+  "orderNote": null,
+  "specs": {
+   "Поле допуска": "Н7",
+   "Вид": "С винтовой канавкой",
+   "Диаметр": "18 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9b680f56-9e58-4ad5-8b14-ac8fb8c36ebe",
+  "slug": "razvertka-20h7-ch-s-vintovoi-kanavkoi-r6m5-m2-re10082",
+  "name": "Развертка 20H7 цх с винтовой канавкой Р6М5/M2",
+  "brand": null,
+  "sku": "re10082",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "category": "Развертки винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "stock": 21,
+  "orderNote": null,
+  "specs": {
+   "Поле допуска": "Н7",
+   "Вид": "С винтовой канавкой",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4243dc59-eeba-492f-b5af-f01afd75717e",
+  "slug": "razvertka-7h7-ch-s-vintovoi-kanavkoi-r6m5-m2-re10072",
+  "name": "Развертка 7H7 цх с винтовой канавкой Р6М5/M2",
+  "brand": null,
+  "sku": "re10072",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "category": "Развертки винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "stock": 18,
+  "orderNote": null,
+  "specs": {
+   "Вид": "С винтовой канавкой",
+   "Поле допуска": "Н7",
+   "Диаметр": "7 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "77a1237a-dd70-49f9-b18c-712e5556d07b",
+  "slug": "razvertka-12h7-ch-s-vintovoi-kanavkoi-r6m5-m2-re10076",
+  "name": "Развертка 12H7 цх с винтовой канавкой Р6М5/M2",
+  "brand": null,
+  "sku": "re10076",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "category": "Развертки винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "12 мм",
+   "Хвостовик": "Цилиндрический",
+   "Поле допуска": "Н7",
+   "Вид": "С винтовой канавкой"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0edf2de9-1ecd-4528-9f23-59d2a4bcaf5e",
+  "slug": "razvertka-19h7-ch-s-vintovoi-kanavkoi-r6m5-m2-re10081",
+  "name": "Развертка 19H7 цх с винтовой канавкой Р6М5/M2",
+  "brand": null,
+  "sku": "re10081",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "category": "Развертки винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Развертки > Развертки винтовые",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "19 мм",
+   "Вид": "С винтовой канавкой",
+   "Поле допуска": "Н7",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5c5344d4-7f3e-42f3-9843-6ddff5988a08",
+  "slug": "zenkovka-90-6-0mm-r6m5-z-6-c-h-zn00008",
+  "name": "Зенковка 90°, 6.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00008",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 491,
+  "orderNote": null,
+  "specs": {
+   "Угол": "90°",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8a58f037-dda0-41a4-a66f-1bb2c47e1b79",
+  "slug": "zenkovka-90-8-0mm-r6m5-z-6-c-h-zn00009",
+  "name": "Зенковка 90°, 8.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00009",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 433,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "8 мм",
+   "Число зубьев": "6",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9c7152bc-b89c-481d-95a7-2a6edbf7d540",
+  "slug": "zenkovka-120-16-0mm-r6m5-z-6-c-h-zn00019",
+  "name": "Зенковка 120°, 16.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00019",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 278,
+  "orderNote": null,
+  "specs": {
+   "Угол": "120°",
+   "Число зубьев": "6",
+   "Диаметр": "16 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c7bfaefc-33e2-4d03-b6b7-72fe119bf651",
+  "slug": "zenkovka-60-16-0mm-r6m5-z-6-c-h-zn00005",
+  "name": "Зенковка 60°, 16.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00005",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 242,
+  "orderNote": null,
+  "specs": {
+   "Угол": "60°",
+   "Диаметр": "16 мм",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d064a9be-f683-4705-aec9-3b80d23194da",
+  "slug": "zenkovka-60-20-0mm-r6m5-z-6-c-h-zn00006",
+  "name": "Зенковка 60°, 20.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00006",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 225,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "20 мм",
+   "Число зубьев": "6",
+   "Угол": "60°",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "18b65e98-63cc-4e9c-b3f6-ee8d99a3032a",
+  "slug": "zenkovka-90-12-5mm-r6m5-z-6-c-h-upakovka-2-sht-zn00011u",
+  "name": "Зенковка 90°, 12.5мм, Р6М5, z-6, ц/х (УПАКОВКА 2 шт.)",
+  "brand": null,
+  "sku": "зн00011у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 200,
+  "orderNote": null,
+  "specs": {
+   "Угол": "90°",
+   "Диаметр": "12.5 мм",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b12c7309-510b-48fc-b085-8092e7f32db6",
+  "slug": "zenkovka-60-8-0mm-r6m5-z-6-c-h-zn00002",
+  "name": "Зенковка 60°, 8.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00002",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 173,
+  "orderNote": null,
+  "specs": {
+   "Угол": "60°",
+   "Диаметр": "8 мм",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4a89f769-bcd9-49a1-b1a3-eba3f2087bef",
+  "slug": "zenkovka-120-20-0mm-r6m5-z-6-c-h-zn00020",
+  "name": "Зенковка 120°, 20.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00020",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 157,
+  "orderNote": null,
+  "specs": {
+   "Угол": "120°",
+   "Диаметр": "20 мм",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bb17a0ee-5cde-424e-b8c3-a07ede661d7f",
+  "slug": "zenkovka-60-12-5mm-r6m5-z-6-c-h-zn00004",
+  "name": "Зенковка 60°, 12.5мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00004",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 152,
+  "orderNote": null,
+  "specs": {
+   "Угол": "60°",
+   "Диаметр": "12.5 мм",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c7538e61-8e7b-44e1-9490-1d134892561d",
+  "slug": "zenkovka-90-10-0mm-r6m5-z-6-c-h-upakovka-2-sht-zn00010u",
+  "name": "Зенковка 90°, 10.0мм, Р6М5, z-6, ц/х (УПАКОВКА 2 шт.)",
+  "brand": null,
+  "sku": "зн00010у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 150,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5",
+   "Угол": "90°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "703aa9f0-7fcd-415f-9c08-f10b1958f4fc",
+  "slug": "zenkovka-120-8-0mm-r6m5-z-6-c-h-zn00016",
+  "name": "Зенковка 120°, 8.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00016",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 145,
+  "orderNote": null,
+  "specs": {
+   "Угол": "120°",
+   "Диаметр": "8 мм",
+   "Марка стали": "Р6М5",
+   "Число зубьев": "6"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "46c2d053-7534-476c-a6d2-6f43d4bf60da",
+  "slug": "zenkovka-120-12-5mm-r6m5-z-6-c-h-zn00018",
+  "name": "Зенковка 120°, 12.5мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00018",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 136,
+  "orderNote": null,
+  "specs": {
+   "Число зубьев": "6",
+   "Угол": "120°",
+   "Диаметр": "12.5 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "942a6d1c-e021-49fd-9ca7-95f367f660fb",
+  "slug": "zenkovka-120-10-0mm-r6m5-z-6-c-h-zn00017",
+  "name": "Зенковка 120°, 10.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00017",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 117,
+  "orderNote": null,
+  "specs": {
+   "Угол": "120°",
+   "Марка стали": "Р6М5",
+   "Диаметр": "10 мм",
+   "Число зубьев": "6"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8b0445e6-1c8a-443b-b478-c735d10b482e",
+  "slug": "zenkovka-120-25-0mm-r6m5-z-6-c-h-zn00021",
+  "name": "Зенковка 120°, 25.0мм, Р6М5, z-6, ц/х",
+  "brand": null,
+  "sku": "зн00021",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "category": "Зенковки с цилиндрическим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Зенковки > Зенковки с цилиндрическим хвостовиком",
+  "stock": 115,
+  "orderNote": null,
+  "specs": {
+   "Угол": "120°",
+   "Диаметр": "25 мм",
+   "Число зубьев": "6",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

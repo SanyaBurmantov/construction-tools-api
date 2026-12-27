@@ -1,0 +1,68 @@
+=== START b028 (sonnet) 2026-12-24T23:01:53Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Написано 35 карточек, пропущено 0 (`skipped-b028.json` = `[]`). Все три проверки проходят.
+
+- **check.ts:** 35/35 pass, ошибок нет. Осталось несколько WARN, в основном по справочным числам из наших статей: 7:24, DIN 69871, JIS B 6339, диаметры конусов Морзе 31,267 и 23,825. Ещё три WARN я оставил:
+  - в карточке bt07647 (MTB4-FMB22) стоит «КМ3», упомянутый для сравнения с КМ4;
+  - в sh00097 (BT50-CKB2-165) «40» — это конус BT40 из фразы о нагрузке на шпиндель;
+  - в bt07648 (MTB4-FMB27) упомянута серия MTA для сравнения.
+- **check_dups.py:** 0 дублей, 0 пропущенных или лишних id, 0 повторяющихся предложений, 0 шаблонных пар.
+- **factcheck.py:** 0 запрещённых слов; ранее сработавшее «выгодн» заменено.
+
+Тексты писал вручную. Скрипт с заменой строк использовал только для точечных правок по замечаниям валидатора. На сайт ничего не записывал, git не трогал.
+
+В одной карточке я оставил отсылку к менеджеру: fx10009 (BT50-FMB27-60), класс балансировки не указан в данных. В карточке bt07662 (MTB4-SEMC32) то же самое сказано о посадке и совместимости. Диаметры и диапазоны расточки у оправок CKB я не называл: их задаёт головка, а не оправка.
+=== CLAUDE EXIT b028 rc=0 2026-12-24T23:06:40Z ===
+--- VERIFY check.ts b028 ---
+WARN opravka-dlya-torcevyh-frez-sk40-fmb22-160-0-005-g2-5-20crmnti-bt00785 {"descriptionFull":"число 7 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk40-fmb22-35-0-005-g2-5-20crmnti-bt00775 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk40-fmb32-50-0-005-g2-5-20crmnti-bt00777 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk50-fmb32-160-0-005-g2-5-20crmnti-bt00815 {"descriptionFull":"число 7 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk50-fmb40-160-0-005-g2-5-20crmnti-bt00816 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mta4-fmb16-32-20crmnti-bt07637 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mtb3-fmb16-48-20crmnti-bt07642 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mtb4-fmb22-55-20crmnti-bt07647 {"descriptionFull":"число 3 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-mtb4-fmb27-55-20crmnti-bt07648 {"descriptionFull":"«MTA» нет в данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk40-fmb32-160-0-005-g2-5-20crmnti-bt00787 {"descriptionFull":"число 7 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk50-fmb16-35-0-005-g2-5-20crmnti-bt00802 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-nasadnyh-frez-mtb4-semc32-55-20crmnti-bt07662 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt30-fmb16-40-0-005-g2-5-20crmnti-bt00229 {"descriptionFull":"число 7 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt40-fmb40-50-0-005-g2-5-20crmnti-bt00237 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk50-fmb22-160-0-005-g2-5-20crmnti-bt00813 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-sk50-fmb40-50-0-005-g2-5-20crmnti-bt00806 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt40-fmb22-100-0-005-g2-5-20crmnti-bt00243 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt40-fmb32-50-0-005-g2-5-20crmnti-bt00236 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-torcevyh-frez-bt50-fmb27-60-pogreshnost-0-005-fx10009 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ckb4-155-sh00012 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ckb6-95-sh00029 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ckb6-180-sh00116 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ckb5-95-sh00013 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ckb5-125-sh00014 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ckb5-185-sh00016 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ckb4-125-sh00011 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ckb5-155-sh00015 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ckb3-155-sh00009 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ckb3-185-sh00091 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ckb4-185-sh00028 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt50-ckb2-125-sh00096 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt50-ckb2-165-sh00097 {"descriptionFull":"число 40 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt30-ckb4-80-sh00003 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt40-ckb6-65-sh00093 {"descriptionFull":"число 6339 не из данных товара"}
+WARN opravka-dlya-rastochnyh-golovok-bt50-ckb6-165-sh00023 {"descriptionFull":"число 6339 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b028 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b028 ---

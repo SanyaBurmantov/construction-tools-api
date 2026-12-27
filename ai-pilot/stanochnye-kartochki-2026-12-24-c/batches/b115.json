@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "ab1076f5-d5c6-4bc9-b549-06720f88e0f3",
+  "slug": "metchik-m-r-m48h4-5-r6m5-dlya-skv-s-proh-hv-ta00602",
+  "name": "Метчик м/р М48х4,5 Р6М5 для скв. с прох. хв.",
+  "brand": null,
+  "sku": "ta00602",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "category": "Метчики метрические однопроходные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические однопроходные",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Резьба": "М48х4.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8e884d27-1249-472b-bc4c-7840efa78ee3",
+  "slug": "metchik-m-r-m20h1-5-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00279",
+  "name": "Метчик м/р М20х1,5 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00279",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 92,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Резьба": "М20х1.5",
+   "Направление резьбы": "Левая",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "314fa25a-c887-4bf3-8ae1-2d0f617b02d7",
+  "slug": "metchik-m-r-m20h1-5-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00251",
+  "name": "Метчик м/р М20х1,5 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00251",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 91,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М20х1.5",
+   "Направление резьбы": "Левая",
+   "Отверстие": "Сквозное",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4a41b50a-d0f2-4e4e-a77b-0fe117bc124e",
+  "slug": "metchik-m-r-m10h1-25-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00236",
+  "name": "Метчик м/р М10х1,25 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00236",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 83,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.25",
+   "Вид": "Машинно-ручной",
+   "Стандарт": "ГОСТ 3266-81",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a15bed8d-c59d-4c7d-af0b-f7cab0aa7b75",
+  "slug": "metchik-m-r-m12h1-0-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00240",
+  "name": "Метчик м/р М12х1,0 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00240",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 56,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М12х1",
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "edd35682-b56a-48c7-9ec6-10d9cacd7fda",
+  "slug": "metchik-m-r-m12h1-25-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00269",
+  "name": "Метчик м/р М12х1,25 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00269",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 55,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М12х1.25",
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "772fa64f-6fb2-4196-84ff-96ca525cf9ba",
+  "slug": "metchik-m-r-m5-0h0-8-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-upakovka-2-sht-mt00258u",
+  "name": "Метчик м/р М5,0х0,8 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00258у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Левая",
+   "Резьба": "М5х0.8",
+   "Марка стали": "Р6М5",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4209976f-2941-4cd0-853e-305442da37a6",
+  "slug": "metchik-m-r-m12h1-5-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00270",
+  "name": "Метчик м/р М12х1,5 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00270",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 48,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М12х1.5",
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "958e4416-7ee4-450d-a47f-f2c86d253fc5",
+  "slug": "metchik-m-r-m22h2-5-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00254",
+  "name": "Метчик м/р М22х2,5 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00254",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 48,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Резьба": "М22х2.5",
+   "Направление резьбы": "Левая",
+   "Стандарт": "ГОСТ 3266-81"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6ff31a73-e7cd-4969-8e93-efeb813d28fd",
+  "slug": "metchik-m-r-m24h1-5-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00255",
+  "name": "Метчик м/р М24х1,5 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00255",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 46,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М24х1.5",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное",
+   "Стандарт": "ГОСТ 3266-81"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "55a52d77-48c7-445e-9a06-14b18ef6979e",
+  "slug": "metchik-m-r-m22h2-5-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00282",
+  "name": "Метчик м/р М22х2,5 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00282",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 45,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М22х2.5",
+   "Стандарт": "ГОСТ 3266-81",
+   "Вид": "Машинно-ручной",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4b102dd2-6cea-4e0a-889d-1298433a921f",
+  "slug": "metchik-m-r-m8-0h1-0-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00233",
+  "name": "Метчик м/р М8,0х1,0 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00233",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 43,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М8х1",
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной",
+   "Стандарт": "ГОСТ 3266-81"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d5318e78-8159-4df5-9487-6124028b1b29",
+  "slug": "metchik-m-r-m10h1-25-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00264",
+  "name": "Метчик м/р М10х1,25 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00264",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 42,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.25",
+   "Вид": "Машинно-ручной",
+   "Комплект": "2 шт.",
+   "Направление резьбы": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fde2ebdd-61f9-4a80-abdd-e7fba3234bf8",
+  "slug": "metchik-m-r-m22h1-5-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00252",
+  "name": "Метчик м/р М22х1,5 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00252",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 42,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М22х1.5",
+   "Направление резьбы": "Левая",
+   "Марка стали": "Р6М5",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e14f27f2-3478-49b8-aed4-ef2ecdcf42d0",
+  "slug": "metchik-m-r-m16h2-0-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00274",
+  "name": "Метчик м/р М16х2,0 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00274",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 40,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М16х2",
+   "Стандарт": "ГОСТ 3266-81",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d75efd6b-da2d-4096-b95a-eb20ae51985a",
+  "slug": "metchik-m-r-m4-0h0-7-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00257",
+  "name": "Метчик м/р М4,0х0,7 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00257",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 35,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Левая",
+   "Марка стали": "Р6М5",
+   "Резьба": "М4х0.7",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0f11ab87-d206-47d1-bd01-27e4fdaca0c9",
+  "slug": "metchik-m-r-m18h2-5-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00276",
+  "name": "Метчик м/р М18х2,5 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00276",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 33,
+  "orderNote": null,
+  "specs": {
+   "Комплект": "2 шт.",
+   "Резьба": "М18х2.5",
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2c9232c5-00ae-48f2-9423-c02f2a4bce23",
+  "slug": "metchik-m-r-m12h1-25-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00241",
+  "name": "Метчик м/р М12х1,25 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00241",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 32,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М12х1.25",
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3b09f410-1250-4df7-8fe9-0d956cb62b96",
+  "slug": "metchik-m-r-m6-0h1-0-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00259",
+  "name": "Метчик м/р М6,0х1,0 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00259",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 31,
+  "orderNote": null,
+  "specs": {
+   "Комплект": "2 шт.",
+   "Марка стали": "Р6М5",
+   "Направление резьбы": "Левая",
+   "Резьба": "М6х1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7db59f40-7d45-456a-9208-2641946f0bae",
+  "slug": "metchik-m-r-m6-0h1-0-r6m5-lh-dlya-skv-s-usil-hv-upakovka-3-sht-ta00608u",
+  "name": "Метчик м/р М6,0х1,0 Р6М5 Lh для скв. с усил. хв. (УПАКОВКА 3 шт)",
+  "brand": null,
+  "sku": "ta00608у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М6х1",
+   "Вид": "Машинно-ручной",
+   "Направление резьбы": "Левая",
+   "Отверстие": "Сквозное"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8369be32-b480-4026-ad23-7d77b6869fd5",
+  "slug": "metchik-m-r-m16h2-0-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00246",
+  "name": "Метчик м/р М16х2,0 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00246",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 28,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М16х2",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b682c016-5f9e-4c08-99a4-30539a5b9bc0",
+  "slug": "metchik-m-r-m14h1-25-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00272",
+  "name": "Метчик м/р М14х1,25 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00272",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 24,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М14х1.25",
+   "Вид": "Машинно-ручной",
+   "Направление резьбы": "Левая",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "561190ec-c3b3-4ca7-8c2a-766d87bb9494",
+  "slug": "metchik-m-r-m24h1-5-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00283",
+  "name": "Метчик м/р М24х1,5 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00283",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 24,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Комплект": "2 шт.",
+   "Стандарт": "ГОСТ 3266-81",
+   "Резьба": "М24х1.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2881def9-ad78-4b0e-bc6c-16bcb51431cf",
+  "slug": "metchik-m-r-m12h1-75-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00267",
+  "name": "Метчик м/р М12х1,75 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00267",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 22,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М12х1.75",
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "48fb1e15-3030-4497-8b93-8c9c17b9c1a2",
+  "slug": "metchik-m-r-m8-0h1-25-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00234",
+  "name": "Метчик м/р М8,0х1,25 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00234",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 22,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М8х1.25",
+   "Марка стали": "Р6М5",
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1a7511cc-ef74-45f6-b5a4-ad8d8d6207f7",
+  "slug": "metchik-m-r-m4-0h0-7-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00229",
+  "name": "Метчик м/р М4,0х0,7 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00229",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 21,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М4х0.7",
+   "Направление резьбы": "Левая",
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c840b93b-1936-43b4-b803-4c4eef11c4bc",
+  "slug": "metchik-m-r-m12h1-0-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-upakovka-2-sht-mt00240u",
+  "name": "Метчик м/р М12х1,0 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00240у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Резьба": "М12х1",
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "87d3d8b1-2a29-49b1-869b-57087af3cbc5",
+  "slug": "metchik-m-r-m22h2-0-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00253",
+  "name": "Метчик м/р М22х2,0 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00253",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Отверстие": "Сквозное",
+   "Направление резьбы": "Левая",
+   "Резьба": "М22х2"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fc768119-a6f7-4813-b233-3d1c9e6c3aeb",
+  "slug": "metchik-m-r-m12h1-25-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-upakovka-2-sht-mt00241u",
+  "name": "Метчик м/р М12х1,25 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00241у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М12х1.25",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "87c122c6-cf21-4ef9-8391-9658f2c16730",
+  "slug": "metchik-m-r-m22h1-5-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00280",
+  "name": "Метчик м/р М22х1,5 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00280",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М22х1.5",
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8e70db57-7ffc-4b1c-8d40-2b602607e486",
+  "slug": "metchik-m-r-m10h1-0-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00235",
+  "name": "Метчик м/р М10х1,0 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00235",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Резьба": "М10х1",
+   "Вид": "Машинно-ручной",
+   "Направление резьбы": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "143ee9aa-bc48-446a-b50d-c83093585bc8",
+  "slug": "metchik-m-r-m18h2-5-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00248",
+  "name": "Метчик м/р М18х2,5 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00248",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М18х2.5",
+   "Стандарт": "ГОСТ 3266-81",
+   "Вид": "Машинно-ручной",
+   "Направление резьбы": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2e8e7650-6309-47b1-8689-7574b1951101",
+  "slug": "metchik-m-r-m14h1-25-r6m5-4341-gost-3266-81-lh-dlya-skv-s-proh-hv-mt00244",
+  "name": "Метчик м/р М14х1,25 Р6М5(4341) ГОСТ 3266-81 Lh для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00244",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Марка стали": "Р6М5",
+   "Резьба": "М14х1.25",
+   "Направление резьбы": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fcf039d4-0993-4cbf-aeec-7d03ff2e62e5",
+  "slug": "metchik-m-r-m11h1-5-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00266",
+  "name": "Метчик м/р М11х1,5 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00266",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Левая",
+   "Вид": "Машинно-ручной",
+   "Стандарт": "ГОСТ 3266-81",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3982b85c-5c53-41eb-a16e-179955c70487",
+  "slug": "metchik-m-r-m22h2-0-r6m5-4341-gost-3266-81-lh-k-t-2-sht-s-proh-hv-mt00281",
+  "name": "Метчик м/р М22х2,0 Р6М5(4341) ГОСТ 3266-81 Lh к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00281",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "category": "Метчики метрические левые (Lh)",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические левые (Lh)",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Комплект": "2 шт.",
+   "Марка стали": "Р6М5",
+   "Резьба": "М22х2",
+   "Направление резьбы": "Левая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

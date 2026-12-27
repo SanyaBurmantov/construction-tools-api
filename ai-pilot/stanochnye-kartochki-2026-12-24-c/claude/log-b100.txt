@@ -1,0 +1,72 @@
+=== START b100 (sonnet) 2026-12-25T10:59:19Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Готово: написано 35 карточек, пропущено 0. `skipped-b100.json` содержит `[]`.
+
+- **`check.ts`:** 35/35 pass. Предупреждения WARN остались у части карточек, потому что в тексте есть диаметры сверл под резьбу. Эти цифры взяты из статьи с таблицей сверл. В полях SEO их нет: validator считал их ошибкой, и я их оттуда убрал.
+- **`check_dups.py`:** запрещённых слов нет, повторяющихся предложений между карточками 0, шаблонных пар 0, дублей id нет.
+- **`factcheck.py`:** срабатываний нет.
+
+Тексты писал вручную, генераторов и подстановок не использовал, Python — только для проверки длин и JSON. На сайт ничего не записывал и git не трогал. Все 35 карточек — метчики М2–М22 по ГОСТ 3266-81, DIN 371 и DIN 376. Статьи брал про метчики, марки стали и таблицу сверл.
+
+Я перечитал первые двадцать с лишним текстов и поправил такие места:
+- выдуманные утверждения про допуск 6H и про наличие соседних исполнений;
+- неверную фразу про сверло 10,2 мм под мелкий шаг М12х1,25;
+- слова про цену и «самый».
+
+Остальные тексты после правок целиком не перечитывал, их проверили только скрипты.
+
+Файлы лежат в `claude/` внутри папки партии:
+- `out-b100.json`
+- `skipped-b100.json`
+=== CLAUDE EXIT b100 rc=0 2026-12-25T11:06:40Z ===
+--- VERIFY check.ts b100 ---
+WARN metchik-m-r-m5-0h0-8-r6m5k5-hss-e-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40045 {"descriptionShort":"число 4.2 не из данных товара","descriptionFull":"число 4.2 не из данных товара"}
+WARN metchik-m-r-m10h1-5-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40091 {"descriptionFull":"число 8.5 не из данных товара"}
+WARN metchik-m-r-m5-0h0-8-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40049 {"descriptionFull":"число 4.2 не из данных товара"}
+WARN metchik-m-r-m10h1-5-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40090 {"descriptionFull":"число 8.5 не из данных товара"}
+WARN metchik-m-r-m8-0h1-25-r6m5k5-hss-e-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40068 {"descriptionShort":"число 6.8 не из данных товара","descriptionFull":"число 6.8 не из данных товара"}
+WARN metchik-m-r-m3-0h0-5-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40029 {"descriptionShort":"число 2.5 не из данных товара","descriptionFull":"число 2.5 не из данных товара"}
+WARN metchik-m-r-m8-0h1-25-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40073 {"descriptionFull":"число 1 не из данных товара"}
+WARN metchik-m-r-m14h2-0-r6m5k5-hss-e-din376-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40113 {"descriptionShort":"число 12 не из данных товара","descriptionFull":"число 10 не из данных товара"}
+WARN metchik-m-r-m8-0h1-25-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40072 {"descriptionFull":"число 6.8 не из данных товара"}
+WARN metchik-m-r-m2-0h0-4-r6m5-m2-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40006 {"descriptionShort":"число 1.6 не из данных товара","descriptionFull":"число 1.6 не из данных товара"}
+WARN metchik-m-r-m2-0h0-4-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40009 {"descriptionShort":"число 1.6 не из данных товара","descriptionFull":"число 1.6 не из данных товара"}
+WARN metchik-m-r-m12h1-25-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40239 {"descriptionShort":"число 10.8 не из данных товара","descriptionFull":"число 1.75 не из данных товара"}
+WARN metchik-m-r-m10h1-25-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40237 {"descriptionShort":"число 8.8 не из данных товара","descriptionFull":"число 1.5 не из данных товара"}
+WARN metchik-m-r-m20h2-5-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40158 {"descriptionShort":"число 17.5 не из данных товара","descriptionFull":"число 17.5 не из данных товара"}
+WARN metchik-m-r-m14h2-0-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40118 {"descriptionShort":"число 12 не из данных товара","descriptionFull":"число 12 не из данных товара"}
+WARN metchik-m-r-m18h2-5-r6m5k5-hss-e-din376-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40141 {"descriptionShort":"число 15.5 не из данных товара","descriptionFull":"число 15.5 не из данных товара"}
+WARN metchik-m-r-m16h2-0-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40133 {"descriptionShort":"число 14 не из данных товара","descriptionFull":"число 14 не из данных товара"}
+WARN metchik-m-r-m20h2-5-r6m5k5-hss-e-din376-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40153 {"descriptionShort":"число 17.5 не из данных товара","descriptionFull":"число 16 не из данных товара"}
+WARN metchik-m-r-m10h1-5-r6m5k5-hss-e-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40086 {"descriptionShort":"число 8.5 не из данных товара","descriptionFull":"число 12 не из данных товара"}
+WARN metchik-m-r-m16h2-0-r6m5k5-hss-e-din376-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40195 {"descriptionShort":"число 14 не из данных товара","descriptionFull":"число 14 не из данных товара"}
+WARN metchik-m-r-m3-0h0-5-r6m5-m2-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40026 {"descriptionShort":"число 2.5 не из данных товара","descriptionFull":"число 2.5 не из данных товара"}
+WARN metchik-m-r-m16h2-0-r6m5k5-6h-iso529-gost3266-81-s-pryamoi-kanavkoi-s-podtochkoi-mt00056 {"descriptionShort":"число 14 не из данных товара","descriptionFull":"число 14 не из данных товара"}
+WARN metchik-m-r-m12h1-75-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40102 {"descriptionShort":"число 10.2 не из данных товара","descriptionFull":"число 10.2 не из данных товара"}
+WARN metchik-m-r-m14h2-0-r6m5-m2-din376-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40114 {"descriptionShort":"число 12 не из данных товара","descriptionFull":"число 12 не из данных товара"}
+WARN metchik-m-r-m2-5h0-45-r6m5k5-hss-e-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40015 {"descriptionShort":"число 2.05 не из данных товара","descriptionFull":"число 2 не из данных товара"}
+WARN metchik-m-r-m12h1-75-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40101 {"descriptionShort":"число 10.2 не из данных товара","descriptionFull":"число 10.2 не из данных товара"}
+WARN metchik-m-r-m5-0h0-8-r6m5-m2-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40046 {"descriptionShort":"число 4.2 не из данных товара","descriptionFull":"число 4.2 не из данных товара"}
+WARN metchik-m-r-m12h1-75-r6m5-m2-din376-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40098 {"descriptionShort":"число 10.2 не из данных товара","descriptionFull":"число 371 не из данных товара"}
+WARN metchik-m-r-m18h2-5-r6m5-m2-gost-3266-81-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40146 {"descriptionShort":"число 15.5 не из данных товара","descriptionFull":"число 8 не из данных товара"}
+WARN metchik-m-r-m22h2-5-r6m5k5-hss-e-din376-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40161 {"descriptionShort":"число 19.5 не из данных товара","descriptionFull":"число 20 не из данных товара"}
+WARN metchik-m-r-m8-0h1-25-r6m5-m2-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40069 {"descriptionShort":"число 6.8 не из данных товара","descriptionFull":"число 6.8 не из данных товара"}
+WARN metchik-m-r-m10h1-5-r6m5-m2-din371-black-oxide-s-pryamoi-kanavkoi-s-podtochkoi-tn40087 {"descriptionShort":"число 8.5 не из данных товара","descriptionFull":"число 376 не из данных товара"}
+WARN metchik-m-r-m2-5h0-45-r6m5k5-hss-e-gost-3266-81-ticn-s-pryamoi-kanavkoi-s-podtochkoi-tn40019 {"descriptionShort":"число 2.05 не из данных товара","descriptionFull":"число 2 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b100 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b100 ---

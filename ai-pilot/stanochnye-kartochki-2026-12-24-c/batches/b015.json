@@ -1,0 +1,980 @@
+[
+ {
+  "id": "b01e9f01-79c2-41cc-a7b6-f45b56017af3",
+  "slug": "rezec-rezbovoi-dlya-naruzhnoi-rezby-2660-0007-vk8-32h20h170-gost-18885",
+  "name": "Резец резьбовой для наружной резьбы 2660-0007 ВК8 32х20х170 ГОСТ 18885",
+  "brand": null,
+  "sku": "2660-0007 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "category": "Резцы резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "stock": 518,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "ВК8",
+   "Стандарт": "ГОСТ 18885",
+   "Размер (HхBхL), мм": "32х20х170"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bf0e0312-f99f-4144-82d7-c05420d951db",
+  "slug": "rezec-rezbovoi-dlya-naruzhnoi-rezby-2660-0003-t15k6-20h12h120-gost-18885",
+  "name": "Резец резьбовой для наружной резьбы 2660-0003 Т15К6 20х12х120 ГОСТ 18885",
+  "brand": null,
+  "sku": "2660-0003 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "category": "Резцы резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "stock": 499,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18885",
+   "Твердый сплав": "Т15К6",
+   "Размер (HхBхL), мм": "20х12х120"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6f2e96de-b107-4041-a8b3-f36709530727",
+  "slug": "rezec-rezbovoi-dlya-naruzhnoi-rezby-2660-0003-vk8-20h12h120-gost-18885",
+  "name": "Резец резьбовой для наружной резьбы 2660-0003 ВК8 20х12х120 ГОСТ 18885",
+  "brand": null,
+  "sku": "2660-0003 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "category": "Резцы резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "stock": 494,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "ВК8",
+   "Размер (HхBхL), мм": "20х12х120",
+   "Стандарт": "ГОСТ 18885"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "21f9e61e-d6c1-4f06-88ad-9f2f55002fcf",
+  "slug": "rezec-rezbovoi-dlya-naruzhnoi-rezby-2660-0003-t5k10-20h12h120-gost-18885",
+  "name": "Резец резьбовой для наружной резьбы 2660-0003 Т5К10 20х12х120 ГОСТ 18885",
+  "brand": null,
+  "sku": "2660-0003 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "category": "Резцы резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "stock": 480,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "20х12х120",
+   "Стандарт": "ГОСТ 18885"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f2b2b8e4-8b92-4c2c-8914-684d83e535b1",
+  "slug": "rezec-rezbovoi-dlya-vnutrennei-rezby-2662-0009-t15k6-25h25h240-gost-18885",
+  "name": "Резец резьбовой для внутренней резьбы 2662-0009 Т15К6 25х25х240 ГОСТ 18885",
+  "brand": null,
+  "sku": "2662-0009 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "category": "Резцы резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "stock": 435,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "25х25х240",
+   "Стандарт": "ГОСТ 18885",
+   "Твердый сплав": "Т15К6"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fe60bccf-dc29-4d54-9d49-ee1ca34317d4",
+  "slug": "rezec-rezbovoi-dlya-naruzhnoi-rezby-2660-0005-vk8-25h16h140-gost-18885",
+  "name": "Резец резьбовой для наружной резьбы 2660-0005 ВК8 25х16х140 ГОСТ 18885",
+  "brand": null,
+  "sku": "2660-0005 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "category": "Резцы резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "stock": 335,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "25х16х140",
+   "Стандарт": "ГОСТ 18885",
+   "Твердый сплав": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "78659386-e5ef-45a4-adae-94fd97dfffe9",
+  "slug": "rezec-rezbovoi-dlya-naruzhnoi-trapeceidalnoi-rezby-2664-0009-vk8-25h16h140",
+  "name": "Резец резьбовой для наружной трапецеидальной резьбы 2664-0009 ВК8 25х16х140",
+  "brand": null,
+  "sku": "2664-0009 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "category": "Резцы резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "stock": 290,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "ВК8",
+   "Размер (HхBхL), мм": "25х16х140"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b3e86188-6744-4235-b3fd-6f3865d04299",
+  "slug": "rezec-rezbovoi-dlya-naruzhnoi-rezby-2660-0005-t15k6-25h16h140-gost-18885",
+  "name": "Резец резьбовой для наружной резьбы 2660-0005 Т15К6 25х16х140 ГОСТ 18885",
+  "brand": null,
+  "sku": "2660-0005 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "category": "Резцы резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "stock": 281,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18885",
+   "Твердый сплав": "Т15К6",
+   "Размер (HхBхL), мм": "25х16х140"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cd69d9eb-1d81-460e-856a-02834bf40ff7",
+  "slug": "rezec-rezbovoi-dlya-naruzhnoi-trapeceidalnoi-rezby-2664-0009-t15k6-25h16h140",
+  "name": "Резец резьбовой для наружной трапецеидальной резьбы 2664-0009 Т15К6 25х16х140",
+  "brand": null,
+  "sku": "2664-0009 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "category": "Резцы резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "stock": 268,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т15К6",
+   "Размер (HхBхL), мм": "25х16х140"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0c994451-d7d0-4f5e-898f-dde14ead4386",
+  "slug": "rezec-rezbovoi-dlya-naruzhnoi-rezby-2660-0005-t5k10-25h16h140-gost-18885",
+  "name": "Резец резьбовой для наружной резьбы 2660-0005 Т5К10 25х16х140 ГОСТ 18885",
+  "brand": null,
+  "sku": "2660-0005 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "category": "Резцы резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "stock": 125,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "25х16х140",
+   "Стандарт": "ГОСТ 18885"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "57043e47-eede-4195-8cf5-bc9a011da29c",
+  "slug": "rezec-rezbovoi-dlya-vnutrennei-rezby-2662-0007-t15k6-20h20h200-gost-18885",
+  "name": "Резец резьбовой для внутренней резьбы 2662-0007 Т15К6 20х20х200 ГОСТ 18885",
+  "brand": null,
+  "sku": "2662-0007 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "category": "Резцы резьбовые",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы резьбовые",
+  "stock": 10,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т15К6",
+   "Размер (HхBхL), мм": "20х20х200",
+   "Стандарт": "ГОСТ 18885"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f000ed06-e214-4071-863d-46ac1b113d0f",
+  "slug": "rezec-otreznoi-2130-0009-t5k10-25h16h140-gost-18884",
+  "name": "Резец отрезной 2130-0009 Т5К10 25х16х140 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0009 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 4434,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18884",
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "25х16х140"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7c728b67-917f-4611-a831-f35771141fa0",
+  "slug": "rezec-otreznoi-2130-0001-t15k6-16h10h100-gost-18884",
+  "name": "Резец отрезной 2130-0001 Т15К6 16х10х100 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0001 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 3165,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "16х10х100",
+   "Стандарт": "ГОСТ 18884",
+   "Твердый сплав": "Т15К6"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e9ea70f4-66f0-4907-b17c-5118eea236b7",
+  "slug": "rezec-otreznoi-2130-0001-vk8-16h10h100-gost-18884",
+  "name": "Резец отрезной 2130-0001 ВК8 16х10х100 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0001 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 2730,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "16х10х100",
+   "Стандарт": "ГОСТ 18884",
+   "Твердый сплав": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "910847f0-04b9-4714-809c-56557bd288b9",
+  "slug": "rezec-otreznoi-2130-0001-t5k10-16h10h100-gost-18884",
+  "name": "Резец отрезной 2130-0001 Т5К10 16х10х100 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0001 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 2469,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "16х10х100",
+   "Твердый сплав": "Т5К10",
+   "Стандарт": "ГОСТ 18884"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "60d5a6dc-b271-4ffa-92fd-77e0c8911dc4",
+  "slug": "rezec-otreznoi-2130-0009-vk8-25h16h140-gost-18884",
+  "name": "Резец отрезной 2130-0009 ВК8 25х16х140 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0009 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 1712,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18884",
+   "Размер (HхBхL), мм": "25х16х140",
+   "Твердый сплав": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "436c957e-84ff-4631-9fd8-2743f3a98069",
+  "slug": "rezec-otreznoi-2130-0009-t15k6-25h16h140-gost-18884",
+  "name": "Резец отрезной 2130-0009 Т15К6 25х16х140 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0009 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 1106,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т15К6",
+   "Размер (HхBхL), мм": "25х16х140",
+   "Стандарт": "ГОСТ 18884"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3ef83c80-4d04-4a98-b004-2265a48c79ec",
+  "slug": "rezec-otreznoi-2130-0013-vk8-32h20h170-gost-18884",
+  "name": "Резец отрезной 2130-0013 ВК8 32х20х170 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0013 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 956,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "32х20х170",
+   "Стандарт": "ГОСТ 18884",
+   "Твердый сплав": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "19b68708-dc4c-463d-848c-cfec02a2df59",
+  "slug": "rezec-otreznoi-2130-0017-t5k10-40h25h200-gost-18884",
+  "name": "Резец отрезной 2130-0017 Т5К10 40х25х200 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0017 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 828,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18884",
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "40х25х200"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "391378e4-29df-4168-9464-29d3aa163a1f",
+  "slug": "rezec-otreznoi-2130-0017-vk8-40h25h200-gost-18884",
+  "name": "Резец отрезной 2130-0017 ВК8 40х25х200 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0017 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 559,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "40х25х200",
+   "Стандарт": "ГОСТ 18884",
+   "Твердый сплав": "ВК8"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b95b63ff-16dd-4d46-a8c0-500c4941e518",
+  "slug": "rezec-otreznoi-2130-0017-t15k6-40h25h200-gost-18884",
+  "name": "Резец отрезной 2130-0017 Т15К6 40х25х200 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0017 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 530,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "40х25х200",
+   "Твердый сплав": "Т15К6",
+   "Стандарт": "ГОСТ 18884"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f7b5d8ec-2fd1-4d35-be16-a509a1284582",
+  "slug": "rezec-otreznoi-2130-0013-t15k6-32h20h170-gost-18884",
+  "name": "Резец отрезной 2130-0013 Т15К6 32х20х170 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0013 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 117,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18884",
+   "Твердый сплав": "Т15К6",
+   "Размер (HхBхL), мм": "32х20х170"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a9946e7d-5dd8-4cc1-b409-e58b8eff165f",
+  "slug": "rezec-otreznoi-2130-0013-t5k10-32h20h170-gost-18884",
+  "name": "Резец отрезной 2130-0013 Т5К10 32х20х170 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0013 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 102,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18884",
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "32х20х170"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "64948850-d60a-443a-ab48-c80b6175d45c",
+  "slug": "rezec-otreznoi-2130-0005-t5k10-20h12h120-gost-18884",
+  "name": "Резец отрезной 2130-0005 Т5К10 20х12х120 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0005 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 74,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "20х12х120",
+   "Стандарт": "ГОСТ 18884"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b5d817ad-2461-45cf-92fe-0c8bb086181e",
+  "slug": "rezec-otreznoi-2130-0005-t15k6-20h12h120-gost-18884",
+  "name": "Резец отрезной 2130-0005 Т15К6 20х12х120 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0005 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 30,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18884",
+   "Твердый сплав": "Т15К6",
+   "Размер (HхBхL), мм": "20х12х120"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3c042e19-dcbc-4feb-8eff-dcc69e0f2bda",
+  "slug": "rezec-otreznoi-2130-0005-vk8-20h12h120-gost-18884",
+  "name": "Резец отрезной 2130-0005 ВК8 20х12х120 ГОСТ 18884",
+  "brand": null,
+  "sku": "2130-0005 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "category": "Резцы отрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы отрезные",
+  "stock": 25,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "ВК8",
+   "Размер (HхBхL), мм": "20х12х120",
+   "Стандарт": "ГОСТ 18884"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "925f63d8-81ec-4cae-ba2b-24196a8c4f25",
+  "slug": "rezec-podreznoi-otognutyi-2112-0005-t5k10-25h16h140-gost-18880",
+  "name": "Резец подрезной отогнутый 2112-0005 Т5К10 25х16х140 ГОСТ 18880",
+  "brand": null,
+  "sku": "2112-0005 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "category": "Резцы подрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "stock": 1170,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18880",
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "25х16х140"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3242a703-357a-4bc1-a035-5a42f98a5ad3",
+  "slug": "rezec-podreznoi-otognutyi-2112-0009-vk8-40h25h200-gost-18880",
+  "name": "Резец подрезной отогнутый 2112-0009 ВК8 40х25х200 ГОСТ 18880",
+  "brand": null,
+  "sku": "2112-0009 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "category": "Резцы подрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "stock": 880,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Размер (HхBхL), мм": "40х25х200",
+   "Твердый сплав": "ВК8",
+   "Стандарт": "ГОСТ 18880"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "44eb501f-3ed7-48f0-ba3f-013ccf504fa9",
+  "slug": "rezec-podreznoi-otognutyi-2112-0007-vk8-32h20h170-gost-18880",
+  "name": "Резец подрезной отогнутый 2112-0007 ВК8 32х20х170 ГОСТ 18880",
+  "brand": null,
+  "sku": "2112-0007 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "category": "Резцы подрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "stock": 803,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "ВК8",
+   "Размер (HхBхL), мм": "32х20х170",
+   "Стандарт": "ГОСТ 18880"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4036bb8b-77c3-4077-98b3-aa89f1dbb538",
+  "slug": "rezec-podreznoi-otognutyi-2112-0009-t15k6-40h25h200-gost-18880",
+  "name": "Резец подрезной отогнутый 2112-0009 Т15К6 40х25х200 ГОСТ 18880",
+  "brand": null,
+  "sku": "2112-0009 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "category": "Резцы подрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "stock": 731,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т15К6",
+   "Размер (HхBхL), мм": "40х25х200",
+   "Стандарт": "ГОСТ 18880"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8fc08a69-69ed-44d8-b7ad-2942c58b73df",
+  "slug": "rezec-podreznoi-otognutyi-2112-0005-vk8-25h16h140-gost-18880",
+  "name": "Резец подрезной отогнутый 2112-0005 ВК8 25х16х140 ГОСТ 18880",
+  "brand": null,
+  "sku": "2112-0005 ВК8",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "category": "Резцы подрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "stock": 713,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Стандарт": "ГОСТ 18880",
+   "Твердый сплав": "ВК8",
+   "Размер (HхBхL), мм": "25х16х140"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7e52163b-9f55-4ab3-a50f-9a1442002c74",
+  "slug": "rezec-podreznoi-otognutyi-2112-0007-t5k10-32h20h170-gost-18880",
+  "name": "Резец подрезной отогнутый 2112-0007 Т5К10 32х20х170 ГОСТ 18880",
+  "brand": null,
+  "sku": "2112-0007 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "category": "Резцы подрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "stock": 620,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "32х20х170",
+   "Стандарт": "ГОСТ 18880"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1f24fd6e-f15d-4a35-9e3f-853a0aea2599",
+  "slug": "rezec-podreznoi-otognutyi-2112-0009-t5k10-40h25h200-gost-18880",
+  "name": "Резец подрезной отогнутый 2112-0009 Т5К10 40х25х200 ГОСТ 18880",
+  "brand": null,
+  "sku": "2112-0009 Т5К10",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "category": "Резцы подрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "stock": 527,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т5К10",
+   "Размер (HхBхL), мм": "40х25х200",
+   "Стандарт": "ГОСТ 18880"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "99d6991c-91ff-4fc4-892f-e00d987fe379",
+  "slug": "rezec-podreznoi-otognutyi-2112-0007-t15k6-32h20h170-gost-18880",
+  "name": "Резец подрезной отогнутый 2112-0007 Т15К6 32х20х170 ГОСТ 18880",
+  "brand": null,
+  "sku": "2112-0007 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "category": "Резцы подрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "stock": 507,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т15К6",
+   "Стандарт": "ГОСТ 18880",
+   "Размер (HхBхL), мм": "32х20х170"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "335f72b8-1c96-40ad-9017-854e85754295",
+  "slug": "rezec-podreznoi-otognutyi-2112-0005-t15k6-25h16h140-gost-18880",
+  "name": "Резец подрезной отогнутый 2112-0005 Т15К6 25х16х140 ГОСТ 18880",
+  "brand": null,
+  "sku": "2112-0005 Т15К6",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "category": "Резцы подрезные",
+  "categoryTrail": "Металлорежущий инструмент > Резцы токарные > Резцы подрезные",
+  "stock": 140,
+  "orderNote": "Цена сохраняется при общем объёме резцов от 100 штук любых",
+  "specs": {
+   "Твердый сплав": "Т15К6",
+   "Размер (HхBхL), мм": "25х16х140",
+   "Стандарт": "ГОСТ 18880"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

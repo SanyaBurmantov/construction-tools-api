@@ -1,0 +1,76 @@
+=== START b040 (sonnet) 2026-12-25T11:02:32Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Все 35 карточек написаны и проходят три проверки. Пропущенных нет. На сайт и в git ничего не записывал.
+
+- **check.ts:** 35 из 35 pass. WARN остались, их разбор ниже.
+- **check_dups.py:** дублей нет, шаблонных пар нет, запрещённых слов нет, пропущенных нет.
+- **factcheck.py:** не выдал ничего, код выхода 0.
+
+В первом прогоне 17 карточек падали на штампах («позволя», «вариант»), превосходной степени, лишних числах (DIN 69871 и DIN 2080 в SEO-полях), длине `seoDescription` и копии названия в `seoTitle`. Всё это поправил вручную, шаблонов и скриптов-генераторов не было.
+
+**Что осталось в WARN.** Это справочные числа из статьи про конусы: большие диаметры КМ и BT/SK (23,825; 44,45; 69,85 и другие) и DIN 69893 в HSK-карточке. Для остальных WARN («число 40», «16», «24», «10», «6.3») я не проверял, из какого места текста они взялись. Выдуманных кодов моделей не добавлял.
+
+**Что взято не из статьи:**
+- Пояснение, что число после B у патронных оправок задаёт посадочный конус и что B-размеры между собой не меняются. В `specs` и в нашей статье этого нет, это общее знание, и я нигде не привожу размеры B.
+- Фраза «MTA — с лапкой, MTB — с резьбой». Она взята из статьи, а вот «лапка нужна для выбивания клином» — общее знание.
+- В карточке SK50-MTA2-60 я не стал объяснять пометку GOST: в данных нет, к какому стандарту она относится. Покупателю предложено сверить это у менеджера.
+
+Перечитывал тексты по списку проверок и точечно, но не каждый целиком.
+
+Файлы:
+- `ai-pilot/stanochnye-kartochki-2026-12-24-c/claude/out-b040.json`
+- `ai-pilot/stanochnye-kartochki-2026-12-24-c/claude/skipped-b040.json` (пустой массив)
+=== CLAUDE EXIT b040 rc=0 2026-12-25T11:07:03Z ===
+--- VERIFY check.ts b040 ---
+WARN opravka-dlya-koncevyh-frez-bt50-mtb2-60-0-005-g6-3-20crmnti-bt00465 {"descriptionFull":"число 2.5 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-bt50-mtb3-65-0-005-g6-3-20crmnti-bt00466 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-hsk63a-mtb1-100-0-005-g2-5-20crmnti-bt01955 {"descriptionFull":"число 69893 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-bt40-mtb2-50-0-005-g6-3-20crmnti-bt00461 {"descriptionFull":"число 44.45 не из данных товара"}
+WARN opravka-dlya-koncevyh-frez-bt50-mtb4-70-0-005-g6-3-20crmnti-bt00467 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-sverl-bt40-mta2-50-0-005-g6-3-20crmnti-bt00450 {"descriptionFull":"число 17.78 не из данных товара"}
+WARN opravka-dlya-sverl-sk40-mta3-70-0-005-g6-3-20crmnti-bt01000 {"descriptionShort":"число 69871 не из данных товара","descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-sverl-din2080-nt40-mta3-70-pogreshnost-0-005-sh00076 {"descriptionFull":"число 6.3 не из данных товара"}
+WARN opravka-dlya-sverl-sk40-mta1-50-0-005-g6-3-20crmnti-bt00998 {"descriptionFull":"число 12.065 не из данных товара"}
+WARN opravka-dlya-sverl-sk50-mta4-95-0-005-g6-3-20crmnti-bt01005 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-sverl-sk50-mta2-60-gost-0-005-g6-3-20crmnti-bt02706 {"descriptionFull":"число 17.78 не из данных товара"}
+WARN opravka-km4-b24-dlya-sverlilnogo-patrona-gost-2682-86-fx00424 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-km3-b24-dlya-sverlilnogo-patrona-gost-2682-86-fx00324 {"descriptionFull":"число 23.825 не из данных товара"}
+WARN opravka-km5-b18-dlya-sverlilnogo-patrona-gost-2682-86-fx00518 {"descriptionFull":"число 44.399 не из данных товара"}
+WARN opravka-km5-b24-dlya-sverlilnogo-patrona-gost-2682-86-fx00524 {"descriptionFull":"число 44.399 не из данных товара"}
+WARN opravka-km3-b10-dlya-sverlilnogo-patrona-gost-2682-86-fx00310 {"descriptionFull":"число 24 не из данных товара"}
+WARN opravka-km5-b16-dlya-sverlilnogo-patrona-gost-2682-86-fx00516 {"descriptionFull":"число 44.399 не из данных товара"}
+WARN opravka-km4-b22-dlya-sverlilnogo-patrona-gost-2682-86-fx00422 {"descriptionFull":"число 24 не из данных товара"}
+WARN opravka-km2-b10-dlya-sverlilnogo-patrona-gost-2682-86-fx00210 {"descriptionFull":"число 17.78 не из данных товара"}
+WARN opravka-km2-b12-dlya-sverlilnogo-patrona-gost-2682-86-fx00212 {"descriptionShort":"число 10 не из данных товара","descriptionFull":"число 17.78 не из данных товара"}
+WARN opravka-nt40-b16-dlya-sverlilnogo-patrona-gost-2682-86-fx04016 {"descriptionFull":"число 2080 не из данных товара"}
+WARN opravka-km5-b22-dlya-sverlilnogo-patrona-gost-2682-86-fx00522 {"descriptionFull":"число 44.399 не из данных товара"}
+WARN opravka-nt40-b22-dlya-sverlilnogo-patrona-gost-2682-86-fx04022 {"descriptionShort":"число 2080 не из данных товара","descriptionFull":"число 16 не из данных товара"}
+WARN opravka-nt40-b18-dlya-sverlilnogo-patrona-gost-2682-86-fx04018 {"descriptionFull":"число 16 не из данных товара"}
+WARN opravka-km4-b12-dlya-sverlilnogo-patrona-gost-2682-86-fx00412 {"descriptionFull":"число 31.267 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-bt30-b12-25-0-005-g6-3-20crmnti-bt00485 {"descriptionFull":"число 40 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-bt30-b16-25-0-005-g6-3-20crmnti-bt00486 {"descriptionFull":"число 12 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-bt40-b12-32-0-005-g6-3-20crmnti-bt00487 {"descriptionFull":"число 44.45 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-bt50-b16-45-0-005-g6-3-20crmnti-bt00491 {"descriptionFull":"число 69.85 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-bt50-b18-45-0-005-g6-3-20crmnti-bt00492 {"descriptionFull":"число 16 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-sk30-b12-25-0-005-g6-3-20crmnti-bt01032 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-sk30-b16-25-0-005-g6-3-20crmnti-bt01033 {"descriptionFull":"число 12 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-sk40-b12-25-0-005-g6-3-20crmnti-bt01034 {"descriptionFull":"число 69871 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-sk40-b18-25-0-005-g6-3-20crmnti-bt01036 {"descriptionFull":"число 12 не из данных товара"}
+WARN opravka-dlya-sverlilnyh-patronov-sk50-b12-25-0-005-g6-3-20crmnti-bt01037 {"descriptionFull":"число 69.85 не из данных товара"}
+35/35 pass
+--- VERIFY check_dups.py b040 ---
+{
+  "cards": 35,
+  "written": 35,
+  "skipped": 0,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b040 ---

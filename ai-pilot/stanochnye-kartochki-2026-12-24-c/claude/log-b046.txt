@@ -1,0 +1,43 @@
+=== START b046 (sonnet) 2026-12-25T11:11:43Z ===
+Warning: this sign-in ends between 2026-12-29 and 2027-01-01 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+You've hit your 5-hour limit · resets 3:50pm (UTC)
+=== CLAUDE EXIT b046 rc=1 2026-12-25T11:14:52Z ===
+--- VERIFY check.ts b046 ---
+kulachki-syrye-obratnye-stupenki-200mm-k11-celnye-ce00067 {"descriptionFull":"утверждение не из данных: превосходная степень"}
+kulachki-pryamye-200mm-k12-celnye-kalenye-4sht-ce00048 {"descriptionFull":"штамп «надёжн»"}
+tiski-stanochnye-200mm-s-otkr-vintom-povorotnye-qb200-mv10200 {"descriptionFull":"штамп «позволя»"}
+WARN kulachki-obratnye-125mm-k11-celnye-kalenye-s-6mm-ce00019 {"descriptionFull":"число 1 не из данных товара"}
+WARN kulachki-syrye-obratnye-stupenki-315mm-k11-celnye-ce00069 {"descriptionFull":"число 6 не из данных товара"}
+WARN kulachki-sbornye-315mm-k11-bazovye-i-nakladnye-kalenye-ce00011 {"descriptionFull":"число 1 не из данных товара"}
+WARN kulachki-syrye-obratnye-stupenki-160mm-k11-celnye-ce00066 {"descriptionFull":"число 5 не из данных товара"}
+WARN kulachki-320mm-k72-kalenye-4sht-ce00038 {"descriptionFull":"число 11 не из данных товара"}
+WARN kulachki-160mm-k72-kalenye-4sht-ce00036 {"descriptionFull":"число 11 не из данных товара"}
+WARN kulachki-syrye-pryamye-stupenki-400mm-k11-celnye-ce00027 {"descriptionFull":"число 8 не из данных товара"}
+WARN kulachki-pryamye-200mm-k12-celnye-kalenye-4sht-ce00048 {"descriptionFull":"число 72 не из данных товара"}
+WARN tiski-stanochnye-80mm-lekalnye-precizionnye-qgg80-ts00067 {"descriptionFull":"число 50 не из данных товара"}
+WARN tiski-stanochnye-160mm-s-otkr-vintom-povorotnye-qb160-mv10160 {"descriptionFull":"число 200 не из данных товара"}
+WARN tiski-stanochnye-50mm-lekalnye-precizionnye-qkg50-ts00061 {"descriptionFull":"число 60 не из данных товара"}
+WARN tiski-stanochnye-150mm-lekalnye-precizionnye-qkg150-ts00078 {"descriptionFull":"«QGG150» нет в данных товара"}
+WARN tiski-lekalnye-150mm-precizionnye-qgg150-mv80150 {"descriptionFull":"число 125 не из данных товара"}
+WARN tiski-stanochnye-100mm-lekalnye-precizionnye-qkg100-ts00071 {"descriptionFull":"число 63 не из данных товара"}
+WARN tiski-stanochnye-63mm-lekalnye-precizionnye-qkg63-ts00065 {"descriptionFull":"число 60 не из данных товара"}
+WARN tiski-stanochnye-200mm-s-otkr-vintom-povorotnye-qb200-mv10200 {"descriptionFull":"число 160 не из данных товара"}
+WARN tiski-stanochnye-88mm-lekalnye-precizionnye-qgg88-ts00069 {"descriptionFull":"число 63 не из данных товара"}
+WARN tiski-lekalnye-60mm-precizionnye-qkg60-mv90060 {"descriptionFull":"число 50 не из данных товара"}
+19/22 pass
+--- VERIFY check_dups.py b046 ---
+{
+  "cards": 35,
+  "written": 22,
+  "skipped": 13,
+  "dup_ids": 0,
+  "missing_ids": 0,
+  "extra_ids": 0,
+  "overlap_written_skipped": 0,
+  "forbidden_hits": [],
+  "dup_sentences_count": 0,
+  "dup_sentences_sample": [],
+  "template_pairs_count": 0,
+  "template_pairs_top": []
+}
+--- VERIFY factcheck.py b046 ---

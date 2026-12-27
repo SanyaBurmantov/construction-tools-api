@@ -1,0 +1,1011 @@
+[
+ {
+  "id": "881a1bb5-b3f8-46fa-841d-dcde320d58f0",
+  "slug": "plastina-tverdosplavnaya-cnmg120408-br-wf7225-mi01027",
+  "name": "Пластина твердосплавная CNMG120408-BR WF7225",
+  "brand": null,
+  "sku": "mi01027",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "1204",
+   "Тип пластины": "CNMG",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7954683f-fb55-4ae8-8a65-980e2a380947",
+  "slug": "plastina-tverdosplavnaya-cnmg120412-pmd-acp20b-po-stali-poluchistovaya-ah40014",
+  "name": "Пластина твердосплавная CNMG120412-PMD ACP20B по стали, получистовая",
+  "brand": null,
+  "sku": "ah40014",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "CNMG",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "1204",
+   "Обрабатываемый материал": "Сталь"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "42f52d4d-1d83-4b96-8fe4-db872bb47850",
+  "slug": "plastina-tverdosplavnaya-cnmg160612-pmd-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40016u",
+  "name": "Пластина твердосплавная CNMG160612-PMD ACP20B по стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah40016у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "CNMG",
+   "Обрабатываемый материал": "Сталь",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "1606"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e0ba3920-a0c9-4d18-8420-cd109066b5dc",
+  "slug": "plastina-tverdosplavnaya-dcmt11t302-fa-apm425l-po-zharoproch-i-nerzh-stali-chistovaya-upakovka-10sht-ah40605u",
+  "name": "Пластина твердосплавная DCMT11T302-FA APM425L по жаропроч. и нерж.стали, чистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah40605у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 55°",
+   "Тип пластины": "DCMT",
+   "Радиус при вершине": "0.2 мм",
+   "Размер пластины": "11T3"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5fd2cd3d-c74e-4f86-add5-97f8582bada5",
+  "slug": "plastina-tverdosplavnaya-mggn400-jm-1010h-mi01403",
+  "name": "Пластина твердосплавная MGGN400-JM 1010H",
+  "brand": null,
+  "sku": "mi01403",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": null,
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f27dcbfb-e729-4c38-ae60-1836f1818619",
+  "slug": "plastina-tverdosplavnaya-scmt09t308-uma-apm20b-po-zharoproch-i-nerzh-stali-poluchistovaya-upakovka-10sht-ah40384u",
+  "name": "Пластина твердосплавная SCMT09T308-UMA APM20B по жаропроч. и нерж.стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah40384у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SCMT",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "09T3",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0b8e1cdb-4818-43c1-855c-db091979183d",
+  "slug": "plastina-tverdosplavnaya-snmg120404-hx1-wm403s-mi00931",
+  "name": "Пластина твердосплавная SNMG120404-HX1 WM403S",
+  "brand": null,
+  "sku": "mi00931",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SNMG",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "1204",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "12c22d6a-9996-42cf-90ec-9b4c4074992f",
+  "slug": "plastina-tverdosplavnaya-snmg120404-hx2-wm254s-mi00932",
+  "name": "Пластина твердосплавная SNMG120404-HX2 WM254S",
+  "brand": null,
+  "sku": "mi00932",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "1204",
+   "Тип пластины": "SNMG",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5b7998b6-61ba-4677-8829-71aa533f9429",
+  "slug": "plastina-tverdosplavnaya-snmg120408-bm-wf7125-mi00567",
+  "name": "Пластина твердосплавная SNMG120408-BM WF7125",
+  "brand": null,
+  "sku": "mi00567",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SNMG",
+   "Форма пластины": "Квадрат",
+   "Размер пластины": "1204",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8dbeeeb8-7991-4c75-949c-f22719f083b4",
+  "slug": "plastina-tverdosplavnaya-tcmt110204-mp-dhq8815h-mi01482",
+  "name": "Пластина твердосплавная TCMT110204-MP DHQ8815H",
+  "brand": null,
+  "sku": "mi01482",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "1102",
+   "Тип пластины": "TCMT",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c52e0f2c-11af-44b9-87cc-c35401a2d4b9",
+  "slug": "plastina-tverdosplavnaya-tcmt110208-pma-acp20e-po-stali-poluchistovaya-ah01920",
+  "name": "Пластина твердосплавная TCMT110208-PMA ACP20E по стали, получистовая",
+  "brand": null,
+  "sku": "ah01920",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Обрабатываемый материал": "Сталь",
+   "Вид обработки": "Получистовая",
+   "Тип пластины": "TCMT",
+   "Форма пластины": "Треугольник"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "36fdf0ce-4be0-4776-bd00-0711c31df4ed",
+  "slug": "plastina-tverdosplavnaya-tnmg160404-psx-acp10e-po-stali-chistovaya-upakovka-10sht-ah01725u",
+  "name": "Пластина твердосплавная TNMG160404-PSX ACP10E по стали, чистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah01725у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "TNMG",
+   "Форма пластины": "Треугольник",
+   "Размер пластины": "1604",
+   "Обрабатываемый материал": "Сталь"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0dae2ff9-9709-414d-a113-3fbef1ccf5b0",
+  "slug": "plastina-tverdosplavnaya-vbmt160408-psa-acp20e-po-stali-poluchistovaya-upakovka-10sht-ah40606u",
+  "name": "Пластина твердосплавная VBMT160408-PSA ACP20E по стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah40606у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "VBMT",
+   "Форма пластины": "Ромб 35°",
+   "Радиус при вершине": "0.8 мм",
+   "Обрабатываемый материал": "Сталь"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "14ffe0ab-b254-4b56-9a9f-634c88709f93",
+  "slug": "plastina-tverdosplavnaya-wnmg080404-bf-wf7125-mi00590",
+  "name": "Пластина твердосплавная WNMG080404-BF WF7125",
+  "brand": null,
+  "sku": "mi00590",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "804",
+   "Радиус при вершине": "0.4 мм",
+   "Тип пластины": "WNMG",
+   "Форма пластины": "Тригон 80°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "db5fc04c-aeae-41b1-b5e1-86352ae89456",
+  "slug": "plastina-tverdosplavnaya-wnmg080404-bm-wf7125-mi00592",
+  "name": "Пластина твердосплавная WNMG080404-BM WF7125",
+  "brand": null,
+  "sku": "mi00592",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "WNMG",
+   "Форма пластины": "Тригон 80°",
+   "Размер пластины": "804",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "246b03a2-bdb0-47b3-973b-e9a9eb65578b",
+  "slug": "plastina-tverdosplavnaya-wnmg080404-gt-wf8125-mi00506",
+  "name": "Пластина твердосплавная WNMG080404-GT WF8125",
+  "brand": null,
+  "sku": "mi00506",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "WNMG",
+   "Размер пластины": "804",
+   "Форма пластины": "Тригон 80°",
+   "Радиус при вершине": "0.4 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "596fbf8d-e591-45c0-a645-ef58768dfa5d",
+  "slug": "plastina-tverdosplavnaya-wnmg080404-psx-acp20e-po-stali-poluchistovaya-upakovka-10sht-ah01775u",
+  "name": "Пластина твердосплавная WNMG080404-PSX ACP20E по стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah01775у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Тригон 80°",
+   "Тип пластины": "WNMG",
+   "Радиус при вершине": "0.4 мм",
+   "Обрабатываемый материал": "Сталь"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8cf7bf10-15b6-4c1e-b4b7-548b85bfee8e",
+  "slug": "plastina-tverdosplavnaya-wnmg080408-pma-acp30e-po-stali-chernovaya-upakovka-10sht-ah01784u",
+  "name": "Пластина твердосплавная WNMG080408-PMA ACP30E по стали, черновая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah01784у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "WNMG",
+   "Размер пластины": "804",
+   "Форма пластины": "Тригон 80°",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "259ab664-48ec-4e9d-a69a-50aff3f1f932",
+  "slug": "plastina-tverdosplavnaya-ccmt060208-uma-apm20b-po-zharoproch-i-nerzh-stali-poluchistovaya-upakovka-10sht-ah40307u",
+  "name": "Пластина твердосплавная CCMT060208-UMA APM20B по жаропроч. и нерж.стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah40307у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 80°",
+   "Тип пластины": "CCMT",
+   "Обрабатываемый материал": "Нержавеющая сталь, жаропрочная сталь",
+   "Вид обработки": "Получистовая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4dac0672-efa4-43cd-9839-74fded8ad1c6",
+  "slug": "plastina-tverdosplavnaya-cnmg120404-pma-acp20e-po-stali-poluchistovaya-upakovka-10sht-ah01637u",
+  "name": "Пластина твердосплавная CNMG120404-PMA ACP20E по стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah01637у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "CNMG",
+   "Радиус при вершине": "0.4 мм",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "1204"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "28ac8af7-e674-4702-bb99-d0d16644b4c6",
+  "slug": "plastina-tverdosplavnaya-cnmg120408-gt-wf8125-mi00460",
+  "name": "Пластина твердосплавная CNMG120408-GT WF8125",
+  "brand": null,
+  "sku": "mi00460",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "CNMG",
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "1204",
+   "Радиус при вершине": "0.8 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6827cca4-0e82-44fe-9c0e-22ce26aaf7bd",
+  "slug": "plastina-tverdosplavnaya-cnmg120408-mma-apm20c-po-nerzh-stali-poluchistovaya-upakovka-10sht-ah40604u",
+  "name": "Пластина твердосплавная CNMG120408-MMA APM20C по нерж.стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah40604у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "CNMG",
+   "Форма пластины": "Ромб 80°",
+   "Радиус при вершине": "0.8 мм",
+   "Обрабатываемый материал": "Нержавеющая сталь"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "afac4800-51d2-4911-b107-06de560f5b7f",
+  "slug": "plastina-tverdosplavnaya-cnmg120412-pma-acp20e-po-stali-poluchistovaya-upakovka-10sht-ah01642u",
+  "name": "Пластина твердосплавная CNMG120412-PMA ACP20E по стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah01642у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "1.2 мм",
+   "Обрабатываемый материал": "Сталь",
+   "Тип пластины": "CNMG",
+   "Форма пластины": "Ромб 80°"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7d58e390-0907-4ca7-8b2f-992ea08d0308",
+  "slug": "plastina-tverdosplavnaya-cnmg190612-pma-acp30e-po-stali-chernovaya-upakovka-10sht-ah01655u",
+  "name": "Пластина твердосплавная CNMG190612-PMA ACP30E по стали, черновая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah01655у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Размер пластины": "1906",
+   "Обрабатываемый материал": "Сталь",
+   "Радиус при вершине": "1.2 мм",
+   "Тип пластины": "CNMG"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "008d632d-4fb3-4f47-92b4-1f3cb340b62a",
+  "slug": "plastina-tverdosplavnaya-snmg120412-mma-apm628l-po-zharoproch-i-nerzh-stali-poluchistovaya-upakovka-10sht-ah04002u",
+  "name": "Пластина твердосплавная SNMG120412-MMA APM628L по жаропроч. и нерж.стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah04002у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SNMG",
+   "Радиус при вершине": "1.2 мм",
+   "Обрабатываемый материал": "Нержавеющая сталь, жаропрочная сталь",
+   "Вид обработки": "Получистовая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "caac2546-2d87-4176-bb90-63250d971b86",
+  "slug": "plastina-tverdosplavnaya-tcmt110204-mfa-apm20b-po-zharoproch-i-nerzh-stali-poluchistovaya-upakovka-10sht-ah40408u",
+  "name": "Пластина твердосплавная TCMT110204-MFA APM20B по жаропроч. и нерж.стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah40408у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "TCMT",
+   "Форма пластины": "Треугольник",
+   "Радиус при вершине": "0.4 мм",
+   "Обрабатываемый материал": "Нержавеющая сталь, жаропрочная сталь"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4b5a945a-5d4a-476e-9712-9a85dcafc4e2",
+  "slug": "plastina-tverdosplavnaya-wnmg080412-pra-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40223u",
+  "name": "Пластина твердосплавная WNMG080412-PRA ACP20B по стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah40223у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Обрабатываемый материал": "Сталь",
+   "Тип пластины": "WNMG",
+   "Форма пластины": "Тригон 80°",
+   "Размер пластины": "804"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0447b638-e999-42c1-912d-716700d48742",
+  "slug": "plastina-tverdosplavnaya-16ir2-5-iso-dhq8030ah-mi01318",
+  "name": "Пластина твердосплавная 16IR2.5 ISO DHQ8030AH",
+  "brand": null,
+  "sku": "mi01318",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Назначение": "Внутренняя резьба",
+   "Размер пластины": "16",
+   "Шаг резьбы": "2.5 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0c2e8bce-86f8-4a26-bdc3-cad603496f07",
+  "slug": "plastina-tverdosplavnaya-ccmt060202-f1-apm629l-po-zharoproch-i-nerzh-stali-poluchistovaya-upakovka-10sht-ah40600u",
+  "name": "Пластина твердосплавная CCMT060202-F1 APM629L по жаропроч. и нерж.стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah40600у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.2 мм",
+   "Обрабатываемый материал": "Нержавеющая сталь, жаропрочная сталь",
+   "Тип пластины": "CCMT",
+   "Размер пластины": "602"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d430031c-e564-413f-87bc-b675374279b8",
+  "slug": "plastina-tverdosplavnaya-cnmg190608-pmd-acp20b-po-stali-poluchistovaya-upakovka-10sht-ah40017u",
+  "name": "Пластина твердосплавная CNMG190608-PMD ACP20B по стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah40017у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Радиус при вершине": "0.8 мм",
+   "Обрабатываемый материал": "Сталь",
+   "Форма пластины": "Ромб 80°",
+   "Тип пластины": "CNMG"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9506f62e-8a83-4d30-b126-6122a6334265",
+  "slug": "plastina-tverdosplavnaya-snmg120404-wr-wf6120-mi00677",
+  "name": "Пластина твердосплавная SNMG120404-WR WF6120",
+  "brand": null,
+  "sku": "mi00677",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "SNMG",
+   "Размер пластины": "1204",
+   "Радиус при вершине": "0.4 мм",
+   "Форма пластины": "Квадрат"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "100c1f9b-d0cc-4711-b1f8-e261abf69714",
+  "slug": "plastina-tverdosplavnaya-tcmt110208-kma-ack20e-po-chugunu-poluchistovaya-ah01928",
+  "name": "Пластина твердосплавная TCMT110208-KMA ACK20E по чугуну, получистовая",
+  "brand": null,
+  "sku": "ah01928",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Треугольник",
+   "Тип пластины": "TCMT",
+   "Размер пластины": "1102",
+   "Обрабатываемый материал": "Чугун"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "59ed298e-cf0f-4632-af44-6ec3d8fbfce3",
+  "slug": "plastina-tverdosplavnaya-tnmg220408-pma-acp30e-po-stali-chernovaya-upakovka-10sht-ah01740u",
+  "name": "Пластина твердосплавная TNMG220408-PMA ACP30E по стали, черновая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah01740у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "TNMG",
+   "Размер пластины": "2204",
+   "Обрабатываемый материал": "Сталь",
+   "Вид обработки": "Черновая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "02568c66-8480-4c81-8414-76c2169f6492",
+  "slug": "plastina-tverdosplavnaya-ccmt060208-kma-ack20e-po-chugunu-poluchistovaya-upakovka-10sht-ah01814u",
+  "name": "Пластина твердосплавная CCMT060208-KMA ACK20E по чугуну, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah01814у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Форма пластины": "Ромб 80°",
+   "Размер пластины": "602",
+   "Обрабатываемый материал": "Чугун",
+   "Вид обработки": "Получистовая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e431a1a0-ec2e-4b61-9563-08e13e5d655e",
+  "slug": "plastina-tverdosplavnaya-ccmt09t302-fa-apm820l-po-zharoproch-i-nerzh-stali-poluchistovaya-upakovka-10sht-ah40602u",
+  "name": "Пластина твердосплавная CCMT09T302-FA APM820L по жаропроч. и нерж.стали, получистовая (упаковка 10шт)",
+  "brand": null,
+  "sku": "ah40602у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Пластины твердосплавные",
+  "category": "Пластины твердосплавные",
+  "categoryTrail": "Металлорежущий инструмент > Пластины твердосплавные",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Тип пластины": "CCMT",
+   "Форма пластины": "Ромб 80°",
+   "Обрабатываемый материал": "Нержавеющая сталь, жаропрочная сталь",
+   "Радиус при вершине": "0.2 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]

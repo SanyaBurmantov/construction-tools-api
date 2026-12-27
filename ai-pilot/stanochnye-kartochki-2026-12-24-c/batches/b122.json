@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "429d3579-c5e1-46d8-998e-968c98142aa5",
+  "slug": "metchik-ruchn-m12h1-5-9hs-dlya-gluh-s-proh-hv-mt00570",
+  "name": "Метчик ручн. М12х1,5 9ХС для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00570",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 257,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М12х1.5",
+   "Марка стали": "9ХС",
+   "Вид": "Ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "28786c4a-cad9-41c8-bc1c-203c7ba0ea33",
+  "slug": "metchik-ruchn-m12h1-25-9hs-dlya-gluh-s-proh-hv-mt00569",
+  "name": "Метчик ручн. М12х1,25 9ХС для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00569",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 241,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М12х1.25",
+   "Вид": "Ручной",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "16d494e6-4b0e-44e3-ac65-d01d2a6d9dff",
+  "slug": "metchik-ruchn-m14h2-0-9hs-dlya-gluh-s-proh-hv-mt00572",
+  "name": "Метчик ручн. М14х2,0 9ХС для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00572",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 199,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М14х2",
+   "Вид": "Ручной",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "95253abf-a959-400e-8847-fdbbfa20f6f4",
+  "slug": "metchik-ruchn-m22h1-5-9hs-k-t-2-sht-s-proh-hv-mt00556",
+  "name": "Метчик ручн. М22х1,5 9ХС к-т 2 шт. с прох. хв.",
+  "brand": null,
+  "sku": "мт00556",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 182,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Комплект": "2 шт.",
+   "Резьба": "М22х1.5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5f7434e1-7e0d-40bf-831d-421fe5e43427",
+  "slug": "metchik-ruchn-m12h1-25-9hs-dlya-skv-s-proh-hv-mt00585",
+  "name": "Метчик ручн. М12х1,25 9ХС для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00585",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 158,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М12х1.25",
+   "Отверстие": "Сквозное",
+   "Направление резьбы": "Правая",
+   "Вид": "Ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2c70acdf-c6b1-45ef-971a-c44d01ec3462",
+  "slug": "metchik-ruchn-m12h1-5-9hs-dlya-skv-s-proh-hv-mt00586",
+  "name": "Метчик ручн. М12х1,5 9ХС для скв. с прох. хв.",
+  "brand": null,
+  "sku": "мт00586",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 152,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Сквозное",
+   "Резьба": "М12х1.5",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8af330b7-09bf-4ce3-be3b-5ee0f4dbdd63",
+  "slug": "metchik-ruchn-m14h1-5-9hs-dlya-gluh-s-proh-hv-mt00573",
+  "name": "Метчик ручн. М14х1,5 9ХС для глух. с прох. хв.",
+  "brand": null,
+  "sku": "мт00573",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 125,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Глухое",
+   "Резьба": "М14х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1217de63-34fa-46e6-9f38-255657c7829e",
+  "slug": "metchik-ruchn-m10h1-25-9hs-k-t-2-sht-s-proh-hv-upakovka-4-sht-mt00542u",
+  "name": "Метчик ручн. М10х1,25 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 4 шт)",
+  "brand": null,
+  "sku": "мт00542у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.25",
+   "Направление резьбы": "Правая",
+   "Вид": "Ручной",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a05df75c-b4f7-44cc-b47d-7dd75ceb091f",
+  "slug": "metchik-ruchn-m10h1-5-9hs-dlya-gluh-s-proh-hv-upakovka-10-sht-mt00567u",
+  "name": "Метчик ручн. М10х1,5 9ХС для глух. с прох. хв. (УПАКОВКА 10 шт)",
+  "brand": null,
+  "sku": "мт00567у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.5",
+   "Марка стали": "9ХС",
+   "Направление резьбы": "Правая",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e97e99bd-65af-4453-b7df-8b918d755559",
+  "slug": "metchik-ruchn-m10h1-5-9hs-dlya-skv-s-proh-hv-upakovka-10-sht-mt00583u",
+  "name": "Метчик ручн. М10х1,5 9ХС для скв. с прох. хв. (УПАКОВКА 10 шт)",
+  "brand": null,
+  "sku": "мт00583у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.5",
+   "Направление резьбы": "Правая",
+   "Отверстие": "Сквозное",
+   "Вид": "Ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8b6dcae9-19e3-4215-91a5-4e0b8b604677",
+  "slug": "metchik-ruchn-m10h1-5-9hs-k-t-2-sht-s-proh-hv-upakovka-4-sht-mt00543u",
+  "name": "Метчик ручн. М10х1,5 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 4 шт)",
+  "brand": null,
+  "sku": "мт00543у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Резьба": "М10х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d30cb898-6877-45dc-8618-c26ce503c6b3",
+  "slug": "metchik-ruchn-m12h1-0-9hs-k-t-2-sht-s-proh-hv-upakovka-3-sht-mt00544u",
+  "name": "Метчик ручн. М12х1,0 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 3 шт)",
+  "brand": null,
+  "sku": "мт00544у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Ручной",
+   "Направление резьбы": "Правая",
+   "Комплект": "2 шт.",
+   "Резьба": "М12х1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0f6396d1-f311-43c4-9579-af3ce4ce2cae",
+  "slug": "metchik-ruchn-m12h1-25-9hs-k-t-2-sht-s-proh-hv-upakovka-3-sht-mt00545u",
+  "name": "Метчик ручн. М12х1,25 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 3 шт)",
+  "brand": null,
+  "sku": "мт00545у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М12х1.25",
+   "Направление резьбы": "Правая",
+   "Комплект": "2 шт.",
+   "Вид": "Ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aa359f1e-1160-4ef6-8561-42d5127fca55",
+  "slug": "metchik-ruchn-m12h1-5-9hs-k-t-2-sht-s-proh-hv-upakovka-3-sht-mt00546u",
+  "name": "Метчик ручн. М12х1,5 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 3 шт)",
+  "brand": null,
+  "sku": "мт00546у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Комплект": "2 шт.",
+   "Марка стали": "9ХС",
+   "Резьба": "М12х1.5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "369a67a5-b256-4c32-8ff9-7e410dcf8935",
+  "slug": "metchik-ruchn-m12h1-75-9hs-k-t-2-sht-s-proh-hv-upakovka-3-sht-mt00547u",
+  "name": "Метчик ручн. М12х1,75 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 3 шт)",
+  "brand": null,
+  "sku": "мт00547у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Резьба": "М12х1.75",
+   "Направление резьбы": "Правая",
+   "Вид": "Ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8d525b18-71af-4298-b469-8bef6c2cc947",
+  "slug": "metchik-ruchn-m14h1-5-9hs-k-t-2-sht-s-proh-hv-upakovka-3-sht-mt00549u",
+  "name": "Метчик ручн. М14х1,5 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 3 шт)",
+  "brand": null,
+  "sku": "мт00549у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М14х1.5",
+   "Вид": "Ручной",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ddb6c53e-49ad-4cbf-adab-256c317e8745",
+  "slug": "metchik-ruchn-m14h2-0-9hs-k-t-2-sht-s-proh-hv-upakovka-3-sht-mt00548u",
+  "name": "Метчик ручн. М14х2,0 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 3 шт)",
+  "brand": null,
+  "sku": "мт00548у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Вид": "Ручной",
+   "Резьба": "М14х2",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "21788670-8930-40a1-a1c2-46c5777883f7",
+  "slug": "metchik-ruchn-m16h1-5-9hs-k-t-2-sht-s-proh-hv-upakovka-2-sht-mt00550u",
+  "name": "Метчик ручн. М16х1,5 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00550у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М16х1.5",
+   "Вид": "Ручной",
+   "Комплект": "2 шт.",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a9949f07-c206-466d-a688-3b7eff8736e1",
+  "slug": "metchik-ruchn-m16h2-0-9hs-k-t-2-sht-s-proh-hv-upakovka-2-sht-mt00551u",
+  "name": "Метчик ручн. М16х2,0 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00551у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Ручной",
+   "Марка стали": "9ХС",
+   "Резьба": "М16х2",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a18aba45-e88a-487e-8492-912e37ef90e6",
+  "slug": "metchik-ruchn-m18h1-5-9hs-k-t-2-sht-s-proh-hv-upakovka-2-sht-mt00552u",
+  "name": "Метчик ручн. М18х1,5 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00552у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М18х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Ручной",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4d3408c1-fdf7-4e46-8027-e36213881af4",
+  "slug": "metchik-ruchn-m18h2-5-9hs-k-t-2-sht-s-proh-hv-upakovka-2-sht-mt00553u",
+  "name": "Метчик ручн. М18х2,5 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00553у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Комплект": "2 шт.",
+   "Резьба": "М18х2.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "daad8c96-87e7-49cf-b558-ea4106c64011",
+  "slug": "metchik-ruchn-m20h1-5-9hs-k-t-2-sht-s-proh-hv-upakovka-2-sht-mt00554u",
+  "name": "Метчик ручн. М20х1,5 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00554у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М20х1.5",
+   "Марка стали": "9ХС",
+   "Направление резьбы": "Правая",
+   "Вид": "Ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "292fa925-10d5-4a01-a265-8d1ac7799382",
+  "slug": "metchik-ruchn-m20h2-5-9hs-k-t-2-sht-s-proh-hv-upakovka-2-sht-mt00555u",
+  "name": "Метчик ручн. М20х2,5 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "мт00555у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М20х2.5",
+   "Вид": "Ручной",
+   "Комплект": "2 шт.",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "54e2af23-0e53-4d0a-90e8-aea52e24659b",
+  "slug": "metchik-ruchn-m3h0-5-9hs-k-t-2-sht-s-proh-hv-upakovka-6-sht-mt00536u",
+  "name": "Метчик ручн. М3х0,5 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 6 шт)",
+  "brand": null,
+  "sku": "мт00536у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М3х0.5",
+   "Вид": "Ручной",
+   "Марка стали": "9ХС",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b511c9ca-894c-4611-bc4b-2ba5a242d291",
+  "slug": "metchik-ruchn-m4h0-7-9hs-k-t-2-sht-s-proh-hv-upakovka-6-sht-mt00537u",
+  "name": "Метчик ручн. М4х0,7 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 6 шт)",
+  "brand": null,
+  "sku": "мт00537у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Комплект": "2 шт.",
+   "Марка стали": "9ХС",
+   "Вид": "Ручной",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8320306a-504c-4445-a121-7373f22c0ac8",
+  "slug": "metchik-ruchn-m5h0-8-9hs-dlya-gluh-s-proh-hv-upakovka-10-sht-mt00679u",
+  "name": "Метчик ручн. М5х0,8 9ХС для глух. с прох. хв. (УПАКОВКА 10 шт)",
+  "brand": null,
+  "sku": "мт00679у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М5х0.8",
+   "Марка стали": "9ХС",
+   "Направление резьбы": "Правая",
+   "Вид": "Ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d5e9f300-726a-42f0-b0bd-398351b8081b",
+  "slug": "metchik-ruchn-m5h0-8-9hs-dlya-skv-s-proh-hv-upakovka-10-sht-mt00680u",
+  "name": "Метчик ручн. М5х0,8 9ХС для скв. с прох. хв. (УПАКОВКА 10 шт)",
+  "brand": null,
+  "sku": "мт00680у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М5х0.8",
+   "Отверстие": "Сквозное",
+   "Вид": "Ручной",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e4f5f2fb-0e62-41e2-b0ec-799757d35fae",
+  "slug": "metchik-ruchn-m5h0-8-9hs-k-t-2-sht-s-proh-hv-upakovka-6-sht-mt00681u",
+  "name": "Метчик ручн. М5х0,8 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 6 шт)",
+  "brand": null,
+  "sku": "мт00681у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М5х0.8",
+   "Направление резьбы": "Правая",
+   "Вид": "Ручной",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "894d15e9-2b65-47bf-97fa-b89e195db4cb",
+  "slug": "metchik-ruchn-m6h1-0-9hs-dlya-gluh-s-proh-hv-upakovka-10-sht-mt00562u",
+  "name": "Метчик ручн. М6х1,0 9ХС для глух. с прох. хв. (УПАКОВКА 10 шт)",
+  "brand": null,
+  "sku": "мт00562у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Глухое",
+   "Вид": "Ручной",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fe807d89-3ebf-4867-bc89-1a38cabe420c",
+  "slug": "metchik-ruchn-m6h1-0-9hs-dlya-skv-s-proh-hv-upakovka-10-sht-mt00578u",
+  "name": "Метчик ручн. М6х1,0 9ХС для скв. с прох. хв. (УПАКОВКА 10 шт)",
+  "brand": null,
+  "sku": "мт00578у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М6х1",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Вид": "Ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fd9757fe-8487-4f6a-bdca-fddcd77b045f",
+  "slug": "metchik-ruchn-m6h1-0-9hs-k-t-2-sht-s-proh-hv-upakovka-5-sht-mt00538u",
+  "name": "Метчик ручн. М6х1,0 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 5 шт)",
+  "brand": null,
+  "sku": "мт00538у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М6х1",
+   "Вид": "Ручной",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d3c2e6ce-3bf0-484a-8aab-71750861ee9a",
+  "slug": "metchik-ruchn-m8h1-25-9hs-dlya-gluh-s-proh-hv-upakovka-10-sht-mt00564u",
+  "name": "Метчик ручн. М8х1,25 9ХС для глух. с прох. хв. (УПАКОВКА 10 шт)",
+  "brand": null,
+  "sku": "мт00564у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Ручной",
+   "Отверстие": "Глухое",
+   "Марка стали": "9ХС",
+   "Резьба": "М8х1.25"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8ee9b860-c325-417c-b8cc-a87d9322dfeb",
+  "slug": "metchik-ruchn-m8h1-25-9hs-k-t-2-sht-s-proh-hv-upakovka-5-sht-mt00540u",
+  "name": "Метчик ручн. М8х1,25 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 5 шт)",
+  "brand": null,
+  "sku": "мт00540у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 100,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Ручной",
+   "Направление резьбы": "Правая",
+   "Резьба": "М8х1.25",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f4a44900-b6ee-4084-aed7-d7324f52569c",
+  "slug": "metchik-ruchn-m8h1-25-9hs-dlya-skv-s-proh-hv-upakovka-10-sht-mt00580u",
+  "name": "Метчик ручн. М8х1,25 9ХС для скв. с прох. хв. (УПАКОВКА 10 шт)",
+  "brand": null,
+  "sku": "мт00580у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 99,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М8х1.25",
+   "Отверстие": "Сквозное",
+   "Марка стали": "9ХС",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "45edfe27-4192-4c18-acc4-83ea087d07a4",
+  "slug": "metchik-ruchn-m10h1-0-9hs-k-t-2-sht-s-proh-hv-upakovka-5-sht-mt00541u",
+  "name": "Метчик ручн. М10х1,0 9ХС к-т 2 шт. с прох. хв. (УПАКОВКА 5 шт)",
+  "brand": null,
+  "sku": "мт00541у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "category": "Метчики ручные",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики ручные",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Резьба": "М10х1",
+   "Комплект": "2 шт."
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]
