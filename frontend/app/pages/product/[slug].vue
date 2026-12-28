@@ -554,16 +554,15 @@ useHead(() => {
                 {{ inCart ? 'Добавить ещё' : 'В корзину' }}
               </UiButton>
             </div>
-            <template v-else-if="inStock">
+            <template v-else>
               <div class="buy-actions">
                 <UiQuantity v-model="quantity" />
                 <ProductRequestButton :product="product" :quantity="quantity" size="lg" class="buy-button" />
               </div>
-              <p class="order-note">Соберите нужные позиции в заявку — назовём цену сразу на всё.</p>
+              <p class="order-note">
+                Соберите нужные позиции в заявку — назовём цену{{ inStock ? '' : ' и срок поставки' }} сразу на всё.
+              </p>
             </template>
-            <UiAlert v-else tone="warning">
-              Цена уточняется — свяжитесь с нами, чтобы оформить заказ.
-            </UiAlert>
 
             <div class="write-box">
               <p>Написать менеджеру — название и артикул уже в сообщении</p>

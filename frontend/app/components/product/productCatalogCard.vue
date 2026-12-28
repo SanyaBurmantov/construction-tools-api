@@ -171,10 +171,7 @@ function openSpecs() {
           </template>
           {{ inCart ? 'В корзине' : 'В корзину' }}
         </UiButton>
-        <ProductRequestButton v-else-if="inStock" :product="product" />
-        <UiButton v-else variant="secondary" size="sm" :to="link">
-          Подробнее
-        </UiButton>
+        <ProductRequestButton v-else :product="product" />
       </div>
     </div>
   </article>
