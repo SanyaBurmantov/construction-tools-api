@@ -31,6 +31,8 @@ categories: rezbonareznoi-instrument, metalloobrabotka-metchiki-plashki-vorotki,
 
 Материал: **HSS** — для конструкционной стали и цветных металлов, **HSS-E (кобальт, Co5)** — для нержавейки и вязких сталей. Покрытие TiN снижает трение и продлевает ресурс.
 
+Нужен набор, а не один размер — читайте, [какой набор метчиков и плашек выбрать](/stati/nabor-metchikov-i-plashek-kakoi-vybrat).
+
 Сверло под резьбу — в [таблице свёрл под резьбу](/spravochnik/tablica-sverl-pod-rezbu-i-otverstiy-pod-bolt).
 
 ## Свёрла по металлу: DIN 338 и соседи
