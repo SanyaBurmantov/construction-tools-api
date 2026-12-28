@@ -4,19 +4,29 @@
   const props = defineProps<{
     images: GalleryImage[]
     name: string
+    /** Фото — одно на весь тип инструмента: размеры показывает схема, второй картинкой. */
+    withScheme?: boolean
   }>()
+
+  const SCHEME = 'scheme'
 
   const activeIndex = ref(0)
   const zoomOpen = ref(false)
   const thumbnails = ref<HTMLElement | null>(null)
   const failedImages = ref(new Set<string>())
-  const selectedImage = computed(() => props.images[activeIndex.value])
-  const hasImage = computed(
-    () => selectedImage.value && !failedImages.value.has(selectedImage.value.url)
-  )
   const hasScheme = computed(() => Boolean(productScheme(props.name)))
-  const multiple = computed(() => props.images.length > 1)
-  const counter = computed(() => `${activeIndex.value + 1} / ${props.images.length}`)
+  const slides = computed<GalleryImage[]>(() =>
+    props.withScheme && hasScheme.value && props.images.length
+      ? [...props.images, { id: SCHEME, url: SCHEME }]
+      : props.images
+  )
+  const selectedImage = computed(() => slides.value[activeIndex.value])
+  const isScheme = computed(() => selectedImage.value?.url === SCHEME)
+  const hasImage = computed(
+    () => selectedImage.value && !isScheme.value && !failedImages.value.has(selectedImage.value.url)
+  )
+  const multiple = computed(() => slides.value.length > 1)
+  const counter = computed(() => `${activeIndex.value + 1} / ${slides.value.length}`)
 
   /** Prev/next, drawn on the stage and again in the zoom modal. */
   const ARROWS = [
@@ -48,8 +58,8 @@
   }
 
   function selectImage(index: number) {
-    if (!props.images.length) return
-    activeIndex.value = (index + props.images.length) % props.images.length
+    if (!slides.value.length) return
+    activeIndex.value = (index + slides.value.length) % slides.value.length
     nextTick(() => {
       const strip = thumbnails.value
       const thumbnail = strip?.children[activeIndex.value] as HTMLElement | undefined
@@ -68,7 +78,7 @@
       selectImage(activeIndex.value + (event.key === 'ArrowLeft' ? -1 : 1))
     } else if (event.key === 'Home' || event.key === 'End') {
       event.preventDefault()
-      selectImage(event.key === 'Home' ? 0 : props.images.length - 1)
+      selectImage(event.key === 'Home' ? 0 : slides.value.length - 1)
     }
   }
 
@@ -95,7 +105,7 @@
   }
 
   function openZoom() {
-    if (!suppressClick && hasImage.value) zoomOpen.value = true
+    if (!suppressClick && (hasImage.value || isScheme.value)) zoomOpen.value = true
     suppressClick = false
   }
 </script>
@@ -130,6 +140,18 @@
           <UiIcon name="expand" :size="18" :stroke-width="1.8" />
         </span>
       </button>
+      <button
+        v-else-if="isScheme"
+        type="button"
+        class="gallery-image is-scheme"
+        aria-label="Увеличить схему с размерами"
+        @click="openZoom"
+      >
+        <ProductScheme :name="name" width="480" height="460" />
+        <span class="zoom-hint" aria-hidden="true">
+          <UiIcon name="expand" :size="18" :stroke-width="1.8" />
+        </span>
+      </button>
       <figure v-else-if="hasScheme" class="gallery-empty is-scheme">
         <ProductScheme :name="name" width="480" height="460" />
         <figcaption>Схема инструмента, фото пока нет</figcaption>
@@ -156,16 +178,17 @@
 
     <div v-if="multiple" ref="thumbnails" class="gallery-thumbnails" aria-label="Выбор фотографии">
       <button
-        v-for="(image, index) in images"
+        v-for="(image, index) in slides"
         :key="image.id || `${image.url}-${index}`"
         type="button"
         class="gallery-thumbnail"
         :class="{ 'is-active': index === activeIndex }"
-        :aria-label="`Показать фото ${index + 1}`"
+        :aria-label="image.url === SCHEME ? 'Показать схему с размерами' : `Показать фото ${index + 1}`"
         :aria-current="index === activeIndex ? 'true' : undefined"
         @click="selectImage(index)"
       >
-        <ProductThumb :src="image.url" :alt="image.alt || name" :width="60" draggable="false" />
+        <ProductScheme v-if="image.url === SCHEME" :name="name" width="60" height="60" />
+        <ProductThumb v-else :src="image.url" :alt="image.alt || name" :width="60" draggable="false" />
       </button>
     </div>
 
@@ -186,6 +209,9 @@
           draggable="false"
           @error="failedImages.add(selectedImage.url)"
         >
+        <div v-else-if="isScheme" class="gallery-empty is-scheme">
+          <ProductScheme :name="name" width="960" height="920" />
+        </div>
         <div v-else class="gallery-empty">Фото пока нет</div>
         <template v-if="multiple">
           <button
@@ -272,7 +298,11 @@
     font-size: var(--text-sm);
   }
 
-  .is-scheme svg {
+  .gallery-image.is-scheme {
+    padding: var(--space-4) 56px 48px;
+  }
+
+  .is-scheme > svg {
     display: block;
     width: 100%;
     min-height: 0;
@@ -368,6 +398,7 @@
     border-color: var(--brand);
   }
 
+  .gallery-thumbnail svg,
   .gallery-thumbnail :deep(img) {
     width: 100%;
     height: 100%;

@@ -406,7 +406,11 @@ useHead(() => {
              sticky part is .product-gallery inside; this column only gives
              it the row's height to travel in). -->
         <div class="gallery-col">
-          <ProductGallery :images="product.images ?? []" :name="product.name">
+          <ProductGallery
+            :images="product.images ?? []"
+            :name="product.name"
+            :with-scheme="!product.priceValue || Boolean(product.orderNote)"
+          >
             <UiBadge v-if="hasDiscount" tone="sale">−{{ discountPercent }}%</UiBadge>
           </ProductGallery>
         </div>
