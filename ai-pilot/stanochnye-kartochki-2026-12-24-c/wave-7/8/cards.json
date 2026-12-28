@@ -1,0 +1,1006 @@
+[
+ {
+  "id": "5c579e82-27d0-4fce-9ee5-cce1f0c2ed0d",
+  "slug": "plashka-metricheskaya-m76h2-0-9hs-gost-9740-pl00277",
+  "name": "Плашка метрическая М76х2,0 9ХС Гост 9740",
+  "brand": null,
+  "sku": "пл00277",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 30,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Резьба": "М76х2",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9be23f2c-5821-445c-b9f4-c9cfb6450ce3",
+  "slug": "plashka-metricheskaya-m8-0h0-5-9hs-gost-9740-pl00096",
+  "name": "Плашка метрическая М8,0х0,5 9ХС Гост 9740",
+  "brand": null,
+  "sku": "пл00096",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 27,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740",
+   "Резьба": "М8х0.5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e4abd432-3a37-4b04-8872-8ffd18eba03a",
+  "slug": "plashka-metricheskaya-m18h2-0-9hs-gost-9740-upakovka-2-sht-pl00166u",
+  "name": "Плашка метрическая М18х2,0 9ХС Гост 9740 (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "пл00166у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 25,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М18х2",
+   "Марка стали": "9ХС",
+   "Направление резьбы": "Правая",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5f3ad45a-4ffe-490e-a4f2-5a63595faf28",
+  "slug": "plashka-metricheskaya-m8-0h1-0-9hs-gost-9740-upakovka-4-sht-pl00098u",
+  "name": "Плашка метрическая М8,0х1,0 9ХС Гост 9740 (УПАКОВКА 4 шт.)",
+  "brand": null,
+  "sku": "пл00098у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 25,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740",
+   "Резьба": "М8х1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "00edfefd-e12c-4cc5-a434-cd8fff82eebd",
+  "slug": "plashka-metricheskaya-m9-0h1-0-9hs-gost-9740-upakovka-4-sht-pl00106u",
+  "name": "Плашка метрическая М9,0х1,0 9ХС Гост 9740 (УПАКОВКА 4 шт.)",
+  "brand": null,
+  "sku": "пл00106у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 25,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М9х1",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c772d2f7-60b1-46cb-8252-2fe398f5bb63",
+  "slug": "plashka-metricheskaya-m12h1-0-9hs-gost-9740-pl00123",
+  "name": "Плашка метрическая М12х1,0 9ХС Гост 9740",
+  "brand": null,
+  "sku": "пл00123",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 23,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 9740",
+   "Резьба": "М12х1",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2b116d73-ff55-41f8-8670-b9aa3537a35b",
+  "slug": "plashka-metricheskaya-m42h1-5-9hs-gost-9740-dr42150",
+  "name": "Плашка метрическая М42х1,5 9ХС Гост 9740",
+  "brand": null,
+  "sku": "dr42150",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 23,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 9740",
+   "Резьба": "М42х1.5",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aa4715b6-c572-442d-b7ed-fefc3d1cc179",
+  "slug": "plashka-metricheskaya-m27h1-0-9hs-gost-9740-js27100",
+  "name": "Плашка метрическая М27х1,0 9ХС Гост 9740",
+  "brand": null,
+  "sku": "js27100",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 21,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М27х1",
+   "Направление резьбы": "Правая",
+   "Стандарт": "ГОСТ 9740",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9430794c-84f2-447d-bb97-a2170925a11d",
+  "slug": "plashka-metricheskaya-m42h4-0-9hs-gost-9740-dr42400",
+  "name": "Плашка метрическая М42х4,0 9ХС Гост 9740",
+  "brand": null,
+  "sku": "dr42400",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 19,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М42х4",
+   "Стандарт": "ГОСТ 9740",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "57edf916-8839-49cf-a653-fe948bf315de",
+  "slug": "plashka-metricheskaya-m9-0h0-75-9hs-gost-9740-js09075",
+  "name": "Плашка метрическая М9,0х0,75 9ХС Гост 9740",
+  "brand": null,
+  "sku": "js09075",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Резьба": "М9х0.75",
+   "Направление резьбы": "Правая",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bb21d8a5-2386-48db-b8ea-7519b7d65581",
+  "slug": "plashka-metricheskaya-m11h0-5-9hs-gost-9740-upakovka-3-sht-pl00117u",
+  "name": "Плашка метрическая М11х0,5 9ХС Гост 9740 (УПАКОВКА 3 шт.)",
+  "brand": null,
+  "sku": "пл00117у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М11х0.5",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bcdbf90e-bdad-4675-83f4-3defc8c3a91a",
+  "slug": "plashka-metricheskaya-m11h1-0-9hs-gost-9740-pl00118",
+  "name": "Плашка метрическая М11х1,0 9ХС Гост 9740",
+  "brand": null,
+  "sku": "пл00118",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М11х1",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5a647ffc-ca39-4695-8bac-971c847396a8",
+  "slug": "plashka-metricheskaya-m20h1-0-9hs-gost-9740-upakovka-2-sht-pl00172u",
+  "name": "Плашка метрическая М20х1,0 9ХС Гост 9740 (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "пл00172у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740",
+   "Резьба": "М20х1",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cf78e114-6a70-4958-94bd-987662f69f33",
+  "slug": "plashka-metricheskaya-m27h1-0-9hs-gost-9740-dl27100",
+  "name": "Плашка метрическая М27х1,0 9ХС Гост 9740",
+  "brand": null,
+  "sku": "dl27100",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М27х1",
+   "Направление резьбы": "Правая",
+   "Стандарт": "ГОСТ 9740",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4b10e4d2-e7a2-48de-847c-1b7c62bc399e",
+  "slug": "plashka-metricheskaya-m16h0-5-9hs-gost-9740-js16050",
+  "name": "Плашка метрическая М16х0,5 9ХС Гост 9740",
+  "brand": null,
+  "sku": "js16050",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М16х0.5",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "89a2b310-3e95-450f-927f-cdb9727775da",
+  "slug": "plashka-metricheskaya-m11h0-5-9hs-gost-9740-js11050",
+  "name": "Плашка метрическая М11х0,5 9ХС Гост 9740",
+  "brand": null,
+  "sku": "js11050",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М11х0.5",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "6fc872a1-9af2-43d4-8a9c-952a601d287a",
+  "slug": "plashka-metricheskaya-m30h1-5-9hs-gost-9740-dr30150",
+  "name": "Плашка метрическая М30х1,5 9ХС Гост 9740",
+  "brand": null,
+  "sku": "dr30150",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М30х1.5",
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "62144db5-00ce-46bf-bdff-375e955e5c7f",
+  "slug": "plashka-metricheskaya-m22h1-0-9hs-gost-9740-dr22100",
+  "name": "Плашка метрическая М22х1,0 9ХС Гост 9740",
+  "brand": null,
+  "sku": "dr22100",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Резьба": "М22х1",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0a3d0fa2-662b-42e9-9cac-980dfa560ad5",
+  "slug": "plashka-metricheskaya-m12h1-75-9hs-gost-9740-dr12175",
+  "name": "Плашка метрическая М12х1,75 9ХС Гост 9740",
+  "brand": null,
+  "sku": "dr12175",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 9740",
+   "Резьба": "М12х1.75",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "7b284856-d9a5-40eb-8f84-deafac3b4c06",
+  "slug": "plashka-metricheskaya-m18h1-25-9hs-gost-9740-pl00162",
+  "name": "Плашка метрическая М18х1,25 9ХС Гост 9740",
+  "brand": null,
+  "sku": "пл00162",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 9740",
+   "Резьба": "М18х1.25",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cba730bf-f3c1-4d35-8241-fa41d9c72ad2",
+  "slug": "plashka-metricheskaya-m39h4-0-9hs-gost-9740-js39400",
+  "name": "Плашка метрическая М39х4,0 9ХС Гост 9740",
+  "brand": null,
+  "sku": "js39400",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М39х4",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "601a6cae-ddd4-4ef3-ba0a-757102b66f7e",
+  "slug": "plashka-metricheskaya-m42h4-5-9hs-gost-9740-dr42450",
+  "name": "Плашка метрическая М42х4,5 9ХС Гост 9740",
+  "brand": null,
+  "sku": "dr42450",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС",
+   "Резьба": "М42х4.5",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "01b6ff41-ef01-4048-8c50-63f9ef74a85f",
+  "slug": "plashka-metricheskaya-m45h4-5-9hs-gost-9740-js45450",
+  "name": "Плашка метрическая М45х4,5 9ХС Гост 9740",
+  "brand": null,
+  "sku": "js45450",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М45х4.5",
+   "Марка стали": "9ХС",
+   "Направление резьбы": "Правая",
+   "Стандарт": "ГОСТ 9740"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c4b7be3e-e579-4a6e-9385-c3981d32dbed",
+  "slug": "plashka-metricheskaya-m48h1-0-9hs-gost-9740-dr48100",
+  "name": "Плашка метрическая М48х1,0 9ХС Гост 9740",
+  "brand": null,
+  "sku": "dr48100",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "category": "Плашки метрические 9ХС",
+  "categoryTrail": "Металлорежущий инструмент > Плашки > Плашки метрические 9ХС",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М48х1",
+   "Стандарт": "ГОСТ 9740",
+   "Направление резьбы": "Правая",
+   "Марка стали": "9ХС"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8aea72e9-59d1-44ba-9172-016a6c3d7c6e",
+  "slug": "sverlo-23-0mm-kh-r6m5-ds20230",
+  "name": "Сверло 23.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20230",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 2983,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "23 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9d01fcdd-0fc0-46a4-a26c-a96dd88bfe5d",
+  "slug": "sverlo-24-0mm-kh-r6m5-ds20240",
+  "name": "Сверло 24.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20240",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 1198,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5",
+   "Диаметр": "24 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "79961e42-fb8f-46b6-a9c0-6955ce3b0113",
+  "slug": "sverlo-9-0mm-kh-r6m5-ds20090",
+  "name": "Сверло 9.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20090",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 1143,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "9 мм",
+   "Марка стали": "Р6М5",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "11b914de-26f0-474a-bbb2-205f576d77d4",
+  "slug": "sverlo-26-0mm-kh-r6m5-ds20260",
+  "name": "Сверло 26.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20260",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 1077,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Диаметр": "26 мм",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b351bafa-0cfe-4dc7-b437-50c7571d29b1",
+  "slug": "sverlo-12-5mm-kh-r6m5-ds20125",
+  "name": "Сверло 12.5мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20125",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 1014,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5",
+   "Диаметр": "12.5 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bc06ffd7-fe31-4625-9319-56a7d0ac2360",
+  "slug": "sverlo-8-0mm-kh-r6m5-ds20080",
+  "name": "Сверло 8.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20080",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 995,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "8 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e56dee96-8a9b-4a06-b4f6-986e4f6c0051",
+  "slug": "sverlo-10-0mm-kh-r6m5-ds20100",
+  "name": "Сверло 10.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20100",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 960,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Диаметр": "10 мм",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a2fa2241-4912-4e2c-9240-337fb08e5223",
+  "slug": "sverlo-22-5mm-kh-r6m5-ds20225",
+  "name": "Сверло 22.5мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20225",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 920,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Диаметр": "22.5 мм",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0d89994d-408b-446a-ad73-77eb7f77948d",
+  "slug": "sverlo-10-5mm-kh-r6m5-ds20105",
+  "name": "Сверло 10.5мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20105",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 915,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Диаметр": "10.5 мм",
+   "Хвостовик": "Конус Морзе"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8282f9d1-d992-476c-951a-d4810210adf1",
+  "slug": "sverlo-13-0mm-kh-r6m5-ds20130",
+  "name": "Сверло 13.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20130",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 914,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5",
+   "Диаметр": "13 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "bf15e45d-1415-4e32-9d83-81dfde4820bc",
+  "slug": "sverlo-5-0mm-kh-r6m5-ds20050",
+  "name": "Сверло 5.0мм кх Р6М5",
+  "brand": null,
+  "sku": "ds20050",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "category": "Сверла с коническим хвостовиком",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с коническим хвостовиком",
+  "stock": 897,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "5 мм",
+   "Хвостовик": "Конус Морзе",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]
