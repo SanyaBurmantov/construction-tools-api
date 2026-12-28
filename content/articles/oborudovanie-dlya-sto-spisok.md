@@ -35,7 +35,7 @@ categories: podemnoe-oborudovanie, shinomontazhnoe-oborudovanie, diagnostichesko
 
 ## Диагностика
 
-- [Автосканер](/catalog/avtomobilnye-avtoskanery) с поддержкой марок, с которыми работаете.
+- [Автосканер](/catalog/avtomobilnye-avtoskanery) с поддержкой марок, с которыми работаете: [как выбрать](/stati/kakoi-avtoskaner-vybrat-dlya-sto).
 - Мультиметр, тестер аккумуляторов, компрессометр, тестер давления топлива.
 - **По мере роста:** эндоскоп, дымогенератор для поиска утечек, стенды для форсунок, стенды калибровки камер.
 
