@@ -9,6 +9,7 @@ const WITH_SIZES = [
   'plastiny-tverdosplavnye', 'tokarnye-derzhavki', 'metchiki', 'plashki', 'frezy-borfrezy',
   'cangi', 'patrony-cangovye', 'stanochnaya-osnastka-i-prisposobleniya',
   'osnastka-k-elektroinstrumentu-koronki', 'koronki-bimetallicheskie', 'koronki-almaznye-dlya-tverdoi-keramiki', 'koronki-burovye-dlya-perforatorov-sds-plus',
+  'kompressory', 'porshnevye-kompressory', 'kompressory-porshnevye-pryamoi-privod', 'pryamoi-koaksialnyi-privod-maslyanye', 'remennoi-privod-maslyanye',
   'metricheskii-krepezh', 'zaklepki', 'zaklepka-rezbovaya-cilindricheskii-bortik', 'shpilka-rezbovaya-din-975',
   'bolt-shestigrannyi-din-933-prochnost-5-8', 'bolt-shestigrannyi-din-933-prochnost-8-8', 'bolt-shestigrannyi-gost-7798-70-prochnost-10-9',
   'gaika-shestigrannaya-din-934-prochnost-6', 'gaika-shestigrannaya-din-934-prochnost-8', 'gaika-so-stopornym-kolcom-din-985',

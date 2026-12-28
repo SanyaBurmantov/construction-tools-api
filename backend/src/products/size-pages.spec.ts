@@ -161,4 +161,45 @@ describe('buildSizePages', () => {
     expect(page.slug).toBe('koronki-68mm');
     expect(page.ids).toHaveLength(5);
   });
+
+  it('компрессоры: объём из названия или характеристики, 220 В — отдельно', () => {
+    const rows: Array<[string, Record<string, string>?]> = [
+      ['Компрессор поршневой GTE MK050200B (220 В, 200 л/мин, ресивер-50 л)'],
+      ['Поршневой компрессор REMEZA AIRCAST СБ4/С-50.LB30А'],
+      [
+        'Компрессор ECO AE-501-4 коаксиальный',
+        { 'Объём ресивера': '50 литров', 'Напряжение питания': '220' },
+      ],
+      ['Компрессор поршневой Forsage F-V30/50 с прямым приводом'],
+      ['NORDBERG Компрессор NCE50/410V 220В, ресивер 50л, 410л/мин ECO'],
+      // Поставщик ошибся в характеристике: верим названию.
+      [
+        'Компрессор поршневой, объем 200 л NORDBERG ECO NCE200/520',
+        { 'Объём ресивера': '50 литров' },
+      ],
+      ['Компрессор поршневой NCP200/580, 580 л/мин, 200 л/бак, 380В'],
+      ['Компрессор винтовой NORDBERG NCF5R (220 В, ресивер 50 л)'],
+      ['Компрессор ECO AE-10-OF1 безмасляный', { Напряжение: '220 В' }],
+      ['Компрессор TEH TAC24L', { Напряжение: '220 В' }],
+    ];
+    const pages = buildSizePages(
+      rows.map(([name, specs], i) => ({
+        id: `p${i}`,
+        name,
+        specs,
+        stockQuantity: 0,
+      })),
+    );
+    expect(pages.map((page) => page.slug).sort()).toEqual([
+      'kompressory-220v',
+      'kompressory-50-litrov',
+    ]);
+    const liters = pages.find((page) => page.slug.endsWith('litrov'))!;
+    expect([...liters.ids].sort()).toEqual(['p0', 'p1', 'p2', 'p3', 'p4']);
+    expect(liters.table?.rows).toEqual([
+      ['220 В', '200–410 л/мин', '3 позиции'],
+      ['Уточните в карточке', '—', '2 позиции'],
+    ]);
+    expect(liters.text.join(' ')).toContain('около 100 л воздуха');
+  });
 });

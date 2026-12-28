@@ -1,6 +1,7 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { TtlValue } from '../common/utils/ttl-cache';
 import { PrismaService } from '../prisma/prisma.service';
+import { COMPRESSOR_SPECS } from './compressor-pages';
 import { recommendationCard } from './relations/recommendations.service';
 import { RECOMMENDATION_CARD_SELECT } from './relations/relation-select';
 import {
@@ -25,18 +26,58 @@ export class SizePagesService {
 
   private all() {
     return this.pages.get(async () => {
-      const rows = await this.prisma.product.findMany({
-        where: {
-          status: 'PUBLISHED',
-          stockStatus: 'in_stock',
-          OR: SIZE_PREFIXES.map((prefix) => ({ name: { startsWith: prefix } })),
-        },
-        select: { id: true, name: true, stockQuantity: true },
-      });
+      const [rows, compressors] = await Promise.all([
+        this.prisma.product.findMany({
+          where: {
+            status: 'PUBLISHED',
+            stockStatus: 'in_stock',
+            OR: SIZE_PREFIXES.map((prefix) => ({
+              name: { startsWith: prefix },
+            })),
+          },
+          select: { id: true, name: true, stockQuantity: true },
+        }),
+        this.compressors(),
+      ]);
       return buildSizePages(
-        rows.map((row) => ({ ...row, stockQuantity: row.stockQuantity ?? 0 })),
+        [...rows, ...compressors].map((row) => ({
+          ...row,
+          stockQuantity: row.stockQuantity ?? 0,
+        })),
       );
     });
+  }
+
+  /** Литры и вольты у компрессора часто только в характеристиках. */
+  private async compressors() {
+    const rows = await this.prisma.product.findMany({
+      where: {
+        status: 'PUBLISHED',
+        stockStatus: 'in_stock',
+        name: { contains: 'компрессор', mode: 'insensitive' },
+        category: {
+          OR: [
+            { pathKey: 'kompressory' },
+            { pathKey: { startsWith: 'kompressory/' } },
+          ],
+        },
+      },
+      select: {
+        id: true,
+        name: true,
+        stockQuantity: true,
+        productSpecs: {
+          where: { specification: { name: { in: COMPRESSOR_SPECS } } },
+          select: { value: true, specification: { select: { name: true } } },
+        },
+      },
+    });
+    return rows.map(({ productSpecs, ...row }) => ({
+      ...row,
+      specs: Object.fromEntries(
+        productSpecs.map((spec) => [spec.specification.name, spec.value]),
+      ),
+    }));
   }
 
   /** Все страницы по семействам; `category` — только для этого раздела. */

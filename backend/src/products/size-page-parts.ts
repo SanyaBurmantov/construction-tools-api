@@ -2,7 +2,14 @@ import { type ToolPair } from './relations/tool-pairs';
 import { type SizeFamily } from './size-pages';
 
 /** Общее для страниц «по размеру»: станочный инструмент и крепёж. */
-export type SizeItem = { id: string; name: string; stockQuantity: number };
+/** Характеристики по имени; есть только у семейств, где названия мало. */
+export type SizeSpecs = Record<string, string>;
+export type SizeItem = {
+  id: string;
+  name: string;
+  stockQuantity: number;
+  specs?: SizeSpecs;
+};
 
 export type Table = { head: string[]; rows: string[][] };
 export type Facts = {
@@ -17,6 +24,7 @@ export type Facts = {
 };
 export type SizeReader = (
   name: string,
+  specs?: SizeSpecs,
 ) => { slug: string; facts: (items: SizeItem[]) => Facts } | null;
 
 export const comma = (value: number | string) =>

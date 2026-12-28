@@ -1,3 +1,4 @@
+import { receiverPage, voltagePage } from './compressor-pages';
 import { crownPage } from './crown-pages';
 import { FASTENER_READERS } from './fastener-pages';
 import { tapDrill, toolPairs } from './relations/tool-pairs';
@@ -34,7 +35,8 @@ export type SizeFamily =
   | 'screws'
   | 'studs'
   | 'rivetNuts'
-  | 'crowns';
+  | 'crowns'
+  | 'compressors';
 export type SizePage = Facts & { slug: string; ids: string[] };
 
 /** Семейства: название и разделы каталога, где стоят ссылки на страницы. */
@@ -73,6 +75,16 @@ export const SIZE_FAMILIES: Record<
       'koronki-bimetallicheskie',
       'koronki-almaznye-dlya-tverdoi-keramiki',
       'koronki-burovye-dlya-perforatorov-sds-plus',
+    ],
+  },
+  compressors: {
+    title: 'Компрессоры по объёму и питанию',
+    categories: [
+      'kompressory',
+      'porshnevye-kompressory',
+      'kompressory-porshnevye-pryamoi-privod',
+      'pryamoi-koaksialnyi-privod-maslyanye',
+      'remennoi-privod-maslyanye',
     ],
   },
   bolts: {
@@ -595,6 +607,8 @@ const READERS: SizeReader[] = [
   colletPage,
   conePage,
   crownPage,
+  receiverPage,
+  voltagePage,
   ...FASTENER_READERS,
 ];
 
@@ -616,13 +630,13 @@ export function buildSizePages(items: SizeItem[]): SizePage[] {
     { items: SizeItem[]; facts: (items: SizeItem[]) => Facts }
   >();
   for (const item of items) {
+    // Без break: компрессор 50 л на 220 В стоит на двух страницах.
     for (const read of READERS) {
-      const page = read(item.name);
+      const page = read(item.name, item.specs);
       if (!page) continue;
       const group = groups.get(page.slug);
       if (group) group.items.push(item);
       else groups.set(page.slug, { items: [item], facts: page.facts });
-      break;
     }
   }
   return [...groups]
