@@ -51,6 +51,8 @@ categories: metallorezhushchii-instrument-sverla, metchiki, plashki
 
 ::products category=metallorezhushchii-instrument-sverla search="Р6М5К5" limit=8 title="Свёрла Р6М5К5"
 
+Насколько быстрее работает кобальт и твёрдый сплав, видно в [калькуляторе режимов резания](/podbor/rezhimy-rezaniya).
+
 ## Когда переходить на твёрдый сплав
 
 - Серия одинаковых отверстий на станке с ЧПУ.

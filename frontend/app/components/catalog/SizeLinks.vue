@@ -10,6 +10,12 @@ const WITH_SIZES = [
   'cangi', 'patrony-cangovye', 'stanochnaya-osnastka-i-prisposobleniya',
 ]
 
+/** Разделы, где к инструменту сразу нужны обороты и подача. */
+const WITH_CUTTING_DATA = [
+  'metallorezhushchii-instrument', 'sverla-po-metallu', 'sverla-korpusnye', 'frezy', 'frezy-koncevye-tverdosplavnye',
+  'metchiki', 'plastiny-tverdosplavnye', 'tokarnye-derzhavki',
+]
+
 const { apiBase } = useSite()
 const { data: families } = await useAsyncData<SizeFamily[]>(
   () => `size-links:${props.category}`,
@@ -29,6 +35,9 @@ const { data: families } = await useAsyncData<SizeFamily[]>(
       </NuxtLink>
     </div>
   </nav>
+  <NuxtLink v-if="WITH_CUTTING_DATA.includes(category)" to="/podbor/rezhimy-rezaniya" class="calculator">
+    Калькулятор режимов резания: обороты и подача →
+  </NuxtLink>
 </template>
 
 <style scoped>
@@ -62,6 +71,13 @@ const { data: families } = await useAsyncData<SizeFamily[]>(
   color: var(--text-strong);
   font-size: var(--text-sm);
   gap: var(--space-2);
+}
+
+.calculator {
+  align-self: flex-start;
+  color: var(--text-link);
+  font-size: var(--text-sm);
+  font-weight: 600;
 }
 
 .chip:hover {
