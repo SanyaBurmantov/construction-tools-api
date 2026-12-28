@@ -233,9 +233,39 @@ def mill(tip):
 
 S['freza-koncevaya'] = mill(rect(50, 195, 180, 80))
 S['freza-sfericheskaya'] = mill(path('M230 195H90A40 40 0 0 0 90 275H230Z', STEEL))
-S['borfreza'] = (path('M40 235C60 180 130 175 210 190V280C130 295 60 290 40 235Z', CARBIDE)
-                 + ''.join(line(x, 198, x + 36, 272, 2.5) + line(x + 36, 198, x, 272, 2.5) for x in range(84, 168, 22))
-                 + rect(210, 215, 230, 40) + dim_h(40, 210, 340, 'l') + dim_v(456, 215, 255, 'd') + leader(140, 179, 170, 135, 'D'))
+
+
+# Формы борфрез A–N: контур головки (хвостовик справа), её левый край, точка выноски диаметра.
+BURRS = {
+    'a': ('M40 190H210V280H40Z', 40, (125, 190)),
+    'b': ('M40 190H210V280H40Z', 40, (125, 190)),
+    'c': ('M210 190H85A45 45 0 0 0 85 280H210Z', 40, (140, 190)),
+    'd': ('M210 212A58 58 0 1 0 210 258Z', 98, (152, 177)),
+    'e': ('M210 215C180 180 60 165 40 235C60 305 180 290 210 255Z', 40, (125, 184)),
+    'f': ('M210 190C150 188 90 200 52 217A19 19 0 0 0 52 253C90 270 150 282 210 280Z', 42, (185, 190)),
+    'g': ('M210 190C150 188 85 205 40 235C85 265 150 282 210 280Z', 40, (185, 190)),
+    'h': ('M210 208C170 172 105 180 40 235C105 290 170 298 210 262Z', 40, (150, 184)),
+    'j': ('M210 180L115 235L210 290Z', 115, (205, 183)),
+    'k': ('M210 175L150 235L210 295Z', 150, (205, 180)),
+    'l': ('M210 188L58 216A19 19 0 0 0 58 254L210 282Z', 40, (185, 193)),
+    'm': ('M210 190L40 235L210 280Z', 40, (185, 197)),
+    'n': ('M60 180V290L210 260V210Z', 60, (75, 183)),
+}
+
+
+def burr(shape, single=False):
+    """Насечка: двойная — крестом, одинарная (SC) — в одну сторону."""
+    outline, x1, top = BURRS[shape]
+    cuts = ''.join(line(x, 310, x + 70, 160, 2.5) + ('' if single else line(x + 70, 310, x, 160, 2.5)) for x in range(-20, 210, 22))
+    end = ''.join(line(x1 - 9, y, x1, y, 4) for y in range(197, 280, 15)) if shape == 'b' else ''
+    return (f'<clipPath id="head"><path d="{outline}"/></clipPath>' + path(outline, CARBIDE) + f'<g clip-path="url(#head)">{cuts}</g>'
+            + path(outline) + end + rect(210, 215, 230, 40) + dim_h(x1, 210, 340, 'l') + dim_v(456, 215, 255, 'd')
+            + leader(*top, top[0] + 30, 135, 'D'))
+
+
+for shape in BURRS:
+    S[f'borfreza-{shape}'] = burr(shape)
+    S[f'borfreza-{shape}-sc'] = burr(shape, single=True)
 
 
 def disc(teeth, r=165, hole=48):

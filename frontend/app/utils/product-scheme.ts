@@ -92,10 +92,19 @@ export type ToolScheme = {
   marks: Array<SchemeDim & { text: string }>
 }
 
+/** Борфреза F102006-SC: форма — буква, SC — одинарная насечка. Раздел без кода — цилиндр. */
+function burrScheme(text: string): string | null {
+  const code = /\s([A-Z])\d{6}(-SC)?/.exec(text)
+  if (!code) return /\d/.test(text) ? null : 'borfreza-a'
+  const file = `borfreza-${code[1]!.toLowerCase()}${code[2] ? '-sc' : ''}`
+  return SCHEME_DIMS[file] ? file : null
+}
+
 /** Схема для товара или раздела; null — схемы для такого вида нет. */
 export function productScheme(name: string | null | undefined): ToolScheme | null {
   const text = (name ?? '').trim()
-  const file = SCHEMES.find(([start]) => start.test(text.toLowerCase()))?.[1]
+  const kind = SCHEMES.find(([start]) => start.test(text.toLowerCase()))?.[1]
+  const file = kind === 'borfreza' ? burrScheme(text) : kind
   if (!file) return null
   const sizes = schemeSizes(file, text)
   return {
