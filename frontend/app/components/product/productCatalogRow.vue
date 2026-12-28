@@ -99,6 +99,7 @@ const link = computed(() => `/product/${props.product.slug}`)
       >
         {{ inCart ? 'В корзине' : 'В корзину' }}
       </UiButton>
+      <ProductRequestButton v-else-if="inStock" :product="product" block />
       <UiButton v-else variant="secondary" size="sm" block :to="link">Подробнее</UiButton>
 
       <div class="row-actions">

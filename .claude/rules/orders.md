@@ -188,6 +188,10 @@ Checkout and terms of sale, organisations-only mode, cart re-pricing and server 
   is a CSV with formula cells defused. «Отправить заявку с сайта» posts the
   list as the message of `POST /leads` (≤ 20 000 characters; Telegram gets
   the first 800, the mail and /admin/leads all of it).
+  **«В заявку»** (28.12): a product without a price cannot go into the cart, so
+  its button puts it — with the quantity — into `stores/request-list.ts`
+  (localStorage), and `/zayavka` opens with that list, keeps edits in it and
+  sends it. A list opened by a link never replaces the visitor's own.
 
 ## Accounts and companies
 

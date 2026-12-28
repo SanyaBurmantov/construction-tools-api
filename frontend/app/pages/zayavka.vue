@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { useCartStore } from '~/stores/cart'
+import { useRequestListStore } from '~/stores/request-list'
 import { parsePurchaseRows, parsePurchaseText, type RequestLine } from '~/utils/purchase-list'
 import { packRequest, requestCsv, unpackRequest } from '~/utils/request-link'
 import { copyText } from '~/utils/clipboard'
@@ -40,6 +41,7 @@ const NOTHING = ''
 
 const { apiBase } = useSite()
 const cart = useCartStore()
+const saved = useRequestListStore()
 const toast = useAppToast()
 const { errorMessage } = useAuth()
 const { downloadQuote } = useB2b()
@@ -168,14 +170,18 @@ async function toCart() {
 }
 
 /** Строки с уже выбранными товарами: по артикулу страница найдёт их сразу. */
-const listText = () =>
-  ['Артикул\tНаименование\tКол-во', ...rows.value.map((row) => {
+const requestLines = (): RequestLine[] =>
+  rows.value.map((row) => {
     const product = selectedProduct(row)
-    return [product?.sku ?? row.code ?? '', product?.name ?? row.name, row.quantity].join('\t')
-  })].join('\n')
+    return { code: product?.sku ?? row.code, name: product?.name ?? row.name, quantity: row.quantity }
+  })
+
+const listText = (lines: RequestLine[]) =>
+  ['Артикул\tНаименование\tКол-во', ...lines.map(({ code, name, quantity }) =>
+    [code ?? '', name, quantity].join('\t'))].join('\n')
 
 async function copyLink() {
-  const link = `${location.origin}/zayavka${await packRequest(listText())}`
+  const link = `${location.origin}/zayavka${await packRequest(listText(requestLines()))}`
   if (await copyText(link)) toast.success('Ссылка скопирована — сохраните её или отправьте коллеге')
   else toast.error('Не удалось скопировать ссылку')
 }
@@ -194,12 +200,31 @@ function downloadTable() {
   URL.revokeObjectURL(link.href)
 }
 
+/** Заявка по ссылке — чужая: свою, собранную по каталогу, она не заменяет. */
+const isShared = ref(false)
+
 onMounted(async () => {
-  const saved = await unpackRequest(location.hash)
-  if (!saved) return
-  text.value = saved
+  saved.load()
+  const shared = await unpackRequest(location.hash)
+  isShared.value = Boolean(shared)
+  if (!shared && !saved.items.length) return
+  text.value = shared ?? listText(saved.items)
   await search()
 })
+
+// Правки на странице — количество, удалённая строка — остаются в заявке.
+watch(rows, () => {
+  if (!busy.value && !isShared.value) saved.replace(requestLines())
+}, { deep: true })
+watch(busy, (now) => {
+  if (!now && !isShared.value) saved.replace(requestLines())
+})
+
+function clearAll() {
+  rows.value = []
+  text.value = ''
+  saved.replace([])
+}
 
 const quoteLoading = ref(false)
 async function quote() {
@@ -304,6 +329,7 @@ async function quote() {
         <div class="form-actions">
           <UiButton variant="secondary" @click="copyLink">Скопировать ссылку</UiButton>
           <UiButton variant="secondary" @click="downloadTable">Скачать таблицу для Excel</UiButton>
+          <UiButton variant="ghost" @click="clearAll">Очистить заявку</UiButton>
         </div>
       </section>
 
