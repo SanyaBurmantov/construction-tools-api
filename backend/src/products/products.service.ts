@@ -848,8 +848,10 @@ export class ProductService {
       if (nonCore?.length) and.push({ categoryId: { notIn: nonCore } });
       // Only cards with a real photo (`listingRank`: photo 2 + text 1): 6 600
       // bare cards of the Excel price lists arrive in one go and would be the
-      // whole «Новинки» row.
-      if (filter.core) and.push({ listingRank: { gte: 2 } });
+      // whole «Новинки» row. С 28.12.2026 у них есть фото — одно на тип, —
+      // поэтому ещё и только с ценой: прайс станочного инструмента без цены.
+      if (filter.core)
+        and.push({ listingRank: { gte: 2 }, priceValue: { not: null } });
       if (filter.inStock) where.stockStatus = 'in_stock';
       // A product counts as discounted only when oldPrice really exceeds the
       // current price — parsers sometimes leave a stale oldPrice behind.

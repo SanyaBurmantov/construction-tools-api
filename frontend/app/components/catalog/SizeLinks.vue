@@ -6,7 +6,7 @@ const props = defineProps<{ category: string }>()
 
 /** Как `SIZE_FAMILIES[…].categories` на бэкенде: остальным разделам запрос не нужен. */
 const WITH_SIZES = [
-  'plastiny-tverdosplavnye', 'tokarnye-derzhavki', 'metchiki', 'plashki',
+  'plastiny-tverdosplavnye', 'tokarnye-derzhavki', 'metchiki', 'plashki', 'frezy-borfrezy',
   'cangi', 'patrony-cangovye', 'stanochnaya-osnastka-i-prisposobleniya',
 ]
 

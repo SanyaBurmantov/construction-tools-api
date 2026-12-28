@@ -2,7 +2,7 @@ import { type ToolPair, tapDrill, toolPairs } from './relations/tool-pairs';
 
 /**
  * Страницы «по размеру»: /podbor/plastiny-cnmg-1204, /podbor/metchiki-m10,
- * /podbor/cangi-er32, /podbor/osnastka-bt40. Их так и ищут, а в дереве такого
+ * /podbor/borfrezy-forma-f, /podbor/cangi-er32, /podbor/osnastka-bt40. Их так и ищут, а в дереве такого
  * раздела нет: метчики М10 лежат в пятнадцати ветках, 45 пластин CNMG 1204 —
  * среди 809.
  *
@@ -22,7 +22,7 @@ type Facts = {
   /** Что берут вместе: державки к пластинам, патроны к цангам. */
   pair: ToolPair | null;
 };
-export type SizeFamily = 'inserts' | 'taps' | 'collets' | 'cones';
+export type SizeFamily = 'inserts' | 'taps' | 'burrs' | 'collets' | 'cones';
 export type SizePage = Facts & { slug: string; ids: string[] };
 
 /** Семейства: название и разделы каталога, где стоят ссылки на страницы. */
@@ -37,6 +37,10 @@ export const SIZE_FAMILIES: Record<
   taps: {
     title: 'Метчики по размеру резьбы',
     categories: ['metchiki', 'plashki'],
+  },
+  burrs: {
+    title: 'Борфрезы по форме',
+    categories: ['frezy-borfrezy'],
   },
   collets: {
     title: 'Цанги ER',
@@ -53,6 +57,7 @@ export const MIN_ITEMS = 5;
 export const SIZE_PREFIXES = [
   'Пластина твердосплавная',
   'Метчик',
+  'Борфреза',
   'Цанга',
   'Патрон',
   'Оправка',
@@ -258,6 +263,95 @@ function tapPage(name: string) {
   };
 }
 
+/* ---- Борфрезы -------------------------------------------------------- */
+
+/** F102006-SC: форма, диаметр и длина головки, хвостовик; SC — одинарная насечка. */
+const BURR = /^Борфреза ([A-HJ-N])(\d{2})(\d{2})(\d{2})(-SC)?(?!\d)/;
+/** Форма и работа — те же, что в статье borfrezy-formy-a-n-oboroty. */
+const BURR_SHAPES: Record<string, [title: string, use: string]> = {
+  A: [
+    'цилиндр с гладким торцом',
+    'Берут для плоскостей, кромок и уступов: торец не режет и не оставляет следа на дне.',
+  ],
+  B: [
+    'цилиндр с зубом на торце',
+    'Берут для уступов и пазов, где нужно резать и боком, и торцом.',
+  ],
+  C: [
+    'цилиндр со сферическим концом',
+    'Самая универсальная форма: работает и боком, и концом — внутренние углы, каналы, швы.',
+  ],
+  D: ['шар', 'Берут для углублений и радиусов, им же начинают отверстие.'],
+  E: ['овал', 'Берут для вогнутых поверхностей и радиусных переходов.'],
+  F: [
+    'парабола со скруглённым концом',
+    'Берут для зачистки сварных швов и труднодоступных мест.',
+  ],
+  G: ['парабола с острым концом', 'Берут для узких углов и щелей.'],
+  H: ['пламя', 'Берут для плавных переходов и каналов.'],
+  J: ['конус 60°', 'Берут для фасок.'],
+  K: ['конус 90°', 'Берут для фасок и зенкования.'],
+  L: ['конус со скруглённым концом', 'Берут для углов и угловых швов.'],
+  M: ['острый конус', 'Берут для узких мест и расширения отверстий.'],
+  N: [
+    'обратный конус',
+    'Берут, чтобы снять кромку с обратной стороны или выбрать паз в глубине.',
+  ],
+};
+/** Ориентировочные обороты по стали и чугуну для диаметра головки. */
+const BURR_RPM: Record<number, string> = {
+  6: '24 000–32 000',
+  8: '18 000–24 000',
+  10: '15 000–19 000',
+  12: '12 000–16 000',
+  16: '9 000–12 000',
+};
+
+function burrPage(name: string) {
+  const shape = BURR.exec(name)?.[1];
+  if (!shape) return null;
+  const [title, use] = BURR_SHAPES[shape];
+  return {
+    slug: `borfrezy-forma-${shape.toLowerCase()}`,
+    facts: (items: SizeItem[]): Facts => {
+      const codes = items.map((item) => BURR.exec(item.name)!);
+      const heads = numbers(codes.map((code) => Number(code[2])));
+      const shanks = numbers(codes.map((code) => Number(code[4])));
+      const single = codes.filter((code) => code[5]).length;
+      return {
+        h1: `Борфрезы формы ${shape}: ${title}`,
+        family: 'burrs',
+        text: [
+          `Форма ${shape} — ${title}. ${use}`,
+          `В наличии ${positions(items.length)}: головка ${list(heads.map(String))} мм, хвостовик ${list(shanks.map(String))} мм. Цифры после буквы — диаметр головки, её длина и диаметр хвостовика.`,
+          ...(single
+            ? [
+                'Двойная насечка дробит стружку и меньше уводит инструмент — для стали, нержавейки и чугуна. Одинарная (в обозначении SC) даёт чище поверхность, но сильнее тянет в сторону.',
+              ]
+            : [
+                'Насечка двойная: дробит стружку и меньше уводит инструмент. Подходит для стали, нержавейки и чугуна.',
+              ]),
+        ],
+        table: {
+          head: [
+            'Диаметр головки',
+            'Обороты по стали, ориентировочно',
+            'В наличии',
+          ],
+          rows: heads.map((head) => [
+            `${head} мм`,
+            BURR_RPM[head] ? `${BURR_RPM[head]} об/мин` : '—',
+            positions(codes.filter((code) => Number(code[2]) === head).length),
+          ]),
+        },
+        seoTitle: `Борфрезы формы ${shape} (${title}) — купить`,
+        seoDescription: `Твердосплавные борфрезы формы ${shape}: головка ${heads.length > 1 ? `${heads[0]}–${heads.at(-1)}` : heads[0]} мм, хвостовик ${list(shanks.map(String))} мм. ${positions(items.length)} в наличии в Беларуси, счёт для организаций.`,
+        pair: null,
+      };
+    },
+  };
+}
+
 /* ---- Цанги ER -------------------------------------------------------- */
 
 const COLLET = /^Цанга.*?ER(\d\d)(?!\d)/;
@@ -381,7 +475,7 @@ function conePage(name: string) {
   };
 }
 
-const READERS = [insertPage, tapPage, colletPage, conePage];
+const READERS = [insertPage, tapPage, burrPage, colletPage, conePage];
 
 export function buildSizePages(items: SizeItem[]): SizePage[] {
   const groups = new Map<
