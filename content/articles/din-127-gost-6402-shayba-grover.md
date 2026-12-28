@@ -28,6 +28,8 @@ categories: shaiba-grover-din-127, metricheskii-krepezh
 | М20 | 20,2 | 4,0 |
 | М24 | 24,5 | 5,0 |
 
+Гровер и плоские шайбы под один болт собраны вместе: [шайбы М6](/podbor/shaiby-m6), [М8](/podbor/shaiby-m8), [М10](/podbor/shaiby-m10), [М12](/podbor/shaiby-m12), [М14](/podbor/shaiby-m14), [М16](/podbor/shaiby-m16), [М20](/podbor/shaiby-m20).
+
 ::products search="DIN 127" category=shaiba-grover-din-127 limit=8 title="Шайбы гровер в наличии"
 
 ## Когда гровер помогает

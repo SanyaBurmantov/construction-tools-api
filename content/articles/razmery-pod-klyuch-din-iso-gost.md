@@ -32,6 +32,8 @@ categories: metricheskii-krepezh, krepezh
 
 Отличия стандартов подробно — в статьях о [болте DIN 933](/spravochnik/din-933-gost-7798-bolt-shestigrannyi) и [гайке DIN 934](/spravochnik/din-934-gost-5915-gaika-shestigrannaya).
 
+Крепёж по резьбе: [болты М8](/podbor/bolty-m8), [М10](/podbor/bolty-m10), [М12](/podbor/bolty-m12), [М14](/podbor/bolty-m14), [М16](/podbor/bolty-m16); [гайки М8](/podbor/gaiki-m8), [М10](/podbor/gaiki-m10), [М12](/podbor/gaiki-m12), [М14](/podbor/gaiki-m14), [М16](/podbor/gaiki-m16).
+
 ## Внутренний шестигранник: винты
 
 | Резьба | DIN 912 / ISO 4762, мм | DIN 7991 / ISO 10642 (потай), мм | ISO 7380 (полукруглая), мм |

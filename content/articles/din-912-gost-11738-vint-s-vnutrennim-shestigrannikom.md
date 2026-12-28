@@ -34,6 +34,8 @@ categories: vint-s-vnutrennim-shestigrannikom-din-912, metricheskii-krepezh
 
 > Головку утапливают в цилиндрическую зенковку: её диаметр берут на 1–1,5 мм больше диаметра головки, глубину — на 0,5–1 мм больше высоты.
 
+Винты одной резьбы — на отдельной странице: [винты М4](/podbor/vinty-m4), [М5](/podbor/vinty-m5), [М6](/podbor/vinty-m6), [М8](/podbor/vinty-m8), [М10](/podbor/vinty-m10), [М12](/podbor/vinty-m12).
+
 ::products search="DIN 912" category=metricheskii-krepezh limit=8 title="Винты DIN 912 в наличии"
 
 ## Классы прочности

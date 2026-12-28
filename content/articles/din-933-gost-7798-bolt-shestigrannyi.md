@@ -46,6 +46,8 @@ categories: bolt-shestigrannyi-din-933-prochnost-5-8, bolt-shestigrannyi-din-933
 
 Обозначение в заказе: **«Болт М10×50 DIN 933 8.8 цинк»** — резьба × длина (без головки), стандарт, класс прочности, покрытие.
 
+Весь товар одной резьбы — на отдельной странице: [болты М6](/podbor/bolty-m6), [М8](/podbor/bolty-m8), [М10](/podbor/bolty-m10), [М12](/podbor/bolty-m12), [М14](/podbor/bolty-m14), [М16](/podbor/bolty-m16), [М20](/podbor/bolty-m20).
+
 ::products search="DIN 933" category=metricheskii-krepezh limit=8 title="Болты DIN 933 в наличии"
 
 ## Классы прочности

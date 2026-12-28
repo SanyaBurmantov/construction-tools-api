@@ -41,6 +41,8 @@ categories: metricheskii-krepezh, bolt-shestigrannyi-din-933-prochnost-8-8, gaik
 
 Для 250 комплектов М10 из одного болта М10×30, одной гайки и двух шайб расчёт такой. **(28,2 + 11,6 + 2 × 3,57) × 250 ÷ 1 000 ≈ 11,74 кг**. Это ориентир чистого веса без тары. Источники значений по [гайкам](https://www.kova.in/technical-information/din934/) и [шайбам](https://www.fasteners.eu/standards/DIN/125-A/).
 
+Болты, гайки и шайбы одной резьбы — в [подборе по размеру](/podbor).
+
 ## Как оформить заявку по артикулам
 
 1. Найдите [болты DIN 933](/catalog/bolt-shestigrannyi-din-933-prochnost-8-8), [гайки DIN 934](/catalog/gaika-shestigrannaya-din-934-prochnost-8) и [плоские шайбы](/catalog/shaiba-ploskaya-din-125) нужного исполнения. Проверьте совместимость классов и размеров по документации узла.

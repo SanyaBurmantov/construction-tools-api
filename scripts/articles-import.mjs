@@ -104,6 +104,9 @@ async function main() {
   walk(tree)
 
   const STATIC = new Set(['/', '/catalog', '/sales', '/brand', '/delivery', '/organizaciyam', '/zayavka', '/snabzhenie-predpriyatii', '/podbor', '/podbor/rezhimy-rezaniya', '/podbor/ves-krepezha', '/contacts', '/about', '/garantiya', '/usloviya', '/privacy', '/spravochnik', '/stati'])
+  // Страницы «по размеру» собираются из наличия: распродан размер — ссылка битая.
+  const sizes = await fetch(`${api}/size-pages`).then((r) => r.json())
+  for (const page of sizes.flatMap((family) => family.pages)) STATIC.add(`/podbor/${page.slug}`)
   const PREFIX = { REFERENCE: '/spravochnik', GUIDE: '/stati' }
   const articlePaths = new Set(articles.map((a) => `${PREFIX[a.section]}/${a.slug}`))
   const checkedProducts = new Map()

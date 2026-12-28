@@ -33,6 +33,8 @@ DIN 125 бывает в исполнении **A** (без фаски) и **B** 
 | М24 | 25 | 44 | 4,0 |
 | М30 | 31 | 56 | 4,0 |
 
+Плоские, увеличенные шайбы и гровер под один болт собраны вместе: [шайбы М6](/podbor/shaiby-m6), [М8](/podbor/shaiby-m8), [М10](/podbor/shaiby-m10), [М12](/podbor/shaiby-m12), [М14](/podbor/shaiby-m14), [М16](/podbor/shaiby-m16), [М20](/podbor/shaiby-m20).
+
 ::products search="DIN 125" category=shaiba-ploskaya-din-125 limit=8 title="Шайбы DIN 125 в наличии"
 
 ## Размеры DIN 9021

@@ -65,6 +65,21 @@ const LINKS: Record<KindKey, Array<{ label: string, to: string }>> = {
   ],
 }
 
+/** Страница того же размера; М4, М18 и М22 есть не у всех видов — без ссылки. */
+const PAGES: Record<KindKey, [slug: string, label: string]> = {
+  full: ['bolty', 'Все болты'],
+  partial: ['bolty', 'Все болты'],
+  nut: ['gaiki', 'Все гайки'],
+  washer: ['shaiby', 'Все шайбы'],
+  rod: ['shpilki', 'Все шпильки'],
+}
+const sizePage = computed(() => {
+  const sizes = kind.value === 'rod' ? [8, 10, 12, 14, 16, 20, 24] : [5, 6, 8, 10, 12, 14, 16, 20, 24]
+  if (!sizes.includes(size.value)) return null
+  const [slug, label] = PAGES[kind.value]
+  return { to: `/podbor/${slug}-m${size.value}`, label: `${label} М${size.value}` }
+})
+
 /** Таблицы видны без выбора — и человеку, и поисковику. */
 const TABLE_SIZES: Size[] = [5, 6, 8, 10, 12, 14, 16, 18, 20, 24]
 const TABLE_LENGTHS = [10, 16, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100, 120, 150]
@@ -122,6 +137,7 @@ const parts = SIZES.map(d => ({
     <section class="card">
       <h2>Этот крепёж в каталоге</h2>
       <div class="links">
+        <UiButton v-if="sizePage" variant="secondary" :to="sizePage.to">{{ sizePage.label }}</UiButton>
         <UiButton v-for="link in LINKS[kind]" :key="link.to" variant="secondary" :to="link.to">{{ link.label }}</UiButton>
       </div>
       <p>Нужна партия — напишите менеджеру: размер и количество уже в сообщении.</p>

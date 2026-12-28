@@ -60,6 +60,8 @@ categories: zaklepki, zaklepka-vytyazhnaya-alyuminii-stal-cink, zaklepka-rezbova
 
 Шестигранные резьбовые заклёпки ставят в шестигранное отверстие или по таблице производителя: шестигранник не проворачивается при затяжке болта. Потайной бортик требует зенковки отверстия.
 
+Все исполнения одной резьбы — на отдельной странице: [заклёпки М4](/podbor/zaklepki-rezbovye-m4), [М5](/podbor/zaklepki-rezbovye-m5), [М6](/podbor/zaklepki-rezbovye-m6), [М8](/podbor/zaklepki-rezbovye-m8), [М10](/podbor/zaklepki-rezbovye-m10).
+
 ::products category=zaklepka-rezbovaya-cilindricheskii-bortik limit=4 title="Резьбовые заклёпки с цилиндрическим бортиком"
 
 ### Длина резьбовой заклёпки по толщине листа
