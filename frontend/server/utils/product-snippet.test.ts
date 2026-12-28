@@ -61,7 +61,7 @@ test('category description is left alone without a price or when it names one', 
 
 test('a spare part does not become the price of the category', () => {
   assert.equal(representativeMinPrice(1, [300, 450, null, 900]), null)
-  assert.equal(representativeMinPrice(21, [21, 60, 95]), 21)
+  assert.equal(representativeMinPrice(21, [60, 141, 295]), 21)
   assert.equal(representativeMinPrice(15, []), 15)
   assert.equal(representativeMinPrice(undefined, [10]), null)
 })
@@ -71,4 +71,9 @@ test('a long text is cut at a sentence, not mid-phrase', () => {
   const out = enrichCategoryMetaDescription(src, 7500)
   assert.ok(out.length <= 160 && !out.includes('…'), out)
   assert.ok(out.endsWith('четырёхстоечные. Цены от 7 500 BYN.'), out)
+})
+
+test('without an honest price the category names its product count', () => {
+  const out = enrichCategoryMetaDescription('Автосканеры Launch и Autel. Доставка по Беларуси.', null, '50 товаров')
+  assert.equal(out, 'Автосканеры Launch и Autel. Доставка по Беларуси. В каталоге 50 товаров.')
 })

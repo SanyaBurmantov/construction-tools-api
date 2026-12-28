@@ -80,7 +80,9 @@ export function useCatalogSeo(input: {
     const pageNote = page.value > 1 ? ` Страница ${page.value}.` : ''
     if (written) {
       const min = representativeMinPrice(priceRange.value?.min, (products.value?.data ?? []).map(p => p.priceValue))
-      return enrichCategoryMetaDescription(written, min) + pageNote
+      return enrichCategoryMetaDescription(
+        written, min, current.productCount > 1 ? pluralize(current.productCount, 'product') : undefined
+      ) + pageNote
     }
     const from = priceRange.value?.min ? `, цены от ${formatPrice(priceRange.value.min, 'BYN')}` : ''
     return `${titleName.value} — ${pluralize(current.productCount, 'product')} в каталоге Gost.by${from}. `

@@ -51,16 +51,20 @@ export function enrichProductMetaDescription(
 export function enrichCategoryMetaDescription(
   seoDescription: string,
   minPrice: number | null | undefined,
+  /** «50 товаров» — вместо цены, когда честной цены «от» нет. */
+  countText?: string,
 ): string {
   const base = seoDescription.trim().replace(/\s+/g, ' ')
-  const price = !base || HAS_PRICE.test(base) ? null : formatCompactPrice(minPrice, 'BYN')
-  return price ? withOfferText(base, `Цены от ${price}.`) : base
+  if (!base || HAS_PRICE.test(base)) return base
+  const price = formatCompactPrice(minPrice, 'BYN')
+  if (price) return withOfferText(base, `Цены от ${price}.`)
+  return countText ? withOfferText(base, `В каталоге ${countText}.`) : base
 }
 
 /**
  * Минимальная цена раздела, если она похожа на цену его товаров. Одна заглушка
  * за рубль среди стеллажей давала сниппет «Стеллажи… Цены от 1 BYN» (28.12):
- * ниже пятой части медианы первой страницы цену не называем.
+ * ниже десятой части медианы первой страницы цену не называем.
  */
 export function representativeMinPrice(
   min: number | null | undefined,
@@ -69,7 +73,7 @@ export function representativeMinPrice(
   if (!min) return null
   const prices = pagePrices.filter((p): p is number => !!p && p > 0).sort((a, b) => a - b)
   const median = prices[Math.floor(prices.length / 2)]
-  return median && min < median / 5 ? null : min
+  return median && min < median / 10 ? null : min
 }
 
 /** Дописывает цену/наличие, укладываясь в MAX_LENGTH: сначала ужимает условия, потом текст. */
