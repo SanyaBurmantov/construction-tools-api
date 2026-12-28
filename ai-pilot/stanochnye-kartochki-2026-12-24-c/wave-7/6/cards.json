@@ -1,0 +1,2032 @@
+[
+ {
+  "id": "b6bd479b-05c3-48cf-852c-f67bd308ca16",
+  "slug": "metchik-m-r-m27h3-0-r6m5k5-hss-e-din376-ticn-s-vintovoi-kanavkoi-tn40180",
+  "name": "Метчик м/р М27х3,0 Р6М5К5/HSS-E DIN376 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40180",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 96,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М27х3",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9c93cb6b-2018-44b4-9efd-e5052fe08c10",
+  "slug": "metchik-m-r-m9-0h1-25-r6m5k5-hss-e-gost-17933-72-ticn-s-vintovoi-kanavkoi-tn40076",
+  "name": "Метчик м/р М9,0х1,25 Р6М5К5/HSS-E ГОСТ 17933-72 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40076",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 96,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Резьба": "М9х1.25",
+   "Вид": "Машинно-ручной",
+   "Стандарт": "ГОСТ 17933-72"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ef73c941-3392-4281-a0b6-c4dd1dfb2e6c",
+  "slug": "metchik-m-r-m20h2-5-r6m5-m2-din376-black-oxide-s-vintovoi-kanavkoi-tn40152",
+  "name": "Метчик м/р М20х2,5 Р6М5/М2 DIN376 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40152",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 94,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М20х2.5",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1119f2e7-f8d9-42c8-8edf-ff093c22116b",
+  "slug": "metchik-m-r-m11h1-5-r6m5k5-hss-e-din371-ticn-s-vintovoi-kanavkoi-tn40092",
+  "name": "Метчик м/р М11х1,5 Р6М5К5/HSS-E DIN371 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40092",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 93,
+  "orderNote": null,
+  "specs": {
+   "Покрытие": "TiCN",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М11х1.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "c78bac84-c0ef-4e25-9633-c888e5d9628a",
+  "slug": "metchik-m-r-m11h1-5-r6m5k5-6h-iso529-gost17933-72-s-vintovoi-kanavkoi-mt00033",
+  "name": "Метчик м/р М11х1,5 Р6М5К5 6H ISO529 ГОСТ17933-72, с винтовой канавкой",
+  "brand": null,
+  "sku": "мт00033",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 92,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М11х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "87033dc6-7e49-4b27-8310-3d26bdef52b8",
+  "slug": "metchik-m-r-m11h1-5-r6m5k5-hss-e-gost-17933-72-ticn-s-vintovoi-kanavkoi-tn40094",
+  "name": "Метчик м/р М11х1,5 Р6М5К5/HSS-E ГОСТ 17933-72 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40094",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 91,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М11х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e415c010-910e-46cf-bfd7-c1a09a7f2bf3",
+  "slug": "metchik-m-r-m24h1-5-r6m5k5-hss-e-gost-17933-72-ticn-s-vintovoi-kanavkoi-tn40169",
+  "name": "Метчик м/р М24х1,5 Р6М5К5/HSS-E ГОСТ 17933-72 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40169",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 91,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Глухое",
+   "Резьба": "М24х1.5",
+   "Покрытие": "TiCN"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "e67e6a0e-2120-4a3b-b6c9-a38048aac812",
+  "slug": "metchik-m-r-m3-0h0-5-r6m5-m2-din371-black-oxide-s-vintovoi-kanavkoi-tn40023",
+  "name": "Метчик м/р М3,0х0,5 Р6М5/М2 DIN371 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40023",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 91,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М3х0.5",
+   "Отверстие": "Глухое",
+   "Марка стали": "Р6М5",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f4fefe85-bf95-4d8b-99f5-2a1565916cd8",
+  "slug": "metchik-m-r-m18h2-5-r6m5k5-ticn-gost-17933-72-s-vintovoi-kanavkoi-tn00047",
+  "name": "Метчик м/р М18х2,5 Р6М5К5 TiCN ГОСТ 17933-72, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn00047",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 87,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Глухое",
+   "Марка стали": "Р6М5К5",
+   "Покрытие": "TiCN",
+   "Резьба": "М18х2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3a3f07b9-cbde-410b-a1e1-87cfebe66148",
+  "slug": "metchik-m-r-m14h2-0-r6m5-m2-gost-17933-72-black-oxide-s-vintovoi-kanavkoi-tn40116",
+  "name": "Метчик м/р М14х2,0 Р6М5/М2 ГОСТ 17933-72 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40116",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 86,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Глухое",
+   "Резьба": "М14х2",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cabb8f65-ce24-4a47-875a-577b142faad3",
+  "slug": "metchik-m-r-m18h1-5-r6m5k5-hss-e-gost-17933-72-ticn-s-vintovoi-kanavkoi-tn40137",
+  "name": "Метчик м/р М18х1,5 Р6М5К5/HSS-E ГОСТ 17933-72 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40137",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 86,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5",
+   "Резьба": "М18х1.5",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a6cb93fb-bbba-49a6-8879-6ca95e938757",
+  "slug": "metchik-m-r-m8-0h1-25-r6m5k5-hss-e-gost-17933-72-ticn-s-vintovoi-kanavkoi-tn40070",
+  "name": "Метчик м/р М8,0х1,25 Р6М5К5/HSS-E ГОСТ 17933-72 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40070",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 86,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Отверстие": "Глухое",
+   "Резьба": "М8х1.25",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5d21679f-9a44-4ad4-887e-c41b4c3f9157",
+  "slug": "metchik-m-r-m12h1-75-r6m5k5-hss-e-din376-black-oxide-s-vintovoi-kanavkoi-tn40208",
+  "name": "Метчик м/р М12х1,75 Р6М5К5/HSS-E DIN376 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40208",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 85,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Направление резьбы": "Правая",
+   "Резьба": "М12х1.75",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "9a80b3b5-975c-49e4-b8f7-7c2e5d735610",
+  "slug": "metchik-m-r-m22h1-5-r6m5k5-hss-e-gost-17933-72-ticn-s-vintovoi-kanavkoi-tn40166",
+  "name": "Метчик м/р М22х1,5 Р6М5К5/HSS-E ГОСТ 17933-72 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40166",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 83,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М22х1.5",
+   "Направление резьбы": "Правая",
+   "Покрытие": "TiCN",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f67ad3f2-703b-4f8a-8e0f-118d11c8d1db",
+  "slug": "metchik-m-r-m12h1-5-r6m5k5-hss-e-din376-black-oxide-s-vintovoi-kanavkoi-tn40210",
+  "name": "Метчик м/р М12х1,5 Р6М5К5/HSS-E DIN376 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40210",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 80,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Резьба": "М12х1.5",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "574cd9c3-acbe-403e-bed8-ff3e9869effc",
+  "slug": "metchik-m-r-m7-0h1-0-r6m5k5-hss-e-gost-17933-72-ticn-s-vintovoi-kanavkoi-tn40063",
+  "name": "Метчик м/р М7,0х1,0 Р6М5К5/HSS-E ГОСТ 17933-72 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40063",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 79,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5",
+   "Покрытие": "TiCN"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "1e1981ce-f46a-4564-a3e4-17f246f3b462",
+  "slug": "metchik-m-r-m30h3-5-r6m5k5-hss-e-din376-ticn-s-vintovoi-kanavkoi-tn40187",
+  "name": "Метчик м/р М30х3,5 Р6М5К5/HSS-E DIN376 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40187",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 78,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Покрытие": "TiCN",
+   "Марка стали": "Р6М5К5",
+   "Резьба": "М30х3.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "aef8d2a0-fbae-482f-bd42-3dab581c7e56",
+  "slug": "metchik-m-r-m20h2-0-r6m5-tin-gost-17933-72-s-vintovoi-kanavkoi-tn00017",
+  "name": "Метчик м/р М20х2,0 Р6М5 TiN ГОСТ 17933-72, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn00017",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 77,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М20х2",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "968e6012-1342-4eaa-8ade-cc4a354fedca",
+  "slug": "metchik-m-r-m22h2-5-r6m5k5-hss-e-gost-17933-72-ticn-s-vintovoi-kanavkoi-tn40162",
+  "name": "Метчик м/р М22х2,5 Р6М5К5/HSS-E ГОСТ 17933-72 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40162",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 76,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М22х2.5",
+   "Направление резьбы": "Правая",
+   "Покрытие": "TiCN",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b441fad7-81ad-4ee3-8784-8a76c9ac17b2",
+  "slug": "metchik-m-r-m2-0h0-4-r6m5k5-hss-e-din371-ticn-s-vintovoi-kanavkoi-tn40001",
+  "name": "Метчик м/р М2,0х0,4 Р6М5К5/HSS-E DIN371 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40001",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 75,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Резьба": "М2х0.4",
+   "Направление резьбы": "Правая",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2c6ed0c9-18b4-4ba5-830e-7697c978a9c9",
+  "slug": "metchik-m-r-m9-0h1-25-r6m5k5-6h-iso529-gost17933-72-s-vintovoi-kanavkoi-mt00030",
+  "name": "Метчик м/р М9,0х1,25 Р6М5К5 6H ISO529 ГОСТ17933-72, с винтовой канавкой",
+  "brand": null,
+  "sku": "мт00030",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 75,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М9х1.25",
+   "Марка стали": "Р6М5К5",
+   "Стандарт": "ГОСТ 17933-72",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fe2d9882-9e94-455d-aa69-e27c67f25b10",
+  "slug": "metchik-m-r-m20h2-5-r6m5k5-hss-e-gost-17933-72-ticn-s-vintovoi-kanavkoi-tn40155",
+  "name": "Метчик м/р М20х2,5 Р6М5К5/HSS-E ГОСТ 17933-72 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40155",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 74,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5К5",
+   "Покрытие": "TiCN",
+   "Резьба": "М20х2.5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "827eba37-268f-4134-a0a2-f308cbecb60a",
+  "slug": "metchik-m-r-m10h1-25-r6m5-m2-din371-black-oxide-s-vintovoi-kanavkoi-tn40079",
+  "name": "Метчик м/р М10х1,25 Р6М5/М2 DIN371 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40079",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 73,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М10х1.25",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Глухое",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "53c0b500-94fd-417a-9a26-c6ab59bf45fd",
+  "slug": "metchik-m-r-m16h1-5-r6m5k5-hss-e-din376-black-oxide-s-vintovoi-kanavkoi-tn40213",
+  "name": "Метчик м/р М16х1,5 Р6М5К5/HSS-E DIN376 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40213",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 72,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М16х1.5",
+   "Вид": "Машинно-ручной",
+   "Направление резьбы": "Правая",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "eea9fb7b-9251-487c-bad3-e1b3ee744559",
+  "slug": "metchik-m-r-m2-0h0-4-r6m5-m2-din371-black-oxide-s-vintovoi-kanavkoi-tn40003",
+  "name": "Метчик м/р М2,0х0,4 Р6М5/М2 DIN371 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40003",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 69,
+  "orderNote": null,
+  "specs": {
+   "Отверстие": "Глухое",
+   "Резьба": "М2х0.4",
+   "Вид": "Машинно-ручной",
+   "Марка стали": "Р6М5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "baaae036-329c-49f5-b636-72a5bd3aeaf1",
+  "slug": "metchik-m-r-m14h2-0-r6m5-m2-din376-black-oxide-s-vintovoi-kanavkoi-tn40112",
+  "name": "Метчик м/р М14х2,0 Р6М5/М2 DIN376 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40112",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 66,
+  "orderNote": null,
+  "specs": {
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Глухое",
+   "Марка стали": "Р6М5",
+   "Резьба": "М14х2"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "781d77f2-8105-480a-8c49-490be1cce408",
+  "slug": "metchik-m-r-m18h1-5-r6m5-m2-gost-17933-72-black-oxide-s-vintovoi-kanavkoi-tn40138",
+  "name": "Метчик м/р М18х1,5 Р6М5/М2 ГОСТ 17933-72 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40138",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 66,
+  "orderNote": null,
+  "specs": {
+   "Направление резьбы": "Правая",
+   "Отверстие": "Глухое",
+   "Марка стали": "Р6М5",
+   "Стандарт": "ГОСТ 17933-72"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "866e4f63-9694-4c8f-887c-102b6e0f14f3",
+  "slug": "metchik-m-r-m30h3-5-r6m5-m2-din376-black-oxide-s-vintovoi-kanavkoi-tn40188",
+  "name": "Метчик м/р М30х3,5 Р6М5/М2 DIN376 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40188",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 63,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М30х3.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4581bdaf-2270-4a6f-9484-3cc336a910b7",
+  "slug": "metchik-m-r-m12h1-5-r6m5-m2-din376-black-oxide-s-vintovoi-kanavkoi-tn40108",
+  "name": "Метчик м/р М12х1,5 Р6М5/М2 DIN376 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40108",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 58,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М12х1.5",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5ff42ca9-b97d-41e2-aefc-dde217801500",
+  "slug": "metchik-m-r-m20h2-5-r6m5-m2-gost-17933-72-black-oxide-s-vintovoi-kanavkoi-tn40156",
+  "name": "Метчик м/р М20х2,5 Р6М5/М2 ГОСТ 17933-72 BLACK OXIDE, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40156",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 51,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М20х2.5",
+   "Направление резьбы": "Правая",
+   "Стандарт": "ГОСТ 17933-72",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ac705c9f-49db-4fb9-9300-1adc0a4d0362",
+  "slug": "metchik-m-r-m24h3-0-r6m5k5-hss-e-gost-17933-72-ticn-s-vintovoi-kanavkoi-tn40173",
+  "name": "Метчик м/р М24х3,0 Р6М5К5/HSS-E ГОСТ 17933-72 TiCN, с винтовой канавкой",
+  "brand": null,
+  "sku": "tn40173",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 51,
+  "orderNote": null,
+  "specs": {
+   "Покрытие": "TiCN",
+   "Резьба": "М24х3",
+   "Вид": "Машинно-ручной",
+   "Отверстие": "Глухое"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "841fdce7-0c68-4000-8ddc-2246a10e6df4",
+  "slug": "metchik-m-r-m2-0h0-4-r6m5-m2-din371-black-oxide-s-pryam-kanav-s-podtochkoi-upakovka-2sht-tn40006u",
+  "name": "Метчик м/р М2,0х0,4 Р6М5/М2 DIN371 BLACK OXIDE, с прям. канав., с подточкой (УПАКОВКА 2шт)",
+  "brand": null,
+  "sku": "tn40006у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5",
+   "Резьба": "М2х0.4",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "cdf2d40a-32b4-4a18-b292-4076a729b743",
+  "slug": "metchik-m-r-m2-5h0-45-r6m5k5-hss-e-gost-17933-72-ticn-s-vintovoi-kanavkoi-upakovka-2-sht-tn40017u",
+  "name": "Метчик м/р М2,5х0,45 Р6М5К5/HSS-E ГОСТ 17933-72 TiCN, с винтовой канавкой, (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "tn40017у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Стандарт": "ГОСТ 17933-72",
+   "Резьба": "М2.5х0.45",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "18a665d0-ed9c-4025-8db6-43a391aca3b5",
+  "slug": "metchik-m-r-m5-0h0-8-r6m5-m2-din371-black-oxide-s-vintovoi-kanavkoi-upakovka-2-sht-tn40043u",
+  "name": "Метчик м/р М5,0х0,8 Р6М5/М2 DIN371 BLACK OXIDE, с винтовой канавкой, (УПАКОВКА 2 шт)",
+  "brand": null,
+  "sku": "tn40043у",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 50,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М5х0.8",
+   "Отверстие": "Глухое",
+   "Марка стали": "Р6М5",
+   "Направление резьбы": "Правая"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "03015c79-abed-4f6a-8f51-edf9501845ae",
+  "slug": "metchik-m-r-m12h1-5-r6m5k5-6h-iso529-gost17933-72-s-vintovoi-kanavkoi-mt00036",
+  "name": "Метчик м/р М12х1,5 Р6М5К5 6H ISO529 ГОСТ17933-72, с винтовой канавкой",
+  "brand": null,
+  "sku": "мт00036",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "category": "Метчики метрические винтовые",
+  "categoryTrail": "Металлорежущий инструмент > Метчики > Метчики метрические винтовые",
+  "stock": 48,
+  "orderNote": null,
+  "specs": {
+   "Резьба": "М12х1.5",
+   "Стандарт": "ГОСТ 17933-72",
+   "Направление резьбы": "Правая",
+   "Вид": "Машинно-ручной"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "db24323d-e257-44c4-8658-53596d1138a3",
+  "slug": "sverlo-4-5mm-ch-vyshlifovannoe-klass-a1-hss-e-pm-tin-dc20045",
+  "name": "Сверло 4.5мм цх вышлифованное Класс А1 HSS-E PM TiN",
+  "brand": null,
+  "sku": "dc20045",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "4.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Покрытие": "TiN",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "a1e65351-427f-4b97-9fcf-961627aaf77d",
+  "slug": "sverlo-9-4mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-5sht-dc00800",
+  "name": "Сверло 9.4мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00800",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 20,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "9.4 мм",
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "20ae43a5-4271-4f57-b90d-21d6c236e13b",
+  "slug": "sverlo-13-9mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00139",
+  "name": "Сверло 13.9мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00139",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Диаметр": "13.9 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4f1c9534-d89f-436c-ab84-91ccf0a6d2cd",
+  "slug": "sverlo-8-1mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00787",
+  "name": "Сверло 8.1мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00787",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 17,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "8.1 мм",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d04d75e5-2403-4bf7-ae8f-095ea1f40b10",
+  "slug": "sverlo-13-1mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00131",
+  "name": "Сверло 13.1мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00131",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 15,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "13.1 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "f1d18611-88fc-43f4-bb7a-e798a630de04",
+  "slug": "sverlo-6-5mm-ch-vyshlifovannoe-klass-a1-hss-e-pm-tin-dc20065",
+  "name": "Сверло 6.5мм цх вышлифованное Класс А1 HSS-E PM TiN",
+  "brand": null,
+  "sku": "dc20065",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Класс точности": "А1",
+   "Диаметр": "6.5 мм",
+   "Покрытие": "TiN",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3b1257f4-94e7-466a-b513-04e0082b3405",
+  "slug": "sverlo-7-3mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00073",
+  "name": "Сверло 7.3мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00073",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 14,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Диаметр": "7.3 мм",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "98bbdae4-e4b7-4116-9c6b-6bc55aac8dbd",
+  "slug": "sverlo-11-9mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00119",
+  "name": "Сверло 11.9мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00119",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 13,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "11.9 мм",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "93eff86d-346a-4d3b-b33f-de13b670da95",
+  "slug": "sverlo-0-9h5h25mm-ch-ut-hv-1-2mm-klass-a1-r6m5k5-da00265",
+  "name": "Сверло 0.9х5х25мм цх ут.хв-1.2мм Класс А1 Р6М5К5",
+  "brand": null,
+  "sku": "da00265",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "0.9 мм",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "b63a9e27-f246-4ec0-bb06-1fe646b818f2",
+  "slug": "sverlo-5-5mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00273",
+  "name": "Сверло 5.5мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00273",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1",
+   "Диаметр": "5.5 мм",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "18aabe1b-a968-4de8-84df-dd703683e848",
+  "slug": "sverlo-5-7mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00275",
+  "name": "Сверло 5.7мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00275",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 12,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1",
+   "Диаметр": "5.7 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "0204749b-5fb1-471f-8868-aa6207babb43",
+  "slug": "sverlo-8-9mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00795",
+  "name": "Сверло 8.9мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00795",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 10,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1",
+   "Диаметр": "8.9 мм"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "73c6ad76-e9c4-4053-81a9-eae57a46757b",
+  "slug": "sverlo-11-4mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-5sht-dc00820",
+  "name": "Сверло 11.4мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00820",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "11.4 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "49812a04-e4a4-438e-85d0-98515179f396",
+  "slug": "sverlo-9-5mm-ch-vyshlifovannoe-klass-a1-hss-e-pm-tin-dc20095",
+  "name": "Сверло 9.5мм цх вышлифованное Класс А1 HSS-E PM TiN",
+  "brand": null,
+  "sku": "dc20095",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 9,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "9.5 мм",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1",
+   "Покрытие": "TiN"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "dced292a-3017-49d2-81c9-9b3ba0097c42",
+  "slug": "sverlo-0-3mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00003",
+  "name": "Сверло 0.3мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00003",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Диаметр": "0.3 мм",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "31a2012e-2b7f-437c-81b3-8ad658a146a6",
+  "slug": "sverlo-11-3mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-5sht-dc00819",
+  "name": "Сверло 11.3мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00819",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "11.3 мм",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "78ea52c3-e5a3-4d7c-9b2f-f4e22f2d5b0a",
+  "slug": "sverlo-11-6mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-5sht-dc00822",
+  "name": "Сверло 11.6мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00822",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "11.6 мм",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "4c1ec30e-c04d-4d68-a40c-0599904fb801",
+  "slug": "sverlo-12-3mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-5sht-dc00829",
+  "name": "Сверло 12.3мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00829",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "12.3 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "40950a64-9811-4bae-abe7-1690a004e879",
+  "slug": "sverlo-20-0mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00200",
+  "name": "Сверло 20.0мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00200",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Диаметр": "20 мм",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5b02ab4a-7fe2-4c80-97cf-27f79a29112f",
+  "slug": "sverlo-5-6mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00056",
+  "name": "Сверло 5.6мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00056",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "5.6 мм",
+   "Класс точности": "А1",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "ccbfb34f-2d30-4c0c-a19b-921a2572a472",
+  "slug": "sverlo-7-0mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00776",
+  "name": "Сверло 7.0мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00776",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 8,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "7 мм",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2e88fdaf-50ff-4384-9f0b-0c055241bb7c",
+  "slug": "sverlo-13-7mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00137",
+  "name": "Сверло 13.7мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00137",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "13.7 мм",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d64e9ee4-a17c-49e1-94f7-705bc09eaa6d",
+  "slug": "sverlo-8-4mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-10sht-dc00790",
+  "name": "Сверло 8.4мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00790",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 7,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "8.4 мм",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "90069a39-6283-4ccc-8ef4-47173378832d",
+  "slug": "sverlo-9-1mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-5sht-dc00797",
+  "name": "Сверло 9.1мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00797",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 6,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "9.1 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "3ec6240a-5573-48f6-aec4-b279b6b64d9d",
+  "slug": "sverlo-2-7mm-ch-vyshlifovannoe-klass-a1-hss-co8-m42-dd00027",
+  "name": "Сверло 2.7мм цх вышлифованное Класс А1 HSS-Co8/М42",
+  "brand": null,
+  "sku": "dd00027",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 5,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "2.7 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "М42",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "023010e9-398d-4ae0-85a1-2574eeb5fdc4",
+  "slug": "sverlo-6-8mm-ch-vyshlifovannoe-klass-a1-hss-co8-m42-upakovka-10sht-dc00761",
+  "name": "Сверло 6.8мм цх вышлифованное Класс А1 HSS-Co8/М42 (упаковка 10шт)",
+  "brand": null,
+  "sku": "dc00761",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "6.8 мм",
+   "Марка стали": "М42",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "68e37888-3615-40fd-aa97-e598fe8e4e05",
+  "slug": "sverlo-9-1mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00091",
+  "name": "Сверло 9.1мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00091",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 4,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Диаметр": "9.1 мм",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "75ceef6d-245c-46d0-87c2-7bed8f613df9",
+  "slug": "sverlo-12-0mm-ch-vyshlifovannoe-klass-a1-hss-e-pm-tin-dc20120",
+  "name": "Сверло 12.0мм цх вышлифованное Класс А1 HSS-E PM TiN",
+  "brand": null,
+  "sku": "dc20120",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Покрытие": "TiN",
+   "Диаметр": "12 мм",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d8a9b913-2b9b-45e0-b219-961b9c67485c",
+  "slug": "sverlo-7-0mm-ch-vyshlifovannoe-klass-a1-hss-e-pm-tin-dc20070",
+  "name": "Сверло 7.0мм цх вышлифованное Класс А1 HSS-E PM TiN",
+  "brand": null,
+  "sku": "dc20070",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "7 мм",
+   "Покрытие": "TiN",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "fc228a5f-cc76-42df-b5df-f10d0933281e",
+  "slug": "sverlo-9-8mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-upakovka-5sht-dc00804",
+  "name": "Сверло 9.8мм цх вышлифованное Класс А1 Р6М5К5/М35 (упаковка 5шт)",
+  "brand": null,
+  "sku": "dc00804",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 3,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Диаметр": "9.8 мм",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "2116f124-45f7-4858-b706-08d1c332bc8d",
+  "slug": "sverlo-11-8mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00118",
+  "name": "Сверло 11.8мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00118",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "11.8 мм",
+   "Класс точности": "А1",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "d8f68e12-475f-4f92-8dd0-bb5b5ed2e7b3",
+  "slug": "sverlo-2-6mm-ch-vyshlifovannoe-klass-a1-hss-co8-m42-dd00026",
+  "name": "Сверло 2.6мм цх вышлифованное Класс А1 HSS-Co8/М42",
+  "brand": null,
+  "sku": "dd00026",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Хвостовик": "Цилиндрический",
+   "Диаметр": "2.6 мм",
+   "Марка стали": "М42",
+   "Класс точности": "А1"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8c9f065b-f453-497a-9b6d-874d46273cd8",
+  "slug": "sverlo-7-7mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00077",
+  "name": "Сверло 7.7мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00077",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 2,
+  "orderNote": null,
+  "specs": {
+   "Марка стали": "Р6М5К5",
+   "Класс точности": "А1",
+   "Диаметр": "7.7 мм",
+   "Хвостовик": "Цилиндрический"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "5a752b15-904b-4170-bfd0-6f44676554ae",
+  "slug": "sverlo-12-1mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00121",
+  "name": "Сверло 12.1мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00121",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Диаметр": "12.1 мм",
+   "Хвостовик": "Цилиндрический",
+   "Класс точности": "А1",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ },
+ {
+  "id": "8b287fa6-90c7-4704-9eb1-d16f8b4a118c",
+  "slug": "sverlo-14-75mm-ch-vyshlifovannoe-klass-a1-r6m5k5-m35-dc00147",
+  "name": "Сверло 14.75мм цх вышлифованное Класс А1 Р6М5К5/M35",
+  "brand": null,
+  "sku": "dc00147",
+  "root": "metallorezhushchii-instrument",
+  "section": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "category": "Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "categoryTrail": "Металлорежущий инструмент > Сверла > Сверла с цилиндрическим хвостовиком класс А1 КОБАЛЬТ",
+  "stock": 1,
+  "orderNote": null,
+  "specs": {
+   "Класс точности": "А1",
+   "Диаметр": "14.75 мм",
+   "Хвостовик": "Цилиндрический",
+   "Марка стали": "Р6М5К5"
+  },
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "old": {
+   "descriptionShort": null,
+   "descriptionFull": null,
+   "seoTitle": null,
+   "seoDescription": null
+  }
+ }
+]
