@@ -1,7 +1,7 @@
 // node --experimental-strip-types --test server/utils/*.test.ts (npm test)
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { enrichCategoryMetaDescription, enrichProductMetaDescription } from '../../app/utils/product-snippet.ts'
+import { enrichCategoryMetaDescription, enrichProductMetaDescription, representativeMinPrice } from '../../app/utils/product-snippet.ts'
 
 test('adds price and stock to custom seoDescription while staying within 160 chars', () => {
   const src =
@@ -57,4 +57,18 @@ test('category description is left alone without a price or when it names one', 
   assert.equal(enrichCategoryMetaDescription(src, 0), src)
   const priced = 'Автосканеры от 300 BYN. Доставка по Беларуси.'
   assert.equal(enrichCategoryMetaDescription(priced, 15), priced)
+})
+
+test('a spare part does not become the price of the category', () => {
+  assert.equal(representativeMinPrice(1, [300, 450, null, 900]), null)
+  assert.equal(representativeMinPrice(21, [21, 60, 95]), 21)
+  assert.equal(representativeMinPrice(15, []), 15)
+  assert.equal(representativeMinPrice(undefined, [10]), null)
+})
+
+test('a long text is cut at a sentence, not mid-phrase', () => {
+  const src = 'Б/у четырёхстоечные подъёмники для СТО и гаража, в том числе под сход-развал. Рядом — новые двух- и четырёхстоечные. По счёту для организаций и ИП.'
+  const out = enrichCategoryMetaDescription(src, 7500)
+  assert.ok(out.length <= 160 && !out.includes('…'), out)
+  assert.ok(out.endsWith('четырёхстоечные. Цены от 7 500 BYN.'), out)
 })

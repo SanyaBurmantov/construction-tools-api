@@ -78,7 +78,10 @@ export function useCatalogSeo(input: {
     if (!current) return 'Каталог инструментов, крепежа и расходников с фильтрами по категориям, брендам и цене.'
     const written = writtenCategorySeo(current.seoDescription, current.name, SEO_DESCRIPTION_MIN)
     const pageNote = page.value > 1 ? ` Страница ${page.value}.` : ''
-    if (written) return enrichCategoryMetaDescription(written, priceRange.value?.min) + pageNote
+    if (written) {
+      const min = representativeMinPrice(priceRange.value?.min, (products.value?.data ?? []).map(p => p.priceValue))
+      return enrichCategoryMetaDescription(written, min) + pageNote
+    }
     const from = priceRange.value?.min ? `, цены от ${formatPrice(priceRange.value.min, 'BYN')}` : ''
     return `${titleName.value} — ${pluralize(current.productCount, 'product')} в каталоге Gost.by${from}. `
       + `Оплата по счёту для организаций, доставка по Беларуси, самовывоз в Витебске.${pageNote}`

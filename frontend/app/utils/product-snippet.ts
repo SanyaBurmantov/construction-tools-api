@@ -57,6 +57,21 @@ export function enrichCategoryMetaDescription(
   return price ? withOfferText(base, `Цены от ${price}.`) : base
 }
 
+/**
+ * Минимальная цена раздела, если она похожа на цену его товаров. Одна заглушка
+ * за рубль среди стеллажей давала сниппет «Стеллажи… Цены от 1 BYN» (28.12):
+ * ниже пятой части медианы первой страницы цену не называем.
+ */
+export function representativeMinPrice(
+  min: number | null | undefined,
+  pagePrices: Array<number | null | undefined>,
+): number | null {
+  if (!min) return null
+  const prices = pagePrices.filter((p): p is number => !!p && p > 0).sort((a, b) => a - b)
+  const median = prices[Math.floor(prices.length / 2)]
+  return median && min < median / 5 ? null : min
+}
+
 /** Дописывает цену/наличие, укладываясь в MAX_LENGTH: сначала ужимает условия, потом текст. */
 function withOfferText(base: string, offerText: string): string {
   const direct = `${base} ${offerText}`
@@ -76,5 +91,8 @@ function withOfferText(base: string, offerText: string): string {
   }
 
   const headMax = Math.max(40, MAX_LENGTH - offerText.length - 1)
+  // Целые предложения лучше обрывка «По счёту для…», если от текста остаётся большая часть.
+  const sentences = (body || base).slice(0, headMax).match(/^.*[.!?](?=\s|$)/u)?.[0]
+  if (sentences && sentences.length >= headMax * 0.6) return `${sentences} ${offerText}`
   return `${truncateAtWord(body || base, headMax)} ${offerText}`
 }
