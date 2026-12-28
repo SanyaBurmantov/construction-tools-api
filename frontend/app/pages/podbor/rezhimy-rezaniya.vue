@@ -58,7 +58,7 @@ const table = entries(MATERIALS).map(({ value, label }) => ({
 </script>
 
 <template>
-  <div class="cutting-page">
+  <div class="calc-page">
     <UiBreadcrumbs :items="[{ label: 'Главная', to: '/' }, { label: 'Подбор по размеру', to: '/podbor' }, { label: 'Режимы резания' }]" />
     <header>
       <h1>Калькулятор режимов резания</h1>
@@ -117,7 +117,7 @@ const table = entries(MATERIALS).map(({ value, label }) => ({
 
     <section class="card text">
       <h2>Скорость резания: таблица, м/мин</h2>
-      <div class="table">
+      <div class="table" style="--table-width: 860px">
         <table>
           <thead>
             <tr>
@@ -150,148 +150,4 @@ const table = entries(MATERIALS).map(({ value, label }) => ({
   </div>
 </template>
 
-<style scoped>
-.cutting-page {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-5);
-}
-
-header p {
-  max-width: 760px;
-  margin: var(--space-2) 0 0;
-  color: var(--text-muted);
-}
-
-.card {
-  min-width: 0;
-  padding: var(--space-5);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  background: var(--surface-card);
-}
-
-.card h2 {
-  margin: 0 0 var(--space-3);
-  font-size: var(--text-lg);
-}
-
-.calc {
-  display: grid;
-  gap: var(--space-5);
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-}
-
-.fields {
-  display: grid;
-  align-content: start;
-  gap: var(--space-4);
-  grid-template-columns: 1fr 1fr;
-}
-
-.result {
-  padding: var(--space-5);
-  border-radius: var(--radius-md);
-  background: var(--surface-active);
-}
-
-.result p {
-  margin: 0;
-}
-
-.main span {
-  display: block;
-  color: var(--text-muted);
-  font-size: var(--text-sm);
-}
-
-.main strong {
-  color: var(--text-strong);
-  font-size: var(--text-2xl);
-  font-variant-numeric: tabular-nums;
-}
-
-dl {
-  margin: var(--space-4) 0;
-}
-
-dl div {
-  display: flex;
-  justify-content: space-between;
-  padding: var(--space-2) 0;
-  border-top: 1px solid var(--border-subtle);
-  gap: var(--space-3);
-}
-
-dt {
-  color: var(--text-muted);
-}
-
-dd {
-  margin: 0;
-  font-weight: 700;
-  text-align: right;
-}
-
-.result .note {
-  margin-top: var(--space-2);
-  color: var(--text-muted);
-  font-size: var(--text-sm);
-}
-
-.links {
-  display: flex;
-  flex-wrap: wrap;
-  margin-bottom: var(--space-4);
-  gap: var(--space-3);
-}
-
-.table {
-  overflow-x: auto;
-}
-
-table {
-  width: 100%;
-  min-width: 860px;
-  border-collapse: collapse;
-  font-size: var(--text-sm);
-}
-
-th,
-td {
-  padding: var(--space-2) var(--space-3);
-  border-bottom: 1px solid var(--border-subtle);
-  text-align: left;
-}
-
-td {
-  white-space: nowrap;
-}
-
-.text p,
-.text li {
-  max-width: 75ch;
-  line-height: 1.6;
-}
-
-.text h2:not(:first-child) {
-  margin-top: var(--space-5);
-}
-
-.text a {
-  color: var(--text-link);
-  font-weight: 600;
-}
-
-@media (max-width: 900px) {
-  .calc {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-@media (max-width: 480px) {
-  .fields {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-</style>
+<style scoped lang="scss" src="~/assets/scss/calculator.scss"></style>

@@ -16,6 +16,16 @@ const WITH_CUTTING_DATA = [
   'metchiki', 'plastiny-tverdosplavnye', 'tokarnye-derzhavki',
 ]
 
+/** Крепёж продают и штуками, и на вес: рядом нужен пересчёт. */
+const WITH_WEIGHT = [
+  'krepezh', 'metricheskii-krepezh', 'nerzhaveyushchii-krepezh', 'bolty-vinty-shpilki', 'gaiki-shaiby',
+  'bolt-shestigrannyi-din-933-prochnost-5-8', 'bolt-shestigrannyi-din-933-prochnost-8-8', 'bolt-shestigrannyi-din-933-a2',
+  'bolt-shestigrannyi-5-8-vesovoi', 'bolt-shestigrannyi-8-8-vesovoi', 'bolt-shestigrannyi-gost-7798-70-prochnost-10-9',
+  'gaika-shestigrannaya-din-934-prochnost-6', 'gaika-shestigrannaya-din-934-prochnost-8', 'gaika-shestigrannaya-din-934-a2',
+  'gaika-shestigrannaya-6-vesovaya', 'gaika-shestigrannaya-8-vesovaya', 'shaiba-ploskaya-din-125', 'shaiba-ploskaya-din-125-a2',
+  'shaiba-ploskaya-vesovaya', 'shpilka-rezbovaya-din-975', 'shpilka-rezbovaya-din-976-a2',
+]
+
 const { apiBase } = useSite()
 const { data: families } = await useAsyncData<SizeFamily[]>(
   () => `size-links:${props.category}`,
@@ -37,6 +47,9 @@ const { data: families } = await useAsyncData<SizeFamily[]>(
   </nav>
   <NuxtLink v-if="WITH_CUTTING_DATA.includes(category)" to="/podbor/rezhimy-rezaniya" class="calculator">
     Калькулятор режимов резания: обороты и подача →
+  </NuxtLink>
+  <NuxtLink v-if="WITH_WEIGHT.includes(category)" to="/podbor/ves-krepezha" class="calculator">
+    Калькулятор веса крепежа: килограммы и штуки →
   </NuxtLink>
 </template>
 

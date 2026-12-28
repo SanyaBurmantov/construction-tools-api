@@ -21,7 +21,10 @@ if (error.value) throw apiUnavailableError(error.value)
     </header>
     <section>
       <h2>Расчёт</h2>
-      <NuxtLink to="/podbor/rezhimy-rezaniya" class="calc-link">Калькулятор режимов резания: обороты и подача</NuxtLink>
+      <ul>
+        <li><NuxtLink to="/podbor/rezhimy-rezaniya">Калькулятор режимов резания: обороты и подача</NuxtLink></li>
+        <li><NuxtLink to="/podbor/ves-krepezha">Калькулятор веса крепежа: килограммы и штуки</NuxtLink></li>
+      </ul>
     </section>
     <section v-for="family in families" :key="family.family">
       <h2>{{ family.title }}</h2>
@@ -78,8 +81,7 @@ li {
   gap: var(--space-3);
 }
 
-li a,
-.calc-link {
+li a {
   color: var(--text-link);
 }
 
