@@ -43,3 +43,42 @@ describe('TrafficService.record — what is kept as the referrer', () => {
     ).toBe('https://gost.by/catalog/old?a=1');
   });
 });
+
+describe('TrafficService.recordContact', () => {
+  const create = jest.fn();
+  const findFirst = jest.fn().mockResolvedValue({ source: 'google / organic' });
+  const service = new TrafficService({
+    contactClick: { create },
+    pageView: { findFirst },
+  } as never);
+  const dto = {
+    channel: 'viber' as const,
+    path: '/product/x?from=1',
+    visitorId: '5f0c1b52-6a3c-4f0e-9a55-0f6f4a1f2c11',
+  };
+
+  beforeEach(() => create.mockClear());
+
+  it('страница без параметров и источник визита', async () => {
+    await service.recordContact(
+      dto,
+      'Mozilla/5.0 (Windows NT 10.0) Chrome/120',
+    );
+    expect(create).toHaveBeenCalledWith({
+      data: expect.objectContaining({
+        channel: 'viber',
+        path: '/product/x',
+        source: 'google / organic',
+      }) as unknown,
+    });
+  });
+
+  it('робота и админку не считает', async () => {
+    await service.recordContact(dto, 'Googlebot/2.1');
+    await service.recordContact(
+      { ...dto, path: '/admin/orders' },
+      'Mozilla/5.0 (Windows NT 10.0) Chrome/120',
+    );
+    expect(create).not.toHaveBeenCalled();
+  });
+});

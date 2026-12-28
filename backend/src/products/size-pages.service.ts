@@ -5,6 +5,7 @@ import { recommendationCard } from './relations/recommendations.service';
 import { RECOMMENDATION_CARD_SELECT } from './relations/relation-select';
 import {
   buildSizePages,
+  sameThread,
   SIZE_FAMILIES,
   SIZE_PREFIXES,
   type SizeFamily,
@@ -57,7 +58,8 @@ export class SizePagesService {
   }
 
   async get(slug: string, page: number) {
-    const found = (await this.all()).find((row) => row.slug === slug);
+    const all = await this.all();
+    const found = all.find((row) => row.slug === slug);
     const total = found?.ids.length ?? 0;
     const pages = Math.ceil(total / PAGE_SIZE);
     if (!found || page > pages) throw new NotFoundException('Нет страницы');
@@ -77,6 +79,7 @@ export class SizePagesService {
       ...facts,
       familyTitle: SIZE_FAMILIES[facts.family].title,
       categorySlug: SIZE_FAMILIES[facts.family].categories[0],
+      sameThread: sameThread(all, slug),
       pair:
         pair && pairIds.length
           ? {

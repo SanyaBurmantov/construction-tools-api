@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { MetrikaReport, MetrikaStatus, TrafficDevice, TrafficReport } from '~/types/api'
+import type { ContactReport, MetrikaReport, MetrikaStatus, TrafficDevice, TrafficReport } from '~/types/api'
 import {
   DEVICE_LABELS,
   formatChange,
@@ -18,6 +18,7 @@ definePageMeta({ layout: 'admin' })
  */
 const { adminFetch, errorMessage } = useAdminApi()
 const own = ref<TrafficReport | null>(null)
+const contacts = ref<ContactReport | null>(null)
 const metrika = ref<MetrikaReport | null>(null)
 const metrikaStatus = ref<MetrikaStatus | null>(null)
 const loading = ref(true)
@@ -49,11 +50,13 @@ async function load(refresh = false) {
   loading.value = true
   loadError.value = ''
   try {
-    const [ownReport] = await Promise.all([
+    const [ownReport, contactReport] = await Promise.all([
       adminFetch<TrafficReport>('/traffic/report'),
+      adminFetch<ContactReport>('/traffic/contacts'),
       loadMetrika(refresh),
     ])
     own.value = ownReport
+    contacts.value = contactReport
     if (!sourceChosen && metrikaStatus.value?.configured && !metrikaStatus.value.error) source.value = 'metrika'
   }
   catch (error) {
@@ -76,6 +79,12 @@ const report = computed<TrafficReport | null>(() => {
   const m = metrika.value
   return m && 'summary' in m ? m : null
 })
+
+const CHANNEL_LABELS: Record<string, string> = { phone: 'Телефон', viber: 'Viber', telegram: 'Telegram', whatsapp: 'WhatsApp', email: 'Почта' }
+const contactColumns = (title: string) => [
+  { key: 'key', label: title },
+  { key: 'people', label: 'Людей', align: 'right' as const },
+]
 
 const tokenInput = ref('')
 const savingToken = ref(false)
@@ -256,7 +265,27 @@ function referrerLabel(referrer: string | null): string {
 
     <UiSkeleton v-if="loading && !report" height="480px" radius="var(--radius-md)" />
 
-    <template v-else-if="report && summary">
+    <UiCard v-if="contacts" title="Обращения, 30 дней">
+      <section class="stats">
+        <UiStat label="Нажали на контакт" :value="formatCount(contacts.total)" hint="телефон, мессенджер или почта; один человек в день — один раз" />
+        <UiStat label="Заявки" :value="formatCount(contacts.leads)" hint="формы и коммерческие предложения" />
+        <UiStat label="Заказы" :value="formatCount(contacts.orders)" hint="оформлены на сайте" />
+      </section>
+      <div class="contact-tables">
+        <UiTable :columns="contactColumns('Чем')" :rows="contacts.channels" row-key="key" empty-text="Пока никто.">
+          <template #cell-key="{ row }">{{ CHANNEL_LABELS[row.key] ?? row.key }}</template>
+        </UiTable>
+        <UiTable :columns="contactColumns('Откуда пришли')" :rows="contacts.sources" row-key="key" empty-text="Пока никто." />
+        <UiTable :columns="contactColumns('С какой страницы')" :rows="contacts.pages" row-key="key" empty-text="Пока никто.">
+          <template #cell-key="{ row }"><NuxtLink :to="row.key" target="_blank">{{ row.key }}</NuxtLink></template>
+        </UiTable>
+      </div>
+      <p class="admin-muted note">
+        Нажатие — ещё не разговор: дозвонились ли, сайт не знает. Считаем с конца декабря 2026, админы и роботы не входят.
+      </p>
+    </UiCard>
+
+    <template v-if="report && summary">
       <UiAlert v-if="source === 'own' && !summary.last30.views" tone="info">
         Статистика собирается с 5 ноября 2026: каждый показ страницы реальному посетителю (роботы и
         админы не считаются). Графики заполнятся по мере визитов.
@@ -397,6 +426,13 @@ function referrerLabel(referrer: string | null): string {
 </template>
 
 <style scoped>
+.contact-tables {
+  display: grid;
+  margin-top: var(--space-4);
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
 .stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));

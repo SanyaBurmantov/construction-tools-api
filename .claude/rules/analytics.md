@@ -134,6 +134,13 @@ Request timing and SLOs, pg_stat_statements, facets cache, our page-view counter
   be named after the fact. Before taking such a page as a winner
   (`/traffic-polish`), check it against Metrika.
 
+- **Обращения** (28.12, `ContactClick`, `/admin/traffic` → «Обращения, 30
+  дней»): клики по телефону, Viber, Telegram и почте — то, ради чего сайт
+  работает; в заказах и заявках их не видно. Пишет `POST /traffic/contacts`
+  (`plugins/metrika-goals.client.ts` + `utils/contact-channel.ts`), согласие
+  на cookie не нужно — как у просмотров. Источник — с первой страницы визита.
+  Считаются люди за день, а не нажатия. Клик — ещё не разговор.
+
 - **Metrika goals and e-commerce** (`utils/metrika.ts`, 05.11 — ads learn
   from orders, not clicks). **Metrika loads only after consent** (06.11,
   Закон № 99-З): the head snippet only defines `window.__gostMetrika()` and

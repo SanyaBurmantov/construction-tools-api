@@ -2,7 +2,7 @@
 import type { SizePage } from '~/types/api'
 
 /**
- * Страница «по размеру»: пластины CNMG 1204, метчики М10, цанги ER32, BT40.
+ * Страница «по размеру»: пластины CNMG 1204, метчики М10, болты М10, цанги ER32, BT40.
  * Собирается бэкендом из товара в наличии (`products/size-pages.ts`).
  */
 definePageMeta({ validate: route => /^[a-z0-9-]{1,80}$/.test(String(route.params.slug)) })
@@ -38,6 +38,8 @@ useHead(() => ({ link: [{ rel: 'canonical', href: absoluteUrl(path.value) }] }))
 
 const pageHref = (next: number) =>
   router.resolve({ query: { page: next > 1 ? String(next) : undefined } }).href
+/** Крепёж продают и на вес: рядом нужен пересчёт. */
+const WEIGHED = ['bolts', 'nuts', 'washers', 'studs']
 const message = computed(() => `Здравствуйте! Нужны: ${data.value?.h1}. Количество и марка:`)
 </script>
 
@@ -57,6 +59,7 @@ const message = computed(() => `Здравствуйте! Нужны: ${data.val
       <div class="text">
         <p v-for="line in data.text" :key="line">{{ line }}</p>
         <NuxtLink :to="`/catalog/${data.categorySlug}`">Весь раздел с фильтрами →</NuxtLink>
+        <NuxtLink v-if="WEIGHED.includes(data.family)" to="/podbor/ves-krepezha">Сколько штук в килограмме →</NuxtLink>
       </div>
       <div v-if="data.table" class="table u-scroll">
         <table>
@@ -71,6 +74,11 @@ const message = computed(() => `Здравствуйте! Нужны: ${data.val
         </table>
       </div>
     </section>
+
+    <nav v-if="data.sameThread?.length" class="same" aria-label="Та же резьба">
+      <span>Та же резьба:</span>
+      <NuxtLink v-for="item in data.sameThread" :key="item.slug" :to="`/podbor/${item.slug}`">{{ item.h1 }}</NuxtLink>
+    </nav>
 
     <div class="product-grid">
       <ProductCatalogCard v-for="product in data.data" :key="product.id" :product="product" />
@@ -129,8 +137,23 @@ const message = computed(() => `Здравствуйте! Нужны: ${data.val
 }
 
 .text a {
+  display: block;
   color: var(--text-link);
   font-weight: 600;
+}
+
+.same {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+}
+
+.same span {
+  color: var(--text-muted);
+}
+
+.same a {
+  color: var(--text-link);
 }
 
 .table {

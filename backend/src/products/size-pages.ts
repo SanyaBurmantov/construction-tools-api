@@ -1,4 +1,15 @@
-import { type ToolPair, tapDrill, toolPairs } from './relations/tool-pairs';
+import { FASTENER_READERS } from './fastener-pages';
+import { tapDrill, toolPairs } from './relations/tool-pairs';
+import {
+  COARSE,
+  comma,
+  type Facts,
+  list,
+  numbers,
+  positions,
+  type SizeItem,
+  type SizeReader,
+} from './size-page-parts';
 
 /**
  * Страницы «по размеру»: /podbor/plastiny-cnmg-1204, /podbor/metchiki-m10,
@@ -7,22 +18,20 @@ import { type ToolPair, tapDrill, toolPairs } from './relations/tool-pairs';
  * среди 809.
  *
  * Собираются из названий товара в наличии: меньше MIN_ITEMS позиций — страницы
- * нет. Поэтому списка размеров в коде нет, и мёртвая страница не появится.
+ * нет. Крепёж по резьбе (болты М10, гайки М8) — в fastener-pages.ts. Поэтому списка размеров в коде нет, и мёртвая страница не появится.
  */
-export type SizeItem = { id: string; name: string; stockQuantity: number };
-
-type Table = { head: string[]; rows: string[][] };
-type Facts = {
-  h1: string;
-  family: SizeFamily;
-  text: string[];
-  table: Table | null;
-  seoTitle: string;
-  seoDescription: string;
-  /** Что берут вместе: державки к пластинам, патроны к цангам. */
-  pair: ToolPair | null;
-};
-export type SizeFamily = 'inserts' | 'taps' | 'burrs' | 'collets' | 'cones';
+export type SizeFamily =
+  | 'inserts'
+  | 'taps'
+  | 'burrs'
+  | 'collets'
+  | 'cones'
+  | 'bolts'
+  | 'nuts'
+  | 'washers'
+  | 'screws'
+  | 'studs'
+  | 'rivetNuts';
 export type SizePage = Facts & { slug: string; ids: string[] };
 
 /** Семейства: название и разделы каталога, где стоят ссылки на страницы. */
@@ -50,6 +59,50 @@ export const SIZE_FAMILIES: Record<
     title: 'Оснастка по конусу шпинделя',
     categories: ['stanochnaya-osnastka-i-prisposobleniya', 'patrony-cangovye'],
   },
+  bolts: {
+    title: 'Болты по резьбе',
+    categories: [
+      'metricheskii-krepezh',
+      'bolt-shestigrannyi-din-933-prochnost-5-8',
+      'bolt-shestigrannyi-din-933-prochnost-8-8',
+      'bolt-shestigrannyi-gost-7798-70-prochnost-10-9',
+    ],
+  },
+  nuts: {
+    title: 'Гайки по резьбе',
+    categories: [
+      'metricheskii-krepezh',
+      'gaika-shestigrannaya-din-934-prochnost-6',
+      'gaika-shestigrannaya-din-934-prochnost-8',
+      'gaika-so-stopornym-kolcom-din-985',
+    ],
+  },
+  washers: {
+    title: 'Шайбы по резьбе',
+    categories: [
+      'metricheskii-krepezh',
+      'shaiba-ploskaya-din-125',
+      'shaiba-uvelichennaya-din-9021',
+      'shaiba-grover-din-127',
+    ],
+  },
+  screws: {
+    title: 'Винты по резьбе',
+    categories: [
+      'metricheskii-krepezh',
+      'vint-s-vnutrennim-shestigrannikom-din-912',
+      'vint-s-potainoi-golovkoi-din-965',
+      'vint-s-polusfericheskoi-golovkoi-din-7985',
+    ],
+  },
+  studs: {
+    title: 'Резьбовые шпильки по резьбе',
+    categories: ['metricheskii-krepezh', 'shpilka-rezbovaya-din-975'],
+  },
+  rivetNuts: {
+    title: 'Резьбовые заклёпки по резьбе',
+    categories: ['zaklepki', 'zaklepka-rezbovaya-cilindricheskii-bortik'],
+  },
 };
 
 export const MIN_ITEMS = 5;
@@ -62,25 +115,13 @@ export const SIZE_PREFIXES = [
   'Патрон',
   'Оправка',
   'Втулка переходная',
+  'Болт ',
+  'Гайка ',
+  'Шайба ',
+  'Винт ',
+  'Шпилька резьбовая',
+  'Заклепка резьбовая',
 ];
-
-const comma = (value: number | string) => String(value).replace('.', ',');
-/** «0,4; 0,8 и 1,2»: между дробями запятая путает. */
-const list = (values: string[]) =>
-  values.length < 2
-    ? values.join('')
-    : `${values.slice(0, -1).join(values.some((v) => v.includes(',')) ? '; ' : ', ')} и ${values.at(-1)}`;
-const numbers = (values: number[]) =>
-  [...new Set(values)].sort((a, b) => a - b);
-function plural(count: number, one: string, few: string, many: string) {
-  const tens = count % 100;
-  const ones = count % 10;
-  if (tens > 10 && tens < 20) return `${count} ${many}`;
-  if (ones === 1) return `${count} ${one}`;
-  return `${count} ${ones > 1 && ones < 5 ? few : many}`;
-}
-const positions = (count: number) =>
-  plural(count, 'позиция', 'позиции', 'позиций');
 
 /* ---- Пластины -------------------------------------------------------- */
 
@@ -175,31 +216,6 @@ function insertPage(name: string) {
 /* ---- Метчики --------------------------------------------------------- */
 
 const TAP = /^Метчик\D*?\s[МM](\d+(?:[.,]\d+)?)х(\d+(?:[.,]\d+)?)(?![\d.,])/;
-const COARSE: Record<number, number> = {
-  2: 0.4,
-  2.5: 0.45,
-  3: 0.5,
-  4: 0.7,
-  5: 0.8,
-  6: 1,
-  7: 1,
-  8: 1.25,
-  10: 1.5,
-  12: 1.75,
-  14: 2,
-  16: 2,
-  18: 2.5,
-  20: 2.5,
-  22: 2.5,
-  24: 3,
-  27: 3,
-  30: 3.5,
-  33: 3.5,
-  36: 4,
-  39: 4,
-  42: 4.5,
-  48: 5,
-};
 const parse = (text: string) => Number(text.replace(',', '.'));
 
 function tapPage(name: string) {
@@ -475,7 +491,26 @@ function conePage(name: string) {
   };
 }
 
-const READERS = [insertPage, tapPage, burrPage, colletPage, conePage];
+const READERS: SizeReader[] = [
+  insertPage,
+  tapPage,
+  burrPage,
+  colletPage,
+  conePage,
+  ...FASTENER_READERS,
+];
+
+/** «m10» из bolty-m10: по нему связаны болты, гайки, шайбы и метчики. */
+const threadOf = (slug: string) => /-(m\d+(?:-\d+)?)$/.exec(slug)?.[1];
+
+/** Страницы той же резьбы: к болтам М10 — гайки, шайбы и метчики М10. */
+export function sameThread(pages: SizePage[], slug: string) {
+  const thread = threadOf(slug);
+  if (!thread) return [];
+  return pages
+    .filter((page) => page.slug !== slug && threadOf(page.slug) === thread)
+    .map((page) => ({ slug: page.slug, h1: page.h1 }));
+}
 
 export function buildSizePages(items: SizeItem[]): SizePage[] {
   const groups = new Map<
@@ -496,7 +531,11 @@ export function buildSizePages(items: SizeItem[]): SizePage[] {
     .filter(([, group]) => group.items.length >= MIN_ITEMS)
     .map(([slug, group]) => {
       const sorted = group.items.sort(
-        (a, b) => b.stockQuantity - a.stockQuantity || (a.id < b.id ? -1 : 1),
+        // Остатка крепежа поставщик не даёт: там порядок — по длине из названия.
+        (a, b) =>
+          b.stockQuantity - a.stockQuantity ||
+          a.name.localeCompare(b.name, 'ru', { numeric: true }) ||
+          (a.id < b.id ? -1 : 1),
       );
       return {
         slug,

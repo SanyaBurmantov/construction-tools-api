@@ -1,4 +1,5 @@
-import { buildSizePages, type SizeItem } from './size-pages';
+import type { SizeItem } from './size-page-parts';
+import { buildSizePages, sameThread } from './size-pages';
 
 const items = (names: string[]): SizeItem[] =>
   names.map((name, i) => ({ id: `p${i}`, name, stockQuantity: i }));
@@ -76,5 +77,48 @@ describe('buildSizePages', () => {
         (page) => page.slug,
       ),
     ).toEqual(['osnastka-bt40', 'osnastka-sk40']);
+  });
+
+  it('болты М10: виды и длины, М100 и гайки не примешиваются', () => {
+    const pages = buildSizePages(
+      items([
+        'Болт М10х20 мм шестигр., цинк, кл.пр. 8.8, DIN 933 (20 кг) STARFIX',
+        'Болт М10х100 мм шестигр., цинк, кл.пр. 8.8, DIN 933 (5 шт в зип-локе) STARFIX',
+        'Болт М10х50 шестигр., нерж.сталь (А2), DIN 933 (50 шт в уп.)',
+        'Болт мебельный М10х60 мм с квадратом, DIN 603 (5 кг) STARFIX',
+        'Болт М10х70 мм шестигр. с гайкой и шайбами (2 шт в зип-локе) STARFIX',
+        'Болт М100х70 мм шестигр., DIN 933',
+        'Болт Fischer FCSN FUS 50шт (92961)',
+        ...Array.from(
+          { length: 5 },
+          (_, i) => `Гайка М10 шестигр., цинк, кл.пр. 8, DIN 934 (${i} кг)`,
+        ),
+      ]),
+    );
+    expect(pages.map((page) => page.slug)).toEqual(['bolty-m10', 'gaiki-m10']);
+    expect(pages[0].table?.rows[0]).toEqual([
+      'Шестигранный, DIN 933, класс 8.8',
+      '20–100 мм',
+      '2 позиции',
+    ]);
+    expect(pages[0].text.join(' ')).toContain('17 мм по DIN и 16 мм по ISO');
+    expect(pages[0].text.join(' ')).toContain('Отверстие под болт — 11 мм');
+    expect(
+      new RegExp(pages[0].pair!.pattern).test('Гайка М10/13 врезная'),
+    ).toBe(true);
+    expect(sameThread(pages, 'bolty-m10')).toEqual([
+      { slug: 'gaiki-m10', h1: 'Гайки М10' },
+    ]);
+  });
+
+  it('без остатка порядок — по длине, а не по id', () => {
+    const [page] = buildSizePages(
+      [100, 20, 50, 30, 8].map((length, i) => ({
+        id: `p${i}`,
+        name: `Болт М6х${length} мм шестигр., DIN 933`,
+        stockQuantity: 0,
+      })),
+    );
+    expect(page.ids).toEqual(['p4', 'p1', 'p3', 'p2', 'p0']);
   });
 });

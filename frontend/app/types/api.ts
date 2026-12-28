@@ -516,6 +516,16 @@ export type TrafficReport = {
   recentNotFound: Array<{ id: string, createdAt: string, path: string, referrer: string | null, device: TrafficDevice, isEntry: boolean }>
 }
 
+/** `/admin/traffic/contacts` — обращения за 30 дней; люди, а не клики. */
+export type ContactReport = {
+  total: number
+  leads: number
+  orders: number
+  channels: Array<{ key: string, people: number }>
+  pages: Array<{ key: string, people: number }>
+  sources: Array<{ key: string, people: number }>
+}
+
 /** `/admin/traffic/metrika` — the same report read from Yandex Metrika. */
 export type MetrikaReport =
   | { configured: false, counterId: string }
@@ -612,7 +622,7 @@ export interface SizeFamily {
   pages: Array<{ slug: string, h1: string, count: number }>
 }
 
-/** `/podbor/<slug>` — пластины CNMG 1204, метчики М10, цанги ER32. */
+/** `/podbor/<slug>` — пластины CNMG 1204, метчики М10, болты М10, цанги ER32. */
 export interface SizePage extends Paginated<CatalogProduct> {
   slug: string
   h1: string
@@ -624,4 +634,6 @@ export interface SizePage extends Paginated<CatalogProduct> {
   seoTitle: string
   seoDescription: string
   pair: { title: string, products: CatalogProduct[] } | null
+  /** Та же резьба: к болтам М10 — гайки, шайбы и метчики М10. */
+  sameThread?: Array<{ slug: string, h1: string }>
 }

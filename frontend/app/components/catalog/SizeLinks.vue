@@ -8,6 +8,11 @@ const props = defineProps<{ category: string }>()
 const WITH_SIZES = [
   'plastiny-tverdosplavnye', 'tokarnye-derzhavki', 'metchiki', 'plashki', 'frezy-borfrezy',
   'cangi', 'patrony-cangovye', 'stanochnaya-osnastka-i-prisposobleniya',
+  'metricheskii-krepezh', 'zaklepki', 'zaklepka-rezbovaya-cilindricheskii-bortik', 'shpilka-rezbovaya-din-975',
+  'bolt-shestigrannyi-din-933-prochnost-5-8', 'bolt-shestigrannyi-din-933-prochnost-8-8', 'bolt-shestigrannyi-gost-7798-70-prochnost-10-9',
+  'gaika-shestigrannaya-din-934-prochnost-6', 'gaika-shestigrannaya-din-934-prochnost-8', 'gaika-so-stopornym-kolcom-din-985',
+  'shaiba-ploskaya-din-125', 'shaiba-uvelichennaya-din-9021', 'shaiba-grover-din-127',
+  'vint-s-vnutrennim-shestigrannikom-din-912', 'vint-s-potainoi-golovkoi-din-965', 'vint-s-polusfericheskoi-golovkoi-din-7985',
 ]
 
 /** Разделы, где к инструменту сразу нужны обороты и подача. */
@@ -39,7 +44,7 @@ const { data: families } = await useAsyncData<SizeFamily[]>(
 <template>
   <nav v-for="family in families" :key="family.family" class="sizes" :aria-label="family.title">
     <span class="label">{{ family.title }}</span>
-    <div class="chips">
+    <div class="chips u-scroll">
       <NuxtLink v-for="item in family.pages" :key="item.slug" :to="`/podbor/${item.slug}`" class="chip">
         {{ item.h1.replace(/: патроны и оправки$/, '') }} <span>{{ item.count }}</span>
       </NuxtLink>
@@ -68,14 +73,16 @@ const { data: families } = await useAsyncData<SizeFamily[]>(
   text-transform: uppercase;
 }
 
+/* Одна строка на семейство: у крепежа их пять, и товары уехали бы за экран. */
 .chips {
   display: flex;
-  flex-wrap: wrap;
+  overflow-x: auto;
   gap: var(--space-2);
 }
 
 .chip {
   display: inline-flex;
+  flex-shrink: 0;
   align-items: center;
   padding: var(--space-1) var(--space-3);
   border: 1px solid var(--border-subtle);

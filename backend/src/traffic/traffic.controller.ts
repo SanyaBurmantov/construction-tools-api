@@ -15,7 +15,7 @@ import { IsString, MaxLength } from 'class-validator';
 import { AdminGuard } from '../admin/admin.guard';
 import { SeoAccess } from '../admin/seo-access';
 import { MetrikaService } from './metrika.service';
-import { PageViewDto } from './traffic.dto';
+import { ContactClickDto, PageViewDto } from './traffic.dto';
 import { TrafficService } from './traffic.service';
 
 class MetrikaTokenDto {
@@ -40,6 +40,16 @@ export class TrafficController {
   ) {
     await this.traffic.record(dto, userAgent, forwardedHost || host);
   }
+
+  @Post('contacts')
+  @HttpCode(204)
+  @Throttle({ default: { limit: 30, ttl: 60_000 } })
+  async contact(
+    @Body() dto: ContactClickDto,
+    @Headers('user-agent') userAgent?: string,
+  ) {
+    await this.traffic.recordContact(dto, userAgent);
+  }
 }
 
 @Controller('admin/traffic')
@@ -55,6 +65,13 @@ export class TrafficAdminController {
   @SeoAccess()
   report() {
     return this.traffic.report();
+  }
+
+  /** Обращения за 30 дней: клики по контактам, заявки и заказы. */
+  @Get('contacts')
+  @SeoAccess()
+  contacts() {
+    return this.traffic.contacts();
   }
 
   /**

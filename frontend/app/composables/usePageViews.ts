@@ -1,4 +1,5 @@
-import { pageViewBody } from '~/utils/page-view'
+import type { ContactChannel } from '~/utils/contact-channel'
+import { pageViewBody, visitorHint } from '~/utils/page-view'
 
 /**
  * Sends page views to `POST /traffic/views` (see `utils/page-view.ts`).
@@ -19,5 +20,13 @@ export function usePageViews() {
     await authFetch('/traffic/views', { method: 'POST', body }).catch(() => undefined)
   }
 
-  return { report }
+  /** Клик по телефону, мессенджеру или почте. */
+  async function reportContact(channel: ContactChannel) {
+    const body = { channel, path: window.location.pathname, ...visitorHint() }
+    await whenReady().catch(() => undefined)
+    if (canUseAdmin.value) return
+    await authFetch('/traffic/contacts', { method: 'POST', body, keepalive: true }).catch(() => undefined)
+  }
+
+  return { report, reportContact }
 }

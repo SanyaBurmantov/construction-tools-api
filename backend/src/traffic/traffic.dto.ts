@@ -53,3 +53,30 @@ export class PageViewDto {
   @IsIn(['yclid', 'gclid'])
   click?: 'yclid' | 'gclid';
 }
+
+export const CONTACT_CHANNELS = [
+  'phone',
+  'viber',
+  'telegram',
+  'whatsapp',
+  'email',
+] as const;
+
+/** Клик по телефону, мессенджеру или почте (`plugins/metrika-goals.client.ts`). */
+export class ContactClickDto {
+  @IsIn(CONTACT_CHANNELS)
+  channel!: (typeof CONTACT_CHANNELS)[number];
+
+  @IsString()
+  @MaxLength(2000)
+  @Matches(/^\//)
+  path!: string;
+
+  @IsOptional()
+  @IsUUID()
+  visitorId?: string;
+
+  @IsOptional()
+  @IsBoolean()
+  touch?: boolean;
+}

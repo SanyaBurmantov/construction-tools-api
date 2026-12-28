@@ -72,3 +72,9 @@ export function pageViewBody(status: 200 | 404, previousPath?: string): PageView
   }
   return body
 }
+
+/** The id and device hint a contact click carries: the visit is found by it. */
+export const visitorHint = () => ({
+  visitorId: readJson<Stored>(KEY)?.id,
+  touch: navigator.maxTouchPoints > 1,
+})

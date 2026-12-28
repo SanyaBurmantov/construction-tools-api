@@ -1634,6 +1634,23 @@ model PageView {
   @@index([status, createdAt])
 }
 
+/// Клик по телефону, мессенджеру или почте на витрине: так заказывают чаще,
+/// чем через корзину (владелец, 24.12.2026).
+model ContactClick {
+  id        String   @id @default(uuid())
+  createdAt DateTime @default(now())
+  /// `phone` | `viber` | `telegram` | `whatsapp` | `email`.
+  channel   String
+  /// Страница, с которой нажали.
+  path      String
+  visitorId String?
+  device    String
+  /// Источник визита — из его первой страницы (`PageView.source`).
+  source    String?
+
+  @@index([createdAt])
+}
+
 enum PlanKind {
   GOAL
   TASK

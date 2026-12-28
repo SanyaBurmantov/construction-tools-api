@@ -1,7 +1,7 @@
 import { Injectable, Logger } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service';
 import { isOwnHost, trafficSourceLabel } from '../attribution/traffic-source';
-import type { PageViewDto } from './traffic.dto';
+import type { ContactClickDto, PageViewDto } from './traffic.dto';
 import { deviceFromAgent, isBotAgent, type Device } from './visitor-agent';
 import {
   change,
@@ -107,6 +107,75 @@ export class TrafficService {
     } catch (error) {
       this.logger.warn(`Page view not saved: ${String(error)}`);
     }
+  }
+
+  /** Клик по контакту. Источник берётся с первой страницы того же визита. */
+  async recordContact(dto: ContactClickDto, userAgent?: string) {
+    if (isBotAgent(userAgent)) return;
+    const path = dto.path.split(/[?#]/)[0].slice(0, 300);
+    if (path.startsWith('/admin')) return;
+    try {
+      const entry = dto.visitorId
+        ? await this.prisma.pageView.findFirst({
+            where: {
+              visitorId: dto.visitorId,
+              isEntry: true,
+              createdAt: { gte: new Date(Date.now() - 86_400_000) },
+            },
+            orderBy: { createdAt: 'desc' },
+            select: { source: true },
+          })
+        : null;
+      await this.prisma.contactClick.create({
+        data: {
+          channel: dto.channel,
+          path,
+          visitorId: dto.visitorId ?? null,
+          device: deviceFromAgent(userAgent, dto.touch === true),
+          source: entry?.source ?? null,
+        },
+      });
+    } catch (error) {
+      this.logger.warn(`Contact click not saved: ${String(error)}`);
+    }
+  }
+
+  /**
+   * Обращения за 30 дней — цель сайта (звонки и сообщения, а не корзина).
+   * Человек, нажавший «Viber» пять раз, — одно обращение: считаем посетителей
+   * по дням. Заявки и заказы — из своих таблиц.
+   */
+  async contacts(now = new Date()) {
+    const since = new Date(now.getTime() - 30 * 86_400_000);
+    const people = `count(DISTINCT (coalesce("visitorId", id), date_trunc('day', "createdAt")))`;
+    const group = (column: string) =>
+      this.prisma.$queryRawUnsafe<Array<{ key: string; people: bigint }>>(
+        `SELECT coalesce(${column}, 'не определён') AS key, ${people} AS people
+         FROM "ContactClick" WHERE "createdAt" >= $1
+         GROUP BY 1 ORDER BY 2 DESC, 1 LIMIT 15`,
+        since,
+      );
+    const [total, channels, pages, sources, leads, orders] = await Promise.all([
+      this.prisma.$queryRawUnsafe<Array<{ people: bigint }>>(
+        `SELECT ${people} AS people FROM "ContactClick" WHERE "createdAt" >= $1`,
+        since,
+      ),
+      group('channel'),
+      group('path'),
+      group('source'),
+      this.prisma.lead.count({ where: { createdAt: { gte: since } } }),
+      this.prisma.order.count({ where: { createdAt: { gte: since } } }),
+    ]);
+    const plain = (rows: Array<{ key: string; people: bigint }>) =>
+      rows.map((row) => ({ key: row.key, people: Number(row.people) }));
+    return {
+      total: Number(total[0]?.people ?? 0),
+      leads,
+      orders,
+      channels: plain(channels),
+      pages: plain(pages),
+      sources: plain(sources),
+    };
   }
 
   /** Visits, visitors and views in [from, to). */
@@ -376,9 +445,11 @@ export class TrafficService {
   /** Nightly: keeps `TRAFFIC_LOG_TTL_DAYS` (730 — two years, for a year-on-year look). */
   async purgeOld() {
     const days = Number(process.env.TRAFFIC_LOG_TTL_DAYS) || DEFAULT_TTL_DAYS;
-    const { count } = await this.prisma.pageView.deleteMany({
-      where: { createdAt: { lt: new Date(Date.now() - days * 86_400_000) } },
-    });
+    const where = {
+      createdAt: { lt: new Date(Date.now() - days * 86_400_000) },
+    };
+    const { count } = await this.prisma.pageView.deleteMany({ where });
+    await this.prisma.contactClick.deleteMany({ where });
     if (count) this.logger.log(`Traffic log: ${count} old page views removed`);
     return count;
   }
