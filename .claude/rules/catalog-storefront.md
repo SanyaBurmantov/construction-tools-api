@@ -171,12 +171,20 @@ the sum of the root counts from `/categories/tree`, rounded down to thousands
 
 **Default catalogue order: complete cards first.** `Product.listingRank`
 (real photo 2 + description 1; a card with neither but with characteristics
-also gets 1, so a tool holder precedes the screws for it) is recomputed hourly by `ListingRankService`;
+also gets 1, so a tool holder precedes the screws for it; a complete card **in
+stock** gets 4 — since 28.12.2026, «под заказ» used to lead by name: 17 of the
+first 24 in «Съёмники ступицы»; compare with `>= 3`, never `= 3`) is recomputed hourly by `ListingRankService`;
 the default sort and search ties order by it before the name, so the cards
 without a photo or text sink to the end. An explicit sort ignores it.
 Supplier tab labels in front of a description («Файлы BULL Электроинструмент
 Описание: …», «Описание:») are stripped by `stripTabHeaders` in
 `supplier-text.ts`.
+
+**Links in a category text** (28.12.2026): `[текст](/catalog/slug)` in
+`Category.description` becomes a link in «О разделе» (`ArticleInline`, the
+articles' parser). Not in the first paragraph — it is also the plain intro
+under the heading. A list of sections for a buyer who goes elsewhere is
+`category-see-also.ts`.
 
 **SEO bits worth not undoing.** `robots.txt` closes the client-rendered
 private screens (their `noindex` exists only after JS) and has Yandex

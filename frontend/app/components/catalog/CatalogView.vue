@@ -1058,7 +1058,8 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
         <p class="about-eyebrow">О разделе</p>
         <h2>{{ landing ? landing.h1 : category?.name }}</h2>
         <p v-for="(paragraph, index) in descriptionAll" :key="index" :class="{ 'about-lead': index === 0 }">
-          {{ paragraph }}
+          <!-- Ссылки на соседние разделы: [текст](/catalog/slug). -->
+          <ArticleInline :parts="parseInline(paragraph)" />
         </p>
       </div>
 
@@ -1231,6 +1232,12 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
 
 .about-text p:not(.about-eyebrow) + p {
   margin-top: var(--space-3);
+}
+
+.about-text p :deep(a) {
+  color: var(--text-link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 /* The first paragraph is the answer to «что здесь» — it reads first. */

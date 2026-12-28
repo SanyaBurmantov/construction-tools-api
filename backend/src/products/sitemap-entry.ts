@@ -29,7 +29,7 @@ export type SitemapEntry = {
   metal?: true;
 };
 
-/** `listingRank` is photo 2 + description 1 (`ListingRankService`). */
+/** `listingRank` is photo 2 + description 1; in stock it is 4 (`ListingRankService`). */
 export const COMPLETE_CARD_RANK = 3;
 
 export function isCompleteCard(row: {

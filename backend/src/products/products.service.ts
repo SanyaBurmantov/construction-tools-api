@@ -922,8 +922,8 @@ export class ProductService {
     const NULLABLE_SORT_FIELDS = new Set<string>(['priceValue', 'ratingAvg']);
 
     const orderBy: Prisma.ProductOrderByWithRelationInput[] = (() => {
-      // Default order: complete cards (photo, description) first, then by
-      // name — see ListingRankService.
+      // Default order: complete cards (photo, description) first, those in
+      // stock before the ones on order, then by name — see ListingRankService.
       if (!filter.sortBy) return DEFAULT_LISTING_ORDER;
 
       const field = SORT_FIELDS[filter.sortBy];

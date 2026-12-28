@@ -166,7 +166,7 @@ model Product {
   sku                   String?
   barcode               String?
   /// How complete the card is, for the default catalogue order: 2 for a real
-  /// photo + 1 for a description (0–3). Recomputed hourly by
+  /// photo + 1 for a description, + 1 when such a complete card is in stock (0–4). Recomputed hourly by
   /// ListingRankService; a bare card sinks below the ones a buyer can judge.
   listingRank           Int                    @default(0)
   model                 String?
