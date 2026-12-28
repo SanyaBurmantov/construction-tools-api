@@ -5,7 +5,7 @@ title: "Метчики DIN 352, 371, 376, 374 и свёрла DIN 338: что о
 seoTitle: Метчики DIN 371, 376, 352 и свёрла DIN 338 — отличия
 seoDescription: Чем отличаются метчики DIN 352, DIN 371, DIN 376 и DIN 374, какие брать для глухих и сквозных отверстий; свёрла DIN 338, DIN 340, HSS-G и HSS-Co, угол заточки.
 lead: В названиях метчиков и свёрл стоит номер стандарта — по нему сразу видно, ручной это инструмент или машинный, какой у него хвостовик и длина. Расшифровка ходовых стандартов и подсказки по выбору.
-categories: rezbonareznoi-instrument, metalloobrabotka-metchiki-plashki-vorotki, sverla-spiralnye-po-metallu, sverla-po-metallu
+categories: rezbonareznoi-instrument, metchiki, plashki, sverla-spiralnye-po-metallu, sverla-po-metallu
 ---
 ## Метчики: четыре ходовых стандарта
 
