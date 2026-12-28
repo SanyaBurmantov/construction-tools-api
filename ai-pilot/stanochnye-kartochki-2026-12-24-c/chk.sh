@@ -1,0 +1,1 @@
+D=$PWD; for b in "$@"; do (cd ../../backend && TS_NODE_COMPILER_OPTIONS='{"module":"commonjs","moduleResolution":"node"}' npx ts-node --transpile-only ../.claude/skills/claude-edit-products/scripts/https/check.ts $D/batches/$b.json $D/claude/out-$b.json --brief) 2>&1 | grep -v '^WARN' | cut -c1-300 & done; wait
