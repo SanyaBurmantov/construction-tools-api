@@ -60,7 +60,10 @@ test('size pages are listed with their index, or not at all', () => {
   const urls = staticUrls('https://gost.by', { ...snapshot, sizePages: ['metchiki-m10'] }).map(url => url.loc)
   assert.ok(urls.includes('https://gost.by/podbor'))
   assert.ok(urls.includes('https://gost.by/podbor/metchiki-m10'))
-  assert.ok(!staticUrls('https://gost.by', snapshot).some(url => url.loc.includes('/podbor')))
+  const bare = staticUrls('https://gost.by', snapshot).map(url => url.loc)
+  assert.ok(!bare.includes('https://gost.by/podbor') && !bare.some(url => url.includes('/podbor/metchiki')))
+  // Калькулятор от остатков не зависит.
+  assert.ok(bare.includes('https://gost.by/podbor/rezhimy-rezaniya'))
 })
 
 test('/sales leaves the static sitemap while nothing is on sale', () => {
