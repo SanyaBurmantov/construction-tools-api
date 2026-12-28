@@ -1,3 +1,4 @@
+import { crownPage } from './crown-pages';
 import { FASTENER_READERS } from './fastener-pages';
 import { tapDrill, toolPairs } from './relations/tool-pairs';
 import {
@@ -23,6 +24,7 @@ import {
 export type SizeFamily =
   | 'inserts'
   | 'taps'
+  | 'dies'
   | 'burrs'
   | 'collets'
   | 'cones'
@@ -31,7 +33,8 @@ export type SizeFamily =
   | 'washers'
   | 'screws'
   | 'studs'
-  | 'rivetNuts';
+  | 'rivetNuts'
+  | 'crowns';
 export type SizePage = Facts & { slug: string; ids: string[] };
 
 /** Семейства: название и разделы каталога, где стоят ссылки на страницы. */
@@ -47,6 +50,10 @@ export const SIZE_FAMILIES: Record<
     title: 'Метчики по размеру резьбы',
     categories: ['metchiki', 'plashki'],
   },
+  dies: {
+    title: 'Плашки по размеру резьбы',
+    categories: ['plashki', 'metchiki'],
+  },
   burrs: {
     title: 'Борфрезы по форме',
     categories: ['frezy-borfrezy'],
@@ -58,6 +65,15 @@ export const SIZE_FAMILIES: Record<
   cones: {
     title: 'Оснастка по конусу шпинделя',
     categories: ['stanochnaya-osnastka-i-prisposobleniya', 'patrony-cangovye'],
+  },
+  crowns: {
+    title: 'Коронки по диаметру',
+    categories: [
+      'osnastka-k-elektroinstrumentu-koronki',
+      'koronki-bimetallicheskie',
+      'koronki-almaznye-dlya-tverdoi-keramiki',
+      'koronki-burovye-dlya-perforatorov-sds-plus',
+    ],
   },
   bolts: {
     title: 'Болты по резьбе',
@@ -110,6 +126,9 @@ export const MIN_ITEMS = 5;
 export const SIZE_PREFIXES = [
   'Пластина твердосплавная',
   'Метчик',
+  'Плашка',
+  'Коронка',
+  'Алмазная коронка',
   'Борфреза',
   'Цанга',
   'Патрон',
@@ -273,6 +292,83 @@ function tapPage(name: string) {
           ? (toolPairs(`Метчик м/р М${size}х${main}`).find(
               (row) => row.key === 'pair:drills',
             ) ?? null)
+          : null,
+      };
+    },
+  };
+}
+
+/* ---- Плашки ---------------------------------------------------------- */
+
+const DIE =
+  /^Плашка (?:метрическая|с кобальтом) [МM](\d+(?:[.,]\d+)?)х(\d+(?:[.,]\d+)?)/;
+/** Наружный диаметр плашки по ГОСТ 9740: под него берут плашкодержатель. */
+const DIE_OUTER: Array<[upTo: number, outer: number]> = [
+  [6, 20],
+  [9, 25],
+  [11, 30],
+  [15, 38],
+  [20, 45],
+  [25, 55],
+  [36, 65],
+];
+
+function diePage(name: string) {
+  const match = DIE.exec(name);
+  if (!match) return null;
+  const size = parse(match[1]);
+  const thread = `М${comma(size)}`;
+  return {
+    slug: `plashki-m${String(size).replace('.', '-')}`,
+    facts: (items: SizeItem[]): Facts => {
+      const byPitch = new Map<number, SizeItem[]>();
+      for (const item of items) {
+        const pitch = parse(DIE.exec(item.name)![2]);
+        byPitch.set(pitch, [...(byPitch.get(pitch) ?? []), item]);
+      }
+      const pitches = numbers([...byPitch.keys()]);
+      const main = byPitch.has(COARSE[size]) ? COARSE[size] : null;
+      const outer = size >= 3 && DIE_OUTER.find(([upTo]) => size <= upTo)?.[1];
+      const has = (pattern: RegExp) =>
+        items.some((item) => pattern.test(item.name));
+      const steels = [
+        has(/9[ХX][СC]/) && '9ХС — для ручной нарезки по обычной стали',
+        has(/Р6М5(?!К)/) && 'Р6М5 — для станка и частой работы',
+        has(/К5/) && 'Р6М5К5 с кобальтом — для нержавейки и прочной стали',
+      ].filter((steel): steel is string => Boolean(steel));
+      return {
+        h1: `Плашки ${thread}`,
+        family: 'dies',
+        text: [
+          main
+            ? `Основной шаг резьбы ${thread} — ${comma(main)} мм. Если на чертеже шаг не указан, нужен именно он.`
+            : `Для резьбы ${thread} в наличии плашки с шагом ${list(pitches.map(comma))} мм.`,
+          `В наличии ${positions(items.length)}${has(/\sLh/i) ? ', есть левые (Lh)' : ''}. ${steels.length ? `Материал: ${steels.join('; ')}.` : ''}`.trim(),
+          ...(outer
+            ? [
+                `Наружный диаметр плашки ${thread} по ГОСТ 9740 — ${outer} мм: такой же нужен плашкодержатель.`,
+              ]
+            : []),
+          'Стержень под резьбу делают чуть тоньше её диаметра, примерно на десятую часть шага: металл при нарезке выдавливается, и на полном размере резьба рвётся. На конце снимите фаску и работайте со смазкой.',
+        ],
+        table: {
+          head: ['Резьба', 'Стержень, ориентировочно', 'Плашек в наличии'],
+          rows: pitches.map((pitch) => [
+            `${thread}х${comma(pitch)}${pitch === COARSE[size] ? ' — основной шаг' : ''}`,
+            `${comma(Math.round((size - pitch / 10) * 100) / 100)} мм`,
+            positions(byPitch.get(pitch)!.length),
+          ]),
+        },
+        seoTitle: `Плашки ${thread}: шаг ${list(pitches.map(comma))} мм — купить`,
+        seoDescription: `Плашки ${thread} для наружной резьбы: ${positions(items.length)} в наличии в Беларуси. Шаг, диаметр стержня и плашкодержателя. Счёт для организаций.`,
+        pair: main
+          ? {
+              key: 'pair:taps',
+              role: 'PART',
+              title: `Метчики ${thread}х${comma(main)}`,
+              prefix: 'Метчик',
+              pattern: `\\sМ${comma(size)}х${comma(main)}([^0-9,]|$)`,
+            }
           : null,
       };
     },
@@ -494,9 +590,11 @@ function conePage(name: string) {
 const READERS: SizeReader[] = [
   insertPage,
   tapPage,
+  diePage,
   burrPage,
   colletPage,
   conePage,
+  crownPage,
   ...FASTENER_READERS,
 ];
 

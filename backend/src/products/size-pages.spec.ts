@@ -121,4 +121,44 @@ describe('buildSizePages', () => {
     );
     expect(page.ids).toEqual(['p4', 'p1', 'p3', 'p2', 'p0']);
   });
+
+  it('плашки М10: шаг, стержень, диаметр плашки', () => {
+    const [page, ...rest] = buildSizePages(
+      items([
+        'Плашка метрическая М10,0х1,5 9ХС Гост 9740',
+        'Плашка метрическая М10,0х1,5 Р6М5 6g ГОСТ 9740-71',
+        'Плашка с кобальтом М10,0х1,5 Р6М5К5/M35 ГОСТ 9740-71',
+        'Плашка метрическая М10,0х1,0 9ХС Гост 9740',
+        'Плашка метрическая М10,0х1,0 Lh 9ХС Гост 9740',
+        'Плашка трубная G 3/4 9ХС Гост 9740-71',
+      ]),
+    );
+    expect(rest).toEqual([]);
+    expect(page.slug).toBe('plashki-m10');
+    expect(page.table?.rows).toEqual([
+      ['М10х1', '9,9 мм', '2 позиции'],
+      ['М10х1,5 — основной шаг', '9,85 мм', '3 позиции'],
+    ]);
+    expect(page.text.join(' ')).toContain('30 мм');
+    const pattern = new RegExp(page.pair!.pattern);
+    expect(pattern.test('Метчик м/р М10х1,5 Р6М5')).toBe(true);
+    expect(pattern.test('Метчик м/р М10х1,25 Р6М5')).toBe(false);
+  });
+
+  it('коронки: диаметр, а не код модели', () => {
+    const [page, ...rest] = buildSizePages(
+      items([
+        'Коронка алмазная d 68мм железобетон GEPARD (GP2079-68)',
+        'Алмазная коронка 68мм BOSCH Best for Universal',
+        'Коронка Milwaukee SDS+ TCT 68x50 (4932399099)',
+        'Коронка биметаллическая BI-M MAKITA 68мм',
+        'Коронка алмазная d 68мм керамогранит GEPARD (GP2077-68)',
+        'Алмазная коронка Makita 80мм D-44568',
+        'Набор коронок Milwaukee 68мм',
+      ]),
+    );
+    expect(rest).toEqual([]);
+    expect(page.slug).toBe('koronki-68mm');
+    expect(page.ids).toHaveLength(5);
+  });
 });
