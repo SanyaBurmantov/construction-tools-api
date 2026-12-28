@@ -40,9 +40,25 @@ export function enrichProductMetaDescription(
   if (offer.stockStatus === 'in_stock' && !HAS_STOCK.test(base)) {
     parts.push('В наличии.')
   }
-  if (!parts.length) return base
+  return parts.length ? withOfferText(base, parts.join(' ')) : base
+}
 
-  const offerText = parts.join(' ')
+/**
+ * То же для написанного `seoDescription` раздела: «Цены от 15 BYN.». Шаблон
+ * описания цену называет, а написанный текст её терял — на 28.12 цена была в
+ * сниппете у 13 из 199 самых показываемых разделов.
+ */
+export function enrichCategoryMetaDescription(
+  seoDescription: string,
+  minPrice: number | null | undefined,
+): string {
+  const base = seoDescription.trim().replace(/\s+/g, ' ')
+  const price = !base || HAS_PRICE.test(base) ? null : formatCompactPrice(minPrice, 'BYN')
+  return price ? withOfferText(base, `Цены от ${price}.`) : base
+}
+
+/** Дописывает цену/наличие, укладываясь в MAX_LENGTH: сначала ужимает условия, потом текст. */
+function withOfferText(base: string, offerText: string): string {
   const direct = `${base} ${offerText}`
   if (direct.length <= MAX_LENGTH) return direct
 

@@ -1,7 +1,7 @@
 // node --experimental-strip-types --test server/utils/*.test.ts (npm test)
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { enrichProductMetaDescription } from '../../app/utils/product-snippet.ts'
+import { enrichCategoryMetaDescription, enrichProductMetaDescription } from '../../app/utils/product-snippet.ts'
 
 test('adds price and stock to custom seoDescription while staying within 160 chars', () => {
   const src =
@@ -40,4 +40,21 @@ test('does not duplicate price or stock if already present', () => {
     enrichProductMetaDescription(src, { price: 540, currency: 'BYN', stockStatus: 'in_stock' }),
     src,
   )
+})
+
+test('category description gets the price from and stays within 160 chars', () => {
+  const src =
+    'Стеллажи для инструмента: перфопанели 580 × 880 мм с крючками, настенные органайзеры, полки GUTTA. Доставка по Беларуси, оплата по безналу для организаций.'
+  const out = enrichCategoryMetaDescription(src, 15.5)
+  assert.ok(out.length <= 160, `length ${out.length}: ${out}`)
+  assert.ok(out.includes('Цены от 15,50 BYN.'))
+  assert.ok(out.includes('полки GUTTA.'))
+})
+
+test('category description is left alone without a price or when it names one', () => {
+  const src = 'Автосканеры Launch и Autel. Доставка по Беларуси.'
+  assert.equal(enrichCategoryMetaDescription(src, null), src)
+  assert.equal(enrichCategoryMetaDescription(src, 0), src)
+  const priced = 'Автосканеры от 300 BYN. Доставка по Беларуси.'
+  assert.equal(enrichCategoryMetaDescription(priced, 15), priced)
 })
