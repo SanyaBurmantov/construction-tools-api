@@ -1,0 +1,57 @@
+[
+ {
+  "id": "0f4ee822-9c2c-4220-bbdc-08dd77b01825",
+  "slug": "shurup-konstrukcionnyi-torx-potai",
+  "name": "Шуруп конструкционный TORX потай"
+ },
+ {
+  "id": "b4127551-c29b-4c5f-990c-99c802afb23c",
+  "slug": "shurup-konstrukcionnyi-torx-s-pressshaiboi",
+  "name": "Шуруп конструкционный TORX с прессшайбой"
+ },
+ {
+  "id": "0fae7030-97a6-4be4-9ff6-9c1f11bc9ea0",
+  "slug": "gaika-so-stopornym-kolcom-din-985",
+  "name": "Гайка со стопорным кольцом DIN 985"
+ },
+ {
+  "id": "288728f7-b975-4e80-b256-674204551450",
+  "slug": "anker-s-gaikoi",
+  "name": "Анкер с гайкой"
+ },
+ {
+  "id": "38c7653a-244c-4bc2-bfb3-c8625f6aeb68",
+  "slug": "homut-styazhka",
+  "name": "Хомут-стяжка"
+ },
+ {
+  "id": "07703977-8357-4659-94b5-e3cdb8af21fa",
+  "slug": "sverla-po-betonu-dlya-perforatorov-sds-plus",
+  "name": "Сверла по бетону для перфораторов SDS-plus"
+ },
+ {
+  "id": "7ddf5df0-bcad-40c3-a40e-865fd75b506f",
+  "slug": "sverla-po-betonu-dlya-perforatorov-sds-max",
+  "name": "Сверла по бетону для перфораторов SDS MAX"
+ },
+ {
+  "id": "b3d39194-362c-4287-a0c6-e26e7e8222d3",
+  "slug": "pilki-lobzikovye",
+  "name": "Пилки лобзиковые"
+ },
+ {
+  "id": "a965c4f7-83b9-4da4-a84d-d8d4da7602ea",
+  "slug": "osnastka-dlya-sabelnyh-pil",
+  "name": "Оснастка для сабельных пил"
+ },
+ {
+  "id": "64ceff41-85ad-4ec0-95ec-3c876121cb47",
+  "slug": "koronki-almaznye-dlya-tverdoi-keramiki",
+  "name": "Коронки алмазные для твердой керамики"
+ },
+ {
+  "id": "c320efc0-0417-4397-87d9-40be1bee7a88",
+  "slug": "frezerovanie",
+  "name": "Фрезерование"
+ }
+]
