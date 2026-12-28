@@ -1,0 +1,235 @@
+[
+ {
+  "id": "eefab79b-d159-4155-81a4-a1e3bb6a9777",
+  "slug": "opressovshchiki",
+  "name": "Опрессовщики",
+  "nameShared": false,
+  "path": "Гидравлическое оборудование › Опрессовщики",
+  "productCount": 4,
+  "children": [],
+  "brands": [
+   "Car-tool",
+   "iCartool"
+  ],
+  "productNames": [
+   "Опрессовщик ручной 50 Бар Car-Tool CT-G0050",
+   "Опрессовщик ручной Car-Tool CT-0025, 25 Бар",
+   "Опрессовщик электрический Car-Tool CT-G1560, 1,5 КВт, 9 л/мин., 60 Бар",
+   "Опрессовщик электрический Car-Tool CT-G1880, 1,8 КВт, 18 л/мин., 80 Бар"
+  ],
+  "old": {
+   "name": "Опрессовщики",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "cdb35e29-c05f-483d-b14f-8db89d106ccb",
+  "slug": "lyuftomery-rulevogo-upravleniya",
+  "name": "Люфтомеры рулевого управления",
+  "nameShared": false,
+  "path": "Диагностическое оборудование › Люфтомеры рулевого управления",
+  "productCount": 3,
+  "children": [],
+  "brands": [
+   "Storm"
+  ],
+  "productNames": [
+   "Приспособление для проверки свободного хода педалей тормоза и сцепления СТОРМ (копье)",
+   "Люфтомер ИСЛ-М",
+   "Люфтомер рулевого управления автомобиля СТОРМ К-524 М"
+  ],
+  "old": {
+   "name": "Люфтомеры рулевого управления",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "d96d6555-5c35-4fc9-87b1-9073ddb4fa48",
+  "slug": "dymomery",
+  "name": "Дымомеры",
+  "nameShared": false,
+  "path": "Диагностическое оборудование › Дымомеры",
+  "productCount": 3,
+  "children": [],
+  "brands": [
+   "Мета"
+  ],
+  "productNames": [
+   "Дымомер Мета-01МП 0.1",
+   "Дымомер Мета-01МП 02",
+   "Мета-01МП 0.43"
+  ],
+  "old": {
+   "name": "Дымомеры",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "a2d52af7-7d4d-4962-827b-a1e0dcefa4a4",
+  "slug": "oscillografy",
+  "name": "Осциллографы",
+  "nameShared": false,
+  "path": "Диагностическое оборудование › Осциллографы",
+  "productCount": 4,
+  "children": [],
+  "brands": [
+   "THINKCAR",
+   "Autel"
+  ],
+  "productNames": [
+   "Осциллограф Autel MaxiScope MP408",
+   "Осциллограф THINKCAR 1008C для ПК",
+   "Осциллограф THINKCAR Thinkcar 1008 8-channel oscilloscope",
+   "Осциллограф THINKTOOL SCOPE BOX для THINKTOOL"
+  ],
+  "old": {
+   "name": "Осциллографы",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "070d968a-f784-4545-8ff7-5bea5cd87b0e",
+  "slug": "shtabelery-ruchnye-gidravlicheskie",
+  "name": "Штабелеры ручные гидравлические",
+  "nameShared": false,
+  "path": "Гидравлическое оборудование › Штабелеры ручные гидравлические",
+  "productCount": 3,
+  "children": [],
+  "brands": [
+   "NORDBERG"
+  ],
+  "productNames": [
+   "Штабелер гидравлический 1 т NORDBERG N3907-15",
+   "Штабелер гидравлический 2 т NORDBERG N3906-20",
+   "Штабелер ручной гидравлический 1,5 т NORDBERG N3906-15"
+  ],
+  "old": {
+   "name": "Штабелеры ручные гидравлические",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "fa6f34db-b73f-40fc-b4e7-14d3419be059",
+  "slug": "rychazhnye-tali",
+  "name": "Рычажные тали",
+  "nameShared": false,
+  "path": "Дополнительное оборудование › Рычажные тали",
+  "productCount": 3,
+  "children": [],
+  "brands": [
+   "RUNTEC"
+  ],
+  "productNames": [
+   "Таль рычажная ручная RUNTEC RT-HLH-01512, г/п 1.5 т, высота подъема 12 м",
+   "Таль рычажная ручная RUNTEC RT-HLH-01590, г/п 1.5 т, высота подъема 9 м",
+   "Таль рычажная ручная RUNTEC RT-HLH-03012, г/п 3 т, высота подъема 12 м"
+  ],
+  "old": {
+   "name": "Рычажные тали",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "1fb1e33c-3b1c-477a-b2d9-9ddc3fa829dc",
+  "slug": "pnevmaticheskie-kraskopulty",
+  "name": "Пневматические краскопульты",
+  "nameShared": false,
+  "path": "Пневматический инструмент › Пневматические краскопульты",
+  "productCount": 4,
+  "children": [],
+  "brands": [
+   "P.I.T."
+  ],
+  "productNames": [
+   "Пневматический краскопульт P.I.T. PSG1000-A",
+   "Пневматический краскопульт P.I.T. PSG1000-A1",
+   "Пневматический краскопульт P.I.T. PSG600-A",
+   "Пневматический краскопульт P.I.T. PSG600-A1"
+  ],
+  "old": {
+   "name": "Пневматические краскопульты",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "6788bf79-5930-4a00-81c5-98c11966b6aa",
+  "slug": "shlangi-na-katushke",
+  "name": "Шланги на катушке",
+  "nameShared": false,
+  "path": "Пневматический инструмент › Шланги › Шланги на катушке",
+  "productCount": 4,
+  "children": [],
+  "brands": [
+   "RockFORCE",
+   "Forsage"
+  ],
+  "productNames": [
+   "Шланг воздушный резиновый армированный на катушке с быстросъемными соединителями 1/4''10х16мм, 10м",
+   "Шланг воздушный резиновый армированный на катушке с быстросъемными соединителями 1/4''10х16мм, 10м",
+   "Шланг воздушный резиновый армированный на катушке с быстросъемными соединителями 1/4''10х16мм, 15м",
+   "Шланг воздушный резиновый армированный на катушке с быстросъемными соединителями 1/4''10х16мм, 15м"
+  ],
+  "old": {
+   "name": "Шланги на катушке",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "7d80e036-676a-4202-a77a-7b5d4dd5a910",
+  "slug": "semniki-krestovin",
+  "name": "Съёмники крестовин",
+  "nameShared": false,
+  "path": "Наборы инструментов и специнструмент › Съёмники › Съёмники крестовин",
+  "productCount": 4,
+  "children": [],
+  "brands": [
+   "JTC"
+  ],
+  "productNames": [
+   "Приспособление для установки крестовин JTC-7780",
+   "Съемник крестовин универсальный JTC-5571",
+   "Съемник крестовин универсальный JTC-5572 (Н-тип)",
+   "Съемник крестовин для автомобилей средней грузоподъемности JTC-4116 (TOYOTA, NISSAN, MAZDA, MITSUBISHI)"
+  ],
+  "old": {
+   "name": "Съёмники крестовин",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ }
+]

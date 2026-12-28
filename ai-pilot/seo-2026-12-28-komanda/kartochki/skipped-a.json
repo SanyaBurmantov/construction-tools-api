@@ -1,0 +1,38 @@
+[
+ {
+  "id": "37eb09fd-fecb-4a9c-a7dc-812e2315d815",
+  "slug": "diskovaya-pogruzhnaya-pila-milwaukee-m18-fps55-0p-fuel-4933478777",
+  "name": "Дисковая погружная пила Milwaukee M18 FPS55-0P FUEL (4933478777)",
+  "reason": "Название -0P (без АКБ) противоречит комплектации: 2 аккумулятора 5.5 Ач, зарядное, Packout XL"
+ },
+ {
+  "id": "5c64febc-ab7a-4895-82db-a9ad0be6ad86",
+  "slug": "gaikovert-milwaukee-m12-biw38-0-4933441985",
+  "name": "Гайковерт Milwaukee M12 BIW38-0 (4933441985)",
+  "reason": "Название BIW38 = 3/8\", а в данных квадрат 1/2\": посадка не подтверждена"
+ },
+ {
+  "id": "cec2089b-6b03-4681-85f7-2cc7add87722",
+  "slug": "gaikovert-milwaukee-m18-biw38-0-4933443600",
+  "name": "Гайковерт Milwaukee M18 BIW38-0 (4933443600)",
+  "reason": "Название BIW38 = 3/8\", а в данных квадрат 1/2\" и патрон 3/8\": посадка противоречива"
+ },
+ {
+  "id": "6b4035de-16ce-42d5-a692-81f527a32a2e",
+  "slug": "kompressor-teh-tac8l",
+  "name": "Компрессор TEH TAC8L",
+  "reason": "Нет паспорта: подача воздуха и параметры питания неизвестны"
+ },
+ {
+  "id": "49d9f899-ec96-4022-800b-480af31dd582",
+  "slug": "kompressor-teh-tac50l",
+  "name": "Компрессор TEH TAC50L",
+  "reason": "Нет паспорта: подача воздуха и напряжение сети неизвестны"
+ },
+ {
+  "id": "7a8fe148-bfe7-4b45-bada-7bb979f8abc5",
+  "slug": "drel-shurupovert-milwaukee-m12-fpd2mc-602x-4933499463",
+  "name": "Дрель-шуруповерт Milwaukee M12 FPD2MC-602X (4933499463)",
+  "reason": "Пуховый жилет в комплекте у производителя не подтверждён; состав комплекта 602X не сверен"
+ }
+]

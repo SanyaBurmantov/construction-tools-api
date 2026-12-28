@@ -1,0 +1,159 @@
+[
+ {
+  "id": "c8ee4663-2ad8-4be9-a5b5-7be5304de8d1",
+  "slug": "balansirovochnye-stanki-dlya-rotorov",
+  "name": "Балансировочные станки для роторов",
+  "nameShared": false,
+  "path": "Дополнительное оборудование › Балансировочные станки для роторов",
+  "productCount": 1,
+  "children": [],
+  "brands": [
+   "ENSET"
+  ],
+  "productNames": [
+   "Горизонтальный дорезонансный балансировочный станок НЕКСИС-300M.E"
+  ],
+  "old": {
+   "name": "Балансировочные станки для роторов",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "7e1dba5d-9192-48af-8dc8-fd967d1ea54d",
+  "slug": "apparaty-dlya-plazmennoi-rezki-cut",
+  "name": "Аппараты для плазменной резки (CUT)",
+  "nameShared": false,
+  "path": "Сварочное оборудование и материалы › Аппараты для плазменной резки (CUT)",
+  "productCount": 3,
+  "children": [],
+  "brands": [
+   "SOLARIS",
+   "DGM"
+  ],
+  "productNames": [
+   "Плазморез DGM CUT-40",
+   "Плазморез Solaris AirCut PC-400",
+   "Плазморез Solaris EasyCut PC-41"
+  ],
+  "old": {
+   "name": "Аппараты для плазменной резки (CUT)",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "d4b51109-82f5-4027-99dd-7fc513981c83",
+  "slug": "apparaty-dlya-svarki-neplavyashchimsya-elektrodom-tig",
+  "name": "Аппараты для сварки неплавящимся электродом (TIG)",
+  "nameShared": false,
+  "path": "Сварочное оборудование и материалы › Аппараты для сварки неплавящимся электродом (TIG)",
+  "productCount": 3,
+  "children": [],
+  "brands": [
+   "SOLARIS"
+  ],
+  "productNames": [
+   "Инверторный аппарат аргонодуговой сварки SOLARIS TIG-200P",
+   "Инверторный аппарат аргонодуговой сварки SOLARIS TIG-220 AC/DC",
+   "Инверторный аппарат аргонодуговой сварки SOLARIS TIG-225P AC/DC"
+  ],
+  "old": {
+   "name": "Аппараты для сварки неплавящимся электродом (TIG)",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "691c33a6-8d6d-40e8-a7de-45153af1fa24",
+  "slug": "pistolety-dlya-svarki",
+  "name": "Пистолеты для сварки",
+  "nameShared": false,
+  "path": "Сварочное оборудование и материалы › Пистолеты для сварки",
+  "productCount": 5,
+  "children": [],
+  "brands": [
+   "NORDBERG"
+  ],
+  "productNames": [
+   "Пистолет без рукава с цанговым патроном NORDBERG F018 для NORDBERG WS11",
+   "Пистолет с рукавом в сборе для сварки WS10 NORDBERG 000009841",
+   "Пистолет с рукавом в сборе для сварки WS9 NORDBERG",
+   "Запчасть пистолет с рукавом в сборе для WS5/WS6 NORDBERG WS5#CG",
+   "Пистолет с рукавом в сборе для сварки NORDBERG WS6"
+  ],
+  "old": {
+   "name": "Пистолеты для сварки",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "4645d435-f145-4756-b248-e7430cd0fd12",
+  "slug": "kleti-dlya-nakachki-koles",
+  "name": "Клети для накачки колес",
+  "nameShared": false,
+  "path": "Дополнительное оборудование › Клети для накачки колес",
+  "productCount": 5,
+  "children": [],
+  "brands": [
+   "Storm",
+   "NORDBERG"
+  ],
+  "productNames": [
+   "Клеть для накачки колёс Storm КЗ-11",
+   "Клеть для накачки колёс Сторм КС-115",
+   "Устройство автоматического накачивания автомобильных колес STORM INFLATOR",
+   "Клеть для накачки грузовых колес NORDBERG 46TC12",
+   "Клеть для накачки грузовых колес и спецтехники NORDBERG 46TC16, (увеличенная)"
+  ],
+  "old": {
+   "name": "Клети для накачки колес",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "bf6c15bf-eba0-474b-a2e1-ef443f314d3d",
+  "slug": "anemostaty-i-diffuzory",
+  "name": "Анемостаты и диффузоры",
+  "nameShared": false,
+  "path": "Вентиляция › Анемостаты и диффузоры",
+  "productCount": 6,
+  "children": [],
+  "brands": [
+   "ZERNBERG"
+  ],
+  "productNames": [
+   "Анемостат Anemo 100 ZERNBERG",
+   "Анемостат Anemo 125 ZERNBERG",
+   "Анемостат Anemo 150 ZERNBERG",
+   "Диффузор Dif 100 ZERNBERG",
+   "Диффузор Dif 125 ZERNBERG",
+   "Диффузор Dif 150 ZERNBERG"
+  ],
+  "old": {
+   "name": "Анемостаты и диффузоры",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ }
+]
