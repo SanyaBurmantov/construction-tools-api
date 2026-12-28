@@ -2,11 +2,13 @@
 """Дописывает оставшееся силами Неона и Codex, пока не кончатся лимиты. На сайт ничего не пишет.
 neon  — тексты пачками по 35 с начала очереди -> neon/out-bNNN.json
 codex — сначала недостающие картинки (по 3 типа), потом тексты частями по 9 с конца -> codex/out-bNNN-K.json
-Готовое пропускается, так что перезапуск продолжает. Запуск: drain_agents.py neon|codex [воркеров]"""
+images — только недостающие картинки, Codex на astra (решение владельца 28.12)
+Пачку, помеченную claude/claim-bNNN, пишет Claude — её не берём.
+Готовое пропускается, так что перезапуск продолжает. Запуск: drain_agents.py neon|codex|images [воркеров]"""
 import json, pathlib, re, subprocess, sys, threading, time
 D = pathlib.Path(__file__).resolve().parent; ROOT = D.parents[1]; IMG = D.parent / 'images-stanochnye-2026-12-27'
 LANE, WORKERS = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 3
-TARGET = {'neon': 'agy:gemini-4-neon-high', 'codex': 'codex:gpt-6.2-sol'}[LANE]
+TARGET = {'neon': 'agy:gemini-4-neon-high', 'codex': 'codex:gpt-6.2-sol', 'images': 'codex:gpt-6.3-astra'}[LANE]
 LIMIT = re.compile(r'out of credits|usage limit|quota|rate.?limit|RESOURCE_EXHAUSTED|too many requests', re.I)
 OUT = D / LANE; OUT.mkdir(exist_ok=True)
 stop, lock, log = threading.Event(), threading.Lock(), D / f'drain-{LANE}.log'
@@ -67,14 +69,14 @@ else:
     need = [t for t in T if not (IMG / 'img' / f"{t['key']}.png").exists()]
     jobs = [(image_job, (need[i:i + 3],)) for i in range(0, len(need), 3)]
     parts = OUT / 'parts'; parts.mkdir(exist_ok=True)
-    for p in reversed(left):
+    for p in reversed(left) if LANE == 'codex' else []:
         cards = load(p)
         for k in range(0, len(cards), 9):
             f = parts / f'{p.stem}-{k // 9 + 1}.json'; f.write_text(json.dumps(cards[k:k + 9], ensure_ascii=False, indent=1)); jobs.append((text_job, (f.stem, f)))
 say(f'СТАРТ {LANE}: заданий {len(jobs)}, воркеров {WORKERS}')
 def taken(name):  # пачку уже взял другой исполнитель
     other = D / ('codex' if LANE == 'neon' else 'neon'); b = name[:4]
-    return any(other.glob(f'claim-{b}')) or any(other.glob(f'out-{b}*.json'))
+    return (D / f'claude/claim-{b}').exists() or any((D / 'claude').glob(f'out-{b}*.json')) or any(other.glob(f'claim-{b}')) or any(other.glob(f'out-{b}*.json'))
 def worker():
     while not stop.is_set():
         with lock:
