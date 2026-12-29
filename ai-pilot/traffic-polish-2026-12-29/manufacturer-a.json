@@ -1,0 +1,90 @@
+[
+ {
+  "id": "78d0b543-80a1-4cfb-977b-3afbdb5f5b5c",
+  "url": "https://www.milwaukeetool.eu/en-eu/1-2-drive-flex-head-ratchet/",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Тип": "Трещотка с шарнирной головкой",
+   "Квадрат": "1/2\"",
+   "Число зубьев": "90",
+   "Угол рабочего хода": "4°",
+   "Фиксированных положений головки": "11"
+  }
+ },
+ {
+  "id": "81bbd6f4-ae47-41ff-82f9-aea590e1170c",
+  "url": "https://www.toolnation.com/milwaukee-4932399154-adapter-fixtec-12-x-20-unf.html (торговая площадка, не производитель; модели совпадают с карточкой)",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Тип": "Переходник Fixtec — 1/2\"x20 UNF"
+  }
+ },
+ {
+  "id": "d8ee94d3-944b-4cf0-a932-d3196bacef32",
+  "url": "https://www.milwaukeetool.eu/en-eu/offset-attachment-for-m12-bddx/m12-bddx-oa/",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Положений фиксации": "12",
+   "Крепёж": "до 6 мм",
+   "Модель": "M12 BDDX-OA"
+  }
+ },
+ {
+  "id": "936d519d-de37-4f02-87f8-987e5f8ce0d3",
+  "url": "https://uk.milwaukeetool.eu/en-gb/pipe-threader-dies/",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Резцов в комплекте": "4",
+   "Назначение HS": "нержавеющая труба"
+  }
+ },
+ {
+  "id": "46503239-f90d-4fd9-a49d-6146e066799f",
+  "url": "https://uk.milwaukeetool.eu/en-gb/pipe-threader-dies/",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Резцов в комплекте": "4",
+   "Назначение HS": "нержавеющая труба"
+  }
+ },
+ {
+  "id": "8af5a46a-d30a-49cb-80f9-f2581415c770",
+  "url": "https://uk.milwaukeetool.eu/en-gb/pipe-threader-dies/",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Резцов в комплекте": "4",
+   "Назначение HS": "нержавеющая труба"
+  }
+ },
+ {
+  "id": "470bcd6f-a210-4057-bf85-d533f0f7d99a",
+  "url": "http://pittools.by/catalog/osnastka-i-aksessuary/osnastka-dlya-uglovykh-shlifmashin/stoyki-dlya-uglovykh-shlifmashin/shtativ-dlya-bolgarki-p-i-t-p0010003/",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Диаметр диска": "115-125 мм",
+   "Тиски": "угловые до 45°"
+  }
+ },
+ {
+  "id": "9cbc91a7-8b24-4bb7-9f14-270bbf407229",
+  "url": "https://www.bosch-professional.com/tz/en/expert-for-wood-core-box-bits-solid-carbide-2867785-ocs-ac/",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Хвостовик": "8 мм",
+   "Радиус": "3 мм",
+   "Диаметр": "6 мм",
+   "Рабочая длина": "12,7 мм",
+   "Общая длина": "50,8 мм",
+   "Материал": "твёрдый сплав"
+  }
+ },
+ {
+  "id": "4b556bf8-61d7-4eea-ba61-986fa42f324b",
+  "url": "https://www.milwaukeetool.eu/en-eu/router-collet/rca-1/",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Цанга": "1/4\"",
+   "Совместимость": "M18 FTR8"
+  }
+ }
+]

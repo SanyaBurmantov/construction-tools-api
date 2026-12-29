@@ -1,0 +1,197 @@
+[
+ {
+  "id": "b45d7c65-aaa8-49ab-b974-8993500cc2ef",
+  "slug": "almaznyi-disk-bosch-125-22-23-best-for-universalt-2-608-602-672",
+  "specs": {
+   "Тип": "Диск отрезной алмазный"
+  },
+  "url": "https://www.bosch-professional.com/ae/en/best-for-universal-turbo-diamond-cutting-discs-for-small-angle-grinders-2868946-ocs-ac/"
+ },
+ {
+  "id": "3f0e2862-95cb-41b5-96d0-5dddfe8ac97b",
+  "slug": "bur-bosch-sds-plus-5x-25x400x450-1-2-608-836-650",
+  "specs": {
+   "Длина, мм": "450",
+   "Назначение": "Для перфоратора"
+  },
+  "url": "https://www.bosch-professional.com/gb/en/pro-sds-plus-5x-hammer-drill-bit-3077736-ocs-ac/"
+ },
+ {
+  "id": "d32d934a-9167-4c10-a8ec-dd249a3d7afb",
+  "slug": "bur-milwaukee-sds-mx4-5x165-4932352008",
+  "specs": {
+   "Назначение": "Для перфоратора"
+  },
+  "url": "https://www.milwaukeetool.eu/en-eu/sds-plus-mx4-drill-bits-4-cut/"
+ },
+ {
+  "id": "0e0d29a7-16d5-441d-aaec-3bd77c0cd330",
+  "slug": "disk-otreznoi-milwaukee-48224256-2sht",
+  "specs": {
+   "Тип": "Ролики для трубореза",
+   "Комплектация": "Ролики 2 шт., упаковка"
+  },
+  "url": "https://www.milwaukeetool.com/products/details/2-pc-replacement-cutter-wheels/48-22-4256",
+  "name": "Ролики режущие для трубореза Milwaukee 48224256 2шт"
+ },
+ {
+  "id": "4a6eb0b9-2855-4a7a-b812-781be8b9dba6",
+  "slug": "disk-pilnyi-bosch-expert-for-wood-190xffixx2-4-1-6x48t-2-608-644-087",
+  "specs": {
+   "Длина, мм": "190"
+  },
+  "url": "https://www.bosch-professional.com/mz/en/expert-for-wood-circular-saw-blades-for-table-saws-2867806-ocs-ac/"
+ },
+ {
+  "id": "5a53f675-24c9-4420-832e-802579e608f0",
+  "slug": "disk-shlifovalnyi-fischer-fgd-cp-125x6-0x22-23-carbon-512518",
+  "specs": {
+   "Комплектация": "Круг обдирочный, упаковка"
+  },
+  "url": "https://www.fischer-international.com/en/products/power-tools-accessoires/cutting-and-grinding/grinding/grinding-disc-fgd/grinding-disc-fgd-cp/512518-fgd-cp-125-x-6-0-x-22-23-carbon"
+ },
+ {
+  "id": "708d1aff-7fd5-44e7-8ab6-f3283382fa9f",
+  "slug": "doloto-milwaukee-sds-180mm-4932451731",
+  "specs": {
+   "Совместимость с моделями": "С аккумуляторными перфораторами до 5 Дж"
+  },
+  "url": "https://www.milwaukeetool.eu/en-eu/sds-plus-thin-pointed-chisels/"
+ },
+ {
+  "id": "5c876569-d66f-4ca3-b00e-6086a67cdc2b",
+  "slug": "drel-dewalt-dcd740n-xj",
+  "specs": {
+   "Угловой патрон": "Да",
+   "Регулировка крутящего момента": "Нет"
+  },
+  "url": "https://www.dewalt.co.uk/en-gb/product/dcd740n-xj/18v-xr-right-angle-drill-tool-only"
+ },
+ {
+  "id": "cec2089b-6b03-4681-85f7-2cc7add87722",
+  "slug": "gaikovert-milwaukee-m18-biw38-0-4933443600",
+  "specs": {
+   "Тип патрона": "Четырехгранник 3/8\""
+  },
+  "url": "https://www.milwaukeetool.eu/en-eu/m18-3-8-impact-wrench/m18-biw38/"
+ },
+ {
+  "id": "379893f8-5c73-4f88-9878-dee5a0d26c52",
+  "slug": "gaikovert-milwaukee-m18-fuel-one-key-onefhiwf12-502x-4933459727",
+  "specs": {
+   "Бесщеточный двигатель": "Да",
+   "Комплектация": "Аккумуляторный гайковерт, 2 аккумулятора (Li-Ion, 18В, 5 Ач), зарядное устройство, динакейс, инструкция по эксплуатации, гарантийный талон"
+  },
+  "url": "https://www.milwaukeetool.eu/en-eu/m18-fuel-one-key-1-2-high-torque-impact-wrench-with-friction-ring/m18-onefhiwf12/"
+ },
+ {
+  "id": "3720902e-814e-4663-af96-0a1e74d17c69",
+  "slug": "gaikovert-milwaukee-m18-onefhiwf12-0x-one-key-fuel-1-2-4933459726",
+  "specs": {
+   "Бесщеточный двигатель": "Да"
+  },
+  "url": "https://www.milwaukeetool.eu/en-eu/m18-fuel-one-key-1-2-high-torque-impact-wrench-with-friction-ring/m18-onefhiwf12/"
+ },
+ {
+  "id": "6429e863-e3ba-4d4f-b2c6-dc1d7b79b9f0",
+  "slug": "golovka-torcevaya-standartnaya-dvenadcatigrannaya-king-tony-633080s-3-4-2-1-2-dyuimovaya",
+  "specs": {
+   "Посадочный размер": "3/4\""
+  },
+  "url": "https://www.kingtony.com/product/12-Point-Inch-Standard-Socket-6330S"
+ },
+ {
+  "id": "1cf920ba-624d-4a7c-ae07-f300dc70a1d1",
+  "slug": "klyuch-torcovyi-bosch-7h50mm-2-608-550-070",
+  "specs": {
+   "Количество, шт": "1"
+  },
+  "url": "https://www.bosch-professional.com/eg/en/extra-hard-nutsetters-for-hex-screws-2868507-ocs-ac/"
+ },
+ {
+  "id": "0b6e5390-463e-42dc-b85d-e2e6be92bf00",
+  "slug": "koronka-milwaukee-shockwave-29mm-49569820",
+  "specs": {
+   "Назначение": "Для шуруповерта; для дрели"
+  },
+  "url": "https://www.milwaukeetool.com/products/details/1-1-8-shockwave-impact-duty-hole-saw/49-56-9820"
+ },
+ {
+  "id": "73aefc3f-edda-4c36-9897-045a96322c51",
+  "slug": "nabor-sverl-bosch-hss-pointteq-hex-8-0-mm-po-metallu-5-sht-2-608-577-547",
+  "specs": {
+   "Количество, шт": "5",
+   "Длина, мм": "117"
+  },
+  "url": "https://www.bosch-professional.com/gb/en/hss-pointteq-twist-drill-bits-with-hex-shank-2868255-ocs-ac/"
+ },
+ {
+  "id": "d0e709ed-e0ad-48e9-9289-214e97d7c4f3",
+  "slug": "perforator-milwaukee-m18-fhx-552x-4933478889",
+  "specs": {
+   "Остановка при заклинивании": "Да"
+  },
+  "url": "https://www.milwaukeetool.eu/en-eu/m18-fuel-4-mode-26-mm-sds-plus-hammer-with-fixtec/m18-fhx/"
+ },
+ {
+  "id": "c5e755a2-8ea3-4887-a7c6-eda0dec76c53",
+  "slug": "perforator-milwaukee-m18-fhafoh16-0x-4933493532",
+  "specs": {
+   "Остановка при заклинивании": "Да",
+   "Противовибрационная защита": "Да"
+  },
+  "url": "https://www.milwaukeetool.eu/en-eu/m18-fuel-16-mm-sds-plus-hammer-with-integrated-dust-extractor/m18-fhafoh16/"
+ },
+ {
+  "id": "df3d27ee-0c89-4127-8125-cf367332d466",
+  "slug": "perforator-sturm-rh2524br",
+  "specs": {
+   "Длина, см": "38",
+   "Ширина, см": "10",
+   "Высота, см": "26"
+  },
+  "url": "https://sturmtools.ru/catalog/perforatory_sds_plus/perforator_sds_plus_sturm_rh2524br/",
+  "descriptionFull": "Sturm! RH2524BR — сетевой перфоратор мощностью 800 Вт с патроном SDS-plus. Энергия удара 3 Дж, частота ударов 5600 уд/мин, скорость вращения 1200 об/мин. Максимальный диаметр сверления: бетон 24 мм, дерево 30 мм, металл 12 мм. Режимов три: сверление, сверление с ударом и долбление; есть реверс, предохранительная муфта и блокировка кнопки включения.\n\nКабель длиной 4 м хватит, чтобы работать в комнате без удлинителя. Вес 3,08 кг, длина 38 см: это инструмент средней руки для ремонта квартиры, монтажа и кладки. Для постоянной тяжёлой работы по железобетону лучше выбирать модель с большей мощностью.\n\nВ комплекте: перфоратор, дополнительная рукоятка, ограничитель глубины, кейс, угольные щётки и смазка. Запасные щётки удобны: у коллекторного мотора они расходный узел и со временем стираются.\n\nОт PBH24-C Promo (2,4 Дж, без кейса) эта модель отличается тремя режимами, кейсом и большей энергией удара."
+ },
+ {
+  "id": "44213279-aed0-496a-92fa-68a865ad127a",
+  "slug": "shlifovalnyi-krug-bosch-2-608-607-366",
+  "specs": {
+   "Посадочный диаметр": "22.23"
+  },
+  "url": "https://www.bosch-professional.com/in/en/x551-expert-for-metal-flap-discs-straight-version-plastic-2868697-ocs-ac/"
+ },
+ {
+  "id": "77108dc4-8786-45ac-a736-1c6eb23e1953",
+  "slug": "uglovaya-shlifmashina-milwaukee-agvk-24-230-ek-dms-4933451414",
+  "specs": {
+   "Диаметр диска, мм": "230"
+  },
+  "url": "https://www.milwaukeetool.eu/en-eu/2400-w-angle-grinder-with-avs-and-kickback-protection/agvk-24/"
+ },
+ {
+  "id": "1dc5fae3-283a-4a49-8c1d-550d653d9a9d",
+  "slug": "uroven-milwaukee-redstick-backbone-4932459067",
+  "specs": {
+   "Особенности": "Магнитный, съёмные ударопрочные наконечники"
+  },
+  "url": "https://benl.milwaukeetool.eu/nl-be/redstick-backbone-box-waterpassen/?variant=274238"
+ },
+ {
+  "id": "0c6b9bab-26e6-470f-b93e-78e6e1113156",
+  "slug": "perforator-milwaukee-m12-fuel-ch-402c-4933441475",
+  "specs": {
+   "Режимы работы": "Сверление; сверление с ударом"
+  },
+  "url": "https://www.milwaukeetool.eu/header/media-centre/press-releases/2015/milwaukee%C2%AE-introduces-m12-fuel%E2%84%A2-sds-plus-rotary-hammer-1/"
+ },
+ {
+  "id": "3ad40afb-3d6b-4df1-82f3-65055e83a103",
+  "slug": "otreznoi-disk-bivol-t41-400x3-2x32-bvl4140032",
+  "specs": {
+   "Назначение": "Для отрезной пилы",
+   "Совместимость с моделями": "Для отрезных машин с диаметром диска 400 мм, посадочным отверстием 32 мм и частотой вращения до 3800 об/мин"
+  },
+  "url": "этикетка на фото карточки: 80 м/с, EN 12413"
+ }
+]
