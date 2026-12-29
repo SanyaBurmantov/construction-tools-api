@@ -124,28 +124,41 @@ describe('dukon.parse helpers', () => {
     );
   });
 
-  it('parses json-ld and gallery images as absolute Dukon URLs', () => {
-    expect(parser.parseImages($, 'Товар')).toEqual([
-      {
-        url: 'https://dukon.by/upload/iblock/product-main.jpg',
-        alt: 'Товар',
-        order: 0,
-      },
-      {
-        url: 'https://dukon.by/upload/iblock/product-extra.jpg',
-        alt: 'Товар',
-        order: 1,
-      },
-      {
-        url: 'https://dukon.by/upload/iblock/gallery-1.jpg',
-        alt: 'Товар',
-        order: 2,
-      },
-      {
-        url: 'https://dukon.by/upload/iblock/gallery-2.jpg',
-        alt: 'Товар',
-        order: 3,
-      },
+  it('takes the json-ld main photo and the gallery as absolute Dukon URLs', () => {
+    const { images } = parser.parseJsonLdProduct($);
+    expect(
+      parser.parseImages($, 'Товар', images).map((image) => image.url),
+    ).toEqual([
+      'https://dukon.by/upload/iblock/product-main.jpg',
+      'https://dukon.by/upload/iblock/gallery-1.jpg',
+      'https://dukon.by/upload/iblock/gallery-2.jpg',
+    ]);
+  });
+
+  // The section's own picture shows another product (2026-12-29).
+  it.each([
+    [
+      'a second script',
+      '"/upload/iblock/fen.jpg"',
+      '/upload/iblock/razdel.png',
+    ],
+    [
+      'the product itself',
+      '["/upload/iblock/fen.jpg","/upload/iblock/razdel.png"]',
+      '',
+    ],
+  ])('leaves out the section picture described in %s', (_, image, section) => {
+    const page = cheerio.load(`<html><body>
+      <script type="application/ld+json">{"@type":"Product","name":"Фен","image":${image}}</script>
+      ${section && `<script type="application/ld+json">{"@type":"Product","name":"Промышленные фены","image":"${section}"}</script>`}
+      <div class="pictures"><img class="genimage" src="/upload/iblock/fen_2.jpg"></div>
+    </body></html>`);
+    const { images } = parser.parseJsonLdProduct(page);
+    expect(
+      parser.parseImages(page, 'Фен', images).map((item) => item.url),
+    ).toEqual([
+      'https://dukon.by/upload/iblock/fen.jpg',
+      'https://dukon.by/upload/iblock/fen_2.jpg',
     ]);
   });
 

@@ -428,21 +428,12 @@ export function parseImages(
 ) {
   const urls = new Set<string>();
 
-  for (const image of jsonLdImages) {
-    urls.add(absoluteUrl(image));
-  }
-
-  $('script[type="application/ld+json"]').each((_, el) => {
-    try {
-      const data = JSON.parse($(el).text()) as { image?: string | string[] };
-      const images = Array.isArray(data.image) ? data.image : [data.image];
-      for (const image of images) {
-        if (image) urls.add(absoluteUrl(image));
-      }
-    } catch {
-      // Ignore unrelated or invalid schema scripts.
-    }
-  });
+  // From JSON-LD only the product's own main photo. The page also describes
+  // its catalogue section there, and the section's picture («Промышленные
+  // фены.png» — another brand's tool) became the second photo of every product
+  // in it (2026-12-29). The other photos are in the gallery.
+  const [mainImage] = jsonLdImages;
+  if (mainImage) urls.add(absoluteUrl(mainImage));
 
   $(
     '.vertical-slider__el img, .pictures img.genimage, .fancy-slider__slide img.genimage, .bx_bigimages img',

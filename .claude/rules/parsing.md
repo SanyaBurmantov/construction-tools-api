@@ -368,6 +368,12 @@ return `null`: the offer is withdrawn and the card goes priceless and out
 of stock like any unquoted item. Checked on 25 placeholder + 40 priced live
 pages (fixtures `dukon-price-*.html`). Never filter on «price = 1» — a real
 item sells at 0.90–1.00.
+**The second photo was the section's picture** (2026-12-29). `parseImages` took
+the pictures of every JSON-LD block, and dukon describes the catalogue section
+there too («Промышленные фены.png»): a MIGHTY SEVEN heat gun showed a RUPES one.
+2 924 of 10 039 exported cards had such a shared second photo. Now JSON-LD gives
+only the product's main photo, the rest is the gallery; old cards heal as the
+full parse re-reads them (a lap is ~16 days).
 **dukon's JSON-LD says InStock on every card, sold out or not** (2026-12-11).
 `parseStockStatus` trusted it first and read the page only without one, so
 every dukon offer was «в наличии» — 154 of 154 in a 240-product sample, a
