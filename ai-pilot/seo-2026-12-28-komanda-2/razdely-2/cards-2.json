@@ -1,0 +1,240 @@
+[
+ {
+  "id": "647b22a7-11c6-47ca-b34b-67a84fc08508",
+  "slug": "mobilnye-kompressory",
+  "name": "Мобильные компрессоры",
+  "nameShared": false,
+  "path": "Компрессоры › Мобильные компрессоры",
+  "productCount": 3,
+  "children": [],
+  "brands": [
+   "Remeza"
+  ],
+  "productNames": [
+   "Мобильный компрессор Remeza СБ4/С-90.LB75",
+   "Мобильный компрессор Remeza СБ4/С-90.W115/6",
+   "Мобильный компрессор Remeza СБ4/С-90.LB75.SPE390R"
+  ],
+  "old": {
+   "name": "Мобильные компрессоры",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "b4020793-fffb-499a-a140-f7d20a06c7a6",
+  "slug": "termokleevye-pistolety",
+  "name": "Термоклеевые пистолеты",
+  "nameShared": false,
+  "path": "Электроинструмент › Термоклеевые пистолеты",
+  "productCount": 4,
+  "children": [],
+  "brands": [
+   "P.I.T."
+  ],
+  "productNames": [
+   "Термоклеевой пистолет P.I.T. PEC100-C",
+   "Термоклеевой пистолет P.I.T. PEC20H-11A",
+   "Термоклеевой пистолет P.I.T. PEC3.6P-7A",
+   "Термоклеевой пистолет P.I.T. PEC20-D"
+  ],
+  "old": {
+   "name": "Термоклеевые пистолеты",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "0b7c2a9a-8ee9-4931-bbe6-cafa4b39530e",
+  "slug": "termosteplery",
+  "name": "Термостеплеры",
+  "nameShared": false,
+  "path": "Оборудование для кузовного ремонта › Термостеплеры",
+  "productCount": 3,
+  "children": [],
+  "brands": [
+   "NORDBERG",
+   "AFFIX"
+  ],
+  "productNames": [
+   "Термостеплер для ремонта пластика AFFIX AF88010001C (50 Вт, кейс)",
+   "Термостеплер для ремонта пластика 220 В с комплектом в кейсе NORDBERG WP4",
+   "Термостеплер для ремонта пластика аккумуляторный NORDBERG WP5B"
+  ],
+  "old": {
+   "name": "Термостеплеры",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "3eb1c5cd-f16a-4753-b46d-74d04fa9e05c",
+  "slug": "prisposoblenie-dlya-zameny-masla",
+  "name": "Приспособление для замены масла",
+  "nameShared": false,
+  "path": "Оборудование для замены масла и технических жидкостей › Приспособление для замены масла",
+  "productCount": 5,
+  "children": [],
+  "brands": [
+   "AFFIX",
+   "Vertul",
+   "AE&T",
+   "JONNESWAY",
+   "JTC"
+  ],
+  "productNames": [
+   "Воронка для замены охлаждающей жидкости AFFIX AF10333004, 4 предмета",
+   "Воронка для замены охлаждающей жидкости VR50303",
+   "Насос замены масла в двигателе ручной AE&T TA-G1099",
+   "Приспособление для замены трансмиссионных жидкостей JONNESWAY AE300176 (7,5 л.)",
+   "Устройство для ручной заправки АКПП диспенсер ATF JTC-4144B (FORD, MAZDA, VW, AUDI, MERCEDES, 9,5 л, L=130 см)"
+  ],
+  "old": {
+   "name": "Приспособление для замены масла",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "dd1a86d9-5a76-4e69-99c1-47f203491266",
+  "slug": "nagrevateli-dizelnye-perenosnye-s-nepryamym-nagrevom",
+  "name": "Нагреватели дизельные переносные с непрямым нагревом",
+  "nameShared": false,
+  "path": "Климатическое оборудование › Нагреватели дизельные переносные с непрямым нагревом",
+  "productCount": 3,
+  "children": [],
+  "brands": [
+   "ECOTERM",
+   "ASILAK"
+  ],
+  "productNames": [
+   "Нагреватель воздуха диз. ASILAK SLD-30003 непрям",
+   "Нагреватель воздуха диз. Ecoterm DHI-31W непрям., 30 кВт, 2 колеса",
+   "Нагреватель воздуха диз. Ecoterm DHI-51W непрям., 50 кВт, 2 колеса"
+  ],
+  "old": {
+   "name": "Нагреватели дизельные переносные с непрямым нагревом",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "7739cff9-22f5-414d-b25b-02d0cf37b989",
+  "slug": "nagrevateli-elektricheskie",
+  "name": "Нагреватели электрические",
+  "nameShared": false,
+  "path": "Климатическое оборудование › Нагреватели электрические",
+  "productCount": 4,
+  "children": [],
+  "brands": [
+   "ECOTERM"
+  ],
+  "productNames": [
+   "Нагреватель воздуха электр. Ecoterm EHR-02/1F",
+   "Нагреватель воздуха электр. Ecoterm EHR-03/1F",
+   "Нагреватель воздуха электр. Ecoterm EHR-05/3G",
+   "Нагреватель воздуха электр. Ecoterm EHR-09/3G"
+  ],
+  "old": {
+   "name": "Нагреватели электрические",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "3436ba3e-51eb-4140-ae26-a81378c6a8f0",
+  "slug": "provoloka-svarochnaya-f1-2mm",
+  "name": "Проволока сварочная ф1,2мм",
+  "nameShared": false,
+  "path": "Сварочное оборудование и материалы › Проволока сварочная для сварки углеродистых и низколегированных сталей › Проволока сварочная ф1,2мм",
+  "productCount": 3,
+  "children": [],
+  "brands": [
+   "SOLARIS",
+   "OLIVER",
+   "СЗСМ"
+  ],
+  "productNames": [
+   "Проволока сварочная омедненная ER 70S-6 ф1,2мм (катушка BS300 15 кг) SOLARIS",
+   "Проволока сварочная омедненная СВ 08Г2С ф1,2мм (катушка D200 5 кг) OLIVER",
+   "Проволока сварочная омедненная СВ-08Г2С-О ф1,2мм (катушка D200 5 кг) Судиславский завод (СЗСМ)"
+  ],
+  "old": {
+   "name": "Проволока сварочная ф1,2мм",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "96b9805d-fa32-43a8-88f7-63d898e9476b",
+  "slug": "prutki-prisadochnye-dlya-svarki-nerzhaveyushchei-stali",
+  "name": "Прутки присадочные для сварки нержавеющей стали",
+  "nameShared": false,
+  "path": "Сварочное оборудование и материалы › Прутки присадочные для сварки нержавеющей стали",
+  "productCount": 3,
+  "children": [],
+  "brands": [
+   "SOLARIS"
+  ],
+  "productNames": [
+   "Пруток сварочный для нерж. стали 308LSi ф 1,6мм уп.0,5 кг SOLARIS",
+   "Пруток сварочный для нерж. стали 308LSi ф 2,0мм уп.0,5 кг SOLARIS",
+   "Пруток сварочный для нерж. стали 308LSi ф 2,4мм уп.0,5 кг SOLARIS"
+  ],
+  "old": {
+   "name": "Прутки присадочные для сварки нержавеющей стали",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ },
+ {
+  "id": "d72d45c2-88bf-4684-9ac8-879f80f6d245",
+  "slug": "elektrody-dlya-naplavki-abrazivno-iznashivaemyh-detalei",
+  "name": "Электроды для наплавки абразивно изнашиваемых деталей",
+  "nameShared": false,
+  "path": "Сварочное оборудование и материалы › Электроды › Электроды для наплавки абразивно изнашиваемых деталей",
+  "productCount": 4,
+  "children": [],
+  "brands": [
+   "МЭЗ/Аркус"
+  ],
+  "productNames": [
+   "Электроды Т-590 ф 4,0мм уп. 1кг (МЭЗ/Аркус)",
+   "Электроды ЦН-6Л ф 3,0мм уп. 1кг (МЭЗ/Аркус)",
+   "Электроды ЦН-6Л ф 4,0мм уп. 1кг (МЭЗ/Аркус)",
+   "Электроды Т-590 ф 5,0мм уп. 1кг (МЭЗ/Аркус)"
+  ],
+  "old": {
+   "name": "Электроды для наплавки абразивно изнашиваемых деталей",
+   "description": null,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  "why": "без текста",
+  "google": null
+ }
+]

@@ -1,0 +1,1 @@
+cd /workspace/construction-tools-api; X=$1; K=ai-pilot/seo-2026-12-28-komanda-2/kartochki; echo "Прочитай $K/TZ-proverka.md и выполни для X = $X." | node /etc/agent-scripts/delegate.mjs construction-tools-api agy:gemini-4-neon-high - 2>&1 | tail -3; cat $K/zamechaniya-$X.md
