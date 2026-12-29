@@ -6,6 +6,7 @@ import { recommendationCard } from './relations/recommendations.service';
 import { RECOMMENDATION_CARD_SELECT } from './relations/relation-select';
 import {
   buildSizePages,
+  familySiblings,
   sameThread,
   SIZE_FAMILIES,
   SIZE_PREFIXES,
@@ -121,6 +122,7 @@ export class SizePagesService {
       familyTitle: SIZE_FAMILIES[facts.family].title,
       categorySlug: SIZE_FAMILIES[facts.family].categories[0],
       sameThread: sameThread(all, slug),
+      siblings: familySiblings(all, slug),
       pair:
         pair && pairIds.length
           ? {
@@ -131,6 +133,16 @@ export class SizePagesService {
       data: products,
       pagination: { page, pages, total, limit: PAGE_SIZE },
     };
+  }
+
+  /** Страницы подбора (/podbor/<slug>), в которые попадает этот товар. */
+  async forProduct(
+    productId: string,
+  ): Promise<Array<{ slug: string; h1: string }>> {
+    const pages: SizePage[] = await this.all().catch(() => [] as SizePage[]);
+    return pages
+      .filter((page) => page.ids.includes(productId))
+      .map((page) => ({ slug: page.slug, h1: page.h1 }));
   }
 
   private async cards(ids: string[]) {

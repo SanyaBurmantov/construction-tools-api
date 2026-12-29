@@ -371,6 +371,8 @@ useHead({
 
     <HomeWorkshop />
 
+    <HomeToolPodbor />
+
     <!-- Sales -->
     <section v-if="sales.data.length" class="block">
       <header class="block-head">

@@ -624,6 +624,23 @@ export function sameThread(pages: SizePage[], slug: string) {
     .map((page) => ({ slug: page.slug, h1: page.h1 }));
 }
 
+/** Соседние размеры и формы внутри того же семейства (вокруг текущей страницы). */
+export function familySiblings(pages: SizePage[], slug: string, limit = 10) {
+  const current = pages.find((page) => page.slug === slug);
+  if (!current) return [];
+  const same = pages.filter((page) => page.family === current.family);
+  const index = same.findIndex((page) => page.slug === slug);
+  const windowSize = limit + 1;
+  const start = Math.max(
+    0,
+    Math.min(index - Math.floor(limit / 2), same.length - windowSize),
+  );
+  return same
+    .slice(start, start + windowSize)
+    .filter((page) => page.slug !== slug)
+    .map((page) => ({ slug: page.slug, h1: page.h1 }));
+}
+
 export function buildSizePages(items: SizeItem[]): SizePage[] {
   const groups = new Map<
     string,

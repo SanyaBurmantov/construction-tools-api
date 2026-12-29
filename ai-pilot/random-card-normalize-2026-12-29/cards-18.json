@@ -1,0 +1,1201 @@
+[
+ {
+  "id": "a769c258-c50e-4b00-b320-ad50819e623c",
+  "slug": "asimeto-491-02-0-tolshchinomer-indikatornyi-0-10-mm-l-120-mm-0-01-mm",
+  "name": "ASIMETO 491-02-0 Толщиномер индикаторный 0 — 10 мм, L=120 мм, 0,01 мм",
+  "brand": "ASIMETO",
+  "category": "Толщиномеры",
+  "root": "diagnosticheskoe-oborudovanie",
+  "categoryPath": "diagnosticheskoe-oborudovanie/tolshchinomery",
+  "sku": "491-02-0",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Артикул": "491-02-0"
+  },
+  "categoryTrail": "Диагностическое оборудование › Толщиномеры",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/02/023fd98616fd6bdc47c6b32061c69ce98ff7e6ef/320.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/fc/fc66b4ef67dfe858f91e4c179ec1c1b99599abb8/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "7bac7dc7-0437-443b-a6c0-5e7679366de7",
+  "slug": "pereklyuchatel-dzhoistik-dlya-lifta-tb-j-0100010-nordberg-45trk",
+  "name": "Переключатель (джойстик) для лифта TB-J-0100010 NORDBERG 45TRK",
+  "brand": "NORDBERG",
+  "category": "Аксессуары и запчасти для балансировочных станков",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-balansirovochnyh-stankov",
+  "sku": "TB-J-0100010",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Китай",
+   "Склад": "Минск",
+   "Артикул": "TB-J-0100010"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для балансировочных станков",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/8f/8f13d3944f0c091f45ad2456a8f7a61f5687a58e/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/75/7509d9347cd35f6aa72ebc80739f5b317ad65e68/320.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "e5554a77-c147-4bcd-a5b5-d298dc0d37c4",
+  "slug": "nordberg-zapchast-remkomplekt-cilindra-s-xtp-dlya-domkrata-n402",
+  "name": "NORDBERG ЗАПЧАСТЬ РЕМКОМПЛЕКТ ЦИЛИНДРА с XTP для домкрата N402",
+  "brand": "NORDBERG",
+  "category": "Аксессуары и запчасти для домкратов",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-domkratov",
+  "sku": "2041",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Китай",
+   "Гарантия": "14 дней",
+   "Склад": "Россия",
+   "Артикул": "2041"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для домкратов",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/ec/ecba2bc1d304425ef32d51b2f951e6cf8cc73f92/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/a9/a97f105b049f3927a0231c0b4e686f0d3af5d687/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "bc8364ed-07a5-4746-b368-cb2397b46b4b",
+  "slug": "remkomplekt-k-domkratu-forsage-t90504",
+  "name": "Ремкомплект к домкрату Forsage T90504",
+  "brand": null,
+  "category": "Аксессуары и запчасти для домкратов",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-domkratov",
+  "sku": "T90504-P",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Вес": "0.01",
+   "Бренд": "Запчасти"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для домкратов",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/0a/0a31f566e4bde527e9affa96b66565852dbed6be/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "30fdc8db-a175-468f-a82c-4478e6539c76",
+  "slug": "remkomplekt-dlya-dreli-pnevmaticheskoi-qe-933-planetarnaya-peredacha-2-sht-mighty-seven-qe-933t33",
+  "name": "Ремкомплект для дрели пневматической QE-933, планетарная передача (2 шт) MIGHTY SEVEN QE-933T33",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "QE-933T33",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "QE-933T33"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d2/d2ec103a5d794d743c29527f907db9627633c447/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "541b7aa4-706c-4501-9495-50d17b29879a",
+  "slug": "remkomplekt-dlya-pnevmaticheskoi-treshchotki-37211-val-kolenchatyi-king-tony-37221-a31",
+  "name": "Ремкомплект для пневматической трещотки 37211, вал коленчатый KING TONY 37221-A31",
+  "brand": "King Tony",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "37221-A31",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Вес": "0.111",
+   "Артикул": "37221-A31"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/ea/eac1961214c3cc92917dd7c7e392fa4f6ee76b81/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "7fba4f4a-ac4f-4cdb-ab10-647977933fbf",
+  "slug": "kozhuh-milwaukee-dec125-4932430467",
+  "name": "Кожух Milwaukee DEC125 (4932430467)",
+  "brand": "Milwaukee",
+  "category": "Принадлежности для электроинструмента",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/prinadlezhnosti-dlya-elektroinstrumenta",
+  "sku": "4932430467",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Высота, см": "8",
+   "Ширина, см": "19.5",
+   "Страна происхождения": "КИТАЙ",
+   "Длина, см": "23.5",
+   "Тип": "Кожух",
+   "Совместимость": "Универсальный"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Принадлежности для электроинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/7e/7efacf30483e2c428804092afd1d4d81d0b1d253/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/77/7776acce8789232525ec6b61930feec799bab60e/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/67/6743634162a23f81fd7676dbbdc3e27331b3768e/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "147d3966-b91d-4406-b073-8e4c6737b95a",
+  "slug": "nakonechnik-rezak-milwaukee-48532832-75-mm",
+  "name": "Наконечник-резак Milwaukee 48532832 75 мм",
+  "brand": "Milwaukee",
+  "category": "Принадлежности для электроинструмента",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/prinadlezhnosti-dlya-elektroinstrumenta",
+  "sku": "48532832",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Совместимость с моделями": "Milwaukee MXF LSDP",
+   "Особенности": "Диаметр троса: 16, 20 мм, диаметр трубы: 160-200 мм, диаметр наконечника: 150 мм",
+   "Длина, мм": "75",
+   "Назначение": "Для прочистной машины",
+   "Комплектация": "Наконечник-резак, упаковка",
+   "Страна происхождения": "КИТАЙ",
+   "Применение": "Универсальный",
+   "Тип": "Резак",
+   "Количество, шт": "1"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Принадлежности для электроинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/9c/9cfe00432535ca82973e0f58059bccbc16646182/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "63cb4d1c-d33b-49ef-89f0-f02d27a7a81a",
+  "slug": "sverlo-milwaukee-22h152mm-4932363139",
+  "name": "Сверло Milwaukee 22х152мм (4932363139)",
+  "brand": "Milwaukee",
+  "category": "Сверление",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/sverlenie",
+  "sku": "4932363139",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Особенности": "1/4\" шестигранный хвостовик, центрирующее острие для точного засверливания, острые вспомогательные кромки",
+   "Комплектация": "Сверло, упаковка",
+   "Применение": "Для дерева; для ДСП",
+   "Страна происхождения": "КИТАЙ",
+   "Длина, мм": "152",
+   "Количество, шт": "1",
+   "Назначение": "Для дрели",
+   "Тип": "Сверло"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Сверление",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1a/1a8bd081d4090c4f72574eb4730f799c59fd4005/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/73/73f2f0ef7057b0807d4e33c43e96d63d24205375/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/26/26ac832408236cdbb4d03ea7985ac46f24addea2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "7b62eb98-d96d-4667-8fb4-56eeecb40426",
+  "slug": "121710-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-spline-m10-100-mm",
+  "name": "121710 Насадка торцевая 1/2\"DR с вставкой-битой SPLINE, M10, 100 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "121710",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "1/2\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "SPLINE",
+   "Размер": "M10",
+   "Артикул": "121710"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/a4/a4893bd84dc0e33eda2d6efd496f08a5ac6b4e0c/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "b612b9e7-4557-4a4e-8940-4b8508e1a844",
+  "slug": "121920-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t20-100-mm",
+  "name": "121920 Насадка торцевая 1/2\"DR с вставкой-битой TORX®, Т20, 100 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "121920",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "1/2\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T20",
+   "Артикул": "121920"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/f6/f6a514afe94b9c8c184ca98bd1131d4aa79ea47e/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "86455d7a-ac47-47ac-8af8-fc9661973d88",
+  "slug": "121930-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t30-100-mm",
+  "name": "121930 Насадка торцевая 1/2\"DR с вставкой-битой TORX®, Т30, 100 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "121930",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "1/2\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T30",
+   "Артикул": "121930"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/54/54bb2505fcbe5bfd8c8a2b39f1b620979bd0a493/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "062c3ebe-7b7e-4f3a-8c28-462f2a986e80",
+  "slug": "121970-nasadka-torcevaya-1-2-dr-s-vstavkoi-bitoi-torx-t70-100-mm",
+  "name": "121970 Насадка торцевая 1/2\"DR с вставкой-битой TORX®, Т70, 100 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "121970",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "1/2\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T70",
+   "Артикул": "121970"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/62/62cecdda5db218cf9c642bd90619058afde9752d/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "5bf4ff5c-c319-4030-8a2b-79da7b2b628e",
+  "slug": "138555-nasadka-torcevaya-3-8-dr-s-vstavkoi-bitoi-shlicevoi-sl5-5",
+  "name": "138555 Насадка торцевая 3/8\"DR с вставкой-битой шлицевой, SL5.5",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "138555",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "3/8\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "SLOTTED",
+   "Размер": "SL5.5",
+   "Артикул": "138555"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/cb/cb76e417a1a1fd21d1616fcb12613419e4b64ea5/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "984042f5-19c6-4c1d-b5d4-074d817d2c4a",
+  "slug": "138602-nasadka-torcevaya-3-8-dr-s-vstavkoi-bitoi-pozidrive-pz2",
+  "name": "138602 Насадка торцевая 3/8\"DR с вставкой-битой POZIDRIVE®, PZ2",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "138602",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "3/8\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "POZIDRIV",
+   "Размер": "PZ2",
+   "Артикул": "138602"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/57/57056a2aea0dbf00de430be03eac2808b8b77df2/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "f73abc34-379c-4c6f-96ab-8013da3dac80",
+  "slug": "138850-nasadka-torcevaya-3-8-dr-s-vstavkoi-bitoi-torx-t50",
+  "name": "138850 Насадка торцевая 3/8\"DR с вставкой-битой TORX®, T50",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "138850",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "3/8\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T50",
+   "Артикул": "138850"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/ad/add9b34a0f4d5f8e157bcf45d13b9a5cc0d759d5/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "53006a0c-446c-4134-8ef1-32aa177d22c7",
+  "slug": "514250-vstavka-bita-1-4-dr-shestigrannaya-h5-25-mm",
+  "name": "514250 Вставка-бита 1/4\"DR шестигранная, H5, 25 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "514250",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "1/4\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "HEX",
+   "Размер": "H5",
+   "Артикул": "514250"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/2f/2ffe690a5dcc2ab26ce451700728358cc41cd75e/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "855742ed-d98f-44b1-b2da-27a58234770e",
+  "slug": "514310-vstavka-bita-1-4-dr-torx-t10-25-mm",
+  "name": "514310 Вставка-бита 1/4\"DR TORX®, T10, 25 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "514310",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "1/4\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T10",
+   "Артикул": "514310"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/5c/5c06e8eafe95201fa7ea36b02511f64344244dbf/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "d7bbc297-143d-4bdb-a1c5-9c44ed334378",
+  "slug": "514320-vstavka-bita-1-4-dr-torx-t20-25-mm",
+  "name": "514320 Вставка-бита 1/4\"DR TORX®, T20, 25 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "514320",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "1/4\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T20",
+   "Артикул": "514320"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/96/96e1be6413d06dd74368c7a016055a29c2fcd111/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "fc81864e-92fb-424c-b720-da39d2804cce",
+  "slug": "514340-vstavka-bita-1-4-dr-torx-t40-25-mm",
+  "name": "514340 Вставка-бита 1/4\"DR TORX®, T40, 25 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "514340",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "1/4\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T40",
+   "Артикул": "514340"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/a0/a045c045793f71b86ca7c180dcb09e08c3d79e88/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "9751a7cd-050a-40c1-936d-98dfaec3e279",
+  "slug": "514603-vstavka-bita-1-4-dr-pozidrive-pz3-25-mm",
+  "name": "514603 Вставка-бита 1/4\"DR POZIDRIVE®, PZ3, 25 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "514603",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "1/4\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "POZIDRIV",
+   "Размер": "PZ3",
+   "Артикул": "514603"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/dc/dc9253c6b6ee75f822623dc6a2941e31a9534501/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "880b0df7-07ce-4f99-8ea2-d5116b13d27f",
+  "slug": "514825-vstavka-bita-1-4-dr-t-torx-t25h-25-mm",
+  "name": "514825 Вставка-бита 1/4\"DR T-TORX®, T25H, 25 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "514825",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "1/4\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T25H",
+   "Артикул": "514825"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/24/245b46e7f59e3ba437d56c19e334724067e2522d/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "9f3064c2-d9d7-4094-aa47-af2b179d9ecb",
+  "slug": "531206-vstavka-bita-10-mm-dr-shestigrannaya-h6-30-mm",
+  "name": "531206 Вставка-бита 10 мм DR шестигранная, H6, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "531206",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "HEX",
+   "Размер": "H6",
+   "Артикул": "531206"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/35/35a47685724d12b0259d09efc3209fdf8ef3ae66/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "941f4342-89dd-4a96-a34c-5615ba9cd0d7",
+  "slug": "531345-vstavka-bita-10-mm-dr-torx-t45-30-mm",
+  "name": "531345 Вставка-бита 10 мм DR TORX®, T45, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "531345",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T45",
+   "Артикул": "531345"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/4d/4dc6858ef1116bce97d447001aa4c1c717471375/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "b4dfa300-2ba5-4844-991f-959ba332d751",
+  "slug": "531705-vstavka-bita-10-mm-dr-spline-m5-30-mm",
+  "name": "531705 Вставка-бита 10 мм DR SPLINE, M5, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "531705",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "SPLINE",
+   "Размер": "M5",
+   "Артикул": "531705"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/95/95e3dea726cb8deadbbcb0714507cb6a9211a787/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "93fb9831-ccc2-48c2-b99a-1f11dd58d683",
+  "slug": "531712-vstavka-bita-10-mm-dr-spline-m12-30-mm",
+  "name": "531712 Вставка-бита 10 мм DR SPLINE, M12, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "531712",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "SPLINE",
+   "Размер": "M12",
+   "Артикул": "531712"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/22/229d30d3e69cdd9d56f25e6738cf46813460b6fa/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "8cf9ff04-0320-4807-bba4-8504c8f62143",
+  "slug": "556208-vstavka-bita-5-16-dr-shestigrannaya-h8-30-mm",
+  "name": "556208 Вставка-бита 5/16\"DR шестигранная, H8, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "556208",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "HEX",
+   "Размер": "H8",
+   "Артикул": "556208"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d9/d98b65a81bbcf8e9e376b71b42d9512158db0400/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "602189f7-d265-4f38-a03b-2bf5e7e768d5",
+  "slug": "556508-vstavka-bita-5-16-dr-shlicevaya-sl8-30-mm",
+  "name": "556508 Вставка-бита 5/16\"DR шлицевая, SL8, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "556508",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "SLOTTED",
+   "Размер": "SL8",
+   "Артикул": "556508"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/b2/b28ba768f40a79e76c0d8e198f4bddbe2b09da2e/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "837e14fc-a3ed-4e1c-880f-0df61ece2f09",
+  "slug": "556603-vstavka-bita-5-16-dr-pozidrive-pz3-30-mm",
+  "name": "556603 Вставка-бита 5/16\"DR POZIDRIVE®, PZ3, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "556603",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "POZIDRIV",
+   "Размер": "PZ3",
+   "Артикул": "556603"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/18/186333b26c02d7e214a3b4198856190311300e4f/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "fcc85bd6-9006-4949-b704-efb5a3e45f1a",
+  "slug": "556840-vstavka-bita-5-16-dr-tamperproof-torx-t40h-30-mm",
+  "name": "556840 Вставка-бита 5/16\"DR TAMPERPROOF TORX®, T40H, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "556840",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T40H",
+   "Артикул": "556840"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/80/80c2b6c82ae258a77d719519469d8427749fa0d3/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "e0ff7651-d47d-4002-87ee-0e917d6f315c",
+  "slug": "571205-vstavka-bita-10-mm-dr-shestigrannaya-h5-75-mm",
+  "name": "571205 Вставка-бита 10 мм DR шестигранная, H5, 75 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "571205",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "HEX",
+   "Размер": "H5",
+   "Артикул": "571205"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/18/181e61afe727d1e7bc8177f6f8bffe79e04481c5/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "9d0ee4e8-8c13-46a5-9944-85782595cabd",
+  "slug": "571208-vstavka-bita-10-mm-dr-shestigrannaya-h8-75-mm",
+  "name": "571208 Вставка-бита 10 мм DR шестигранная, H8, 75 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "571208",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "HEX",
+   "Размер": "H8",
+   "Артикул": "571208"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/7a/7a0c92facf0ed2652d699642db024f263c13802c/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "546b9078-1c60-44f4-aa52-86e17470b607",
+  "slug": "571320-vstavka-bita-10-mm-dr-torx-t20-75-mm",
+  "name": "571320 Вставка-бита 10 мм DR TORX®, T20, 75 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "571320",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T20",
+   "Артикул": "571320"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/48/483a0d07e19febca369922658c52fc1cc5716c5a/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "f16c7382-dcb6-4454-99ec-85b7ec491f95",
+  "slug": "571335-vstavka-bita-10-mm-dr-torx-t35-75-mm",
+  "name": "571335 Вставка-бита 10 мм DR TORX®, T35, 75 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "571335",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T35",
+   "Артикул": "571335"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/64/64d164be9dccd25aafc712e6f19f8b78f9447ee5/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "94872cc0-77e6-40a8-b077-6ce5a1be6752",
+  "slug": "571706-vstavka-bita-10-mm-dr-spline-m6-75-mm",
+  "name": "571706 Вставка-бита 10 мм DR SPLINE, M6, 75 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "571706",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "SPLINE",
+   "Размер": "M6",
+   "Артикул": "571706"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/71/71490b886225db7701da724922896ce03a08d5a5/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "1858d538-32e0-4c35-ad14-b23f54cd991d",
+  "slug": "912779-nabor-nasadok-torcevyh-1-2-dr-s-vstavkami-bitami-spline-na-derzhatele-m5-m18-9-predmetov",
+  "name": "912779 Набор насадок торцевых 1/2\"DR с вставками-битами SPLINE на держателе, M5-M18, 9 предметов",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "912779",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "1/2\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "SPLINE",
+   "Размер": "M18",
+   "Артикул": "912779"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/a0/a0dd0a561cba15e4feab89715745c371b8cb552c/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "87855369-5bbf-4e49-8077-9f26f0340bba",
+  "slug": "perchatki-zashchitnye-milwaukee-hi-vis-cut-level-4-d-11-xxl-4932479930",
+  "name": "Перчатки защитные Milwaukee Hi-Vis Cut level 4/D 11/XXL (4932479930)",
+  "brand": "Milwaukee",
+  "category": "Средства индивидуальной защиты и спецодежда",
+  "root": "sredstva-individualnoi-zashchity-i-specodezhda",
+  "categoryPath": "sredstva-individualnoi-zashchity-i-specodezhda",
+  "sku": "4932479930",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Длина, см": "27.6",
+   "Соответствие стандартам": "EN ISO 21420, EN388:2016 (4X43D), UKCA, ТР ТС 019/2011",
+   "Страна происхождения": "КИТАЙ",
+   "Рабочая температура": "-5°C -35°C",
+   "Комплектация": "Перчатки, упаковка",
+   "Цвет": "Салатовый; черный",
+   "Светоотражающие элементы": "Да",
+   "Пол": "Мужской",
+   "Особенности": "Для резки, нарезании резьбы, зачистки проводов и труб, устойчивость к порезам",
+   "Защита": "От механических воздействий; от общепроизводственных загрязнений; защита от порезов и царапин",
+   "Размер": "XXL",
+   "Материал": "Полиэстер; нитрил; спандекс; полиуретан",
+   "Тип": "Перчатки защитные",
+   "Сезон": "Лето; осень; весна",
+   "Вес, кг": "0.088"
+  },
+  "categoryTrail": "Средства индивидуальной защиты и спецодежда",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d2/d257e062cc7fb69e71a90f19ffda6515a8649b4b/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/75/75e77b8086ef920096456e88ffb71a809bc8f373/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/40/4051a9e31aca870c4c1f2fab558703499aad3b98/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "334d4778-ccc0-4d47-848f-4729349536a1",
+  "slug": "tal-teh-ttl1000",
+  "name": "Таль TEH TTL1000",
+  "brand": "TEH",
+  "category": "Грузоподъемное оборудование",
+  "root": "stroitelnoe-oborudovanie",
+  "categoryPath": "stroitelnoe-oborudovanie/gruzopodemnoe-oborudovanie",
+  "sku": "TTL1000",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Мощность, Вт": "1300",
+   "Длина каната/цепи/троса, м": "12",
+   "Тип": "Таль электрическая",
+   "Напряжение": "220 В",
+   "Диаметр каната/цепи/троса, мм": "6",
+   "Вид": "Канатная",
+   "Страна происхождения": "КИТАЙ",
+   "Особенности": "- Надежный тормозной механизм. - Управление тельфером с помощью пульта дистанционного управления. - Специальный ограничитель высоты подъема предотвращает поломку подъемного механизма и срыв груза.",
+   "Максимальная скорость подъема, м/мин": "10",
+   "Комплектация": "Таль электрическая; Крюк; Пульт управления;. Полиспаст (блок); Монтажная скоба – 2 шт.; Руководство по эксплуатации; Упаковка (картонная коробка)",
+   "Грузоподъемность, т": "1",
+   "Максимальная высота подъема, м": "12"
+  },
+  "categoryTrail": "Строительное оборудование › Грузоподъемное оборудование",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/9e/9ef264d455d8c4973e891c9cb4329d74557d4f54/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/b9/b95cb17d2351005f390c1f3ad0621223e157b2b4/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/28/28cc071ad693a333c485c6f276f625fd89efdbc5/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "81c4139e-73a6-402a-a383-4606b81dc843",
+  "slug": "akkumulyator-s-zaryadnym-ustroistvom-dlya-instrumenta-milwaukee-mxfforgenrg-802fc-4932500037",
+  "name": "Аккумулятор с зарядным устройством для инструмента Milwaukee MXFFORGENRG-802FC (4932500037)",
+  "brand": "Milwaukee",
+  "category": "Аккумуляторы и зарядные устройства для электроинструмента",
+  "root": "elektroinstrument",
+  "categoryPath": "elektroinstrument/akkumulyatory-i-zaryadnye-ustroistva-dlya-elektroinstrumenta",
+  "sku": "4932500037",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Индикатор степени заряда аккумулятора": "Да",
+   "Комплектация": "Аккумулятор - 2 шт, зарядное утсройство",
+   "Тип": "Адаптер для зарядки аккумуляторов",
+   "Количество аккумуляторов в наборе": "2",
+   "Назначение": "Для строительного инструмента",
+   "Емкость аккумулятора, А·ч": "8",
+   "Тип аккумулятора": "Li-ion",
+   "Цвет": "Черный",
+   "Беспроводная зарядка": "Нет"
+  },
+  "categoryTrail": "Электроинструмент › Аккумуляторы и зарядные устройства для электроинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/7e/7e0899337069bc060383a1e3a15c0c9f4aa91209/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "20609c8a-59e3-4611-bc63-55841c6e4ee5",
+  "slug": "vyklyuchatel-1-klav-otkrytyi-do-6a-serebro-standart-yupiter-jp7431-01",
+  "name": "Выключатель 1 клав. (открытый, до 6А) серебро, Стандарт, Юпитер",
+  "brand": "Юпитер",
+  "category": "Юпитер Серия Стандарт открытая установка",
+  "root": "elektrotehnicheskaya-produkciya",
+  "categoryPath": "elektrotehnicheskaya-produkciya/elektroustanovochnye-izdeliya-i-aksessuary/rozetki-i-vyklyuchateli-otkrytoi-ustanovki/yupiter-seriya-standart-otkrytaya-ustanovka",
+  "sku": "JP7431-01",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Номинальное напряжение": "250 В",
+   "Гарантия": "1 год",
+   "Степень защиты": "IP20",
+   "Номинальный ток": "6 А",
+   "Назначение": "Для коммутации электрических цепей",
+   "Цвет корпуса": "Серебро",
+   "Материал корпуса": "Пластик АБС, полистирол",
+   "Вид климатического исполнения": "УХЛ 4",
+   "Страна изготовления": "Беларусь",
+   "Вес с упаковкой, кг": "0.064",
+   "Габариты ДxШxВ, см": "8 x 8 x 2.5",
+   "Габаритные размеры": "65х65х31 мм"
+  },
+  "categoryTrail": "Электротехническая продукция › Электроустановочные изделия и аксессуары › Розетки и выключатели открытой установки › Юпитер Серия Стандарт открытая установка",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/a2/a29ea5402771ad5959d8f6503431bef37a077978/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ }
+]

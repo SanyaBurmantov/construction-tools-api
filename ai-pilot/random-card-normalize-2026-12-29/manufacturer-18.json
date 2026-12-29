@@ -1,0 +1,23 @@
+[
+ {
+  "id": "7fba4f4a-ac4f-4cdb-ab10-647977933fbf",
+  "url": "https://uk.milwaukeetool.eu/en-gb/dust-guard-for-cutting/dust-extraction-cutting-guards/",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Диаметр УШМ, мм": "115–125",
+   "Глубина реза, мм": "5–28",
+   "Совместимость": "AG(V) 12, AGV 15, FUEL",
+   "Регулировка": "без ключа"
+  }
+ },
+ {
+  "id": "81c4139e-73a6-402a-a383-4606b81dc843",
+  "url": "https://www.milwaukeetool.eu/en-eu/mx-fuel-forge-batteries-and-charger-kit/mxf-forgenrg-802fc",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Система": "MX FUEL",
+   "Состав": "MXF FC, 2 × MXF XC608 (8,0 А·ч)",
+   "Время зарядки 8,0 А·ч": "менее 65 минут"
+  }
+ }
+]

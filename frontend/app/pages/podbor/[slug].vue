@@ -40,6 +40,8 @@ const pageHref = (next: number) =>
   router.resolve({ query: { page: next > 1 ? String(next) : undefined } }).href
 /** Крепёж продают и на вес: рядом нужен пересчёт. */
 const WEIGHED = ['bolts', 'nuts', 'washers', 'studs']
+/** Станочный инструмент и оснастка: рядом нужен калькулятор режимов резания. */
+const CUTTING = ['inserts', 'taps', 'dies', 'burrs', 'collets', 'cones']
 const message = computed(() => `Здравствуйте! Нужны: ${data.value?.h1}. Количество и марка:`)
 </script>
 
@@ -59,6 +61,7 @@ const message = computed(() => `Здравствуйте! Нужны: ${data.val
       <div class="text">
         <p v-for="line in data.text" :key="line">{{ line }}</p>
         <NuxtLink :to="`/catalog/${data.categorySlug}`">Весь раздел с фильтрами →</NuxtLink>
+        <NuxtLink v-if="CUTTING.includes(data.family)" to="/podbor/rezhimy-rezaniya">Калькулятор режимов резания: обороты и подача →</NuxtLink>
         <NuxtLink v-if="WEIGHED.includes(data.family)" to="/podbor/ves-krepezha">Сколько штук в килограмме →</NuxtLink>
       </div>
       <div v-if="data.table" class="table u-scroll">
@@ -78,6 +81,15 @@ const message = computed(() => `Здравствуйте! Нужны: ${data.val
     <nav v-if="data.sameThread?.length" class="same" aria-label="Та же резьба">
       <span>Та же резьба:</span>
       <NuxtLink v-for="item in data.sameThread" :key="item.slug" :to="`/podbor/${item.slug}`">{{ item.h1 }}</NuxtLink>
+    </nav>
+
+    <nav v-if="page === 1 && data.siblings?.length" class="siblings" :aria-label="`Другие варианты: ${data.familyTitle}`">
+      <span class="siblings-label">{{ data.familyTitle }}:</span>
+      <div class="chips u-scroll">
+        <NuxtLink v-for="item in data.siblings" :key="item.slug" :to="`/podbor/${item.slug}`" class="chip">
+          {{ item.h1.replace(/: патроны и оправки$/, '') }}
+        </NuxtLink>
+      </div>
     </nav>
 
     <div class="product-grid">
@@ -154,6 +166,42 @@ const message = computed(() => `Здравствуйте! Нужны: ${data.val
 
 .same a {
   color: var(--text-link);
+}
+
+.siblings {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.siblings-label {
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.chips {
+  display: flex;
+  overflow-x: auto;
+  gap: var(--space-2);
+}
+
+.chip {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  background: var(--surface-card);
+  color: var(--text-strong);
+  font-size: var(--text-sm);
+}
+
+.chip:hover {
+  border-color: var(--brand);
 }
 
 .table {

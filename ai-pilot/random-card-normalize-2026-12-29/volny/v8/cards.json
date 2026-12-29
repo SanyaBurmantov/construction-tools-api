@@ -1,0 +1,886 @@
+[
+ {
+  "id": "2ee15011-f88c-4e64-9acf-34147b60ebc4",
+  "slug": "koleso-povorotnoe-so-stoporom-ombra-oht310vrkwl-dlya-stoiki-transmissionnoi-oht310v",
+  "name": "Колесо поворотное со стопором Ombra OHT310VRKWL (для стойки трансмиссионной OHT310V)",
+  "brand": "Ombra",
+  "category": "Запчасти и аксессуары для гидравлического оборудования",
+  "root": "gidravlicheskoe-oborudovanie",
+  "categoryPath": "gidravlicheskoe-oborudovanie/zapchasti-i-aksessuary-dlya-gidravlicheskogo-oborudovaniya",
+  "sku": "OHT310VRKWL",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Вес": "0.75 кг.",
+   "Артикул": "OHT310VRKWL"
+  },
+  "categoryTrail": "Гидравлическое оборудование › Запчасти и аксессуары для гидравлического оборудования",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/50/502b75feb4a6fcb911e19a752c7537535ed297a7/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d7/d7e3765343dbc928868c751b51d3045f57e54661/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/e6/e6cd7f5fce90963f448ec4529fa0e846ad74982f/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "793e4a36-4c6b-4e54-bde8-6896e6d882ce",
+  "slug": "derzhatel-rukoyatki-dlya-pressa-nordberg-n3630l",
+  "name": "Держатель рукоятки для пресса NORDBERG N3630L",
+  "brand": "NORDBERG",
+  "category": "Аксессуары для гидравлического оборудования",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-dlya-gidravlicheskogo-oborudovaniya",
+  "sku": "N3630L#HS",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Гарантия": "14 дней",
+   "Страна производителя": "Китай",
+   "Артикул": "N3630L#HS"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары для гидравлического оборудования",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/b6/b68f95c9e305df748810da153c2ab556a2c18582/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/9b/9b2b111857c0fb952059097804bbe68d804cc3cd/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "9602eb9c-4b50-4290-8e92-05df236a4595",
+  "slug": "kozhuh-plastikovyi-na-montirovku-uzkii-nordberg-c-01-1000009",
+  "name": "Кожух пластиковый на монтировку, узкий NORDBERG C-01-1000009",
+  "brand": "NORDBERG",
+  "category": "Аксессуары для шиномонтажных станков",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-dlya-shinomontazhnyh-stankov",
+  "sku": "C-01-1000009",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Китай",
+   "Гарантия": "14 дней",
+   "Склад": "Россия",
+   "Артикул": "C-01-1000009"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары для шиномонтажных станков",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/05/05fbbb03d2a21938b0b0a97e99dd9dc9d7ad2f81/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/22/229b83fc6f02c54de8857ee57ced87be41b9d187/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "44d2f568-f9aa-45a2-ae90-521825ce3b8a",
+  "slug": "fiksator-borta-nordberg-h-80-1001000-dlya-46h-46hd",
+  "name": "Фиксатор борта NORDBERG H-80-1001000 для 46H/46HD",
+  "brand": "NORDBERG",
+  "category": "Аксессуары для шиномонтажных станков",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-dlya-shinomontazhnyh-stankov",
+  "sku": "H-80-1001000",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Китай",
+   "Склад": "Россия",
+   "Артикул": "H-80-1001000"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары для шиномонтажных станков",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/19/191cdace7d2973bac445b686d4f5f63d0184ae0c/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/22/229b83fc6f02c54de8857ee57ced87be41b9d187/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "69dbc9bd-91e1-489a-8a60-bb10253cead7",
+  "slug": "kryshka-datchika-shiriny-verhnyaya-x002543-dlya-nordberg-4523a",
+  "name": "Крышка датчика ширины верхняя X002543 для NORDBERG 4523A",
+  "brand": "NORDBERG",
+  "category": "Аксессуары и запчасти для балансировочных станков",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-balansirovochnyh-stankov",
+  "sku": "X002543",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Китай",
+   "Склад": "Россия",
+   "Артикул": "X002543"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для балансировочных станков",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/ac/ac7b84259f4fceaa2226075c0df391520a337235/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/75/7509d9347cd35f6aa72ebc80739f5b317ad65e68/320.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "170b4788-6d78-4b3e-9a79-ad2512196911",
+  "slug": "panel-displeya-b-73-1420000-dlya-nordberg-4525",
+  "name": "Панель дисплея B-73-1420000 для NORDBERG 4525",
+  "brand": "NORDBERG",
+  "category": "Аксессуары и запчасти для балансировочных станков",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-balansirovochnyh-stankov",
+  "sku": "B-73-1420000",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Китай",
+   "Склад": "Россия",
+   "Артикул": "B-73-1420000"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для балансировочных станков",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b49ea41fd0286ab0b36c4db5a732433bf65ff90/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/75/7509d9347cd35f6aa72ebc80739f5b317ad65e68/320.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "e70919e5-1703-4a67-b6b1-ec8800f1e196",
+  "slug": "povorotnoe-koleso-dlya-podkatnyh-domkratov-oht202-oht202c-oht202w-ombra",
+  "name": "Поворотное колесо для подкатных домкратов OHT202/OHT202C OHT202W OMBRA",
+  "brand": "Ombra",
+  "category": "Аксессуары и запчасти для домкратов",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-domkratov",
+  "sku": "OHT202W",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Артикул": "OHT202W"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для домкратов",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/25/25ebc584ddc88bdc1f2d9f5df659de612edadf2d/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/a9/a97f105b049f3927a0231c0b4e686f0d3af5d687/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d9/d93b14267ff10c48ea84d5f9d9962d93773ec38c/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "ebb0d4ee-6e4b-4100-a16e-4186070eae90",
+  "slug": "remkomplekt-dlya-dreli-pnevmaticheskoi-qe-231-shaiba-zadnei-torcevoi-plastiny-mighty-seven-qe-231p17",
+  "name": "Ремкомплект для дрели пневматической QE-231, шайба задней торцевой пластины MIGHTY SEVEN QE-231P17",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "QE-231P17",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "QE-231P17"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d5/d51e5f2119d3f611bd0db28769eec1b08a6bf48a/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "c4040245-0860-44a1-9abc-42798d368693",
+  "slug": "remkomplekt-dlya-dreli-pnevmaticheskoi-qe-933-shtift-planetarnoi-peredachi-2-sht-mighty-seven-qe-933t35",
+  "name": "Ремкомплект для дрели пневматической QE-933, штифт планетарной передачи, 2 шт MIGHTY SEVEN QE-933T35",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "QE-933T35",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "QE-933T35"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/b7/b7e4523474c88a3b1d8c2e44081077fdff89d60e/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "352fd237-b0a6-4c88-97c6-b5918f2fc00b",
+  "slug": "remkomplekt-dlya-zachistnoi-mashiny-qb-812t-lopasti-rotora-5-sht-mighty-seven-qb-812tt08",
+  "name": "Ремкомплект для зачистной машины QB-812T, лопасти ротора, 5 шт MIGHTY SEVEN QB-812TT08",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "QB-812TT08",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "QB-812TT08"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/8c/8cc30a69d50b11f1a5b53c439525b4fdd6f6ab3d/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "bcc35cb2-094a-41b9-bca1-f7bf5479762a",
+  "slug": "remkomplekt-dlya-kromkogiba-dyrokola-pnevmaticheskogo-pn-150-komplekt-pruzhinnyh-shaib-proboinika-13-sht-mighty-seven-pn-150t06",
+  "name": "Ремкомплект для кромкогиба дырокола пневматического PN-150, комплект пружинных шайб пробойника, 13 шт MIGHTY SEVEN PN-150T06",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "PN-150T06",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Минск",
+   "Страна производителя": "Тайвань",
+   "Артикул": "PN-150T06"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d9/d97178335f1152195145fa5886714effa0aa4ac6/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "d1dc3a19-abb1-4344-840b-7e50095f3972",
+  "slug": "remkomplekt-dlya-mashinki-sistemy-mbx-qb-802t-lopasti-rotora-5-sht-mighty-seven-qb-802tt19",
+  "name": "Ремкомплект для машинки системы MBX QB-802T, лопасти ротора, 5 шт MIGHTY SEVEN QB-802TT19",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "QB-802TT19",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "QB-802TT19"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/03/038f1c8157ab5a7244cebf7ff689add301fd09f2/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "04dbc2ea-6627-4060-b01f-1a64e009ab2c",
+  "slug": "remkomplekt-dlya-pnevmaticheskogo-shurupoverta-ra-1232-plastina-perednyaya-torcevaya-mighty-seven-ra-1232p23",
+  "name": "Ремкомплект для пневматического шуруповерта RA-1232, пластина передняя торцевая MIGHTY SEVEN RA-1232P23",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "RA-1232P23",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Вес": "0.05",
+   "Артикул": "RA-1232P23"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/e1/e1a1e88ed4dbfabc4aff4dbc90adedc1cd9917ca/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "654f7059-627f-4772-8674-7412424afb26",
+  "slug": "remkomplekt-dlya-pnevmaticheskogo-shurupoverta-ra-1232-cilindr-prnevmodvigatelya-mighty-seven-ra-1232p25",
+  "name": "Ремкомплект для пневматического шуруповерта RA-1232, цилиндр прневмодвигателя MIGHTY SEVEN RA-1232P25",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "RA-1232P25",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Вес": "0.061",
+   "Артикул": "RA-1232P25"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/f8/f80fe9542d8c78a4731e0be2b8a738a4f8c0aea3/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "73a986a4-2316-4005-b53e-fa3345fb5bff",
+  "slug": "remkomplekt-dlya-pnevmaticheskoi-bormashiny-qa-111a-vtulka-soedinitelnaya-mighty-seven-qa-111p29",
+  "name": "Ремкомплект для пневматической бормашины QA-111A, втулка соединительная MIGHTY SEVEN QA-111P29",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "QA-111P29",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "QA-111P29"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/00/0039867a86a72be0f114d84135b7200c806e6f32/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "48e169e0-3c2d-4846-88af-f91170cced32",
+  "slug": "remkomplekt-dlya-pnevmaticheskoi-bormashiny-qa-611-plastina-perednyaya-torcevaya-vklyuchaya-23-24-43-mighty-seven-qa-611t02",
+  "name": "Ремкомплект для пневматической бормашины QA-611, пластина передняя торцевая (включая 23, 24, 43) MIGHTY SEVEN QA-611T02",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "QA-611T02",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "QA-611T02"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/bc/bccb591f7409f323a0c3d98b54232ddc8d4f192c/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "6f05ccc7-78f7-43d6-bf92-519cfd1c1678",
+  "slug": "remkomplekt-dlya-pnevmaticheskoi-bormashiny-qa-611a-shpindel-mighty-seven-qa-611p26",
+  "name": "Ремкомплект для пневматической бормашины QA-611A, шпиндель MIGHTY SEVEN QA-611P26",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "QA-611P26",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Минск",
+   "Страна производителя": "Тайвань",
+   "Артикул": "QA-611P26"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/64/648512cd22c47b81435630fad4f1a4459d4d989b/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "da5e4d41-c406-4bb8-8ecb-5c1ef7188401",
+  "slug": "remkomplekt-dlya-pnevmaticheskoi-treshchotki-ne-251-sobachka-hrapovogo-mehanizma-mighty-seven-ne-251p35",
+  "name": "Ремкомплект для пневматической трещотки NE-251, собачка храпового механизма MIGHTY SEVEN NE-251P35",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "NE-251P35",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "NE-251P35"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/ff/ff4331d390fa742b1c9d4096ad0d5f1f70637555/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "525bec56-8e0f-476d-bb70-94fbdebd4ac0",
+  "slug": "remkomplekt-dlya-pnevmaticheskoi-treshchotki-ne-251-sharik-stalnoi-2-sht-mighty-seven-ne-251t39",
+  "name": "Ремкомплект для пневматической трещотки NE-251, шарик стальной, 2 шт MIGHTY SEVEN NE-251T39",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "NE-251T39",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "NE-251T39"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/5d/5d2685a66569110407f65a9cd48b6988792d1514/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "f5bc9d4b-88fc-4fc6-a52e-5e2e0e5f4fef",
+  "slug": "remkomplekt-dlya-pnevmaticheskoi-treshchotki-ne-251-shtift-sobachki-hrapovogo-mehanizma-mighty-seven-ne-251p34",
+  "name": "Ремкомплект для пневматической трещотки NE-251, штифт собачки храпового механизма MIGHTY SEVEN NE-251P34",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "NE-251P34",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "NE-251P34"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/b5/b55afb856912a93c1b406d5a8c93c3bce7766d59/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "544bdcb8-1afe-4f10-a4ce-38e8e00f52f4",
+  "slug": "remkomplekt-dlya-pnevmaticheskoi-treshchotki-ne-351-lopasti-rotora-5-sht-mighty-seven-ne-351t17",
+  "name": "Ремкомплект для пневматической трещотки NE-351, лопасти ротора, 5 шт MIGHTY SEVEN NE-351T17",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "NE-351T17",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "NE-351T17"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/dc/dcc1e7f82d800eaf557ec4f4e2c42eb6e826ebdf/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "31bc7eaa-cb8e-409d-8df0-5202d3250e71",
+  "slug": "remkomplekt-dlya-pnevmaticheskoi-treshchotki-ne-4305-shaiba-hrapovogo-mehanizma-mighty-seven-ne-4305p43",
+  "name": "Ремкомплект для пневматической трещотки NE-4305, шайба храпового механизма MIGHTY SEVEN NE-4305P43",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "NE-4305P43",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Вес": "0.014",
+   "Артикул": "NE-4305P43"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/e5/e5eb4cba9df0c0eaefcd473134f0eaf2ed482bec/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "f3b50d0e-51db-47a7-9657-e09edb7e433e",
+  "slug": "sverlo-milwaukee-19h152mm-4932363137",
+  "name": "Сверло Milwaukee 19х152мм (4932363137)",
+  "brand": "Milwaukee",
+  "category": "Сверление",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/sverlenie",
+  "sku": "4932363137",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Особенности": "1/4HEX - E шестигранный хвостовик, центрирующее острие для точного засверливания, острые вспомогательные кромки",
+   "Комплектация": "Сверло, упаковка",
+   "Применение": "Для дерева; для ДСП",
+   "Страна происхождения": "КИТАЙ",
+   "Длина, мм": "152",
+   "Количество, шт": "1",
+   "Назначение": "Для дрели",
+   "Тип": "Сверло"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Сверление",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/c7/c763c17f23f37c3ffea9954553945dcff9ae9017/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/02/02ce78223d9b024e834e53a2cda8d585a2095366/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "257d8727-2baa-4c22-a775-e69629eb7695",
+  "slug": "sverlo-po-metallu-milwaukee-hss-co-3-0mm-10sht-4932373336",
+  "name": "Сверло по металлу Milwaukee HSS-Co 3.0мм 10шт (4932373336)",
+  "brand": "Milwaukee",
+  "category": "Сверла по металлу",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/sverlenie/sverla-po-metallu",
+  "sku": "4932373336",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Назначение": "Для дрели",
+   "Количество, шт": "10",
+   "Особенности": "Цилиндрический хвостовик, с содержанием кобальта DIN 338 RED COBALT",
+   "Длина, мм": "61",
+   "Применение": "Для алюминия; для дерева; для металла; для нержавеющей стали; для пластика; для стали",
+   "Комплектация": "Сверло по металлу 3,0 мм 10 шт, упаковка",
+   "Тип": "Набор сверл",
+   "Страна происхождения": "КИТАЙ"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Сверление › Сверла по металлу",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d2/d2119949ed0d6eb899256149c8c62d0cd37f249a/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/a5/a53ae539df37dc69d95e2f4afc92d369f93ab779/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/36/364db2f993385f56911d5ad19096dc188a67c06c/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "7dd2ce65-fd29-4a30-8f10-a7a194189c47",
+  "slug": "nozhnicy-universalnye-sekator-nu-him-oksidirovanie",
+  "name": "Ножницы универсальные (секатор) НУ (хим. оксидирование)",
+  "brand": "МЕХИНСТРУМЕНТ",
+  "category": "Секаторы, кусторезы, ножницы, ножи",
+  "root": "sadovaya-tehnika-osnastka-i-prinadlezhnosti",
+  "categoryPath": "sadovaya-tehnika-osnastka-i-prinadlezhnosti/sekatory-kustorezy-nozhnicy-nozhi",
+  "sku": "НУ",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "(вырезки кустов малины, смородины, крыжовника). Ножницы НУ предназначены так же для разрезания материалов": "Фанеры, картона, линолеума, кожи, резины, паронита, различных прокладок бытовых приборов, сапожных работ.",
+   "Ширина инструмента, мм": "66",
+   "Рабочий диаметр, мм": "25",
+   "Угол заточки лезвия, градусов": "23",
+   "Материал лезвия": "Углеродистая сталь",
+   "Длина инструмента, мм": "230",
+   "Страна изготовления": "Россия",
+   "Твёрдость закалки": "35-42 HRc",
+   "Габариты ДxШxВ, см": "23 x 6.6 x 3",
+   "Масса, кг": "0.3",
+   "Вес с упаковкой, кг": "0.248"
+  },
+  "categoryTrail": "Садовая техника, оснастка и принадлежности › Секаторы, кусторезы, ножницы, ножи",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/65/6522e5ba8075d2603e6364a5a8390f3b720607e3/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "ba103843-cdc0-40fd-acac-210bd77e28af",
+  "slug": "homut-dyubel-d-40-s-udarnym-shurupom-25sht-v-zip-loke-w-40692-25",
+  "name": "Хомут-дюбель d 40 с ударным шурупом (25шт в зип-локе)",
+  "brand": "WAVE",
+  "category": "Полипропиленовый водопровод, серый",
+  "root": "santehnika",
+  "categoryPath": "santehnika/santehnika-inzhenernaya/polipropilenovyi-vodoprovod-seryi",
+  "sku": "w-40692-25",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Назначение": "Для общестроительных работ",
+   "Крепеж для труб и кабеля": "Это комбинированное изделие, которое состоит из пластикового кольца и дюбеля с шурупом для быстрого монтажа.",
+   "Страна изготовления": "Украина",
+   "Цвет": "Белыйсерый",
+   "Габариты ДxШxВ, см": "37 x 26.5 x 18.5",
+   "Вес с упаковкой, кг": "0.855"
+  },
+  "categoryTrail": "Сантехника › Сантехника инженерная › Полипропиленовый водопровод, серый",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/f8/f8655702c051d110cd10019a208e86754730587b/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "8db8f87f-70e2-4f89-b113-e91e6a4b0c1d",
+  "slug": "ochki-zashchitnye-maxpiler-msg-302",
+  "name": "Очки защитные Maxpiler MSG-302",
+  "brand": "MaxPiler",
+  "category": "Средства индивидуальной защиты и спецодежда",
+  "root": "sredstva-individualnoi-zashchity-i-specodezhda",
+  "categoryPath": "sredstva-individualnoi-zashchity-i-specodezhda",
+  "sku": "MSG-302",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна происхождения": "КИТАЙ",
+   "Цвет": "Красный; желтый",
+   "Особенности": "УФ-защита, увеличенный обзор, мягкий носоупор",
+   "Защита": "От влаги; от химических веществ; от твердых частиц; от ударных воздействий",
+   "Материал": "Поликарбонат",
+   "Тип": "Очки защитные"
+  },
+  "categoryTrail": "Средства индивидуальной защиты и спецодежда",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/94/947c921868edd57b3b260a3bbfaef799de099387/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/f3/f3e29380148539b56d82e3506a7ed835296d1089/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/83/83b99aa37e8ff23e03808abb5d6d7337f9d967cd/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "4e6f112f-14b0-488a-a418-46ed15d4a4af",
+  "slug": "akkumulyatornyi-stepler-milwaukee-m12-bst-0-4933459635",
+  "name": "Аккумуляторный степлер Milwaukee M12 BST-0 (4933459635)",
+  "brand": "Milwaukee",
+  "category": "Гвоздезабиватели и электро-степлеры",
+  "root": "elektroinstrument",
+  "categoryPath": "elektroinstrument/gvozdezabivateli-i-elektro-steplery",
+  "sku": "4933459635",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна происхождения": "КИТАЙ",
+   "Тип аккумулятора": "Li-ion",
+   "Вид": "Электрический",
+   "Емкость магазина, шт": "89",
+   "Ширина скобы, мм": "11.4",
+   "Тип": "Степлер",
+   "Подсветка": "Нет",
+   "Оснастка": "П-образная скоба",
+   "Напряжение аккумулятора, В": "12",
+   "Магазин": "Кассета",
+   "Длина ножек скобы, мм": "6 — 14",
+   "Предохранитель": "Да",
+   "Питание": "От аккумулятора",
+   "Вес, кг": "1.6"
+  },
+  "categoryTrail": "Электроинструмент › Гвоздезабиватели и электро-степлеры",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/dc/dc14e0b1a7b9394ad9fe6c8389df43ffe359dbe6/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/a6/a6e64a2032985bd06e7762ae631f5c10e2ffb477/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1a/1ad7b518c9d8f3c6e29b669f69da7c06ba6c2e61/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "cc875bc9-5a9a-4eee-8abe-c51a6c2f8ed0",
+  "slug": "vintovert-sturm-cd250h",
+  "name": "Винтоверт Sturm! CD250H",
+  "brand": "Sturm!",
+  "category": "Шуруповерты",
+  "root": "elektroinstrument",
+  "categoryPath": "elektroinstrument/elektroinstrument-shurupoverty",
+  "sku": "CD250H",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Тип аккумулятора": "Li-ion",
+   "Диаметр патрона": "6.35 мм",
+   "Комплектация": "Винтоверт, аккумулятор, зарядное устройство",
+   "Аккумулятор в комплекте": "Да",
+   "Напряжение аккумулятора, В": "18",
+   "Регулировка оборотов": "Да",
+   "Кейс": "Да",
+   "Страна происхождения": "КИТАЙ",
+   "Бесщеточный двигатель": "Да",
+   "Фиксация кнопки включения": "Нет",
+   "Блокировка шпинделя": "Нет",
+   "Крутящий момент, Н·м": "250",
+   "Емкость аккумулятора, А·ч": "4",
+   "Реверс": "Да",
+   "Максимальная скорость вращения, об/мин": "2",
+   "Подсветка": "Да",
+   "Индикатор уровня заряда аккумулятора": "Да",
+   "Тип патрона": "Шестигранник 1/4\"",
+   "Питание": "Аккумулятор",
+   "Тип": "Винтоверт",
+   "Регулировка крутящего момента, ступ.": "3",
+   "Способ крепления аккумулятора": "Слайдер",
+   "Вес": "1.05",
+   "Вес, кг": "1.05"
+  },
+  "categoryTrail": "Электроинструмент › Шуруповерты",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/de/de18c22ba888521c65ff91afd32e3ac83320bab1/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/67/675121e24d8a8565ae08e947b1ed5ce8c018f9b4/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/84/84e5490d08b2ab58491aa709b67bc75bf39e1c71/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "0e1bc8a1-0e6c-48c9-8297-a5fed947a26c",
+  "slug": "elektrorubanok-p-i-t-pep110-c",
+  "name": "Электрорубанок P.I.T. PEP110-C",
+  "brand": "P.I.T.",
+  "category": "Электрорубанки",
+  "root": "elektroinstrument",
+  "categoryPath": "elektroinstrument/elektrorubanki",
+  "sku": "PEP110-C",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна происхождения": "КИТАЙ",
+   "Рабочая ширина, мм": "110",
+   "Особенности": "Регулировка глубины строгания, барабан большого диаметра с двумя ножами, выборка четверти, снятие фаски, регулировка направления выброса стружки, парковочная \"пятка\" для защиты обрабатываемой поверхности от повреждения ножами, сбор стружки в пылесборник или подключение пылесоса, выключатель с защитой от непроизвольного включения, усиленное регулируемое крепление кабеля, литая фрезерованная подошва гарантирует плавное скольжение.",
+   "Дополнительный аккумулятор": "Нет",
+   "Комплектация": "Рубанок, коробка, ключ торцевой, упор параллельный, ограничитель глубины четверти, мешок для стружки, приспособление для заточки ножей, приспособление для юстировки ножей, руководство по эксплуатации.",
+   "Подключение к пылесосу": "Да",
+   "Аккумулятор в комплекте": "Нет",
+   "V-образный паз": "Да",
+   "Питание": "Сеть",
+   "Параллельный упор": "Да",
+   "Зарядное устройство": "Нет",
+   "Частота вращения вала, об/м": "15000"
+  },
+  "categoryTrail": "Электроинструмент › Электрорубанки",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/6d/6d5242875d7b0b0dc04c1b0f2dfe55a83af55791/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/4d/4dbf8808dfc192f17c585f69d73b29575eba0689/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/02/02359dcf57c2b0b2c9c8967b737a8461d5547601/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ }
+]

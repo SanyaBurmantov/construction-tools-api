@@ -1,6 +1,12 @@
 import { CategoriesService } from '../categories/categories.service';
+import { SizePagesService } from './size-pages.service';
 import { LandingLinksService } from '../seo/landing-links.service';
-import { Injectable, Logger, NotFoundException } from '@nestjs/common';
+import {
+  Injectable,
+  Logger,
+  NotFoundException,
+  Optional,
+} from '@nestjs/common';
 import {
   PRODUCT_PAGE_WHERE,
   productPageState,
@@ -344,6 +350,7 @@ export class ProductService {
     private prisma: PrismaService,
     private readonly landingLinks: LandingLinksService,
     private readonly categories: CategoriesService,
+    @Optional() private readonly sizePages?: SizePagesService,
   ) {}
 
   /**
@@ -461,7 +468,8 @@ export class ProductService {
 
     const { sourceProducts, ...rest } = product;
     void sourceProducts;
-    const [categoryAncestors, twin] = await Promise.all([
+    const unavailable = pageState === 'unavailable';
+    const [categoryAncestors, twin, sizePages] = await Promise.all([
       this.categoryAncestors(product.categoryId),
       // Exact name only — that is how the suppliers' twins arrive, and
       // `@@index([status, name])` answers it.
@@ -473,9 +481,11 @@ export class ProductService {
         },
         select: { id: true },
       }),
+      unavailable
+        ? Promise.resolve([])
+        : (this.sizePages?.forProduct(product.id) ?? Promise.resolve([])),
     ]);
 
-    const unavailable = pageState === 'unavailable';
     return {
       ...toPublicProduct(rest),
       // Off sale: no price (the last one is stale), and a flag the page turns
@@ -496,6 +506,8 @@ export class ProductService {
           .reverse()
           .map((row) => row.id),
       ]),
+      /** Страницы /podbor/<slug> этого размера/формы/конуса. */
+      sizePages,
       /**
        * Another published product has the same name — «Головка 30мм (6гр.),
        * 1/2''» of Forsage, RockFORCE, FORCEKRAFT and JCB (37 such pairs among

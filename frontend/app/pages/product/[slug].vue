@@ -456,6 +456,14 @@ useHead(() => {
               <NuxtLink v-if="product.landing" :to="product.landing.path" class="meta-link">
                 {{ product.landing.h1 }} →
               </NuxtLink>
+              <NuxtLink
+                v-for="sizePage in product.sizePages"
+                :key="sizePage.slug"
+                :to="`/podbor/${sizePage.slug}`"
+                class="meta-link"
+              >
+                {{ sizePage.h1.replace(/: патроны и оправки$/, '') }} →
+              </NuxtLink>
             </div>
           </div>
 
