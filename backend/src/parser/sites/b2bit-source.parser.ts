@@ -1,6 +1,7 @@
 import { Injectable, Logger } from '@nestjs/common';
 import { FALLBACK_CATEGORY_SLUG } from '../../common/constants/catalog';
 import { generateSlug } from '../../common/utils/generate-slug';
+import { DELETE_PLACEHOLDER_IMAGES } from '../../common/utils/product-images';
 import { upsertTolerantly } from '../../common/utils/upsert-tolerantly';
 import { OffersService } from '../../offers/offers.service';
 import { PrismaService } from '../../prisma/prisma.service';
@@ -238,9 +239,11 @@ export class B2bitParserService extends SupplierQueueParser {
       alt: parsed.name,
       order,
     }));
-    // A re-read that came back without photos keeps the gallery it had.
+    // A re-read without photos keeps the gallery, minus the «нет фото» asset.
     const imagesUpdate =
-      images.length > 0 ? { images: { deleteMany: {}, create: images } } : {};
+      images.length > 0
+        ? { images: { deleteMany: {}, create: images } }
+        : { images: DELETE_PLACEHOLDER_IMAGES };
     const stockStatus = parsed.inStock ? 'in_stock' : 'out_of_stock';
 
     // No description fields: b2bit has none (its «description» is the spec

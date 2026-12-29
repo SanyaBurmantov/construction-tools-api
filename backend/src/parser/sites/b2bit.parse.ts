@@ -30,6 +30,8 @@
  *   `True` / `False`.
  */
 
+import { isPlaceholderImageUrl } from '../../common/utils/product-images';
+
 export const B2BIT_BASE_URL = 'https://b2bit.by';
 export const B2BIT_API_URL = 'https://api.b2bit.by/api/v1';
 
@@ -434,6 +436,7 @@ function images(photos: string[] | null | undefined) {
   for (const photo of photos ?? []) {
     const url = photo?.trim();
     if (!url || !/^https?:\/\//i.test(url) || urls.includes(url)) continue;
+    if (isPlaceholderImageUrl(url)) continue;
     urls.push(url);
   }
   return urls;

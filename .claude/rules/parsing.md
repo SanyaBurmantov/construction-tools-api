@@ -398,6 +398,9 @@ flags (`stock/reserve/under_order/transit=true`, `unavailable=false`; without
 them the API answers 500) — ~120 pages, 4 821 products on 2026-11-17, the same
 set as the dealer price list. Product = `/product/<id>`, offer URL
 `https://b2bit.by/product/<id>`.
+- A product without a photo comes with `https://unknown.domain/category/no-image-available.jpg`;
+  it is a marker in `PLACEHOLDER_IMAGE_MARKERS` (`common/utils/product-images.ts`),
+  so neither the parser nor the storefront takes it for a photo (2026-12-29).
 - **We sell at the RRP** (`price_rrc`, owner 2026-11-19; from 2026-11-17 it
   was the struck-through `price_old`, ≈ ×1.33 of the purchase, under the RRP).
   The RRP in the dealer price list (xlsx) is the same number — 4 768 of 4 785

@@ -17,6 +17,8 @@ export const PLACEHOLDER_IMAGE_MARKERS = [
   '/themes/',
   '/default.',
   'no_photo',
+  // b2bit.by: https://unknown.domain/category/no-image-available.jpg
+  'no-image-available',
 ] as const;
 
 /** True for a supplier's placeholder asset rather than a product photo. */
@@ -26,6 +28,18 @@ export function isPlaceholderImageUrl(url: string): boolean {
     normalized.includes(marker),
   );
 }
+
+/**
+ * Prisma nested write for a parse that brought no photos: the stored
+ * placeholders go, a real photo is never removed by an empty parse.
+ */
+export const DELETE_PLACEHOLDER_IMAGES = {
+  deleteMany: {
+    OR: PLACEHOLDER_IMAGE_MARKERS.map((marker) => ({
+      url: { contains: marker, mode: 'insensitive' as const },
+    })),
+  },
+};
 
 /**
  * Drops placeholder rows from a product's gallery.

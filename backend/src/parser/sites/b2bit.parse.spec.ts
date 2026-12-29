@@ -139,6 +139,14 @@ describe('parseB2bitProduct', () => {
     expect(parsed.images[0]).toMatch(/^https:\/\/catalogapp\.b-cdn\.net\//);
   });
 
+  it('drops the portal «нет фото» picture', () => {
+    const photo = 'https://unknown.domain/category/no-image-available.jpg';
+    const product = fixture<B2bitProduct>('b2bit-product.json');
+    expect(
+      parseB2bitProduct({ ...product, photos: [photo] }, paths).images,
+    ).toEqual([]);
+  });
+
   it('puts the unit into the characteristic name, once per property', () => {
     const specs = Object.fromEntries(
       parsed.specifications.map((spec) => [spec.name, spec.value]),

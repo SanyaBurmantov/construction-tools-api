@@ -8,6 +8,7 @@ describe('isPlaceholderImageUrl', () => {
     'https://th-tool.by/wa-data/public/site/themes/insales/img/default.png?v1715866486',
     'https://th-tool.by/wa-data/public/site/themes/insales/img/DEFAULT.PNG',
     'https://example.by/img/no_photo.jpg',
+    'https://unknown.domain/category/no-image-available.jpg',
   ])('recognises the supplier placeholder %s', (url) => {
     expect(isPlaceholderImageUrl(url)).toBe(true);
   });

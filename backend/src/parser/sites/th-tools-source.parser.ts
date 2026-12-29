@@ -12,7 +12,7 @@ import { CategoryTreeService } from '../categories/category-tree.service';
 import { ProductIdentityService } from '../product-identity.service';
 import { ParserSettingsService } from '../parser-settings.service';
 import { parseThTools } from './th-tools.parser';
-import { PLACEHOLDER_IMAGE_MARKERS } from '../../common/utils/product-images';
+import { DELETE_PLACEHOLDER_IMAGES } from '../../common/utils/product-images';
 import { offerPrice } from '../offer-price';
 
 type SavedCategoryRef = { id: string; mappedCategoryId?: string | null };
@@ -136,15 +136,7 @@ export class ThToolsParserService extends SupplierQueueParser {
     const imagesUpdate =
       imageRows.length > 0
         ? { images: { deleteMany: {}, create: imageRows } }
-        : {
-            images: {
-              deleteMany: {
-                OR: PLACEHOLDER_IMAGE_MARKERS.map((marker) => ({
-                  url: { contains: marker, mode: 'insensitive' as const },
-                })),
-              },
-            },
-          };
+        : { images: DELETE_PLACEHOLDER_IMAGES };
     const stockStatus = this.stockStatus(parsed.inStock);
 
     // Identity is the supplier offer, not the slug — see

@@ -1,3 +1,4 @@
+import { PLACEHOLDER_IMAGE_MARKERS } from '../common/utils/product-images';
 import { FEED_MAX_ITEMS, ProductFeedService } from './product-feed.service';
 import { ProductService } from './products.service';
 import { COMPLETE_CARD_RANK } from './sitemap-entry';
@@ -123,7 +124,9 @@ describe('product feed', () => {
       take: 1,
       orderBy: { order: 'asc' },
     });
-    expect(args.select.images.where.AND).toHaveLength(3);
+    expect(args.select.images.where.AND).toHaveLength(
+      PLACEHOLDER_IMAGE_MARKERS.length,
+    );
   });
   it('stops once FEED_MAX_ITEMS is reached to stay within the 384 MB container cap', async () => {
     const { service, prisma } = setup();
