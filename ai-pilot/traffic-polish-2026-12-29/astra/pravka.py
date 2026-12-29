@@ -60,7 +60,7 @@ R = [
 ]
 if os.path.exists(H + 'pravki.json'): R += [tuple(r) for r in json.load(open(H + 'pravki.json'))]  # prinyato*.py
 # Не публикуем, пока факт не подтверждён: совместимость цанги RC800; форма губок ШЦТ-I (фото против ГОСТ 166)
-HOLD = ('4932493914', 'ШЦТ-I-200', '4932343771')
+HOLD = ('4932493914', 'ШЦТ-I-200', '4932343771', '193956-5', 'WP342009')
 if __name__ == '__main__':
     for x in sorted({r[0] for r in R}):
         c = {i['id']: i['name'] for i in json.load(open(H + f'cards-{x}.json'))}; o = json.load(open(H + f'out-{x}.json'))
