@@ -1,0 +1,76 @@
+[
+ {
+  "id": "dc0631b1-6437-462e-b333-1154ccdac9e3",
+  "slug": "kran-gidravlicheskii-dlya-pikapa-500kg-rf-t31002q",
+  "name": "Кран гидравлический для пикапа 500кг",
+  "brand": "RockFORCE",
+  "category": "Краны",
+  "root": "gidravlicheskoe-oborudovanie",
+  "categoryPath": "gidravlicheskoe-oborudovanie/gidravlicheskoe-krany",
+  "sku": "RF-T31002Q",
+  "supplierShort": null,
+  "supplierDescription": "Гидравлический складной кран: максимальная грузоподъемность 500 кг, максимальная высота подъема 1500 мм, минимальная высота подъема 180 мм, угол поворота 360°, привод гидравлический ручной. Оснащен регулируемым выступом стрелы, точками фиксации поворота, грузовым крюком с цепью. Предназначен для подъема и перемещения двигателей, агрегатов и тяжелых узлов. Используется в автосервисах, мастерских и при ремонтных работах.",
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производства": "Китай",
+   "Вес": "25",
+   "Бренд": "RockFORCE",
+   "Производитель: Метки нагрузки на стреле": "450, 315, 270, 225 кг"
+  },
+  "categoryTrail": "Гидравлическое оборудование › Краны",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1214dcec650d1481517452a0408802c285071597/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d8/d8406ef7d1589fba3ddf8c9e21b4f46c7d0e39cd/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/f3/f3688912127a904c58a8eeb8dd34c0301c652640/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock",
+  "why": "Google 28 дн.: показов 4, кликов 0, позиция 6.2",
+  "google": {
+   "from": "2026-11-29",
+   "to": "2026-12-26",
+   "impressions": 4,
+   "clicks": 0,
+   "position": 6.3,
+   "queries": []
+  }
+ },
+ {
+  "id": "1c244d48-e5bc-4ea9-8730-1600ea57969b",
+  "slug": "kran-gidravlicheskii-dlya-pikapa-500kg-fk-t31002q",
+  "name": "Кран гидравлический для пикапа 500кг",
+  "brand": "FORCEKRAFT",
+  "category": "Краны",
+  "root": "gidravlicheskoe-oborudovanie",
+  "categoryPath": "gidravlicheskoe-oborudovanie/gidravlicheskoe-krany",
+  "sku": "FK-T31002Q",
+  "supplierShort": null,
+  "supplierDescription": "Гидравлический складной кран: максимальная грузоподъемность 500 кг, максимальная высота подъема 1500 мм, минимальная высота подъема 180 мм, угол поворота 360°, привод гидравлический ручной. Оснащен регулируемым выступом стрелы, точками фиксации поворота, грузовым крюком с цепью. Предназначен для подъема и перемещения двигателей, агрегатов и тяжелых узлов. Используется в автосервисах, мастерских и при ремонтных работах.",
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Вес": "25 кг",
+   "Бренд": "FORCEKRAFT",
+   "Производитель: Метки нагрузки на стреле": "450, 315, 270, 225 кг"
+  },
+  "categoryTrail": "Гидравлическое оборудование › Краны",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d8/d86d01ba6c25ea9665a7d8af8886947c1420ab2f/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/7b/7b75b26b6b367bebae6a2ddd27a136d17570a6f6/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock",
+  "why": "Google 28 дн.: показов 4, кликов 0, позиция 10.8",
+  "google": {
+   "from": "2026-11-29",
+   "to": "2026-12-26",
+   "impressions": 4,
+   "clicks": 0,
+   "position": 10.8,
+   "queries": []
+  }
+ }
+]
