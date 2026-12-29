@@ -5,12 +5,15 @@ sys.dont_write_bytecode = True
 from pravka import HOLD
 H = os.path.dirname(os.path.abspath(__file__)) + '/'; w = sys.argv[1]; D = H + f'volny/{w}/'; os.makedirs(D, exist_ok=True)
 L = lambda p: json.load(open(p)) if os.path.exists(p) else []
+import glob
+BYLO = {t['id'] for f in glob.glob(H + 'volny/*/final.json') if f'/{w}/' not in f for t in L(f)}  # уже опубликованы
 C, K, F, R = [], [], [], []
 M = dict(descriptionShort='supplierShort', descriptionFull='supplierDescription', seoTitle='oldSeoTitle', seoDescription='oldSeoDescription')
 for x in sys.argv[2:]:
     c = {i['id']: i for i in L(H + f'cards-{x}.json')}; m = {i['id']: i for i in L(H + f'manufacturer-{x}.json')}
     for t in L(H + f'out-{x}.json'):
         i = c[t['id']]
+        if t['id'] in BYLO: print('уже на сайте', i['name']); continue
         if any(h in i['name'] for h in HOLD): print('придержана', i['name']); continue
         C.append(i); F.append({k: t[k] for k in ('id', *M)}); R.append({'id': i['id'], **{k: i.get(v) or '' for k, v in M.items()}})
         s = (m.get(i['id']) or {}).get('specs') or {}
