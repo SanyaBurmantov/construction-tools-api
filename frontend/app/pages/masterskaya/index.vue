@@ -8,6 +8,7 @@ usePageSeo({
 const TOOLS = [
   { to: '/masterskaya/kalibr', title: 'Экранный калибр', text: 'Приложите болт или гайку к экрану — узнаете резьбу, шаг и ключ.' },
   { to: '/masterskaya/shtangencirkul', title: 'Тренажёр штангенциркуля и микрометра', text: 'Научиться читать шкалу и проверить себя. Преподавателю — один вариант на группу по ссылке.' },
+  { to: '/masterskaya/markirovka', title: 'Что написано на детали?', text: 'Расшифровка маркировки болтов, пластин, кругов и оправок: 8.8, A2-70, CNMG 120408, BT40.' },
   { to: '/podbor/rezhimy-rezaniya', title: 'Режимы резания', text: 'Обороты и подача по материалу и инструменту.' },
   { to: '/podbor/ves-krepezha', title: 'Вес крепежа', text: 'Килограммы в штуки и обратно.' },
   { to: '/spravochnik/tablica-sverl-pod-rezbu-i-otverstiy-pod-bolt', title: 'Сверло под резьбу', text: 'Таблица свёрл под метчик и отверстий под болт.' },
