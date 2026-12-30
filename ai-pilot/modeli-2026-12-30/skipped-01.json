@@ -1,0 +1,20 @@
+[
+ {
+  "id": "0cce4c79-a09c-4b50-aff6-7a15adce8536",
+  "slug": "telezhka-instrumentalnaya-jtc-3931-s-naborom-instrumentov-jtc-225-7-sekcii-225-predmetov",
+  "name": "Тележка инструментальная JTC-3931 с набором инструментов JTC-225 (7 секций, 225 предметов)",
+  "reason": "состав ложементов дан только кодами K…, официального перечня не нашёл"
+ },
+ {
+  "id": "840bb82a-5e91-4e07-b9c7-6077c0f251ba",
+  "slug": "telezhka-instrumentalnaya-jtc-3931-s-naborom-instrumentov-jtc-344-7-sekcii-344-predmeta",
+  "name": "Тележка инструментальная JTC-3931 с набором инструментов JTC-344 (7 секций, 344 предмета)",
+  "reason": "состав ложементов дан только кодами K…, официального перечня не нашёл"
+ },
+ {
+  "id": "99493652-d1ca-4603-be81-e963d0887e5a",
+  "slug": "nabor-instrumenta-universalnyi-jonnesway-s04h624101sa-101-pr",
+  "name": "Набор инструмента универсальный JONNESWAY S04H624101SA (101 пр.)",
+  "reason": "состав подтверждён у производителя только для S04H624101S (каталог jw_2025), для SA — нет; в карточке лишь число предметов и приводы"
+ }
+]
