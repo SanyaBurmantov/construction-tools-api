@@ -35,8 +35,11 @@ onMounted(() => {
   if (restored) {
     scale.value = restored
     calibrated.value = true
-  } else if (saved) {
-    scaleChanged.value = true
+  } else {
+    scaleChanged.value = Boolean(saved)
+    // У телефонов около 6 пикселей на миллиметр: с масштаба монитора карта
+    // перевернулась бы посреди настройки.
+    if (window.matchMedia('(pointer: coarse)').matches) scale.value = 6
   }
 
   // При переносе окна между мониторами плотность может измениться без resize.
