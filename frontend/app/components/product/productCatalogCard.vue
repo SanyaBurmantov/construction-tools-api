@@ -15,8 +15,10 @@ const props = withDefaults(
     priority?: boolean
     /** Recommendation block this card is shown in — recorded on the order line. */
     upsellSource?: UpsellSource
+    /** Что искал покупатель: у крепежа видно, чем товар отличается от запроса. */
+    request?: string
   }>(),
-  { compact: false, priority: false, upsellSource: undefined }
+  { compact: false, priority: false, upsellSource: undefined, request: undefined }
 )
 
 const {
@@ -109,6 +111,7 @@ function openSpecs() {
       <span v-else-if="product.brand?.name" class="brand">{{ product.brand.name }}</span>
 
       <NuxtLink :to="link" class="title">{{ product.name }}</NuxtLink>
+      <ProductRequestCheck v-if="request" :request="request" :name="product.name" />
 
       <UiRating
         v-if="product.ratingCount"

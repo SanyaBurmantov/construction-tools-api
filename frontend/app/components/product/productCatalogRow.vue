@@ -6,7 +6,7 @@ import type { CatalogProduct } from '~/composables/useProductActions'
  * decision-making information per screen than a card grid: key specs, rating,
  * availability and offer count all read at a glance.
  */
-const props = defineProps<{ product: CatalogProduct }>()
+const props = defineProps<{ product: CatalogProduct, request?: string }>()
 
 const {
   image,
@@ -48,6 +48,7 @@ const link = computed(() => `/product/${props.product.slug}`)
       <AdminProductSourceNote :product-id="product.id" variant="line" />
 
       <NuxtLink :to="link" class="title">{{ product.name }}</NuxtLink>
+      <ProductRequestCheck v-if="request" :request="request" :name="product.name" />
 
       <div class="meta">
         <UiRating

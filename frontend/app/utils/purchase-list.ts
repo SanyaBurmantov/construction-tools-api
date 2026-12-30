@@ -2,19 +2,31 @@
  * Разбор заявки снабженца: вставленный текст, ячейки из Excel или строки
  * файла → «что» и «сколько». Без импортов — тесты гоняются на голом Node.
  */
-export type RequestLine = { code?: string, name: string, quantity: number }
+export type RequestUnit = 'шт' | 'кг' | 'м' | 'уп' | 'компл' | 'пар' | 'наб' | 'рул'
+/** Без `unit` — единицу не назвали: штуки или то, чем товар продаётся. */
+export type RequestLine = { code?: string, name: string, quantity: number, unit?: RequestUnit }
 
 export const MAX_REQUEST_LINES = 300
 const MAX_QUANTITY = 9999
 const UNIT = '(?:шт|штук[аи]?|уп|упак|компл|комплект(?:а|ов)?|пар[аы]?|наб|рул|кг|м)'
 /** «— 10 шт», «10 шт.», « - 10», «; 10». «М12х60» и «L 75» — размеры, не количество. */
-const TAIL_WITH_UNIT = new RegExp(`[\\s,;:–—-]+(\\d{1,5})\\s*${UNIT}\\.?$`, 'iu')
+const TAIL_WITH_UNIT = new RegExp(`[\\s,;:–—-]+(\\d{1,5}\\s*${UNIT})\\.?$`, 'iu')
 /** «— 1,5 м»: дробное — количество только после тире или двоеточия, «Лента 1,5 м» — размер. */
 const FRACTION = `\\d{1,4}[.,]\\d{1,3}\\s*${UNIT}?\\.?`
 const TAIL_FRACTION = new RegExp(`(?:\\s+[–—-]\\s*|\\s*[;:]\\s*)(${FRACTION})$`, 'iu')
 const ENDS_WITH_FRACTION = new RegExp(`\\s${FRACTION}$`, 'iu')
 const TAIL_AFTER_DASH = /(?:\s+[–—-]\s*|\s*[;:]\s*)(\d{1,5})$/u
 const CODE_AND_QUANTITY = /^(\S*\d\S*)\s+(\d{1,4})$/u
+
+const UNITS: RequestUnit[] = ['шт', 'кг', 'м', 'уп', 'компл', 'пар', 'наб', 'рул']
+const ENDS_WITH_UNIT = new RegExp(`(?:^|[\\d\\s])(${UNIT})\\.?$`, 'iu')
+
+/** «5 кг» → кг, «упак.» → уп; незнакомое — ничего, ключа `unit` тогда в строке нет. */
+function unitOf(value: string | undefined): Pick<RequestLine, 'unit'> {
+  const found = ENDS_WITH_UNIT.exec(clean(value))?.[1]?.toLowerCase()
+  const unit = UNITS.find(known => found?.startsWith(known))
+  return unit ? { unit } : {}
+}
 
 const clean = (value: string | undefined) => (value ?? '').replace(/\s+/g, ' ').trim()
 
@@ -36,19 +48,19 @@ function parseTextLine(raw: string): RequestLine | null {
   const line = clean(raw).replace(/^(?:\d{1,3}[.)]\s+|[–—•*-]\s+)/, '')
   if (!line) return null
   const fraction = TAIL_FRACTION.exec(line)
-  if (fraction?.index) return { name: clean(line.slice(0, fraction.index)), quantity: columnQuantity(fraction[1]) || 1 }
+  if (fraction?.index) return { name: clean(line.slice(0, fraction.index)), quantity: columnQuantity(fraction[1]) || 1, ...unitOf(fraction[1]) }
   if (ENDS_WITH_FRACTION.test(line)) return { name: line, quantity: 1 }
   for (const tail of [TAIL_WITH_UNIT, TAIL_AFTER_DASH, null]) {
     const match = tail ? tail.exec(line) : CODE_AND_QUANTITY.exec(line)
     const quantity = toQuantity(match?.[tail ? 1 : 2])
     if (!match || !quantity) continue
     const name = tail ? clean(line.slice(0, match.index)) : match[1]!
-    if (name) return { name, quantity }
+    if (name) return { name, quantity, ...unitOf(match[1]) }
   }
   return { name: line, quantity: 1 }
 }
 
-type Columns = { code: number, name: number, quantity: number }
+type Columns = { code: number, name: number, quantity: number, unit: number }
 
 /** Строка заголовков таблицы: «Артикул | Наименование | Кол-во». */
 export function headerColumns(row: string[]): Columns | null {
@@ -59,7 +71,10 @@ export function headerColumns(row: string[]): Columns | null {
     quantity: find(/кол-?\s?во|количеств|^к-во/i),
   }
   const known = Object.values(columns).filter(index => index >= 0).length
-  return known >= 2 || (known === 1 && row.filter(Boolean).length === 1) ? columns : null
+  // Колонка единиц сама по себе заголовком строку не делает.
+  return known >= 2 || (known === 1 && row.filter(Boolean).length === 1)
+    ? { ...columns, unit: find(/^ед\.?(?:\s|$)|^ед\.?\s?изм|единиц/i) }
+    : null
 }
 
 /** Таблица без заголовков: название — самая длинная ячейка, количество — последнее целое. */
@@ -72,7 +87,8 @@ function guessRow(row: string[]): RequestLine | null {
   const rest = body.filter(cell => cell !== name)
   const quantity = rest.map(toQuantity).filter(value => value !== null).at(-1) ?? 1
   const code = rest.find(cell => /\d/.test(cell) && toQuantity(cell) === null && !/[.,]\d{2}$/.test(cell) && /^\S{4,40}$/.test(cell))
-  return { code, name, quantity }
+  const unit = rest.map(unitOf).find(found => found.unit)
+  return { code, name, quantity, ...unit }
 }
 
 function parseRows(rows: string[][]): RequestLine[] {
@@ -90,17 +106,18 @@ function parseRows(rows: string[][]): RequestLine[] {
     const code = row[columns.code] || undefined
     const name = row[columns.name] || code
     const quantity = columnQuantity(row[columns.quantity])
-    if (name && quantity) lines.push({ code, name, quantity })
+    const unit = { ...unitOf(row[columns.quantity]), ...unitOf(row[columns.unit]) }
+    if (name && quantity) lines.push({ code, name, quantity, ...unit })
   }
   return lines
 }
 
-/** Одинаковые строки складываются, длинное обрезается под лимиты API. */
+/** Одинаковые строки складываются (5 кг и 20 шт — разные), длинное обрезается под лимиты API. */
 function finish(lines: RequestLine[]): RequestLine[] {
   const merged = new Map<string, RequestLine>()
   for (const line of lines) {
     const item = { ...line, code: line.code?.slice(0, 100), name: line.name.slice(0, 200) }
-    const key = `${item.code ?? ''}|${item.name}`.toLowerCase()
+    const key = `${item.code ?? ''}|${item.name}|${item.unit ?? 'шт'}`.toLowerCase()
     const same = merged.get(key)
     if (same) same.quantity = Math.min(same.quantity + item.quantity, MAX_QUANTITY)
     else merged.set(key, item)

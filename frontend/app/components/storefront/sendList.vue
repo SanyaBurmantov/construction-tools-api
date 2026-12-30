@@ -3,7 +3,7 @@ import { listMessage, type MessageItem } from '~/utils/manager-message'
 
 /** «Отправить список менеджеру» — корзина, избранное и заявка списком. */
 const props = defineProps<{
-  items: Array<{ name: string, slug: string, sku?: string | null, quantity?: number }>
+  items: Array<{ name: string, slug: string, sku?: string | null, quantity?: number, unit?: string }>
   /** Строки заявки, которых нет в каталоге. */
   missing?: string[]
 }>()

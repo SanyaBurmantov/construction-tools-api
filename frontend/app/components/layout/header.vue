@@ -67,6 +67,7 @@ const navLinks = [
   { label: 'Бренды', to: '/brand' },
   { label: 'Справочник', to: '/spravochnik' },
   { label: 'Статьи', to: '/stati' },
+  { label: 'Мастерская', to: '/masterskaya' },
   { label: 'Организациям', to: '/organizaciyam' },
   { label: 'Доставка', to: '/delivery' },
   { label: 'Контакты', to: '/contacts' },
@@ -342,6 +343,7 @@ onBeforeUnmount(() => {
           <NuxtLink to="/zayavka">Заявка списком</NuxtLink>
           <NuxtLink to="/spravochnik">Справочник</NuxtLink>
           <NuxtLink to="/stati">Статьи</NuxtLink>
+          <NuxtLink to="/masterskaya">Мастерская</NuxtLink>
           <NuxtLink to="/delivery">Доставка и оплата</NuxtLink>
           <NuxtLink to="/contacts">Контакты</NuxtLink>
           <!-- The session is an HttpOnly cookie SSR never sees, so this can

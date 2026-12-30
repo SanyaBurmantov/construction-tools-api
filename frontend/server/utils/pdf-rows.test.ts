@@ -16,8 +16,8 @@ test('таблица с шапкой: перенос названия, коли�
     at('Итого', 45, 600), at('600', 390, 600),
   ]])
   assert.deepEqual(parsePurchaseRows(rows), [
-    { code: undefined, name: 'Болт М10х100 оцинкованный шестигранный, класс прочности 8.8', quantity: 200 },
-    { code: undefined, name: 'Шайба М10', quantity: 400 },
+    { code: undefined, name: 'Болт М10х100 оцинкованный шестигранный, класс прочности 8.8', quantity: 200, unit: 'шт' },
+    { code: undefined, name: 'Шайба М10', quantity: 400, unit: 'шт' },
   ])
 })
 

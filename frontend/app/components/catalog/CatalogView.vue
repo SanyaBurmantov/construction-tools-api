@@ -1025,6 +1025,7 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
               v-for="(product, index) in products.data"
               :key="product.id"
               :product="product"
+              :request="search"
               :priority="index < LCP_CARD_COUNT"
               @click.capture="onResultClick($event, product.id, index)"
             />
@@ -1034,6 +1035,7 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
               v-for="(product, index) in products.data"
               :key="product.id"
               :product="product"
+              :request="search"
               @click.capture="onResultClick($event, product.id, index)"
             />
           </div>

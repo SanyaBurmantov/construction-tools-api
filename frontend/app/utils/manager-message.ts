@@ -6,6 +6,8 @@ export type MessageItem = {
   name: string
   sku?: string | null
   quantity?: number
+  /** Единица из заявки покупателя: «5 кг» не должно стать «5 уп.». */
+  unit?: string
   url?: string
 }
 
@@ -22,7 +24,7 @@ function itemLine(item: MessageItem): string {
   const parts = [
     item.name.trim(),
     sku && !item.name.toLowerCase().includes(sku.toLowerCase()) ? `, арт. ${sku}` : '',
-    item.quantity ? ` — ${item.quantity} ${packUnit(item.name)}` : '',
+    item.quantity ? ` — ${item.quantity} ${item.unit ?? packUnit(item.name)}` : '',
   ]
   return parts.join('')
 }

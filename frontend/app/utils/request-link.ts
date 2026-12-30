@@ -1,3 +1,5 @@
+import type { RequestUnit } from './purchase-list'
+
 /**
  * Заявка в самой ссылке: `/zayavka#s=…`. Снабженец сохраняет её в закладки или
  * пересылает коллеге и повторяет закупку без регистрации. Часть после «#» на
@@ -28,7 +30,31 @@ export async function unpackRequest(hash: string): Promise<string | null> {
   }
 }
 
-export type TableRow = { name: string, sku: string | null, quantity: number, price: number | null, note?: string }
+/**
+ * Бирка на ящик: `/zayavka#b=<артикул>*<сколько><единица>`. Короткая — чем меньше знаков,
+ * тем крупнее клетки QR-кода и тем легче его прочитать с потёртой наклейки.
+ */
+const TAG = '#b='
+/** Одна латинская буква вместо «%D0%BA%D0%B3». Не менять: бирки уже наклеены. */
+const TAG_UNITS: Record<RequestUnit, string> = { шт: 's', кг: 'k', м: 'm', уп: 'u', компл: 'c', пар: 'p', наб: 'n', рул: 'r' }
+
+export type Tag = { code: string, quantity: number, unit?: RequestUnit }
+
+export const tagHash = ({ code, quantity, unit }: Tag) =>
+  `${TAG}${encodeURIComponent(code)}*${quantity}${unit ? TAG_UNITS[unit] : ''}`
+
+export function readTag(hash: string): Tag | null {
+  const match = /^#b=(.{1,600})\*(\d{1,4})([a-z]?)$/.exec(hash)
+  if (!match || !Number(match[2])) return null
+  try {
+    const unit = (Object.keys(TAG_UNITS) as RequestUnit[]).find(key => TAG_UNITS[key] === match[3])
+    return { code: decodeURIComponent(match[1]!).slice(0, 100), quantity: Number(match[2]), ...(unit && { unit }) }
+  } catch {
+    return null
+  }
+}
+
+export type TableRow = { name: string, sku: string | null, quantity: number, unit?: string, price: number | null, note?: string }
 
 /** Таблица для Excel: «;» и BOM — так русский Excel открывает её сразу по столбцам. */
 export function requestCsv(rows: TableRow[]): string {
@@ -36,12 +62,13 @@ export function requestCsv(rows: TableRow[]): string {
   const cell = (value: string | number) =>
     `"${String(value).replace(/^(?=[=+@-])/, '\'').replaceAll('"', '""')}"`
   const money = (value: number) => value.toFixed(2).replace('.', ',')
-  const header = ['№', 'Артикул', 'Наименование', 'Кол-во', 'Цена, BYN', 'Сумма, BYN', 'Примечание']
+  const header = ['№', 'Артикул', 'Наименование', 'Кол-во', 'Ед.', 'Цена, BYN', 'Сумма, BYN', 'Примечание']
   const lines = rows.map((row, i) => [
     i + 1,
     row.sku ?? '',
     row.name,
     row.quantity,
+    row.unit ?? '',
     row.price ? money(row.price) : 'по запросу',
     row.price ? money(row.price * row.quantity) : '',
     row.note ?? '',

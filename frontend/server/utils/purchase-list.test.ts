@@ -33,7 +33,7 @@ test('нумерация убирается, повторы складывают
 
 test('ячейки из Excel с заголовком', () => {
   assert.deepEqual(parsePurchaseText('№\tАртикул\tНаименование\tЕд.\tКол-во\n1\t571207\tБита H7\tшт\t10\nИтого\t\t\t\t10'), [
-    { code: '571207', name: 'Бита H7', quantity: 10 },
+    { code: '571207', name: 'Бита H7', quantity: 10, unit: 'шт' },
   ])
 })
 
@@ -46,7 +46,7 @@ test('таблица без заголовка: номер строки и це�
 
 test('шапка письма над таблицей пропускается', () => {
   const rows = [['Заявка на инструмент'], [], ['Наименование', 'Количество'], ['Диск 125', '3 шт']]
-  assert.deepEqual(parsePurchaseRows(rows), [{ code: undefined, name: 'Диск 125', quantity: 3 }])
+  assert.deepEqual(parsePurchaseRows(rows), [{ code: undefined, name: 'Диск 125', quantity: 3, unit: 'шт' }])
 })
 
 test('не больше лимита строк', () => {
@@ -74,4 +74,18 @@ test('своя выгрузка читается обратно', () => {
     { code: '571207', name: 'Ключ 1/2"; набор', quantity: 10 },
     { code: undefined, name: '-образный профиль', quantity: 3 },
   ])
+})
+
+test('килограммы и штуки не складываются', () => {
+  const kgAndPieces = [{ code: undefined, name: 'Болт М12х60 8.8', quantity: 5, unit: 'кг' }, { code: undefined, name: 'Болт М12х60 8.8', quantity: 20, unit: 'шт' }]
+  assert.deepEqual(parsePurchaseText('Болт М12х60 8.8 5 кг\nБолт М12х60 8.8 — 20 шт'), kgAndPieces)
+  assert.deepEqual(parsePurchaseText('Наименование\tЕд.\tКол-во\nБолт М12х60 8.8\tкг\t5\nБолт М12х60 8.8\tшт\t20'), kgAndPieces)
+  assert.deepEqual(parsePurchaseText('Наименование\tКол-во\nБолт М12х60 8.8\t5 кг\nБолт М12х60 8.8\t20 шт'), kgAndPieces)
+  assert.deepEqual(parsePurchaseText('Болт М12х60 8.8\t5\tкг\nБолт М12х60 8.8\t20\tшт.'), kgAndPieces)
+})
+
+test('единицы: упаковки и комплекты сохраняются, незнакомое — штуки', () => {
+  assert.equal(parsePurchaseText('Перчатки х/б, 20 пар')[0]?.unit, 'пар')
+  assert.equal(parsePurchaseText('Гвозди 3х70 — 2 упак.')[0]?.unit, 'уп')
+  assert.equal(parsePurchaseText('Наименование\tЕд. изм.\tКол-во\nКраска\tведро\t2')[0]?.unit, undefined)
 })

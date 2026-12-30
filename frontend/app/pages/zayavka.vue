@@ -1,8 +1,9 @@
 <script setup lang="ts">
-import { CART_FULL, MAX_QTY, useCartStore } from '~/stores/cart'
+import { CART_FULL, useCartStore } from '~/stores/cart'
 import { useRequestListStore } from '~/stores/request-list'
 import { parseCsvRows, parsePurchaseRows, parsePurchaseText, type RequestLine } from '~/utils/purchase-list'
-import { packRequest, requestCsv, unpackRequest } from '~/utils/request-link'
+import { differences } from '~/utils/request-check'
+import { packRequest, readTag, requestCsv, unpackRequest } from '~/utils/request-link'
 import { copyText } from '~/utils/clipboard'
 import { readPdfRows } from '~/utils/read-pdf'
 import { readXlsxRows } from '~/utils/xlsx-rows'
@@ -31,8 +32,8 @@ type MatchedProduct = {
   pack: { quantity: number, unit: 'шт' | 'кг' } | null
 }
 type MatchedLine = { status: 'exact' | 'choose' | 'none', products: MatchedProduct[] }
-/** `inPacks` — количество уже пересчитано в упаковки по столько штук. */
-type ResultRow = RequestLine & MatchedLine & { selected: string | null, inPacks?: number }
+/** `asked` — сколько было в заявке до пересчёта в упаковки. */
+type ResultRow = RequestLine & MatchedLine & { selected: string | null, asked?: Pick<RequestLine, 'quantity' | 'unit'> }
 
 /** Как `MATCH_LIST_MAX_LINES` на бэкенде. */
 const CHUNK = 10
@@ -96,9 +97,9 @@ async function onFile(event: Event) {
       error.value = 'В файле не нашлось строк со списком. Проверьте, что он на первом листе.'
     } else {
       // Список виден и правится в поле до поиска.
-      text.value = lines.map(line => [line.code ?? '', line.name, line.quantity].join('\t')).join('\n')
-      if (lines.some(line => line.code)) text.value = `Артикул\tНаименование\tКол-во\n${text.value}`
-      else text.value = lines.map(line => `${line.name} — ${line.quantity} шт`).join('\n')
+      text.value = lines.some(line => line.code)
+        ? listText(lines)
+        : lines.map(line => `${line.name} — ${line.quantity} ${line.unit ?? 'шт'}`).join('\n')
       // В PDF нет ячеек, колонки угаданы по расстояниям: сначала смотрит человек.
       if (isPdf) {
         rows.value = []
@@ -129,7 +130,9 @@ async function search() {
       rows.value.push(...part.map((line, i) => {
         const match = matched[i]!
         // Сам выбирается только товар с тем же артикулом: похожее решает человек.
-        return { ...line, ...match, selected: match.status === 'exact' ? match.products[0]!.id : null }
+        const row: ResultRow = { ...line, ...match, selected: match.status === 'exact' ? match.products[0]!.id : null }
+        weighToPacks(row)
+        return row
       }))
       checked = at + part.length
     }
@@ -150,35 +153,51 @@ const selectedProduct = (row: ResultRow) => row.products.find(product => product
 /** «200 шт» в заявке — штуки, а продаётся упаковка: решает покупатель, кнопкой. */
 function packsNeeded(row: ResultRow): number | null {
   const pack = selectedProduct(row)?.pack
-  return pack?.unit === 'шт' && pack.quantity > 1 ? Math.ceil(row.quantity / pack.quantity) : null
+  return pack && pack.unit === (row.unit ?? 'шт') && pack.quantity > 0 ? Math.ceil(row.quantity / pack.quantity) : null
 }
 
 function toPacks(row: ResultRow) {
   const packs = packsNeeded(row)
   if (!packs) return
-  row.inPacks = selectedProduct(row)!.pack!.quantity
+  row.asked = { quantity: row.quantity, unit: row.unit }
   row.quantity = packs
+  row.unit = 'уп'
 }
 
-/** Другой товар — другая упаковка: количество снова в штуках. */
+/** «5 кг» двусмысленным не бывает: фасовка на вес пересчитывается сама. */
+function weighToPacks(row: ResultRow) {
+  if (row.unit === 'кг') toPacks(row)
+}
+
+/**
+ * Просили килограммы, а товар продаётся штуками, или наоборот: сколько это,
+ * посчитает менеджер. «40 шт» болтов на вес превращались в 40 коробок по 25 кг.
+ */
+function isUnclear(row: ResultRow) {
+  const product = selectedProduct(row)
+  return Boolean(product) && (row.unit === 'кг' || (row.unit === 'шт' && product!.pack?.unit === 'кг'))
+}
+
+/** Другой товар — другая упаковка: количество снова как в заявке. */
 function select(row: ResultRow, id: string | number | null | undefined) {
-  if (row.inPacks) row.quantity = Math.min(row.quantity * row.inPacks, MAX_QTY)
-  row.inPacks = undefined
+  if (row.asked) Object.assign(row, row.asked)
+  row.asked = undefined
   row.selected = id == null ? null : String(id)
+  weighToPacks(row)
 }
 
 const chosen = computed(() =>
   rows.value.flatMap((row) => {
     const product = selectedProduct(row)
-    return product ? [{ ...product, quantity: row.quantity }] : []
+    return product ? [{ ...product, quantity: row.quantity, unit: row.unit, unclear: isUnclear(row) }] : []
   })
 )
 const missing = computed(() =>
   rows.value
     .filter(row => !selectedProduct(row))
-    .map(row => `${[row.code, row.name].filter(Boolean).join(' ')} — ${row.quantity} шт.`)
+    .map(row => `${[row.code, row.name].filter(Boolean).join(' ')} — ${row.quantity} ${row.unit ?? 'шт'}.`)
 )
-const buyable = computed(() => chosen.value.filter(item => item.price != null && item.price > 0))
+const buyable = computed(() => chosen.value.filter(item => item.price != null && item.price > 0 && !item.unclear))
 const total = computed(() => buyable.value.reduce((sum, item) => sum + item.price! * item.quantity, 0))
 
 /** «Не забыли?»: к державке — пластины, к болтам — гайки и шайбы. */
@@ -209,7 +228,12 @@ function addHint({ title, for: target, products }: Hint) {
 const options = (row: ResultRow) => [
   ...row.products.map(product => ({
     value: product.id,
-    label: `${product.name}${product.sku ? ` · ${product.sku}` : ''}${product.price ? ` · ${formatPrice(product.price, product.currency)}` : ''}`,
+    label: [
+      differences(row.name, product.name) && `Отличается: ${differences(row.name, product.name)}`,
+      product.name,
+      product.sku,
+      product.price && formatPrice(product.price, product.currency),
+    ].filter(Boolean).join(' · '),
   })),
   { value: NOTHING, label: 'Ничего не подходит — спросить менеджера' },
 ]
@@ -227,12 +251,12 @@ async function toCart() {
 const requestLines = (): RequestLine[] =>
   rows.value.map((row) => {
     const product = selectedProduct(row)
-    return { code: product?.sku ?? row.code, name: product?.name ?? row.name, quantity: row.quantity }
+    return { code: product?.sku ?? row.code, name: product?.name ?? row.name, quantity: row.quantity, unit: row.unit }
   })
 
 const listText = (lines: RequestLine[]) =>
-  ['Артикул\tНаименование\tКол-во', ...lines.map(({ code, name, quantity }) =>
-    [code ?? '', name, quantity].join('\t'))].join('\n')
+  ['Артикул\tНаименование\tКол-во\tЕд.', ...lines.map(({ code, name, quantity, unit }) =>
+    [code ?? '', name, quantity, unit ?? ''].join('\t'))].join('\n')
 
 async function copyLink() {
   const link = `${location.origin}/zayavka${await packRequest(listText(requestLines()))}`
@@ -244,8 +268,8 @@ function downloadTable() {
   const csv = requestCsv(rows.value.map((row) => {
     const product = selectedProduct(row)
     return product
-      ? { name: product.name, sku: product.sku, quantity: row.quantity, price: product.price }
-      : { name: row.name, sku: row.code ?? null, quantity: row.quantity, price: null, note: 'подобрать' }
+      ? { name: product.name, sku: product.sku, quantity: row.quantity, unit: row.unit, price: product.price }
+      : { name: row.name, sku: row.code ?? null, quantity: row.quantity, unit: row.unit, price: null, note: 'подобрать' }
   }))
   const link = document.createElement('a')
   link.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }))
@@ -256,6 +280,7 @@ function downloadTable() {
 
 /** Заявка по ссылке — чужая: свою, собранную по каталогу, она не заменяет. */
 const isShared = ref(false)
+const scanned = ref('')
 /** Последнее, что эта страница прочитала или записала в сохранённую заявку. */
 let known: RequestLine[] = []
 function save() {
@@ -265,10 +290,23 @@ function save() {
   known = lines
 }
 
+/** Бирку с ящика отсканировали: позиция встаёт в заявку, следующая — к ней же. */
+function scanTag() {
+  const tag = readTag(location.hash)
+  if (!tag) return
+  // Обновление страницы не должно считаться вторым сканом.
+  history.replaceState(history.state, '', location.pathname + location.search)
+  const line = { name: tag.code, ...tag }
+  if (saved.has(line)) scanned.value = 'Эта позиция уже в заявке — проверьте количество.'
+  else if (saved.add(line)) scanned.value = `С бирки добавлено: ${tag.code}, ${tag.quantity}. Проверьте товар и количество.`
+  else error.value = 'Заявка полна — отправьте её менеджеру и начните новую.'
+}
+
 onMounted(async () => {
   saved.load()
   const shared = await unpackRequest(location.hash)
   isShared.value = Boolean(shared)
+  scanTag()
   known = [...saved.items]
   if (!shared && !saved.items.length) return
   text.value = shared ?? listText(saved.items)
@@ -313,6 +351,8 @@ async function quote() {
       </p>
     </header>
 
+    <UiAlert v-if="scanned" tone="info">{{ scanned }} Можно сканировать следующий ящик: позиции копятся в одной заявке.</UiAlert>
+
     <form class="card" novalidate @submit.prevent="search">
       <UiField label="Список" hint="Один товар в строке, количество — в конце. Крепёж можно по ГОСТ или DIN." for="request-text">
         <UiTextarea
@@ -344,7 +384,7 @@ async function quote() {
         <ul class="rows">
           <li v-for="(row, index) in rows" :key="index" :class="{ 'is-missing': !selectedProduct(row) }">
             <div class="asked">
-              <span>{{ [row.code, row.name].filter(Boolean).join(' · ') }}</span>
+              <span>{{ [...new Set([row.code, row.name])].filter(Boolean).join(' · ') }}<template v-if="row.asked || row.unit"> — {{ row.asked?.quantity ?? row.quantity }} {{ (row.asked ?? row).unit ?? 'шт' }}</template></span>
               <button type="button" aria-label="Убрать строку" @click="rows.splice(index, 1)">
                 <UiIcon name="trash" :size="16" />
               </button>
@@ -365,15 +405,22 @@ async function quote() {
               <span v-else class="none">На сайте нет — уйдёт менеджеру на подбор</span>
               <UiQuantity v-model="row.quantity" size="sm" />
               <strong v-if="selectedProduct(row)" class="sum">
-                {{ selectedProduct(row)!.price
+                {{ isUnclear(row) ? 'посчитает менеджер' : selectedProduct(row)!.price
                   ? formatPrice(selectedProduct(row)!.price! * row.quantity, selectedProduct(row)!.currency)
                   : 'цена по запросу' }}
               </strong>
               <span v-else class="sum">—</span>
             </div>
-            <p v-if="selectedProduct(row)?.pack" class="pack">
+            <ProductRequestCheck v-if="selectedProduct(row)" :request="row.name" :name="selectedProduct(row)!.name" />
+            <p v-if="isUnclear(row)" class="pack">
+              В заявке — {{ row.unit === 'кг' ? 'килограммы, а товар продаётся не на вес' : 'штуки, а товар продаётся на вес' }}. Уйдёт менеджеру как «{{ row.quantity }} {{ row.unit }}», в сумму не входит.
+              <button v-if="row.unit === 'шт'" type="button" @click="row.unit = 'уп'">
+                Нужно {{ row.quantity }} уп. по {{ selectedProduct(row)!.pack!.quantity }} кг
+              </button>
+            </p>
+            <p v-else-if="selectedProduct(row)?.pack" class="pack">
               Продаётся упаковкой по {{ selectedProduct(row)!.pack!.quantity }} {{ selectedProduct(row)!.pack!.unit }}, количество — в упаковках.
-              <button v-if="packsNeeded(row) && !row.inPacks" type="button" @click="toPacks(row)">
+              <button v-if="packsNeeded(row)" type="button" @click="toPacks(row)">
                 Нужно {{ row.quantity }} шт — поставить {{ packsNeeded(row) }} уп.
               </button>
             </p>
@@ -404,6 +451,7 @@ async function quote() {
         <div class="form-actions">
           <UiButton variant="secondary" @click="copyLink">Скопировать ссылку</UiButton>
           <UiButton variant="secondary" @click="downloadTable">Скачать таблицу для Excel</UiButton>
+          <UiButton v-if="!isShared" variant="secondary" to="/masterskaya/birki">Бирки с QR на ящики</UiButton>
           <UiButton variant="ghost" @click="clearAll">Очистить заявку</UiButton>
         </div>
       </section>

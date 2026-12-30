@@ -200,7 +200,13 @@ Checkout and terms of sale, organisations-only mode, cart re-pricing and server 
   browser by pdf.js, loaded only when a PDF is chosen. A PDF has no cells, only
   text with coordinates, so columns are guessed from the gaps — the list goes
   into the field for a check and is not searched by itself. A scan has no text
-  and says so. Check changes on real files (a table with a two-line header,
+  and says so. **Units** (30.12): «5 кг» and «20 шт» of one bolt used to merge
+  into «25», and «40 шт» of a bolt sold by weight became 40 boxes of 25 kg. A
+  line keeps its unit; kilograms turn into weight packs by themselves, pieces
+  against kilograms go to the manager and stay out of the total and the cart.
+  `utils/request-check.ts` shows how a fastener differs from the request
+  (class, length, standard) — here and in the search results; what the name
+  does not say is «не указан», never a match. Check changes on real files (a table with a two-line header,
   wrapped names, two pages), not only on invented coordinates.
   **«Не забыли?»** (30.12, `cart/forgotten-parts.ts`, `POST /cart/forgotten`):
   inserts for a holder, collets for a chuck, a drill for a tap, a nut and a
