@@ -57,7 +57,8 @@ const link = computed(() => `/product/${props.product.slug}`)
           size="sm"
           show-value
         />
-        <span v-if="product.brand?.name">{{ product.brand.name }}</span>
+        <NuxtLink v-if="product.brand?.slug" :to="`/brand/${product.brand.slug}`" class="brand">{{ product.brand.name }}</NuxtLink>
+        <span v-else-if="product.brand?.name">{{ product.brand.name }}</span>
         <span v-if="product.sku">Арт. {{ product.sku }}</span>
       </div>
 
@@ -287,5 +288,9 @@ const link = computed(() => `/product/${props.product.slug}`)
   .specs {
     display: none;
   }
+}
+
+.brand:hover {
+  color: var(--text-link);
 }
 </style>

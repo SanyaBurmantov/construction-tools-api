@@ -425,8 +425,10 @@ useHead(() => {
                 v-if="product.brand?.name"
                 :to="product.brand.slug ? `/brand/${product.brand.slug}` : '/brand'"
                 class="brand"
+                :title="`Все товары ${product.brand.name}`"
               >
-                {{ product.brand.name }}
+                <img v-if="product.brand.logo" :src="mediaSrc(product.brand.logo, 160, 2)" :alt="product.brand.name" class="brand-logo">
+                <template v-else>{{ product.brand.name }}</template>
               </NuxtLink>
               <button
                 v-if="product.sku"
@@ -812,6 +814,14 @@ useHead(() => {
   font-weight: 800;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
+}
+
+.brand-logo {
+  display: block;
+  max-width: 140px;
+  max-height: 36px;
+  object-fit: contain;
+  mix-blend-mode: var(--image-blend);
 }
 
 .summary h1 {

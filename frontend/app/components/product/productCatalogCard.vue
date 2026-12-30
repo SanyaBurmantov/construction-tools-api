@@ -105,7 +105,8 @@ function openSpecs() {
     </div>
 
     <div class="body">
-      <span v-if="product.brand?.name" class="brand">{{ product.brand.name }}</span>
+      <NuxtLink v-if="product.brand?.slug" :to="`/brand/${product.brand.slug}`" class="brand">{{ product.brand.name }}</NuxtLink>
+      <span v-else-if="product.brand?.name" class="brand">{{ product.brand.name }}</span>
 
       <NuxtLink :to="link" class="title">{{ product.name }}</NuxtLink>
 
@@ -313,6 +314,14 @@ function openSpecs() {
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+}
+
+a.brand {
+  align-self: flex-start;
+}
+
+a.brand:hover {
+  color: var(--text-link);
 }
 
 .title {

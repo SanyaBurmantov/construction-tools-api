@@ -146,6 +146,11 @@ Category tree and browsing API, facets, curated blocks, the home page, category 
   plate of one height, the name as a wordmark when there is no logo.
   th-tool.by's car-accessories root «Аксессуары» is non-core since then.
   A merged brand's old `/brand/<slug>` 301s to the survivor (`BrandAlias`).
+  `/brand` opens sorted by product count (owner, 2026-12-30); «По алфавиту» is
+  `?sort=name`. A brand without a logo shows its name in the tile, not a letter.
+  The brand on a catalogue card, a row and the product page links to
+  `/brand/<slug>` (the product page shows the logo when there is one).
+  Logos live in our S3, never hot-linked from a supplier.
   `/brand` («Все бренды в каталоге») is **two tiles a row on a phone**
   (owner, 2026-12-04): its `auto-fill, minmax(190px, 1fr)` grid fitted one
   column in a 360 px viewport, so 141 brands read as one plate per screen.

@@ -132,6 +132,7 @@ useHead(() => {
           name: brand.value?.name || 'Бренд',
           url: canonical.value,
           description: description.value,
+          about: { '@type': 'Brand', name: brand.value?.name, ...(brand.value?.logo ? { logo: brand.value.logo } : {}) },
           mainEntity: {
             '@type': 'ItemList',
             numberOfItems: totalProducts.value,

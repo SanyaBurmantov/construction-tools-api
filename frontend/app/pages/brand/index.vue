@@ -44,16 +44,28 @@ const search = computed(() => {
 const searchInput = ref(search.value)
 watch(search, value => { searchInput.value = value })
 
-function applySearch(value: string) {
-  const query = { ...route.query }
-  if (value.trim()) query.search = value.trim()
-  else delete query.search
-  router.replace({ query })
+function setQuery(key: 'search' | 'sort', value: string) {
+  // Пустое значение vue-router в адрес не пишет.
+  router.replace({ query: { ...route.query, [key]: value || undefined } })
 }
 
-const sortedBrands = computed(() =>
-  [...brands.value].sort((a, b) => a.name.localeCompare(b.name, 'ru'))
-)
+const applySearch = (value: string) => setQuery('search', value.trim())
+
+const SORTS = [
+  { value: 'count', label: 'Сначала где больше товаров' },
+  { value: 'name', label: 'По алфавиту' },
+]
+/** По умолчанию — по числу товаров (владелец, 30.12.2026); в адрес попадает только другой выбор. */
+const sort = computed({
+  get: () => route.query.sort === 'name' ? 'name' : 'count',
+  set: value => setQuery('sort', value === 'name' ? value : ''),
+})
+
+const sortedBrands = computed(() => {
+  const count = (brand: Brand) => brand._count?.products ?? 0
+  return [...brands.value].sort((a, b) =>
+    (sort.value === 'count' ? count(b) - count(a) : 0) || a.name.localeCompare(b.name, 'ru'))
+})
 
 const filteredBrands = computed(() => {
   const query = search.value.trim().toLowerCase()
@@ -97,6 +109,8 @@ usePageSeo({ title: 'Бренды инструмента и оборудован
         placeholder="Поиск по названию бренда"
         @update:model-value="applySearch(String($event ?? ''))"
       />
+      <label class="sr-only" for="brand-sort">Сортировка</label>
+      <UiSelect id="brand-sort" v-model="sort" class="toolbar-sort" size="sm" :options="SORTS" />
       <span class="toolbar-count">
         {{ search ? `Найдено: ${filteredBrands.length}` : pluralize(totalProducts, 'product') }}
       </span>
@@ -141,7 +155,7 @@ usePageSeo({ title: 'Бренды инструмента и оборудован
             loading="lazy"
             decoding="async"
           >
-          <span v-else class="tile-initial" aria-hidden="true">{{ brand.name.charAt(0) }}</span>
+          <span v-else class="tile-wordmark" aria-hidden="true">{{ brand.name }}</span>
         </span>
 
         <span class="tile-body">
@@ -170,6 +184,12 @@ usePageSeo({ title: 'Бренды инструмента и оборудован
 .toolbar-search {
   width: 320px;
   max-width: 100%;
+}
+
+.toolbar-sort {
+  width: 260px;
+  max-width: 100%;
+  margin-right: auto;
 }
 
 .toolbar-count {
@@ -223,13 +243,16 @@ usePageSeo({ title: 'Бренды инструмента и оборудован
   mix-blend-mode: var(--image-blend);
 }
 
-.tile-initial {
-  color: var(--text-subtle);
+/* Логотипа нет — пишем само название: плитка с одной буквой ничего не говорит. */
+.tile-wordmark {
+  max-width: 100%;
+  color: var(--text-muted);
   font-family: var(--font-heading);
-  font-size: var(--text-4xl);
+  font-size: var(--text-lg);
   font-weight: 800;
-  line-height: 1;
-  text-transform: uppercase;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  text-align: center;
 }
 
 .tile-body {
@@ -259,7 +282,8 @@ usePageSeo({ title: 'Бренды инструмента и оборудован
     align-items: stretch;
   }
 
-  .toolbar-search {
+  .toolbar-search,
+  .toolbar-sort {
     width: 100%;
   }
 
