@@ -45,6 +45,8 @@ usePageSeo({
 
     <p class="other">
       Ещё: <NuxtLink :to="other.path">{{ other.label.toLowerCase() }}</NuxtLink> ·
+      <NuxtLink to="/podbor">подбор по размеру</NuxtLink> ·
+      <NuxtLink to="/masterskaya">мастерская</NuxtLink> ·
       <NuxtLink to="/catalog">каталог</NuxtLink>
     </p>
   </section>

@@ -83,3 +83,42 @@ export function nearestFirst<T extends { categoryIds: string[] }>(
     .sort((a, b) => a.rank - b.rank || a.index - b.index)
     .map(({ row }) => row);
 }
+
+/**
+ * Статьи той же ветки каталога, самая близкая первой. Близость — глубина
+ * общего раздела; общий только корень («Ручной инструмент», 30 000 товаров)
+ * темой не считается. Равные остаются в исходном порядке.
+ */
+export function relatedByBranch<T extends { categoryIds: string[] }>(
+  own: string[],
+  rows: T[],
+  parents: Map<string, string | null>,
+): T[] {
+  const branch = (id: string) => {
+    const path: string[] = [];
+    for (
+      let at: string | null | undefined = id;
+      at && parents.has(at);
+      at = parents.get(at)
+    )
+      path.unshift(at);
+    return path;
+  };
+  const depths = new Map<string, number>();
+  for (const id of own)
+    branch(id).forEach((node, depth) => depths.set(node, depth));
+  // Свой раздел статьи — тема, даже если он корневой («Компрессоры»).
+  const depthOf = (node: string) =>
+    depths.get(node) || (own.includes(node) ? 0.5 : 0);
+  return rows
+    .map((row) => ({
+      row,
+      score: Math.max(
+        0,
+        ...row.categoryIds.flatMap((id) => branch(id).map(depthOf)),
+      ),
+    }))
+    .filter(({ score }) => score > 0)
+    .sort((a, b) => b.score - a.score)
+    .map(({ row }) => row);
+}

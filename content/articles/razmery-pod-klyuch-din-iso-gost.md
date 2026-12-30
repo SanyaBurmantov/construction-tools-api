@@ -50,6 +50,6 @@ categories: metricheskii-krepezh, krepezh
 
 У винтов с потайной и полукруглой головкой ключ на размер меньше, чем у DIN 912 того же диаметра: головка ниже, и шестигранник в ней мельче. Подробнее о винтах — в статье [«Винт DIN 912»](/spravochnik/din-912-gost-11738-vint-s-vnutrennim-shestigrannikom).
 
-::products search="набор ключей комбинированных" limit=4 title="Наборы ключей"
+::products search="набор ключей комбинированных" category=kombinirovannye-klyuchi limit=4 title="Наборы ключей"
 
-::products search="набор шестигранных ключей" limit=4 title="Шестигранные ключи"
+::products search="набор шестигранных ключей" category=shestigrannye-klyuchi limit=4 title="Шестигранные ключи"

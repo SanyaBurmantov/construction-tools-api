@@ -35,6 +35,8 @@ categories: kompressory, porshnevye-kompressory, vintovye-kompressory
 
 Подачу при вашем рабочем давлении, режим нагрузки и параметры электроподключения уточните перед заказом. В таблице приведены характеристики производителя для [NCE100/390](https://www.nordberg.ru/catalog/kompressory_vozdushnye_i_pnevmolinii/kompressory_porshnevye/kompressor_porshnevoy_s_remennoy_peredachey_220_v_resiver_100_l_390_l_min/), [NCP300/950](https://www.nordberg.ru/catalog/kompressory_vozdushnye_i_pnevmolinii/kompressory_porshnevye/kompressor_porshnevoy_s_remennoy_peredachey_380_v_resiver_270_l_950_l_min/) и [NCF5R](https://nordberg.ru/catalog/kompressory_vozdushnye_i_pnevmolinii/kompressory_vintovye_/kompressor_vintovoy_4_kvt_10_bar_450_l_min_resiver_180_l/).
 
+По ресиверу и сети: [100 литров](/podbor/kompressory-100-litrov), [200 литров](/podbor/kompressory-200-litrov), [на 220 В](/podbor/kompressory-220v).
+
 ## Что добавить к компрессору
 
 - [Подготовку воздуха](/catalog/sistemy-podgotovki-vozduha) с учётом требований станка и инструмента. Проверьте, где нужны фильтр, влагоотделитель, регулятор и отвод конденсата.

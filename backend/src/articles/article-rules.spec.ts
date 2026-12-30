@@ -4,6 +4,7 @@ import {
   changedPaths,
   isArticleSlug,
   nearestFirst,
+  relatedByBranch,
   nextPublishedAt,
 } from './article-rules';
 
@@ -90,5 +91,30 @@ describe('article rules', () => {
       'sizes',
       'guide',
     ]);
+  });
+
+  it('reads on within the same branch, nearest first, and never by freshness', () => {
+    const parents = new Map<string, string | null>([
+      ['hand', null],
+      ['wrenches', 'hand'],
+      ['torque', 'wrenches'],
+      ['sockets', 'hand'],
+      ['compressors', null],
+      ['piston', 'compressors'],
+    ]);
+    const rows = [
+      { slug: 'blowers', categoryIds: ['compressors'] },
+      { slug: 'sockets', categoryIds: ['sockets'] },
+      { slug: 'wrenches', categoryIds: ['wrenches'] },
+      { slug: 'torque', categoryIds: ['torque'] },
+      { slug: 'untagged', categoryIds: [] },
+    ];
+    const slugs = (own: string[]) =>
+      relatedByBranch(own, rows, parents).map((row) => row.slug);
+    expect(slugs(['torque'])).toEqual(['torque', 'wrenches']);
+    // Общий только корень — не тема; но свой корневой раздел — тема.
+    expect(slugs(['piston'])).toEqual([]);
+    expect(slugs(['compressors'])).toEqual(['blowers']);
+    expect(slugs(['gone'])).toEqual([]);
   });
 });

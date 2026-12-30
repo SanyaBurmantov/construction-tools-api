@@ -649,19 +649,13 @@ const SPEC_ROWS = [
       </p>
     </section>
 
-    <!-- Ненавязчивые ссылки на поиск в каталоге -->
-    <section class="card catalog-links">
-      <h2>Инструмент в каталоге</h2>
-      <p>Если нужен живой инструмент для цеха или учебной мастерской:</p>
-      <div class="links">
-        <UiButton variant="secondary" to="/search?q=штангенциркуль">
-          Найти штангенциркуль
-        </UiButton>
-        <UiButton variant="secondary" to="/search?q=микрометр">
-          Найти микрометр
-        </UiButton>
-      </div>
-    </section>
+    <MasterskayaShopLinks
+      title="Инструмент в каталоге"
+      :links="[
+        { to: '/catalog/instrument-dlya-lineino-uglovyh-izmerenii-shtangencirkuli', label: 'Штангенциркули' },
+        { to: '/catalog/mikrometry', label: 'Микрометры' },
+      ]"
+    />
   </div>
 </template>
 
@@ -998,17 +992,6 @@ td {
   background: var(--surface-sunken);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-}
-
-.catalog-links p {
-  margin: 0 0 var(--space-3);
-  color: var(--text-muted);
-}
-
-.links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-3);
 }
 
 @media (max-width: 960px) {

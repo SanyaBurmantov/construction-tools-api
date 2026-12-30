@@ -5,7 +5,7 @@ title: Таблица свёрл под резьбу и отверстий по�
 seoTitle: "Диаметр сверла под резьбу М2–М30: таблица и отверстия"
 seoDescription: Каким сверлом сверлить под метрическую резьбу М2–М30 (основной и мелкий шаг), формула расчёта и таблица отверстий под болт по ISO 273.
 lead: Каким сверлом сверлить под метчик и какое отверстие делать под болт — две таблицы, которые нужны в цеху каждый день. Плюс формула, чтобы посчитать нестандартный размер.
-categories: rezbonareznoi-instrument, sverla-spiralnye-po-metallu, metalloobrabotka-metchiki-plashki-vorotki
+categories: rezbonareznoi-instrument, sverla-spiralnye-po-metallu
 ---
 ## Формула
 
@@ -79,6 +79,6 @@ categories: rezbonareznoi-instrument, sverla-spiralnye-po-metallu, metalloobrabo
 - **Среднее** — обычный выбор для металлоконструкций и машиностроения.
 - **Грубое** — когда отверстия в деталях сверлят раздельно и нужен запас на сборку.
 
-::products search="метчики машинные" limit=4 title="Метчики в наличии"
+::products category=metchiki limit=4 title="Метчики в наличии"
 
 Какой метчик выбрать для глухого и сквозного отверстия — в статье [«Метчики DIN 352, 371, 376 и свёрла DIN 338»](/spravochnik/metchiki-din-352-371-376-sverla-din-338).

@@ -21,7 +21,9 @@ categories: rezbonareznoi-instrument, metchiki, plashki, sverla-spiralnye-po-met
 - **DIN 376** — от М12 и для глубоких отверстий: хвостовик тоньше резьбы и не упирается в стенки.
 - **DIN 374** — для резьбы с мелким шагом (например, М10×1, М12×1,5).
 
-::products search="метчики машинные" limit=8 title="Метчики в наличии"
+::products category=metchiki limit=8 title="Метчики в наличии"
+
+По размеру: метчики [М6](/podbor/metchiki-m6), [М8](/podbor/metchiki-m8), [М10](/podbor/metchiki-m10), [М12](/podbor/metchiki-m12).
 
 ## Канавки: для глухих и сквозных отверстий
 

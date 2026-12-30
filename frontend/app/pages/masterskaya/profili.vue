@@ -291,6 +291,17 @@ const managerMessage = computed(() => `Нужна оснастка под про
       </div>
     </section>
 
+    <MasterskayaShopLinks
+      title="Биты, ключи и головки в каталоге"
+      :links="[
+        { to: '/catalog/torcevye-nasadki-i-vstavki-bity', label: 'Биты и вставки' },
+        { to: '/catalog/bity-dlya-shurupoverta', label: 'Биты для шуруповёрта' },
+        { to: '/catalog/shestigrannye-klyuchi', label: 'Шестигранные ключи' },
+        { to: '/catalog/klyuchi-torx', label: 'Ключи Torx' },
+        { to: '/catalog/golovki-torcovye-e-profil', label: 'Головки E-профиль' },
+      ]"
+    />
+
     <section class="card text">
       <h2>Torx, XZN (Spline) и Ribe: быстрая шпаргалка</h2>
       <p>Эти три внутренних шлица путают чаще всего — особенно на грязных или утопленных болтах. Перед тем как вставить биту, посчитайте лучи и посмотрите на форму вершины:</p>

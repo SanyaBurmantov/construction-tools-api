@@ -35,6 +35,8 @@ categories: elektroinstrument-shurupoverty, akkumulyatornaya-tehnika-akkumulyato
 
 Для примера: у [BULL SR 1203](/product/akkum-drel-shurupovert-bull-sr-1203-v-chem-besshchet-12-v-37-n-m-2-2-a-ch-akb-bzp-10-mm-1329601) 12 В, 37 Н·м и патрон 10 мм, у [BULL SR 1802](/product/akkum-drel-shurupovert-bull-sr-1802-v-kor-xltpro-solo-besshchet-18-v-80-n-m-bzp-met-13-mm-1329673) — 18 В, 80 Н·м на жёстком и 50 Н·м на мягком соединении, патрон 13 мм. Обе бесщёточные, но задачи у них разные: тип мотора ещё не говорит о силе.
 
+Сравнить модели разных марок: [бесщёточные шуруповёрты](/podbor/shurupoverty-besshchetochnye) и [все на 18 В](/podbor/shurupoverty-18v).
+
 ## Как узнать тип мотора
 
 Ищите в названии слова «бесщёточный», «бесколлекторный», Brushless или BL. Если их нет, проверьте характеристики: указан номер щёток — мотор щёточный. Заглушки на корпусе под отвёртку тоже выдают щёточный мотор, но есть они не на всех моделях.

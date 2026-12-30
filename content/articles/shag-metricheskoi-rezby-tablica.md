@@ -49,6 +49,8 @@ categories: metricheskii-krepezh, rezbonareznoi-instrument
 
 ::products search="набор метчиков" category=rezbonareznoi-instrument limit=8 title="Наборы метчиков и плашек"
 
+Резьбомера нет — приложите болт к экрану: [экранный калибр](/masterskaya/kalibr) покажет диаметр и шаг.
+
 ## Если резьба сорвана
 
 Сорванную резьбу не обязательно переходить на больший размер — её восстанавливают спиральной вставкой или футоркой того же размера и шага. Как это сделать — в статье [как восстановить сорванную резьбу](/stati/kak-vosstanovit-sorvannuyu-rezbu).

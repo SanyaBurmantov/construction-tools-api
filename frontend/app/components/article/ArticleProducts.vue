@@ -32,7 +32,7 @@ const items = computed(() => data.value?.items ?? [])
 const moreLink = computed(() =>
   props.block.category
     ? `/catalog/${props.block.category}`
-    : `/search?q=${encodeURIComponent(props.block.search ?? '')}`
+    : `/catalog?search=${encodeURIComponent(props.block.search ?? '')}`
 )
 </script>
 
@@ -40,7 +40,7 @@ const moreLink = computed(() =>
   <section v-if="items.length" class="article-products">
     <header class="head">
       <h2 class="title">{{ block.title || 'В наличии' }}</h2>
-      <!-- Search-only fallback points to `/search` (closed in robots.txt). -->
+      <!-- Search-only fallback points to `?search=` (closed in robots.txt). -->
       <UiButton variant="link" :to="moreLink" :rel="block.category ? undefined : 'nofollow'">Смотреть все →</UiButton>
     </header>
     <div class="product-grid">

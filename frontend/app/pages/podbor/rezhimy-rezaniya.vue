@@ -22,6 +22,7 @@ const maxRpm = ref<number | string | null>(null)
 const entries = <T extends string>(labels: Partial<Record<T, string>>) =>
   (Object.entries(labels) as Array<[T, string]>).map(([value, label]) => ({ value, label }))
 const current = computed(() => OPERATIONS[operation.value])
+const otherLinks = computed(() => Object.values(OPERATIONS).filter(item => item !== current.value).flatMap(item => item.links))
 const operations = Object.entries(OPERATIONS).map(([value, { label }]) => ({ value, label }))
 const tools = computed(() => entries(TOOLS).filter(({ value }) => current.value.speeds[value]))
 const materials = computed(() => entries(MATERIALS).filter(({ value }) => current.value.speeds[tool.value]?.[value]))
@@ -111,6 +112,11 @@ const table = entries(MATERIALS).map(({ value, label }) => ({
       <div class="links">
         <UiButton v-for="link in current.links" :key="link.to" variant="secondary" :to="link.to">{{ link.label }}</UiButton>
       </div>
+      <!-- Остальные работы: до смены операции их не видели ни читатель таблицы, ни поисковик. -->
+      <p>
+        Для других работ:
+        <template v-for="(link, i) in otherLinks" :key="link.to">{{ i ? ', ' : '' }}<NuxtLink :to="link.to">{{ link.label.toLowerCase() }}</NuxtLink></template>.
+      </p>
       <p>Не нашли размер — напишите менеджеру, операция и материал уже в сообщении.</p>
       <StorefrontWriteManager :text="message" />
     </section>
@@ -144,7 +150,7 @@ const table = entries(MATERIALS).map(({ value, label }) => ({
       </ul>
       <p>
         Подробнее: <NuxtLink to="/spravochnik/rezhimy-rezaniya-gruppy-iso-p-m-k-n-s-h">режимы для пластин по группам ISO</NuxtLink>,
-        <NuxtLink to="/spravochnik/tverdosplavnye-koncevye-frezy-kak-vybrat">как выбрать концевую фрезу</NuxtLink>.
+        <NuxtLink to="/stati/tverdosplavnye-koncevye-frezy-kak-vybrat">как выбрать концевую фрезу</NuxtLink>.
       </p>
     </section>
   </div>

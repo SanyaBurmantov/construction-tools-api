@@ -103,7 +103,7 @@ async function main() {
   const walk = (nodes) => nodes.forEach((n) => { ids.set(n.slug, n.id); walk(n.children ?? []) })
   walk(tree)
 
-  const STATIC = new Set(['/', '/catalog', '/sales', '/brand', '/delivery', '/organizaciyam', '/zayavka', '/snabzhenie-predpriyatii', '/podbor', '/podbor/rezhimy-rezaniya', '/podbor/ves-krepezha', '/contacts', '/about', '/garantiya', '/usloviya', '/privacy', '/spravochnik', '/stati'])
+  const STATIC = new Set(['/', '/catalog', '/sales', '/brand', '/delivery', '/organizaciyam', '/zayavka', '/snabzhenie-predpriyatii', '/podbor', '/podbor/rezhimy-rezaniya', '/podbor/ves-krepezha', '/masterskaya', '/masterskaya/birki', '/masterskaya/boks-podemnik', '/masterskaya/kalibr', '/masterskaya/lineika', '/masterskaya/markirovka', '/masterskaya/moment', '/masterskaya/profili', '/masterskaya/shtangencirkul', '/contacts', '/about', '/garantiya', '/usloviya', '/privacy', '/spravochnik', '/stati'])
   // Страницы «по размеру» собираются из наличия: распродан размер — ссылка битая.
   const sizes = await fetch(`${api}/size-pages`).then((r) => r.json())
   for (const page of sizes.flatMap((family) => family.pages)) STATIC.add(`/podbor/${page.slug}`)

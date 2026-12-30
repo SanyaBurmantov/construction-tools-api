@@ -16,8 +16,8 @@ export class SizePagesController {
   constructor(private readonly pages: SizePagesService) {}
 
   @Get()
-  list(@Query('category') category?: string) {
-    return this.pages.list(category);
+  list(@Query('category') category?: string, @Query('brand') brand?: string) {
+    return this.pages.list(category, brand);
   }
 
   @Get(':slug')

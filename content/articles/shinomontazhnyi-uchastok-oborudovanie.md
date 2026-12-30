@@ -71,4 +71,4 @@ categories: shinomontazhnoe-oborudovanie, shinomontazhnye-stanki, balansirovochn
 
 ::products category=rashodnye-materialy-dlya-shinomontazha limit=4 title="Расходники для шиномонтажа"
 
-Шиномонтаж — один из участков сервиса; полный список оборудования — в статье [«Оборудование для СТО с нуля»](/stati/oborudovanie-dlya-sto-spisok). Рассматриваете станки с рук — загляните в раздел [б/у шиномонтажного оборудования](/catalog/shinomontazhnoe-oborudovanie-b-u).
+Шиномонтаж — один из участков сервиса; полный список оборудования — в статье [«Оборудование для СТО с нуля»](/stati/oborudovanie-dlya-sto-spisok). Рассматриваете станки с рук — загляните в раздел [б/у оборудования для автосервиса](/catalog/b-u-oborudovanie-dlya-avtoservisa).

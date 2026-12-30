@@ -53,6 +53,8 @@ categories: stanochnaya-osnastka-i-prisposobleniya
 
 ::products category=cangi limit=8 title="Цанги ER"
 
+Цанги по сериям: [ER16](/podbor/cangi-er16), [ER20](/podbor/cangi-er20), [ER25](/podbor/cangi-er25), [ER32](/podbor/cangi-er32), [ER40](/podbor/cangi-er40).
+
 ## Чем зажать инструмент
 
 | Инструмент | Патрон |

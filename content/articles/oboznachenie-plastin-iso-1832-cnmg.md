@@ -86,6 +86,8 @@ categories: plastiny-tverdosplavnye, tokarnye-derzhavki
 
 ::products category=plastiny-tverdosplavnye search="CNMG120408" limit=8 title="Твердосплавные пластины"
 
+Пластины ходовых форм собраны по размеру: [CNMG 1204](/podbor/plastiny-cnmg-1204), [WNMG 0804](/podbor/plastiny-wnmg-0804), [DNMG 1504](/podbor/plastiny-dnmg-1504). Код с коробки целиком разберёт [расшифровка маркировок](/masterskaya/markirovka).
+
 ## Как подобрать замену
 
 1. Перепишите обозначение с коробки целиком, вместе со стружколомом и сплавом.

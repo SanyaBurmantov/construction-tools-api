@@ -24,6 +24,8 @@ categories: bity-dlya-shurupoverta, bity-nasadki-krestoobraznye, bity-bitoderzha
 
 Профили удобно сравнить на [двусторонней насадке EXPERT STARTUL PH2–PZ2](/product/nasadka-krestoobraznaya-ph2-pz2-45mm-2sht-expert-startul-se8922-45). Для утопленного крепежа можно взять [удлинённую Bosch PZ2 89 мм](/product/nasadka-bita-krestoobraznaya-pz2-89-mm-bosch-3-sht-2607001583) после проверки свободного места вокруг головки.
 
+Биты под рукой нет — сравните шлиц с [профилями в натуральную величину](/masterskaya/profili) на экране телефона.
+
 ## Длина, держатель и работа импактом
 
 - **Короткая бита с держателем** удобна, когда профили приходится менять часто. В узком углублении сам держатель может упереться в деталь.

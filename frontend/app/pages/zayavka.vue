@@ -412,11 +412,20 @@ async function quote() {
               <span v-else class="sum">—</span>
             </div>
             <ProductRequestCheck v-if="selectedProduct(row)" :request="row.name" :name="selectedProduct(row)!.name" />
+            <NuxtLink
+              v-if="row.status !== 'exact' && selectedProduct(row)"
+              :to="`/product/${selectedProduct(row)!.slug}`"
+              target="_blank"
+              class="check-card"
+            >
+              Сверить характеристики на карточке
+            </NuxtLink>
             <p v-if="isUnclear(row)" class="pack">
               В заявке — {{ row.unit === 'кг' ? 'килограммы, а товар продаётся не на вес' : 'штуки, а товар продаётся на вес' }}. Уйдёт менеджеру как «{{ row.quantity }} {{ row.unit }}», в сумму не входит.
               <button v-if="row.unit === 'шт'" type="button" @click="row.unit = 'уп'">
                 Нужно {{ row.quantity }} уп. по {{ selectedProduct(row)!.pack!.quantity }} кг
               </button>
+              <NuxtLink to="/podbor/ves-krepezha" target="_blank">Перевести в {{ row.unit === 'кг' ? 'штуки' : 'килограммы' }}</NuxtLink>
             </p>
             <p v-else-if="selectedProduct(row)?.pack" class="pack">
               Продаётся упаковкой по {{ selectedProduct(row)!.pack!.quantity }} {{ selectedProduct(row)!.pack!.unit }}, количество — в упаковках.
@@ -593,6 +602,12 @@ async function quote() {
   font-size: var(--text-sm);
 }
 
+.check-card {
+  color: var(--text-link);
+  font-size: var(--text-sm);
+}
+
+.pack a,
 .pack button {
   color: var(--text-link);
   font-weight: 600;

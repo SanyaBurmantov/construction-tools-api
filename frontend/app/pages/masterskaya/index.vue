@@ -35,6 +35,10 @@ const TOOLS = [
         </NuxtLink>
       </li>
     </ul>
+    <p>
+      Дальше — <NuxtLink to="/podbor">подбор по размеру</NuxtLink>, <NuxtLink to="/spravochnik">справочник</NuxtLink>
+      и <NuxtLink to="/zayavka">заявка списком</NuxtLink>.
+    </p>
   </div>
 </template>
 

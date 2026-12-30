@@ -127,7 +127,8 @@ const tools = [
       <h2>Условия для организаций</h2>
       <ul class="org-terms">
         <li>Минимальная сумма заказа по безналичному расчёту — {{ formatPrice(terms.minCompany, 'BYN') }}.</li>
-        <li>Доставка курьером или почтой — бесплатно от {{ formatPrice(terms.freeDeliveryCompanyFrom, 'BYN') }}.</li>
+        <li>Доставка курьером или почтой — бесплатно от {{ formatPrice(terms.freeDeliveryCompanyFrom, 'BYN') }}. <NuxtLink to="/delivery">Подробнее о доставке</NuxtLink></li>
+        <li>Не знаете артикул — ищите <NuxtLink to="/podbor">по размеру</NuxtLink>: крепёж, пластины, цанги, метчики.</li>
       </ul>
     </section>
 

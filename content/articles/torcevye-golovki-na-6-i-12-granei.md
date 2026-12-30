@@ -27,3 +27,5 @@ categories: torcevye-golovki
 У [JTC-43917](/product/golovka-torcevaya-12-ti-grannaya-jtc-43917-1-2-17-mm-l-38-mm) указаны квадрат 1/2″, рабочий размер 17 мм и общая длина 38 мм. У [JTC-47717](/product/golovka-torcevaya-12-ti-grannaya-glubokaya-jtc-47717-1-2-17-mm-l-76-mm) профиль, квадрат и рабочий размер те же, общая длина 76 мм. Для гайки на длинной шпильке отдельно проверьте внутреннюю глубину, а для узкого колодца — наружный диаметр головки.
 
 Если инструмент ударный, у подходящей головки должен быть допуск к ударной работе независимо от числа граней. [Ударные головки 1/2″](/catalog/golovki-torcovye-1-2-udarnye-korotkie) · [Каталог торцевых головок](/catalog/torcevye-golovki)
+
+Не уверены, что перед вами: шестигранник, Torx или многогранник, — сверьте форму по [профилям в натуральную величину](/masterskaya/profili). Для гайковёрта нужны [ударные головки](/stati/udarnye-golovki-dlya-gaikoverta-kak-vybrat), размеры под болт — в [таблице размеров под ключ](/spravochnik/razmery-pod-klyuch-din-iso-gost).

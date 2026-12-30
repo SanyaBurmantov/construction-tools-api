@@ -26,6 +26,8 @@ categories: nerzhaveyushchii-krepezh, bolt-shestigrannyi-din-933-a2, gaika-shest
 
 Маркировка гайки и её допустимая нагрузка проверяются отдельно. Для шайбы указывают материал, размеры и, где предусмотрено, твёрдость. Правила подбора стальных классов 8.8 и 10.9 разобраны в [справочнике по классам прочности](/spravochnik/klassy-prochnosti-boltov-i-gaek).
 
+Другую надпись на головке расшифрует [справочник маркировок](/masterskaya/markirovka).
+
 ## Как собрать комплект для заказа
 
 - Для обычного узла, где чертёж допускает A2, укажите, например, болт М8×30 с полной резьбой, гайку М8 и плоскую шайбу под М8. Сверьте [шаг резьбы](/spravochnik/shag-metricheskoi-rezby-tablica), класс болта и допустимое сочетание с гайкой. В каталоге есть [болты DIN 933 A2](/catalog/bolt-shestigrannyi-din-933-a2), [гайки DIN 934 A2](/catalog/gaika-shestigrannaya-din-934-a2) и [шайбы DIN 125 A2](/catalog/shaiba-ploskaya-din-125-a2).

@@ -1,8 +1,16 @@
 <script setup lang="ts">
 import type { SizeFamily } from '~/types/api'
 
-/** Ссылки на страницы «по размеру» в разделах и статьях, где размер и ищут. */
-const props = defineProps<{ category?: string, categories?: string[] }>()
+/**
+ * Ссылки на страницы «по размеру» в разделах и статьях, где размер и ищут.
+ * `brand` — посадочная раздел × бренд: только размеры, которые есть у марки.
+ */
+const props = defineProps<{
+  category?: string
+  categories?: string[]
+  ancestors?: string[]
+  brand?: string
+}>()
 
 const categorySlugs = computed(() =>
   props.categories?.length
@@ -33,49 +41,34 @@ const WITH_SIZES = [
   'dvuhstoechnye-podemniki',
 ]
 
-/** Разделы, где к инструменту сразу нужны обороты и подача. */
-const WITH_CUTTING_DATA = [
-  'metallorezhushchii-instrument', 'sverla-po-metallu', 'sverla-korpusnye', 'frezy', 'frezy-koncevye-tverdosplavnye',
-  'frezy-otreznye', 'frezy-borfrezy', 'rezcy-tokarnye', 'metchiki', 'plashki', 'rezbonareznoi-instrument',
-  'plastiny-tverdosplavnye', 'tokarnye-derzhavki',
-]
-
-/** Крепёж продают и штуками, и на вес: рядом нужен пересчёт. */
-const WITH_WEIGHT = [
-  'krepezh', 'metricheskii-krepezh', 'nerzhaveyushchii-krepezh', 'bolty-vinty-shpilki', 'gaiki-shaiby',
-  'bolt-shestigrannyi-din-933-prochnost-5-8', 'bolt-shestigrannyi-din-933-prochnost-8-8', 'bolt-shestigrannyi-din-933-a2',
-  'bolt-shestigrannyi-5-8-vesovoi', 'bolt-shestigrannyi-8-8-vesovoi', 'bolt-shestigrannyi-gost-7798-70-prochnost-10-9',
-  'gaika-shestigrannaya-din-934-prochnost-6', 'gaika-shestigrannaya-din-934-prochnost-8', 'gaika-shestigrannaya-din-934-a2',
-  'gaika-shestigrannaya-6-vesovaya', 'gaika-shestigrannaya-8-vesovaya', 'shaiba-ploskaya-din-125', 'shaiba-ploskaya-din-125-a2',
-  'shaiba-ploskaya-vesovaya', 'shpilka-rezbovaya-din-975', 'shpilka-rezbovaya-din-976-a2',
-]
+/** Корневой раздел крепежа: полный ряд — в «Метрическом», здесь ходовое: пять рядов уводили товары за экран телефона. */
+const FASTENERS = 'krepezh'
+const FASTENER_SIZES = /^(?:bolty|gaiki|shaiby)-m(?:6|8|10|12)$/
 
 const matchedSizeCategories = computed(() =>
-  categorySlugs.value.filter(slug => WITH_SIZES.includes(slug)),
+  props.category === FASTENERS ? ['metricheskii-krepezh'] : categorySlugs.value.filter(slug => WITH_SIZES.includes(slug)),
 )
-const hasCuttingData = computed(() =>
-  categorySlugs.value.some(slug => WITH_CUTTING_DATA.includes(slug)),
-)
-const hasWeight = computed(() =>
-  categorySlugs.value.some(slug => WITH_WEIGHT.includes(slug)),
-)
-
+const tools = computed(() => toolsForSections(categorySlugs.value, props.ancestors))
 const { apiBase } = useSite()
 const { data: families } = await useAsyncData<SizeFamily[]>(
-  () => `size-links:${matchedSizeCategories.value.join(',')}`,
+  () => `size-links:${props.category ?? ''}:${matchedSizeCategories.value.join(',')}:${props.brand ?? ''}`,
   async () => {
     if (!matchedSizeCategories.value.length) return []
     const groups = await Promise.all(
       matchedSizeCategories.value.map(slug =>
-        $fetch<SizeFamily[]>(`${apiBase}/size-pages`, { params: { category: slug } }).catch(() => []),
+        $fetch<SizeFamily[]>(`${apiBase}/size-pages`, { params: { category: slug, brand: props.brand } }).catch(() => []),
       ),
     )
     const seen = new Set<string>()
-    return groups.flat().filter((group) => {
+    const unique = groups.flat().filter((group) => {
       if (seen.has(group.family)) return false
       seen.add(group.family)
       return true
     })
+    if (props.category !== FASTENERS) return unique
+    return unique
+      .map(group => ({ ...group, pages: group.pages.filter(page => FASTENER_SIZES.test(page.slug)) }))
+      .filter(group => group.pages.length)
   },
   { default: () => [] },
 )
@@ -83,19 +76,14 @@ const { data: families } = await useAsyncData<SizeFamily[]>(
 
 <template>
   <nav v-for="family in families" :key="family.family" class="sizes" :aria-label="family.title">
-    <span class="label">{{ family.title }}</span>
+    <span class="label">{{ family.title }}{{ brand ? ' — все марки' : '' }}</span>
     <div class="chips u-scroll">
       <NuxtLink v-for="item in family.pages" :key="item.slug" :to="`/podbor/${item.slug}`" class="chip">
         {{ item.h1.replace(/: патроны и оправки$/, '') }} <span>{{ item.count }}</span>
       </NuxtLink>
     </div>
   </nav>
-  <NuxtLink v-if="hasCuttingData" to="/podbor/rezhimy-rezaniya" class="calculator">
-    Калькулятор режимов резания: обороты и подача →
-  </NuxtLink>
-  <NuxtLink v-if="hasWeight" to="/podbor/ves-krepezha" class="calculator">
-    Калькулятор веса крепежа: килограммы и штуки →
-  </NuxtLink>
+  <NuxtLink v-for="tool in tools" :key="tool.to" :to="tool.to" class="calculator">{{ tool.label }}</NuxtLink>
 </template>
 
 <style scoped>

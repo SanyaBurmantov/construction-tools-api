@@ -221,6 +221,16 @@ const message = computed(() => {
         </div>
       </template>
     </section>
+
+    <MasterskayaShopLinks
+      title="Подъёмники в каталоге"
+      :links="[
+        { to: '/catalog/dvuhstoechnye-podemniki', label: 'Двухстоечные' },
+        { to: '/catalog/nozhnichnye-podemniki', label: 'Ножничные' },
+        { to: '/catalog/chetyrehstoechnye-podemniki', label: 'Четырёхстоечные' },
+        { to: '/stati/kakoi-podemnik-vybrat-dlya-sto', label: 'Какой подъёмник выбрать для СТО' },
+      ]"
+    />
   </div>
 </template>
 

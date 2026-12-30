@@ -14,6 +14,7 @@ import {
   isArticleSlug,
   nearestFirst,
   nextPublishedAt,
+  relatedByBranch,
 } from './article-rules';
 import { ArticleDto } from './articles.dto';
 
@@ -105,29 +106,7 @@ export class ArticlesService {
         productCount: node.productCount,
       }));
     const { categoryIds: _ids, ...rest } = article;
-    const related = await this.prisma.article.findMany({
-      where: {
-        isPublished: true,
-        id: { not: article.id },
-        categoryIds: { hasSome: article.categoryIds },
-      },
-      select: LIST_SELECT,
-      orderBy: [{ publishedAt: 'desc' }, { id: 'asc' }],
-      take: 4,
-    });
-    if (related.length < 4)
-      related.push(
-        ...(await this.prisma.article.findMany({
-          where: {
-            isPublished: true,
-            section: article.section,
-            id: { notIn: [article.id, ...related.map((row) => row.id)] },
-          },
-          select: LIST_SELECT,
-          orderBy: [{ publishedAt: 'desc' }, { id: 'asc' }],
-          take: 4 - related.length,
-        })),
-      );
+    const related = await this.related(article);
     const landings = (await this.landingLinks.all())
       .filter((row) => article.categoryIds.includes(row.categoryId))
       .slice(0, 6)
@@ -137,6 +116,27 @@ export class ArticlesService {
         productCount: row.productCount,
       }));
     return { ...rest, categories, related, landings };
+  }
+
+  /**
+   * «Читайте также»: статьи той же ветки каталога, ближние первыми. Своих нет —
+   * блока нет: добор свежими ставил под динамометрический ключ воздуходувку.
+   */
+  private async related(article: { id: string; categoryIds: string[] }) {
+    const [rows, tree] = await Promise.all([
+      this.prisma.article.findMany({
+        where: { isPublished: true, id: { not: article.id } },
+        select: { ...LIST_SELECT, categoryIds: true },
+        orderBy: [{ publishedAt: 'desc' }, { id: 'asc' }],
+      }),
+      this.prisma.category.findMany({
+        select: { id: true, parentId: true },
+      }),
+    ]);
+    const parents = new Map(tree.map((row) => [row.id, row.parentId]));
+    return relatedByBranch(article.categoryIds, rows, parents)
+      .slice(0, RELATED_LIMIT)
+      .map(({ categoryIds: _ids, ...row }) => row);
   }
 
   /** Slugs and dates for the sitemap. */

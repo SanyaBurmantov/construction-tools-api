@@ -22,6 +22,8 @@ categories: podemnoe-oborudovanie, shinomontazhnoe-oborudovanie, diagnostichesko
 
 **По мере роста:** траверса для четырёхстоечного подъёмника, второй пост, канавный подъёмник для ямы.
 
+Сначала проверьте помещение: [войдёт ли подъёмник в бокс](/masterskaya/boks-podemnik).
+
 ## Шиномонтаж
 
 Подробно — в статье [«Шиномонтажный участок: что купить»](/stati/shinomontazhnyi-uchastok-oborudovanie).

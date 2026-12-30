@@ -891,7 +891,13 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
       </div>
     </section>
 
-    <CatalogSizeLinks v-if="page === 1 && !activeFiltersCount && !landing && categorySlug" :category="categorySlug" />
+    <!-- «В наличии» размеры не прячет: на страницах подбора и так только наличие. -->
+    <CatalogSizeLinks
+      v-if="page === 1 && categorySlug && extraFiltersCount === (inStock ? 1 : 0)"
+      :category="categorySlug"
+      :ancestors="category?.ancestors.map(item => item.slug)"
+      :brand="landing?.brand.slug"
+    />
 
     <!-- Direct crawlable links to published «категория + бренд» landings, independent
          of `showAbout` so categories without copy and sibling landings still pass equity. -->
@@ -1016,6 +1022,7 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
           title="По выбранным фильтрам ничего не найдено"
           description="Попробуйте изменить запрос, расширить диапазон цены или снять часть фильтров."
         >
+          <UiButton v-if="search && categorySlug" :to="{ path: '/catalog', query: { search } }">Искать во всём каталоге</UiButton>
           <UiButton variant="secondary" @click="clearFilters">Сбросить фильтры</UiButton>
         </UiEmpty>
 

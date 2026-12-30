@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import type { SizeFamily } from '~/types/api'
 import { hasLength, KINDS, pieceWeight, SIZES, weightText, type KindKey, type Size } from '~/utils/fastener-weight'
 
 /** Калькулятор веса крепежа; всё считается в браузере, запросов нет. */
@@ -73,11 +74,22 @@ const PAGES: Record<KindKey, [slug: string, label: string]> = {
   washer: ['shaiby', 'Все шайбы'],
   rod: ['shpilki', 'Все шпильки'],
 }
+/** Какие размеры есть в продаже, знает сервер: распроданный — страница 404. */
+const { apiBase } = useSite()
+const { data: sizeSlugs } = await useAsyncData('fastener-size-slugs', () =>
+  $fetch<SizeFamily[]>(`${apiBase}/size-pages`, { params: { category: 'metricheskii-krepezh' } })
+    .then(families => families.flatMap(family => family.pages.map(page => page.slug)))
+    .catch(() => [] as string[]), { default: () => [] as string[] })
+const sizeTo = (family: string, d: number) => {
+  const slug = `${family}-m${d}`
+  return sizeSlugs.value.includes(slug) ? `/podbor/${slug}` : undefined
+}
+/** Столбцы второй таблицы: гайка, шайба, шпилька. */
+const PART_PAGES = ['gaiki', 'shaiby', 'shpilki']
 const sizePage = computed(() => {
-  const sizes = kind.value === 'rod' ? [8, 10, 12, 14, 16, 20, 24] : [5, 6, 8, 10, 12, 14, 16, 20, 24]
-  if (!sizes.includes(size.value)) return null
   const [slug, label] = PAGES[kind.value]
-  return { to: `/podbor/${slug}-m${size.value}`, label: `${label} М${size.value}` }
+  const to = sizeTo(slug, size.value)
+  return to ? { to, label: `${label} М${size.value}` } : null
 })
 
 /** Таблицы видны без выбора — и человеку, и поисковику. */
@@ -149,7 +161,7 @@ const parts = SIZES.map(d => ({
       <div class="table" style="--table-width: 760px">
         <table>
           <thead>
-            <tr><th>Длина, мм</th><th v-for="d in TABLE_SIZES" :key="d">М{{ d }}</th></tr>
+            <tr><th>Длина, мм</th><th v-for="d in TABLE_SIZES" :key="d"><NuxtLink v-if="sizeTo('bolty', d)" :to="sizeTo('bolty', d)">М{{ d }}</NuxtLink><template v-else>М{{ d }}</template></th></tr>
           </thead>
           <tbody>
             <tr v-for="row in bolts" :key="row.long"><th scope="row">{{ row.long }}</th><td v-for="(cell, i) in row.cells" :key="i">{{ cell }}</td></tr>
@@ -165,7 +177,7 @@ const parts = SIZES.map(d => ({
             <tr><th>Резьба</th><th>Гайка DIN 934, г</th><th>Шайба DIN 125, г</th><th>Шпилька DIN 975, г за метр</th></tr>
           </thead>
           <tbody>
-            <tr v-for="row in parts" :key="row.d"><th scope="row">М{{ row.d }}</th><td v-for="(cell, i) in row.cells" :key="i">{{ cell }}</td></tr>
+            <tr v-for="row in parts" :key="row.d"><th scope="row">М{{ row.d }}</th><td v-for="(cell, i) in row.cells" :key="i"><NuxtLink v-if="sizeTo(PART_PAGES[i]!, row.d)" :to="sizeTo(PART_PAGES[i]!, row.d)">{{ cell }}</NuxtLink><template v-else>{{ cell }}</template></td></tr>
           </tbody>
         </table>
       </div>

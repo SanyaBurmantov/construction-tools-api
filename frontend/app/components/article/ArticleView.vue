@@ -142,7 +142,8 @@ useHead(() => ({
             Пришлём счёт на оплату и подберём аналоги, если нужного размера нет в наличии.
           </p>
           <div class="cta-actions">
-            <UiButton to="/organizaciyam">Для организаций</UiButton>
+            <UiButton to="/zayavka">Заявка списком или Excel</UiButton>
+            <UiButton variant="secondary" to="/organizaciyam">Для организаций</UiButton>
             <UiButton variant="secondary" to="/contacts">Контакты</UiButton>
           </div>
         </aside>
@@ -346,6 +347,7 @@ useHead(() => ({
 
 .cta-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--space-2);
 }
 </style>

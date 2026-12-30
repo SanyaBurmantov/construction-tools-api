@@ -111,6 +111,16 @@ const suitable = computed(() => {
       </div>
     </section>
 
+    <MasterskayaShopLinks
+      title="Ключи и насадки в каталоге"
+      :links="[
+        { to: '/catalog/dinamometricheskie-klyuchi', label: 'Динамометрические ключи' },
+        { to: '/catalog/dinamometricheskie-nasadki', label: 'Насадки для ключа' },
+        { to: '/catalog/dinamometricheskie-adaptery', label: 'Электронные адаптеры' },
+        { to: '/catalog/torcevye-golovki', label: 'Торцевые головки' },
+      ]"
+    />
+
     <section class="notes">
       <h2>Как считается</h2>
       <p>Шкала = M × L ÷ (L + E × cos α). M — момент по инструкции, L — длина ключа, E — длина насадки, α — угол между ними.</p>
@@ -119,7 +129,7 @@ const suitable = computed(() => {
         <li>Держите ключ за середину рукоятки. Взялись ближе или дальше — плечо уже другое.</li>
         <li>Если в инструкции к машине момент указан уже для насадки, пересчитывать его второй раз нельзя.</li>
       </ul>
-      <p>Подробнее — в статье <NuxtLink to="/stati/kak-polzovatsya-dinamometricheskim-klyuchom">как пользоваться динамометрическим ключом</NuxtLink>.</p>
+      <p>Подробнее — в статье <NuxtLink to="/stati/kak-polzovatsya-dinamometricheskim-klyuchom">как пользоваться динамометрическим ключом</NuxtLink> и в таблице <NuxtLink to="/spravochnik/klassy-prochnosti-boltov-i-gaek">моментов затяжки по классу прочности</NuxtLink>.</p>
     </section>
   </div>
 </template>

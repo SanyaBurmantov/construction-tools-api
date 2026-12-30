@@ -44,3 +44,5 @@ categories: krepezh, metricheskii-krepezh, rezbonareznoi-instrument
 - Весь справочник: [ГОСТ, DIN, ISO](/spravochnik).
 
 ::products search="DIN 933" category=metricheskii-krepezh limit=4 title="Ходовой крепёж в наличии"
+
+Готовый список целиком загружайте в [заявку](/zayavka): Excel, PDF или текст. Цех просит крепёж в килограммах — переведите в штуки в [калькуляторе веса](/podbor/ves-krepezha).

@@ -38,6 +38,8 @@ categories: frezy-borfrezy
 
 ::products category=frezy-borfrezy limit=8 title="Борфрезы в наличии"
 
+По форме: [A, цилиндр](/podbor/borfrezy-forma-a), [C, сфероцилиндр](/podbor/borfrezy-forma-c), [F, парабола](/podbor/borfrezy-forma-f).
+
 ## Двойная или одинарная насечка
 
 **Двойная** режет стружку на мелкую крошку, меньше уводит инструмент и легче держится в руках. Это выбор для стали, нержавейки и чугуна.

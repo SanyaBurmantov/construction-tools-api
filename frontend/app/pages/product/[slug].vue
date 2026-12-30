@@ -208,6 +208,15 @@ const breadcrumbs = computed(() => {
   return crumbs
 })
 
+/* ---- Куда дальше ------------------------------------------------------- */
+const tools = computed(() => toolsForProduct([
+  ...(product.value?.categoryAncestors ?? []).map(item => item.slug),
+  product.value?.category?.slug ?? '',
+]))
+const hasSimilar = computed(() => Boolean(recommendations.value?.similar?.length))
+const sectionInStock = computed(() =>
+  product.value?.category?.slug ? `/catalog/${product.value.category.slug}?inStock=1` : '')
+
 /* ---- SEO --------------------------------------------------------------- */
 const images = computed(() => product.value?.images ?? [])
 const canonicalUrl = computed(() => absoluteUrl(`/product/${slug.value}`))
@@ -466,6 +475,7 @@ useHead(() => {
               >
                 {{ sizePage.h1.replace(/: патроны и оправки$/, '') }} →
               </NuxtLink>
+              <NuxtLink v-for="tool in tools" :key="tool.to" :to="tool.to" class="meta-link">{{ tool.label }}</NuxtLink>
             </div>
           </div>
 
@@ -518,7 +528,10 @@ useHead(() => {
             </ClientOnly>
             <StorefrontWriteManager :text="managerText" />
             <StorefrontContactLine :text="managerText" :subject="`Вопрос: ${product.name}`" />
-            <a href="#similar" class="unavailable-similar">Похожие товары в наличии ↓</a>
+            <a v-if="hasSimilar" href="#similar" class="unavailable-similar">Похожие товары в наличии ↓</a>
+            <NuxtLink v-if="sectionInStock" :to="sectionInStock" rel="nofollow" class="unavailable-similar">
+              Всё в разделе «{{ product.category?.name }}», что есть в наличии →
+            </NuxtLink>
             <div class="secondary-actions">
               <button
                 type="button"
@@ -551,6 +564,12 @@ useHead(() => {
               <span class="dot" aria-hidden="true" />
               {{ availabilityLabel }}
               <span v-if="priceCheckedLabel" class="price-checked">· {{ canBuy ? 'цена обновлена' : 'остаток на' }} {{ priceCheckedLabel }}</span>
+            </p>
+
+            <!-- Распродан, но в каталоге: сразу показать, чем заменить. -->
+            <p v-if="!inStock" class="sold-out-links">
+              <a v-if="hasSimilar" href="#similar">Похожие товары в наличии ↓</a>
+              <NuxtLink v-if="sectionInStock" :to="sectionInStock" rel="nofollow">Раздел «{{ product.category?.name }}» в наличии →</NuxtLink>
             </p>
 
             <p v-if="product.orderNote" class="order-note">{{ product.orderNote }}</p>
@@ -1212,6 +1231,16 @@ useHead(() => {
   margin: 0;
   color: var(--text-default);
   line-height: 1.5;
+}
+
+.sold-out-links {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  color: var(--text-link);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  gap: var(--space-1) var(--space-4);
 }
 
 .unavailable-similar {

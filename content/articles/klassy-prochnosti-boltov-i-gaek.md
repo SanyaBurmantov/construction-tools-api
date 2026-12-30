@@ -29,6 +29,8 @@ categories: metricheskii-krepezh, bolt-shestigrannyi-din-933-prochnost-8-8, bolt
 
 ::products search="8.8" category=bolt-shestigrannyi-din-933-prochnost-8-8 limit=8 title="Болты класса 8.8 в наличии"
 
+На головке стоит что-то другое — введите надпись в [расшифровку маркировок](/masterskaya/markirovka).
+
 ## Какую гайку ставить
 
 Класс гайки — одна цифра: **5, 6, 8, 10, 12**. Гайка должна быть **не ниже первой цифры класса болта**: к болту 8.8 — гайка 8, к 10.9 — гайка 10, к 12.9 — гайка 12. Гайка слабее болта сорвёт резьбу при затяжке. Подробнее — в статье о [гайке DIN 934](/spravochnik/din-934-gost-5915-gaika-shestigrannaya).
@@ -65,4 +67,6 @@ categories: metricheskii-krepezh, bolt-shestigrannyi-din-933-prochnost-8-8, bolt
 
 Сухая резьба без покрытия требует большего момента, обильно смазанная (паста, масло) — меньшего: при той же цифре на ключе смазанный болт можно перетянуть. Для повторяемой затяжки нужен динамометрический ключ.
 
-::products search="динамометрический ключ" limit=4 title="Динамометрические ключи"
+Ключ с насадкой вбок тянет иначе: сколько выставить на шкале, считает [калькулятор момента](/masterskaya/moment). Как пользоваться самим ключом — в [отдельной статье](/stati/kak-polzovatsya-dinamometricheskim-klyuchom).
+
+::products search="динамометрический ключ" category=dinamometricheskie-klyuchi limit=4 title="Динамометрические ключи"

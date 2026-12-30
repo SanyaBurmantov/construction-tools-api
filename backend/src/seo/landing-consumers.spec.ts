@@ -3,6 +3,12 @@ import { ArticlesService } from '../articles/articles.service';
 import { BrandsService } from '../brands/brands.service';
 import { ProductService } from '../products/products.service';
 
+const tree = [
+  { id: 'root', parentId: null },
+  { id: 'parent', parentId: 'root' },
+  { id: 'elsewhere', parentId: 'root' },
+];
+
 const live = {
   categoryId: 'parent',
   categorySlug: 'parent',
@@ -51,11 +57,11 @@ describe('landing API consumers', () => {
     ]);
     expect(categories.listableByIds).toHaveBeenCalledWith(['hidden', 'parent']);
   });
-  it('article returns shared-category articles first, then same-section fallback, and relevant landings', async () => {
-    const findMany = jest
-      .fn()
-      .mockResolvedValueOnce([{ id: 'shared' }])
-      .mockResolvedValueOnce([{ id: 'fresh' }]);
+  it('article returns only same-branch articles and relevant landings', async () => {
+    const findMany = jest.fn().mockResolvedValue([
+      { id: 'fresh', categoryIds: ['elsewhere'] },
+      { id: 'shared', categoryIds: ['parent'] },
+    ]);
     const prisma = {
       article: {
         findFirst: jest.fn().mockResolvedValue({
@@ -65,6 +71,7 @@ describe('landing API consumers', () => {
         }),
         findMany,
       },
+      category: { findMany: jest.fn().mockResolvedValue(tree) },
     };
     const service = new ArticlesService(
       prisma as never,
@@ -73,33 +80,19 @@ describe('landing API consumers', () => {
       links() as never,
     );
     const result = await service.getPublished('article');
-    expect(result.related.map((x) => x.id)).toEqual(['shared', 'fresh']);
+    expect(result.related.map((x) => x.id)).toEqual(['shared']);
     expect(result.landings).toEqual([
       { path: '/catalog/parent/brand', h1: 'Landing', productCount: 8 },
     ]);
-    expect(findMany.mock.calls[0][0]).toMatchObject({
-      where: {
-        isPublished: true,
-        id: { not: 'current' },
-        categoryIds: { hasSome: ['parent'] },
-      },
-      take: 4,
-    });
-    expect(findMany.mock.calls[1][0]).toMatchObject({
-      where: {
-        isPublished: true,
-        section: 'GUIDE',
-        id: { notIn: ['current', 'shared'] },
-      },
-      take: 3,
-    });
+    expect(findMany).toHaveBeenCalledTimes(1);
   });
-  it('article caps landings and skips fallback when related slots are full', async () => {
-    const findMany = jest
-      .fn()
-      .mockResolvedValue(
-        Array.from({ length: 4 }, (_, id) => ({ id: String(id) })),
-      );
+  it('article caps landings and related articles', async () => {
+    const findMany = jest.fn().mockResolvedValue(
+      Array.from({ length: 6 }, (_, id) => ({
+        id: String(id),
+        categoryIds: ['parent'],
+      })),
+    );
     const service = new ArticlesService(
       {
         article: {
@@ -110,6 +103,7 @@ describe('landing API consumers', () => {
           }),
           findMany,
         },
+        category: { findMany: jest.fn().mockResolvedValue(tree) },
       } as never,
       { listableByIds: jest.fn().mockResolvedValue(new Map()) } as never,
       {} as never,
@@ -124,8 +118,9 @@ describe('landing API consumers', () => {
           ),
       } as never,
     );
-    expect((await service.getPublished('article')).landings).toHaveLength(6);
-    expect(findMany).toHaveBeenCalledTimes(1);
+    const page = await service.getPublished('article');
+    expect(page.landings).toHaveLength(6);
+    expect(page.related).toHaveLength(4);
   });
   it('product detail chooses leaf then ancestors nearest first and exposes the landing object', async () => {
     const landingLinks = links();

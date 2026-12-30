@@ -116,9 +116,16 @@ export class SizePagesService {
     return rows.map(({ brand, ...row }) => ({ ...row, brand: brand?.name }));
   }
 
-  /** Все страницы по семействам; `category` — только для этого раздела. */
-  async list(category?: string) {
-    const pages = await this.all();
+  /**
+   * Все страницы по семействам; `category` — только для этого раздела,
+   * `brand` (slug) — только те, где есть товар этой марки.
+   */
+  async list(category?: string, brand?: string) {
+    const inSection = (await this.all()).filter(
+      ({ family }) =>
+        !category || SIZE_FAMILIES[family].categories.includes(category),
+    );
+    const pages = brand ? await this.withBrand(inSection, brand) : inSection;
     return (Object.keys(SIZE_FAMILIES) as SizeFamily[])
       .filter(
         (family) =>
@@ -132,6 +139,19 @@ export class SizePagesService {
           .map(({ slug, h1, ids }) => ({ slug, h1, count: ids.length })),
       }))
       .filter((group) => group.pages.length);
+  }
+
+  private async withBrand(pages: SizePage[], brand: string) {
+    if (!pages.length) return [];
+    const rows = await this.prisma.product.findMany({
+      where: {
+        id: { in: [...new Set(pages.flatMap((page) => page.ids))] },
+        brand: { slug: brand },
+      },
+      select: { id: true },
+    });
+    const own = new Set(rows.map((row) => row.id));
+    return pages.filter((page) => page.ids.some((id) => own.has(id)));
   }
 
   async get(slug: string, page: number) {

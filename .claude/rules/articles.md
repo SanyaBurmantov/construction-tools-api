@@ -71,3 +71,5 @@ paths:
   tap-drill sizes are standard values; tightening torques are labelled
   «ориентировочно» (μ ≈ 0.14, ~90% of yield) and send critical joints to the
   equipment's documentation. Any new table gets the same treatment.
+
+- **«Читайте также» — только своя ветка каталога** (`relatedByBranch`, 30.12). Добор свежими ставил под динамометрический ключ воздуходувку и лобзик. Общий корневой раздел темой не считается; своих нет — блока нет. Новую статью привязывать к точному разделу, а не к корню.

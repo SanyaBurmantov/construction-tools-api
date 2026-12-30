@@ -11,7 +11,7 @@ usePageSeo({
 const query = ref('')
 const trimmed = computed(() => query.value.trim())
 const result = computed(() => decodeMarking(trimmed.value))
-const searchTo = computed(() => result.value?.search && `/search?q=${encodeURIComponent(result.value.search)}`)
+const searchTo = computed(() => result.value?.search && `/catalog?search=${encodeURIComponent(result.value.search)}`)
 const helpText = computed(() => result.value
   ? `Нужна такая деталь: ${result.value.normalized} (${result.value.category}). Количество:`
   : `Помогите расшифровать: ${trimmed.value}`)
@@ -97,6 +97,17 @@ const EXAMPLES = ['8.8', 'A2-70', 'CNMG 120408', 'M10x1,25', 'A24R', 'WA60K', 'B
         <p v-else class="placeholder">Введите маркировку выше или нажмите на любой пример.</p>
       </div>
     </section>
+
+    <MasterskayaShopLinks
+      title="Что ищут по маркировке"
+      :links="[
+        { to: '/podbor/plastiny-cnmg-1204', label: 'Пластины CNMG 1204' },
+        { to: '/podbor/osnastka-bt40', label: 'Оснастка BT40' },
+        { to: '/podbor/cangi-er32', label: 'Цанги ER32' },
+        { to: '/catalog/bolt-shestigrannyi-din-933-prochnost-8-8', label: 'Болты класса 8.8' },
+        { to: '/catalog/nerzhaveyushchii-krepezh', label: 'Нержавеющий крепёж' },
+      ]"
+    />
 
     <section class="card text">
       <h2>Классы прочности болтов (ISO 898-1)</h2>

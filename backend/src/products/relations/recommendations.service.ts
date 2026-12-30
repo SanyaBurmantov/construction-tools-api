@@ -726,12 +726,15 @@ export class RecommendationsService {
     const priced = product.priceValue
       ? Prisma.sql`AND "priceValue" > 0`
       : Prisma.empty;
+    // Сначала то, что в наличии: распродано 29 % каталога, и у каждой восьмой
+    // распроданной карточки все «Похожие» тоже были распроданы (30.12).
     const load = async (where: Prisma.Sql) => {
       const ids = await this.prisma.$queryRaw<Array<{ id: string }>>`
         SELECT "id" FROM "Product"
         WHERE "status" = 'PUBLISHED' AND "id" <> ${product.id}
           ${priced} ${otherLine} AND ${where}
-        ORDER BY similarity("name", ${product.name}) DESC, "listingRank" DESC, "id"
+        ORDER BY ("stockStatus" = 'in_stock') DESC,
+          similarity("name", ${product.name}) DESC, "listingRank" DESC, "id"
         LIMIT ${CANDIDATE_LIMIT}`;
       if (!ids.length) return [];
       const rows = await this.prisma.product.findMany({
@@ -795,7 +798,8 @@ export class RecommendationsService {
    * now, in stock first, then — for a cordless tool — the same battery
    * platform: an alternative the buyer's batteries do not fit is a lesser
    * one. Within a tier only: availability never lifts a less similar item
-   * over a more similar one from a better tier.
+   * over a more similar one from a better tier. A sold-out card shows only
+   * what is in stock: its buyer needs a replacement, not a second dead end.
    */
   private async similarCards(product: SimilarityRow, entries: SimilarEntry[]) {
     if (!entries.length) return [];
@@ -804,6 +808,9 @@ export class RecommendationsService {
         id: { in: entries.map((entry) => entry.id) },
         status: 'PUBLISHED',
         ...(product.priceValue ? { priceValue: { gt: 0 } } : {}),
+        ...(product.stockStatus === 'in_stock'
+          ? {}
+          : { stockStatus: 'in_stock' }),
       },
       select: RECOMMENDATION_CARD_SELECT,
     });
