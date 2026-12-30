@@ -27,6 +27,15 @@ max_pages=${WARM_MAX_PAGES:-220}
 per_category=${WARM_PER_CATEGORY:-12}
 pause=${WARM_PAUSE_SECONDS:-0.3}
 
+# The sitemap first: its snapshot (55k+ URLs) lives in the frontend's memory,
+# so the first request after a release takes 20-60 s — a crawler gave up on it.
+# Not a page: outside the page cap and with its own time limit.
+if t=$(curl -s -o /dev/null -w '%{http_code} in %{time_total} s' --max-time 180 -A 'gost-warmup' "$base/sitemap.xml"); then
+  echo "Warm-up: sitemap $t"
+else
+  echo "Warm-up: sitemap did not answer in 180 s" >&2
+fi
+
 # The page list from the public API. python3 is on the host; jq is not.
 # -I: no user site, no current directory on the import path.
 pages=$(BASE="$base" PER_CATEGORY="$per_category" python3 -I - <<'PY'
