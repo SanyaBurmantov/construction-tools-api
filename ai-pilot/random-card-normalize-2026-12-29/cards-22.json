@@ -1,0 +1,1219 @@
+[
+ {
+  "id": "b63230fd-36a8-4697-b728-8839d2ab0944",
+  "slug": "nasos-dlya-pressa-gidravlicheskogo-usilennogo-ombra-oht616vp-10-t",
+  "name": "Насос для пресса гидравлического усиленного Ombra OHT616VP, 10 т",
+  "brand": "Ombra",
+  "category": "Запчасти и аксессуары для гидравлического оборудования",
+  "root": "gidravlicheskoe-oborudovanie",
+  "categoryPath": "gidravlicheskoe-oborudovanie/zapchasti-i-aksessuary-dlya-gidravlicheskogo-oborudovaniya",
+  "sku": "OHT616VP",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Вес": "8.27 кг",
+   "Артикул": "OHT616VP"
+  },
+  "categoryTrail": "Гидравлическое оборудование › Запчасти и аксессуары для гидравлического оборудования",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/ab/ab8af9a6a68a0df25c1dac4dc103069981802c4d/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d7/d7e3765343dbc928868c751b51d3045f57e54661/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/4a/4aa73d763d47aba4e37f8e9653080d9795f730a7/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "78a2f8fe-680d-4328-8341-b4991d7ea256",
+  "slug": "opora-cilindra-stola-nordberg-ct-y-2140000-6000133",
+  "name": "Опора цилиндра стола NORDBERG CT-Y-2140000 (6000133)",
+  "brand": "NORDBERG",
+  "category": "Аксессуары для шиномонтажных станков",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-dlya-shinomontazhnyh-stankov",
+  "sku": "CT-Y-2140000 (6000133)",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Китай",
+   "Склад": "Россия",
+   "Артикул": "CT-Y-2140000 (6000133)"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары для шиномонтажных станков",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/60/60cb8c879f972d8cfebc5ab3142758a11e1f60cd/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/22/229b83fc6f02c54de8857ee57ced87be41b9d187/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "985d2ef5-02fa-424e-8840-904b9f78c2a3",
+  "slug": "nordberg-zapchast-datchik-polozheniya-vala-dlya-4523a-4523c-new",
+  "name": "NORDBERG ЗАПЧАСТЬ ДАТЧИК положения вала для 4523A, 4523C (new)",
+  "brand": "NORDBERG",
+  "category": "Аксессуары и запчасти для балансировочных станков",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-balansirovochnyh-stankov",
+  "sku": "X000374 (100-306)",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Китай",
+   "Гарантия": "14 дней",
+   "Склад": "Россия",
+   "Артикул": "X000374 (100-306)"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для балансировочных станков",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/5e/5e11eb0e79c8717f88348049f4baa1070d1a3cab/320.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/75/7509d9347cd35f6aa72ebc80739f5b317ad65e68/320.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "0cb3b976-0549-4efa-9ac5-cdffb874ab5d",
+  "slug": "pruzhina-lineiki-tb-l-0101007-dlya-nordberg-4524e-d-20mm",
+  "name": "Пружина линейки TB-L-0101007 для NORDBERG 4524E d=20mm",
+  "brand": "NORDBERG",
+  "category": "Аксессуары и запчасти для балансировочных станков",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-balansirovochnyh-stankov",
+  "sku": "TB-L-0101007",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Китай",
+   "Склад": "Россия",
+   "Артикул": "TB-L-0101007"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для балансировочных станков",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/19/191e67a78373a44441330c702319c3aa5b38f6ab/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/75/7509d9347cd35f6aa72ebc80739f5b317ad65e68/320.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "809cdeeb-a869-4788-8656-117ffaacc9eb",
+  "slug": "pruzhina-flanca-tb-p-0100009-dlya-nordberg-4525-4524e",
+  "name": "Пружина фланца TB-P-0100009 для NORDBERG 4525/4524E",
+  "brand": "NORDBERG",
+  "category": "Аксессуары и запчасти для балансировочных станков",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-balansirovochnyh-stankov",
+  "sku": "TB-P-0100009",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Китай",
+   "Склад": "Россия",
+   "Артикул": "TB-P-0100009"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для балансировочных станков",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1d/1d8accdbac6394a565492a6ebf9df8745832de05/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/75/7509d9347cd35f6aa72ebc80739f5b317ad65e68/320.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "bc5911a5-f517-43b3-8859-3424e0c013f0",
+  "slug": "rezistor-tb-e-1211212-dlya-nordberg-4524c",
+  "name": "Резистор TB-E-1211212 для NORDBERG 4524C",
+  "brand": "NORDBERG",
+  "category": "Аксессуары и запчасти для балансировочных станков",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-balansirovochnyh-stankov",
+  "sku": "TB-E-1211212",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Китай",
+   "Склад": "Россия",
+   "Артикул": "TB-E-1211212"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для балансировочных станков",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/cb/cba7d58d0c0b7dda4c0c26f00faf4b7fb71d19ca/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/75/7509d9347cd35f6aa72ebc80739f5b317ad65e68/320.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "dd4c9301-7530-4d57-93fa-2723a70cf49d",
+  "slug": "remkomplekt-dlya-dreli-pnevmaticheskoi-qe-231-plastina-zadnyaya-torcevaya-mighty-seven-qe-231p16",
+  "name": "Ремкомплект для дрели пневматической QE-231, пластина задняя торцевая MIGHTY SEVEN QE-231P16",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "QE-231P16",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "QE-231P16"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/33/336f7431e1092c40b6fcb9fb2a73577d5f1b68d1/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "16e50db6-96ce-4389-8303-ab2a0f254d27",
+  "slug": "remkomplekt-dlya-dreli-pnevmaticheskoi-qe-341-qe-343-lopasti-rotora-5-sht-mighty-seven-qe-343t17",
+  "name": "Ремкомплект для дрели пневматической QE-341, QE-343, лопасти ротора, 5 шт MIGHTY SEVEN QE-343T17",
+  "brand": "MIGHTY SEVEN",
+  "category": "Аксессуары и запчасти для пневмоинструмента",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/aksessuary-i-zapchasti-dlya-pnevmoinstrumenta",
+  "sku": "QE-343T17",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Страна производителя": "Тайвань",
+   "Артикул": "QE-343T17"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Аксессуары и запчасти для пневмоинструмента",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/fc/fc3276023a1f77f6045e690eda376b091d849bcf/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1b/1b475b27ae9eb661eec3145cfab0f608a7defda2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "1a195020-2bcc-48e2-b553-dac5527cc4ca",
+  "slug": "para-povorotnyh-krugov-atis-j001",
+  "name": "Пара поворотных кругов Atis J001",
+  "brand": "Atis",
+  "category": "Запчасти и аксессуары для стендов сход-развал",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/zapchasti-i-aksessuary-dlya-stendov-shod-razval",
+  "sku": "J001",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Склад": "Россия",
+   "Габариты в упаковке (Д Ш В)": "350х350х50мм",
+   "Артикул": "J001"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Запчасти и аксессуары для стендов сход-развал",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/a9/a98323d3a7436c857a6eb1d36f75f27b9a05e24f/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/66/66521c285d01b60031564161a273bc00270d82f9/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "aa136d0f-4de0-4c8c-b004-755772b68bf7",
+  "slug": "remkomplekt-dlya-gaikoverta-33411-040-napravlyayushchaya-korpusa-udarnogo-mehanizma-king-tony-33411-a38a",
+  "name": "Ремкомплект для гайковерта 33411-040, направляющая корпуса ударного механизма KING TONY 33411-A38A",
+  "brand": "King Tony",
+  "category": "Ремкомплекты для пневмогайковертов",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/remkomplekty-dlya-pnevmogaikovertov",
+  "sku": "33411-A38A",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Тайвань",
+   "Склад": "Россия",
+   "Вес": "0.111",
+   "Артикул": "33411-A38A"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Ремкомплекты для пневмогайковертов",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/4d/4d86099c03543fe7c45a478a914b43a3aa24bc4b/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/89/89a526c7a96b61c4879c862d780c87934791fea3/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "03e75b3c-e93d-4717-8585-719a25569b38",
+  "slug": "remkomplekt-dlya-gaikoverta-33431-050-molotok-king-tony-33431-b31",
+  "name": "Ремкомплект для гайковерта 33431-050, молоток KING TONY 33431-B31",
+  "brand": "King Tony",
+  "category": "Ремкомплекты для пневмогайковертов",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/remkomplekty-dlya-pnevmogaikovertov",
+  "sku": "33431-B31",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Тайвань",
+   "Склад": "Россия",
+   "Вес": "0.088",
+   "Артикул": "33431-B31"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Ремкомплекты для пневмогайковертов",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/b9/b9f869de3ce253b22a9994fa5c7a9396a66a462f/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/89/89a526c7a96b61c4879c862d780c87934791fea3/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "b009f8ff-83ae-4def-a2f0-caec33f612dc",
+  "slug": "remkomplekt-dlya-gaikoverta-33431-050-plastina-perednyaya-torcevaya-king-tony-33431-b33",
+  "name": "Ремкомплект для гайковерта 33431-050, пластина передняя торцевая KING TONY 33431-B33",
+  "brand": "King Tony",
+  "category": "Ремкомплекты для пневмогайковертов",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/remkomplekty-dlya-pnevmogaikovertov",
+  "sku": "33431-B33",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Тайвань",
+   "Склад": "Россия",
+   "Вес": "0.05",
+   "Артикул": "33431-B33"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Ремкомплекты для пневмогайковертов",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/39/392a0114a071b5a0a026248dcd8462548c687239/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/89/89a526c7a96b61c4879c862d780c87934791fea3/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "58f5d2a2-2e39-4551-8303-13b7fe2742ff",
+  "slug": "remkomplekt-dlya-gaikoverta-33451-045-pruzhina-king-tony-33451-b05a",
+  "name": "Ремкомплект для гайковерта 33451-045, пружина KING TONY 33451-B05A",
+  "brand": "King Tony",
+  "category": "Ремкомплекты для пневмогайковертов",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/remkomplekty-dlya-pnevmogaikovertov",
+  "sku": "33451-B05A",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Тайвань",
+   "Гарантия": "14 дней",
+   "Склад": "Россия",
+   "Артикул": "33451-B05A"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Ремкомплекты для пневмогайковертов",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/6c/6c24656ba9aed432c88f7e1c4f319bb032b3572f/320.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/89/89a526c7a96b61c4879c862d780c87934791fea3/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "bb3ae865-4236-4b11-a784-6d7c012a819c",
+  "slug": "remkomplekt-dlya-gaikoverta-33621-075-vtulka-oboimy-molotkov-king-tony-33621-b37",
+  "name": "Ремкомплект для гайковерта 33621-075, втулка обоймы молотков KING TONY 33621-B37",
+  "brand": "King Tony",
+  "category": "Ремкомплекты для пневмогайковертов",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/remkomplekty-dlya-pnevmogaikovertov",
+  "sku": "33621-B37",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Тайвань",
+   "Гарантия": "14 дней",
+   "Склад": "Россия",
+   "Артикул": "33621-B37"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Ремкомплекты для пневмогайковертов",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/1c/1cf5f28f057efc1190046c2b35961ae8803cb2ea/320.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/89/89a526c7a96b61c4879c862d780c87934791fea3/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "7535ef46-385f-46b8-a1f2-1a19bd409afe",
+  "slug": "remkomplekt-dlya-gaikoverta-33621-075-krepezh-pereklyuchatelya-reversa-pruzhina-king-tony-33621-b26",
+  "name": "Ремкомплект для гайковерта 33621-075, крепеж переключателя реверса, пружина KING TONY 33621-B26",
+  "brand": "King Tony",
+  "category": "Ремкомплекты для пневмогайковертов",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/remkomplekty-dlya-pnevmogaikovertov",
+  "sku": "33621-B26",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Тайвань",
+   "Гарантия": "14 дней",
+   "Склад": "Россия",
+   "Артикул": "33621-B26"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Ремкомплекты для пневмогайковертов",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/5c/5c8b56a9abc75a1899ba8c0495da286e85088888/320.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/89/89a526c7a96b61c4879c862d780c87934791fea3/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "747a16ad-1a77-40f3-9002-4249d5b1d2dc",
+  "slug": "remkomplekt-dlya-gaikoverta-33621-075-os-udlinennaya-king-tony-33621-b34a",
+  "name": "Ремкомплект для гайковерта 33621-075, ось удлиненная KING TONY 33621-B34A",
+  "brand": "King Tony",
+  "category": "Ремкомплекты для пневмогайковертов",
+  "root": "zapchasti-i-aksessuary-dlya-oborudovaniya",
+  "categoryPath": "zapchasti-i-aksessuary-dlya-oborudovaniya/remkomplekty-dlya-pnevmogaikovertov",
+  "sku": "33621-B34A",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна производителя": "Тайвань",
+   "Гарантия": "14 дней",
+   "Склад": "Россия",
+   "Артикул": "33621-B34A"
+  },
+  "categoryTrail": "Запчасти и аксессуары для оборудования › Ремкомплекты для пневмогайковертов",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/51/516f649ed1f8dd2f2608da107e105dc5865baaa0/320.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/89/89a526c7a96b61c4879c862d780c87934791fea3/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "27284a8b-ed7c-43f6-976c-ac0c2902c04c",
+  "slug": "golovka-udarnaya-milwaukee-shockwave-1-2-22mm-4932480316",
+  "name": "Головка ударная Milwaukee Shockwave 1/2\" 22мм (4932480316)",
+  "brand": "Milwaukee",
+  "category": "Оснастка для гайковертов",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/prinadlezhnosti-dlya-elektroinstrumenta/osnastka-dlya-gaikovertov",
+  "sku": "4932480316",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Комплектация": "Головка, упаковка",
+   "Длина, мм": "38",
+   "Количество, шт": "1",
+   "Назначение": "Для гайковерта; для шуруповерта",
+   "Тип": "Головка",
+   "Особенности": "Размер посадки: 1/2\", размер головки: 22 мм, материал: CrMo",
+   "Применение": "Универсальный",
+   "Страна происхождения": "КИТАЙ"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Принадлежности для электроинструмента › Оснастка для гайковертов",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/dd/dd1e992b486b14f8c35131011e1bd7166bacf57e/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/f4/f483778d16db60e8eb1dac0e9e60b535c4e080bc/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/3f/3fe258c2207c94fbfec4b36f4a689b03555197ea/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "ee926796-dffa-441f-80c6-0ff08cf75782",
+  "slug": "sverlo-milwaukee-18x600mm-4932363700",
+  "name": "Сверло Milwaukee 18x600мм (4932363700)",
+  "brand": "Milwaukee",
+  "category": "Сверление",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/sverlenie",
+  "sku": "4932363700",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Особенности": "Спиральное, шнек Lewis для быстрого отвода стружки",
+   "Комплектация": "Сверло, упаковка",
+   "Применение": "Для дерева; для ДСП",
+   "Страна происхождения": "КИТАЙ",
+   "Длина, мм": "600",
+   "Количество, шт": "1",
+   "Назначение": "Для дрели",
+   "Тип": "Сверло"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Сверление",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/99/99636cb18be5a149508b05bb824906065a9b39f1/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/03/03bb146e14a402791d54e2e61646c15fe3c20601/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "2eafe2c0-3dcc-4da0-a883-8dd878190c48",
+  "slug": "sverlo-milwaukee-24x460mm-4932373370",
+  "name": "Сверло Milwaukee 24x460мм (4932373370)",
+  "brand": "Milwaukee",
+  "category": "Сверление",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/sverlenie",
+  "sku": "4932373370",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Особенности": "Спиральное, шнек Lewis для быстрого отвода стружки",
+   "Комплектация": "Сверло, упаковка",
+   "Применение": "Для дерева; для ДСП",
+   "Страна происхождения": "КИТАЙ",
+   "Длина, мм": "460",
+   "Количество, шт": "1",
+   "Назначение": "Для дрели",
+   "Тип": "Сверло"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Сверление",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/10/10a90d019db386b446026864ec6e733e3ef3017f/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/6a/6ad3977b670a52c3782e11ae7dbcfd284b7babf0/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "d7999bfb-2f35-4fec-ad84-5893338eb28e",
+  "slug": "sverlo-milwaukee-din-8039-14x400-4932480152",
+  "name": "Сверло Milwaukee DIN 8039 14x400 (4932480152)",
+  "brand": "Milwaukee",
+  "category": "Сверление",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/sverlenie",
+  "sku": "4932480152",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Особенности": "Цилиндрический хвостовик",
+   "Комплектация": "Сверло, упаковка",
+   "Применение": "Для бетона; для газобетона; для гипса; для керамики; для кирпича/камня; для плитки; для шифера",
+   "Страна происхождения": "КИТАЙ",
+   "Длина, мм": "400",
+   "Количество, шт": "1",
+   "Назначение": "Для дрели",
+   "Тип": "Сверло"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Сверление",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/cf/cf3eee57350cb41916975767b0d5752248b1b587/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "3bd0d705-f53e-4d64-a69f-15cd96a3b5c3",
+  "slug": "sverlo-milwaukee-din-8039-5x85-4932480126",
+  "name": "Сверло Milwaukee DIN 8039 5x85 (4932480126)",
+  "brand": "Milwaukee",
+  "category": "Сверление",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/sverlenie",
+  "sku": "4932480126",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Особенности": "Цилиндрический хвостовик",
+   "Комплектация": "Сверло, упаковка",
+   "Применение": "Для бетона; для газобетона; для гипса; для керамики; для кирпича/камня; для плитки; для шифера",
+   "Страна происхождения": "КИТАЙ",
+   "Длина, мм": "85",
+   "Количество, шт": "1",
+   "Назначение": "Для дрели",
+   "Тип": "Сверло"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Сверление",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d1/d17cf41a8b2432e980aedc099d59bb1fa8585cc5/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "9e1ccb81-2831-45db-b60c-ffd5426ac8c3",
+  "slug": "sverlo-milwaukee-thunderweb-hss-g-1-9h46-10sht-4932459833",
+  "name": "Сверло Milwaukee THUNDERWEB HSS-G 1.9х46 10шт (4932459833)",
+  "brand": "Milwaukee",
+  "category": "Сверла по металлу",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/sverlenie/sverla-po-metallu",
+  "sku": "4932459833",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Назначение": "Для шуруповерта; для дрели",
+   "Количество, шт": "10",
+   "Особенности": "Диаметр - 1,9 мм, рабочая длина 22 мм, количество режущих кромок - 2",
+   "Длина, мм": "46",
+   "Применение": "Для металла",
+   "Комплектация": "Набор сверл 10 шт",
+   "Тип": "Набор сверл",
+   "Совместимость с моделями": "Со всеми дрелями и шуруповёртами с трёхкулачковым патроном (стандартный цилиндрический хвостовик)",
+   "Страна происхождения": "КИТАЙ"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Сверление › Сверла по металлу",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d0/d0ed51a090d257b6e7616ebdb5fb5dd880e157c2/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/87/872f92c13868b143b209241f45c694f725d52d30/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "281fc92d-0614-4445-9dc0-5bdd8fb215e7",
+  "slug": "sverlo-po-metallu-milwaukee-hss-co-12-5mm-5sht-4932373359",
+  "name": "Сверло по металлу Milwaukee HSS-Co 12.5мм 5шт (4932373359)",
+  "brand": "Milwaukee",
+  "category": "Сверла по металлу",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/sverlenie/sverla-po-metallu",
+  "sku": "4932373359",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Назначение": "Для дрели",
+   "Количество, шт": "5",
+   "Особенности": "3-х гранный хвостовик, с содержанием кобальта DIN 338 RED COBALT",
+   "Длина, мм": "151",
+   "Применение": "Для дерева; для металла; для пластика; для стали; для алюминия; для нержавеющей стали",
+   "Комплектация": "Сверла - 5 шт., упаковка",
+   "Тип": "Набор сверл",
+   "Страна происхождения": "КИТАЙ"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Сверление › Сверла по металлу",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/22/22738f1645c89ed81a40815261ab4365bb4716cc/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/a5/a53ae539df37dc69d95e2f4afc92d369f93ab779/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/36/364db2f993385f56911d5ad19096dc188a67c06c/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "e7553af6-0dcd-4c4c-9721-fd14cc01e4b5",
+  "slug": "sverlo-po-metallu-milwaukee-hss-co-2-0mm-2sht-4932363250",
+  "name": "Сверло по металлу Milwaukee HSS-Co 2.0мм 2шт (4932363250)",
+  "brand": "Milwaukee",
+  "category": "Сверла по металлу",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/sverlenie/sverla-po-metallu",
+  "sku": "4932363250",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Назначение": "Для дрели",
+   "Количество, шт": "2",
+   "Особенности": "Цилиндрический хвостовик, с содержанием кобальта DIN 338 RED COBALT",
+   "Длина, мм": "49",
+   "Применение": "Для алюминия; для дерева; для металла; для нержавеющей стали; для пластика; для стали",
+   "Комплектация": "Сверла - 2 шт., упаковка",
+   "Тип": "Набор сверл",
+   "Страна происхождения": "КИТАЙ"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Сверление › Сверла по металлу",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/03/038d27fad6ea4e5891e625f0e3f69cceffb0e1f8/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/a5/a53ae539df37dc69d95e2f4afc92d369f93ab779/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/36/364db2f993385f56911d5ad19096dc188a67c06c/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "a3f66604-13d1-4176-ada3-5f7784dbf6ae",
+  "slug": "sverlo-po-metallu-milwaukee-thunderweb-hss-g-11-5x142mm-5sht-4932352402",
+  "name": "Сверло по металлу Milwaukee Thunderweb HSS-G 11.5x142мм 5шт (4932352402)",
+  "brand": "Milwaukee",
+  "category": "Сверла по металлу",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/sverlenie/sverla-po-metallu",
+  "sku": "4932352402",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Назначение": "Для дрели",
+   "Количество, шт": "5",
+   "Особенности": "Спиральный, длина рабочая: 94 мм, цилиндрический хвостовик",
+   "Длина, мм": "142",
+   "Применение": "Для дерева; для металла; для пластика; для стали; для чугуна",
+   "Комплектация": "Сверла - 5 шт., упаковка",
+   "Тип": "Набор сверл",
+   "Страна происхождения": "КИТАЙ"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Сверление › Сверла по металлу",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/2c/2c07764f020770a545d648cdee492254b22b7bc2/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/75/750f4af79c2c5eef22c8090b211eddc42a2f599c/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/38/38b101dbc77404fd08673bd86732c57cf12868da/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "7da11078-bc5d-4308-a9af-d069a3333ae1",
+  "slug": "sverlo-po-metallu-milwaukee-thunderweb-hss-g-9x125mm-4932352365",
+  "name": "Сверло по металлу Milwaukee Thunderweb HSS-G 9x125мм (4932352365)",
+  "brand": "Milwaukee",
+  "category": "Сверла по металлу",
+  "root": "osnastka-k-elektroinstrumentu",
+  "categoryPath": "osnastka-k-elektroinstrumentu/sverlenie/sverla-po-metallu",
+  "sku": "4932352365",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Назначение": "Для дрели",
+   "Количество, шт": "1",
+   "Особенности": "Спиральный, длина рабочая: 81мм, цилиндрический хвостовик",
+   "Длина, мм": "125",
+   "Применение": "Для металла; для дерева; для пластика; для стали; для чугуна",
+   "Комплектация": "Сверло, упаковка",
+   "Тип": "Сверло",
+   "Страна происхождения": "КИТАЙ"
+  },
+  "categoryTrail": "Оснастка к электроинструменту › Сверление › Сверла по металлу",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/58/58f268cd6977f43da44ccb643ed78466e52a933d/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/24/249c4e918e14929631ee27e52a8730702cf9d871/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/bc/bc06c89d8006d8e8d69a43560167d2be11a549aa/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "475c123b-b3d5-46ab-8311-a1a25441a801",
+  "slug": "138320-nasadka-torcevaya-3-8-dr-s-vstavkoi-bitoi-torx-t20",
+  "name": "138320 Насадка торцевая 3/8\"DR с вставкой-битой TORX®, T20",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "138320",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Посадочный размер": "3/8\"",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "TORX",
+   "Размер": "T20",
+   "Артикул": "138320"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/db/db84c564af4d98921093962cbb0a3a2ef67c878e/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "a26c2275-fa1d-42cf-bb2a-413ba38e516e",
+  "slug": "531212-vstavka-bita-10-mm-dr-shestigrannaya-h12-30-mm",
+  "name": "531212 Вставка-бита 10 мм DR шестигранная, H12, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "531212",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "HEX",
+   "Размер": "H12",
+   "Артикул": "531212"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/bf/bf945f7741a5f8d51e2d4afa4e90f4da9e440f1c/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "010ebfd9-c52a-44c3-b677-e2b9d87043cc",
+  "slug": "531710-vstavka-bita-10-mm-dr-spline-m10-30-mm",
+  "name": "531710 Вставка-бита 10 мм DR SPLINE, M10, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "531710",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "SPLINE",
+   "Размер": "M10",
+   "Артикул": "531710"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/4d/4dc38b44b1fdc8a0bff73e8249380eb38de852ca/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "e3e94b1c-29d1-49ac-ba32-cae14f09dd80",
+  "slug": "556214-vstavka-bita-5-16-dr-shestigrannaya-h14-30-mm",
+  "name": "556214 Вставка-бита 5/16\"DR шестигранная, H14, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "556214",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "HEX",
+   "Размер": "H14",
+   "Артикул": "556214"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/7e/7e6a00cd2a861a368fd4212bbec6929d7ebc7878/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "6068014e-4fb3-4541-9dc6-d2a7ac3263e6",
+  "slug": "556512-vstavka-bita-5-16-dr-shlicevaya-sl12-30-mm",
+  "name": "556512 Вставка-бита 5/16\"DR шлицевая, SL12, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "556512",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "SLOTTED",
+   "Размер": "SL12",
+   "Артикул": "556512"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/67/6705cd5dfe0bab8c571ce9b6f486e359543b1ee4/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "e7347a95-a570-4b4e-82d0-a6cecd7cb216",
+  "slug": "556604-vstavka-bita-5-16-dr-pozidrive-pz4-30-mm",
+  "name": "556604 Вставка-бита 5/16\"DR POZIDRIVE®, PZ4, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "556604",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "POZIDRIV",
+   "Размер": "PZ4",
+   "Артикул": "556604"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/44/44815b0d431b2cf44d530a2b8a4a2fc0abc4ffe6/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "ba3a71c0-58b9-41b0-835d-75e28443380f",
+  "slug": "556712-vstavka-bita-5-16-dr-spline-m12-30-mm",
+  "name": "556712 Вставка-бита 5/16\"DR SPLINE, M12, 30 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "556712",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "SPLINE",
+   "Размер": "M12",
+   "Артикул": "556712"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/12b4cfa47c0e94a6e310ad062c53487a32dd46f9/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "9d75fd80-23ea-43a7-aa00-01e2103a6c26",
+  "slug": "571206-vstavka-bita-10-mm-dr-shestigrannaya-h6-75-mm",
+  "name": "571206 Вставка-бита 10 мм DR шестигранная, H6, 75 мм",
+  "brand": "Ombra",
+  "category": "Торцевые насадки и вставки (биты)",
+  "root": "ruchnoi-instrument",
+  "categoryPath": "ruchnoi-instrument/torcevye-nasadki-i-vstavki-bity",
+  "sku": "571206",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Гарантия": "14 дней",
+   "Страна производителя": "Тайвань",
+   "Рабочий профиль": "HEX",
+   "Размер": "H6",
+   "Артикул": "571206"
+  },
+  "categoryTrail": "Ручной инструмент › Торцевые насадки и вставки (биты)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/e2/e2132fecbd3880ef4810cba2690a6b0015637d52/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/12/1279ea29081417919e19a3f12b5c9fd73cd933eb/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "6026a1df-02e9-4820-ae8c-140aafaec168",
+  "slug": "sifon-dlya-umyvalnika-vypusk-1-1-2-gofra-1-1-2-40-50-800-mm-av-engineering-ave129660",
+  "name": "Сифон для умывальника, выпуск 1 1/2\", гофра 1 1/2\" - 40/50 (800 мм), AV Engineering",
+  "brand": "AV Engineering",
+  "category": "Арматура водосливная AV Engineering",
+  "root": "santehnika",
+  "categoryPath": "santehnika/vodootvedenie-kanalizaciya/armatura-vodoslivnaya-av-engineering",
+  "sku": "AVE129660",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Выпуск": "1 1/2\"",
+   "Выход в канализацию (отвод)": "Гофрированная труба 40*40/50",
+   "Высота сифона, мм": "215-315",
+   "Высота гидрозатвора, мм": "60",
+   "Решетка": "Нержавешая сталь",
+   "Страна изготовления": "Россия",
+   "Винт и гайка, мм": "M6x80.",
+   "Длина отвода, мм": "800",
+   "Скорость слива (л/мин.)": "10",
+   "Даиметр решетки, мм": "70",
+   "Вес с упаковкой, кг": "0.36",
+   "Габариты ДxШxВ, см": "52 x 23 x 8.5"
+  },
+  "categoryTrail": "Сантехника › Водоотведение (Канализация) › Арматура водосливная AV Engineering",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/31/312b1b5aceb7eb4f279f45afac9475e026d89c3f/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/29/2961b1e6cbfe69a4bc1706bb59adcc3c083142f2/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/c1/c11e1ff5ea884141a5effb0b055ce08515476c49/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "0ca66f6b-8f3f-4d68-9597-26d819056d28",
+  "slug": "patron-s-termozazhimom-bt40-sfs08-90-posle-ispytanii-pp00200",
+  "name": "Патрон с термозажимом BT40-SFS08-90 (после испытаний)",
+  "brand": null,
+  "category": "Оснастка после испытаний",
+  "root": "stanochnaya-osnastka-i-prisposobleniya",
+  "categoryPath": "stanochnaya-osnastka-i-prisposobleniya/osnastka-posle-ispytanii",
+  "sku": "пп00200",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Хвостовик инструмента": "8 мм",
+   "Конус": "BT40",
+   "Вылет": "90 мм"
+  },
+  "categoryTrail": "Станочная оснастка и приспособления › Оснастка после испытаний",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/7d/7d782c082dc900c6b63fb2b7a1682e890ceb3eca/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "a382ea0a-004e-4571-88c7-90b5d0cc33a9",
+  "slug": "graver-teh-tg200v",
+  "name": "Гравер TEH TG200V",
+  "brand": "TEH",
+  "category": "Граверы",
+  "root": "elektroinstrument",
+  "categoryPath": "elektroinstrument/gravery",
+  "sku": "TG200V",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Комплектация": "Гравер; Защитный кожух; Комплект ключей; Комплект аксессуаров; Комплект угольных щеток; Руководство по эксплуатации; Пластиковый кейс",
+   "Подсветка рабочей зоны": "Нет",
+   "Гибкий вал": "Нет",
+   "Рукоятка": "Нет",
+   "Педаль": "Нет",
+   "Скорость вращения, макс, об/мин": "19000",
+   "Страна происхождения": "КИТАЙ",
+   "Потребляемая мощность, Вт": "450",
+   "Стойка-держатель": "Нет",
+   "Скорость вращения, мин, об/мин": "8500",
+   "Питание": "Сеть"
+  },
+  "categoryTrail": "Электроинструмент › Граверы",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/0f/0f0acaa19b7a777def070f3dd3e955d7971aa30c/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/e3/e3a381e40ed9be33696982e35f3927906db6e5c1/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/72/72db174314ddc6fbdec10da3970ef5f3e9acd1f2/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "e232a07e-93f8-45d5-8382-520922436dc3",
+  "slug": "zatochnoi-stanok-teh-tbg15025l",
+  "name": "Заточной станок TEH TBG15025L",
+  "brand": "TEH",
+  "category": "Заточные станки (точила)",
+  "root": "elektroinstrument",
+  "categoryPath": "elektroinstrument/zatochnye-stanki-tochila",
+  "sku": "TBG15025L",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Диаметр диска, мм": "150",
+   "Потребляемая мощность, Вт": "250",
+   "Особенности": "Станок оснащен одним абразивным кругом диаметром 150 мм, толщиной 16 мм, а также шлифовальной лентой размером 50х686 мм.",
+   "Комплектация": "Точильный станок; Абразивный заточной круг (установлен); Щиток искрозащитный; Держатель искрозащитного щитка; Упор рабочий - 2 шт.; Держатель рабочего упора - 2 шт.; Комплект крепежа; Руководство по эксплуатации; Упаковка (картонная коробка)",
+   "Частота вращения (холостой ход), об/мин": "2950",
+   "Подсветка рабочей зоны": "Нет",
+   "Толщина диска, мм": "16",
+   "Возможность подсоединения пылесоса": "Нет",
+   "Влажная заточка": "Нет",
+   "Страна происхождения": "КИТАЙ",
+   "Посадочный диаметр, мм": "12.7",
+   "Вид": "Для ножей"
+  },
+  "categoryTrail": "Электроинструмент › Заточные станки (точила)",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/d8/d8204e17df69a8835225967fce7cade208ae8860/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "dedd5132-4d9b-41b7-b2d6-5ae25aa023e3",
+  "slug": "elektricheskii-kraskoraspylitel-p-i-t-psg3020-c",
+  "name": "Электрический краскораспылитель P.I.T PSG3020-C",
+  "brand": "P.I.T.",
+  "category": "Электрические краскопульты",
+  "root": "elektroinstrument",
+  "categoryPath": "elektroinstrument/elektroinstrument-elektricheskie-kraskopulty",
+  "sku": "PSG3020-C",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Страна происхождения": "КИТАЙ",
+   "Ширина, см": "24",
+   "Насос": "Встроенный",
+   "Длина, см": "27",
+   "Максимальная вязкость": "35",
+   "Высота, см": "12",
+   "Комплектация": "Краскораспылитель. Резервуар для краски. Воронка для измерения плотности. Руководство по эксплуатации. Упаковка",
+   "Диаметр сопла, мм": "2.5",
+   "Особенности": "Вместительный краскораспылительный бак; быстросъемный распылительный блок (SDS); регулятор изменяет форму факела распыления; двойная изоляция для безопасной эксплуатации; малый вес P.I.T. МАСТЕР PSG3020-C для комфортной и неутомительной работы.",
+   "Принцип работы": "Воздушный",
+   "Емкость бачка, л": "0.8",
+   "Регулировка подачи материала": "Да",
+   "Мощность, Вт": "550",
+   "Вес, кг": "1.45"
+  },
+  "categoryTrail": "Электроинструмент › Электрические краскопульты",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/ad/ad443a8bfaf5c35dcd31a3bb4973b53d5df66ffb/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/4f/4fe16e0ab6268033b6ec0674e1d4c12043271b17/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/f4/f4e1ba733ed08641c165a469bc39b5cdda4cf332/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ },
+ {
+  "id": "3adb7306-be1e-4754-b2a0-863ad24a56da",
+  "slug": "lentochnaya-pila-milwaukee-m12-fbs64-402c-fuel-4933478441",
+  "name": "Ленточная пила Milwaukee M12 FBS64-402C FUEL (4933478441)",
+  "brand": "Milwaukee",
+  "category": "Электропилы",
+  "root": "elektroinstrument",
+  "categoryPath": "elektroinstrument/elektropily",
+  "sku": "4933478441",
+  "supplierShort": null,
+  "supplierDescription": null,
+  "oldSeoTitle": null,
+  "oldSeoDescription": null,
+  "specs": {
+   "Лазерный маркер": "Нет",
+   "Скорость резания": "2.9",
+   "Особенности": "Работает со всеми аккумуляторами Milwaukee M12",
+   "Питание": "Аккумулятор",
+   "Ёмкость, А·ч": "4",
+   "Тип": "Ленточная",
+   "Аккумулятор в комплекте": "Да",
+   "Подключение к пылесосу": "Нет",
+   "Бесщеточный двигатель": "Да",
+   "Глубина реза 90°, мм": "64",
+   "Длина полотна, см": "77.63",
+   "Страна происхождения": "КИТАЙ",
+   "Регулировка скорости распила": "Да",
+   "Тип аккумулятора": "Li-ion",
+   "Комплектация": "Пила, пильное полотно, дополнительный аккумулятор, зарядное устройство, кейс, инструкция, упаковка",
+   "Глубина пропила (металл), мм": "64",
+   "Напряжение, В": "12",
+   "Пылесборник": "Нет",
+   "Подсветка": "Да",
+   "Дополнительный аккумулятор": "Да",
+   "Вес, кг": "3.2"
+  },
+  "categoryTrail": "Электроинструмент › Электропилы",
+  "photos": [
+   "https://storage-1339.s3hoster.by/gost-by-media/v/37/374a0f56b7807240166beee2c11419af584b407c/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/74/7422fa67590a9adf519ac26e61fe45cf74f3b47f/640.webp",
+   "https://storage-1339.s3hoster.by/gost-by-media/v/44/449d88e16b697e76bec3d00a5d58b8a8365895b5/640.webp"
+  ],
+  "locked": [],
+  "aiFields": [],
+  "stock": "in_stock"
+ }
+]

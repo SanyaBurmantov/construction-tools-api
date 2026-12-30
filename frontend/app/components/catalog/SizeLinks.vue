@@ -1,8 +1,16 @@
 <script setup lang="ts">
 import type { SizeFamily } from '~/types/api'
 
-/** Ссылки на страницы «по размеру» в разделах, где размер и ищут. */
-const props = defineProps<{ category: string }>()
+/** Ссылки на страницы «по размеру» в разделах и статьях, где размер и ищут. */
+const props = defineProps<{ category?: string, categories?: string[] }>()
+
+const categorySlugs = computed(() =>
+  props.categories?.length
+    ? props.categories
+    : props.category
+      ? [props.category]
+      : [],
+)
 
 /** Как `SIZE_FAMILIES[…].categories` на бэкенде: остальным разделам запрос не нужен. */
 const WITH_SIZES = [
@@ -20,7 +28,8 @@ const WITH_SIZES = [
 /** Разделы, где к инструменту сразу нужны обороты и подача. */
 const WITH_CUTTING_DATA = [
   'metallorezhushchii-instrument', 'sverla-po-metallu', 'sverla-korpusnye', 'frezy', 'frezy-koncevye-tverdosplavnye',
-  'metchiki', 'plastiny-tverdosplavnye', 'tokarnye-derzhavki',
+  'frezy-otreznye', 'frezy-borfrezy', 'rezcy-tokarnye', 'metchiki', 'plashki', 'rezbonareznoi-instrument',
+  'plastiny-tverdosplavnye', 'tokarnye-derzhavki',
 ]
 
 /** Крепёж продают и штуками, и на вес: рядом нужен пересчёт. */
@@ -33,12 +42,33 @@ const WITH_WEIGHT = [
   'shaiba-ploskaya-vesovaya', 'shpilka-rezbovaya-din-975', 'shpilka-rezbovaya-din-976-a2',
 ]
 
+const matchedSizeCategories = computed(() =>
+  categorySlugs.value.filter(slug => WITH_SIZES.includes(slug)),
+)
+const hasCuttingData = computed(() =>
+  categorySlugs.value.some(slug => WITH_CUTTING_DATA.includes(slug)),
+)
+const hasWeight = computed(() =>
+  categorySlugs.value.some(slug => WITH_WEIGHT.includes(slug)),
+)
+
 const { apiBase } = useSite()
 const { data: families } = await useAsyncData<SizeFamily[]>(
-  () => `size-links:${props.category}`,
-  () => WITH_SIZES.includes(props.category)
-    ? $fetch<SizeFamily[]>(`${apiBase}/size-pages`, { params: { category: props.category } }).catch(() => [])
-    : Promise.resolve([]),
+  () => `size-links:${matchedSizeCategories.value.join(',')}`,
+  async () => {
+    if (!matchedSizeCategories.value.length) return []
+    const groups = await Promise.all(
+      matchedSizeCategories.value.map(slug =>
+        $fetch<SizeFamily[]>(`${apiBase}/size-pages`, { params: { category: slug } }).catch(() => []),
+      ),
+    )
+    const seen = new Set<string>()
+    return groups.flat().filter((group) => {
+      if (seen.has(group.family)) return false
+      seen.add(group.family)
+      return true
+    })
+  },
   { default: () => [] },
 )
 </script>
@@ -52,10 +82,10 @@ const { data: families } = await useAsyncData<SizeFamily[]>(
       </NuxtLink>
     </div>
   </nav>
-  <NuxtLink v-if="WITH_CUTTING_DATA.includes(category)" to="/podbor/rezhimy-rezaniya" class="calculator">
+  <NuxtLink v-if="hasCuttingData" to="/podbor/rezhimy-rezaniya" class="calculator">
     Калькулятор режимов резания: обороты и подача →
   </NuxtLink>
-  <NuxtLink v-if="WITH_WEIGHT.includes(category)" to="/podbor/ves-krepezha" class="calculator">
+  <NuxtLink v-if="hasWeight" to="/podbor/ves-krepezha" class="calculator">
     Калькулятор веса крепежа: килограммы и штуки →
   </NuxtLink>
 </template>

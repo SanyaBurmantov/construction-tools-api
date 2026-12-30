@@ -108,6 +108,10 @@ useHead(() => ({
       </ul>
     </section>
 
+    <div v-if="article.categories.length" class="article-sizes">
+      <CatalogSizeLinks :categories="article.categories.map(category => category.slug)" />
+    </div>
+
     <section v-if="article.landings?.length" class="article-categories">
       <h2>Популярные бренды по теме</h2>
       <ul>
@@ -203,6 +207,17 @@ useHead(() => ({
 
 .article-categories {
   margin-top: var(--space-10);
+}
+
+.article-sizes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.article-sizes:not(:has(> *)) {
+  display: none;
 }
 
 .article-categories h2 {

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "9f762ddc-7c1c-461d-95bc-5c785a2dcb29",
+  "url": "https://www.fischer.co.uk/en-gb/products/screws/chipboard-screw-powerfast-ii/chipboard-screw-with-countersunk-head-tx-star-recess-drive/powerfast-fpf-ii-ctp-bc/670457-fpf-ii-ctp-6-0-x-100-bc-100",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Диаметр, мм": "6.0",
+   "Длина, мм": "100",
+   "Резьба": "частичная",
+   "Шлиц": "TORX TX30",
+   "Длина резьбы, мм": "60",
+   "Материал": "массив (хвойный и лиственный), клеёный брус, древесные плиты"
+  }
+ },
+ {
+  "id": "e7b590e3-0d93-4ef0-bd75-deaa52d95abf",
+  "url": "https://www.milwaukeetool.eu/en-eu/hi-dex-cut-b-gloves/hi-dex-cut-b-gloves/",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Покрытие": "полиуретан на ладони, усиление нитрилом",
+   "Вязка": "18 класс",
+   "EN 388:2016": "3242B",
+   "Стирка": "40 °C, без отбеливания и барабанной сушки",
+   "Условия": "сухая среда"
+  }
+ },
+ {
+  "id": "dcd74cae-8562-4196-aedb-f7c2d2856d8e",
+  "url": "https://www.milwaukeetool.eu/en-eu/pad-saver/",
+  "checkedAt": "2026-12-29",
+  "specs": {
+   "Назначение": "защита опорной тарелки при работе с сетчатым абразивом",
+   "Совместимость": "M18 BOS125, ROS 125 E",
+   "Диаметр, мм": "125",
+   "Количество, шт": "5"
+  }
+ }
+]

@@ -439,6 +439,8 @@ export type ProductDetail = CatalogProduct & {
   categoryAncestors?: Array<{ id: string, name: string, slug: string }>
   /** Nearest published «категория + бренд» landing for this product, if any. */
   landing?: { path: string, h1: string } | null
+  /** Страницы подбора /podbor/<slug>, в которые входит товар. */
+  sizePages?: Array<{ slug: string, h1: string }>
   /** Another published product has the same name: title and H1 add brand and SKU. */
   nameShared?: boolean
   /**
@@ -636,4 +638,6 @@ export interface SizePage extends Paginated<CatalogProduct> {
   pair: { title: string, products: CatalogProduct[] } | null
   /** Та же резьба: к болтам М10 — гайки, шайбы и метчики М10. */
   sameThread?: Array<{ slug: string, h1: string }>
+  /** Соседние размеры, формы или конусы внутри того же семейства. */
+  siblings?: Array<{ slug: string, h1: string }>
 }

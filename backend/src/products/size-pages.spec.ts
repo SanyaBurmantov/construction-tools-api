@@ -1,5 +1,5 @@
 import type { SizeItem } from './size-page-parts';
-import { buildSizePages, sameThread } from './size-pages';
+import { buildSizePages, familySiblings, sameThread } from './size-pages';
 
 const items = (names: string[]): SizeItem[] =>
   names.map((name, i) => ({ id: `p${i}`, name, stockQuantity: i }));
@@ -77,6 +77,13 @@ describe('buildSizePages', () => {
         (page) => page.slug,
       ),
     ).toEqual(['osnastka-bt40', 'osnastka-sk40']);
+    const conePages = buildSizePages(
+      items([...chucks('BT30'), ...chucks('BT40'), ...chucks('SK40')]),
+    );
+    expect(familySiblings(conePages, 'osnastka-bt40')).toEqual([
+      { slug: 'osnastka-bt30', h1: 'Оснастка BT30: патроны и оправки' },
+      { slug: 'osnastka-sk40', h1: 'Оснастка SK40: патроны и оправки' },
+    ]);
   });
 
   it('болты М10: виды и длины, М100 и гайки не примешиваются', () => {
