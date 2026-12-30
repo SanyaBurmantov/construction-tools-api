@@ -19,7 +19,7 @@ paths:
   kind (window handles beside key tags); a short row or none is right, the
   storefront hides an empty block. The ranking is **computed ahead**
   (`ProductSimilar`, `relations/similar-refresh.service.ts`, worker, 40
-  products / 30 s): only the ranked ids are stored — cards, prices and stock
+  products / 30 s, resting 10 min once a batch is not full): only the ranked ids are stored — cards, prices and stock
   are read live, so a stored row cannot show an old price; a row is redone
   after 3 days, when the product's text changes, or when
   `SIMILAR_RULE_VERSION` is bumped (do that whenever the similarity rules

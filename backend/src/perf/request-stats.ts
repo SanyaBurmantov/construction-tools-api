@@ -117,6 +117,8 @@ export class RequestStats {
   private slowRing: SlowRequest[] = [];
   /** Finish times (ms) of slow requests, for the alert window. */
   private slowTimes: number[] = [];
+  /** minute → requests of the alerting routes, for the share in the alert. */
+  private minutes = new Map<number, number>();
   readonly since = new Date();
 
   record(input: {
@@ -128,6 +130,11 @@ export class RequestStats {
     queries?: number;
     now?: number;
   }) {
+    const now = input.now ?? Date.now();
+    if (!ALERT_IGNORED_ROUTES.test(input.route)) {
+      const minute = Math.floor(now / 60_000);
+      this.minutes.set(minute, (this.minutes.get(minute) ?? 0) + 1);
+    }
     const key = `${input.method} ${input.route}`;
     let bucket = this.routes.get(key);
     if (!bucket) {
@@ -159,7 +166,6 @@ export class RequestStats {
     }
     if (input.ms >= SLOW_REQUEST_MS) {
       bucket.slow++;
-      const now = input.now ?? Date.now();
       if (!ALERT_IGNORED_ROUTES.test(input.route)) this.slowTimes.push(now);
       this.slowRing.unshift({
         at: new Date(now).toISOString(),
@@ -239,6 +245,17 @@ export class RequestStats {
     return this.slowTimes.length;
   }
 
+  /** All requests of the window, to the minute (alerting routes). */
+  requestsInWindow(windowMs: number, now = Date.now()): number {
+    const from = Math.floor((now - windowMs) / 60_000);
+    let total = 0;
+    for (const [minute, count] of this.minutes) {
+      if (minute < from) this.minutes.delete(minute);
+      else total += count;
+    }
+    return total;
+  }
+
   /** Slow requests of the window grouped by route, most first (alerting routes). */
   slowRoutesInWindow(windowMs: number, now = Date.now()) {
     const from = new Date(now - windowMs).toISOString();
@@ -261,6 +278,7 @@ export class RequestStats {
     this.routes.clear();
     this.slowRing = [];
     this.slowTimes = [];
+    this.minutes.clear();
   }
 }
 

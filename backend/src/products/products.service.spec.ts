@@ -4,6 +4,9 @@ import {
   PUBLIC_PRODUCT_FIELDS,
   ProductService,
   barcodeTerm,
+  actualTotal,
+  FACETS_CACHE_TTL_MS,
+  FACETS_STALE_MS,
   facetsCacheKey,
 } from './products.service';
 import { PrismaService } from '../prisma/prisma.service';
@@ -768,7 +771,7 @@ describe('public product payload', () => {
     sourceProductGroupBy.mockResolvedValueOnce([
       { productId: 'p1', _count: { _all: 2 } },
     ]);
-    productFindMany.mockResolvedValueOnce([
+    productFindMany.mockResolvedValue([
       {
         id: 'p1',
         slug: 'drel',
@@ -839,7 +842,7 @@ describe('public product payload', () => {
     sourceProductGroupBy.mockResolvedValueOnce([
       { productId: 'p1', _count: { _all: 3 } },
     ]);
-    productFindMany.mockResolvedValueOnce([
+    productFindMany.mockResolvedValue([
       {
         id: 'p1',
         slug: 'nabor-golovok',
@@ -895,6 +898,9 @@ describe('public product payload', () => {
     (prisma.product as unknown as Record<string, unknown>).findFirst =
       productFindFirst;
     const drawn = { id: true, url: true, alt: true };
+    productFindMany.mockResolvedValue([
+      { id: 'p1', images: [], productSpecs: [] },
+    ]);
 
     await service.findAllFiltered({});
     const listSelect = cardSelect(productFindMany) as {
@@ -935,6 +941,55 @@ describe('barcodeTerm', () => {
     expect(barcodeTerm('125266')).toBeNull();
     expect(barcodeTerm('GSB 13 RE')).toBeNull();
     expect(barcodeTerm('481099203162512')).toBeNull();
+  });
+});
+
+describe('actualTotal', () => {
+  const limit = 24;
+
+  it('поправляет устаревшее число по прочитанной странице', () => {
+    // Последняя страница появилась после подсчёта: 404 быть не должно.
+    expect(actualTotal(48, { skip: 48, limit, got: 3 })).toBe(51);
+    expect(actualTotal(48, { skip: 48, limit, got: 24 })).toBe(72);
+    // Товары ушли: страница за концом списка — 404, а не пустая.
+    expect(actualTotal(60, { skip: 48, limit, got: 0 })).toBe(48);
+    expect(actualTotal(500, { skip: 24, limit, got: 24 })).toBe(500);
+  });
+});
+
+describe('сводка листинга из кэша', () => {
+  afterEach(() => jest.useRealTimers());
+  const flush = () => new Promise((resolve) => setImmediate(resolve));
+
+  it('устаревшую отдаёт сразу и пересчитывает в фоне один раз', async () => {
+    jest.useFakeTimers({ doNotFake: ['setImmediate', 'nextTick'] });
+    const { service, productCount } = buildService();
+    productCount.mockResolvedValue(10);
+    await service.findAllFiltered({ categorySlug: 'elektro' });
+    expect(productCount).toHaveBeenCalledTimes(1);
+
+    productCount.mockResolvedValue(12);
+    jest.setSystemTime(Date.now() + FACETS_CACHE_TTL_MS + 1);
+    const [stale] = await Promise.all([
+      service.findAllFiltered({ categorySlug: 'elektro' }),
+      service.findAllFiltered({ categorySlug: 'elektro', page: 2 }),
+    ]);
+    expect(stale.pagination.total).toBe(10);
+    await flush();
+    expect(productCount).toHaveBeenCalledTimes(2);
+    const fresh = await service.findAllFiltered({ categorySlug: 'elektro' });
+    expect(fresh.pagination.total).toBe(12);
+  });
+
+  it('совсем старую не отдаёт', async () => {
+    jest.useFakeTimers({ doNotFake: ['setImmediate', 'nextTick'] });
+    const { service, productCount } = buildService();
+    productCount.mockResolvedValue(10);
+    await service.findAllFiltered({ categorySlug: 'elektro' });
+    productCount.mockResolvedValue(12);
+    jest.setSystemTime(Date.now() + FACETS_STALE_MS + 1);
+    const next = await service.findAllFiltered({ categorySlug: 'elektro' });
+    expect(next.pagination.total).toBe(12);
   });
 });
 

@@ -134,8 +134,9 @@ ISR route rules, the bounded page cache, what it does not store and its warm-up,
   покупатели» and the first products of every root category round-robin —
   one page at a time, ≤ `WARM_MAX_PAGES` (220). The cache is per build, so
   every deploy used to start cold for visitors and crawlers.
-  `/sitemap.xml` is asked first (30.12): its snapshot is in the process memory,
-  and the first request after a release took 20–60 s.
+  `/sitemap.xml` is asked after the sections, before the products (30.12): its
+  snapshot is in the process memory and takes 45–60 s to build after a
+  release; asked in the first second, it slowed every visitor's request.
 
 - **Breadcrumbs** (`components/ui/UiBreadcrumbs.vue`, 05.11): crumbs cut
   with «…» past a width (full name in `title` and the JSON-LD), the trail

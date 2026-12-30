@@ -30,8 +30,11 @@ Request timing and SLOs, pg_stat_statements, facets cache, our page-view counter
   optimisation; (3) database vital signs: cache hit ratio, connections,
   statements running > 1 s right now, tables read by full scans, dead rows.
   `PerfService` checks every minute in the API: ≥ `PERF_ALERT_SLOW_COUNT`
-  (20) requests over 1 s within 5 min → «🐢 Сайт отвечает медленно» in the
-  Telegram alerts topic, at most hourly. `/health/*` is left out of that
+  (20) requests over 1 s within 5 min **and** ≥ 5% of that window's requests
+  → «🐢 Сайт отвечает медленно» in the Telegram alerts topic, at most every
+  3 h and never in the first 15 min after a start (`isSlowSite`; owner,
+  2026-12-30: a release always starts with empty caches, and 20 of 2 300 is
+  a healthy site). A real outage is the uptime check's and the watchdog's. `/health/*` is left out of that
   alert (`ALERT_IGNORED_ROUTES`; owner, 2026-11-23: a slow probe is only an
   echo of the real routes, a failing one is the watchdog's and the uptime
   check's job) but stays on the screen. The external uptime check
@@ -47,7 +50,12 @@ Request timing and SLOs, pg_stat_statements, facets cache, our page-view counter
   **Don't put `_count` of a big relation into a list query's include.**
   A listing's total + facets (~0.5 s, most of its cost) are cached in the
   API's memory for **15 min** per filter set (`FACETS_CACHE_TTL_MS`; it was
-  2 min), and `FacetsWarmupService` — in the API process, where that cache
+  2 min) and then served stale for up to 6 h while one background refresh at
+  a time renews them (30.12: crawlers walk hundreds of categories and each
+  waited 1–3 s for an expired one; `actualTotal` corrects an old total by the
+  page just read, or a last page would answer 404). A page is read in two
+  steps, ids then cards, over an index that covers the ids — don't put card
+  columns back into the paging query (page 5 642 took 2 s). And `FacetsWarmupService` — in the API process, where that cache
   lives — refreshes the whole catalogue, the home page's three rails
   (`HOME_RAIL_FILTERS`: onSale, inStock, core+inStock) and up to 40 category
   pages (header strip, featured, roots) every 10 min, one at a time, before

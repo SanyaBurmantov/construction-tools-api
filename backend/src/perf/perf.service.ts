@@ -17,8 +17,32 @@ import {
 
 /** Alert when this many requests took over SLOW_REQUEST_MS in the window. */
 const ALERT_SLOW_COUNT = Number(process.env.PERF_ALERT_SLOW_COUNT) || 20;
+/**
+ * …and they are at least this share of the window's requests — the «Весь API»
+ * objective (95% within a second). A bare count turned into noise as traffic
+ * grew: 20 of 2 300 is a healthy site with a few heavy crawler pages.
+ */
+export const ALERT_SLOW_SHARE = 0.05;
 const ALERT_WINDOW_MS = 5 * 60_000;
-const ALERT_EVERY_MS = 60 * 60_000;
+const ALERT_EVERY_MS = 3 * 60 * 60_000;
+/**
+ * A release starts with empty caches and its first minutes are always slow:
+ * known, short, and nothing to act on.
+ */
+export const ALERT_GRACE_MS = 10 * 60_000;
+
+/** Is the site slow enough to wake the owner? Pure. */
+export function isSlowSite(input: {
+  slow: number;
+  requests: number;
+  upMs: number;
+}): boolean {
+  return (
+    input.upMs >= ALERT_GRACE_MS + ALERT_WINDOW_MS &&
+    input.slow >= ALERT_SLOW_COUNT &&
+    input.slow >= input.requests * ALERT_SLOW_SHARE
+  );
+}
 
 type StatementRow = {
   queryid: string;
@@ -44,6 +68,7 @@ export class PerfService implements OnModuleInit, OnModuleDestroy {
   private readonly stats = new RequestStats();
   private timer: ReturnType<typeof setInterval> | null = null;
   private lastAlertAt = 0;
+  private readonly startedAt = Date.now();
 
   constructor(
     private readonly prisma: PrismaService,
@@ -90,12 +115,14 @@ export class PerfService implements OnModuleInit, OnModuleDestroy {
 
   private async checkSlow() {
     const slow = this.stats.slowInWindow(ALERT_WINDOW_MS);
-    if (slow < ALERT_SLOW_COUNT) return;
+    const requests = this.stats.requestsInWindow(ALERT_WINDOW_MS);
+    const upMs = Date.now() - this.startedAt;
+    if (!isSlowSite({ slow, requests, upMs })) return;
     if (Date.now() - this.lastAlertAt < ALERT_EVERY_MS) return;
     this.lastAlertAt = Date.now();
     const routes = this.stats.slowRoutesInWindow(ALERT_WINDOW_MS).slice(0, 5);
     const lines = [
-      `За 5 минут ${slow} запросов дольше ${SLOW_REQUEST_MS / 1000} с.`,
+      `За 5 минут ${slow} из ${requests} запросов дольше ${SLOW_REQUEST_MS / 1000} с.`,
       ...routes.map(
         (r) =>
           `• ${r.route} — ${r.count} шт., до ${(r.maxMs / 1000).toFixed(1)} с`,

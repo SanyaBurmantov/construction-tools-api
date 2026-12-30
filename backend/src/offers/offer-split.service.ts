@@ -26,18 +26,32 @@ export class OfferSplitService {
     private offers: OffersService,
   ) {}
 
-  /** Cards where one supplier lists two or more different articles. */
+  /**
+   * Cards where one supplier lists two or more different articles. The raw
+   * articles are compared first: normalising all 140k offers and counting
+   * distinct values sorted the table on disk, 16 s of the database every ten
+   * minutes, to find nothing (2026-12-30).
+   */
   private async candidates(limit: number): Promise<string[]> {
     const rows = await this.prisma.$queryRaw<Array<{ id: string }>>`
-      SELECT "productId" AS id FROM (
-        SELECT "productId", "sourceId",
-          count(DISTINCT upper(regexp_replace(coalesce("sku", ''), '[^0-9A-Za-zА-Яа-яЁё]', '', 'g')))
-            FILTER (WHERE regexp_replace(coalesce("sku", ''), '[^0-9A-Za-zА-Яа-яЁё]', '', 'g') <> '') AS articles
-        FROM "SourceProduct" WHERE "productId" IS NOT NULL AND NOT "merged"
+      WITH suspects AS MATERIALIZED (
+        SELECT "productId", "sourceId" FROM "SourceProduct"
+        WHERE "productId" IS NOT NULL AND NOT "merged" AND "sku" IS NOT NULL
         GROUP BY 1, 2
+        HAVING min("sku" COLLATE "C") <> max("sku" COLLATE "C")
+      ), articles AS (
+        SELECT sp."productId", sp."sourceId",
+          upper(regexp_replace(sp."sku", '[^0-9A-Za-zА-Яа-яЁё]', '', 'g')) AS article
+        FROM suspects s
+        JOIN "SourceProduct" sp
+          ON sp."productId" = s."productId" AND sp."sourceId" = s."sourceId"
+        WHERE NOT sp."merged" AND sp."sku" IS NOT NULL
+      )
+      SELECT DISTINCT id FROM (
+        SELECT "productId" AS id FROM articles WHERE article <> ''
+        GROUP BY "productId", "sourceId" HAVING count(DISTINCT article) > 1
       ) per_source
-      WHERE articles > 1
-      GROUP BY 1 ORDER BY 1 LIMIT ${limit}`;
+      ORDER BY id LIMIT ${limit}`;
     return rows.map((row) => row.id);
   }
 

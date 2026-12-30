@@ -27,18 +27,24 @@ max_pages=${WARM_MAX_PAGES:-220}
 per_category=${WARM_PER_CATEGORY:-12}
 pause=${WARM_PAUSE_SECONDS:-0.3}
 
-# The sitemap first: its snapshot (55k+ URLs) lives in the frontend's memory,
+# The sitemap: its snapshot (55k+ URLs) lives in the frontend's memory,
 # so the first request after a release takes 20-60 s — a crawler gave up on it.
 # The frontend waits for the API 60 s at most and then answers 503 without
 # keeping anything, and right after a restart the box is busy — hence the
 # retries: the API finishes its list meanwhile, and the next try is quick.
 # Not a page: outside the page cap and with its own time limit.
-for try in 1 2 3 4 5; do
-  result=$(curl -s -o /dev/null -w '%{http_code} in %{time_total} s' --max-time 180 -A 'gost-warmup' "$base/sitemap.xml") || true
-  echo "Warm-up: sitemap, try $try: $result"
-  [[ "$result" == 200* ]] && break
-  sleep 15
-done
+# After the home page and the sections, not first: asked in the same second the
+# API starts, its 57 heavy queries competed with every visitor's request (up to
+# 9.6 s each on 2026-12-30).
+warm_sitemap() {
+  local try result
+  for try in 1 2 3 4 5; do
+    result=$(curl -s -o /dev/null -w '%{http_code} in %{time_total} s' --max-time 180 -A 'gost-warmup' "$base/sitemap.xml") || true
+    echo "Warm-up: sitemap, try $try: $result"
+    [[ "$result" == 200* ]] && return
+    sleep 15
+  done
+}
 
 # The page list from the public API. python3 is on the host; jq is not.
 # -I: no user site, no current directory on the import path.
@@ -88,13 +94,17 @@ for rank in range(per_category):
             add(f"/product/{listing[rank]['slug']}")
 print("\n".join(dict.fromkeys(pages)))
 PY
-) || { echo "Warm-up: could not build the page list" >&2; exit 0; }
+) || { echo "Warm-up: could not build the page list" >&2; warm_sitemap; exit 0; }
 
 started=$(date +%s)
-warmed=0 slow=0 failed=0
+warmed=0 slow=0 failed=0 sitemap_done=0
 while IFS= read -r path; do
   [[ -n "$path" ]] || continue
   (( warmed + failed < max_pages )) || break
+  if [[ "$path" == /product/* && $sitemap_done == 0 ]]; then
+    warm_sitemap
+    sitemap_done=1
+  fi
   if t=$(curl -s -o /dev/null -w '%{http_code} %{time_total}' --max-time 30 -A 'gost-warmup' "$base$path"); then
     code=${t%% *}; secs=${t##* }
     if [[ "$code" == 200 ]]; then
@@ -108,4 +118,5 @@ while IFS= read -r path; do
   fi
   sleep "$pause"
 done <<<"$pages"
+if [[ $sitemap_done == 0 ]]; then warm_sitemap; fi
 echo "Warm-up: $warmed of $(grep -c . <<<"$pages") pages in $(( $(date +%s) - started )) s ($slow slower than 3 s, $failed not 200)"

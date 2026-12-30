@@ -7,7 +7,7 @@ import {
 } from '@nestjs/common';
 import { Test } from '@nestjs/testing';
 import request from 'supertest';
-import { PerfService } from './perf.service';
+import { ALERT_GRACE_MS, isSlowSite, PerfService } from './perf.service';
 import { RequestTimingMiddleware } from './request-timing.middleware';
 import {
   N_PLUS_ONE_QUERIES,
@@ -101,6 +101,24 @@ describe('RequestStats', () => {
       { route: 'GET /products', count: 1, maxMs: 1600 },
     ]);
     expect(stats.recentSlow()).toHaveLength(3);
+  });
+
+  it('counts every request of the window, /health aside', () => {
+    const stats = new RequestStats();
+    const at = (route: string, now: number) =>
+      stats.record({
+        method: 'GET',
+        route,
+        url: route,
+        status: 200,
+        ms: 5,
+        now,
+      });
+    at('/a', 0);
+    at('/a', 600_000);
+    at('/b', 660_000);
+    at('/health/ready', 660_000);
+    expect(stats.requestsInWindow(300_000, 700_000)).toBe(2);
   });
 
   it('percentile handles empty and small samples', () => {
@@ -214,5 +232,22 @@ describe('RequestTimingMiddleware', () => {
       '(не найден маршрут)',
     );
     expect(perf.record.mock.calls[1][1]).toBe(404);
+  });
+});
+
+describe('isSlowSite', () => {
+  const upMs = ALERT_GRACE_MS * 10;
+
+  it('needs both many slow requests and a real share of the traffic', () => {
+    expect(isSlowSite({ slow: 60, requests: 400, upMs })).toBe(true);
+    // A busy healthy site with a few heavy crawler pages.
+    expect(isSlowSite({ slow: 25, requests: 2300, upMs })).toBe(false);
+    expect(isSlowSite({ slow: 5, requests: 10, upMs })).toBe(false);
+  });
+
+  it('is silent while a release warms up', () => {
+    expect(isSlowSite({ slow: 60, requests: 400, upMs: 5 * 60_000 })).toBe(
+      false,
+    );
   });
 });

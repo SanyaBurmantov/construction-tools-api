@@ -72,10 +72,21 @@ const SEARCH_MATCH_LIMIT = 20_000;
  * warm by FacetsWarmupService before they expire.
  */
 export const FACETS_CACHE_TTL_MS = 15 * 60_000;
-const FACETS_CACHE_MAX_ENTRIES = 300;
+/**
+ * Past the TTL the old numbers are still served, and refreshed behind the
+ * visitor's back: crawlers walk hundreds of categories, each came back to an
+ * expired summary, and those 1–3 s listings were most of the slow requests
+ * between releases (2026-12-30).
+ */
+export const FACETS_STALE_MS = 6 * 60 * 60_000;
+const FACETS_CACHE_MAX_ENTRIES = 500;
 
-/** Repeated searches (autocomplete, filter changes) reuse the id list. */
-const SEARCH_CACHE_TTL_MS = 60_000;
+/**
+ * Repeated searches (autocomplete, filter changes, page turns) reuse the id
+ * list — ids only, prices and stock are read live. Ranking a term costs 1–2.8 s
+ * on production, and a minute was too short for a visitor reading the results.
+ */
+const SEARCH_CACHE_TTL_MS = 10 * 60_000;
 const SEARCH_CACHE_MAX_ENTRIES = 100;
 /** Only modest lists are cached — a bounded heap matters more than a hit. */
 const SEARCH_CACHE_MAX_IDS = 5_000;
@@ -341,6 +352,19 @@ const DEFAULT_LISTING_ORDER: Prisma.ProductOrderByWithRelationInput[] = [
   { name: 'asc' },
   { id: 'asc' },
 ];
+
+/**
+ * The cached total set right by the page just read: an old total one page short
+ * would make the storefront answer 404 for a last page that exists.
+ */
+export function actualTotal(
+  cached: number,
+  page: { skip: number; limit: number; got: number },
+): number {
+  const { skip, limit, got } = page;
+  if (got === 0) return skip > 0 ? Math.min(cached, skip) : cached;
+  return got < limit ? skip + got : Math.max(cached, skip + got);
+}
 
 @Injectable()
 export class ProductService {
@@ -1029,16 +1053,10 @@ export class ProductService {
       return { total, facets };
     };
 
-    const [products, { total, facets }] = await Promise.all([
+    const [products, summary] = await Promise.all([
       useRelevance && searchTerm
         ? this.findPageByRelevance(where, rankedIds ?? undefined, skip, limit)
-        : this.prisma.product.findMany({
-            where,
-            skip,
-            take: limit,
-            orderBy,
-            select: LIST_SELECT,
-          }),
+        : this.findPage(where, orderBy, skip, limit),
       this.cachedSummary(
         facetsCacheKey(filter),
         computeSummary,
@@ -1046,6 +1064,12 @@ export class ProductService {
       ),
     ]);
 
+    const { facets } = summary;
+    const total = actualTotal(summary.total, {
+      skip,
+      limit,
+      got: products.length,
+    });
     const offers = await this.offerCounts(products.map((p) => p.id));
     const data = products.map((product) =>
       toListCard(product, offers.get(product.id) ?? 0),
@@ -1107,17 +1131,36 @@ export class ProductService {
         )
         .slice(skip, skip + limit);
     } else {
-      pageIds = (
-        await this.prisma.product.findMany({
-          where,
-          select: { id: true },
-          orderBy: DEFAULT_LISTING_ORDER,
-          skip,
-          take: limit,
-        })
-      ).map((row) => row.id);
+      return this.findPage(where, DEFAULT_LISTING_ORDER, skip, limit);
     }
+    return this.cardRows(pageIds);
+  }
 
+  /**
+   * One page in a database order, in two steps: ids, then the cards. Page
+   * 5 642 of the catalogue skips 135k rows, and with the cards' columns in the
+   * query each skipped row was read from the table (1.6–2.5 s, crawlers do go
+   * there); ids alone come from the listing index.
+   */
+  private async findPage(
+    where: Prisma.ProductWhereInput,
+    orderBy: Prisma.ProductOrderByWithRelationInput[],
+    skip: number,
+    limit: number,
+  ): Promise<ListProduct[]> {
+    const page = await this.prisma.product.findMany({
+      where,
+      select: { id: true },
+      orderBy,
+      skip,
+      take: limit,
+    });
+    return this.cardRows(page.map((row) => row.id));
+  }
+
+  /** Listing cards for these ids, in their order. */
+  private async cardRows(pageIds: string[]): Promise<ListProduct[]> {
+    if (!pageIds.length) return [];
     const rows = await this.prisma.product.findMany({
       where: { id: { in: pageIds } },
       select: LIST_SELECT,
@@ -1164,24 +1207,32 @@ export class ProductService {
   /** filter set → { total, facets }. Insertion order doubles as LRU order. */
   private readonly summaryCache = new Map<
     string,
-    { at: number; value: Promise<unknown> }
+    { at: number; value: Promise<unknown>; refreshing?: boolean }
   >();
+  /** Background refreshes run one after another, never a burst on the DB. */
+  private summaryRefreshes: Promise<void> = Promise.resolve();
 
   /**
    * Shares one computation of `total` + facets among every request for the
    * same filter set within FACETS_CACHE_TTL_MS — concurrent ones included, so
    * a crawler paging through a category computes them once, not per page.
+   * Between the TTL and FACETS_STALE_MS the old value is answered at once and
+   * a refresh is queued. A caller with its own `maxAgeMs` (the warm-up) waits
+   * for fresh numbers instead.
    */
   private cachedSummary<T>(
     key: string,
     compute: () => Promise<T>,
-    maxAgeMs = FACETS_CACHE_TTL_MS,
+    maxAgeMs?: number,
   ): Promise<T> {
     const now = Date.now();
     const hit = this.summaryCache.get(key);
-    if (hit && now - hit.at < Math.min(maxAgeMs, FACETS_CACHE_TTL_MS)) {
+    if (hit && now - hit.at < (maxAgeMs ?? FACETS_STALE_MS)) {
       this.summaryCache.delete(key);
       this.summaryCache.set(key, hit);
+      if (now - hit.at >= FACETS_CACHE_TTL_MS) {
+        this.refreshSummary(key, hit, compute);
+      }
       return hit.value as Promise<T>;
     }
     const value = compute();
@@ -1198,7 +1249,32 @@ export class ProductService {
     return value;
   }
 
-  /** term → ranked ids, for a minute. Insertion order doubles as LRU order. */
+  private refreshSummary(
+    key: string,
+    entry: { value: Promise<unknown>; refreshing?: boolean },
+    compute: () => Promise<unknown>,
+  ) {
+    if (entry.refreshing) return;
+    entry.refreshing = true;
+    this.summaryRefreshes = this.summaryRefreshes.then(async () => {
+      // Evicted or recomputed while it waited its turn.
+      if (this.summaryCache.get(key) !== entry) return;
+      try {
+        const value = await compute();
+        if (this.summaryCache.get(key) !== entry) return;
+        this.summaryCache.set(key, {
+          at: Date.now(),
+          value: Promise.resolve(value),
+        });
+      } catch (error) {
+        // The old numbers stay; the next request asks again.
+        entry.refreshing = false;
+        this.logger.warn(`Listing summary not refreshed: ${String(error)}`);
+      }
+    });
+  }
+
+  /** term → ranked ids. Insertion order doubles as LRU order. */
   private readonly searchCache = new Map<
     string,
     { at: number; ids: Promise<string[] | null> }
