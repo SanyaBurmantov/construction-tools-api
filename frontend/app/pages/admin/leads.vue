@@ -177,7 +177,10 @@ const kindOptions = [
             <span v-if="lead.companyName"><strong>{{ lead.companyName }}</strong><template v-if="lead.taxId"> · УНП {{ lead.taxId }}</template></span>
             <span v-if="lead.contactName">{{ lead.contactName }}</span>
             <a v-if="lead.phone" :href="`tel:${lead.phone}`">{{ lead.phone }}</a>
-            <a v-if="lead.email" :href="`mailto:${lead.email}`">{{ lead.email }}</a>
+            <template v-if="lead.email">
+              <NuxtLink :to="{ path: '/admin/mail', query: { to: lead.email } }" title="Написать">{{ lead.email }}</NuxtLink>
+              <NuxtLink :to="{ path: '/admin/mail', query: { with: lead.email } }">переписка</NuxtLink>
+            </template>
             <NuxtLink v-if="lead.user" :to="`/admin/users/${lead.user.id}`">аккаунт {{ lead.user.login }}</NuxtLink>
             <span v-if="!lead.contactName && !lead.phone && !lead.email && !lead.user" class="admin-muted">
               гость без контактов — только для статистики

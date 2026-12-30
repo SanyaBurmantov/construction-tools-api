@@ -57,7 +57,7 @@ file** — also when you got there by search rather than by opening a file.
 | Search (Russian FTS, synonyms, search journal) | `search.md` |
 | Pricing engine | `pricing.md` |
 | Orders, terms of sale, cart, lists, promo codes, account, B2B documents | `orders.md` |
-| Telegram, outbox, e-mail | `notifications.md` |
+| Telegram, outbox, e-mail, mailboxes in the admin | `notifications.md` |
 | Reviews and spam defence | `reviews.md` |
 | «Похожие», compatibility, fit by standard, size variants | `recommendations.md` |
 | Product photos in S3, admin uploads | `media.md` |

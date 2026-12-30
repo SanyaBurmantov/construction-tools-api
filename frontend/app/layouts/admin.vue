@@ -11,6 +11,7 @@ const { authorized, errorMessage, refresh, logout, user, isAdmin, isSeo, canUseA
   = useAdminApi()
 const { login: signInWithPassword, errorCode } = useAuth()
 const { stats: badges, load: loadStats } = useAdminStats()
+const { inbox } = useAdminInbox()
 
 const checking = ref(true)
 const signingIn = ref(false)
@@ -35,6 +36,7 @@ const allNav = computed(() => [
   { label: 'Планы', to: '/admin/plans', icon: 'flag' },
   { label: 'Заказы', to: '/admin/orders', icon: 'cart', badge: badges.value?.newOrders },
   { label: 'Заявки', to: '/admin/leads', icon: 'log', badge: badges.value?.newLeads },
+  { label: 'Почта', to: '/admin/mail', icon: 'mail', badge: inbox.value?.unseenMail },
   { label: 'Товары', to: '/admin/products', icon: 'box' },
   {
     label: 'Цены',
@@ -77,6 +79,7 @@ const allNav = computed(() => [
 const nav = computed(() => (isSeo.value ? allNav.value.filter(item => seoAllowed(item.to)) : allNav.value))
 
 const ICONS: Record<string, string> = {
+  mail: 'M4 5h16v14H4zM4 7l8 6 8-6',
   flag: 'M5 21V4M5 4h11l-2 4 2 4H5',
   grid: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
   cart: 'M3 4h2l2.4 10.4A2 2 0 0 0 9.35 16H17a2 2 0 0 0 1.95-1.55L20.5 8H6',
@@ -195,7 +198,6 @@ watch([() => route.path, authorized, isSeo], ([path]) => {
 
 // New leads and orders arrive while the panel stays open (useAdminInbox).
 startAdminInboxPolling(() => authorized.value && isAdmin.value)
-const { inbox } = useAdminInbox()
 /** «(3) …» in the tab title: what waits for an answer, seen from another tab. */
 const waiting = computed(() => (inbox.value ? inbox.value.newLeads + inbox.value.newOrders : 0))
 

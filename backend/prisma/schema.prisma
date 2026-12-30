@@ -1797,3 +1797,84 @@ model Article {
 
   @@index([section, isPublished])
 }
+
+/// Почтовый ящик в админке (`/admin/mail`, mailbox/). Письма остаются на
+/// сервере почты и читаются по IMAP; здесь — только доступ и что уже видели.
+model Mailbox {
+  id          String    @id @default(uuid())
+  address     String    @unique
+  name        String    @default("")
+  /// AES-256-GCM (`mailbox-crypto.ts`). null — ящик сайта, пароль в SMTP_PASSWORD.
+  passwordEnc String?
+  signature   String    @default("")
+  /// Последнее письмо «Входящих», о котором уже сообщили; номера действуют
+  /// в пределах одного UIDVALIDITY.
+  uidValidity String?
+  lastUid     Int?
+  unseen      Int       @default(0)
+  checkedAt   DateTime?
+  lastError   String?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  outgoing OutgoingMail[]
+}
+
+enum OutgoingMailStatus {
+  DRAFT
+  SCHEDULED
+  SENDING
+  SENT
+  FAILED
+}
+
+/// Черновики и отложенные письма админки. Отправленное лежит в «Отправленных»
+/// самого ящика, строка здесь — след на 30 дней.
+model OutgoingMail {
+  id          String             @id @default(uuid())
+  mailboxId   String
+  mailbox     Mailbox            @relation(fields: [mailboxId], references: [id], onDelete: Cascade)
+  status      OutgoingMailStatus @default(DRAFT)
+  to          String[]
+  cc          String[]
+  subject     String             @default("")
+  body        String             @default("")
+  /// В оформлении сайта (mail-layout.ts), иначе простое письмо.
+  branded     Boolean            @default(false)
+  inReplyTo   String?
+  references  String?
+  scheduledAt DateTime?
+  /// SENDING — до какого времени отправка наша; SCHEDULED — не раньше этого.
+  lockedUntil DateTime?
+  attempts    Int                @default(0)
+  lastError   String?
+  sentAt      DateTime?
+  createdAt   DateTime           @default(now())
+  updatedAt   DateTime           @updatedAt
+
+  attachments OutgoingAttachment[]
+
+  @@index([status, scheduledAt])
+}
+
+model OutgoingAttachment {
+  id          String       @id @default(uuid())
+  mailId      String
+  mail        OutgoingMail @relation(fields: [mailId], references: [id], onDelete: Cascade)
+  name        String
+  contentType String
+  size        Int
+  content     Bytes
+  createdAt   DateTime     @default(now())
+
+  @@index([mailId])
+}
+
+model MailTemplate {
+  id        String   @id @default(uuid())
+  name      String
+  subject   String   @default("")
+  body      String   @default("")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

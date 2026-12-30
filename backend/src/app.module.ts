@@ -12,6 +12,7 @@ import { FeaturesModule } from './features/features.module';
 import { PerfModule } from './perf/perf.module';
 import { SearchLogModule } from './search-log/search-log.module';
 import { TrafficModule } from './traffic/traffic.module';
+import { MailboxModule } from './mailbox/mailbox.module';
 import { PlansModule } from './plans/plans.module';
 import { ArticlesModule } from './articles/articles.module';
 import { BrandsModule } from './brands/brands.module';
@@ -75,6 +76,7 @@ import { runsBackgroundJobs } from './common/utils/process-role';
     PerfModule,
     SearchLogModule,
     TrafficModule,
+    MailboxModule,
     PlansModule,
     ArticlesModule,
     BrandsModule,

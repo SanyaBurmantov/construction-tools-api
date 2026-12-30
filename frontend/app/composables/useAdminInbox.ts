@@ -13,6 +13,8 @@ import type { AdminStats } from '~/types/api'
 export type AdminInbox = {
   newOrders: number
   newLeads: number
+  /** Непрочитанные письма во «Входящих» всех ящиков; считает воркер раз в 2 минуты. */
+  unseenMail: number
   lastOrder: { id: string, number: number, customerName: string, payerName: string | null, total: number, currency: string } | null
   lastLead: { id: string, number: number, kind: 'QUOTE' | 'QUESTION', companyName: string | null, contactName: string | null, phone: string | null } | null
 }

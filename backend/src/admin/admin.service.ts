@@ -123,7 +123,7 @@ export class AdminService {
 
   /** See AdminController.getInbox(). */
   async getInbox() {
-    const [newOrders, newLeads, lastOrder, lastLead] = await Promise.all([
+    const [newOrders, newLeads, lastOrder, lastLead, mail] = await Promise.all([
       this.prisma.order.count({ where: { status: 'NEW' } }),
       this.prisma.lead.count({ where: { status: 'NEW' } }),
       this.prisma.order.findFirst({
@@ -148,8 +148,15 @@ export class AdminService {
           phone: true,
         },
       }),
+      this.prisma.mailbox.aggregate({ _sum: { unseen: true } }),
     ]);
-    return { newOrders, newLeads, lastOrder, lastLead };
+    return {
+      newOrders,
+      newLeads,
+      lastOrder,
+      lastLead,
+      unseenMail: mail._sum.unseen ?? 0,
+    };
   }
 
   async getStats() {

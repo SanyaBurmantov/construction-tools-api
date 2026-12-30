@@ -1,6 +1,9 @@
 ---
 paths:
   - "backend/src/notifications/**"
+  - "backend/src/mailbox/**"
+  - "frontend/app/components/admin/mail/**"
+  - "frontend/app/pages/admin/mail.vue"
   - "backend/src/orders/order-notifications*"
   - "backend/src/auth/email-verification*"
 ---
@@ -67,3 +70,32 @@ Telegram topics, the transactional outbox, idempotent checkout, SMTP letters and
   storefront's `ru-BY` format («1 234,50 Br»); order lines link to the
   product and show our stored photo at its 160 px size. A new letter is built
   from these helpers and keeps its plain-text part.
+
+- **Mailboxes in the admin** (`/admin/mail`, `backend/src/mailbox/`,
+  30.12.2026). Correspondence by hand, **not a mailing tool**: 20 addresses per
+  letter at most and no address import — the owner dropped the cold mailing
+  (Belarus advertising law, art. 12: e-mail advertising needs consent; a spam
+  flag would also take the order letters down). Don't bring it back.
+  - Letters stay at the mail host and are read over IMAP on demand
+    (`imap.service.ts`: one connection per mailbox, closed after a minute
+    idle). The database holds the mailbox, drafts, scheduled letters and
+    templates — never incoming mail.
+  - The site's own mailbox appears by itself from `SMTP_USER`; its password is
+    `SMTP_PASSWORD`. Others are added on the screen; their password is stored
+    encrypted with a key derived from `ADMIN_TOKEN`, so **changing that token
+    means entering mailbox passwords again**. Host: `IMAP_HOST`, else
+    `SMTP_HOST`; port 993.
+  - The worker checks every mailbox each 2 minutes: unread counter (sidebar
+    badge through `/admin/inbox`) and a Telegram message. The first check only
+    remembers where the mailbox ends; letters from the site's own address are
+    skipped — orders and leads already have their own message.
+  - Scheduled letters: the worker claims a row (`SENDING` + lease) before
+    sending. Only a failure to connect is retried (`neverReached`): after the
+    data has started the letter may have gone, and a duplicate to a customer
+    is worse than a «не ушло» with a Telegram notice.
+  - Foreign HTML is cleaned (`mail-content.ts`) and shown in an `<iframe
+    sandbox>` without scripts or same-origin, under its own CSP; remote images
+    load only on a click (they tell the sender the letter was opened).
+    Attachments are always a download with `octet-stream`.
+  - Mail server failures answer 422, not 5xx: a 5xx goes to the error journal
+    and raises an alert about our site.

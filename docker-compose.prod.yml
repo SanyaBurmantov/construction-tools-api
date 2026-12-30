@@ -40,6 +40,9 @@ x-backend-environment: &backend-environment
   SMTP_USER: ${SMTP_USER:-}
   SMTP_PASSWORD: ${SMTP_PASSWORD:-}
   MAIL_FROM: ${MAIL_FROM:-}
+  # Почта в админке (/admin/mail): приём. Пусто = сервер из SMTP_HOST.
+  IMAP_HOST: ${IMAP_HOST:-}
+  IMAP_PORT: ${IMAP_PORT:-993}
   MAIL_ADMIN_TO: ${MAIL_ADMIN_TO:-}
   EMAIL_VERIFICATION_TTL_HOURS: ${EMAIL_VERIFICATION_TTL_HOURS:-48}
   # ИИ-задачи в админке (/admin/ai). Задан DEEPSEEK_API_KEY — пишет DeepSeek

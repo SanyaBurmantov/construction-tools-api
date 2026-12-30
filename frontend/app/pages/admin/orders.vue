@@ -298,7 +298,10 @@ onMounted(async () => {
               </div>
               <div v-if="detail.customerEmail">
                 <dt>Email</dt>
-                <dd><a :href="`mailto:${detail.customerEmail}`">{{ detail.customerEmail }}</a></dd>
+                <dd>
+                  <NuxtLink :to="{ path: '/admin/mail', query: { to: detail.customerEmail } }" title="Написать">{{ detail.customerEmail }}</NuxtLink>
+                  · <NuxtLink :to="{ path: '/admin/mail', query: { with: detail.customerEmail } }">переписка</NuxtLink>
+                </dd>
               </div>
               <div v-if="detail.comment">
                 <dt>Комментарий</dt>
