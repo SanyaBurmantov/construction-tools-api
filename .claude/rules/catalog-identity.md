@@ -307,10 +307,9 @@ Product identity is the supplier offer, category identity is pathKey, one produc
   name (`ProductCategoryFitService`, rule v3) — a cordless «Дрель … 60 Нм» is
   a drill-driver and stays. Not merged: pneumatic screwdrivers, spare parts,
   bits, the BULL/WORTEX one-battery lines (their 38 drill-drivers wait for a
-  check). Analysis: `seo/obedinenie-razdelov-2026-12-14.md` (drills and
-  compressors there too; compressors are already one section — no merge).
+  check). Compressors are already one section — no merge.
   **The same day, three more kinds** (owner: «свёрла плюс УШМ и
-  гайковёрты»; Codex's part 2 of the same file ranked them). Metal drills —
+  гайковёрты»; Codex ranked them). Metal drills —
   ~1 200 in 11 sections, «сверло по металлу» 135 936 a month — gather in
   «Оснастка / Сверление / Сверла по металлу»: the spiral and stepped
   supplier sections move under it **with their URLs** (articles render

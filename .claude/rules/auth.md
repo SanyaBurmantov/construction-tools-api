@@ -28,7 +28,7 @@ Accounts, the session cookie, CSRF, sign-in limits and TOTP, the SEO role, Admin
   that device out immediately, which a JWT could not. That is why there is
   still no JWT and no `@nestjs/jwt`.
   **The browser gets the token only as an HttpOnly cookie** (`sid`,
-  `auth/session-cookie.ts`; audit/security.md #3): `SameSite=Lax`, host-only
+  `auth/session-cookie.ts`): `SameSite=Lax`, host-only
   (no `Domain`), `Expires` = the `UserSession.expiresAt`, `Secure` in
   production (`AUTH_COOKIE_SECURE=true|false` overrides), and **`Path=/api`**
   — every browser API call is under `/api` (Caddy in prod, Nuxt's

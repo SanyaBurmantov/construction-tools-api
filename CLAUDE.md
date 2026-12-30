@@ -83,9 +83,8 @@ Claude edits. Also: `docs/supplier-fields.md` (field-by-field
 normalization); `docs/recommendations.md` (recommendations in depth);
 `docs/setup.md` (local run); `docs/production.md` (server, releases, backups); `detector/README.md`;
 `docs/postmortems/`; `ToDo.md` (open debts and re-measure dates); `ai-pilot/`
-(one folder per text run: before, after, rollback). An `audit/` document
-that opens with «Исторический документ» is a record of its date, not a
-description of the project.
+(one folder per text run: before, after, rollback). Old audits and
+plans were removed on 2026-12-30; they live in git history.
 
 **Keeping it this way.** New knowledge goes into the topic file, next to what
 it protects — not here. This file holds only what is true for every task: keep

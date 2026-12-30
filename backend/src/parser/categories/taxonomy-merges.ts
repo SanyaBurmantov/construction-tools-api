@@ -1381,7 +1381,7 @@ export const TAXONOMY_MERGES: TaxonomyMerge[] = [
 
   // Metal drills, angle grinders and impact wrenches, 2026-12-14 (owner:
   // «давай свёрла плюс УШМ и гайковёрты»), the same way as the screwdrivers:
-  // one department per kind (`seo/obedinenie-razdelov-2026-12-14.md`, part 2).
+  // one department per kind.
   //
   // ~1 200 metal drills sat in 11 sections — «сверло по металлу» is
   // 135 936 a month in Wordstat, and our page for it stood at 33. They
