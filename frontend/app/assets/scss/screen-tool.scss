@@ -1,0 +1,78 @@
+/* Общее для инструментов, где деталь прикладывают к экрану: калибр, линейка, настройка по карте. */
+.tool {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: minmax(0, 1fr);
+
+  h2 {
+    margin: 0;
+  }
+
+  :deep(.ui-button) {
+    min-height: var(--space-12);
+    padding-inline: var(--space-3);
+    touch-action: manipulation;
+  }
+}
+
+.modes,
+.controls {
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.modes {
+  display: flex;
+
+  .ui-button {
+    flex: 1;
+  }
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  width: min(100%, 480px);
+  margin: auto;
+  text-align: center;
+
+  .ui-button {
+    min-width: var(--space-12);
+    font-size: var(--text-lg);
+  }
+}
+
+.field {
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--surface-sunken);
+  user-select: none;
+
+  p {
+    padding: var(--space-4);
+  }
+}
+
+.note {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: var(--space-3);
+  }
+
+  .field {
+    margin-inline: calc(-1 * var(--space-6));
+  }
+
+  .modes {
+    gap: var(--space-1);
+
+    .ui-button {
+      padding-inline: var(--space-1);
+      font-size: var(--text-sm);
+    }
+  }
+}

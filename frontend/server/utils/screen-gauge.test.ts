@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import {
   GAUGE_KEYS, GAUGE_THREADS, METRIC_PITCHES, UNC_TPI,
-  gaugeCard, gaugeDiameter, gaugeHexagon, gaugeTicks, nearestThread, savedGaugeScale,
+  gaugeCard, gaugeDiameter, gaugeHexagon, gaugeTicks, nearestThread, rulerMarks, savedGaugeScale,
 } from '../../app/utils/screen-gauge.ts'
 
 test('ID-1 поворачивается без изменения масштаба, слишком узкий экран не сжимает карту', () => {
@@ -75,4 +75,12 @@ test('ключ измеряется по параллельным граням �
       assert.ok(Math.abs(Math.hypot(x, y) - size * 5 / Math.sqrt(3)) < 1e-10)
     }
   }
+})
+
+test('линейка: только целые миллиметры, которые помещаются, сантиметры длиннее', () => {
+  const marks = rulerMarks(100, 6)
+  assert.equal(marks.length, 17)
+  assert.deepEqual(marks[10], { mm: 10, at: 60, size: 34 })
+  assert.ok(marks[5]!.size > marks[4]!.size && marks[5]!.size < marks[10]!.size)
+  assert.equal(rulerMarks(-24, 6).length, 1)
 })

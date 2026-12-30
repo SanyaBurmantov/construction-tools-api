@@ -3,8 +3,8 @@ import { BOLT_CLASSES, STAINLESS_CLASSES, decodeMarking } from '~/utils/part-mar
 
 /** Расшифровка маркировок деталей; всё работает в браузере, без запросов к серверу. */
 usePageSeo({
-  title: 'Что написано на детали — расшифровка маркировки болтов, пластин, кругов и оправок',
-  description: 'Расшифровка маркировки с детали онлайн: классы прочности болтов 4.6–12.9, нержавейка A2/A4, пластины ISO 1832 (CNMG), резьба М3–М24, круги A24R/WA60K, конусы BT/SK/HSK и цанги ER.',
+  title: 'Маркировка болтов, пластин и кругов — расшифровка онлайн',
+  description: 'Введите надпись с детали и узнайте, что она значит: класс прочности болта 8.8, нержавейка A2-70, пластина CNMG 120408, круг A24R, конус BT40, цанга ER32.',
   path: '/masterskaya/markirovka',
 })
 
@@ -144,6 +144,14 @@ const EXAMPLES = ['8.8', 'A2-70', 'CNMG 120408', 'M10x1,25', 'A24R', 'WA60K', 'B
           </tbody>
         </table>
       </div>
+
+      <h2>Подробнее в справочнике</h2>
+      <ul>
+        <li><NuxtLink to="/spravochnik/klassy-prochnosti-boltov-i-gaek">Классы прочности болтов и гаек, моменты затяжки</NuxtLink></li>
+        <li><NuxtLink to="/spravochnik/nerzhaveyushchii-krepezh-a2-a4">Нержавеющий крепёж А2 и А4</NuxtLink></li>
+        <li><NuxtLink to="/spravochnik/oboznachenie-plastin-iso-1832-cnmg">Обозначение пластин по ISO 1832</NuxtLink></li>
+        <li><NuxtLink to="/spravochnik/konusy-bt-sk-hsk-nt-cangi-er">Конусы BT, SK, HSK и цанги ER</NuxtLink></li>
+      </ul>
 
       <h2>Оговорки</h2>
       <ul>

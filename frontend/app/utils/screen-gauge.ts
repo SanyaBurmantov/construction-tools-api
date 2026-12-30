@@ -82,3 +82,12 @@ export function gaugeHexagon(key: number, scale: number): Array<[number, number]
     [0, radius], [-half, radius / 2], [-half, -radius / 2],
   ]
 }
+
+/** Штрихи линейки, сколько целых миллиметров помещается на отрезке экрана. */
+export function rulerMarks(lengthPx: number, scale: number) {
+  return Array.from({ length: Math.max(0, Math.floor(lengthPx / scale)) + 1 }, (_, mm) => ({
+    mm,
+    at: mm * scale,
+    size: mm % 10 === 0 ? 34 : mm % 5 === 0 ? 24 : 15,
+  }))
+}
