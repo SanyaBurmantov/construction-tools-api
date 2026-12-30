@@ -231,7 +231,9 @@ describe('code search SQL', () => {
     const query = jest
       .spyOn(service as never, 'withTrigramThreshold' as never)
       .mockResolvedValueOnce([] as never)
-      .mockResolvedValueOnce([{ id: 'a' }] as never);
+      .mockResolvedValueOnce([
+        { id: 'a', name: 'Отвертка', score: 65 },
+      ] as never);
     expect(await service.rankedMatchIds('jndthnrf')).toEqual(['a']);
     const { values } = (
       query.mock.calls[1] as unknown as [{ values: unknown[] }]

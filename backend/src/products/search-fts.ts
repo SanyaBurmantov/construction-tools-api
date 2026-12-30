@@ -48,6 +48,41 @@ export const SEARCH_SYNONYMS: string[][] = [
   ['шлифмашин', 'шлифовальн'],
   // Кобальтовое сверло в названии — марка стали, слово есть у немногих.
   ['кобальт', 'р6м5к5'],
+  ['лерк', 'плашк'],
+  ['трещетк', 'трещотк'],
+  // В названиях «нерж.сталь (А2)», спрашивают «нержавеющий болт».
+  ['нержав', 'нерж'],
+  // Марки, которые пишут по-русски, а в названии — латиницей.
+  ['макит', 'makita'],
+  ['бош', 'bosch'],
+  ['милуоки', 'милвоки', 'milwaukee'],
+  ['девольт', 'деволт', 'dewalt'],
+  ['нордберг', 'nordberg'],
+  ['топтул', 'toptul'],
+  ['форсаж', 'forsage'],
+  ['ликот', 'licota'],
+  ['вортекс', 'wortex'],
+  ['джонсвей', 'jonnesway'],
+  ['фишер', 'fischer'],
+];
+
+/**
+ * A buyer's word that means a phrase, one way only: «наждачка» is sanding
+ * paper, but a search for «шлифовальная машина» must not bring the paper.
+ */
+const BUYER_WORDS: Array<{ prefixes: string[]; means: string[] }> = [
+  {
+    prefixes: ['наждачк', 'шкурк'],
+    means: [
+      'наждачн',
+      'шлифлист',
+      'шлифшкурк',
+      'шкурк',
+      'шлифовальн бумаг',
+      'шлифовальн лист',
+    ],
+  },
+  { prefixes: ['наждачн'], means: ['шлифовальн', 'шлифлист', 'шлифшкурк'] },
 ];
 
 type SynonymPrefix = { prefix: string; group: string[] };
@@ -88,6 +123,10 @@ export function cleanSynonymGroups(raw: unknown): string[][] {
 const MAX_WORDS = 8;
 
 function wordGroup(word: string, prefixes: SynonymPrefix[]): string[] {
+  const buyer = BUYER_WORDS.find((entry) =>
+    entry.prefixes.some((prefix) => word.startsWith(prefix)),
+  );
+  if (buyer) return [word, ...buyer.means];
   const hit = prefixes.find(({ prefix }) => word.startsWith(prefix));
   if (!hit) return [word];
   return [...new Set([word, ...hit.group])];
@@ -104,6 +143,79 @@ function prefixesWith(extra: string[][]): SynonymPrefix[] {
     };
   }
   return extraCache.prefixes;
+}
+
+/** Single-word spellings of a word, itself included (search-rank.ts). */
+export function synonymOptions(word: string, extra: string[][] = []): string[] {
+  return wordGroup(word, prefixesWith(extra)).filter((o) => !o.includes(' '));
+}
+
+const UNIT =
+  'мм|см|м|тонн[а-я]*|тн|т|л|литр[а-я]*|в|v|вт|квт|кг|г|гр|ач|ah|бар|нм';
+const SIZE_WITH_UNIT = new RegExp(
+  `(?<![\\p{L}\\p{N}])(\\d+(?:[.,]\\d+)?)\\s*(?:${UNIT})(?![\\p{L}\\p{N}])`,
+  'giu',
+);
+const THREAD_AND_LENGTH =
+  /(?<![\p{L}\p{N}])([мm]\d+)\s+(\d{2,4})(?![\p{L}\p{N}.,/])/giu;
+
+/**
+ * The term as product names spell it: «м12 60» is М12х60, and a unit is not a
+ * word to look for — «8 мм» stands in names as «8.0мм», «8х160» or «8 мм».
+ */
+export function normalizeSizes(term: string): string {
+  return term
+    .replace(SIZE_WITH_UNIT, '$1 ')
+    .replace(THREAD_AND_LENGTH, '$1х$2')
+    .trim();
+}
+
+const LOOKALIKE_CLASSES = [
+  'aа',
+  'bв',
+  'eе',
+  'kк',
+  'mм',
+  'hн',
+  'oо',
+  'pр',
+  'cс',
+  'tт',
+  'yу',
+  'xх×*',
+];
+
+/**
+ * The words of a term and its sizes and designations apart, or null when it
+ * has only one of the two. Full text sees «CNMG120408-BR» and «М8х10х100» as
+ * one word each, so «пластина cnmg 120408» and «анкер 10х100» found nothing
+ * by it; the sizes are looked for inside the name instead, as patterns that
+ * read either alphabet («p120» — «Р120»).
+ */
+export function splitSizes(
+  term: string,
+): { words: string; patterns: string[] } | null {
+  const tokens = term
+    .toLowerCase()
+    .split(/[\s;()]+/)
+    .filter(Boolean);
+  const isSize = (token: string) =>
+    /\d/.test(token) && /^[\p{L}\p{N}.,×*/-]{3,}$/u.test(token);
+  const sizes = tokens.filter(isSize);
+  const words = tokens.filter((token) => !isSize(token)).join(' ');
+  if (!sizes.length || !/\p{L}{3}/u.test(words)) return null;
+  const patterns = sizes.map((size) =>
+    [...size.replace(/^[.,]+|[.,]+$/g, '')]
+      .map((char) => {
+        if (char === '.' || char === ',') return '[.,]';
+        const same = LOOKALIKE_CLASSES.find((set) => set.includes(char));
+        return same ? `[${same}]` : char;
+      })
+      .join('')
+      // «4х50» пишут и как «4.0х50».
+      .replace(/^(\d+)(?=\[xх)/, '$1([.,]0)?'),
+  );
+  return { words, patterns };
 }
 
 /**
@@ -129,7 +241,11 @@ export function buildFtsQuery(
   if (!words.length) return null;
   return [...new Set(words)]
     .map((word) => {
-      const options = wordGroup(word, prefixes).map((option) => `${option}:*`);
+      const options = wordGroup(word, prefixes).map((option) =>
+        option.includes(' ')
+          ? `(${option.replace(' ', ':* & ')}:*)`
+          : `${option}:*`,
+      );
       // «ER32-10» Postgres читает как «er32» и число −10; «8,5» — как два.
       if (/^\d+$/.test(word)) options.push(`'-${word}'`);
       const decimal = /^(\d+)\.(\d+)$/.exec(word);

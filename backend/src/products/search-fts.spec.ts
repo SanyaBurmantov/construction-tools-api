@@ -5,12 +5,14 @@ import {
   cleanSynonymGroups,
   FTS_DOCUMENT_SQL,
   ftsDocumentSql,
+  normalizeSizes,
+  splitSizes,
 } from './search-fts';
 
 describe('buildFtsQuery', () => {
   it('ANDs every word as a prefix — any form, any order', () => {
     expect(buildFtsQuery('Перфораторы MAKITA')).toBe(
-      'перфораторы:* & makita:*',
+      'перфораторы:* & (makita:* | макит:*)',
     );
   });
 
@@ -41,6 +43,32 @@ describe('buildFtsQuery', () => {
   it('keeps sizes and codes whole', () => {
     expect(buildFtsQuery('болт м10х40')).toBe('болт:* & м10х40:*');
     expect(buildFtsQuery('HR2470')).toBe('hr2470:*');
+  });
+});
+
+describe('слова покупателя и размеры', () => {
+  it('«наждачка» — это бумага и шлифлисты, но не наоборот', () => {
+    expect(buildFtsQuery('наждачка')).toContain('(шлифовальн:* & бумаг:*)');
+    expect(buildFtsQuery('шлифовальная')).not.toContain('бумаг');
+  });
+
+  it('единица — не слово для поиска, резьба с длиной — одно', () => {
+    expect(normalizeSizes('сверло 8 мм')).toBe('сверло 8');
+    expect(normalizeSizes('домкрат 3т')).toBe('домкрат 3');
+    expect(normalizeSizes('болт м12 60 8.8')).toBe('болт м12х60 8.8');
+    expect(normalizeSizes('метчик м10 1.5')).toBe('метчик м10 1.5');
+    expect(normalizeSizes('болт м10х40')).toBe('болт м10х40');
+  });
+
+  it('отделяет обозначения от слов', () => {
+    const split = splitSizes('пластина cnmg 120408');
+    expect(split?.words).toBe('пластина cnmg');
+    const anchor = new RegExp(splitSizes('анкер 10x100')!.patterns[0], 'i');
+    expect(anchor.test('Анкер с болтом М8х10х100 мм')).toBe(true);
+    const grit = new RegExp(splitSizes('наждачка p120')!.patterns[0], 'i');
+    expect(grit.test('Шлифлист 125мм круг Р120')).toBe(true);
+    expect(splitSizes('cnmg120408')).toBeNull();
+    expect(splitSizes('перфоратор')).toBeNull();
   });
 });
 

@@ -39,7 +39,15 @@ import {
   cleanSynonymGroups,
   FTS_DOCUMENT_SQL,
   ftsDocumentSql,
+  normalizeSizes,
+  splitSizes,
 } from './search-fts';
+import {
+  ALL_WORDS_SCORE,
+  rankByFit,
+  type SearchRow,
+  withoutDetails,
+} from './search-rank';
 
 /** Where accepted synonym groups live (the AI assistant writes it). */
 export const SEARCH_SYNONYMS_SETTING = 'search.synonyms';
@@ -1350,7 +1358,11 @@ export class ProductService {
     return groups;
   }
 
-  private async queryRankedMatchIds(term: string): Promise<string[] | null> {
+  private async queryRankedMatchIds(
+    term: string,
+    /** What the visitor typed, when `term` is its shorter form. */
+    asked = term,
+  ): Promise<string[] | null> {
     const variants = searchVariants(term);
     if (!variants.length) return [];
     const codeLike = isCodeLikeTerm(term);
@@ -1368,7 +1380,7 @@ export class ProductService {
     // unqualified FTS_DOCUMENT_SQL; ranking reads the same document off `p`.
     const ftsQueries = [
       ...new Set(
-        [...variants, ...dinTerms]
+        [...searchVariants(normalizeSizes(term)), ...dinTerms]
           .map((variant) => buildFtsQuery(variant, synonyms))
           .filter((q): q is string => q !== null),
       ),
@@ -1376,6 +1388,25 @@ export class ProductService {
     for (const tsquery of ftsQueries) {
       branches.push(
         Prisma.sql`SELECT "id" FROM "Product" WHERE ${Prisma.raw(FTS_DOCUMENT_SQL)} @@ to_tsquery('russian', ${tsquery})`,
+      );
+    }
+    // Words by full text, sizes inside the name (search-fts.ts splitSizes).
+    const split = splitSizes(normalizeSizes(term));
+    const splitWords = split && buildFtsQuery(split.words, synonyms);
+    const splitHit =
+      split && splitWords
+        ? (name: Prisma.Sql, document: string) =>
+            Prisma.sql`(${Prisma.raw(document)} @@ to_tsquery('russian', ${splitWords})
+              AND ${Prisma.join(
+                split.patterns.map(
+                  (pattern) => Prisma.sql`${name} ~* ${pattern}`,
+                ),
+                ' AND ',
+              )})`
+        : null;
+    if (splitHit) {
+      branches.push(
+        Prisma.sql`SELECT "id" FROM "Product" WHERE ${splitHit(Prisma.sql`"name"`, FTS_DOCUMENT_SQL)}`,
       );
     }
     for (const variant of variants) {
@@ -1433,7 +1464,7 @@ export class ProductService {
       const prefix = `${escapeLike(variant)}%`;
       const fuzzy =
         fuzzyAllowed && variant.length >= MIN_FUZZY_LENGTH
-          ? Prisma.sql`(word_similarity(${variant}, p."name") * 50)::int`
+          ? Prisma.sql`(word_similarity(${variant}, p."name") * ${Prisma.raw(String(ALL_WORDS_SCORE - 5))})::int`
           : Prisma.sql`0`;
       return Prisma.sql`GREATEST(
         CASE WHEN lower(p."sku") = lower(${variant}) THEN 100 ELSE 0 END,
@@ -1461,6 +1492,11 @@ export class ProductService {
     if (barcodeHit) {
       rankClauses.push(Prisma.sql`CASE WHEN ${barcodeHit} THEN 100 ELSE 0 END`);
     }
+    if (splitHit) {
+      rankClauses.push(
+        Prisma.sql`CASE WHEN ${splitHit(Prisma.sql`p."name"`, ftsDocumentSql('p'))} THEN 55 ELSE 0 END`,
+      );
+    }
     // A full-text match sits between a name substring (65) and a model hit
     // (60) when the words are only somewhere in the name, and above the
     // substring when they are the product's kind — its first two words,
@@ -1474,19 +1510,24 @@ export class ProductService {
       );
     }
 
-    const rows = await this.withTrigramThreshold<{ id: string }>(
+    const score = Prisma.sql`GREATEST(${Prisma.join(rankClauses, ', ')})`;
+    const rows = await this.withTrigramThreshold<SearchRow>(
       Prisma.sql`
         WITH matched AS (${Prisma.join(branches, ' UNION ')})
-        SELECT p."id"
+        SELECT p."id", p."name", ${score} AS score
         FROM "Product" p
         LEFT JOIN "Brand" b ON b."id" = p."brandId"
         WHERE p."status" = 'PUBLISHED' AND p."id" IN (SELECT "id" FROM matched)
-        ORDER BY GREATEST(${Prisma.join(rankClauses, ', ')}) DESC, p."listingRank" DESC, p."name" ASC
+        ORDER BY score DESC, p."listingRank" DESC, p."name" ASC
         LIMIT ${SEARCH_MATCH_LIMIT + 1}
       `,
     );
     if (rows.length > SEARCH_MATCH_LIMIT) return null;
-    return rows.map((row) => row.id);
+    if (!rows.some((row) => row.score >= ALL_WORDS_SCORE)) {
+      const short = withoutDetails(normalizeSizes(term));
+      if (short) return this.queryRankedMatchIds(short, asked);
+    }
+    return rankByFit(asked, rows, synonyms);
   }
 
   /**

@@ -25,6 +25,9 @@ const redirects: Record<string, { categoryId: string }> = {
   'elektro-old': { categoryId: 'c1' },
 };
 
+/** Строка, как её отдаёт запрос поиска: все слова нашлись. */
+const found = (id: string) => ({ id, name: id, score: 60 });
+
 function buildService() {
   // Typed with its argument list: the tests read back the Prisma args this was
   // called with, and an untyped `jest.fn(() => …)` records calls as an empty
@@ -222,7 +225,7 @@ describe('ProductService.findAllFiltered', () => {
   // counts and facets filter by them.
   it('matches by the full ranked id list, not by a capped window', async () => {
     const { service, productCount, queryRaw } = buildService();
-    queryRaw.mockResolvedValue([{ id: 'p2' }, { id: 'p1' }] as never);
+    queryRaw.mockResolvedValue([found('p2'), found('p1')] as never);
 
     await service.findAllFiltered({ search: ' DF333D ' });
 
@@ -234,7 +237,7 @@ describe('ProductService.findAllFiltered', () => {
 
   it('runs the search query once for the listing and its facets', async () => {
     const { service, queryRaw } = buildService();
-    queryRaw.mockResolvedValue([{ id: 'p1' }] as never);
+    queryRaw.mockResolvedValue([found('p1')] as never);
 
     await service.findAllFiltered({ search: 'дрель' });
     await service.findAllFiltered({ search: 'Дрель ', page: 2 });
@@ -248,7 +251,7 @@ describe('ProductService.findAllFiltered', () => {
   it('falls back to the relational clause when the term matches too much', async () => {
     const { service, productCount, queryRaw } = buildService();
     queryRaw.mockResolvedValue(
-      Array.from({ length: 20_001 }, (_, i) => ({ id: `p${i}` })) as never,
+      Array.from({ length: 20_001 }, (_, i) => found(`p${i}`)) as never,
     );
 
     await service.findAllFiltered({ search: 'ка' });
@@ -266,7 +269,7 @@ describe('ProductService.findAllFiltered', () => {
 
   it('orders the page by rank, not by the order the database returned', async () => {
     const { service, productFindMany, queryRaw } = buildService();
-    queryRaw.mockResolvedValue([{ id: 'p2' }, { id: 'p1' }] as never);
+    queryRaw.mockResolvedValue([found('p2'), found('p1')] as never);
     productFindMany
       // matches that pass the filters, in arbitrary DB order
       .mockResolvedValueOnce([{ id: 'p1' }, { id: 'p2' }] as never)
@@ -294,9 +297,9 @@ describe('ProductService.findAllFiltered', () => {
   it('pages through every match in rank order', async () => {
     const { service, productFindMany, queryRaw } = buildService();
     queryRaw.mockResolvedValue([
-      { id: 'r1' },
-      { id: 'r2' },
-      { id: 'r3' },
+      found('r1'),
+      found('r2'),
+      found('r3'),
     ] as never);
     productFindMany
       .mockResolvedValueOnce([
@@ -319,7 +322,7 @@ describe('ProductService.findAllFiltered', () => {
 
   it('uses explicit sort instead of relevance when sortBy is set', async () => {
     const { service, productFindMany, queryRaw } = buildService();
-    queryRaw.mockResolvedValue([{ id: 'p1' }] as never);
+    queryRaw.mockResolvedValue([found('p1')] as never);
 
     await service.findAllFiltered({ search: 'дрель', sortBy: 'price' });
 
