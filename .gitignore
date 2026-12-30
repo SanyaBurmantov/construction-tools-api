@@ -29,3 +29,7 @@ frontend-new/
 
 # Прайсы поставщика: в них цены закупки
 excel-price/*.xls*
+
+# Настройки IDE и копии сборки, оставшиеся от root
+.idea/
+.nuxt-root-owned-*/
