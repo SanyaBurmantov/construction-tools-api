@@ -1,0 +1,802 @@
+[
+ {
+  "id": "6708b7fd-9985-4319-a249-950609671b3d",
+  "url": "/catalog/gidravlicheskie-pressy/stankoimport"
+ },
+ {
+  "id": "2c47e337-7dc7-49b6-8057-38c62b02ad8d",
+  "url": "/catalog/strahovochnye-podstavki/nordberg"
+ },
+ {
+  "id": "106c9757-bdc1-4e5f-a3b2-d7035c741e49",
+  "url": "/catalog/indukcionnye-nagrevateli/albatros"
+ },
+ {
+  "id": "916f8130-8d86-4690-8807-d748a6269483",
+  "url": "/catalog/peskostruinoe-oborudovanie/nordberg"
+ },
+ {
+  "id": "15ac1229-a42d-4fff-b2e3-cf8cded2f4b2",
+  "url": "/catalog/ruletki-mernye-lenty/volat"
+ },
+ {
+  "id": "0ef5674f-b543-459b-8f69-80e0185a6673",
+  "url": "/catalog/urovni/milwaukee"
+ },
+ {
+  "id": "6cf2ac43-bfd6-439b-bff4-f16aa8d37db6",
+  "url": "/catalog/porshnevye-kompressory/rossvik"
+ },
+ {
+  "id": "1029c9b0-58ea-4dac-ae5c-83b0d6d3ed28",
+  "url": "/catalog/homuty-homut-chervyachnyi/starfix"
+ },
+ {
+  "id": "23a2d54d-da46-4761-be65-6287403cc7be",
+  "url": "/catalog/metallicheskaya-mebel-telezhki-instrumentalnye/jtc"
+ },
+ {
+  "id": "05ece787-cf07-400f-8dd0-16031cd46e8c",
+  "url": "/catalog/metallicheskaya-mebel-telezhki-instrumentalnye/nordberg"
+ },
+ {
+  "id": "dd0b7b03-ac0d-4ae7-ada9-d8151c7bf875",
+  "url": "/catalog/metallicheskaya-mebel-telezhki-instrumentalnye/toptul"
+ },
+ {
+  "id": "32452822-e51e-4190-b570-bba6aebcc42f",
+  "url": "/catalog/verstaki-slesarnye/metall-zavod"
+ },
+ {
+  "id": "701e0f1c-0d06-4bf7-91d7-ed229ee24c0d",
+  "url": "/catalog/stoly-slesarnye/verstakoff"
+ },
+ {
+  "id": "91c89dfd-298e-4707-bf7e-fd44560e41b8",
+  "url": "/catalog/ultrazvukovye-vanny/sapfir"
+ },
+ {
+  "id": "64c38565-71c7-41b2-b23f-ed1de5550730",
+  "url": "/catalog/ultrazvukovye-vanny/nordberg"
+ },
+ {
+  "id": "34d17b9a-c4c3-40e0-a75a-f91f9945ad3c",
+  "url": "/catalog/nabory-instrumentov/king-tony"
+ },
+ {
+  "id": "de2d9aef-71ed-430f-935f-e149110e4f2e",
+  "url": "/catalog/nabory-instrumentov/mastak"
+ },
+ {
+  "id": "b978fbfc-9bb9-49d7-8672-13d4926ae95a",
+  "url": "/catalog/nabory-instrumentov/jtc"
+ },
+ {
+  "id": "ae416071-aec3-4620-9fb0-d3826983cb58",
+  "url": "/catalog/specialnye-golovki/mastak"
+ },
+ {
+  "id": "70ae3de2-daa9-4d69-8b5f-7714583b2d59",
+  "url": "/catalog/semniki-sharovyh-opor/jtc"
+ },
+ {
+  "id": "b408de32-1512-4fcb-877c-ec51c2111ab9",
+  "url": "/catalog/semniki-sharovyh-opor/mastak"
+ },
+ {
+  "id": "1fbe87aa-4e0f-46d9-8b67-7e6a64a4f214",
+  "url": "/catalog/semniki-maslyanyh-filtrov/king-tony"
+ },
+ {
+  "id": "e09ce557-4c5d-4071-b554-eae13e9ae8a4",
+  "url": "/catalog/instrument-dlya-tormoznoi-sistemy-i-transmissii/mastak"
+ },
+ {
+  "id": "ae99df0e-f8a4-4ae8-8bd5-3614aee88a6a",
+  "url": "/catalog/instrument-dlya-tormoznoi-sistemy-i-transmissii/thorvik"
+ },
+ {
+  "id": "63e59339-70c1-43e3-82a3-122288d3f12b",
+  "url": "/catalog/semniki-podshipnikov/king-tony"
+ },
+ {
+  "id": "4dfd3a68-faad-4698-9381-c862c78a15d8",
+  "url": "/catalog/semniki-stopornyh-kolec/jonnesway"
+ },
+ {
+  "id": "ea466a0f-c9da-4187-a386-2f53c8184fc5",
+  "url": "/catalog/semniki-stopornyh-kolec/jtc"
+ },
+ {
+  "id": "493d2c11-b042-4411-a4b6-dea6c2ac123d",
+  "url": "/catalog/semniki-stupicy/jtc"
+ },
+ {
+  "id": "4f033093-6b0d-4356-a45e-8e608bbc8016",
+  "url": "/catalog/styazhki-dlya-pruzhin/mastak"
+ },
+ {
+  "id": "8545e7a2-f282-487c-999c-745c3ea26131",
+  "url": "/catalog/napilniki-lichnevye/jtc"
+ },
+ {
+  "id": "500e645b-47c7-4c10-af18-f1fbf2e35697",
+  "url": "/catalog/instrument-dlya-raboty-s-grm/jonnesway"
+ },
+ {
+  "id": "db1dfe60-ae67-4944-b225-bda33d1a2018",
+  "url": "/catalog/nabory-udarnyh-kleim/jtc"
+ },
+ {
+  "id": "e3a105db-2b32-4016-bcc4-49d59ba7fc0f",
+  "url": "/catalog/nozhi-hozyaistvennye-universalnye/workpro"
+ },
+ {
+  "id": "0bcd9fbe-4411-4aa4-ba06-a06134b7255d",
+  "url": "/catalog/nabory-instrumentov-sbornye/isma"
+ },
+ {
+  "id": "9f5aadf0-587d-47ae-a4c9-016000f33629",
+  "url": "/catalog/dlya-zameny-teh-zhidkostei-smazka-nagnetateli-masla-smazki/petropump"
+ },
+ {
+  "id": "78699afb-c7fc-43b7-8d3b-b9226c99eeb7",
+  "url": "/catalog/dlya-zameny-teh-zhidkostei-smazka-nagnetateli-masla-smazki/nordberg"
+ },
+ {
+  "id": "0b40c3eb-c47e-422f-9e88-8d1539895dde",
+  "url": "/catalog/shpricy-dlya-smazki-i-masla/nordberg"
+ },
+ {
+  "id": "c813c329-c8eb-42b0-9554-6d2e6e9adb94",
+  "url": "/catalog/shpricy-dlya-smazki-i-masla/petropump"
+ },
+ {
+  "id": "051372a2-a9c1-42a1-a21a-7064bcf01a5d",
+  "url": "/catalog/ustanovka-dlya-sbora-masla/nordberg"
+ },
+ {
+  "id": "52eb7f19-de4d-457f-950c-c71dad181318",
+  "url": "/catalog/emkosti-dlya-hraneniya-topliva/cemo"
+ },
+ {
+  "id": "18c97e3f-d0df-4394-a59e-3c1fe82a4f43",
+  "url": "/catalog/rihtovochnyi-instrument/nordberg"
+ },
+ {
+  "id": "c97d8cc6-70bc-419e-a623-316be116cfa7",
+  "url": "/catalog/stapeli-dlya-kuzovnogo-remonta/autostapel"
+ },
+ {
+  "id": "161b0df4-0f8d-4d7d-bdbf-8a57ff9da621",
+  "url": "/catalog/stapeli-dlya-kuzovnogo-remonta/siver"
+ },
+ {
+  "id": "dc6e0965-afbf-4b91-b31e-4d10d182c7f5",
+  "url": "/catalog/pnevmaticheskie-kraskopulty-dlya-pokraski-avtomobilya/russkii-master"
+ },
+ {
+  "id": "bcc449b9-db8e-4d87-a12a-10bf6d4f0fa0",
+  "url": "/catalog/pnevmaticheskie-kraskopulty-dlya-pokraski-avtomobilya/nordberg"
+ },
+ {
+  "id": "b956c630-9216-4181-a857-387f1a7e9787",
+  "url": "/catalog/okrasochnye-apparaty/schtaer"
+ },
+ {
+  "id": "a6d6c8b6-d4b1-44ce-97ce-76c1fd2ed683",
+  "url": "/catalog/perchatki-zashchitnye/jeta-pro"
+ },
+ {
+  "id": "f5c33e65-51c2-43ca-b5f3-9e5b8a4c28c2",
+  "url": "/catalog/malyarnye-lenty/jeta-pro"
+ },
+ {
+  "id": "50b0e3a3-4de3-4d89-bb5c-c7b22b8e1953",
+  "url": "/catalog/bity-nasadki-krestoobraznye/toptul"
+ },
+ {
+  "id": "cd16d458-99ac-4afe-915a-26d18f72197e",
+  "url": "/catalog/bity-nasadki-krestoobraznye/startul"
+ },
+ {
+  "id": "69371e35-0b78-4351-91a3-e510fc340329",
+  "url": "/catalog/prinadlezhnosti-dlya-elektroinstrumenta-patrony-sverlilnye/milwaukee"
+ },
+ {
+  "id": "829af58e-84d3-4243-91cf-024c5c03be41",
+  "url": "/catalog/frezerovanie/wortex"
+ },
+ {
+  "id": "96c4314f-c9ee-44aa-9fe6-46587e72455e",
+  "url": "/catalog/osnastka-dlya-mnogofunkcionalnogo-instrumenta/wortex"
+ },
+ {
+  "id": "3e70156a-1b77-43ca-a451-97b6864f9641",
+  "url": "/catalog/krugi-lepestkovye-f125mm/volat"
+ },
+ {
+  "id": "c375fd29-61b5-4e4b-ac87-b25ff835e7e1",
+  "url": "/catalog/sverla-po-betonu-dlya-perforatorov-sds-max/makita"
+ },
+ {
+  "id": "295a24e7-1974-4cf3-8020-5b017aea2d23",
+  "url": "/catalog/sverla-po-betonu-dlya-perforatorov-sds-max/gepard"
+ },
+ {
+  "id": "73a78c98-4122-44ad-acfc-b46730555168",
+  "url": "/catalog/shliflenty-dlya-lentochnyh-shlifmashin/gepard"
+ },
+ {
+  "id": "d68c0be1-3622-43e2-8875-4b98db26ca1d",
+  "url": "/catalog/golovki/milwaukee"
+ },
+ {
+  "id": "1427a579-ce36-453a-84d0-35fbb772608d",
+  "url": "/catalog/shliflisty-dlya-ekscentrikovyh-shlifmashin/volat"
+ },
+ {
+  "id": "9d9cbefd-acdd-421e-9efb-a8555b9eeff0",
+  "url": "/catalog/sverla-po-derevu/milwaukee"
+ },
+ {
+  "id": "1b34adc6-31e9-4804-b51f-4b2c1b19cded",
+  "url": "/catalog/osnastka-k-elektroinstrumentu-koronki/makita"
+ },
+ {
+  "id": "239469cf-f757-42dd-8a89-c346f8d71fc0",
+  "url": "/catalog/koronki-almaznye-dlya-tverdoi-keramiki/bosch"
+ },
+ {
+  "id": "765bff42-d8e5-429f-8ce1-0b8b480c6855",
+  "url": "/catalog/koronki-almaznye-dlya-tverdoi-keramiki/trio-diamond"
+ },
+ {
+  "id": "d691fafe-89a4-44fa-b017-5d9067c66fcd",
+  "url": "/catalog/almaznye-krugi-f125mm/bosch"
+ },
+ {
+  "id": "7701b4c6-a157-41a1-8402-a8456bca34a0",
+  "url": "/catalog/koronki-bimetallicheskie/bosch"
+ },
+ {
+  "id": "ffbc8fb9-3216-4f36-9675-e27e8008041c",
+  "url": "/catalog/almaznye-krugi-cherepashka/gepard"
+ },
+ {
+  "id": "bda27a4f-75ab-4c0d-8ed4-9ba1c538a6ee",
+  "url": "/catalog/shchetki-provolochnye/gepard"
+ },
+ {
+  "id": "5a7389e1-6665-48ba-92ab-d25c209b5392",
+  "url": "/catalog/zubila-dlya-perforatorov-i-otboinyh-molotkov/milwaukee"
+ },
+ {
+  "id": "82af526a-843b-4727-a2b9-38613c28ed13",
+  "url": "/catalog/sverla-po-steklu-kafelyu-keramike-keramogranitu/gepard"
+ },
+ {
+  "id": "774eef8a-3c76-4cb2-8759-66fe969faf35",
+  "url": "/catalog/nabory-bit/bosch"
+ },
+ {
+  "id": "9886afb6-44fd-49b1-a90c-cf598f127f27",
+  "url": "/catalog/pilnye-diski-dlya-cirkulyarnyh-pil-f170-190mm/bosch"
+ },
+ {
+  "id": "1f7d14f5-d8a8-455e-9165-e2fde46dc3a9",
+  "url": "/catalog/pilnye-diski-dlya-cirkulyarnyh-pil-f170-190mm/makita"
+ },
+ {
+  "id": "22a130c9-eaa1-47fb-93f9-4e6520fe2da4",
+  "url": "/catalog/bury-sds-plus-s-krestovoi-plastinoi/gepard"
+ },
+ {
+  "id": "ebff8a51-280b-4f54-8318-880d1ec1d37a",
+  "url": "/catalog/krugi-otreznye-i-obdirochnye-f-230-mm/lugaabrasiv"
+ },
+ {
+  "id": "f59a4051-34af-4be7-9bef-d4e98df889aa",
+  "url": "/catalog/sverla-po-betonu-kamnyu-cilindricheskii-hvostovik/bosch"
+ },
+ {
+  "id": "1b2220a7-d20d-4a51-a36f-64f7f78e9605",
+  "url": "/catalog/sverla-po-betonu-kamnyu-cilindricheskii-hvostovik/makita"
+ },
+ {
+  "id": "beeb11da-8102-4aed-a5b2-44a89a2aba24",
+  "url": "/catalog/sverla-po-betonu-dlya-perforatorov-sds-plus/volat"
+ },
+ {
+  "id": "1dacc0a8-2b1a-4f22-a541-3750931cb15d",
+  "url": "/catalog/pnevmoosnastka-fitingi/jtc"
+ },
+ {
+  "id": "5c3bb753-776c-4883-ac30-f2cf102c4938",
+  "url": "/catalog/pnevmoosnastka-fitingi/licota"
+ },
+ {
+  "id": "dc9f8797-1e38-4bf6-8f56-c709d5f4175d",
+  "url": "/catalog/pnevmaticheskie-udarnye-gaikoverty/jtc"
+ },
+ {
+  "id": "1d5eb714-deba-4c89-b219-e3a1acb75d2b",
+  "url": "/catalog/pnevmaticheskie-udarnye-gaikoverty/jonnesway"
+ },
+ {
+  "id": "7087613f-c5a8-4dea-bbb3-b9acfe8dc9e3",
+  "url": "/catalog/pnevmotreshchotki/mighty-seven"
+ },
+ {
+  "id": "b61130e2-62ea-4247-ba30-3187464ffd87",
+  "url": "/catalog/pistolety-dlya-podkachki-shin-s-manometrom/nordberg"
+ },
+ {
+  "id": "646f66bf-cb50-40d0-ac98-32bde7b60e51",
+  "url": "/catalog/gvozdi-i-skoby-d-pistoleta/starfix"
+ },
+ {
+  "id": "b18b2ac8-b736-461c-9ff3-9530a2dd9ff3",
+  "url": "/catalog/butylochnye-gidravlicheskie-domkraty/nordberg"
+ },
+ {
+  "id": "1b16ab4e-e65c-419f-a3a5-b073a13260c2",
+  "url": "/catalog/podkatnye-gidravlicheskie-domkraty/scheppach"
+ },
+ {
+  "id": "094cacc4-f165-430e-b428-d6b04a1bfe59",
+  "url": "/catalog/dvuhstoechnye-podemniki/launch"
+ },
+ {
+  "id": "c2113011-6a1f-4e0f-90bc-05a814326b5a",
+  "url": "/catalog/nozhnichnye-podemniki/nordberg"
+ },
+ {
+  "id": "8b40d695-05da-4267-9489-1357a1726219",
+  "url": "/catalog/polirovalnye-pasty-i-sostavy/menzerna"
+ },
+ {
+  "id": "501f1116-bab6-4e6e-8e16-1af2eec155e7",
+  "url": "/catalog/kombinirovannye-klyuchi/ombra"
+ },
+ {
+  "id": "de07a39c-a042-40a0-8d57-387cf70bcb41",
+  "url": "/catalog/kombinirovannye-klyuchi/tolsen"
+ },
+ {
+  "id": "fb7e487a-18bf-4a88-8f6e-ee3c80f1ea81",
+  "url": "/catalog/gaechnye-klyuchi-s-treshchotkoi/mastak"
+ },
+ {
+  "id": "e28ef542-986d-4ace-92d0-c64b6a016859",
+  "url": "/catalog/torcevye-klyuchi/jonnesway"
+ },
+ {
+  "id": "d4d4b38c-5217-4339-8ea2-137678cadc7f",
+  "url": "/catalog/razreznye-klyuchi/jonnesway"
+ },
+ {
+  "id": "5929b686-bcd6-4769-b6bf-aca26adb60e4",
+  "url": "/catalog/razreznye-klyuchi/king-tony"
+ },
+ {
+  "id": "2872c24d-462a-4784-95dd-9c335c2a1f46",
+  "url": "/catalog/otvertki/ombra"
+ },
+ {
+  "id": "af81404f-fb28-46cd-99f7-d618acfc63a7",
+  "url": "/catalog/shestigrannye-klyuchi/licota"
+ },
+ {
+  "id": "797f2dc1-50db-4b9c-933a-3df8629e0810",
+  "url": "/catalog/klyuchi-torx/jtc"
+ },
+ {
+  "id": "bdbb1d3f-463f-4e63-8447-af122cee039d",
+  "url": "/catalog/klyuchi-torx/thorvik"
+ },
+ {
+  "id": "d01f1e10-792c-4311-babc-bf5d5ac272d2",
+  "url": "/catalog/dinamometricheskie-klyuchi/jtc"
+ },
+ {
+  "id": "f894c47f-e842-47cf-9f45-4185789b59a8",
+  "url": "/catalog/trubnye-klyuchi/toptul"
+ },
+ {
+  "id": "7b3b2a1a-5c30-4531-87aa-58ea6f566867",
+  "url": "/catalog/trubnye-klyuchi/startul"
+ },
+ {
+  "id": "422be241-78e9-4824-967f-1bbbde4c7a97",
+  "url": "/catalog/passatizhi/king-tony"
+ },
+ {
+  "id": "69bdc8a9-11b5-4095-94b2-5054a7860b5d",
+  "url": "/catalog/passatizhi/startul"
+ },
+ {
+  "id": "6cdbb8ad-aea6-4670-b060-9865f393d6e5",
+  "url": "/catalog/bokorezy/king-tony"
+ },
+ {
+  "id": "69109aa2-87f4-4e3e-bda2-b21fb9b13c88",
+  "url": "/catalog/otvertki-krestoobraznye/toptul"
+ },
+ {
+  "id": "18018420-b692-40d4-a75c-2cdefd1e6d4c",
+  "url": "/catalog/otvertki-shlicevye/toptul"
+ },
+ {
+  "id": "05af660f-7072-49bb-99ab-79317851ed7c",
+  "url": "/catalog/tiski-strubciny-tiski-slesarnye/nordberg"
+ },
+ {
+  "id": "925574bf-5927-4268-9a26-65caff1b6fd1",
+  "url": "/catalog/slesarno-stolyarnyi-instrument-topory/startul"
+ },
+ {
+  "id": "a2f01226-d7ed-489e-a86e-e0905f73b780",
+  "url": "/catalog/nabory-otvertok/toptul"
+ },
+ {
+  "id": "a1e84a5b-ef65-433f-a01f-943d3054c784",
+  "url": "/catalog/klyuchi-ballonnye/king-tony"
+ },
+ {
+  "id": "b84f42d1-1fbe-4c94-93d4-1fad9a59183e",
+  "url": "/catalog/cepi-dlya-cepnyh-pil/eco"
+ },
+ {
+  "id": "965fe09c-b2e0-4e77-afee-660551facf8b",
+  "url": "/catalog/nasosy-i-nasosnye-stancii/eco"
+ },
+ {
+  "id": "11bad38f-9ea7-44bc-a1e7-818f3a1dad10",
+  "url": "/catalog/motonozhnicy-elektronozhnicy-kustorezy-vysotorezy/makita"
+ },
+ {
+  "id": "dfb4dc02-68c7-40c2-8929-644c3dd2855b",
+  "url": "/catalog/kultivatory-benzinovye-elektricheskie-akkumulyatornye/asilak"
+ },
+ {
+  "id": "06e80487-16f9-4235-bc4d-68e3ff7a0d93",
+  "url": "/catalog/kultivatory-benzinovye-elektricheskie-akkumulyatornye/fermer"
+ },
+ {
+  "id": "04f40b81-1651-4057-a8a4-f6079776a5b7",
+  "url": "/catalog/gazonokosilki/wortex"
+ },
+ {
+  "id": "59bae3bf-3d21-4255-bb8c-8326e2b531a2",
+  "url": "/catalog/gazonokosilki-elektro-i-ruchnye/makita"
+ },
+ {
+  "id": "2aaeed8e-9bef-494a-8667-92b678e2f5f0",
+  "url": "/catalog/trimmery/makita"
+ },
+ {
+  "id": "82c1425b-c678-41ef-b41a-570546a166ef",
+  "url": "/catalog/vozduhoduvki-akkumulyatornye-i-elektricheskie/makita"
+ },
+ {
+  "id": "a10a38c9-289d-479e-95d7-2586927a42bf",
+  "url": "/catalog/motokosy/eco"
+ },
+ {
+  "id": "01cbf3f2-1b00-4ef9-a8f8-7d48ee898cb6",
+  "url": "/catalog/apparaty-dlya-poluavtomaticheskoi-svarki-mig-mag-flux/solaris"
+ },
+ {
+  "id": "902f960f-b48d-4a1d-bbf9-c991134cbdd5",
+  "url": "/catalog/respiratory/rk"
+ },
+ {
+  "id": "5cccdf26-7af4-4ee5-9c8a-212c137e19c1",
+  "url": "/catalog/respiratory/jeta-safety"
+ },
+ {
+  "id": "9b6fd502-07d7-4a8e-9617-59fddf5ef900",
+  "url": "/catalog/respiratory/istok"
+ },
+ {
+  "id": "4270aa53-be69-4b90-9063-12f54c48be04",
+  "url": "/catalog/ochki/jeta-safety"
+ },
+ {
+  "id": "026c166f-51a5-4e6b-bd3a-ad51d7d7dcf5",
+  "url": "/catalog/perchatki-hozyaistvennye-i-promyshlennye/azri"
+ },
+ {
+  "id": "fce55b41-3f02-4e7d-bbfe-e59395be4ed5",
+  "url": "/catalog/kraski-laki-gruntovki-aerozolnye/solide"
+ },
+ {
+  "id": "de530994-e4c0-4e62-927e-2407211c0473",
+  "url": "/catalog/pena-montazhnaya/soudal"
+ },
+ {
+  "id": "c21be0ec-c252-4076-adfc-7b8e129aee62",
+  "url": "/catalog/shinomontazhnye-stanki/hofmann"
+ },
+ {
+  "id": "8d6ebe4d-3f8c-47ad-9f39-fabd1219d31e",
+  "url": "/catalog/balansirovochnye-stanki/storm"
+ },
+ {
+  "id": "a662d825-3d98-4501-828a-f78fda5dae34",
+  "url": "/catalog/balansirovochnye-stanki/nordberg"
+ },
+ {
+  "id": "9965783c-05ca-4e44-bcf1-01a31c8b8e51",
+  "url": "/catalog/gaikoverty-akkumulyatornye-udarnye/thorvik"
+ },
+ {
+  "id": "60067aa1-aa9e-471d-b7a9-8684c70f420e",
+  "url": "/catalog/elektroinstrumenty-bull-makita-wortex-fiolent-obshchestroitelnyi-instrument-ugloshlifmashiny-odnoruchnye-ugloshlifmashiny/makita"
+ },
+ {
+  "id": "078d611b-f57c-4658-b89d-9b05a712314d",
+  "url": "/catalog/elektroinstrumenty-bull-makita-wortex-fiolent-obshchestroitelnyi-instrument-ugloshlifmashiny-odnoruchnye-ugloshlifmashiny/wortex"
+ },
+ {
+  "id": "0e966568-042a-4066-817e-c0df1c0b6168",
+  "url": "/catalog/elektroinstrumenty-bull-makita-wortex-fiolent-obshchestroitelnyi-instrument-ugloshlifmashiny-odnoruchnye-ugloshlifmashiny/bull"
+ },
+ {
+  "id": "b597d350-4617-4d3e-bf48-da5785db7e4f",
+  "url": "/catalog/elektroinstrument-shlifovalnye-mashiny/milwaukee"
+ },
+ {
+  "id": "bb106054-e0b7-4011-b927-8e9d84fcb60d",
+  "url": "/catalog/elektroinstrument-perforatory/p-i-t"
+ },
+ {
+  "id": "524adf5d-8444-416d-9416-a9378595a211",
+  "url": "/catalog/vertikalnye-frezernye-mashiny/makita"
+ },
+ {
+  "id": "fd8c4c57-9d98-4069-95ae-570cad5d546e",
+  "url": "/catalog/vertikalnye-frezernye-mashiny/wortex"
+ },
+ {
+  "id": "31b32de4-0a68-4530-badd-b8923eb5caa7",
+  "url": "/catalog/cirkulyarnye-ruchnye-pily/makita"
+ },
+ {
+  "id": "288eeeca-22f6-4aa4-bd18-cd616a9c991b",
+  "url": "/catalog/cirkulyarnye-ruchnye-pily/wortex"
+ },
+ {
+  "id": "399784f0-df69-4938-92a8-2d587dc5c0ac",
+  "url": "/catalog/lobzikovye-pily/makita"
+ },
+ {
+  "id": "99f5395a-3bc6-464a-9dfc-1704b7e39ee1",
+  "url": "/catalog/elektroinstrumenty-bull-makita-wortex-fiolent-pilenie-torcovochnye-pily/makita"
+ },
+ {
+  "id": "301f6519-263e-4021-8dae-cf79c46dcc50",
+  "url": "/catalog/elektroinstrumenty-bull-makita-wortex-fiolent-pilenie-torcovochnye-pily/wortex"
+ },
+ {
+  "id": "acebeb7e-5f9e-44d6-b526-8119dd4871b0",
+  "url": "/catalog/akkumulyatornaya-tehnika-akkumulyatornye-dreli-shurupoverty/bull"
+ },
+ {
+  "id": "a9e8f45a-0cc3-4829-9f05-83fdd872a35f",
+  "url": "/catalog/dreli-dreli-udarnye/makita"
+ },
+ {
+  "id": "5b9f2e79-2815-4db2-b1ae-e6499635df2d",
+  "url": "/catalog/avtomaty/tdm"
+ },
+ {
+  "id": "9deeca8b-66a8-435d-9450-7147894027c0",
+  "url": "/catalog/svetodiodnye-lampy-led/jazzway"
+ },
+ {
+  "id": "feac86a4-8796-4844-9f3d-51191726c025",
+  "url": "/catalog/multimetry-i-tokoizmeritelnye-kleshchi/icartool"
+ },
+ {
+  "id": "bebc87d0-597e-42a2-8da2-dbeaf8e88442",
+  "url": "/catalog/otboinye-molotki/makita"
+ },
+ {
+  "id": "690ba28f-6f4f-41ee-85bd-bf2b0f277187",
+  "url": "/catalog/akkum-nozhnicy-sadovye-sekatory-nozhovki/makita"
+ },
+ {
+  "id": "71f22c41-a8aa-41dc-87d7-4f19a33567e2",
+  "url": "/catalog/elektroinstrument-shurupoverty/makita"
+ },
+ {
+  "id": "690d6c9a-76b8-4083-ad60-d7fdb316ec4d",
+  "url": "/catalog/pilnye-diski-dlya-cirkulyarnyh-pil-f254-260mm/makita"
+ },
+ {
+  "id": "b8286935-c930-41dc-b034-14cdba114312",
+  "url": "/catalog/sverla-universalnye/makita"
+ },
+ {
+  "id": "c5baaaf7-57c7-4b1c-bcfc-b47f224c0cda",
+  "url": "/catalog/shchetki-shliftarelki-dlya-drelei/makita"
+ },
+ {
+  "id": "66ecebba-ce38-4db4-b29c-9a83c931a416",
+  "url": "/catalog/elektroinstrument-perforatory/dewalt"
+ },
+ {
+  "id": "b265be1a-78fc-482f-8e71-7d16eca620ea",
+  "url": "/catalog/nabory-sverl-po-metallu/bosch"
+ },
+ {
+  "id": "6b516f18-fbdb-44db-9404-8730ffe51fdb",
+  "url": "/catalog/sverla-po-derevu/bosch"
+ },
+ {
+  "id": "ade9c228-9d91-4fe3-b816-a8ffe22f64b5",
+  "url": "/catalog/pilki-po-metallu-dlya-elektrich-nozhovok-sabelnyh-pil/bosch"
+ },
+ {
+  "id": "95e4a25c-874c-4c76-bc85-865347219ce3",
+  "url": "/catalog/pilki-po-derevu-s-gvozdyami-dlya-elektrich-nozhovok-sabelnyh-pil/bosch"
+ },
+ {
+  "id": "d940f23d-ed53-4d44-a6c2-315ed8dfdaf3",
+  "url": "/catalog/krugi-lepestkovye-f125mm/bosch"
+ },
+ {
+  "id": "dc51c7e1-b460-45b9-9a7a-2d63bcff5fe1",
+  "url": "/catalog/elektroinstrument-perforatory/wortex"
+ },
+ {
+  "id": "2f7962b1-0fc8-462e-82d4-ed3abff68bd0",
+  "url": "/catalog/obshchestroitelnyi-instrument-pylesosy/wortex"
+ },
+ {
+  "id": "04473e76-1256-412f-ab23-758bef24435a",
+  "url": "/catalog/stroitelnoe-oborudovanie-stanki/wortex"
+ },
+ {
+  "id": "10cb3cd8-1ead-4aa6-a08b-51913bba67fc",
+  "url": "/catalog/niveliry-lazernye-i-postroiteli-ploskostei/wortex"
+ },
+ {
+  "id": "416c25b3-5988-4610-932f-2de168cd8c36",
+  "url": "/catalog/akkumulyatornaya-tehnika-akkumulyatory/wortex"
+ },
+ {
+  "id": "74dccb08-da24-4cfa-afae-d20286ffb372",
+  "url": "/catalog/elektroinstrument-dreli/milwaukee"
+ },
+ {
+  "id": "40cfae42-eda5-4294-94ba-5ac6ca5539cb",
+  "url": "/catalog/elektroinstrument-otboinye-molotki/milwaukee"
+ },
+ {
+  "id": "d5ccdbac-c6c8-465c-a215-252310014222",
+  "url": "/catalog/koronki-burovye-dlya-perforatorov-sds-plus/milwaukee"
+ },
+ {
+  "id": "6bc9459f-7e1f-468a-9dc4-2eb1040e50f2",
+  "url": "/catalog/koronki-burovye-dlya-perforatorov-sds-plus/hilberg"
+ },
+ {
+  "id": "b8719197-8a00-41e0-a28c-d3b0e0874262",
+  "url": "/catalog/koronki-burovye-dlya-perforatorov-sds-plus/gepard"
+ },
+ {
+  "id": "bae27ad9-3a26-4204-8870-436bccacc57e",
+  "url": "/catalog/almaznye-krugi-cherepashka/trio-diamond"
+ },
+ {
+  "id": "5de8c47a-7fd5-4c4d-980c-a9a52e75623e",
+  "url": "/catalog/homuty-homut-chervyachnyi/jtc"
+ },
+ {
+  "id": "bc14aff2-798a-4a4e-ae63-1ce82571ca30",
+  "url": "/catalog/razreznye-klyuchi/jtc"
+ },
+ {
+  "id": "7b01a4e5-d1d5-4088-b949-a82d3aef3c02",
+  "url": "/catalog/shkafy-metallicheskie-buhgalterskie/praktik"
+ },
+ {
+  "id": "1322e32e-f2e8-4677-a599-cba36f5ae7de",
+  "url": "/catalog/shkafy-kartotechnye-metallicheskie/praktik"
+ },
+ {
+  "id": "377e9744-1efc-4d75-a090-814e4cadac22",
+  "url": "/catalog/stellazhi-metallicheskie-sborno-razbornye/praktik"
+ },
+ {
+  "id": "54c3fbd3-e468-4db5-89fb-684f14a73292",
+  "url": "/catalog/nabory-otvertok/startul"
+ },
+ {
+  "id": "413e4652-69ee-4cbb-b650-51a58e57ab53",
+  "url": "/catalog/tiski-strubciny-tiski-slesarnye/startul"
+ },
+ {
+  "id": "c561b94b-322e-4bae-8e74-3d6d9519ce99",
+  "url": "/catalog/bokorezy/startul"
+ },
+ {
+  "id": "aef541b3-40c6-40fc-9e85-64921c823c09",
+  "url": "/catalog/obshchestroitelnyi-instrument-zaklepochniki/startul"
+ },
+ {
+  "id": "47eeae54-876e-45e6-ac21-44aa6fc47f5a",
+  "url": "/catalog/izolenta-skotch-lenty/startul"
+ },
+ {
+  "id": "20e882e9-6e44-4e5d-a255-a7badb857729",
+  "url": "/catalog/krugi-otreznye-i-obdirochnye-f-180-mm/lugaabrasiv"
+ },
+ {
+  "id": "b153ca0c-fb39-42bc-8ae0-4732ea1db34f",
+  "url": "/catalog/krugi-otreznye-i-obdirochnye-f-150-mm/lugaabrasiv"
+ },
+ {
+  "id": "fe86efa5-23a9-49b1-90a7-a319747c7ce0",
+  "url": "/catalog/gaikoverty-akkumulyatornye-udarnye/nordberg"
+ },
+ {
+  "id": "ec8f1803-b749-4f36-8cb1-26b5cab60238",
+  "url": "/catalog/shinomontazhnye-stanki/atis"
+ },
+ {
+  "id": "805758de-fb5a-4f71-a2f1-52d9a8cd852e",
+  "url": "/catalog/instrument-gaikoverty-1-2-1-4-3-8/rockforce"
+ },
+ {
+  "id": "b27506f7-9474-4900-9044-5405826e6b9a",
+  "url": "/catalog/golovki-torcovye-1-2-udarnye-glubokie/rockforce"
+ },
+ {
+  "id": "09fe63c0-e6f5-471a-bbe3-e2e95906dc98",
+  "url": "/catalog/otvertki-udarnye/rockforce"
+ },
+ {
+  "id": "da272dbf-d317-4c82-81be-a0adb5cf4860",
+  "url": "/catalog/instrument-gaikoverty-3-4-1-1-1-2/rockforce"
+ },
+ {
+  "id": "b65d1dba-1ee8-41b4-a475-c8f6c531e2a0",
+  "url": "/catalog/izmeritelnyi-dinamometricheskie-klyuchi-1-2/rockforce"
+ },
+ {
+  "id": "643caaad-effa-42f1-b78f-a925dacdbe85",
+  "url": "/catalog/golovki-torcovye-1-2-udarnye-korotkie/forsage"
+ },
+ {
+  "id": "84ce4198-8c1b-4ad0-a3fd-b6a1b344771e",
+  "url": "/catalog/shinomontazhnoe-klyuchi-balonnye/forsage"
+ },
+ {
+  "id": "5537f34b-09f7-4202-999d-9f3797c6662e",
+  "url": "/catalog/klyuchi-spline/king-tony"
+ },
+ {
+  "id": "85d9084d-2c18-42f6-877b-a6c15e5ed728",
+  "url": "/catalog/golovki-dlya-shurupoverta/king-tony"
+ },
+ {
+  "id": "e96fb3d6-d99a-412a-bd6d-7b615d79b080",
+  "url": "/catalog/multimetry-i-tokoizmeritelnye-kleshchi/yupiter"
+ },
+ {
+  "id": "e1ee62a3-e901-4e9b-9b94-fba34e384b64",
+  "url": "/catalog/homuty-homut-dlya-krepleniya-santehnicheskih-trub/starfix"
+ },
+ {
+  "id": "c41d86e5-cb6e-461a-8ef3-b07cb208c2fd",
+  "url": "/catalog/semniki-sharovyh-opor/king-tony"
+ },
+ {
+  "id": "223235af-f7ca-4b9e-942a-7a421d9133b4",
+  "url": "/catalog/ruletki-mernye-lenty/milwaukee"
+ }
+]
