@@ -23,6 +23,14 @@ const WITH_SIZES = [
   'gaika-shestigrannaya-din-934-prochnost-6', 'gaika-shestigrannaya-din-934-prochnost-8', 'gaika-so-stopornym-kolcom-din-985',
   'shaiba-ploskaya-din-125', 'shaiba-uvelichennaya-din-9021', 'shaiba-grover-din-127',
   'vint-s-vnutrennim-shestigrannikom-din-912', 'vint-s-potainoi-golovkoi-din-965', 'vint-s-polusfericheskoi-golovkoi-din-7985',
+  'elektroinstrumenty-bull-makita-wortex-fiolent-pilenie-torcovochnye-pily',
+  'uglovye-shlifmashiny-bolgarki', 'elektroinstrumenty-bull-makita-wortex-fiolent-obshchestroitelnyi-instrument-ugloshlifmashiny', 'akkumulyatornaya-tehnika-akkumulyatornye-ugloshlifmashiny', 'akkumulyatornye-ushm',
+  'elektroinstrument-shurupoverty', 'akkumulyatornaya-tehnika-akkumulyatornye-dreli-shurupoverty', 'akkumulyatornaya-tehnika-akkumulyatornye-shurupoverty', 'akkumulyatornaya-tehnika-akkumulyatornye-udarnye-dreli-shurupoverty',
+  'elektroinstrument-gaikoverty', 'gaikoverty-akkumulyatornye-udarnye', 'akkumulyatornaya-tehnika-akkumulyatornye-gaikoverty',
+  'elektroinstrument-perforatory', 'akkumulyatornye-perforatory',
+  'cirkulyarnye-ruchnye-pily', 'akkumulyatornye-cirkulyarnye-pily', 'elektropily',
+  'podkatnye-gidravlicheskie-domkraty',
+  'dvuhstoechnye-podemniki',
 ]
 
 /** Разделы, где к инструменту сразу нужны обороты и подача. */

@@ -209,4 +209,75 @@ describe('buildSizePages', () => {
     ]);
     expect(liters.text.join(' ')).toContain('около 100 л воздуха');
   });
+
+  const slugsOf = (names: string[]) => {
+    // По пять копий: страница открывается с пяти позиций.
+    const found = buildSizePages(
+      items(names.flatMap((name) => Array<string>(5).fill(name))),
+    );
+    return found.map((page) => page.slug).sort();
+  };
+
+  it.each([
+    [
+      'Торцовочная пила WORTEX MS 2116 LMO в коробке 1700 Вт, 210 мм, глубина до 65 мм, ширина до 340 мм, лазер',
+      ['torcovochnye-pily-210-mm', 'torcovochnye-pily-s-protyazhkoi'],
+    ],
+    [
+      'Торцовочная пила WORTEX MS 2516 LO в коробке 1500 Вт, 255 мм, глубина до 80 мм, ширина до 115 мм, лазер',
+      ['torcovochnye-pily-255-mm'],
+    ],
+    [
+      'Одноручная углошлифмашина MAKITA GA 5030 R в коробке',
+      ['bolgarki-125-mm'],
+    ],
+    ['Двуручная углошлифмашина MAKITA GA 9020 в коробке', ['bolgarki-230-mm']],
+    [
+      'Аккумуляторная дрель-шуруповерт MAKITA LXT DDF 482 Z в коробке',
+      ['shurupoverty-18v', 'shurupoverty-bez-akkumulyatora'],
+    ],
+    // «1500 Н*м» и «18 В» — не квадрат 1".
+    [
+      'Аккумуляторный ударный гайковерт BULL SC 1801 в коробке XLTpro SOLO бесщеточный, 18 В, 1000 Н*м, 3/4"',
+      ['gaikoverty-besshchetochnye', 'gaikoverty-elektricheskie-3-4'],
+    ],
+    [
+      'Домкрат подкатной гидравлический 2.5т низкопрофильный (h min 89мм, h max 359мм)',
+      ['domkraty-podkatnye-2-5-tonny', 'domkraty-podkatnye-nizkoprofilnye'],
+    ],
+    [
+      'Подъёмник двухстоечный LAUNCH TLT240SB, 380V, 4 тонны',
+      ['podemniki-dvuhstoechnye-4-tonny'],
+    ],
+    // Запчасти, оснастка и соседние виды инструмента не примешиваются.
+    ['Кнопка к гайковерту ударному электрическому F-03071', []],
+    [
+      'Аккумуляторная угловая дрель-шуруповерт MAKITA LXT DDA 450 ZK в кейсе',
+      [],
+    ],
+    ['Двухстоечный подъёмник LAUNCH TLT245ATL, 380V, 4.5 тонны', []],
+    [
+      'Аккумуляторная циркулярная пила по металлу MAKITA LXT DCS 552 Z, 165 мм',
+      [],
+    ],
+  ])('инструмент по параметру: %s', (name, slugs) => {
+    expect(slugsOf([name])).toEqual([...slugs].sort());
+  });
+
+  it('инструмент: таблица по маркам, длина SEO-полей', () => {
+    const [page] = buildSizePages(
+      ['Wortex', 'BULL', 'BULL', 'BULL', 'Wortex', 'BULL'].map((brand, i) => ({
+        id: `g${i}`,
+        name: `Одноручная углошлифмашина ${brand} ${i} в коробке, 125 мм`,
+        stockQuantity: 0,
+        brand,
+      })),
+    );
+    expect(page.table?.rows).toEqual([
+      ['BULL', '4 позиции'],
+      ['Wortex', '2 позиции'],
+    ]);
+    expect(page.seoTitle.length).toBeLessThanOrEqual(65);
+    expect(page.seoDescription.length).toBeLessThanOrEqual(160);
+  });
 });

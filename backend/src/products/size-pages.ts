@@ -1,6 +1,7 @@
 import { receiverPage, voltagePage } from './compressor-pages';
 import { crownPage } from './crown-pages';
 import { FASTENER_READERS } from './fastener-pages';
+import { POWER_TOOL_READERS } from './power-tool-pages';
 import { tapDrill, toolPairs } from './relations/tool-pairs';
 import {
   COARSE,
@@ -36,7 +37,15 @@ export type SizeFamily =
   | 'studs'
   | 'rivetNuts'
   | 'crowns'
-  | 'compressors';
+  | 'compressors'
+  | 'miterSaws'
+  | 'grinders'
+  | 'drivers'
+  | 'wrenches'
+  | 'hammers'
+  | 'circularSaws'
+  | 'trolleyJacks'
+  | 'twoPostLifts';
 export type SizePage = Facts & { slug: string; ids: string[] };
 
 /** Семейства: название и разделы каталога, где стоят ссылки на страницы. */
@@ -130,6 +139,61 @@ export const SIZE_FAMILIES: Record<
   rivetNuts: {
     title: 'Резьбовые заклёпки по резьбе',
     categories: ['zaklepki', 'zaklepka-rezbovaya-cilindricheskii-bortik'],
+  },
+  miterSaws: {
+    title: 'Торцовочные пилы по диску и типу',
+    categories: [
+      'elektroinstrumenty-bull-makita-wortex-fiolent-pilenie-torcovochnye-pily',
+    ],
+  },
+  grinders: {
+    title: 'Болгарки по диаметру и типу',
+    categories: [
+      'uglovye-shlifmashiny-bolgarki',
+      'elektroinstrumenty-bull-makita-wortex-fiolent-obshchestroitelnyi-instrument-ugloshlifmashiny',
+      'akkumulyatornaya-tehnika-akkumulyatornye-ugloshlifmashiny',
+      'akkumulyatornye-ushm',
+    ],
+  },
+  drivers: {
+    title: 'Шуруповёрты по напряжению и типу',
+    categories: [
+      'elektroinstrument-shurupoverty',
+      'akkumulyatornaya-tehnika-akkumulyatornye-dreli-shurupoverty',
+      'akkumulyatornaya-tehnika-akkumulyatornye-shurupoverty',
+      'akkumulyatornaya-tehnika-akkumulyatornye-udarnye-dreli-shurupoverty',
+    ],
+  },
+  wrenches: {
+    title: 'Гайковёрты по квадрату и питанию',
+    categories: [
+      'elektroinstrument-gaikoverty',
+      'gaikoverty-akkumulyatornye-udarnye',
+      'akkumulyatornaya-tehnika-akkumulyatornye-gaikoverty',
+    ],
+  },
+  hammers: {
+    title: 'Аккумуляторные перфораторы по типу',
+    categories: [
+      'elektroinstrument-perforatory',
+      'akkumulyatornye-perforatory',
+    ],
+  },
+  circularSaws: {
+    title: 'Циркулярные пилы по диску',
+    categories: [
+      'cirkulyarnye-ruchnye-pily',
+      'akkumulyatornye-cirkulyarnye-pily',
+      'elektropily',
+    ],
+  },
+  trolleyJacks: {
+    title: 'Подкатные домкраты по грузоподъёмности',
+    categories: ['podkatnye-gidravlicheskie-domkraty'],
+  },
+  twoPostLifts: {
+    title: 'Двухстоечные подъёмники по грузоподъёмности',
+    categories: ['dvuhstoechnye-podemniki'],
   },
 };
 
@@ -610,6 +674,7 @@ const READERS: SizeReader[] = [
   receiverPage,
   voltagePage,
   ...FASTENER_READERS,
+  ...POWER_TOOL_READERS,
 ];
 
 /** «m10» из bolty-m10: по нему связаны болты, гайки, шайбы и метчики. */

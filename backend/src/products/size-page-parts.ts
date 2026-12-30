@@ -9,6 +9,8 @@ export type SizeItem = {
   name: string;
   stockQuantity: number;
   specs?: SizeSpecs;
+  /** Есть у электроинструмента: таблица страницы — по маркам. */
+  brand?: string;
 };
 
 export type Table = { head: string[]; rows: string[][] };

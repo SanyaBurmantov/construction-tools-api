@@ -27,7 +27,7 @@ export class SizePagesService {
 
   private all() {
     return this.pages.get(async () => {
-      const [rows, compressors] = await Promise.all([
+      const [rows, compressors, tools] = await Promise.all([
         this.prisma.product.findMany({
           where: {
             status: 'PUBLISHED',
@@ -39,9 +39,10 @@ export class SizePagesService {
           select: { id: true, name: true, stockQuantity: true },
         }),
         this.compressors(),
+        this.powerTools(),
       ]);
       return buildSizePages(
-        [...rows, ...compressors].map((row) => ({
+        [...rows, ...compressors, ...tools].map((row) => ({
           ...row,
           stockQuantity: row.stockQuantity ?? 0,
         })),
@@ -79,6 +80,29 @@ export class SizePagesService {
         productSpecs.map((spec) => [spec.specification.name, spec.value]),
       ),
     }));
+  }
+
+  /** Названия начинаются по-разному, поэтому берётся ветка целиком. */
+  private async powerTools() {
+    const rows = await this.prisma.product.findMany({
+      where: {
+        status: 'PUBLISHED',
+        stockStatus: 'in_stock',
+        category: {
+          OR: ['elektroinstrument', 'podemnoe-oborudovanie'].flatMap((key) => [
+            { pathKey: key },
+            { pathKey: { startsWith: `${key}/` } },
+          ]),
+        },
+      },
+      select: {
+        id: true,
+        name: true,
+        stockQuantity: true,
+        brand: { select: { name: true } },
+      },
+    });
+    return rows.map(({ brand, ...row }) => ({ ...row, brand: brand?.name }));
   }
 
   /** Все страницы по семействам; `category` — только для этого раздела. */
