@@ -1,0 +1,38 @@
+[
+ {
+  "id": "fae7671a-e4b4-4f2f-b603-de5d3a2a05df",
+  "slug": "akkum-perforator-makita-lxt-dhr-202-z-v-kor-dhr202z",
+  "specs": {
+   "Макс. энергия удара (Дж)": "43709"
+  },
+  "new": {
+   "Макс. энергия удара (Дж)": "2"
+  }
+ },
+ {
+  "id": "c4993c89-fce6-486e-b648-79e711c81ecf",
+  "slug": "akkum-lobzik-makita-lxt-djv-186-z-v-kor-djv186z",
+  "specs": {
+   "Габариты ДxШxВ, см": "23.2 x 10 x 19.6"
+  },
+  "new": {
+   "Габариты ДxШxВ, см": "25.7 x 8.1 x 19.6"
+  }
+ },
+ {
+  "id": "d734af3f-d288-49f6-9c9d-4c58ad3638ef",
+  "slug": "akkum-lobzik-makita-djv185z-v-kor",
+  "specs": {
+   "Габариты ДxШxВ, см": "23.2 x 10 x 19.6"
+  },
+  "new": {
+   "Габариты ДxШxВ, см": "25.9 x 7.7 x 18.3"
+  }
+ },
+ {
+  "id": "b48dddce-e67f-4a0d-b43d-8b14eda19714",
+  "slug": "akkum-termovozduhoduvka-makita-xgt-as-001-gz-kor-as001gz",
+  "name": "Аккумуляторная термовоздуходувка MAKITA XGT AS 001 GZ в коробке",
+  "new": "Аккумуляторная воздуходувка MAKITA XGT AS 001 GZ в коробке"
+ }
+]
