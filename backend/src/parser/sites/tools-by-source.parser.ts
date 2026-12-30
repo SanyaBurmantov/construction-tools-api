@@ -956,8 +956,4 @@ export class ToolsByParserService extends SupplierQueueParser {
     parsed.hash = '';
     return parsed.toString();
   }
-
-  private clean(value: string) {
-    return value.replace(/\s+/g, ' ').trim();
-  }
 }

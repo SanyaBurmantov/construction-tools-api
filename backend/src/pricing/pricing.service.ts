@@ -1,4 +1,4 @@
-import { Injectable, Logger } from '@nestjs/common';
+import { Injectable } from '@nestjs/common';
 import { PricingRule } from '@prisma/client';
 import { pickBestOffer } from '../offers/best-offer';
 import { PrismaService } from '../prisma/prisma.service';
@@ -25,7 +25,6 @@ export type PricingDecision = {
 
 @Injectable()
 export class PricingService {
-  private readonly logger = new Logger(PricingService.name);
   private readonly rulesCache = new TtlValue<PricingRule[]>(RULES_CACHE_TTL_MS);
   private readonly parentsCache = new TtlValue<Map<string, string | null>>(
     PARENTS_CACHE_TTL_MS,

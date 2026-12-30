@@ -127,13 +127,3 @@ export async function redirectOldSlug(
 }
 
 /** Moves a product to a new URL, leaving a 301 on the old one. */
-export async function moveProductSlug(
-  db: Db,
-  productId: string,
-  from: string,
-  to: string,
-) {
-  if (from === to) return;
-  await db.product.update({ where: { id: productId }, data: { slug: to } });
-  await redirectOldSlug(db, productId, from, to);
-}

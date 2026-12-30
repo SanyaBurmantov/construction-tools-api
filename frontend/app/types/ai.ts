@@ -238,12 +238,6 @@ export type AiExplain = {
   messages: Array<{ role: string, content: string }>
 }
 
-/** The admin's instruction, as the wizard and the template editor hold it. */
-export type AiInstruction = {
-  general: string
-  fieldTexts: Record<string, string>
-}
-
 /** Phrases of two words or more in quotes — the same rule as backend `ai-phrases.ts`. */
 export function quotedPhrases(texts: string[]): string[] {
   const found = new Set<string>()

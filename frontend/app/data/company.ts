@@ -22,11 +22,6 @@ export const company = {
   telegramHref: 'https://t.me/+375298135797'
 } as const
 
-/** true, если в реквизитах остались незаполненные заглушки */
-export const companyHasPlaceholders = Object.values(company).some(
-  value => value.startsWith('[')
-)
-
 /**
  * Поля, которые всё ещё содержат заглушку. Выводятся в админке, чтобы
  * квадратные скобки не уезжали в прод молча: эти значения видны покупателю

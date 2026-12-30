@@ -55,16 +55,6 @@ export class DocumentsService {
   }
 
   /** Whether the storefront may offer the invoice link for this order now. */
-  async invoiceAvailable(order: {
-    paymentMethod: string;
-    payerName: string | null;
-    status: string;
-  }) {
-    return (
-      DocumentsService.isInvoiceable(order) &&
-      (await this.seller.invoiceReady())
-    );
-  }
 
   /**
    * The requisites this order's invoice carries. Frozen into the order the

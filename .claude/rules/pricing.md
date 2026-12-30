@@ -8,6 +8,10 @@ paths:
 
 PricingService owns the storefront price: rules, rounding, MANUAL mode, price history.
 
+**Prices are as they should be** (owner, 2026-12-30): price and stock follow the
+supplier on a schedule, and that is the intended behaviour. Don't audit, «fix»
+or propose changes to them unless asked.
+
 - **Pricing / margin engine** (`pricing/`). Supplier cost lives in
   `Product.costPrice` — the most expensive in-stock offer of the card
   (`offers/best-offer.ts`, owner 2026-11-23; see `catalog-identity.md`);

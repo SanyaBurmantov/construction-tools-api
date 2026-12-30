@@ -59,9 +59,6 @@ export class OffersService {
   ) {}
 
   /** Best available supplier cost for a product (see `pickBestOffer`). */
-  async bestOfferCost(productId: string): Promise<number | null> {
-    return (await this.bestOffer(productId))?.price ?? null;
-  }
 
   private async bestOffer(productId: string) {
     const offers = await this.prisma.sourceProduct.findMany({

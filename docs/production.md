@@ -34,10 +34,9 @@ cp .env.prod.example .env.prod
 - `PUBLIC_ORIGIN`: `https://<DOMAIN>`.
 - `DB_PASSWORD`: long random password.
 - `ADMIN_TOKEN`: long random admin token (service header `x-admin-token` only).
-- `ADMIN_LOGIN` / `ADMIN_PASSWORD`: optional — the initial admin account the API
-  creates on first boot. Defaults are `admin` / `test-111`, so sign in at
-  `/admin` with those and **change the password in `/admin/users` immediately**;
-  set `ADMIN_PASSWORD` here to deploy with your own from the start.
+- `ADMIN_LOGIN` / `ADMIN_PASSWORD`: the initial admin account the API creates on
+  first boot (login `admin` by default). In production there is no default
+  password: without `ADMIN_PASSWORD` no account is created.
 - Keep `PARSER_CRON_ENABLED=false` for the first deploy; after a parser preview
   switch the sources on in `/admin/parsing` (a value saved there wins over the
   environment).
@@ -142,10 +141,10 @@ a release on an S3 outage); the watchdog alerts when the last verified upload
 is older than 26 h. Restore from S3:
 
 ```bash
-curl --aws-sigv4 "aws:amz:us-east-1:s3" --user "$S3_BACKUP_ACCESS_KEY:$S3_BACKUP_SECRET_KEY" \
-  "$S3_BACKUP_ENDPOINT/$S3_BACKUP_BUCKET?list-type=2&prefix=daily/"      # list
-curl --aws-sigv4 "aws:amz:us-east-1:s3" --user "$S3_BACKUP_ACCESS_KEY:$S3_BACKUP_SECRET_KEY" \
-  -o backup.sql.gz "$S3_BACKUP_ENDPOINT/$S3_BACKUP_BUCKET/daily/<name>.sql.gz"
+curl --aws-sigv4 "aws:amz:us-east-1:s3" --user "${S3_BACKUP_ACCESS_KEY:-$S3_ACCESS_KEY}:${S3_BACKUP_SECRET_KEY:-$S3_SECRET_KEY}" \
+  "${S3_BACKUP_ENDPOINT:-$S3_ENDPOINT}/$S3_BACKUP_BUCKET?list-type=2&prefix=daily/"      # list
+curl --aws-sigv4 "aws:amz:us-east-1:s3" --user "${S3_BACKUP_ACCESS_KEY:-$S3_ACCESS_KEY}:${S3_BACKUP_SECRET_KEY:-$S3_SECRET_KEY}" \
+  -o backup.sql.gz "${S3_BACKUP_ENDPOINT:-$S3_ENDPOINT}/$S3_BACKUP_BUCKET/daily/<name>.sql.gz"
 ```
 
 then restore `backup.sql.gz` as above. (`S3_BACKUP_ENDPOINT` / `_ACCESS_KEY` /

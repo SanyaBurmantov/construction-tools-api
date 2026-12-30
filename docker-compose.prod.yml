@@ -10,8 +10,8 @@ x-backend-environment: &backend-environment
   NODE_ENV: production
   ADMIN_TOKEN: ${ADMIN_TOKEN:?ADMIN_TOKEN is required}
   # Начальная учётка администратора создаётся на первом старте, если
-  # активных админов нет. Пароль — ADMIN_PASSWORD, а если он пуст —
-  # зашитый начальный: admin / test-111 (сменить сразу после входа).
+  # активных админов нет. Пароль — ADMIN_PASSWORD; если он
+  # пуст, на проде учётка не создаётся.
   ADMIN_LOGIN: ${ADMIN_LOGIN:-admin}
   ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
   # Срок жизни сессии аккаунта (HttpOnly-cookie или Authorization: Bearer), в сутках.

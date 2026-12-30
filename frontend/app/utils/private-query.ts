@@ -13,8 +13,6 @@
  */
 const key = (path: string, name: string) => `private-query:${path}:${name}`
 
-export const PRIVATE_QUERY_PARAMS = ['token', 'id'] as const
-
 export function stashPrivateParam(path: string, name: string, value: string) {
   writeJson(key(path, name), value, 'session')
 }

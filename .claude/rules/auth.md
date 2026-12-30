@@ -111,7 +111,9 @@ Accounts, the session cookie, CSRF, sign-in limits and TOTP, the SEO role, Admin
   **The first admin is created at boot** by `auth/admin-bootstrap.service.ts`
   when no active ADMIN exists: login `ADMIN_LOGIN` (default `admin`), password
   `ADMIN_PASSWORD` or, when that is unset, the committed
-  `INITIAL_ADMIN_PASSWORD` (`test-111`) — so the first sign-in is known in
+  `INITIAL_ADMIN_PASSWORD` (`test-111`) locally; in
+  production no `ADMIN_PASSWORD` means no account (the repository is
+  public) — so the first sign-in is known in
   advance instead of having to be looked up in `.env.prod`. That is the
   trade-off on purpose: a known initial password, changed from inside
   `/admin/users` after the first login. `ADMIN_TOKEN` is **not** a password

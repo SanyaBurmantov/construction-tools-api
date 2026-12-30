@@ -214,11 +214,18 @@ function readOwn(
       throw new PriceListFormatError(
         `Цена товара «${name}» не похожа на число: ${priceText}`,
       );
+    // «10 шт» читалось как 0 и молча снимало товар с продажи.
+    const quantityText = textOf(cells[columns.quantity]);
+    const quantity = numberOf(cells[columns.quantity]);
+    if (quantityText && quantity == null)
+      throw new PriceListFormatError(
+        `Количество товара «${name}» не похоже на число: ${quantityText}`,
+      );
     result.push({
       sku,
       name,
       path: section.split('>').map((part) => part.trim()),
-      quantity: Math.floor(numberOf(cells[columns.quantity]) ?? 0),
+      quantity: Math.floor(quantity ?? 0),
       dealerPrice: null,
       retailPrice: price,
     });
