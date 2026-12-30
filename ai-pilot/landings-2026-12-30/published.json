@@ -798,5 +798,85 @@
  {
   "id": "223235af-f7ca-4b9e-942a-7a421d9133b4",
   "url": "/catalog/ruletki-mernye-lenty/milwaukee"
+ },
+ {
+  "id": "f5fe2899-d75d-47e3-9e85-c4785048d240",
+  "url": "/catalog/nabory-instrumentov/ombra"
+ },
+ {
+  "id": "62fb3ec9-e249-46d2-a2bb-22d4f826db4d",
+  "url": "/catalog/nabory-instrumentov/thorvik"
+ },
+ {
+  "id": "7813399d-9e16-4298-8269-b0413859a810",
+  "url": "/catalog/nabory-instrumentov/arsenal"
+ },
+ {
+  "id": "61a9b3f5-14cb-47a6-afe4-d05182010719",
+  "url": "/catalog/verstaki-slesarnye/praktik"
+ },
+ {
+  "id": "3ace8322-fbc2-4a3b-af22-0eab977ce9ad",
+  "url": "/catalog/avtomobilnye-avtoskanery/launch"
+ },
+ {
+  "id": "321b3f58-1480-4c7a-b7a1-f6eec90f335d",
+  "url": "/catalog/pnevmaticheskie-kraskopulty-dlya-pokraski-avtomobilya/jeta-pro"
+ },
+ {
+  "id": "6d62e838-d0bd-41f9-8d66-839c8611f7d9",
+  "url": "/catalog/svarochnye-apparaty/jasic"
+ },
+ {
+  "id": "b48f84f0-e244-451e-a47f-daa462727ce3",
+  "url": "/catalog/ultrazvukovye-vanny/oda-servis"
+ },
+ {
+  "id": "853cf09a-4f33-462b-8678-4be10a7d35d6",
+  "url": "/catalog/golovki/makita"
+ },
+ {
+  "id": "cd74a87d-75db-45df-a5a6-049e066f9157",
+  "url": "/catalog/nabory-elektroinstrumentov/milwaukee"
+ },
+ {
+  "id": "6731da42-79f5-428b-a934-1bd29b595686",
+  "url": "/catalog/okrasochnye-apparaty/yokiji"
+ },
+ {
+  "id": "194cd7f7-1b50-4c3e-898f-805855c55fc5",
+  "url": "/catalog/dinamometricheskie-klyuchi/licota"
+ },
+ {
+  "id": "b2faacf2-da5c-4315-b639-bc79a3daf33b",
+  "url": "/catalog/shkafy-arhivnye/praktik"
+ },
+ {
+  "id": "afcf6d8c-4fd7-4a1a-a0fc-5ecdd2fb5098",
+  "url": "/catalog/golovki/bosch"
+ },
+ {
+  "id": "bbbdd1dc-dc59-4f1b-9db8-bf10fd470b0e",
+  "url": "/catalog/metallicheskie-shkafy-dlya-odezhdy/praktik"
+ },
+ {
+  "id": "1a4c6317-d7a6-4acf-a5a4-4f3b6362a709",
+  "url": "/catalog/nabory-osnastki/makita"
+ },
+ {
+  "id": "bf4fd939-e2db-4baf-984e-dc410b5740fb",
+  "url": "/catalog/osnastka-dlya-mnogofunkcionalnogo-instrumenta/bosch"
+ },
+ {
+  "id": "ff03a0cf-8b0c-4e23-aa82-030238a8cfa6",
+  "url": "/catalog/bokorezy/jonnesway"
+ },
+ {
+  "id": "0ca35cfc-cd27-4383-860a-a5ec3bf55c8e",
+  "url": "/catalog/razvodnye-klyuchi/jonnesway"
+ },
+ {
+  "id": "00872527-d9a5-4a84-b0fd-f59f556fdba1",
+  "url": "/catalog/instrumentalnye-yashchiki/king-tony"
  }
 ]
