@@ -4,16 +4,17 @@ import { useRequestListStore } from '~/stores/request-list'
 import { parseCsvRows, parsePurchaseRows, parsePurchaseText, type RequestLine } from '~/utils/purchase-list'
 import { packRequest, requestCsv, unpackRequest } from '~/utils/request-link'
 import { copyText } from '~/utils/clipboard'
+import { readPdfRows } from '~/utils/read-pdf'
 import { readXlsxRows } from '~/utils/xlsx-rows'
 
 /**
- * «Заявка списком»: снабженец вставляет артикулы или прикладывает Excel, сайт
+ * «Заявка списком»: снабженец вставляет артикулы или прикладывает Excel или PDF, сайт
  * находит товары — дальше корзина, КП или сообщение менеджеру. Файл читается
  * в браузере, на сервер уходят только строки.
  */
 usePageSeo({
   title: 'Заявка списком — подбор инструмента по артикулам и Excel',
-  description: 'Вставьте список артикулов или загрузите Excel: сайт найдёт товары, покажет цены и наличие, соберёт корзину и коммерческое предложение.',
+  description: 'Вставьте список артикулов или загрузите Excel или PDF: сайт найдёт товары, покажет цены и наличие, соберёт корзину и коммерческое предложение.',
   path: '/zayavka',
 })
 
@@ -52,6 +53,7 @@ const rows = ref<ResultRow[]>([])
 const busy = ref(false)
 const progress = ref('')
 const error = ref('')
+const notice = ref('')
 
 /** Русский Excel сохраняет .csv в windows-1251. */
 async function readTextFile(file: File): Promise<string> {
@@ -72,18 +74,24 @@ async function onFile(event: Event) {
   input.value = ''
   if (!file) return
   error.value = ''
+  notice.value = ''
   if (file.size > MAX_FILE_BYTES) {
     error.value = 'Файл больше 5 МБ — оставьте в нём только список или вставьте строки в поле.'
     return
   }
   try {
-    const lines = /\.xlsx$/i.test(file.name)
+    const isPdf = /\.pdf$/i.test(file.name)
+    const lines = isPdf
+      ? parsePurchaseRows(await readPdfRows(await file.arrayBuffer()))
+      : /\.xlsx$/i.test(file.name)
       ? parsePurchaseRows(await readXlsxRows(await file.arrayBuffer()))
       : /\.(?:csv|txt)$/i.test(file.name)
         ? parseTextFile(await readTextFile(file))
         : null
     if (!lines) {
-      error.value = 'Подходят файлы .xlsx, .csv и .txt. Старый .xls сохраните как .xlsx или скопируйте строки в поле.'
+      error.value = 'Подходят файлы .xlsx, .pdf, .csv и .txt. Старый .xls сохраните как .xlsx или скопируйте строки в поле.'
+    } else if (isPdf && !lines.length) {
+      error.value = 'В этом PDF нет текста — похоже, это скан. Отправьте его менеджеру в Viber, Telegram или на почту: посчитаем по нему.'
     } else if (!lines.length) {
       error.value = 'В файле не нашлось строк со списком. Проверьте, что он на первом листе.'
     } else {
@@ -91,10 +99,14 @@ async function onFile(event: Event) {
       text.value = lines.map(line => [line.code ?? '', line.name, line.quantity].join('\t')).join('\n')
       if (lines.some(line => line.code)) text.value = `Артикул\tНаименование\tКол-во\n${text.value}`
       else text.value = lines.map(line => `${line.name} — ${line.quantity} шт`).join('\n')
-      await search()
+      // В PDF нет ячеек, колонки угаданы по расстояниям: сначала смотрит человек.
+      if (isPdf) {
+        rows.value = []
+        notice.value = `Прочитали строк: ${lines.length}. Проверьте количество и единицы, лишнее удалите — и нажмите «Найти товары».`
+      } else await search()
     }
   } catch {
-    error.value = 'Не удалось прочитать файл. Скопируйте строки из Excel и вставьте в поле.'
+    error.value = 'Не удалось прочитать файл. Скопируйте из него строки и вставьте в поле.'
   }
 }
 
@@ -102,6 +114,7 @@ async function search() {
   const lines = parsePurchaseText(text.value)
   error.value = lines.length ? '' : 'Вставьте список: по одному товару в строке.'
   if (error.value || busy.value) return
+  notice.value = ''
   busy.value = true
   rows.value = []
   let checked = 0
@@ -167,6 +180,31 @@ const missing = computed(() =>
 )
 const buyable = computed(() => chosen.value.filter(item => item.price != null && item.price > 0))
 const total = computed(() => buyable.value.reduce((sum, item) => sum + item.price! * item.quantity, 0))
+
+/** «Не забыли?»: к державке — пластины, к болтам — гайки и шайбы. */
+type Hint = { title: string, for: string, products: MatchedProduct[] }
+const hints = ref<Hint[]>([])
+const answered = ref(new Set<string>())
+const openHints = computed(() => hints.value.filter(hint => !answered.value.has(hint.title)))
+const chosenIds = computed(() => (busy.value ? '' : [...new Set(chosen.value.map(item => item.id))].join()))
+watch(chosenIds, async (ids) => {
+  if (!ids) {
+    hints.value = []
+    return
+  }
+  try {
+    const found = await $fetch<Hint[]>(`${apiBase}/cart/forgotten`, { method: 'POST', body: { ids: ids.split(',') } })
+    if (ids === chosenIds.value) hints.value = found
+  } catch {
+    // Подсказка необязательна: без неё заявка работает как раньше.
+    hints.value = []
+  }
+})
+
+function addHint({ title, for: target, products }: Hint) {
+  answered.value.add(title)
+  rows.value.push({ name: `${title} (к ${target})`.slice(0, 200), quantity: 1, status: 'choose', products, selected: products.length === 1 ? products[0]!.id : null })
+}
 
 const options = (row: ResultRow) => [
   ...row.products.map(product => ({
@@ -270,8 +308,8 @@ async function quote() {
     <header class="head">
       <h1>Заявка списком</h1>
       <p>
-        Вставьте артикулы или названия, скопируйте ячейки из Excel или загрузите файл. Найдём товары,
-        покажем цены, соберём корзину и КП. Чего нет на сайте — подберёт менеджер.
+        Вставьте артикулы или названия, скопируйте ячейки таблицы или загрузите файл Excel или PDF. Найдём товары,
+        покажем цены, соберём корзину и КП. Файл читается на вашем устройстве. Чего нет на сайте — подберёт менеджер.
       </p>
     </header>
 
@@ -285,12 +323,13 @@ async function quote() {
         />
       </UiField>
       <UiAlert v-if="error" tone="danger">{{ error }}</UiAlert>
+      <UiAlert v-else-if="notice" tone="info">{{ notice }}</UiAlert>
       <div class="form-actions">
         <UiButton type="submit" size="lg" :loading="busy">Найти товары</UiButton>
         <label class="file">
           <UiIcon name="upload" :size="18" />
-          Загрузить Excel
-          <input type="file" accept=".xlsx,.csv,.txt" :disabled="busy" @change="onFile">
+          Загрузить Excel или PDF
+          <input type="file" accept=".xlsx,.pdf,.csv,.txt" :disabled="busy" @change="onFile">
         </label>
         <span v-if="progress" class="progress" aria-live="polite">{{ progress }}</span>
       </div>
@@ -345,6 +384,17 @@ async function quote() {
           <UiButton @click="toCart">Добавить в корзину</UiButton>
           <UiButton variant="secondary" :loading="quoteLoading" @click="quote">Скачать КП (PDF)</UiButton>
         </div>
+      </section>
+
+      <section v-if="openHints.length && !busy" class="card">
+        <h2>Не забыли?</h2>
+        <ul class="hints">
+          <li v-for="hint in openHints" :key="hint.title">
+            <span><strong>{{ hint.title }}</strong> — к «{{ hint.for }}»</span>
+            <UiButton size="sm" variant="secondary" @click="addHint(hint)">Добавить</UiButton>
+            <UiButton size="sm" variant="ghost" @click="answered.add(hint.title)">Не нужно</UiButton>
+          </li>
+        </ul>
       </section>
 
       <!-- Пока идёт поиск, в списке не все строки: отправлять и сохранять рано. -->
@@ -525,5 +575,26 @@ async function quote() {
   .result-actions strong {
     width: 100%;
   }
+}
+
+.hints {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+  gap: var(--space-3);
+  list-style: none;
+}
+
+.hints li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.hints span {
+  flex: 1 1 260px;
+  font-size: var(--text-sm);
 }
 </style>

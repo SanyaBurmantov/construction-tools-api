@@ -15,7 +15,7 @@ import { ListMatchService } from './list-match.service';
 import { ServerCartService } from './server-cart.service';
 import { ValidateCartDto } from './dto/validate-cart.dto';
 import { CartItemsDto } from './dto/server-cart.dto';
-import { MatchListDto } from './dto/match-list.dto';
+import { ForgottenPartsDto, MatchListDto } from './dto/match-list.dto';
 import { AuthGuard } from '../auth/auth.guard';
 import { CurrentUser } from '../auth/current-user.decorator';
 import type { AuthenticatedUser } from '../auth/auth.service';
@@ -49,6 +49,14 @@ export class CartController {
   @HttpCode(200)
   matchList(@Body() dto: MatchListDto) {
     return this.listMatch.match(dto);
+  }
+
+  /** «Не забыли?»: пластины к державке, гайки и шайбы к болтам. */
+  @Throttle({ default: { limit: 60, ttl: 10 * 60 * 1000 } })
+  @Post('forgotten')
+  @HttpCode(200)
+  forgotten(@Body() dto: ForgottenPartsDto) {
+    return this.listMatch.forgotten(dto.ids);
   }
 
   /* ---- The signed-in account's stored cart ----------------------------- */

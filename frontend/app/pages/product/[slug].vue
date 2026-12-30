@@ -515,6 +515,7 @@ useHead(() => {
               />
             </ClientOnly>
             <StorefrontWriteManager :text="managerText" />
+            <StorefrontContactLine :text="managerText" :subject="`Вопрос: ${product.name}`" />
             <a href="#similar" class="unavailable-similar">Похожие товары в наличии ↓</a>
             <div class="secondary-actions">
               <button
@@ -575,6 +576,7 @@ useHead(() => {
             <div class="write-box">
               <p>Написать менеджеру — название и артикул уже в сообщении</p>
               <StorefrontWriteManager :text="managerText" />
+              <StorefrontContactLine :text="managerText" :subject="`Вопрос: ${product.name}`" />
             </div>
             <ProductCutterAdvice
               v-if="product.orderNote"
@@ -609,7 +611,13 @@ useHead(() => {
               </button>
 
               <ClientOnly>
-                <ProductAskManager :product-id="product.id" :product-name="product.name" :in-stock="inStock" />
+                <ProductQuote v-if="canBuy" :product-id="product.id" :quantity="quantity" />
+                <ProductAskManager
+                  :product-id="product.id"
+                  :product-name="product.name"
+                  :in-stock="inStock"
+                  :quantity="quantity"
+                />
               </ClientOnly>
             </div>
 

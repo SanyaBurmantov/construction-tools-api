@@ -51,7 +51,7 @@ function parseTextLine(raw: string): RequestLine | null {
 type Columns = { code: number, name: number, quantity: number }
 
 /** Строка заголовков таблицы: «Артикул | Наименование | Кол-во». */
-function headerColumns(row: string[]): Columns | null {
+export function headerColumns(row: string[]): Columns | null {
   const find = (re: RegExp) => row.findIndex(cell => re.test(cell))
   const columns = {
     code: find(/артикул|^арт\.?$|^код|sku/i),

@@ -15,12 +15,14 @@ const MAX_DRAFT = 1200
 /** «(5 шт в зип-локе)», «(уп. 20 кг)» в названии: продаётся упаковкой (как `packs.ts` на бэкенде). */
 const PACK = /\(\s*(?:к-т|компл\.?|упак\.?|уп\.?)?\s*\d+(?:[.,]\d+)?\s*(?:шт|кг)(?![а-яё])/iu
 
+export const packUnit = (name: string) => (PACK.test(name) ? 'уп.' : 'шт.')
+
 function itemLine(item: MessageItem): string {
   const sku = item.sku?.trim()
   const parts = [
     item.name.trim(),
     sku && !item.name.toLowerCase().includes(sku.toLowerCase()) ? `, арт. ${sku}` : '',
-    item.quantity ? ` — ${item.quantity} ${PACK.test(item.name) ? 'уп.' : 'шт.'}` : '',
+    item.quantity ? ` — ${item.quantity} ${packUnit(item.name)}` : '',
   ]
   return parts.join('')
 }
@@ -62,4 +64,9 @@ export function messengerLinks(text: string, viberHref: string, telegramHref: st
     viber: `${viberHref}&draft=${draft}`,
     telegram: `${telegramHref}?text=${draft}`,
   }
+}
+
+/** Письмо с тем же черновиком: снабженцу привычнее почта. */
+export function mailLink(text: string, mailHref: string, subject: string): string {
+  return `${mailHref}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`
 }

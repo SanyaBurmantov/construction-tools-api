@@ -6,10 +6,15 @@ import { type Pack, parsePack } from '../products/relations/packs';
 import { withoutPlaceholderImages } from '../common/utils/product-images';
 import { mapWithConcurrency } from '../common/utils/run-with-concurrency';
 import type { MatchListDto } from './dto/match-list.dto';
+import { missingParts } from './forgotten-parts';
 import { listCodes } from './list-codes';
 
 /** Сколько вариантов показать, когда артикул не дал один товар. */
 const CANDIDATES = 5;
+/** Подсказок «не забыли?» на заявку: длинный перечень никто не читает. */
+const MAX_HINTS = 4;
+/** Фасовок одной гайки бывает восемь: от пакетика до коробки. */
+const HINT_CANDIDATES = 8;
 
 export type MatchedProduct = {
   id: string;
@@ -88,6 +93,35 @@ export class ListMatchService {
         };
       return { status: exact ? 'exact' : 'choose', products };
     });
+  }
+
+  /** Чего к товарам заявки не хватает; нет в наличии — не предлагаем. */
+  async forgotten(ids: string[]) {
+    const chosen = await this.prisma.product.findMany({
+      where: { id: { in: ids }, status: 'PUBLISHED' },
+      select: { id: true, name: true },
+    });
+    const byId = new Map(chosen.map((product) => [product.id, product.name]));
+    const names = ids.flatMap((id) => byId.get(id) ?? []);
+    const hints = await mapWithConcurrency(
+      missingParts(names).slice(0, MAX_HINTS),
+      2,
+      async (part) => {
+        const rows = await this.prisma.$queryRaw<{ id: string }[]>`
+          SELECT "id" FROM "Product"
+          WHERE "name" LIKE ${`${part.prefix}%`} AND "name" ~ ${part.pattern}
+            AND "status" = 'PUBLISHED' AND "stockStatus" = 'in_stock'
+          ORDER BY "priceValue" NULLS LAST, "stockQuantity" DESC NULLS LAST, "id"
+          LIMIT ${HINT_CANDIDATES}`;
+        const cards = await this.cards(rows.map((row) => row.id));
+        return {
+          title: part.title,
+          for: part.for,
+          products: rows.flatMap((row) => cards.get(row.id) ?? []),
+        };
+      },
+    );
+    return hints.filter((hint) => hint.products.length);
   }
 
   /** Выражение совпадает с индексом Product_sku_normalized_idx (search.md). */

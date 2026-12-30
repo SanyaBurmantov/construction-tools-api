@@ -118,15 +118,20 @@ export class QuestionDto extends ContactFields {
   @IsUUID()
   productId?: string;
 
-  @ApiProperty()
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @Transform(emptyToUndefined)
   @IsString()
   @Length(2, 120)
-  contactName!: string;
+  contactName?: string;
 
-  @ApiProperty()
+  /** Телефон или e-mail — хотя бы одно, проверяет `createQuestion`. */
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @Transform(emptyToUndefined)
   @IsString()
   @Length(5, 32)
-  phone!: string;
+  phone?: string;
 
   @ApiProperty()
   @IsString()

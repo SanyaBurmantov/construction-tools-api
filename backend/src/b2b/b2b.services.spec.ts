@@ -120,6 +120,15 @@ describe('LeadsService', () => {
     expect(create).not.toHaveBeenCalled();
   });
 
+  it('needs a phone or an e-mail to answer to', async () => {
+    const { service, create } = leadsService();
+    await expect(
+      service.createQuestion({ message: 'Есть аналог?' }),
+    ).rejects.toThrow(/телефон или e-mail/);
+    await service.createQuestion({ email: 'a@b.by', message: 'Есть аналог?' });
+    expect(create).toHaveBeenCalledTimes(1);
+  });
+
   it('refuses past the per-IP daily budget', async () => {
     const { service } = leadsService(20);
     await expect(

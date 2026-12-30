@@ -1,4 +1,5 @@
 import {
+  BadRequestException,
   HttpException,
   HttpStatus,
   Injectable,
@@ -169,6 +170,8 @@ export class LeadsService {
    */
   async createQuestion(dto: QuestionDto, userId?: string, ip?: string) {
     if (dto.website?.trim()) return { ok: true };
+    if (!dto.phone && !dto.email)
+      throw new BadRequestException('Укажите телефон или e-mail для ответа');
     const product = dto.productId
       ? await this.prisma.product.findUnique({
           where: { id: dto.productId },

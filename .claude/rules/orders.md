@@ -196,6 +196,22 @@ Checkout and terms of sale, organisations-only mode, cart re-pricing and server 
   its button puts it — with the quantity — into `stores/request-list.ts`
   (localStorage), and `/zayavka` opens with that list, keeps edits in it and
   sends it. A list opened by a link never replaces the visitor's own.
+  **PDF** (30.12, `utils/read-pdf.ts` → `utils/pdf-rows.ts`): read in the
+  browser by pdf.js, loaded only when a PDF is chosen. A PDF has no cells, only
+  text with coordinates, so columns are guessed from the gaps — the list goes
+  into the field for a check and is not searched by itself. A scan has no text
+  and says so. Check changes on real files (a table with a two-line header,
+  wrapped names, two pages), not only on invented coordinates.
+  **«Не забыли?»** (30.12, `cart/forgotten-parts.ts`, `POST /cart/forgotten`):
+  inserts for a holder, collets for a chuck, a drill for a tap, a nut and a
+  washer for a hex bolt — same thread, same material, a nut of the bolt's
+  strength class or higher. Exact pairs only and only what is in stock; fine
+  pitch gets no hint. The buyer picks the item, nothing is added by itself.
+- **A question from the card** (30.12, `askManager.vue`) takes a phone **or** an
+  e-mail in one field (`utils/contact.ts`; `createQuestion` refuses neither)
+  and the quantity chosen on the card. Don't add fields back and don't promise
+  an answer time. «Скачать КП» on the card (`productQuote.vue`) asks for the
+  organisation and contact but works without them.
 - **Placing an order** is one function for checkout and the invoice panel
   (`composables/usePlaceOrder.ts`). The idempotency key belongs to the cart's
   lines and the account: another cart is another order. Only the ordered lines

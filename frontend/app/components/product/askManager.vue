@@ -9,6 +9,7 @@ const props = defineProps<{
   productId?: string
   productName?: string
   inStock?: boolean
+  quantity?: number
   /** Готовый список вместо товара: корзина, избранное, заявка списком. */
   list?: string
   /** A full button instead of the quiet text link (the «нет в наличии» page). */
@@ -22,38 +23,29 @@ const open = ref(false)
 const toast = useAppToast()
 const { user, authFetch, errorMessage } = useAuth()
 
-const form = reactive({
-  contactName: '',
-  phone: '',
-  email: '',
-  companyName: '',
-  message: '',
-  website: '',
-})
+const form = reactive({ contact: '', companyName: '', message: '', website: '' })
 const consent = ref(false)
 const sending = ref(false)
 const error = ref('')
 
+/** Вопрос, написанный самим человеком, заготовкой не затираем. */
+const edited = ref(false)
+
 function start() {
   error.value = ''
-  const account = user.value
-  if (account) {
-    form.contactName ||= account.name || ''
-    form.phone ||= account.phone || ''
-    form.email ||= account.email || ''
-    form.companyName ||= account.companyName || ''
-  }
-  // Список прикладывается сам, поле — для примечания: срок, адрес, аналоги.
-  if (!props.list) form.message ||= props.inStock
-    ? 'Нужно N шт. — подтвердите наличие и срок поставки.'
+  form.contact ||= user.value?.phone || user.value?.email || ''
+  form.companyName ||= user.value?.companyName || ''
+  // Количество берём с карточки. Список прикладывается сам, поле — для примечания.
+  if (!props.list && !edited.value) form.message = props.inStock
+    ? `Нужно ${props.quantity ?? 1} ${packUnit(props.productName ?? '')} Подтвердите цену, наличие и срок.`
     : 'Когда будет в наличии? Если долго — подберите, пожалуйста, аналог.'
   open.value = true
 }
 
 async function send() {
   error.value = ''
-  if (form.contactName.trim().length < 2) error.value = 'Укажите имя'
-  else if (form.phone.trim().length < 5) error.value = 'Укажите телефон'
+  const contact = parseContact(form.contact)
+  if (!contact) error.value = 'Укажите телефон или e-mail — куда ответить'
   else if (!props.list && form.message.trim().length < 2) error.value = 'Напишите вопрос'
   else if (!consent.value) error.value = 'Дайте согласие на обработку персональных данных'
   // Обрезать молча нельзя: менеджер посчитал бы не всю заявку.
@@ -68,9 +60,7 @@ async function send() {
       method: 'POST',
       body: {
         productId: props.productId,
-        contactName: form.contactName.trim(),
-        phone: form.phone.trim(),
-        email: form.email.trim() || undefined,
+        ...contact,
         companyName: form.companyName.trim() || undefined,
         message,
         website: form.website || undefined,
@@ -79,7 +69,8 @@ async function send() {
     })
     reachGoal('lead')
     open.value = false
-    toast.success(`${props.list ? 'Заявка отправлена' : 'Вопрос отправлен'} — менеджер перезвонит в рабочее время`)
+    edited.value = false
+    toast.success(`${props.list ? 'Заявка отправлена' : 'Вопрос отправлен'} — менеджер ответит в рабочее время`)
   } catch (err) {
     error.value = errorMessage(err, 'Не удалось отправить. Позвоните нам — ответим сразу.')
   } finally {
@@ -96,30 +87,22 @@ async function send() {
   </UiButton>
   <button v-else type="button" class="ask" @click="start">
     <UiIcon name="alert" :stroke-width="1.8" />
-    {{ inStock ? 'Уточнить наличие и срок' : 'Подобрать аналог' }}
+    {{ inStock ? 'Задать вопрос' : 'Подобрать аналог' }}
   </button>
 
   <UiModal v-model:open="open" :title="list ? 'Заявка менеджеру' : 'Вопрос менеджеру'">
     <!-- ym-*: Webvisor records neither the phone typed here nor its keys. -->
     <form class="ask-form ym-hide-content ym-disable-keys" novalidate @submit.prevent="send">
-      <p class="about">{{ list ? 'Список приложим к заявке. Менеджер посчитает цены и сроки и перезвонит.' : productName }}</p>
+      <p class="about">{{ list ? 'Список приложим к заявке. Менеджер посчитает цены и сроки и ответит.' : productName }}</p>
       <UiAlert v-if="error" tone="danger">{{ error }}</UiAlert>
-      <div class="grid">
-        <UiField label="Имя" required for="ask-name">
-          <UiInput id="ask-name" v-model="form.contactName" autocomplete="name" />
-        </UiField>
-        <UiField label="Телефон" required for="ask-phone">
-          <UiInput id="ask-phone" v-model="form.phone" type="tel" autocomplete="tel" />
-        </UiField>
-        <UiField label="E-mail" for="ask-email">
-          <UiInput id="ask-email" v-model="form.email" type="email" autocomplete="email" />
-        </UiField>
-        <UiField label="Организация" for="ask-company">
-          <UiInput id="ask-company" v-model="form.companyName" autocomplete="organization" />
-        </UiField>
-      </div>
       <UiField :label="list ? 'Примечание' : 'Вопрос'" :required="!list" for="ask-message">
-        <UiTextarea id="ask-message" v-model="form.message" :rows="3" :maxlength="2000" />
+        <UiTextarea id="ask-message" v-model="form.message" :rows="3" :maxlength="2000" @input="edited = true" />
+      </UiField>
+      <UiField label="Телефон или e-mail" required for="ask-contact">
+        <UiInput id="ask-contact" v-model="form.contact" />
+      </UiField>
+      <UiField v-if="list" label="Организация" for="ask-company">
+        <UiInput id="ask-company" v-model="form.companyName" autocomplete="organization" />
       </UiField>
       <!-- Honeypot: off-screen, only a bot fills it. -->
       <input v-model="form.website" class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -167,12 +150,6 @@ async function send() {
   margin: 0;
   color: var(--text-muted);
   font-size: var(--text-sm);
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: var(--space-4);
 }
 
 .hp {

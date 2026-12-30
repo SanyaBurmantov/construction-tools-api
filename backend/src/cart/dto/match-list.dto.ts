@@ -6,6 +6,7 @@ import {
   IsArray,
   IsOptional,
   IsString,
+  IsUUID,
   MaxLength,
   ValidateNested,
 } from 'class-validator';
@@ -34,4 +35,14 @@ export class MatchListDto {
   @ValidateNested({ each: true })
   @Type(() => MatchListLineDto)
   lines!: MatchListLineDto[];
+}
+
+/** Строк в заявке — до 300 (`MAX_REQUEST_LINES` на странице). */
+export class ForgottenPartsDto {
+  @ApiProperty({ type: [String], description: 'Товары, выбранные в заявке' })
+  @IsArray()
+  @ArrayMinSize(1)
+  @ArrayMaxSize(300)
+  @IsUUID(undefined, { each: true })
+  ids!: string[];
 }
