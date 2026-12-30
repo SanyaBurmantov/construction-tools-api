@@ -29,12 +29,16 @@ pause=${WARM_PAUSE_SECONDS:-0.3}
 
 # The sitemap first: its snapshot (55k+ URLs) lives in the frontend's memory,
 # so the first request after a release takes 20-60 s — a crawler gave up on it.
+# The frontend waits for the API 60 s at most and then answers 503 without
+# keeping anything, and right after a restart the box is busy — hence the
+# retries: the API finishes its list meanwhile, and the next try is quick.
 # Not a page: outside the page cap and with its own time limit.
-if t=$(curl -s -o /dev/null -w '%{http_code} in %{time_total} s' --max-time 180 -A 'gost-warmup' "$base/sitemap.xml"); then
-  echo "Warm-up: sitemap $t"
-else
-  echo "Warm-up: sitemap did not answer in 180 s" >&2
-fi
+for try in 1 2 3 4 5; do
+  result=$(curl -s -o /dev/null -w '%{http_code} in %{time_total} s' --max-time 180 -A 'gost-warmup' "$base/sitemap.xml") || true
+  echo "Warm-up: sitemap, try $try: $result"
+  [[ "$result" == 200* ]] && break
+  sleep 15
+done
 
 # The page list from the public API. python3 is on the host; jq is not.
 # -I: no user site, no current directory on the import path.
