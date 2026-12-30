@@ -24,6 +24,7 @@ const { openSettings } = useCookieConsent()
         <h2>Покупателям</h2>
         <NuxtLink to="/catalog">Все товары</NuxtLink>
         <NuxtLink to="/podbor">Подбор по размеру</NuxtLink>
+        <NuxtLink to="/masterskaya">Мастерская</NuxtLink>
         <NuxtLink to="/brand">Бренды</NuxtLink>
         <NuxtLink to="/spravochnik">Справочник ГОСТ и DIN</NuxtLink>
         <NuxtLink to="/stati">Статьи</NuxtLink>
