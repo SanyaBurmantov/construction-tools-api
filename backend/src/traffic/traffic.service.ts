@@ -147,7 +147,7 @@ export class TrafficService {
    */
   async contacts(now = new Date()) {
     const since = new Date(now.getTime() - 30 * 86_400_000);
-    const people = `count(DISTINCT (coalesce("visitorId", id), date_trunc('day', "createdAt")))`;
+    const people = `count(DISTINCT (coalesce("visitorId", id), date_trunc('day', "createdAt" ${MINSK})))`;
     const group = (column: string) =>
       this.prisma.$queryRawUnsafe<Array<{ key: string; people: bigint }>>(
         `SELECT coalesce(${column}, 'не определён') AS key, ${people} AS people

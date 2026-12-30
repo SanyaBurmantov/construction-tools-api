@@ -56,14 +56,18 @@ export class ListMatchService {
       const ids = [
         ...new Set(line.codes.flatMap((code) => byCode.get(code) ?? [])),
       ];
-      if (ids.length) return { ids, exact: ids.length === 1 };
-      if (line.term.length < 2) return { ids: [], exact: false };
+      if (ids.length) return { ids, exact: ids.length === 1, bySku: true };
+      if (line.term.length < 2) return { ids: [], exact: false, bySku: false };
       const ranked = await this.products.rankedMatchIds(line.term);
-      return { ids: (ranked ?? []).slice(0, CANDIDATES), exact: false };
+      return {
+        ids: (ranked ?? []).slice(0, CANDIDATES),
+        exact: false,
+        bySku: false,
+      };
     });
 
     const cards = await this.cards(found.flatMap((line) => line.ids));
-    return found.map(({ ids, exact }, index) => {
+    return found.map(({ ids, exact, bySku }, index) => {
       const products = ids
         .map((id) => cards.get(id))
         .filter((card): card is MatchedProduct => Boolean(card))
@@ -75,7 +79,9 @@ export class ListMatchService {
       const named = products.filter((product) =>
         listCodes(undefined, product.name).some((code) => codes.includes(code)),
       );
-      if (!exact && named.length)
+      // Один артикул у двух товаров — выбирает человек, даже если в названии
+      // он стоит только у одного.
+      if (!bySku && named.length)
         return {
           status: named.length === 1 ? 'exact' : 'choose',
           products: named,

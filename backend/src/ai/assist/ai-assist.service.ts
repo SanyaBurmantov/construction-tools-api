@@ -11,6 +11,7 @@ import {
   AiSuggestion,
   AiSuggestionKind,
   AiSuggestionStatus,
+  AiTaskItemStatus,
   AiTaskStatus,
   Prisma,
 } from '@prisma/client';
@@ -85,6 +86,8 @@ const AUTOPILOT_TEXT_FIELDS = [
   'seoTitle',
   'seoDescription',
 ];
+/** A card the checks refused is offered to the autopilot again after this. */
+const AUTOPILOT_RETRY_MS = 90 * 86_400_000;
 
 export type StepResult = {
   /** `idle`: nothing to do (the job rests); `limit`: today's limit is spent. */
@@ -344,12 +347,26 @@ export class AiAssistService {
         note: 'ждёт окончания прошлой задачи',
       };
 
+    const tried = await this.prisma.aiTaskItem.findMany({
+      where: {
+        task: { createdBy: ASSIST_ACTOR },
+        status: { in: [AiTaskItemStatus.UNCHANGED, AiTaskItemStatus.REVERTED] },
+        updatedAt: { gte: new Date(Date.now() - AUTOPILOT_RETRY_MS) },
+      },
+      orderBy: { updatedAt: 'desc' },
+      select: { entityId: true },
+      // Prisma binds every id of `notIn` as a parameter; Postgres takes 32 767.
+      take: 20_000,
+    });
     const rows = await this.prisma.product.findMany({
       // «No AI text yet» — not «no AI lock at all»: the categorize job locks
       // `categoryId`, and such a product still needs its texts.
       where: {
         status: 'PUBLISHED',
         NOT: { aiLockedFields: { hasSome: AUTOPILOT_TEXT_FIELDS } },
+        // A card whose texts were all refused stays without a lock and would
+        // be paid for again every day.
+        id: { notIn: tried.map((item) => item.entityId) },
       },
       orderBy: [{ listingRank: 'desc' }, { createdAt: 'desc' }, { id: 'asc' }],
       select: { id: true },

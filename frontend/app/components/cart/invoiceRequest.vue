@@ -1,8 +1,7 @@
 <script setup lang="ts">
-import { cartProducts, ecommerce, reachGoal } from '~/utils/metrika'
 import { useCartStore } from '~/stores/cart'
 import { company } from '~/data/company'
-import { knownUpsellSource, type DeliveryMethod, type Order } from '~/types/api'
+import type { DeliveryMethod } from '~/types/api'
 import type { CompanyRequisitesModel } from '~/utils/requisites'
 
 /**
@@ -19,8 +18,8 @@ const cart = useCartStore()
 // too — the order used to go out at full price.
 const promo = usePromoCode()
 const toast = useAppToast()
-const { user, authFetch, errorMessage } = useAuth()
-const cartValidation = useCartValidation()
+const { user, errorMessage } = useAuth()
+const placeOrder = usePlaceOrder()
 
 const payer = reactive<CompanyRequisitesModel>({ companyName: '', taxId: '' })
 const form = reactive({
@@ -40,6 +39,7 @@ const { terms, deliveryFor } = useOrderTerms()
 const goodsTotal = computed(() => Math.max(0, cart.totalPrice - promo.discount.value))
 const deliveryHint = (method: 'COURIER' | 'POST') => {
   const cost = deliveryFor(method, true, goodsTotal.value)
+  if (promo.freeDelivery.value) return 'бесплатно (по промокоду)'
   return cost ? `${cost} BYN` : `бесплатно (от ${terms.freeDeliveryCompanyFrom} BYN)`
 }
 const belowMinimum = computed(() => cart.totalPrice < terms.minCompany)
@@ -94,44 +94,21 @@ async function submit() {
   if (error.value) return
   submitting.value = true
   try {
-    const order = await authFetch<Pick<Order, 'id'>>('/orders', {
-      method: 'POST',
-      body: {
-        items: cart.items.map(item => ({ productId: item.productId, quantity: item.quantity, upsellSource: knownUpsellSource(item.upsellSource) })),
-        customerName: form.contactName.trim(),
-        customerPhone: form.phone.trim(),
-        customerEmail: form.email.trim(),
-        comment: form.comment.trim() || undefined,
-        deliveryMethod: form.deliveryMethod,
-        deliveryAddress: form.deliveryMethod === 'PICKUP' ? undefined : form.deliveryAddress.trim(),
-        paymentMethod: 'INVOICE',
-        payerName: payer.companyName.trim(),
-        payerTaxId: payer.taxId.trim(),
-        promoCode: promo.appliedCode.value || undefined,
-        expectedItemsTotal: cart.totalPrice,
-        attribution: getAttribution(),
-        // Same key on a retry → the order already created, not a second one.
-        idempotencyKey: checkoutAttemptKey(),
-      },
-    })
-    reachGoal('order', { order_price: cart.totalPrice, currency: 'BYN' })
-    reachGoal('order_invoice', { order_price: cart.totalPrice, currency: 'BYN' })
-    ecommerce('purchase', cartProducts(cart.items), order.id)
-    cart.clear()
-    promo.clear()
-    open.value = false
-    // The id never enters the URL — analytics records URLs (utils/private-query.ts).
-    finishCheckoutAttempt()
-    stashPrivateParam('/checkout/success', 'id', order.id)
-    await navigateTo('/checkout/success')
-  } catch (err) {
-    const status = (err as { statusCode?: number }).statusCode ?? (err as { status?: number }).status
-    if (status === 409) {
-      await cartValidation.validate()
+    const placed = await placeOrder({
+      customerName: form.contactName.trim(),
+      customerPhone: form.phone.trim(),
+      customerEmail: form.email.trim(),
+      comment: form.comment.trim() || undefined,
+      deliveryMethod: form.deliveryMethod,
+      deliveryAddress: form.deliveryMethod === 'PICKUP' ? undefined : form.deliveryAddress.trim(),
+      payerName: payer.companyName.trim(),
+      payerTaxId: payer.taxId.trim(),
+    }, () => { open.value = false })
+    if (!placed) {
       open.value = false
       toast.warning('Цены в корзине изменились — проверьте суммы и запросите счёт ещё раз')
-      return
     }
+  } catch (err) {
     error.value = errorMessage(err, 'Не удалось выставить счёт. Попробуйте ещё раз или позвоните нам.')
   } finally {
     submitting.value = false

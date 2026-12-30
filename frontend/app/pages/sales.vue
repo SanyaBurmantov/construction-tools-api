@@ -13,7 +13,7 @@ const SORT_OPTIONS = [
   { value: 'rating', label: 'По рейтингу' },
 ]
 
-const page = computed(() => Math.max(1, Number(route.query.page) || 1))
+const page = computed(() => pageNumber(route.query.page))
 if (import.meta.server && page.value > MAX_CATALOG_PAGE) {
   throw createError({ statusCode: 404, statusMessage: 'Страница не найдена', fatal: true })
 }

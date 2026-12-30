@@ -327,6 +327,30 @@ describe('ServerCartService.merge', () => {
     expect(createCalls).toEqual([]);
   });
 
+  it('takes new lines only while there is room for them', async () => {
+    const full = Array.from({ length: 299 }, (_, i) => ({
+      productId: `s${i}`,
+      quantity: 1,
+      product: product({ id: `s${i}` }),
+    }));
+    const { service, createCalls } = buildService({
+      stored: full,
+      catalogue: [product({ id: 'n1' }), product({ id: 'n2' })],
+    });
+
+    const cart = await service.merge('u1', {
+      items: [
+        { productId: 'n1', quantity: 1 },
+        { productId: 'n2', quantity: 1 },
+      ],
+    });
+
+    expect(createCalls.map((line) => line.productId)).toEqual(['n1']);
+    expect(cart.dropped).toEqual([
+      { productId: 'n2', name: null, reason: 'limit' },
+    ]);
+  });
+
   it('is a plain read when the browser cart is empty', async () => {
     const { service, createCalls, updateCalls, deleteManyCalls } = buildService(
       {

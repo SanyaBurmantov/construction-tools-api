@@ -94,6 +94,47 @@ describe('AiService.revert', () => {
     });
   });
 
+  it('keeps the lock when the restored text is an earlier task’s', async () => {
+    const { service, prisma, productUpdate } = build({
+      items: [
+        {
+          id: 'i2',
+          entityId: 'p1',
+          status: AiTaskItemStatus.APPLIED,
+          changes: { seoTitle: { old: 'Задача A', new: 'Задача B' } },
+        },
+      ],
+      product: {
+        id: 'p1',
+        slug: 'drel',
+        name: 'Дрель',
+        seoTitle: 'Задача B',
+        aiLockedFields: ['seoTitle'],
+      },
+    });
+    prisma.aiTaskItem.findMany
+      .mockResolvedValueOnce([
+        {
+          id: 'i2',
+          entityId: 'p1',
+          changes: { seoTitle: { old: 'Задача A', new: 'Задача B' } },
+        },
+      ])
+      .mockResolvedValueOnce([
+        { changes: { seoTitle: { old: 'Поставщик', new: 'Задача A' } } },
+      ]);
+
+    await service.revert('t2');
+
+    expect(productUpdate).toHaveBeenCalledWith({
+      where: { id: 'p1' },
+      data: expect.objectContaining({
+        seoTitle: 'Задача A',
+        aiLockedFields: ['seoTitle'],
+      }),
+    });
+  });
+
   // The rename moved the URL; the revert moves it back and leaves a 301 on
   // the AI one, and tells Yandex about both.
   it('moves the URL back with the name', async () => {
@@ -191,6 +232,7 @@ describe('AiService: the admin’s quoted phrase reaches the card', () => {
       aiTask: {
         update: jest.fn(() => Promise.resolve({})),
         updateMany: jest.fn(() => Promise.resolve({ count: 1 })),
+        count: jest.fn(() => Promise.resolve(1)),
       },
       aiTaskItem: {
         findMany: jest.fn(() =>

@@ -63,7 +63,7 @@ export type CatalogNormalizeReport = {
 export class CatalogNormalizerService {
   private readonly logger = new Logger(CatalogNormalizerService.name);
   private running: Promise<unknown> | null = null;
-  private runningDry = false;
+  private runningLabel = '';
 
   constructor(
     private readonly specs: SpecNormalizerService,
@@ -87,43 +87,40 @@ export class CatalogNormalizerService {
     options: { dryRun?: boolean } = {},
   ): Promise<CatalogNormalizeReport> {
     const dryRun = options.dryRun ?? false;
-    return this.exclusive(dryRun, `full${dryRun ? ' (dry)' : ''}`, () =>
+    return this.exclusive(`full${dryRun ? ' (dry)' : ''}`, () =>
       this.execute(dryRun),
     );
   }
 
   /** One pass on its own (admin buttons), under the same lock as `run`. */
   runStep(step: 'specs' | 'categories', dryRun: boolean) {
-    return this.exclusive<unknown>(
-      dryRun,
-      `${step}${dryRun ? ' (dry)' : ''}`,
-      () =>
-        step === 'specs'
-          ? this.specs.normalize(dryRun)
-          : this.categories.normalize(dryRun),
+    return this.exclusive<unknown>(`${step}${dryRun ? ' (dry)' : ''}`, () =>
+      step === 'specs'
+        ? this.specs.normalize(dryRun)
+        : this.categories.normalize(dryRun),
     );
   }
 
   /**
-   * Same-mode callers join the run in progress. A *different* mode waits for
-   * it and then runs: joining a dry run used to hand the nightly cron a
+   * The same pass asked for twice joins the run in progress. A *different* one
+   * waits for it and then runs: a full pass joining a single step skipped
+   * everything but that step, and joining a dry run used to hand the nightly cron a
    * "done" report while nothing had been applied. The single-step endpoints
    * used to bypass the lock altogether.
    */
   private async exclusive<T>(
-    dryRun: boolean,
     label: string,
     task: () => Promise<T>,
   ): Promise<T> {
     while (this.running) {
-      if (this.runningDry === dryRun && label.startsWith('full')) {
+      if (this.runningLabel === label) {
         this.logger.log('Normalization already running — joining it');
         return this.running as Promise<T>;
       }
       this.logger.log(`Normalization ${label} waits for the run in progress`);
       await this.running.catch(() => undefined);
     }
-    this.runningDry = dryRun;
+    this.runningLabel = label;
     const promise = task().finally(() => {
       this.running = null;
     });

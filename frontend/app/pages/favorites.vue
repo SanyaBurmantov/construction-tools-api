@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useWishlistStore, type WishlistItem } from '~/stores/wishlist'
-import { useCartStore } from '~/stores/cart'
+import { CART_FULL, useCartStore } from '~/stores/cart'
 
 const wishlist = useWishlistStore()
 const cart = useCartStore()
@@ -23,14 +23,15 @@ function toCartLine(item: WishlistItem) {
 
 function addToCart(item: WishlistItem) {
   if (!canBuy(item)) return
-  cart.add(toCartLine(item))
-  toast.success(`«${item.name}» в корзине`)
+  if (cart.add(toCartLine(item))) toast.success(`«${item.name}» в корзине`)
+  else toast.warning(CART_FULL)
 }
 
 function moveAllToCart() {
   const buyable = wishlist.items.filter(canBuy)
-  buyable.forEach(item => cart.add(toCartLine(item)))
-  toast.success(`Добавлено в корзину: ${buyable.length}`)
+  const added = buyable.filter(item => cart.add(toCartLine(item))).length
+  toast.success(`Добавлено в корзину: ${added}`)
+  if (added < buyable.length) toast.warning(`${CART_FULL}. Не поместилось: ${buyable.length - added}`)
 }
 
 useHead({

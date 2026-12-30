@@ -8,6 +8,7 @@ import {
 import { AiEntity, OrderStatus, Prisma } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { rekeyCategory } from '../categories/category-path-alias';
+import { ProductMergeService } from '../offers/product-merge.service';
 import { PricingService } from '../pricing/pricing.service';
 import { ParserJobRequestService } from '../parser/parser-job-request.service';
 import { SupplierQueueParser } from '../parser/supplier-queue-parser';
@@ -117,6 +118,7 @@ export class AdminService {
     private readonly pricing: PricingService,
     private readonly jobRequests: ParserJobRequestService,
     private readonly indexNow: IndexNowService,
+    private readonly merges: ProductMergeService,
   ) {}
 
   /** See AdminController.getInbox(). */
@@ -471,7 +473,7 @@ export class AdminService {
   async createProduct(dto: AdminCreateProductDto) {
     const slug = dto.slug.trim();
     await this.ensureProductSlugFree(slug);
-    return this.prisma.product.create({
+    const product = await this.prisma.product.create({
       data: {
         name: dto.name.trim(),
         slug,
@@ -493,8 +495,16 @@ export class AdminService {
         priceCurrency: dto.priceCurrency || 'BYN',
         seoTitle: dto.seoTitle || dto.name,
         seoDescription: dto.seoDescription || dto.descriptionShort || dto.name,
+        variantLine: dto.variantLine || null,
+        variantLabel: dto.variantLabel || null,
+        // The storefront shows only SEO text marked as ours.
+        lockedFields: (['seoTitle', 'seoDescription'] as const).filter(
+          (field) => dto[field],
+        ),
       },
     });
+    await this.merges.syncMatchKeys(product.id);
+    return product;
   }
 
   /**
@@ -613,6 +623,16 @@ export class AdminService {
       }
       return row;
     });
+
+    // The hourly auto-merge groups by these keys: with the old ones a card
+    // whose wrong SKU was just corrected still merged into another product.
+    if (
+      updated.sku !== current.sku ||
+      updated.model !== current.model ||
+      updated.brandId !== current.brandId
+    ) {
+      await this.merges.syncMatchKeys(id);
+    }
 
     if (textChanged) {
       await this.indexNow.enqueue([
@@ -1296,6 +1316,16 @@ export class AdminService {
     if (taken && taken.id !== exceptId) {
       throw new BadRequestException(
         `Slug "${slug}" is already used by category "${taken.name}"`,
+      );
+    }
+    // Старый адрес другой категории: заняв его, мы сломали бы её 301.
+    const alias = await this.prisma.categoryRedirect.findUnique({
+      where: { slug },
+      select: { categoryId: true, category: { select: { name: true } } },
+    });
+    if (alias && alias.categoryId !== exceptId) {
+      throw new BadRequestException(
+        `Slug "${slug}" is an old address of category "${alias.category.name}"`,
       );
     }
   }

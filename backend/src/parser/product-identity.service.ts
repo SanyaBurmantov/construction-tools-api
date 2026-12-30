@@ -469,6 +469,14 @@ export class ProductIdentityService {
       const slug = attempt === 0 ? base : `${base}-${attempt + 1}`;
       const id = randomUUID();
 
+      // Another product's old address keeps its 301: a new card there would
+      // answer the indexed URL with a different product.
+      const redirect = await this.prisma.productRedirect.findUnique({
+        where: { slug },
+        select: { productId: true },
+      });
+      if (redirect) continue;
+
       // A product may already exist under this slug from an earlier run of a
       // *different* supplier URL. That is a genuine second product, so it gets
       // its own slug rather than overwriting the first.

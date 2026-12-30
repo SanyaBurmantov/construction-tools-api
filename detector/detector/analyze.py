@@ -61,9 +61,15 @@ def analyze(text: str, scorer: Scorer, *, with_fragments: bool = True) -> dict:
             "оценка ориентировочная."
         )
     if tokens >= scorer.window:
+        # Одно предложение длиннее окна не делится и тоже читается с начала.
+        cut = any(read >= scorer.window for _, read in scores[1:])
         warnings.append(
             f"Текст длинный: модель прочитала первые {scorer.window} токенов, "
-            "фрагменты ниже оценены каждый целиком."
+            + (
+                "у самых длинных фрагментов ниже — тоже только начало."
+                if cut
+                else "фрагменты ниже оценены каждый целиком."
+            )
         )
 
     found = signals.markers(text)

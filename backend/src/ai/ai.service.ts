@@ -946,6 +946,7 @@ export class AiService {
         task.entity,
         item.entityId,
         changes,
+        item.id,
       );
       skippedFields += result.skipped;
       await this.prisma.aiTaskItem.update({
@@ -966,6 +967,7 @@ export class AiService {
     entity: AiEntity,
     id: string,
     changes: Record<string, FieldChange>,
+    itemId: string,
   ) {
     const keys = Object.keys(changes);
     const current = await this.currentValues(entity, id, keys);
@@ -1000,8 +1002,24 @@ export class AiService {
       // AI task's text or an admin's edit; unlocking it let the next re-parse
       // put the supplier text back over that work.
       const restored = Object.keys(data);
+      // The restored text may itself be an earlier task's: that one stays
+      // locked, or the next re-parse would replace it with the supplier's.
+      const earlier = await this.prisma.aiTaskItem.findMany({
+        where: {
+          entityId: id,
+          status: AiTaskItemStatus.APPLIED,
+          id: { not: itemId },
+        },
+        select: { changes: true },
+      });
+      const stillOurs = (key: string) =>
+        earlier.some(
+          (item) =>
+            (item.changes as Record<string, FieldChange> | null)?.[key]?.new ===
+            data[key],
+        );
       const locked = ((current.aiLockedFields as string[]) ?? []).filter(
-        (key) => !restored.includes(key),
+        (key) => !restored.includes(key) || stillOurs(key),
       );
       const slug = data.slug ?? aiSlug;
       await this.prisma.$transaction(async (tx) => {
@@ -1154,15 +1172,17 @@ export class AiService {
       await tx.aiTaskItem.update({
         where: { id: item.id },
         data: {
+          // After a rollback the old changes are gone from the page; the
+          // field written now must be possible to roll back again.
           changes: {
-            ...((item.changes ?? {}) as Record<string, FieldChange>),
+            ...(item.status === AiTaskItemStatus.REVERTED
+              ? {}
+              : ((item.changes ?? {}) as Record<string, FieldChange>)),
             ...changes,
           } as Prisma.InputJsonValue,
-          status:
-            Object.keys(changes).length &&
-            item.status === AiTaskItemStatus.UNCHANGED
-              ? AiTaskItemStatus.APPLIED
-              : item.status,
+          status: Object.keys(changes).length
+            ? AiTaskItemStatus.APPLIED
+            : item.status,
           resolved: {
             ...((item.resolved ?? {}) as Record<string, string>),
             [field]: 'applied',
@@ -1460,8 +1480,14 @@ export class AiService {
       });
     }
 
+    // Cancelled or paused since it was picked (the balance check and the
+    // contexts take a while): the request must not be paid for.
+    const active = await this.prisma.aiTask.count({
+      where: { id: task.id, status: AiTaskStatus.RUNNING },
+    });
+
     let outcome: BatchOutcome = 'progress';
-    if (live.length) {
+    if (live.length && active) {
       outcome = await this.callAndApply(task, fields, live, contexts);
     }
     await this.recount(task.id);

@@ -1,6 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { MAX_REQUEST_LINES, parsePurchaseRows, parsePurchaseText } from '../../app/utils/purchase-list.ts'
+import { requestCsv } from '../../app/utils/request-link.ts'
+import { MAX_REQUEST_LINES, parseCsvRows, parsePurchaseRows, parsePurchaseText } from '../../app/utils/purchase-list.ts'
 
 const one = (text: string) => {
   const [line] = parsePurchaseText(text)
@@ -51,4 +52,26 @@ test('шапка письма над таблицей пропускается',
 test('не больше лимита строк', () => {
   const text = Array.from({ length: 400 }, (_, i) => `товар-${i}`).join('\n')
   assert.equal(parsePurchaseText(text).length, MAX_REQUEST_LINES)
+})
+
+test('дробное количество — вверх до целого, дробный размер — часть названия', () => {
+  assert.deepEqual(one('HR2470 — 1,5 м'), ['HR2470', 2])
+  assert.deepEqual(one('Лента упаковочная 1,5 м'), ['Лента упаковочная 1,5 м', 1])
+  assert.deepEqual(one('Сверло 8,5 — 10 шт'), ['Сверло 8,5', 10])
+})
+
+test('колонка количества: ноль не заказывается, тысяча с пробелом читается', () => {
+  const rows = [['Наименование', 'Кол-во'], ['Диск', '0'], ['Болт', '1 000 шт'], ['Трос', '2,5'], ['Бита', '']]
+  assert.deepEqual(parsePurchaseRows(rows).map(l => [l.name, l.quantity]), [['Болт', 1000], ['Трос', 3], ['Бита', 1]])
+})
+
+test('своя выгрузка читается обратно', () => {
+  const csv = requestCsv([
+    { name: 'Ключ 1/2"; набор', sku: '571207', quantity: 10, price: 1.5 },
+    { name: '-образный профиль', sku: null, quantity: 3, price: null, note: 'подобрать' },
+  ])
+  assert.deepEqual(parsePurchaseRows(parseCsvRows(csv)), [
+    { code: '571207', name: 'Ключ 1/2"; набор', quantity: 10 },
+    { code: undefined, name: '-образный профиль', quantity: 3 },
+  ])
 })

@@ -35,7 +35,7 @@ test('a category filters the catalogue', async ({ page }) => {
 });
 
 test('product → cart → the way into checkout', async ({ page }) => {
-  await open(page, '/catalog?inStock=true');
+  await open(page, '/catalog?inStock=1');
   await productLink(page).click();
 
   // Product page: a name, a price, a working buy button.
@@ -56,7 +56,7 @@ test('product → cart → the way into checkout', async ({ page }) => {
   // The cart holds it (client-side, localStorage) and re-prices it.
   await open(page, '/cart');
   await expect(visible(page, `a[href="${productPath}"]`)).toBeVisible();
-  await page.getByRole('button', { name: 'Оформить заказ' }).click();
+  await page.getByRole('button', { name: 'Оформить через кабинет' }).click();
 
   // A guest is asked to sign in first and comes back to checkout. Nothing is
   // ever submitted — this is the furthest a robot goes.

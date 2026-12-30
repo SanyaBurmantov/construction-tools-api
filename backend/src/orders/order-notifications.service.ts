@@ -8,6 +8,7 @@ import {
   buildCustomerOrderMail,
   buildOrderMail,
 } from '../notifications/order-mail';
+import { DocumentsService } from '../b2b/documents.service';
 import { SellerService } from '../b2b/seller.service';
 
 export const ORDER_NOTIFICATION_KINDS = [
@@ -248,8 +249,7 @@ export class OrderNotificationsService {
         // when the seller's requisites are complete.
         const invoiceUrl =
           publicOrigin &&
-          order.paymentMethod === 'INVOICE' &&
-          order.payerName &&
+          DocumentsService.isInvoiceable(order) &&
           (await this.seller?.invoiceReady())
             ? `${publicOrigin}/api/orders/${order.id}/invoice.pdf`
             : undefined;

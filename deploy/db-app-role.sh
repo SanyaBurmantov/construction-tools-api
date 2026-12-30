@@ -30,9 +30,11 @@ app_password=$(env_value DB_APP_PASSWORD)
 [[ "$app_user" != "$owner" ]] || { echo "DB_APP_USER must differ from DB_USER" >&2; exit 1; }
 
 # The password goes in as a psql variable on stdin, never on a command line.
-docker compose --env-file .env.prod -f docker-compose.prod.yml exec -T db \
-  psql -v ON_ERROR_STOP=1 -U "$owner" -d "$db" \
-  -v app_user="$app_user" -v app_password="$app_password" -v owner="$owner" -v db="$db" <<'SQL'
+escaped=${app_password//\\/\\\\}
+escaped=${escaped//\'/\'\'}
+{
+  printf "\\\\set app_password '%s'\n" "$escaped"
+  cat <<'SQL'
 SELECT format('CREATE ROLE %I LOGIN', :'app_user')
 WHERE NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = :'app_user') \gexec
 ALTER ROLE :"app_user" WITH LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION PASSWORD :'app_password';
@@ -55,4 +57,7 @@ SELECT format('GRANT EXECUTE ON FUNCTION %s TO %I', p.oid::regprocedure, :'app_u
 FROM pg_proc p JOIN pg_namespace n ON n.oid = p.pronamespace
 WHERE p.proname = 'pg_stat_statements_reset' AND n.nspname = 'public' \gexec
 SQL
+} | docker compose --env-file .env.prod -f docker-compose.prod.yml exec -T db \
+  psql -v ON_ERROR_STOP=1 -U "$owner" -d "$db" \
+  -v app_user="$app_user" -v owner="$owner" -v db="$db"
 echo "Role $app_user is ready. Restart backend and worker to connect as it."

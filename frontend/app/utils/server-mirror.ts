@@ -3,12 +3,8 @@ import { readJson, removeStored, writeJson } from '~/utils/safe-storage'
 /** Pause before mirroring edits up, so a quantity stepper or a burst of toggles is one request. */
 const PUSH_DEBOUNCE_MS = 800
 
-/**
- * The server merge is max-quantity / set union and idempotent, so repeating it
- * is safe; the bound only stops a customer clicking non-stop from keeping the
- * sign-in merge going forever.
- */
-const MAX_MERGE_ROUNDS = 3
+/** Edits made while a sync is in flight are carried over; the bound only stops a customer clicking non-stop. */
+const MAX_SYNC_ROUNDS = 3
 
 /**
  * Keeps an account's server-side copy of a localStorage list in step with the
@@ -20,9 +16,12 @@ const MAX_MERGE_ROUNDS = 3
  *   copy wins** and replaces it. A plain page load used to *merge* instead —
  *   so a phone's week-old cart put back on the account the lines that had
  *   just been ordered (and emptied) from the desktop;
- * - otherwise the local state has edits the account never saw — things picked
- *   as a guest before logging in, an edit whose push failed — and it is
- *   *merged* into the stored one, the result replacing the local state. That
+ * - if it was synced and edited since (a reload before the push, a push that
+ *   failed), **only those edits** are carried over to the stored copy
+ *   (`utils/rebase-edits.ts`) — a merge takes the larger quantity, so a
+ *   lowered or removed line used to come back;
+ * - if this device never synced, things were picked as a guest: they are
+ *   *merged* into the stored copy, the result replacing the local state. That
  *   keeps "pick as a guest, then log in" and restores a cart on a new device.
  * On every later change the local state is pushed up as-is (last write wins):
  * it is edited on one device at a time. On sign-out the local copy is
@@ -41,7 +40,9 @@ export function mirrorToAccount<P, R>(options: {
   key: () => string
   payload: () => P
   merge: (payload: P) => Promise<R>
-  replace: (payload: P) => Promise<unknown>
+  replace: (payload: P) => Promise<R>
+  /** The stored copy with the edits made here since `base` (an earlier `key()`). */
+  rebase: (base: string, stored: R) => P
   /** Writes the server's merged answer into the local state. */
   apply: (result: R) => void
   /** The account's stored copy, as `merge` answers it. */
@@ -59,24 +60,27 @@ export function mirrorToAccount<P, R>(options: {
   // the watcher below would push that straight back up.
   let applying = false
   let merging = false
+  // Grows on sign-out: an answer to the previous session's request must not
+  // bring that account's cart back.
+  let session = 0
   let pushTimer: ReturnType<typeof setTimeout> | undefined
 
   async function syncSession() {
     if (merging) return
     merging = true
+    const current = session
     try {
-      const unchanged = readJson<string>(syncedKey) === options.key()
-      let sent = options.key()
-      let result = unchanged
-        ? await options.fetch()
-        : await options.merge(options.payload())
-      // An edit made while the merge was in flight is not in its answer, and
-      // applying the answer would silently drop it — so merge again with what
-      // the customer has now.
-      for (let round = 1; round < MAX_MERGE_ROUNDS && options.key() !== sent; round += 1) {
-        sent = options.key()
-        result = await options.merge(options.payload())
+      const synced = readJson<string>(syncedKey)
+      let base = synced ?? options.key()
+      let result = synced === null
+        ? await options.merge(options.payload())
+        : await options.fetch()
+      for (let round = 0; round < MAX_SYNC_ROUNDS && current === session && options.key() !== base; round += 1) {
+        const payload = options.rebase(base, result)
+        base = options.key()
+        result = await options.replace(payload)
       }
+      if (current !== session) return
       applying = true
       options.apply(result)
       await nextTick()
@@ -90,6 +94,8 @@ export function mirrorToAccount<P, R>(options: {
       await nextTick()
       applying = false
       merging = false
+      // Signed out and in again meanwhile: that session's sync was skipped.
+      if (current !== session && isAuthenticated.value) void syncSession()
     }
   }
 
@@ -97,9 +103,12 @@ export function mirrorToAccount<P, R>(options: {
     if (pushTimer) clearTimeout(pushTimer)
     pushTimer = setTimeout(() => {
       const sent = options.key()
+      const current = session
       options
         .replace(options.payload())
-        .then(() => markSynced(sent))
+        .then(() => {
+          if (current === session) markSynced(sent)
+        })
         .catch(() => undefined)
     }, PUSH_DEBOUNCE_MS)
   }
@@ -115,6 +124,7 @@ export function mirrorToAccount<P, R>(options: {
       if (signedIn && !wasSignedIn) void syncSession()
       if (!signedIn && wasSignedIn) {
         if (pushTimer) clearTimeout(pushTimer)
+        session += 1
         applying = true
         options.reset()
         removeStored(syncedKey)

@@ -42,13 +42,19 @@ chmod 600 "$file"
 # Three days of local dumps while S3 is not confirmed; once this dump is
 # off-site only it stays (see prune_local below) — six 400 MB dumps were
 # 2.3 GB of a 20 GB disk with 2.7 GB free.
-find "$backup_dir" -maxdepth 1 -name 'database-*.sql.gz' -mtime +3 -delete
+find "$backup_dir" -maxdepth 1 -name 'database-*.sql.gz*' -mtime +3 -delete
 echo "Database backup saved: $file"
 
 # The newest dump stays on disk (a restore after a bad migration should not
-# wait for a 400 MB download); every older one has a verified copy in S3.
+# wait for a 400 MB download). After a release's dump — gone from S3 in two
+# days — an older one that never got there (`<dump>.local-only`) stays too.
 prune_local() {
-  find "$backup_dir" -maxdepth 1 -name 'database-*.sql.gz' ! -name "$name" -delete
+  local old
+  for old in "$backup_dir"/database-*.sql.gz; do
+    [[ "$old" != "$file" ]] || continue
+    [[ "$kind" == daily || ! -e "$old.local-only" ]] || continue
+    rm -f "$old" "$old.local-only"
+  done
 }
 
 # --- off-site copy (S3) -------------------------------------------------------
@@ -131,7 +137,11 @@ upload() {
     echo "S3: lifecycle rule not applied; old copies will not expire" >&2
   }
 
-  if ! s3 -o /dev/null --max-time 3600 -H 'Content-Type: application/gzip' \
+  # A release waits for its dump, and systemd kills the whole deploy after 30
+  # minutes: one bounded try there, the local copy is enough to go on.
+  local limits=(--max-time 3600)
+  if [[ "$kind" == predeploy ]]; then limits=(--max-time 600 --retry 0); fi
+  if ! s3 -o /dev/null "${limits[@]}" -H 'Content-Type: application/gzip' \
     -T "$file" "$base/$kind/$name" 2>>"$err_file"; then
     cat "$err_file" >&2
     if grep -q 'error: 507' "$err_file"; then
@@ -193,6 +203,12 @@ upload_config() {
     return 1
   }
   echo "Config backup uploaded: $base/daily/$cname"
+  # Half an archive is better than none, but it must not look like a good one:
+  # without the stamp the watchdog reports it.
+  [[ -n "$caddy_data" ]] || {
+    echo "Caddy's volume not found: the archive has no certificates" >&2
+    return 1
+  }
 }
 
 err_file=$(mktemp)
@@ -211,5 +227,6 @@ if upload; then
     echo "S3: config backup (.env.prod, certificates) failed" >&2
   fi
 else
+  touch "$file.local-only"
   echo "S3 upload failed; the local backup is kept" >&2
 fi

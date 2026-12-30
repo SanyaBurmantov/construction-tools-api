@@ -131,7 +131,7 @@ export class QuestionDto extends ContactFields {
   @ApiProperty()
   @IsString()
   // Заявка списком — до 300 строк.
-  @Length(2, 20000)
+  @Length(2, 60000)
   message!: string;
 }
 

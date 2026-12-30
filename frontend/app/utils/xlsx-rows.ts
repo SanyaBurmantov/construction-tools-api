@@ -46,11 +46,27 @@ function columnIndex(reference: string): number {
   return index - 1
 }
 
+/**
+ * Первый видимый лист — по порядку вкладок в книге: после их перестановки
+ * первым может оказаться и `sheet2.xml`.
+ */
+function firstSheet(files: Map<string, string>): string | undefined {
+  const attribute = (tag: string, name: string) => new RegExp(`\\s${name}="([^"]*)"`).exec(tag)?.[1]
+  const targets = new Map(
+    [...(files.get('xl/_rels/workbook.xml.rels') ?? '').matchAll(/<(?:\w+:)?Relationship\s[^>]*>/g)]
+      .map(([tag]) => [attribute(tag, 'Id'), attribute(tag, 'Target')?.replace(/^\/?(?:xl\/)?/, 'xl/')]))
+  return [...(files.get('xl/workbook.xml') ?? '').matchAll(/<(?:\w+:)?sheet\s[^>]*>/g)]
+    .filter(([tag]) => !/hidden/i.test(attribute(tag, 'state') ?? ''))
+    .map(([tag]) => targets.get(attribute(tag, '\\w+:id')))
+    .find(path => path !== undefined && files.has(path))
+}
+
 const sheetNumber = (name: string) => Number(/sheet(\d+)\.xml$/.exec(name)?.[1] ?? Infinity)
 
 export async function readXlsxRows(buffer: ArrayBuffer): Promise<string[][]> {
-  const files = await unzip(buffer, name => /^xl\/(?:sharedStrings|worksheets\/sheet\d+)\.xml$/.test(name))
-  const sheet = [...files.keys()].filter(name => name.includes('worksheets'))
+  const files = await unzip(buffer, name =>
+    /^xl\/(?:workbook\.xml|_rels\/workbook\.xml\.rels|sharedStrings\.xml|worksheets\/[^/]+\.xml)$/.test(name))
+  const sheet = firstSheet(files) ?? [...files.keys()].filter(name => name.includes('worksheets'))
     .sort((a, b) => sheetNumber(a) - sheetNumber(b))[0]
   if (!sheet) throw new Error('no worksheet')
   const shared = [...(files.get('xl/sharedStrings.xml') ?? '').matchAll(/<(?:\w+:)?si>([\s\S]*?)<\/(?:\w+:)?si>/g)]

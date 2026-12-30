@@ -15,6 +15,9 @@ const props = defineProps<{
   prominent?: boolean
 }>()
 
+/** Как `QuestionDto.message` на бэкенде. */
+const MAX_MESSAGE = 60000
+
 const open = ref(false)
 const toast = useAppToast()
 const { user, authFetch, errorMessage } = useAuth()
@@ -53,6 +56,10 @@ async function send() {
   else if (form.phone.trim().length < 5) error.value = 'Укажите телефон'
   else if (!props.list && form.message.trim().length < 2) error.value = 'Напишите вопрос'
   else if (!consent.value) error.value = 'Дайте согласие на обработку персональных данных'
+  // Обрезать молча нельзя: менеджер посчитал бы не всю заявку.
+  const message = [form.message.trim(), props.list].filter(Boolean).join('\n\n')
+  if (!error.value && message.length > MAX_MESSAGE)
+    error.value = 'Список слишком длинный для одной заявки. Разделите его на две или пришлите файлом в мессенджер.'
   if (error.value) return
 
   sending.value = true
@@ -65,7 +72,7 @@ async function send() {
         phone: form.phone.trim(),
         email: form.email.trim() || undefined,
         companyName: form.companyName.trim() || undefined,
-        message: [form.message.trim(), props.list].filter(Boolean).join('\n\n').slice(0, 20000),
+        message,
         website: form.website || undefined,
         attribution: getAttribution(),
       },

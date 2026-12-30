@@ -114,7 +114,8 @@ for that check, pulls the images, backs up and migrates, starts the
 containers and checks the public site. CI failed → nothing is deployed and
 Telegram says so. Health checks failed → the previous images come back in
 seconds and the commit goes to `/opt/construction-tools/failed.sha`. No answer
-from CI for 30 minutes → the images are built on the server.
+from CI for 30 minutes → the images are built on the server; while CI is still
+running, the release waits.
 
 The server only deploys `prod`. Its checkout is `/opt/construction-tools/app`; secrets
 are in the untracked, root-readable `.env.prod` file there.
@@ -187,9 +188,10 @@ cd /opt/construction-tools/app
 install -m 755 deploy/auto-deploy.sh /usr/local/sbin/construction-tools-auto-deploy
 install -m 755 deploy/backup-db.sh   /usr/local/sbin/construction-tools-backup
 install -m 755 deploy/watchdog.sh    /usr/local/sbin/construction-tools-watchdog
+install -m 755 deploy/backup-drill.sh /usr/local/sbin/construction-tools-backup-drill
 install -m 644 deploy/construction-tools-*.service deploy/construction-tools-*.timer /etc/systemd/system/
 systemctl daemon-reload
-systemctl enable --now construction-tools-deploy.timer construction-tools-backup.timer construction-tools-watchdog.timer
+systemctl enable --now construction-tools-deploy.timer construction-tools-backup.timer construction-tools-watchdog.timer construction-tools-backup-drill.timer
 
 systemctl start construction-tools-watchdog.service   # one run now
 journalctl -u construction-tools-watchdog.service -n 50 --no-pager

@@ -198,7 +198,10 @@ async function select() {
     for (const name of BRANDS) pilot.filter((c) => c.brand === name).slice(0, perBrand).forEach((c) => keep.add(c.id))
     for (const card of pilot) if (keep.size < TOTAL) keep.add(card.id)
     pilot.splice(0, pilot.length, ...pilot.filter((c) => keep.has(c.id)))
-    controlGroup.splice(TOTAL)
+    // The control keeps the pilot's mix of brands, or the two do not compare.
+    const matched = BRANDS.flatMap((name) =>
+      controlGroup.filter((c) => c.brand === name).slice(0, pilot.filter((c) => c.brand === name).length))
+    controlGroup.splice(0, controlGroup.length, ...matched)
   }
 
   // Stage 1: the first cards of each brand's round-robin — the most varied.

@@ -28,6 +28,8 @@ const uniqueViolation = (target: string[]) =>
 /** In-memory stand-in for the two tables the service touches. */
 function createService(
   options: {
+    /** Old addresses of other products. */
+    redirects?: string[];
     offers?: Record<string, string>;
     slugs?: string[];
     aiLocked?: Record<string, string[]>;
@@ -76,6 +78,15 @@ function createService(
       ),
       findMany: jest.fn(({ where }: { where: { productId: string } }) =>
         Promise.resolve(options.productOffers?.[where.productId] ?? []),
+      ),
+    },
+    productRedirect: {
+      findUnique: jest.fn(({ where }: { where: { slug: string } }) =>
+        Promise.resolve(
+          options.redirects?.includes(where.slug)
+            ? { productId: 'other' }
+            : null,
+        ),
       ),
     },
     // Array transactions: every operation was already started by the caller.
@@ -228,6 +239,17 @@ describe('ProductIdentityService.save', () => {
     });
 
     expect(created).toEqual([{ slug: 'molotok' }]);
+  });
+
+  it('does not take the old address of another product', async () => {
+    const { service, created } = createService({ redirects: ['drel'] });
+    await service.save({
+      sourceId: 's1',
+      url: 'https://a.by/new',
+      baseSlug: 'drel',
+      data: { update: {}, create: { name: 'Дрель', slug: 'drel' } },
+    } as never);
+    expect(created).toEqual([{ slug: 'drel-2' }]);
   });
 
   it('gives a second product its own slug instead of overwriting the first', async () => {

@@ -34,12 +34,14 @@ fs.writeFileSync(`${OUT}/gsc.json`, JSON.stringify({ from: day(DAYS + 2), to: da
 const prefix = KIND === 'product' ? '/product/' : '/catalog/'
 const agg = new Map()
 for (const r of pages) {
-  const url = r.keys[0]; const at = url.indexOf(prefix); if (at < 0 || r.position > MAXPOS) continue
+  const url = r.keys[0]; const at = url.indexOf(prefix); if (at < 0) continue
   const tail = decodeURIComponent(url.slice(at + prefix.length))
   if (KIND === 'category' && /[?#]/.test(tail)) continue
   const slug = tail.replace(/[?#].*$/, '').replace(/\/$/, ''); if (!slug || slug.includes('/') || EXCLUDE.test(slug)) continue
-  const a = agg.get(slug) || { imp: 0, cl: 0, pos: r.position }; a.imp += r.impressions; a.cl += r.clicks; agg.set(slug, a)
+  const a = agg.get(slug) || { imp: 0, cl: 0, pos: 0 }
+  // Average over the page's URLs, weighted by impressions.
+  a.pos = (a.pos * a.imp + r.position * r.impressions) / (a.imp + r.impressions); a.imp += r.impressions; a.cl += r.clicks; agg.set(slug, a)
 }
-const rows = [...agg].filter(([, a]) => a.imp >= Number(MIN) && a.imp <= Number(MAX)).sort((x, y) => y[1].imp - x[1].imp || x[1].pos - y[1].pos)
+const rows = [...agg].filter(([, a]) => a.pos <= MAXPOS && a.imp >= Number(MIN) && a.imp <= Number(MAX)).sort((x, y) => y[1].imp - x[1].imp || x[1].pos - y[1].pos)
 fs.writeFileSync(`${OUT}/list.txt`, rows.map(([s, a]) => `${s}\tGoogle топ-${MAXPOS}: ${a.imp} показов, ${a.cl} кликов, поз. ${a.pos.toFixed(1)}\n`).join(''))
 console.log(day(DAYS + 2), '…', day(3), `${KIND} pages in top ${MAXPOS} with ${MIN}–${MAX} impressions:`, rows.length, '→', `${OUT}/list.txt`)

@@ -45,3 +45,17 @@ test('общие строки, числа, пропущенные ячейки �
 test('не xlsx — ошибка, а не пустой список', async () => {
   await assert.rejects(readXlsxRows(new TextEncoder().encode('просто текст, а не архив zip').buffer))
 })
+
+test('первый лист — по порядку вкладок, скрытый пропускается', async () => {
+  const sheet = (text: string) => `<worksheet><sheetData><row r="1"><c r="A1" t="inlineStr"><is><t>${text}</t></is></c></row></sheetData></worksheet>`
+  const rows = await readXlsxRows(zip({
+    'xl/workbook.xml': '<workbook><sheets><sheet name="х" sheetId="3" state="hidden" r:id="rId3"/>'
+      + '<sheet name="б" sheetId="2" r:id="rId2"/><sheet name="а" sheetId="1" r:id="rId1"/></sheets></workbook>',
+    'xl/_rels/workbook.xml.rels': '<Relationships><Relationship Id="rId1" Target="worksheets/sheet1.xml"/>'
+      + '<Relationship Id="rId2" Target="/xl/worksheets/sheet2.xml"/><Relationship Id="rId3" Target="worksheets/sheet3.xml"/></Relationships>',
+    'xl/worksheets/sheet1.xml': sheet('первый файл'),
+    'xl/worksheets/sheet2.xml': sheet('первая вкладка'),
+    'xl/worksheets/sheet3.xml': sheet('скрытый'),
+  }))
+  assert.deepEqual(rows, [['первая вкладка']])
+})

@@ -12,6 +12,9 @@ const props = withDefaults(
     max?: number | string
     step?: number | string
     autocomplete?: string
+    /** Declared like `ariaLabel` below: as attributes they land on the wrapper. */
+    maxlength?: number | string
+    inputmode?: 'numeric' | 'decimal' | 'tel' | 'email' | 'text'
     /**
      * Accessible name for inputs without a visible `<label>` (search boxes).
      * A declared prop because a plain `aria-label` attribute falls through to
@@ -48,6 +51,8 @@ const inputType = computed(() => (isPassword.value && revealed.value ? 'text' : 
       :max="max"
       :step="step"
       :autocomplete="autocomplete"
+      :maxlength="maxlength"
+      :inputmode="inputmode"
       :aria-label="ariaLabel"
       :aria-invalid="invalid || undefined"
       @blur="emit('blur', $event)"

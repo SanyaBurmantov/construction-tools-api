@@ -27,6 +27,8 @@ const STORAGE_KEY = 'cart:v1'
  * purchase request, not a household basket.
  */
 export const MAX_QTY = 9999
+export const MAX_LINES = 300
+export const CART_FULL = `В корзине может быть не больше ${MAX_LINES} позиций`
 
 export const useCartStore = defineStore('cart', {
   state: () => ({
@@ -63,19 +65,23 @@ export const useCartStore = defineStore('cart', {
     persist() {
       writeJson(STORAGE_KEY, this.items)
     },
-    add(item: Omit<CartItem, 'quantity'>, quantity = 1) {
+    /** false — новая позиция не поместилась (`CART_FULL`). */
+    add(item: Omit<CartItem, 'quantity'>, quantity = 1): boolean {
       this.refresh()
       const existing = this.items.find((i) => i.productId === item.productId)
       if (existing) {
         existing.quantity = Math.min(existing.quantity + quantity, MAX_QTY)
         existing.upsellSource ??= item.upsellSource
         existing.note = item.note
+      } else if (this.items.length >= MAX_LINES) {
+        return false
       } else {
         this.items.push({ ...item, quantity: Math.min(quantity, MAX_QTY) })
       }
       this.persist()
       reachGoal('add_to_cart')
       ecommerce('add', [{ id: item.productId, name: item.name, price: item.price, quantity }])
+      return true
     },
     setQuantity(productId: string, quantity: number) {
       this.refresh()
@@ -104,6 +110,16 @@ export const useCartStore = defineStore('cart', {
         item.price = update.price
         if (update.currency) item.currency = update.currency
       }
+      this.persist()
+    },
+    /** Заказанное уходит из корзины, добавленное за это время (другая вкладка) — остаётся. */
+    removeOrdered(ordered: Array<{ productId: string, quantity: number }>) {
+      this.refresh()
+      const quantities = new Map(ordered.map(line => [line.productId, line.quantity]))
+      this.items = this.items.flatMap((item) => {
+        const quantity = item.quantity - (quantities.get(item.productId) ?? 0)
+        return quantity > 0 ? [{ ...item, quantity }] : []
+      })
       this.persist()
     },
     removeMany(productIds: string[]) {

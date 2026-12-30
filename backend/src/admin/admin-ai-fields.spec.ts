@@ -18,6 +18,7 @@ function build(products: Array<Record<string, unknown>>) {
     },
   } as unknown as PrismaService;
   const unused = null as never;
+  const syncMatchKeys = jest.fn(() => Promise.resolve());
   const service = new AdminService(
     prisma,
     unused,
@@ -29,6 +30,7 @@ function build(products: Array<Record<string, unknown>>) {
     unused,
     unused,
     unused,
+    { syncMatchKeys } as never,
   );
   return { service, update };
 }

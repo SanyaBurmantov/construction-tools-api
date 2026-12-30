@@ -137,8 +137,9 @@ function readTools(
       path[level] = sku;
       continue;
     }
-    if (seen.has(sku)) continue;
-    seen.add(sku);
+    // Адрес предложения — артикул в нижнем регистре (`toolFrom`).
+    if (seen.has(sku.toLowerCase())) continue;
+    seen.add(sku.toLowerCase());
     result.push({
       sku,
       name,

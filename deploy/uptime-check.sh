@@ -32,7 +32,8 @@ check() {
     # Bounded so the whole run (3 checks × 3 tries + pauses, the certificate)
     # ends well inside the job's timeout: when the box is down every try
     # hangs to the limit, and a job GitHub kills never reaches its Alert step.
-    out="$(curl -sS -L --connect-timeout 5 --max-time 20 -A 'gost-uptime-check' -o "$tmp" -w '%{http_code} %{time_total}' "$url" 2>/dev/null || echo '000 0')"
+    # A transfer cut halfway still prints «200»; only curl's exit code tells.
+    out="$(curl -sS -L --connect-timeout 5 --max-time 20 -A 'gost-uptime-check' -o "$tmp" -w '%{http_code} %{time_total}' "$url" 2>/dev/null)" || out='000 0'
     code="${out%% *}"
     seconds="${out##* }"
     if [[ "$code" == "200" ]] && { [[ -z "$expect" ]] || grep -qi -- "$expect" "$tmp"; }; then

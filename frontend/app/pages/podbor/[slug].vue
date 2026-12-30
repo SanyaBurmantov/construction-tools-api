@@ -11,7 +11,7 @@ const route = useRoute()
 const router = useRouter()
 const { apiBase, absoluteUrl } = useSite()
 const slug = computed(() => String(route.params.slug))
-const page = computed(() => Math.max(1, Number(route.query.page) || 1))
+const page = computed(() => pageNumber(route.query.page))
 
 const { data, error } = await useAsyncData<SizePage>(
   () => `size-page:${slug.value}:${page.value}`,

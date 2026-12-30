@@ -113,7 +113,7 @@ API and worker processes, containers, memory guards, routing in prod, image buil
   the kept `:rollback` images in seconds; a commit CI rejected is not
   deployed (one Telegram alert). Building on the box (load 16 on 2 cores,
   10–15 min of a slow site) is only the fallback after 30 min without a CI
-  answer or a failed pull. Details: the `deploy-prod` skill.
+  answer (GitHub silent; a CI still running is waited for) or a failed pull. Details: the `deploy-prod` skill.
 
 ## Incidents
 

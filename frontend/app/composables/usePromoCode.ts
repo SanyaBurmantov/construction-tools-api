@@ -19,6 +19,9 @@ const AUTO_KEY = 'promo-auto:v1'
 /** Codes the customer took off by hand — never put back automatically. */
 const DISMISSED_KEY = 'promo-dismissed:v1'
 
+/** Grows with every check and removal: a late answer must not bring a removed code back. */
+let attempt = 0
+
 /**
  * Checkout promo code. The preview here is cosmetic — POST /orders re-evaluates
  * the code server-side, so a stale or exhausted code is caught at order time.
@@ -53,6 +56,7 @@ export function usePromoCode() {
       return false
     }
 
+    const current = ++attempt
     validating.value = true
     error.value = ''
     try {
@@ -60,6 +64,7 @@ export function usePromoCode() {
         method: 'POST',
         body: { code: trimmed, itemsTotal: cart.totalPrice },
       })
+      if (current !== attempt) return false
       preview.value = result
       code.value = result.code
       auto.value = Boolean(options.auto)
@@ -68,6 +73,7 @@ export function usePromoCode() {
       else removeStored(AUTO_KEY, 'session')
       return true
     } catch (err) {
+      if (current !== attempt) return false
       const message = (err as { data?: { message?: string } }).data?.message
       // The code is no longer applied — drop it entirely. Kept, it was still
       // sent with the order: refused there («действует от 100 BYN»), or —
@@ -81,11 +87,13 @@ export function usePromoCode() {
       auto.value = false
       return false
     } finally {
-      validating.value = false
+      if (current === attempt) validating.value = false
     }
   }
 
   function clear() {
+    attempt += 1
+    validating.value = false
     code.value = ''
     preview.value = null
     error.value = ''

@@ -50,12 +50,12 @@ function readOrderId() {
 }
 const order = ref<OrderConfirmation | null>(null)
 const pending = ref(true)
-const failed = ref(false)
+/** `missing` — такого заказа нет; `unreachable` — заказ есть, но детали не загрузились. */
+const failure = ref<'missing' | 'unreachable'>('missing')
 
 async function loadOrder() {
   if (!orderId.value) {
     pending.value = false
-    failed.value = true
     return
   }
   try {
@@ -63,8 +63,8 @@ async function loadOrder() {
       `${config.public.apiBase}/orders/${orderId.value}`
     )
     if (isInvoiceable(order.value)) invoiceReady.value = Boolean((await loadSeller())?.invoiceReady)
-  } catch {
-    failed.value = true
+  } catch (error) {
+    if ((error as { statusCode?: number }).statusCode !== 404) failure.value = 'unreachable'
   } finally {
     pending.value = false
   }
@@ -142,10 +142,16 @@ useHead({
         </div>
       </div>
 
+      <div v-else-if="failure === 'missing'" class="card narrow">
+        <h1>Заказ не найден</h1>
+        <p class="sub">Откройте страницу сразу после оформления или посмотрите заказ в личном кабинете.</p>
+        <UiButton to="/account?tab=orders" size="lg">Мои заказы</UiButton>
+      </div>
+
       <div v-else class="card narrow">
         <div class="mark">✓</div>
         <h1>Спасибо за заказ!</h1>
-        <p class="sub">{{ failed && orderId ? 'Не удалось загрузить детали заказа, но он принят. Мы свяжемся с вами для подтверждения.' : 'Ваш заказ принят. Мы свяжемся с вами для подтверждения.' }}</p>
+        <p class="sub">Не удалось загрузить детали заказа, но он принят. Мы свяжемся с вами для подтверждения.</p>
         <UiButton to="/catalog" size="lg">Продолжить покупки</UiButton>
       </div>
     </ClientOnly>

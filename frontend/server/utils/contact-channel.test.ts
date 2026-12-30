@@ -10,3 +10,8 @@ test('канал связи — по адресу ссылки', () => {
   assert.equal(contactChannel('/catalog/krepezh'), null)
   assert.equal(contactChannel('https://example.com/?u=t.me/x'), null)
 })
+
+test('«Поделиться» — не обращение к менеджеру', () => {
+  for (const href of ['https://t.me/share/url?url=x', 'viber://forward?text=x', 'https://wa.me/?text=x', 'mailto:?subject=x'])
+    assert.equal(contactChannel(href), null, href)
+})

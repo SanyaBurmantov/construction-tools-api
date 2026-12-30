@@ -107,6 +107,12 @@ case "$state" in
     fi
     exit 0
     ;;
+  wait)
+    # CI is still running: deploying now would skip its tests. GitHub ends a
+    # stuck job itself (6 h at most), and the state becomes `rejected`.
+    echo "Waiting for CI images of ${target:0:7}"
+    exit 0
+    ;;
   *)
     waited=$(($(date +%s) - $(first_seen "$target")))
     if ((waited < IMAGE_WAIT_SECONDS)); then
@@ -246,15 +252,19 @@ if ! deploy "$target" migrate; then
   "${compose[@]}" ps >&2 || true
   echo "$target" >"$FAILED_FILE"
   git checkout -q -f --detach "$previous"
+  outcome="вернул ${previous:0:7}"
   if restore_rollback_images && start_and_check; then
     echo "Restored the previous images"
   else
     # No kept images (first release of this script) or they did not come up:
     # the old way, rebuilding the previous commit here.
     build_mode=build
-    deploy "$previous" || echo "Rollback also failed; manual intervention required" >&2
+    deploy "$previous" || {
+      echo "Rollback also failed; manual intervention required" >&2
+      outcome="вернуть ${previous:0:7} тоже не удалось — сайт может не работать, нужно вмешаться"
+    }
   fi
-  notify "⚠️ Выкатка ${target:0:7} не прошла (сборка, миграция или проверки здоровья), вернул ${previous:0:7}. Подробности: journalctl -u construction-tools-deploy"
+  notify "⚠️ Выкатка ${target:0:7} не прошла (сборка, миграция или проверки здоровья), $outcome. Подробности: journalctl -u construction-tools-deploy"
   exit 1
 fi
 
@@ -293,6 +303,8 @@ for unit in construction-tools-backup-drill.service construction-tools-backup-dr
     install -m 0644 "$src" "$dst" && echo "Updated $dst" && units_changed=1
   fi
 done
+# A fresh server gets the unit files by hand, without the timer enabled.
+systemctl is-enabled --quiet construction-tools-backup-drill.timer || units_changed=1
 if ((units_changed)); then
   systemctl daemon-reload
   systemctl enable --now construction-tools-backup-drill.timer || true

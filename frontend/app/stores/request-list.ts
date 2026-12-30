@@ -42,9 +42,19 @@ export const useRequestListStore = defineStore('request-list', {
       writeJson(STORAGE_KEY, this.items)
       return true
     },
-    replace(items: RequestLine[]) {
-      this.items = items
-      writeJson(STORAGE_KEY, items)
+    /**
+     * Заявка в том виде, как её правит страница. `known` — что страница видела:
+     * строка, добавленная тем временем из каталога в другой вкладке, остаётся.
+     */
+    replace(items: RequestLine[], known: RequestLine[]) {
+      this.refresh()
+      const added = this.items.filter(item => ![...known, ...items].some(line => same(line, item)))
+      this.items = [...items, ...added]
+      writeJson(STORAGE_KEY, this.items)
+    },
+    clear() {
+      this.items = []
+      writeJson(STORAGE_KEY, this.items)
     },
   },
 })

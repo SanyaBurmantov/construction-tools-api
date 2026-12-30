@@ -39,11 +39,15 @@ const RULES = [
 
 /** ADD COLUMN … NOT NULL without DEFAULT: the previous release's INSERTs omit it. */
 function addsRequiredColumn(statement) {
-  return (
-    /\bADD\s+COLUMN\b/i.test(statement) &&
-    /\bNOT\s+NULL\b/i.test(statement) &&
-    !/\bDEFAULT\b/i.test(statement)
-  );
+  // One ALTER TABLE may add several columns; each needs its own DEFAULT.
+  return statement
+    .split(/,(?=\s*(?:ADD|ALTER|DROP)\b)/i)
+    .some(
+      (clause) =>
+        /\bADD\s+COLUMN\b/i.test(clause) &&
+        /\bNOT\s+NULL\b/i.test(clause) &&
+        !/\bDEFAULT\b/i.test(clause),
+    );
 }
 
 function stripComments(sql) {

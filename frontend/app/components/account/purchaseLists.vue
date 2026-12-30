@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useCartStore } from '~/stores/cart'
+import { CART_FULL, useCartStore } from '~/stores/cart'
 
 /**
  * «Списки закупок»: named carts a company reorders from — расходники на
@@ -57,8 +57,9 @@ function toCart(list: PurchaseList) {
     toast.warning('Товары из этого списка сейчас недоступны')
     return
   }
+  let overLimit = 0
   for (const item of items) {
-    cart.add(
+    const added = cart.add(
       {
         productId: item.productId,
         slug: item.slug!,
@@ -70,7 +71,9 @@ function toCart(list: PurchaseList) {
       },
       item.quantity
     )
+    if (!added) overLimit += 1
   }
+  if (overLimit) toast.warning(`${CART_FULL}. Не поместилось: ${overLimit}`)
   const skipped = list.items.length - items.length
   toast.success(skipped ? `Добавлено в корзину, ${skipped} поз. недоступно` : 'Список добавлен в корзину')
   void navigateTo('/cart')

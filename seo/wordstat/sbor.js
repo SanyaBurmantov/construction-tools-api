@@ -200,6 +200,7 @@
         const text = await res.text();
         let json;
         try { json = JSON.parse(text); } catch (e) { throw new Error('ответ не JSON (капча?), HTTP ' + res.status); }
+        if (!res.ok) throw new Error('HTTP ' + res.status);
         const rows = findRows(json);
         rows.forEach((x) => all.push([kw, x.section, x.phrase, x.count]));
         log(`${i + 1}/${KEYWORDS.length} «${kw}»: ${rows.length} строк`);

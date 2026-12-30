@@ -4,6 +4,8 @@ export type ServerCartLine = {
   name: string
   sku: string | null
   image: string | null
+  /** Условие цены (`orderNote` товара). */
+  note: string | null
   price: number | null
   oldPrice: number | null
   currency: string
@@ -13,7 +15,7 @@ export type ServerCartLine = {
 
 export type ServerCart = {
   items: ServerCartLine[]
-  dropped: Array<{ productId: string, name: string | null, reason: 'unavailable' }>
+  dropped: Array<{ productId: string, name: string | null, reason: 'unavailable' | 'limit' }>
   updatedAt: string | null
 }
 

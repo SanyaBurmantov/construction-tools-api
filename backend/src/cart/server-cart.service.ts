@@ -4,7 +4,7 @@ import { Prisma } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { withoutPlaceholderImages } from '../common/utils/product-images';
 import { CartItemsDto } from './dto/server-cart.dto';
-import { MAX_LINE_QUANTITY } from './cart-limits';
+import { MAX_CART_LINES, MAX_LINE_QUANTITY } from './cart-limits';
 
 /** One line as the storefront needs it: identity, quantity and a live price. */
 export type ServerCartLine = {
@@ -13,6 +13,8 @@ export type ServerCartLine = {
   name: string;
   sku: string | null;
   image: string | null;
+  /** The condition its price holds under (`Product.orderNote`). */
+  note: string | null;
   price: number | null;
   oldPrice: number | null;
   currency: string;
@@ -24,7 +26,7 @@ export type ServerCartLine = {
 export type DroppedCartLine = {
   productId: string;
   name: string | null;
-  reason: 'unavailable';
+  reason: 'unavailable' | 'limit';
 };
 
 export type ServerCart = {
@@ -113,6 +115,7 @@ export class ServerCartService {
         name: product.name,
         sku: product.sku,
         image: withoutPlaceholderImages(product.images)[0]?.url ?? null,
+        note: product.orderNote,
         price: product.priceValue,
         oldPrice:
           product.oldPrice != null &&
@@ -174,9 +177,27 @@ export class ServerCartService {
    */
   async merge(userId: string, dto: CartItemsDto): Promise<ServerCart> {
     const incoming = this.normalize(dto);
+    const overLimit: DroppedCartLine[] = [];
 
     if (incoming.size) {
       const orderable = await this.orderableProducts([...incoming.keys()]);
+      // Two full carts make one that checkout refuses: what the account
+      // already has stays, new lines are taken while there is room.
+      const stored = await this.prisma.cartItem.findMany({
+        where: { userId },
+        select: { productId: true },
+      });
+      const storedIds = new Set(stored.map((row) => row.productId));
+      let room = MAX_CART_LINES - storedIds.size;
+      for (const productId of orderable.keys()) {
+        if (storedIds.has(productId)) continue;
+        if (room > 0) {
+          room -= 1;
+          continue;
+        }
+        overLimit.push({ productId, name: null, reason: 'limit' });
+        incoming.delete(productId);
+      }
       // One upsert per line, keeping the larger quantity in SQL. Read-then-
       // create raced a second tab's merge (or a PUT) inserting the same
       // (userId, productId): P2002, the whole merge rolled back, 500.
@@ -193,7 +214,8 @@ export class ServerCartService {
       if (writes.length) await this.prisma.$transaction(writes);
     }
 
-    return this.getCart(userId);
+    const cart = await this.getCart(userId);
+    return { ...cart, dropped: [...cart.dropped, ...overLimit] };
   }
 
   async clear(userId: string) {

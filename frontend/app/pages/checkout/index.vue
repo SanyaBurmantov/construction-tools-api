@@ -1,16 +1,17 @@
 <script setup lang="ts">
-import { cartProducts, ecommerce, reachGoal } from '~/utils/metrika'
+import { reachGoal } from '~/utils/metrika'
 import { useCartStore } from '~/stores/cart'
 import { company } from '~/data/company'
-import { knownUpsellSource, type DeliveryMethod, type Order, type PaymentMethod } from '~/types/api'
+import type { DeliveryMethod } from '~/types/api'
 import type { CompanyRequisitesModel } from '~/utils/requisites'
 
 const cart = useCartStore()
 const { ensureAuthenticated } = useCheckoutAuth()
-const { user, authFetch, errorMessage, updateProfile } = useAuth()
+const { user, errorMessage, updateProfile } = useAuth()
 const { formatPrice } = useFormatPrice()
 const promo = usePromoCode()
 const cartValidation = useCartValidation()
+const placeOrder = usePlaceOrder()
 
 // The terms of sale (useOrderTerms): the same env values the API charges by.
 const { terms, minimumFor, deliveryFor } = useOrderTerms()
@@ -25,6 +26,8 @@ const freeForCompanyHint = computed(() =>
     ? ` · бесплатно для организаций от ${terms.freeDeliveryCompanyFrom} BYN`
     : '',
 )
+const deliveryPrice = (method: 'COURIER' | 'POST') =>
+  promo.freeDelivery.value ? 0 : deliveryFor(method, COMPANY, goodsTotal.value)
 const deliveryOptions = computed(() => [
   {
     value: 'PICKUP' as const,
@@ -35,13 +38,13 @@ const deliveryOptions = computed(() => [
   {
     value: 'COURIER' as const,
     label: DELIVERY_LABEL.COURIER,
-    cost: deliveryFor('COURIER', COMPANY, goodsTotal.value),
+    cost: deliveryPrice('COURIER'),
     hint: `По адресу, обычно 1–2 дня${freeForCompanyHint.value}`,
   },
   {
     value: 'POST' as const,
     label: DELIVERY_LABEL.POST,
-    cost: deliveryFor('POST', COMPANY, goodsTotal.value),
+    cost: deliveryPrice('POST'),
     hint: `Белпочта, по всей стране${freeForCompanyHint.value}`,
   },
 ])
@@ -56,7 +59,6 @@ const form = reactive({
   comment: '',
   deliveryMethod: 'PICKUP' as DeliveryMethod,
   deliveryAddress: '',
-  paymentMethod: 'INVOICE' as PaymentMethod,
 })
 
 /** Who the invoice is made out to — every order has one. */
@@ -117,11 +119,8 @@ function rememberRequisites() {
 const hasBlockingIssues = computed(() => cartValidation.unavailableItems.value.length > 0)
 
 const needsAddress = computed(() => form.deliveryMethod !== 'PICKUP')
-const deliveryCost = computed(() => {
-  const base
-    = deliveryOptions.value.find((o) => o.value === form.deliveryMethod)?.cost ?? 0
-  return promo.freeDelivery.value ? 0 : base
-})
+const deliveryCost = computed(() =>
+  deliveryOptions.value.find((o) => o.value === form.deliveryMethod)?.cost ?? 0)
 
 /* ---- Validation --------------------------------------------------------- */
 // Errors are computed always but only shown for fields the user has left, or
@@ -182,59 +181,18 @@ async function submit() {
   submitting.value = true
   submitError.value = ''
   try {
-    // The session is what links the order to the account, so it shows up in
-    // «История заказов». authFetch carries the cookie and the CSRF header.
-    const order = await authFetch<Pick<Order, 'id'>>('/orders', {
-      method: 'POST',
-      body: {
-        items: cart.items.map((item) => ({
-          productId: item.productId,
-          quantity: item.quantity,
-          upsellSource: knownUpsellSource(item.upsellSource),
-        })),
-        customerName: form.customerName.trim(),
-        customerPhone: form.customerPhone.trim(),
-        customerEmail: form.customerEmail.trim() || undefined,
-        comment: form.comment.trim() || undefined,
-        deliveryMethod: form.deliveryMethod,
-        deliveryAddress: needsAddress.value ? form.deliveryAddress.trim() : undefined,
-        paymentMethod: form.paymentMethod,
-        payerName: payer.companyName.trim(),
-        payerTaxId: payer.taxId.trim(),
-        promoCode: promo.appliedCode.value || undefined,
-        attribution: getAttribution(),
-        // Same key on a retry → the order already created, not a second one.
-        idempotencyKey: checkoutAttemptKey(),
-        // Lets the API refuse the order rather than charge a total the
-        // customer never saw.
-        expectedItemsTotal: cart.totalPrice,
-      },
-    })
-    rememberRequisites()
-    // Before the cart is cleared: what was bought, for Metrika's revenue.
-    reachGoal('order', { order_price: cart.totalPrice, currency: 'BYN' })
-    reachGoal('order_invoice', { order_price: cart.totalPrice, currency: 'BYN' })
-    ecommerce('purchase', cartProducts(cart.items), order.id)
-    cart.clear()
-    promo.clear()
-    // The id never enters the URL — analytics records URLs (utils/private-query.ts).
-    finishCheckoutAttempt()
-    stashPrivateParam('/checkout/success', 'id', order.id)
-    await navigateTo('/checkout/success')
+    const placed = await placeOrder({
+      customerName: form.customerName.trim(),
+      customerPhone: form.customerPhone.trim(),
+      customerEmail: form.customerEmail.trim() || undefined,
+      comment: form.comment.trim() || undefined,
+      deliveryMethod: form.deliveryMethod,
+      deliveryAddress: needsAddress.value ? form.deliveryAddress.trim() : undefined,
+      payerName: payer.companyName.trim(),
+      payerTaxId: payer.taxId.trim(),
+    }, rememberRequisites)
+    if (!placed) submitError.value = 'Цены изменились, пока вы оформляли заказ. Проверьте суммы и подтвердите ещё раз.'
   } catch (error) {
-    const status
-      = (error as { statusCode?: number }).statusCode
-        ?? (error as { status?: number }).status
-
-    // 409 means the prices moved between loading the page and submitting.
-    // Re-validate so the warning block shows exactly what changed.
-    if (status === 409) {
-      await cartValidation.validate()
-      submitError.value
-        = 'Цены изменились, пока вы оформляли заказ. Проверьте суммы и подтвердите ещё раз.'
-      return
-    }
-
     submitError.value = errorMessage(error, 'Не удалось оформить заказ. Попробуйте ещё раз.')
   } finally {
     submitting.value = false

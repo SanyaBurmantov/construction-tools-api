@@ -26,7 +26,7 @@ PROD_SSH_PASS='<password>' .claude/skills/prod-check/scripts/prod-check.sh <comm
 
 | Command | What it answers |
 | --- | --- |
-| `status` | Which commit is deployed (`failed` = a rejected release), every container's state, memory/CPU, disk, systemd timers, backup and drill stamps, HTTP health of the home page, catalogue and API |
+| `status` | Which commit is deployed (`failed` = a release that did not start, `rejected` = one CI did not pass), every container's state, memory/CPU, disk, systemd timers, backup and drill stamps, HTTP health of the home page, catalogue and API |
 | `suppliers` | Can the box reach th-tool.by / dukon.by / tools.by: ping, TCP 80/443, HTTPS code. th-tool.by «no connect» is normal — it is parsed through the proxy; b2bit.by is not in the script |
 | `parsers` | Queue rows by status per supplier, job states, the last 12 runs, how old the offers of products on sale are, products by status |
 | `logs SERVICE [N]` | Last N (200) lines of `api`, `worker`, `front`, `db`, `caddy` or `detector` |
@@ -36,7 +36,8 @@ PROD_SSH_PASS='<password>' .claude/skills/prod-check/scripts/prod-check.sh <comm
 ## How to read it
 
 - **`deployed` ≠ the head of `origin/prod`** → a release is waiting for CI images
-  or was rejected; `failed` names the rejected commit.
+  or was rejected; `rejected` names a commit CI did not pass, `failed` one whose
+  migration or health checks failed and was rolled back.
 - **A container "unhealthy" or restarted minutes ago** → `logs` for it; the
   watchdog restarts an unhealthy one after ~6 min.
 - **Disk under 2 GB free, a backup stamp older than 26 h, no drill for 8 days**

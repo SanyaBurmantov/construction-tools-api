@@ -108,7 +108,11 @@ async function main() {
   const sizes = await fetch(`${api}/size-pages`).then((r) => r.json())
   for (const page of sizes.flatMap((family) => family.pages)) STATIC.add(`/podbor/${page.slug}`)
   const PREFIX = { REFERENCE: '/spravochnik', GUIDE: '/stati' }
-  const articlePaths = new Set(articles.map((a) => `${PREFIX[a.section]}/${a.slug}`))
+  // Ссылка на соседний файл годится, только если статья уже открыта на сайте
+  // или импортируется этим же запуском.
+  const published = await fetch(`${api}/articles/sitemap`).then((r) => r.json())
+  const articlePaths = new Set(
+    [...published, ...selected].map((a) => `${PREFIX[a.section]}/${a.slug}`))
   const checkedProducts = new Map()
   async function hasProduct(slug) {
     if (checkedProducts.has(slug)) return checkedProducts.get(slug)
@@ -153,25 +157,29 @@ async function main() {
     }
     const current = bySlug.get(article.slug)
     const action = current ? 'update' : 'create'
-    writes.push({ current, payload })
-    report.push({
+    const row = {
       file: article.file,
       action,
       categories: payload.categoryIds.length,
       unknownCategories: unknown,
       brokenLinks: await brokenLinks(article.body),
-    })
+    }
+    report.push(row)
+    writes.push({ current, payload, healthy: !row.unknownCategories.length && !row.brokenLinks.length })
   }
   const problems = report.filter((r) => r.unknownCategories.length || r.brokenLinks.length)
+  // Выбранные --only пишутся все вместе или никак; общий импорт пропускает
+  // только статьи с битыми ссылками и неизвестными категориями.
   if (!dryRun && (!only || !problems.length)) {
-    for (const { current, payload } of writes) {
+    for (const { current, payload, healthy } of writes) {
+      if (!healthy) continue
       if (current) await call('PATCH', `/admin/articles/${current.id}`, payload)
       else await call('POST', '/admin/articles', payload)
     }
   }
   console.log(JSON.stringify({ api, dryRun, publish, articles: report }, null, 1))
   if (problems.length) {
-    console.error(`${problems.length} article(s) with unknown categories or broken links`)
+    console.error(`${problems.length} article(s) with unknown categories or broken links — not written`)
     process.exitCode = 2
   }
 }

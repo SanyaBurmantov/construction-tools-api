@@ -125,5 +125,3 @@ export async function redirectOldSlug(
     update: { productId },
   });
 }
-
-/** Moves a product to a new URL, leaving a 301 on the old one. */

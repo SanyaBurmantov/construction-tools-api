@@ -146,11 +146,17 @@ export class PriceSweepWriter {
         });
         if (action.stock !== offer.stock) {
           result.stockChanged++;
-          // `pickBestOffer` reads the snapshot's flag for an offer out of
-          // stock; keep it in step with the column.
+          // `pickBestOffer` reads the snapshot's flags for an offer out of
+          // stock (`stockStatus` first, where the parser wrote one); keep
+          // both in step with the column.
           await this.prisma.$executeRaw`
             UPDATE "SourceProduct"
-            SET "specifications" = jsonb_set("specifications", '{source,inStock}', to_jsonb(${action.stock}::boolean))
+            SET "specifications" = jsonb_set(
+              jsonb_set("specifications", '{source,inStock}', to_jsonb(${action.stock}::boolean)),
+              '{source,stockStatus}',
+              to_jsonb(${action.stock ? 'in_stock' : 'out_of_stock'}::text),
+              false
+            )
             WHERE "id" = ${offer.id}
               AND jsonb_typeof("specifications"->'source') = 'object'
           `;

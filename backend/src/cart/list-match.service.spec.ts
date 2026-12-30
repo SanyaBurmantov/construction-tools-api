@@ -53,6 +53,20 @@ describe('ListMatchService', () => {
     expect(line.products.map((p) => p.id)).toEqual(['a', 'b']);
   });
 
+  it('общий артикул, но в названии он у одного — всё равно выбирает человек', async () => {
+    const { service, prisma } = setup([
+      { id: 'a', code: '571207' },
+      { id: 'b', code: '571207' },
+    ]);
+    prisma.product.findMany.mockResolvedValueOnce([
+      { ...product('a'), name: 'Бита 571207' },
+      product('b'),
+    ]);
+    const [line] = await service.match({ lines: [{ name: '571207' }] });
+    expect(line.status).toBe('choose');
+    expect(line.products).toHaveLength(2);
+  });
+
   it('без артикула — варианты поиска по порядку, не больше пяти', async () => {
     const ids = ['a', 'b', 'c', 'd', 'e', 'f'];
     const { service } = setup([], { 'шайба м12': ids });

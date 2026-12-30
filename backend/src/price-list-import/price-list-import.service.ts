@@ -433,7 +433,7 @@ export class PriceListImportService implements OnApplicationBootstrap {
       price: item.cost,
       currency: 'BYN',
       stock: true,
-      specifications: { ...item.original, hash: item.hash },
+      specifications: item.original,
       productId: product.id,
       lastSync: new Date(),
     };
@@ -443,6 +443,11 @@ export class PriceListImportService implements OnApplicationBootstrap {
       create: { ...offer, sourceId, url: item.url, externalId: item.sku },
     });
     await this.offers.onProductParsed(product.id);
+    // Последним: по hash следующий импорт пропускает строку как готовую.
+    await this.prisma.sourceProduct.update({
+      where: { sourceId_url: { sourceId, url: item.url } },
+      data: { specifications: { ...item.original, hash: item.hash } },
+    });
   }
 
   private async source(kind: PriceListKind) {

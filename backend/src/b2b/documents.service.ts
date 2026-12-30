@@ -54,8 +54,6 @@ export class DocumentsService {
     );
   }
 
-  /** Whether the storefront may offer the invoice link for this order now. */
-
   /**
    * The requisites this order's invoice carries. Frozen into the order the
    * first time the invoice is issued: it used to be rendered from the current

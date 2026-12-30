@@ -9,5 +9,8 @@ const CHANNELS: Array<[RegExp, ContactChannel]> = [
   [/^whatsapp:|^https?:\/\/(wa\.me|api\.whatsapp\.com)\//i, 'whatsapp'],
 ]
 
+/** Кнопки «Поделиться» (`useShare`): адресат — знакомый посетителя, а не менеджер. */
+const SHARE = /^viber:\/\/forward|^https?:\/\/t\.me\/share\/|^https?:\/\/wa\.me\/\?|^mailto:\?/i
+
 export const contactChannel = (href: string): ContactChannel | null =>
-  CHANNELS.find(([pattern]) => pattern.test(href))?.[1] ?? null
+  SHARE.test(href) ? null : CHANNELS.find(([pattern]) => pattern.test(href))?.[1] ?? null

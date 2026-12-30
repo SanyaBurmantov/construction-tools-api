@@ -27,6 +27,12 @@ test('breaking changes are reported', () => {
   assert.equal(problems.length, 6);
 });
 
+test('a DEFAULT on one added column does not excuse another', () => {
+  const add = (rest) => checkMigrationSql(`ALTER TABLE "T" ADD COLUMN "a" INT NOT NULL DEFAULT 0, ${rest};`).length;
+  assert.equal(add('ADD COLUMN "b" INT NOT NULL'), 1);
+  assert.equal(add('ADD COLUMN "b" DECIMAL(10, 2) NOT NULL DEFAULT 0'), 0);
+});
+
 test('a reasoned comment allows the file', () => {
   assert.deepEqual(
     checkMigrationSql(`

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useCartStore } from '~/stores/cart'
+import { CART_FULL, useCartStore } from '~/stores/cart'
 import type { AccountUser, CustomerType } from '~/composables/useAuth'
 import type { Order, OrderStatus, Paginated, PromoCodeOffer } from '~/types/api'
 import type { CompanyRequisitesModel } from '~/utils/requisites'
@@ -133,7 +133,10 @@ const activeOrders = computed(() =>
   orders.value.filter(order => isActiveOrder(order.status))
 )
 
+let ordersRequest = 0
 async function loadOrders() {
+  // Ответ на прошлый фильтр, пришедший позже нового, выбрасывается.
+  const request = ++ordersRequest
   ordersLoading.value = true
   ordersError.value = ''
   try {
@@ -143,14 +146,15 @@ async function loadOrders() {
         status: statusFilter.value || undefined,
       },
     })
+    if (request !== ordersRequest) return
     orders.value = response.data
     ordersPage.value = response.pagination.page
     ordersPages.value = response.pagination.pages
     ordersTotal.value = response.pagination.total
   } catch (error) {
-    ordersError.value = errorMessage(error, 'Не удалось загрузить заказы')
+    if (request === ordersRequest) ordersError.value = errorMessage(error, 'Не удалось загрузить заказы')
   } finally {
-    ordersLoading.value = false
+    if (request === ordersRequest) ordersLoading.value = false
   }
 }
 
@@ -203,8 +207,9 @@ function repeatOrder(order: Order) {
     return
   }
 
+  let overLimit = 0
   for (const item of items) {
-    cart.add(
+    const added = cart.add(
       {
         productId: item.productId as string,
         slug: item.productSlug,
@@ -216,7 +221,9 @@ function repeatOrder(order: Order) {
       },
       item.quantity
     )
+    if (!added) overLimit += 1
   }
+  if (overLimit) toast.warning(`${CART_FULL}. Не поместилось: ${overLimit}`)
 
   const skipped = order.items.length - items.length
   toast.success(

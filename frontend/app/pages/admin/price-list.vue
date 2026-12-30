@@ -78,6 +78,7 @@ const massWithdraw = computed(() =>
   Boolean(summary.value && summary.value.withdrawn > summary.value.live * MASS_WITHDRAW_SHARE))
 
 let timer: ReturnType<typeof setTimeout> | undefined
+let left = false
 async function load() {
   clearTimeout(timer)
   try {
@@ -89,10 +90,13 @@ async function load() {
   catch (error) {
     loadError.value = errorMessage(error, 'Не удалось загрузить страницу')
   }
-  if (waiting.value) timer = setTimeout(load, POLL_MS)
+  if (waiting.value && !left) timer = setTimeout(load, POLL_MS)
 }
 onMounted(load)
-onBeforeUnmount(() => clearTimeout(timer))
+onBeforeUnmount(() => {
+  left = true
+  clearTimeout(timer)
+})
 
 async function onPick(event: Event) {
   const target = event.target as HTMLInputElement

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { ProductDetail } from '~/types/api'
 import { useCompareStore } from '~/stores/compare'
-import { useCartStore } from '~/stores/cart'
+import { CART_FULL, useCartStore } from '~/stores/cart'
 
 const compare = useCompareStore()
 const cart = useCartStore()
@@ -127,8 +127,8 @@ const differenceCount = computed(
 function addToCart(product: ProductDetail) {
   const line = toCartLine(product)
   if (!line) return
-  cart.add(line)
-  toast.success(`«${product.name}» в корзине`)
+  if (cart.add(line)) toast.success(`«${product.name}» в корзине`)
+  else toast.warning(CART_FULL)
 }
 
 useHead({

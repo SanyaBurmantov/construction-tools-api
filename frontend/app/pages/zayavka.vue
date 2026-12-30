@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { useCartStore } from '~/stores/cart'
+import { CART_FULL, MAX_QTY, useCartStore } from '~/stores/cart'
 import { useRequestListStore } from '~/stores/request-list'
-import { parsePurchaseRows, parsePurchaseText, type RequestLine } from '~/utils/purchase-list'
+import { parseCsvRows, parsePurchaseRows, parsePurchaseText, type RequestLine } from '~/utils/purchase-list'
 import { packRequest, requestCsv, unpackRequest } from '~/utils/request-link'
 import { copyText } from '~/utils/clipboard'
 import { readXlsxRows } from '~/utils/xlsx-rows'
@@ -30,8 +30,8 @@ type MatchedProduct = {
   pack: { quantity: number, unit: 'шт' | 'кг' } | null
 }
 type MatchedLine = { status: 'exact' | 'choose' | 'none', products: MatchedProduct[] }
-/** `inPacks` — товар, для которого количество уже пересчитано в упаковки. */
-type ResultRow = RequestLine & MatchedLine & { selected: string | null, inPacks?: string | null }
+/** `inPacks` — количество уже пересчитано в упаковки по столько штук. */
+type ResultRow = RequestLine & MatchedLine & { selected: string | null, inPacks?: number }
 
 /** Как `MATCH_LIST_MAX_LINES` на бэкенде. */
 const CHUNK = 10
@@ -63,6 +63,9 @@ async function readTextFile(file: File): Promise<string> {
   }
 }
 
+const parseTextFile = (content: string) =>
+  content.includes(';') ? parsePurchaseRows(parseCsvRows(content)) : parsePurchaseText(content)
+
 async function onFile(event: Event) {
   const input = event.target as HTMLInputElement
   const file = input.files?.[0]
@@ -77,7 +80,7 @@ async function onFile(event: Event) {
     const lines = /\.xlsx$/i.test(file.name)
       ? parsePurchaseRows(await readXlsxRows(await file.arrayBuffer()))
       : /\.(?:csv|txt)$/i.test(file.name)
-        ? parsePurchaseText((await readTextFile(file)).replaceAll(';', '\t'))
+        ? parseTextFile(await readTextFile(file))
         : null
     if (!lines) {
       error.value = 'Подходят файлы .xlsx, .csv и .txt. Старый .xls сохраните как .xlsx или скопируйте строки в поле.'
@@ -101,6 +104,7 @@ async function search() {
   if (error.value || busy.value) return
   busy.value = true
   rows.value = []
+  let checked = 0
   try {
     for (let at = 0; at < lines.length; at += CHUNK) {
       progress.value = `Ищем: ${at} из ${lines.length}`
@@ -114,11 +118,12 @@ async function search() {
         // Сам выбирается только товар с тем же артикулом: похожее решает человек.
         return { ...line, ...match, selected: match.status === 'exact' ? match.products[0]!.id : null }
       }))
+      checked = at + part.length
     }
   } catch (err) {
     error.value = errorMessage(err, 'Не удалось проверить список до конца. Попробуйте ещё раз или отправьте его менеджеру.')
     // Непроверенный хвост не теряется: он уйдёт менеджеру вместе с остальным.
-    rows.value.push(...lines.slice(rows.value.length).map(line => ({
+    rows.value.push(...lines.slice(checked).map(line => ({
       ...line, status: 'none' as const, products: [], selected: null,
     })))
   } finally {
@@ -136,8 +141,17 @@ function packsNeeded(row: ResultRow): number | null {
 }
 
 function toPacks(row: ResultRow) {
-  row.quantity = packsNeeded(row) ?? row.quantity
-  row.inPacks = row.selected
+  const packs = packsNeeded(row)
+  if (!packs) return
+  row.inPacks = selectedProduct(row)!.pack!.quantity
+  row.quantity = packs
+}
+
+/** Другой товар — другая упаковка: количество снова в штуках. */
+function select(row: ResultRow, id: string | number | null | undefined) {
+  if (row.inPacks) row.quantity = Math.min(row.quantity * row.inPacks, MAX_QTY)
+  row.inPacks = undefined
+  row.selected = id == null ? null : String(id)
 }
 
 const chosen = computed(() =>
@@ -163,9 +177,11 @@ const options = (row: ResultRow) => [
 ]
 
 async function toCart() {
+  let overLimit = 0
   for (const { id, slug, name, sku, image, price, currency, quantity } of buyable.value) {
-    cart.add({ productId: id, slug, name, sku, image, price: price!, currency }, quantity)
+    if (!cart.add({ productId: id, slug, name, sku, image, price: price!, currency }, quantity)) overLimit += 1
   }
+  if (overLimit) toast.warning(`${CART_FULL}. Не поместилось: ${overLimit}`)
   await navigateTo('/cart')
 }
 
@@ -202,28 +218,35 @@ function downloadTable() {
 
 /** Заявка по ссылке — чужая: свою, собранную по каталогу, она не заменяет. */
 const isShared = ref(false)
+/** Последнее, что эта страница прочитала или записала в сохранённую заявку. */
+let known: RequestLine[] = []
+function save() {
+  if (busy.value || isShared.value) return
+  const lines = requestLines()
+  saved.replace(lines, known)
+  known = lines
+}
 
 onMounted(async () => {
   saved.load()
   const shared = await unpackRequest(location.hash)
   isShared.value = Boolean(shared)
+  known = [...saved.items]
   if (!shared && !saved.items.length) return
   text.value = shared ?? listText(saved.items)
   await search()
 })
 
 // Правки на странице — количество, удалённая строка — остаются в заявке.
-watch(rows, () => {
-  if (!busy.value && !isShared.value) saved.replace(requestLines())
-}, { deep: true })
-watch(busy, (now) => {
-  if (!now && !isShared.value) saved.replace(requestLines())
-})
+watch(rows, save, { deep: true })
+watch(busy, save)
 
 function clearAll() {
   rows.value = []
   text.value = ''
-  saved.replace([])
+  if (isShared.value) return
+  known = []
+  saved.clear()
 }
 
 const quoteLoading = ref(false)
@@ -293,11 +316,12 @@ async function quote() {
               </NuxtLink>
               <UiSelect
                 v-else-if="row.products.length"
-                v-model="row.selected"
+                :model-value="row.selected"
                 size="sm"
                 :options="options(row)"
                 placeholder="Выберите товар"
                 :aria-label="`Товар для строки «${row.name}»`"
+                @update:model-value="id => select(row, id)"
               />
               <span v-else class="none">На сайте нет — уйдёт менеджеру на подбор</span>
               <UiQuantity v-model="row.quantity" size="sm" />
@@ -310,20 +334,21 @@ async function quote() {
             </div>
             <p v-if="selectedProduct(row)?.pack" class="pack">
               Продаётся упаковкой по {{ selectedProduct(row)!.pack!.quantity }} {{ selectedProduct(row)!.pack!.unit }}, количество — в упаковках.
-              <button v-if="packsNeeded(row) && row.inPacks !== row.selected" type="button" @click="toPacks(row)">
+              <button v-if="packsNeeded(row) && !row.inPacks" type="button" @click="toPacks(row)">
                 Нужно {{ row.quantity }} шт — поставить {{ packsNeeded(row) }} уп.
               </button>
             </p>
           </li>
         </ul>
-        <div v-if="buyable.length" class="result-actions">
+        <div v-if="buyable.length && !busy" class="result-actions">
           <strong>Итого: {{ formatPrice(total, 'BYN') }}</strong>
           <UiButton @click="toCart">Добавить в корзину</UiButton>
           <UiButton variant="secondary" :loading="quoteLoading" @click="quote">Скачать КП (PDF)</UiButton>
         </div>
       </section>
 
-      <section class="card">
+      <!-- Пока идёт поиск, в списке не все строки: отправлять и сохранять рано. -->
+      <section v-if="!busy" class="card">
         <h2>Сохранить заявку</h2>
         <p class="hint">По ссылке список откроется снова с сегодняшними ценами и остатками — удобно повторять закупку или передать коллеге.</p>
         <div class="form-actions">
@@ -333,7 +358,7 @@ async function quote() {
         </div>
       </section>
 
-      <StorefrontSendList :items="chosen" :missing="missing" />
+      <StorefrontSendList v-if="!busy" :items="chosen" :missing="missing" />
     </template>
   </div>
 </template>

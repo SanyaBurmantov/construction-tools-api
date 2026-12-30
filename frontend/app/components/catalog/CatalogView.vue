@@ -138,7 +138,7 @@ function clearSpec(specId: string) {
   )
   pushQuery({ specs: serializeSpecFilters(next) || undefined })
 }
-const page = computed(() => Math.max(1, Number(queryValue(route.query.page)) || 1))
+const page = computed(() => pageNumber(queryValue(route.query.page)))
 // Backend rejects page > MAX_CATALOG_PAGE with 400, which used to make
 // `error.value` truthy and bypass the out-of-range 404 check below — turning
 // `?page=99999` into a cached empty 200 with a self-canonical.
@@ -445,6 +445,7 @@ function currentQuery(overrides: Record<string, string | undefined>, withPathBra
   const brandIds = withPathBrand ? selectedBrandIds.value : queryBrandIds.value.filter(id => id !== pathBrandId.value)
   return cleanParams({
     search: search.value || undefined,
+    categoryId: props.categorySlug ? undefined : legacyCategoryId.value || undefined,
     brands: brandIds.join(',') || undefined,
     source: selectedSource.value || undefined,
     priceMin: priceMin.value || undefined,
@@ -465,7 +466,7 @@ function pushQuery(overrides: Record<string, string | undefined>) {
 function categoryTo(slug: string | null) {
   return {
     path: slug ? `/catalog/${slug}` : '/catalog',
-    query: currentQuery({ page: undefined }, true)
+    query: currentQuery({ page: undefined, categoryId: undefined }, true)
   }
 }
 
@@ -895,7 +896,7 @@ function onResultClick(event: MouseEvent, productId: string, index: number) {
     <!-- Direct crawlable links to published «категория + бренд» landings, independent
          of `showAbout` so categories without copy and sibling landings still pass equity. -->
     <nav
-      v-if="page === 1 && !activeFiltersCount && (brandLandingLinks.length || landing)"
+      v-if="page === 1 && !extraFiltersCount && (brandLandingLinks.length || landing)"
       class="brand-landings"
       :aria-label="landing ? 'Другие бренды в разделе' : 'Популярные бренды в разделе'"
     >

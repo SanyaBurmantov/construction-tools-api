@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { PackOption } from '~/types/api'
-import { useCartStore } from '~/stores/cart'
+import { CART_FULL, useCartStore } from '~/stores/cart'
 
 /**
  * The same item in other packs, priced per piece/kg — a buyer for a company
@@ -26,7 +26,7 @@ const saving = (pack: PackOption) => {
 }
 
 function add(pack: PackOption) {
-  cart.add({
+  const added = cart.add({
     productId: pack.id,
     slug: pack.slug,
     name: pack.name,
@@ -35,7 +35,8 @@ function add(pack: PackOption) {
     currency: normalizeCurrency(pack.priceCurrency),
     upsellSource: 'packs',
   })
-  toast.success(`«${pack.name}» в корзине`)
+  if (!added) toast.warning(CART_FULL)
+  else toast.success(`«${pack.name}» в корзине`)
 }
 </script>
 

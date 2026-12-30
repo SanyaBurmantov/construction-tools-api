@@ -39,6 +39,9 @@ function build(overrides: Record<string, unknown> = {}, answer?: unknown) {
       update: jest.fn(({ data }: { data: unknown }) => Promise.resolve(data)),
     },
     aiTask: { count: jest.fn(() => Promise.resolve(0)) },
+    aiTaskItem: {
+      findMany: jest.fn(() => Promise.resolve([{ entityId: 'refused' }])),
+    },
     product: {
       findMany: jest.fn(() => Promise.resolve([])),
       findUnique: jest.fn(() => Promise.resolve(null)),
@@ -133,6 +136,7 @@ describe('autopilot', () => {
               hasSome: expect.arrayContaining(['descriptionFull']),
             },
           },
+          id: { notIn: ['refused'] },
         },
         take: 2,
       }),

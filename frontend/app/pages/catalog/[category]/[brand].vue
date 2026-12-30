@@ -34,7 +34,10 @@ if (error.value) throw apiUnavailableError(error.value)
 if (!landing.value) {
   const brand = await $fetch<BrandCategoriesResponse>(
     `${apiBase}/brands/${encodeURIComponent(brandSlug.value)}/categories`,
-  ).catch(() => null)
+  ).catch((failure) => {
+    if (isApiUnavailable(failure)) throw apiUnavailableError(failure)
+    return null
+  })
   if (!brand?.brand?.id) {
     throw createError({ statusCode: 404, statusMessage: 'Страница не найдена', fatal: true })
   }

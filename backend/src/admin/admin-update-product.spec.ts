@@ -42,6 +42,7 @@ function build(current: Record<string, unknown>) {
     enqueue: jest.fn(() => Promise.resolve()),
   } as unknown as IndexNowService;
   const unused = null as never;
+  const syncMatchKeys = jest.fn(() => Promise.resolve());
   const service = new AdminService(
     prisma,
     unused,
@@ -53,6 +54,7 @@ function build(current: Record<string, unknown>) {
     pricing,
     unused,
     indexNow,
+    { syncMatchKeys } as never,
   );
   return { service, applyCost, update };
 }

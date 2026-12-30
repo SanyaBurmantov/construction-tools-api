@@ -22,7 +22,7 @@ case "$1" in
   status)
     "$P" '
       echo "== time: $(date -u "+%F %T UTC")   up: $(uptime -p)   load: $(cut -d" " -f1-3 /proc/loadavg)"
-      echo "== release"; for f in deployed failed; do printf "%s: " $f; cat /opt/construction-tools/$f.sha 2>/dev/null || echo "-"; done
+      echo "== release"; for f in deployed failed rejected; do printf "%s: " $f; cat /opt/construction-tools/$f.sha 2>/dev/null || echo "-"; done
       echo "== containers"; docker ps -a --format "{{.Names}}\t{{.Status}}" | sort | column -t -s "$(printf "\t")"
       echo "== memory / cpu"; docker stats --no-stream --format "{{.Name}}\t{{.MemUsage}}\t{{.CPUPerc}}" | sort | column -t -s "$(printf "\t")"
       free -m | sed -n "1,3p"

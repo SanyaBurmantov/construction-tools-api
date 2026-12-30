@@ -3,7 +3,9 @@
 // repo, never a command line. The token is cached in $TMPDIR (mode 600) until it expires.
 const fs = require('fs'), os = require('os'), path = require('path');
 const BASE = process.env.GOST_BASE || 'https://gost.by';
-const CACHE = path.join(process.env.TMPDIR || os.tmpdir(), `gost-token-${process.getuid?.() ?? 'u'}.json`);
+// One token per server and account: the cache of one must not answer for another.
+const WHO = require('crypto').createHash('sha256').update(`${BASE}|${process.env.GOST_ADMIN_LOGIN ?? ''}`).digest('hex').slice(0, 12);
+const CACHE = path.join(process.env.TMPDIR || os.tmpdir(), `gost-token-${process.getuid?.() ?? 'u'}-${WHO}.json`);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 // The site is reached only through the proxy the owner gave (GOST_PROXY, user settings env; owner,
 // 2026-12-17): the sandbox's default route stopped reaching gost.by. undici comes from backend/.

@@ -59,7 +59,7 @@ Node ≥ 22.12 (`.nvmrc`). Описание API — Swagger, `http://localhost:8
 
 ## Переменные окружения
 
-Полный список с пояснениями — `../.env.example` и `../.env.prod.example`.
+Полный список с пояснениями — `../.env.prod.example`.
 Для локального запуска достаточно `DATABASE_URL`; `ADMIN_TOKEN` нужен для curl в
 `/admin/*`, `ADMIN_LOGIN` / `ADMIN_PASSWORD` — чтобы первый админ создался не с
 начальным паролем из репозитория. Настройки парсеров — в `/admin/parsing`:

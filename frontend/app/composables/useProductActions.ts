@@ -1,5 +1,5 @@
 import type { UpsellSource } from '~/types/api'
-import { useCartStore, type CartItem } from '~/stores/cart'
+import { CART_FULL, useCartStore, type CartItem } from '~/stores/cart'
 import { normalizeCurrency } from '~/composables/useFormatPrice'
 import { useWishlistStore } from '~/stores/wishlist'
 import { useCompareStore, COMPARE_LIMIT } from '~/stores/compare'
@@ -135,8 +135,8 @@ export function useProductActions(product: MaybeRefOrGetter<CatalogProduct>) {
     const line = toCartLine(item.value)
     if (!line) return
     // '' marks «added on its own»: a later add from a block keeps it that way.
-    cart.add({ ...line, upsellSource: upsellSource ?? '' }, quantity)
-    toast.success(`«${item.value.name}» в корзине`)
+    if (cart.add({ ...line, upsellSource: upsellSource ?? '' }, quantity)) toast.success(`«${item.value.name}» в корзине`)
+    else toast.warning(CART_FULL)
   }
 
   function toggleWishlist() {

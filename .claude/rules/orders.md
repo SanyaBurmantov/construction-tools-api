@@ -139,7 +139,10 @@ Checkout and terms of sale, organisations-only mode, cart re-pricing and server 
   things as a guest, then log in" keep everything and what restores a cart on
   a new device; on every **later change** the local cart is pushed up whole
   (`PUT /cart`, debounced 800 ms — last write wins, because a cart is edited
-  on one device at a time). The merge keeps the **larger quantity, never the
+  on one device at a time). A device that was already in sync does **not** merge
+  again: only its edits since then are carried onto the account's copy
+  (`utils/rebase-edits.ts`, 30.12) — the larger quantity used to bring back a
+  line lowered or removed just before a reload. The merge keeps the **larger quantity, never the
   sum**: summing looks right until the same cart syncs twice (two tabs, a
   re-login, an offline edit) and every line silently doubles. Unpublished or
   deleted products are dropped from the stored cart as it is served (and the
@@ -186,12 +189,17 @@ Checkout and terms of sale, organisations-only mode, cart re-pricing and server 
   link itself (`/zayavka#s=…`, compressed, `utils/request-link.ts`) — a repeat
   purchase without an account, and nothing is stored on the server; the table
   is a CSV with formula cells defused. «Отправить заявку с сайта» posts the
-  list as the message of `POST /leads` (≤ 20 000 characters; Telegram gets
+  list as the message of `POST /leads` (≤ 60 000 characters, `MAX_MESSAGE` in `askManager.vue`;
+  a longer one is refused with a reason, never cut silently; Telegram gets
   the first 800, the mail and /admin/leads all of it).
   **«В заявку»** (28.12): a product without a price cannot go into the cart, so
   its button puts it — with the quantity — into `stores/request-list.ts`
   (localStorage), and `/zayavka` opens with that list, keeps edits in it and
   sends it. A list opened by a link never replaces the visitor's own.
+- **Placing an order** is one function for checkout and the invoice panel
+  (`composables/usePlaceOrder.ts`). The idempotency key belongs to the cart's
+  lines and the account: another cart is another order. Only the ordered lines
+  leave the cart — another tab may have added more meanwhile.
 
 ## Accounts and companies
 

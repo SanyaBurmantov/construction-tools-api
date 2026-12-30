@@ -9,7 +9,10 @@ import type { IndexNowService } from '../seo/indexnow.service';
  * `updateCategory` queued nothing — so 640 sections written by hand gave the
  * crawlers no reason to come back.
  */
-function build(current: Record<string, unknown> = {}) {
+function build(current: Record<string, unknown> = {}, foreignAlias = false) {
+  const alias = foreignAlias
+    ? { categoryId: 'other', category: { name: 'Рулетки' } }
+    : null;
   const row = {
     id: 'c1',
     name: 'Дальномеры',
@@ -50,6 +53,9 @@ function build(current: Record<string, unknown> = {}) {
         ]),
       ),
     },
+    categoryRedirect: {
+      findUnique: jest.fn(() => Promise.resolve(alias)),
+    },
     $transaction: jest.fn((fn: (tx: unknown) => unknown) =>
       fn({
         // A re-slug also re-keys the row and leaves the old chain as an
@@ -63,6 +69,7 @@ function build(current: Record<string, unknown> = {}) {
   const enqueue = jest.fn(() => Promise.resolve());
   const indexNow = { enqueue } as unknown as IndexNowService;
   const unused = null as never;
+  const syncMatchKeys = jest.fn(() => Promise.resolve());
   const service = new AdminService(
     prisma,
     unused,
@@ -74,6 +81,7 @@ function build(current: Record<string, unknown> = {}) {
     unused,
     unused,
     indexNow,
+    { syncMatchKeys } as never,
   );
   return { service, update, enqueue };
 }
@@ -101,6 +109,13 @@ describe('AdminService.updateCategory — page text', () => {
     });
     expect(update.mock.calls[0][0].data.contentUpdatedAt).toBeUndefined();
     expect(enqueue).not.toHaveBeenCalled();
+  });
+
+  it('refuses the old address of another section: its 301 would break', async () => {
+    const { service } = build({}, true);
+    await expect(
+      service.updateCategory('c1', { slug: 'ruletki' }),
+    ).rejects.toThrow(/old address/);
   });
 
   it('queues the old address too when the section is re-slugged', async () => {

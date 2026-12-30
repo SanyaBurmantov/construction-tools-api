@@ -60,3 +60,6 @@ export function paginationItems(page: number, pages: number, options: Pagination
     gapBefore: index > 0 && n - list[index - 1]! > 1,
   }))
 }
+
+/** `?page=` из адреса: дробное и мусор API отклоняет — приводим к целому от 1. */
+export const pageNumber = (value: unknown): number => Math.max(1, Math.trunc(Number(value)) || 1)

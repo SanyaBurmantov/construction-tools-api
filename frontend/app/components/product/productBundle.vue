@@ -2,7 +2,7 @@
 import type { CatalogProduct } from '~/composables/useProductActions'
 import { toCartLine } from '~/composables/useProductActions'
 import type { ProductRecommendations, UpsellSource } from '~/types/api'
-import { useCartStore } from '~/stores/cart'
+import { CART_FULL, useCartStore } from '~/stores/cart'
 
 /**
  * «Покупают вместе» in the buy box — Ozon's and Yandex Market's bundle: this
@@ -62,14 +62,15 @@ const count = computed(() => 1 + offers.value.filter(row => isTicked(row.item.id
 function addAll() {
   const main = toCartLine(props.product)
   if (!main) return
-  if (!cart.items.some(line => line.productId === props.product.id)) cart.add({ ...main, upsellSource: '' })
+  let fits = cart.items.some(line => line.productId === props.product.id) || cart.add({ ...main, upsellSource: '' })
   for (const row of offers.value) {
     if (!isTicked(row.item.id)) continue
     const line = toCartLine(row.item)
     if (line && !cart.items.some(existing => existing.productId === row.item.id))
-      cart.add({ ...line, upsellSource: row.source })
+      fits = cart.add({ ...line, upsellSource: row.source }) && fits
   }
-  toast.success(`Комплект в корзине: ${pluralize(count.value, 'position')}`)
+  if (!fits) toast.warning(CART_FULL)
+  else toast.success(`Комплект в корзине: ${pluralize(count.value, 'position')}`)
 }
 </script>
 

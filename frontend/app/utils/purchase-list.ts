@@ -9,6 +9,10 @@ const MAX_QUANTITY = 9999
 const UNIT = '(?:шт|штук[аи]?|уп|упак|компл|комплект(?:а|ов)?|пар[аы]?|наб|рул|кг|м)'
 /** «— 10 шт», «10 шт.», « - 10», «; 10». «М12х60» и «L 75» — размеры, не количество. */
 const TAIL_WITH_UNIT = new RegExp(`[\\s,;:–—-]+(\\d{1,5})\\s*${UNIT}\\.?$`, 'iu')
+/** «— 1,5 м»: дробное — количество только после тире или двоеточия, «Лента 1,5 м» — размер. */
+const FRACTION = `\\d{1,4}[.,]\\d{1,3}\\s*${UNIT}?\\.?`
+const TAIL_FRACTION = new RegExp(`(?:\\s+[–—-]\\s*|\\s*[;:]\\s*)(${FRACTION})$`, 'iu')
+const ENDS_WITH_FRACTION = new RegExp(`\\s${FRACTION}$`, 'iu')
 const TAIL_AFTER_DASH = /(?:\s+[–—-]\s*|\s*[;:]\s*)(\d{1,5})$/u
 const CODE_AND_QUANTITY = /^(\S*\d\S*)\s+(\d{1,4})$/u
 
@@ -20,10 +24,20 @@ function toQuantity(value: string | undefined): number | null {
   return number > 0 ? Math.min(number, MAX_QUANTITY) : null
 }
 
+/** Колонка «Кол-во»: «1 000» — тысяча, дробное — вверх до целого, 0 — не нужно (строка пропускается). */
+function columnQuantity(value: string | undefined): number {
+  const text = clean(value).replace(new RegExp(`\\s*${UNIT}\\.?$`, 'iu'), '').replace(/ (?=\d{3}(?:\D|$))/g, '')
+  if (!/^\d+(?:[.,]\d+)?$/.test(text)) return 1
+  return Math.min(Math.ceil(Number(text.replace(',', '.'))), MAX_QUANTITY)
+}
+
 function parseTextLine(raw: string): RequestLine | null {
   // «1.», «2)» в начале — нумерация, «1.5 мм» — нет.
   const line = clean(raw).replace(/^(?:\d{1,3}[.)]\s+|[–—•*-]\s+)/, '')
   if (!line) return null
+  const fraction = TAIL_FRACTION.exec(line)
+  if (fraction?.index) return { name: clean(line.slice(0, fraction.index)), quantity: columnQuantity(fraction[1]) || 1 }
+  if (ENDS_WITH_FRACTION.test(line)) return { name: line, quantity: 1 }
   for (const tail of [TAIL_WITH_UNIT, TAIL_AFTER_DASH, null]) {
     const match = tail ? tail.exec(line) : CODE_AND_QUANTITY.exec(line)
     const quantity = toQuantity(match?.[tail ? 1 : 2])
@@ -75,7 +89,8 @@ function parseRows(rows: string[][]): RequestLine[] {
     }
     const code = row[columns.code] || undefined
     const name = row[columns.name] || code
-    if (name) lines.push({ code, name, quantity: toQuantity(row[columns.quantity]) ?? 1 })
+    const quantity = columnQuantity(row[columns.quantity])
+    if (name && quantity) lines.push({ code, name, quantity })
   }
   return lines
 }
@@ -95,6 +110,19 @@ function finish(lines: RequestLine[]): RequestLine[] {
 
 export function parsePurchaseRows(rows: string[][]): RequestLine[] {
   return finish(parseRows(rows))
+}
+
+/** Строки .csv, где ячейки разделены «;»: в кавычках могут быть и «;», и перенос. */
+export function parseCsvRows(text: string): string[][] {
+  const rows: string[][] = [[]]
+  const cell = /(?:"((?:[^"]|"")*)"|([^;\r\n]*))(;|\r?\n|$)/g
+  for (const [all, quoted, plain, end] of text.replace(/^\uFEFF/, '').matchAll(cell)) {
+    if (!all) break
+    // «'=» — защита от формул из нашей же выгрузки (`requestCsv`).
+    rows.at(-1)!.push((quoted?.replaceAll('""', '"') ?? plain ?? '').replace(/^'(?=[=+@-])/, ''))
+    if (end && end !== ';') rows.push([])
+  }
+  return rows
 }
 
 /** Ячейки, скопированные из Excel, приходят через табуляцию. */

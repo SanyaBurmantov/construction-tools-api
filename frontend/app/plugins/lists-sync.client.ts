@@ -1,6 +1,7 @@
 import { useWishlistStore } from '~/stores/wishlist'
 import { useCompareStore } from '~/stores/compare'
 import type { UserListLine } from '~/composables/useUserLists'
+import { parseEntries, rebaseEdits } from '~/utils/rebase-edits'
 
 /**
  * Restores favourites and comparison from localStorage and, for a signed-in
@@ -23,6 +24,8 @@ export default defineNuxtPlugin(() => {
     currency: line.currency,
   })
 
+  const ids = (items: Array<{ productId: string }>) => items.map(item => item.productId).join(',')
+
   mirrorToAccount({
     name: 'lists',
     fetch: fetchStored,
@@ -35,16 +38,22 @@ export default defineNuxtPlugin(() => {
       compare.load()
     },
     // Membership only: a price refresh is not a change to the list.
-    key: () => [
-      wishlist.items.map(item => item.productId).join(','),
-      compare.items.map(item => item.productId).join(','),
-    ].join('|'),
+    key: () => [ids(wishlist.items), ids(compare.items)].join('|'),
     payload: () => ({
       wishlist: wishlist.items.map(item => item.productId),
       compare: compare.items.map(item => item.productId),
     }),
     merge: mergeLocal,
     replace,
+    rebase(base, stored) {
+      const [baseWishlist = '', baseCompare = ''] = base.split('|')
+      const rebased = (from: string, local: string, server: string) =>
+        [...rebaseEdits(parseEntries(from), parseEntries(local), parseEntries(server)).keys()]
+      return {
+        wishlist: rebased(baseWishlist, ids(wishlist.items), ids(stored.wishlist)),
+        compare: rebased(baseCompare, ids(compare.items), ids(stored.compare)),
+      }
+    },
     apply(lists) {
       wishlist.applyServerList(lists.wishlist.map(toEntry))
       compare.applyServerList(
