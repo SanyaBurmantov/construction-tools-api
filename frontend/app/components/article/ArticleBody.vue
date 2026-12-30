@@ -1,8 +1,11 @@
 <script setup lang="ts">
-import type { Block } from '~/utils/article-markup'
+import type { Block, Inline } from '~/utils/article-markup'
 
 /** The blocks of `parseArticle()` as markup. Wide tables scroll sideways. */
 defineProps<{ blocks: Block[] }>()
+
+/** Размер или номер стандарта («7798-70», «0,5 мм») не рвём, фразы переносим. */
+const isShort = (cell: Inline[]) => cell.reduce((length, part) => length + part.v.length, 0) <= 10
 </script>
 
 <template>
@@ -27,7 +30,7 @@ defineProps<{ blocks: Block[] }>()
           </thead>
           <tbody>
             <tr v-for="(row, r) in block.rows" :key="r">
-              <td v-for="(cell, c) in row" :key="c"><ArticleInline :parts="cell" /></td>
+              <td v-for="(cell, c) in row" :key="c" :class="{ short: isShort(cell) }"><ArticleInline :parts="cell" /></td>
             </tr>
           </tbody>
         </table>
@@ -42,6 +45,10 @@ defineProps<{ blocks: Block[] }>()
   color: var(--text-default);
   font-size: var(--text-md);
   line-height: 1.7;
+}
+
+.article-body > :first-child {
+  margin-top: 0;
 }
 
 .article-body h2 {
@@ -121,6 +128,10 @@ td {
   padding: var(--space-2) var(--space-3);
   border-bottom: 1px solid var(--border-subtle);
   text-align: left;
+  vertical-align: top;
+}
+
+td.short {
   white-space: nowrap;
 }
 

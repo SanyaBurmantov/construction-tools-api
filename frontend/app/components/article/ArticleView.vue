@@ -87,70 +87,73 @@ useHead(() => ({
       </p>
     </header>
 
-    <nav v-if="contents.length > 2" class="contents" aria-label="Содержание">
-      <p class="contents-title">Содержание</p>
-      <ol>
-        <li v-for="item in contents" :key="item.id">
-          <a :href="`#${item.id}`">{{ item.text }}</a>
-        </li>
-      </ol>
-    </nav>
+    <div class="article-layout" :class="{ 'has-contents': contents.length > 1 }">
+      <nav v-if="contents.length > 1" class="contents" aria-label="Содержание">
+        <p class="contents-title">Содержание</p>
+        <ol>
+          <li v-for="item in contents" :key="item.id">
+            <a :href="`#${item.id}`">{{ item.text }}</a>
+          </li>
+        </ol>
+      </nav>
 
-    <ArticleBody :blocks="blocks" />
+      <div class="article-main">
+        <ArticleBody :blocks="blocks" />
 
-    <section v-if="article.categories.length" class="article-categories">
-      <h2>Разделы каталога</h2>
-      <ul>
-        <li v-for="category in article.categories" :key="category.slug">
-          <NuxtLink :to="`/catalog/${category.slug}`">{{ category.name }}</NuxtLink>
-          <span class="count">{{ category.productCount }}</span>
-        </li>
-      </ul>
-    </section>
+        <section v-if="article.categories.length" class="article-categories">
+          <h2>Разделы каталога</h2>
+          <ul>
+            <li v-for="category in article.categories" :key="category.slug">
+              <NuxtLink :to="`/catalog/${category.slug}`">{{ category.name }}</NuxtLink>
+              <span class="count">{{ category.productCount }}</span>
+            </li>
+          </ul>
+        </section>
 
-    <div v-if="article.categories.length" class="article-sizes">
-      <CatalogSizeLinks :categories="article.categories.map(category => category.slug)" />
-    </div>
+        <div v-if="article.categories.length" class="article-sizes">
+          <CatalogSizeLinks :categories="article.categories.map(category => category.slug)" />
+        </div>
 
-    <section v-if="article.landings?.length" class="article-categories">
-      <h2>Популярные бренды по теме</h2>
-      <ul>
-        <li v-for="item in article.landings" :key="item.path">
-          <NuxtLink :to="item.path">{{ item.h1 }}</NuxtLink>
-          <span class="count">{{ item.productCount }}</span>
-        </li>
-      </ul>
-    </section>
+        <section v-if="article.landings?.length" class="article-categories">
+          <h2>Популярные бренды по теме</h2>
+          <ul>
+            <li v-for="item in article.landings" :key="item.path">
+              <NuxtLink :to="item.path">{{ item.h1 }}</NuxtLink>
+              <span class="count">{{ item.productCount }}</span>
+            </li>
+          </ul>
+        </section>
 
-    <section v-if="article.related?.length" class="article-related" aria-labelledby="article-related-title">
-      <h2 id="article-related-title">Читайте также</h2>
-      <ul>
-        <li v-for="item in article.related" :key="item.id">
-          <NuxtLink :to="articleUrl(item.section, item.slug)" class="related-item">
-            <span class="related-kind">{{ ARTICLE_SECTIONS[item.section].label }}</span>
-            <span class="related-name">{{ item.title }}</span>
-          </NuxtLink>
-        </li>
-      </ul>
-    </section>
+        <section v-if="article.related?.length" class="article-related" aria-labelledby="article-related-title">
+          <h2 id="article-related-title">Читайте также</h2>
+          <ul>
+            <li v-for="item in article.related" :key="item.id">
+              <NuxtLink :to="articleUrl(item.section, item.slug)" class="related-item">
+                <span class="related-kind">{{ ARTICLE_SECTIONS[item.section].label }}</span>
+                <span class="related-name">{{ item.title }}</span>
+              </NuxtLink>
+            </li>
+          </ul>
+        </section>
 
-    <aside class="article-cta">
-      <p>
-        <strong>Нужна партия для организации?</strong>
-        Пришлём счёт на оплату и подберём аналоги, если нужного размера нет в наличии.
-      </p>
-      <div class="cta-actions">
-        <UiButton to="/organizaciyam">Для организаций</UiButton>
-        <UiButton variant="secondary" to="/contacts">Контакты</UiButton>
+        <aside class="article-cta">
+          <p>
+            <strong>Нужна партия для организации?</strong>
+            Пришлём счёт на оплату и подберём аналоги, если нужного размера нет в наличии.
+          </p>
+          <div class="cta-actions">
+            <UiButton to="/organizaciyam">Для организаций</UiButton>
+            <UiButton variant="secondary" to="/contacts">Контакты</UiButton>
+          </div>
+        </aside>
       </div>
-    </aside>
+    </div>
   </article>
 </template>
 
 <style scoped>
 .article-page {
-  width: min(var(--container-narrow), calc(100% - 32px));
-  margin: var(--space-3) auto var(--space-16);
+  margin: var(--space-3) 0 var(--space-16);
 }
 
 .article-head {
@@ -165,6 +168,7 @@ useHead(() => ({
 }
 
 .lead {
+  max-width: 900px;
   margin: 0 0 var(--space-2);
   color: var(--text-default);
   font-size: var(--text-lg);
@@ -180,8 +184,29 @@ useHead(() => ({
   font-size: var(--text-sm);
 }
 
+.article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6) var(--space-10);
+}
+
+/* Содержание едет сбоку, чтобы текст, таблицы и товары заняли остальную ширину. */
+@media (min-width: 1024px) {
+  .has-contents {
+    grid-template-columns: minmax(0, 1fr) 280px;
+  }
+
+  .has-contents .contents {
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-4));
+    order: 1;
+    max-height: calc(100vh - var(--header-height) - var(--space-8));
+    overflow-y: auto;
+  }
+}
+
 .contents {
-  margin: 0 0 var(--space-6);
+  align-self: start;
   padding: var(--space-4) var(--space-5);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);

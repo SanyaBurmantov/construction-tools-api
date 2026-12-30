@@ -52,8 +52,7 @@ usePageSeo({
 
 <style scoped>
 .article-index {
-  width: min(var(--container), calc(100% - 32px));
-  margin: var(--space-3) auto var(--space-16);
+  margin: var(--space-3) 0 var(--space-16);
 }
 
 h1 {

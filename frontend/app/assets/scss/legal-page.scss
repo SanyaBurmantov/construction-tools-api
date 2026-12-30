@@ -5,8 +5,8 @@
  * components/storefront/companyRequisites.vue.
  */
 .legal-page {
-  width: min(var(--container-narrow), calc(100% - 32px));
-  margin: 12px auto 64px;
+  // Ширину и поля даёт .container раскладки: свои сужали страницу второй раз.
+  margin: 12px 0 64px;
 
   h1 {
     margin-bottom: 18px;
@@ -17,6 +17,13 @@
   h2 {
     margin: 28px 0 10px;
     font-size: 19px;
+  }
+
+  // Длинные строки юридического текста трудно читать.
+  > p,
+  > ul,
+  > ol {
+    max-width: 960px;
   }
 
   p,
