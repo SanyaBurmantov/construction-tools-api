@@ -79,10 +79,11 @@ and searched products — polished and pushed; reads the admin API over HTTPS), 
 `google-top-categories` (pages Google already shows in its top 20, rewritten in
 waves by impressions). A hook
 (`.claude/hooks/format-backend.sh`) runs prettier on every backend `.ts` file
-Claude edits. Also: `SUPPLIER_PARSER_DEVELOPMENT_GUIDE.md` (field-by-field
-normalization); `feature.md` (recommendations in depth); `detector/README.md`;
+Claude edits. Also: `docs/supplier-fields.md` (field-by-field
+normalization); `docs/recommendations.md` (recommendations in depth);
+`docs/setup.md` (local run); `docs/production.md` (server, releases, backups); `detector/README.md`;
 `docs/postmortems/`; `ToDo.md` (open debts and re-measure dates); `ai-pilot/`
-(one folder per text run: before, after, rollback). A root or `audit/` document
+(one folder per text run: before, after, rollback). An `audit/` document
 that opens with «Исторический документ» is a record of its date, not a
 description of the project.
 

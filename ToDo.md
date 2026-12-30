@@ -34,6 +34,11 @@
   ORDER BY 3 DESC LIMIT 20;
   ```
 
+- **DKIM для gost.by.** Почта работает, SPF и DMARC (`p=none`, отчёты на
+  admin@gost.by) есть, а записи DKIM на 22.12 не видно: без неё Gmail и Mail.ru
+  чаще кладут письма в спам. Включить в панели hoster.by (TXT добавит она), недели
+  через две посмотреть отчёты DMARC и сменить `p=none` на `p=quarantine`.
+
 ## 2. Замеры переписанных карточек
 
 Все — `/seo-measure` (Search Console: показы, клики, CTR, позиция по тем же URL

@@ -1,7 +1,7 @@
 ---
 paths:
   - "backend/src/products/relations/**"
-  - "feature.md"
+  - "docs/recommendations.md"
   - "frontend/app/components/product/**"
 ---
 
@@ -10,7 +10,7 @@ paths:
 «Похожие», compatibility, fit by standard, size variants, packs, upsell tagging.
 
 - **Product page recommendations** (`products/relations/`,
-  `GET /products/:slug/recommendations`, details in `feature.md`). «Похожие»
+  `GET /products/:slug/recommendations`, details in `docs/recommendations.md`). «Похожие»
   are computed per request: **the same kind of item only** (`productKind`),
   the product's category first, then the same kind filed elsewhere, ranked by
   title, specs, sizes in the name, price and brand; in stock first within a

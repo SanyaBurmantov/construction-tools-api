@@ -3,7 +3,7 @@ paths:
   - "backend/src/parser/**"
   - "backend/src/catalog-normalizer/**"
   - "backend/src/sources/**"
-  - "SUPPLIER_PARSER_DEVELOPMENT_GUIDE.md"
+  - "docs/supplier-fields.md"
   - "frontend/app/components/admin/parsing/**"
   - "frontend/app/pages/admin/parsing.vue"
 ---
@@ -17,7 +17,7 @@ Queue model, reliability guarantees, runtime parser settings, per-supplier speci
 The full flow and the step-by-step playbook for adding a new supplier live in:
 - `.claude/skills/add-parser/SKILL.md` — **how to add a new parser** (main skill).
 - `.claude/skills/parser-ops/SKILL.md` — run / debug / monitor parsers.
-- `SUPPLIER_PARSER_DEVELOPMENT_GUIDE.md` — field-by-field normalization rules.
+- `docs/supplier-fields.md` — field-by-field normalization rules.
 
 One-paragraph map: a per-source **queue model** (`Sitemaps<Source>`) holds product
 URLs with a `status`. `refreshSitemaps()` fills it from the site's sitemap.xml;

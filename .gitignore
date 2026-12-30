@@ -12,9 +12,7 @@ frontend/node_modules
 frontend/.nuxt
 frontend/.output
 
-# Local scratch notes. `*.md` used to be ignored wholesale, which quietly kept
-# BUGS.md and the audit out of the repository — a blanket rule is why nobody
-# noticed. Ignore the one personal file by name instead.
+# Личные заметки агента, не документация проекта.
 TASKS.md
 
 # Parser run logs and JVM crash dumps land in the project root.

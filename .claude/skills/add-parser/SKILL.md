@@ -20,7 +20,7 @@ Reference files (read these before writing anything):
 - `sites/th-tools.parser.ts` / `sites/b2bit.parse.ts` — the pure halves, with
   their specs and `fixtures/`.
 - `.claude/rules/parsing.md` and `catalog-identity.md` — why it is built so.
-- `SUPPLIER_PARSER_DEVELOPMENT_GUIDE.md` — field-by-field normalization.
+- `docs/supplier-fields.md` — field-by-field normalization.
 
 ## Pipeline (what you are plugging into)
 

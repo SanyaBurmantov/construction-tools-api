@@ -79,7 +79,7 @@ curl -H "x-admin-token: $ADMIN_TOKEN" https://$DOMAIN/api/admin/stats   # 200; w
 container's `RestartCount` grows (with `OOMKilled` and `docker stats` memory vs
 `mem_limit`), or a container is unhealthy; once per incident, plus "recovered".
 State: `/var/lib/construction-tools/watchdog.state`. Install like the other
-timers (full steps in `DEPLOY_PRODUCTION.md` → "Host watchdog"):
+timers (full steps in `docs/production.md` → "Host watchdog"):
 ```bash
 install -m 755 deploy/watchdog.sh /usr/local/sbin/construction-tools-watchdog
 install -m 644 deploy/construction-tools-watchdog.{service,timer} /etc/systemd/system/

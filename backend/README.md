@@ -17,7 +17,8 @@ npx prisma migrate dev --name <что>   # новая миграция
 npx prisma generate
 ```
 
-Node ≥ 22.12 (`.nvmrc`). Swagger — `http://localhost:8000/api`.
+Node ≥ 22.12 (`.nvmrc`). Описание API — Swagger, `http://localhost:8000/api`
+(на проде только с `SWAGGER_ENABLED=true`, сам API там под `/api`).
 
 ## Два процесса
 

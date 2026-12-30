@@ -35,7 +35,7 @@ import { fixHomoglyphs } from '../ai/ai-validate';
  * Supplier homoglyphs repaired word by word — and only in words **without a
  * digit**: a size or an article mixes scripts on purpose («М8x80», «1/2"»),
  * and its spelling is what ties a card to the other sizes of its line
- * (`SUPPLIER_PARSER_DEVELOPMENT_GUIDE.md`). The table lives once, in
+ * (`docs/supplier-fields.md`). The table lives once, in
  * `ai/ai-validate.ts`, where the AI pipeline already folds homoglyphs to
  * compare an answer with the card's data.
  */

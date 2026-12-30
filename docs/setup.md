@@ -2,13 +2,12 @@
 
 Каталог стройинструмента: **БД (Postgres) + бэкенд (NestJS) + фронт (Nuxt) + парсеры поставщиков**.
 
-Три способа запустить:
+Два способа запустить локально:
 
 | Вариант | Когда | Что делает |
 |---|---|---|
 | **1. Docker (локально)** | разработка, «просто посмотреть» | поднимает БД+бэк+фронт одной командой |
 | **2. Нативно (без Docker)** | если нужен hot-reload и контроль | запускаешь сервисы руками |
-| **3. Продакшен** | боевой сервер | собирает прод-образы, HTTPS, авто-миграции |
 
 > Требования: **Docker + Compose plugin**. Для нативного запуска — **Node ≥ 22.12** и **PostgreSQL 15**.
 
@@ -101,35 +100,9 @@ docker compose up -d --build   # пересобрать после измене�
 
 ---
 
-## Вариант 3. Продакшен (один скрипт)
+## Продакшен
 
-Первая установка на чистый сервер: собирает образы, поднимает БД, API, воркер,
-фронт и Caddy (авто-HTTPS), накатывает миграции. **Дальше обновления идут не так**:
-merge в ветку `prod` → GitHub Actions собирает образы → сервер забирает их сам
-(`DEPLOY_PRODUCTION.md`).
-
-```bash
-cp .env.prod.example .env.prod      # заполнить: DOMAIN, PUBLIC_ORIGIN, DB_PASSWORD, ADMIN_TOKEN
-sh deploy-prod.sh
-```
-Секреты: `openssl rand -hex 32` для `DB_PASSWORD` и `ADMIN_TOKEN`.
-
-Вход в админку — учётной записью. На первом старте бэкенд создаёт админа
-`ADMIN_LOGIN` (по умолчанию **`admin`**) с паролем `ADMIN_PASSWORD`, а если он
-не задан — с зашитым начальным **`test-111`**. Смените его в `/admin/users`
-сразу после входа; там же создаются остальные админы. `x-admin-token` остался
-только для curl-команд ниже.
-
-В проде Caddy проксирует API под префиксом **`/api`**:
-```bash
-# наполнить и запустить парсинг на бою
-curl -X POST https://$DOMAIN/api/admin/queue/dukon/refresh-sitemaps -H "x-admin-token: $ADMIN_TOKEN"
-curl -X POST https://$DOMAIN/api/admin/queue/dukon/process -H "x-admin-token: $ADMIN_TOKEN" \
-  -H "content-type: application/json" -d '{"limit":5}'
-```
-Авто-парсинг включается в `/admin/parsing`; `PARSER_CRON_ENABLED` в `.env.prod` — только значение до первого переключения.
-
-Подробности, требования к серверу и грабли — в **`DEPLOY_PRODUCTION.md`** и `.claude/skills/deploy-prod/SKILL.md`.
+Первая установка, релизы, бэкапы, сторож и парсеры на бою — [production.md](production.md).
 
 ---
 
