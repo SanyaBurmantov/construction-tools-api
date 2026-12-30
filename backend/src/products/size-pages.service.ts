@@ -19,6 +19,17 @@ const PAIR_LIMIT = 8;
 /** Остатки прайса меняются раз в две недели: десяти минут свежести хватает. */
 const CACHE_MS = 10 * 60_000;
 
+/**
+ * Ветки, где лежит электроинструмент и подъёмное оборудование. `pathKey` — путь
+ * поставщика: торцовочные пилы на сайте стоят в «Электроинструменте», а путь у
+ * них остался от прежней ветки.
+ */
+const TOOL_BRANCHES = [
+  'elektroinstrument',
+  'elektroinstrumenty-bull-makita-wortex-fiolent',
+  'podemnoe-oborudovanie',
+];
+
 @Injectable()
 export class SizePagesService {
   constructor(private readonly prisma: PrismaService) {}
@@ -89,7 +100,7 @@ export class SizePagesService {
         status: 'PUBLISHED',
         stockStatus: 'in_stock',
         category: {
-          OR: ['elektroinstrument', 'podemnoe-oborudovanie'].flatMap((key) => [
+          OR: TOOL_BRANCHES.flatMap((key) => [
             { pathKey: key },
             { pathKey: { startsWith: `${key}/` } },
           ]),
